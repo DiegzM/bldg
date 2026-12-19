@@ -66,7 +66,11 @@
     "The 1983 National Register form calls the tower four-story; photos show seven stages. The model follows the photos.",
     "The city and the National Register list the church as 273 N. Raymond; the parish uses 311 N. Raymond. Same building.",
     "When was the walled yard at the south-west corner built? It is in photos of 1998 (palms) and 2017 (wall).",
-    "Was the clock face changed? The photo of about 1990 shows white faces; photos from 2008 on show dark faces with a pale ring. The model shows the later one for every year."
+    "Was the clock face changed? The photo of about 1990 shows white faces; photos from 2008 on show dark faces with a pale ring. The model shows the later one for every year.",
+    "Which side chapel does the Joe Perez altar photo show? The model repeats that altarpiece in all five chapels as a guess.",
+    "Where do the Yelp and Squarespace photos of the entrance hall come from, and when were they taken? Only the image files were found.",
+    "What is inside the north-west wing? The maintainer says it is a chapel; no photo of the inside was found, so its fittings are guessed.",
+    "Were the entrance hall vaults covered between 1978 and 2016, like its walls?"
   ],
   "searched": [
     {
@@ -170,6 +174,12 @@
       "query": "historic photos 1930s to 1960s, aerial views, piazza, courtyard, fountain",
       "result": "no ground photo from 1930 to 1989 found online",
       "date": "2026-12-16"
+    },
+    {
+      "where": "web search",
+      "query": "St Andrew Pasadena entrance hall, chapel altar and nave photos: pages behind the image files",
+      "result": "dianablography (WordPress, July 2015 upload), a Squarespace upload of 2025-05-10, a Yelp image and a Joe Perez photo on a venue listing; none of the pages themselves found",
+      "date": "2026-12-19"
     }
   ],
   "interior": {
@@ -185,11 +195,11 @@
     ],
     "walk": [
       [
-        10,
+        1.5,
         1.6
       ],
       [
-        43.6,
+        48.9,
         13.9
       ]
     ],

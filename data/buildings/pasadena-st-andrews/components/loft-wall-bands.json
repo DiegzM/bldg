@@ -1,0 +1,34 @@
+{
+  "id": "loft-wall-bands",
+  "name": "East wall bands",
+  "generator": "cornice",
+  "params": {
+    "facing": "W",
+    "length": 14.3,
+    "height": 0.35,
+    "depth": 0.22,
+    "blocks": "none"
+  },
+  "position": [
+    44.55,
+    0.6,
+    6.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "",
+  "claims": [
+    "c-built",
+    "c-color-yellow",
+    "c-finish-marble",
+    "c-loft-wall-look"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-yellow"
+  }
+}

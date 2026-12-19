@@ -4,10 +4,12 @@
   "value": "half-round tiles along the ridges and hips",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "guessed",
+  "level": "inferred",
   "sources": [],
   "locator": null,
-  "method": "clay barrel-tile roofs of this style and period are finished with half-round ridge tiles; no photo is close enough to show them",
-  "derived_from": [],
+  "method": "a clay barrel-tile roof is finished with half-round tiles along its ridges and hips; the roofs are documented as clay tile, no photo is close enough to show the ridge",
+  "derived_from": [
+    "c-finish-roofs"
+  ],
   "note": ""
 }

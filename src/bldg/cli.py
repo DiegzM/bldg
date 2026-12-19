@@ -15,7 +15,7 @@ from types import SimpleNamespace
 from . import data, links
 from .blender.generators import GENERATORS
 from .data import BldgError
-from .surfaces import SURFACES
+from .surfaces import RELIEF, SURFACES
 from .validate import validate
 
 BLENDER_PATHS = ("/Applications/Blender.app/Contents/MacOS/Blender",)
@@ -23,6 +23,7 @@ BUILD_SCRIPT = Path(__file__).parent / "blender/build_scene.py"
 COMMANDS = {
     "new": "start a building: bldg new <id> --name \"...\" --address \"...\"; then follow playbooks/add-building.md",
     "describe": "this overview",
+    "kit": "the reusable parts: every generator and surface; bldg kit <name> gives one in full, with examples from built buildings",
     "next": "the one most useful thing to do now, and the playbook for it",
     "validate": "check the JSON against every rule; build needs this to pass",
     "check-links": "open every source link and record what is there",
@@ -107,6 +108,30 @@ def describe(args, building_id):
                      "components": len(d["components"]), "errors": len(errors), "warnings": len(warnings),
                      "validated": data.is_validated(building_id), "built": (data.out_dir(building_id) / "timeline.glb").exists()},
         "next": next_action(building_id)}
+
+
+def kit(args):
+    """The detail kit: what each generator and surface is for, and how buildings already use it."""
+    import inspect
+    if not args.name:
+        return {"generators": {n: {"kind": g["kind"], "does": g["does"], "params": {p: g["defaults"].get(p, "required") for p in g["params"]}} for n, g in GENERATORS.items()},
+                "surfaces": {n: {"tile_m": size, "relief": RELIEF.get(n, 0)} for n, (size, _) in SURFACES.items()},
+                "next": "bldg kit <name> for one part in full, with examples; playbooks/add-building.md step 4 says which to use for what"}
+    examples = []
+    for b in data.buildings():
+        for c in data.load(b)["components"]:
+            if c["generator"] == args.name or args.name in SURFACES and args.name == (data.looks(c, {x["id"]: x for x in data.load(b)["claims"]})[0]):
+                examples.append({"building": b, "component": f"data/buildings/{b}/components/{c['id']}.json", "params": c["params"], "position": c["position"]})
+    if args.name in GENERATORS:
+        g = GENERATORS[args.name]
+        doc = inspect.getdoc(g["draw"]) if "draw" in g else g["does"]
+        return {"generator": args.name, "kind": g["kind"], "doc": doc, "params": {p: g["defaults"].get(p, "required") for p in g["params"]},
+                "takes_finish_and_color": list(g["main"]), "examples": examples[:3],
+                "next": "copy an example into a new components/<id>.json, change the numbers, cite the claims behind them, validate and build"}
+    if args.name in SURFACES:
+        return {"surface": args.name, "tile_m": SURFACES[args.name][0], "relief": RELIEF.get(args.name, 0), "used_by": [e["component"] for e in examples][:10],
+                "next": "point a component's finish at a finish.* claim whose value is this word"}
+    raise BldgError(f"'{args.name}' is not a generator or a surface", "run `bldg kit` for the list")
 
 
 def cmd_next(args, building_id):
@@ -315,6 +340,9 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="command", required=True)
     for name, text in COMMANDS.items():
         p = sub.add_parser(name, help=text)
+        if name == "kit":
+            p.add_argument("name", nargs="?", help="a generator or surface, such as cornice or scored-stucco")
+            continue
         if name == "new":
             p.add_argument("id", help="short lowercase id, such as pasadena-st-andrews")
             p.add_argument("--name", required=True, help="the building's name")
@@ -339,6 +367,8 @@ def main(argv=None):
     try:
         if args.command == "new":
             result = new_building(args)
+        elif args.command == "kit":
+            result = kit(args)
         else:  # serve and publish can work on all the buildings, everything else works on one
             result = runs[args.command](args, None if args.command in ("serve", "publish") and not args.building else data.resolve(args.building))
     except BldgError as e:

@@ -1,0 +1,37 @@
+{
+  "id": "dianablog_nave_2015",
+  "url": "https://dianablography.wordpress.com/wp-content/uploads/2015/07/img_4592.jpg",
+  "title": "Dianablography photo, 2015: the nave looking to the entrance wall",
+  "kind": "photo",
+  "note": "Image file from a WordPress blog; the post itself was not found.",
+  "date": "before 2015-08",
+  "date_basis": "WordPress upload folder 2015/07 in the file address",
+  "author": "Diana (dianablography.wordpress.com)",
+  "publisher": "dianablography.wordpress.com",
+  "archive_url": null,
+  "sha256": "c52771797b95776486295359f7909d43fa727ce33543edc18df414a55b211983",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-19",
+  "last_checked": "2026-12-19",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.1506784,
+    "lon": -118.1493771,
+    "heading_deg": 101,
+    "shows": "inside, the nave toward the east wall under the choir loft: chandeliers, clerestory glass, the south arcade",
+    "approximate": true,
+    "model": {
+      "at": [
+        22.0,
+        10.5,
+        1.6
+      ],
+      "look": [
+        44.5,
+        6.0,
+        8.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "loft-wall-pilasters",
+  "name": "East wall pilasters",
+  "generator": "pilasters",
+  "params": {
+    "facing": "W",
+    "height": 6.0,
+    "at": [
+      1.35,
+      5.2,
+      9.1,
+      12.95
+    ],
+    "width": 0.45,
+    "depth": 0.06,
+    "capital": 0.25,
+    "base": 0.35
+  },
+  "position": [
+    44.55,
+    0.6,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "",
+  "claims": [
+    "c-built",
+    "c-color-yellow",
+    "c-finish-marble",
+    "c-loft-wall-look"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-yellow"
+  }
+}

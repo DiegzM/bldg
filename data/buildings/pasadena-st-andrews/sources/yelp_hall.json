@@ -1,0 +1,37 @@
+{
+  "id": "yelp_hall",
+  "url": "https://s3-media0.fl.yelpcdn.com/bphoto/vhdB4cDgfulbwnoOWgmvLQ/348s.jpg",
+  "title": "Yelp photo: the entrance hall, looking along its vaults",
+  "kind": "photo",
+  "note": "Small image file from a Yelp listing; the listing page and the poster were not found.",
+  "date": "2016/2026",
+  "date_basis": "shows the hall paintings after their 2016 restoration; the Yelp page with the post date was not found",
+  "author": null,
+  "publisher": "Yelp",
+  "archive_url": null,
+  "sha256": "fd8c94cdd14a14004c4e5504bcae5028a47d647688e2fa185537f8b220e27d17",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-19",
+  "last_checked": "2026-12-19",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.1505949,
+    "lon": -118.1491036,
+    "heading_deg": 0,
+    "shows": "inside, the entrance hall along its length: groin vaults, doors, sconces, lanterns",
+    "approximate": true,
+    "model": {
+      "at": [
+        47.2,
+        1.2,
+        1.6
+      ],
+      "look": [
+        47.2,
+        14.5,
+        3.0
+      ]
+    }
+  }
+}

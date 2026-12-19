@@ -13,7 +13,8 @@ Settle which building this is before any modelling. (The Brenham house was first
 ## 2. Collect evidence
 Turn sources into claims, honestly labeled, in small batches.
 1. Read `open_questions` and `searched` first. Do not repeat a logged search.
-2. Create `sources/<id>.json` per link (short lowercase id such as `sanborn_1912`): you write only `id`, `url`, `title`, `kind`, `note` and `status: "unchecked"`, and `bldg check-links` fills in the rest. Cite only what you opened.
+2. Create `sources/<id>.json` per link (short lowercase id such as `sanborn_1912`): you write `id`, `url`, `title`, `kind`, `note` and `status: "unchecked"`, and `bldg check-links` fills in the rest. Cite only what you opened.
+   **Every photo and drawing gets its metadata,** including ones the person hands you: find the page it comes from and record `date` with `date_basis` (caption, EXIF, an upload date in the page or the file address, or what the picture shows), `author` and `publisher` as credited, and `view` (where the camera stood; for an interior or a single part add `model` `at`/`look` in model meters). Put the date in `title` too. A photo whose date you cannot pin is still useful: give a range and say why. Never invent a date, an author or a page.
 3. Write claims, one file each in `claims/`, for what the model needs: when it was built and each later change; footprint, storeys, roof shape and pitch, porch, chimneys, openings, trim; what was removed and when; materials as `finish.*` claims (`finish.walls`, `finish.roof`, `finish.foundation`, `finish.trim`).
 4. Pick the level (`docs/data-model.md`): states it directly -> `documented` with a `locator` (sheet, page); two sources bound a date range -> `bracketed`; reasoned from documented facts -> `inferred` with `method` and `derived_from`; nothing supports it but the model needs a value -> `guessed` with `method` naming the rule or prior.
 5. Keep each claim's evidence small: the best one to three sources. Cite a large photo collection once, and cite the specific item only for the claim that needs it. Search for what a missing claim needs, not for everything that exists.
@@ -51,7 +52,7 @@ Main volumes and roofs only, each tied to claims, before any ornament or small o
 - Take the homepage picture when you finish (`docs/viewer-spec.md`, "Homepage").
 
 ### The detail kit (reuse before you write code)
-`bldg describe` lists every generator with its parameters; the docstrings in `src/bldg/blender/generators.py` explain them. The pieces that fit most buildings:
+`bldg kit` lists every generator and surface; `bldg kit <name>` prints one in full with examples from built buildings to copy (the docstrings in `src/bldg/blender/generators.py` are the same text). The pieces that fit most buildings:
 | You see | Use |
 |---|---|
 | A molded cornice, with dentils or brackets, or an arched corbel table | `cornice` (`blocks`, `arches`, `returns`) |
@@ -64,6 +65,12 @@ Main volumes and roofs only, each tied to claims, before any ornament or small o
 | A lantern, cupola or small dome | `fittings` item `dome` on a `tube` drum |
 | Columns with bases and capitals, altars, benches, crosses | `fittings` items `column`, `box`, `taper`, `tube` |
 | Stucco scored to look like stone blocks | surface `scored-stucco` |
+| A vaulted ceiling: barrel or groin vaults, arches between bays | `vault` (`bays`, `kind`, `ribs`, `along`) |
+| A room you will see inside (a chapel, a hall) instead of a solid block | `room` (`openings` by side, `floor`, `ceiling`) |
+| Chandeliers, pendant lanterns | `chandelier` (one component, a point per light in `at`) |
+| Wall lights | `sconces` (`kind` lantern, torch or candle) |
+| An altarpiece, shrine, tomb or door frame with columns and a pediment | `aedicule` (`attic`, `niche`, `steps`) |
+| Marble or painted marbleizing, painted ornament, mosaic | surfaces `faux-marble`, `stencil`, `mosaic` |
 
 **When the kit is missing something,** compose it from `fittings` if it appears once. If it is a kind of shape that many buildings have (a dormer, a bay window, a balustrade, a rose window, a dome), add it to the kit: a parameter on an existing generator if it is a variation, otherwise one new generator, general enough for other buildings, with its parameters explained in its docstring and a line in the table above. Build and check it before the next one. A new look for a material is a new pattern in `surfaces.py`, built from its helpers. Never hand-model a one-off mesh in Blender: it cannot be rebuilt from data.
 

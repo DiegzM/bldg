@@ -14,7 +14,11 @@
         "sill": 0,
         "head": 3.75,
         "width": 2.2,
-        "round": false
+        "round": false,
+        "surround": [
+          0.2,
+          0.05
+        ]
       },
       {
         "kind": "open",
@@ -22,7 +26,11 @@
         "sill": 0,
         "head": 3.75,
         "width": 2.2,
-        "round": false
+        "round": false,
+        "surround": [
+          0.2,
+          0.05
+        ]
       },
       {
         "kind": "open",
@@ -30,7 +38,11 @@
         "sill": 0,
         "head": 3.75,
         "width": 2.2,
-        "round": false
+        "round": false,
+        "surround": [
+          0.2,
+          0.05
+        ]
       }
     ]
   },
@@ -43,16 +55,16 @@
   "valid_from": 1928,
   "valid_to": 1978,
   "finish": {
-    "claim": "c-finish-inside"
+    "claim": "c-finish-vestibule-walls"
   },
   "color": {
-    "claim": "c-color-foyer"
+    "claim": "c-color-vestibule-walls"
   },
   "claims": [
+    "c-color-vestibule-walls",
+    "c-finish-vestibule-walls",
     "c-foyer-painted",
-    "c-foyer-place",
-    "c-finish-inside",
-    "c-color-foyer"
+    "c-foyer-place"
   ],
   "replaces": null,
   "note": ""

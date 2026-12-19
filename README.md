@@ -33,6 +33,7 @@ Needs Python 3.9+ to read and check data, and Blender (tested with 5.2 LTS on ma
     python3 -m bldg serve        # open the printed link
     python3 -m bldg next         # what to do next on a building
     python3 -m bldg validate     # check data (no Blender needed)
+    python3 -m bldg kit          # the reusable parts, with examples
     python3 -m bldg build --timeline
 
 ## Publish (maintainer only)

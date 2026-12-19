@@ -1,0 +1,13 @@
+{
+  "id": "c-nw-chapel-look",
+  "attribute": "north-west wing.inside",
+  "value": "a warm, plain chapel: wooden floor, warm plaster walls, dark ceiling beams, pews either side of an aisle, a small altarpiece, candle sconces and small chandeliers",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "a modest Catholic weekday chapel of the 1920s, in the style of the main church; the maintainer describes it as warm and basic",
+  "derived_from": [],
+  "note": ""
+}

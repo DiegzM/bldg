@@ -1,0 +1,16 @@
+{
+  "id": "c-vestibule-lights",
+  "attribute": "entrance hall.lights",
+  "value": "lantern sconces on the walls and lanterns hanging under the vaults",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "yelp_hall",
+    "hall_vaults_2025"
+  ],
+  "locator": "both walls; under the vault crowns",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,11 +1,24 @@
 {
   "id": "nw-wing",
   "name": "North-west wing",
-  "generator": "volume",
+  "generator": "room",
   "params": {
     "width": 13,
     "depth": 23,
-    "height": 8.3
+    "height": 8.3,
+    "thickness": 0.35,
+    "floor": 0.15,
+    "openings": {
+      "E": [
+        {
+          "kind": "window",
+          "at": 13.5,
+          "sill": 4.6,
+          "head": 6.4,
+          "width": 1.3
+        }
+      ]
+    }
   },
   "position": [
     -6.3,
@@ -22,11 +35,11 @@
     "claim": "c-color-walls"
   },
   "claims": [
-    "c-nw-date",
-    "c-nw-wing",
+    "c-color-walls",
     "c-finish-walls",
-    "c-color-walls"
+    "c-nw-date",
+    "c-nw-wing"
   ],
   "replaces": null,
-  "note": "Joined to the church at the back. When it was built is not known."
+  "note": "Joined to the church at the back. When it was built is not known. Inside is a chapel, by the maintainer's account; its fittings are separate, guessed parts."
 }

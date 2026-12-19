@@ -1,0 +1,39 @@
+{
+  "id": "nw-chapel-floor",
+  "name": "North-west chapel floor",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -5.95,
+          20.35,
+          0.15,
+          6.35,
+          42.65,
+          0.2
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "",
+  "claims": [
+    "c-built",
+    "c-color-nw-wood",
+    "c-finish-wood",
+    "c-nw-chapel",
+    "c-nw-chapel-look"
+  ],
+  "color": {
+    "claim": "c-color-nw-wood"
+  }
+}

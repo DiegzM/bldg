@@ -1,0 +1,79 @@
+{
+  "id": "nw-chapel-altar",
+  "name": "North-west chapel altar",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -1.2,
+          41.1,
+          0.5,
+          1.6,
+          41.85,
+          1.45
+        ],
+        "mat": "#e6e0d3"
+      },
+      {
+        "box": [
+          -1.3,
+          41.05,
+          1.45,
+          1.7,
+          41.9,
+          1.52
+        ],
+        "mat": "#e6e0d3"
+      },
+      {
+        "box": [
+          0.0,
+          41.55,
+          1.52,
+          0.4,
+          41.85,
+          1.85
+        ],
+        "mat": "#d3ad6a"
+      },
+      {
+        "dome": [
+          0.2,
+          41.7,
+          1.85,
+          0.2,
+          0.2,
+          12
+        ],
+        "mat": "#d3ad6a"
+      },
+      {
+        "box": [
+          -2.6,
+          39.7,
+          0.2,
+          3.0,
+          40.0,
+          1.0
+        ],
+        "mat": "#4a2e1a"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "",
+  "claims": [
+    "c-built",
+    "c-nw-chapel",
+    "c-nw-chapel-look"
+  ]
+}

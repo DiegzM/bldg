@@ -14,7 +14,11 @@
         "sill": 0,
         "head": 3.4,
         "width": 1.9,
-        "round": false
+        "round": false,
+        "surround": [
+          0.2,
+          0.06
+        ]
       },
       {
         "kind": "door",
@@ -22,7 +26,11 @@
         "sill": 0,
         "head": 3.4,
         "width": 1.9,
-        "round": false
+        "round": false,
+        "surround": [
+          0.2,
+          0.06
+        ]
       },
       {
         "kind": "door",
@@ -30,7 +38,11 @@
         "sill": 0,
         "head": 3.4,
         "width": 1.9,
-        "round": false
+        "round": false,
+        "surround": [
+          0.2,
+          0.06
+        ]
       }
     ]
   },
@@ -50,9 +62,10 @@
   },
   "claims": [
     "c-built",
-    "c-loft",
+    "c-color-yellow",
     "c-finish-marble",
-    "c-color-yellow"
+    "c-loft",
+    "c-loft-wall-look"
   ],
   "replaces": null,
   "note": "The wall you see when you turn around from the altar. The choir and organ are above it."

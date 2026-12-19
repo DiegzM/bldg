@@ -68,7 +68,10 @@ SOURCE_FIELDS = {
     "note": (False, "one line on what it contains"), "archive_url": (False, "an archived copy of the page"),
     "sha256": (False, "set by check-links"), "content_type": (False, "set by check-links"), "retrieved_at": (False, "set by check-links"),
     "last_checked": (False, "set by check-links"), "fail_count": (False, "set by check-links"),
-    "view": (False, "photos only: {lat, lon, heading_deg, shows, approximate}"),
+    "date": (False, "when it was made or taken: YYYY, YYYY-MM, YYYY-MM-DD, a range YYYY/YYYY, or before YYYY-MM-DD"),
+    "date_basis": (False, "how the date is known: caption, EXIF, upload date, what the picture shows"),
+    "author": (False, "photographer, writer or maker, as credited"), "publisher": (False, "the site, archive or paper it is published in"),
+    "view": (False, "photos only: {lat, lon, heading_deg, shows, approximate, model}; model is {at, look} in model meters"),
 }
 CLAIM_FIELDS = {
     "id": (True, "file name without .json"), "attribute": (True, "short dotted key such as roof.pitch_deg"),

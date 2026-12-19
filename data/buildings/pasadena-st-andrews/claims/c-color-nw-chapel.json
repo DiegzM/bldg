@@ -1,0 +1,13 @@
+{
+  "id": "c-color-nw-chapel",
+  "attribute": "color.north-west_chapel_walls",
+  "value": "#e6cfa8",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "warm cream plaster, as asked for a warm, basic chapel",
+  "derived_from": [],
+  "note": ""
+}

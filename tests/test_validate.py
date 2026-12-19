@@ -346,3 +346,25 @@ class Safety(unittest.TestCase):
         for public_url, upload in (('https://x.example"; alert(1);//', None), ("javascript:alert(1)", None), (None, "--config=evil"), (None, "r2:bucket --foo")):
             with self.assertRaises(BldgError, msg=f"{public_url} {upload}"):
                 publish(SimpleNamespace(public_url=public_url, upload=upload, force=False, no_upload=True), None)
+
+
+class Sources(unittest.TestCase):
+    def test_a_date_needs_its_basis_and_a_real_shape(self):
+        d = sample()
+        d["sources"][0]["date"] = "2015-07"
+        self.assertIn("source", rules(d))
+        d["sources"][0]["date_basis"] = "upload folder in the file address"
+        self.assertNotIn("source", rules(d))
+        for bad in ("July 2015", "15-07", "2015/07/01x"):
+            d["sources"][0]["date"] = bad
+            self.assertIn("source", rules(d), bad)
+        for good in ("2015", "2015-07-01", "2016/2026", "before 2025-05-10"):
+            d["sources"][0]["date"] = good
+            self.assertNotIn("source", rules(d), good)
+
+    def test_an_interior_view_gives_model_points(self):
+        d = sample()
+        d["sources"][0]["view"] = {"lat": 34.15, "lon": -118.15, "heading_deg": 0, "shows": "inside", "model": {"at": [1, 2, 1.6], "look": [1, 9, 3]}}
+        self.assertNotIn("view", rules(d))
+        d["sources"][0]["view"]["model"] = {"at": [1, 2]}
+        self.assertIn("view", rules(d))

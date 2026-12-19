@@ -1,0 +1,15 @@
+{
+  "id": "c-chapel-altarpiece",
+  "attribute": "side chapels.altarpiece",
+  "value": "two yellow marble columns with leafy capitals, an entablature, a band of small colonnettes and a pediment with a cross, framing a gold mosaic niche over a white marble altar with a small domed tabernacle",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "perez_chapel_altar"
+  ],
+  "locator": "the one photographed chapel",
+  "method": null,
+  "derived_from": [],
+  "note": "Which chapel the photo shows is not known."
+}

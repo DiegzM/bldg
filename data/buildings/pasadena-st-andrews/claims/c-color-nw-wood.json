@@ -1,0 +1,13 @@
+{
+  "id": "c-color-nw-wood",
+  "attribute": "color.north-west_chapel_wood",
+  "value": "#6b4226",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "mid-brown stained oak, common for chapel floors and pews of the period",
+  "derived_from": [],
+  "note": ""
+}

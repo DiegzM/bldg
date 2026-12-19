@@ -214,7 +214,7 @@ def generator(kind, main=("wall",)):
             return shape.to_object(name, finish, color, main)
 
         GENERATORS[draw.__name__] = {
-            "kind": kind, "run": run, "main": main, "params": [p.name for p in params],
+            "kind": kind, "run": run, "main": main, "draw": draw, "params": [p.name for p in params],
             "required": [p.name for p in params if p.default is inspect.Parameter.empty],
             "defaults": {p.name: p.default for p in params if p.default is not inspect.Parameter.empty},
             "does": (inspect.getdoc(draw) or "").split("\n\n")[0].replace("\n", " ")}
@@ -774,13 +774,204 @@ def fittings(s, items):
                 s.tube(x + dx, y + dy, z0, z1, r, mat, sides=int(rest[1]) if len(rest) > 1 else 16, top=rest[0] if rest else r)
             else:
                 x, y, z0, z1, r = it["column"]
-                x, y, cap = x + dx, y + dy, min(r * 2.1, (z1 - z0) * 0.2)
-                s.box(x - r * 1.35, y - r * 1.35, z0, x + r * 1.35, y + r * 1.35, z0 + r * 0.45, "trim")
-                s.tube(x, y, z0 + r * 0.45, z0 + r * 0.8, r * 1.2, "trim", sides=16)
-                s.tube(x, y, z0 + r * 0.8, z1 - cap, r, mat, sides=16, top=r * 0.88)
-                for low, up, r0, r1 in ((0, 0.08, 1.0, 1.0), (0.08, 0.42, 0.9, 1.12), (0.42, 0.72, 0.96, 1.22), (0.72, 0.86, 1.05, 1.36)):  # two rows of leaves
-                    s.tube(x, y, z1 - cap + cap * low, z1 - cap + cap * up, r * r0, "trim", sides=16, top=r * r1)
-                s.box(x - r * 1.28, y - r * 1.28, z1 - cap * 0.14, x + r * 1.28, y + r * 1.28, z1, "trim")
+                _column(s, x + dx, y + dy, z0, z1, r, mat)
+
+
+def _column(s, x, y, z0, z1, r, mat, trim="trim"):
+    """A round column with a square base, a molded foot, a slight taper and a leafy (Corinthian-like) capital."""
+    cap = min(r * 2.1, (z1 - z0) * 0.2)
+    s.box(x - r * 1.35, y - r * 1.35, z0, x + r * 1.35, y + r * 1.35, z0 + r * 0.45, trim)
+    s.tube(x, y, z0 + r * 0.45, z0 + r * 0.8, r * 1.2, trim, sides=16)
+    s.tube(x, y, z0 + r * 0.8, z1 - cap, r, mat, sides=16, top=r * 0.88)
+    for low, up, r0, r1 in ((0, 0.08, 1.0, 1.0), (0.08, 0.42, 0.9, 1.12), (0.42, 0.72, 0.96, 1.22), (0.72, 0.86, 1.05, 1.36)):  # two rows of leaves
+        s.tube(x, y, z1 - cap + cap * low, z1 - cap + cap * up, r * r0, trim, sides=16, top=r * r1)
+    s.box(x - r * 1.28, y - r * 1.28, z1 - cap * 0.14, x + r * 1.28, y + r * 1.28, z1, trim)
+
+
+@generator("building")
+def vault(s, length, width, spring, bays=1, kind="groin", along="x", ribs=0.35, rib_color=None, ends=True, thickness=0.15):
+    """A vaulted ceiling over a rectangular room or corridor: barrel or groin vaults, with arches between the bays.
+
+    `length` runs `along` the x or y axis, `width` across it. The vault springs at `spring` (top of the walls, or lower
+    where it meets them in curves) and rises `width` / 2. `kind` "groin" gives cross vaults, one per bay, "barrel" a
+    plain tunnel. `ribs` is the width of the transverse arch between bays (0 for none), drawn in `rib_color`
+    ("+#rrggbb" keeps the vault's surface in another tone). `ends` closes the half-round ends. `position` is the room's
+    south-west corner at floor level. Corridors, vestibules, crypts, cloisters, chapels, porches.
+    """
+    r, bay = width / 2, length / bays
+    rows, cols = 9, 13
+
+    def height(x, y):
+        u = min(1, abs(y - r) / r)
+        z = math.sqrt(max(0, 1 - u * u))
+        if kind == "groin":
+            xc = (int(x / bay) if x < length else bays - 1) * bay + bay / 2
+            v = min(1, abs(x - xc) / (bay / 2))
+            z = max(z, math.sqrt(max(0, 1 - v * v)))
+        return spring + r * z
+
+    start = len(s.verts)
+    for b in range(bays):
+        xs = [b * bay + bay * i / (rows - 1) for i in range(rows)]
+        ys = [width * j / (cols - 1) for j in range(cols)]
+        xs[-1] -= 1e-4 if b < bays - 1 else 0
+        under = [[(x, y, height(x, y)) for y in ys] for x in xs]
+        s.sheet(under, [[(x, y, z + thickness) for x, y, z in row] for row in under], "wall")
+    if ribs:
+        arc = [width * j / 24 for j in range(25)]
+        for b in range(1, bays):
+            x = b * bay
+            front = [[(x + d, y, spring + r * math.sqrt(max(0, 1 - ((y - r) / r) ** 2)) - 0.13) for y in arc] for d in (-ribs / 2, ribs / 2)]
+            back = [[(x2, y, z + 0.14) for x2, y, z in row] for row in front]
+            s.sheet(front, back, rib_color or "trim")
+            for y in (0.02, width - 0.32):  # a corbel under each foot
+                s.box(x - ribs / 2 - 0.04, y, spring - 0.45, x + ribs / 2 + 0.04, y + 0.3, spring - 0.1, rib_color or "trim")
+    if ends:
+        ring = [(r - r * math.cos(math.pi * k / 16), spring + r * math.sin(math.pi * k / 16)) for k in range(17)]
+        for x0 in (0, length - 0.06):
+            s.solid([(x0, y, z) for y, z in ring], [(x0 + 0.06, y, z) for y, z in ring], "wall")
+    if along == "y":
+        s.verts[start:] = [(width - y, x, z) for x, y, z in s.verts[start:]]
+
+
+@generator("building", main=("metal",))
+def chandelier(s, at, drop, radius=0.8, arms=8, tiers=1, lantern=0.35, lantern_height=1.1, globe=0.22, light="~#ffe1a3", glass="~#f3eadb"):
+    """Hanging lights: a chain, a cage lantern, rings of curved candle arms and a glass globe below. One per point in `at`.
+
+    `at` lists [x, y, z] where each one hangs from the ceiling; `drop` is from there to the bottom of the globe.
+    `radius` is how far the candle arms reach, `arms` how many per ring, `tiers` how many rings (each higher one
+    smaller). `lantern` and `lantern_height` size the glass cage in the middle (0 for none), `globe` the ball at the
+    bottom (0 for none). Metal parts take the component's color (wrought iron, brass); `light` and `glass` are the glow
+    of the candles and of the lantern glass. Arms 0 and a small lantern give a plain pendant lantern.
+    """
+    for x, y, top in at:
+        bottom = top - drop
+        body = bottom + globe * 2 + max(lantern_height, 0.4) + 0.25
+        s.rod((x, y, top), (x, y, body), 0.025, "metal", sides=6)
+        for k in range(int((top - body) / 0.5)):  # a few links read as a chain from below
+            z = top - 0.25 - k * 0.5
+            s.tube(x, y, z - 0.06, z, 0.045, "metal", sides=6)
+        s.tube(x, y, body - 0.08, body, lantern + 0.12 if lantern else 0.15, "metal", sides=12)  # the crown
+        s.tube(x, y, body, body + 0.25, 0.06, "metal", sides=8, top=0.02)
+        base = body - max(lantern_height, 0.4)
+        if lantern:
+            s.tube(x, y, base, body - 0.08, lantern * 0.85, glass, sides=12)
+            for k in range(12):
+                a = 2 * math.pi * k / 12
+                s.rod((x + lantern * math.cos(a), y + lantern * math.sin(a), base), (x + lantern * math.cos(a), y + lantern * math.sin(a), body - 0.08), 0.014, "metal", sides=4)
+            for z in (base, base + (body - base) * 0.5):
+                s.tube(x, y, z, z + 0.05, lantern + 0.02, "metal", sides=12)
+        s.tube(x, y, base - 0.12, base, max(lantern, 0.12) + 0.04, "metal", sides=12)
+        for t in range(tiers):
+            reach, lift = radius * (1 - 0.3 * t), base + 0.05 + t * (body - base) * 0.55
+            for k in range(arms):
+                a = 2 * math.pi * (k + 0.5 * t) / arms
+                c, sn = math.cos(a), math.sin(a)
+                points = [(0.12, lift), (reach * 0.45, lift - 0.22), (reach * 0.8, lift - 0.12), (reach, lift + 0.08)]  # an S curve out and up
+                for (r0, z0), (r1, z1) in zip(points, points[1:]):
+                    s.rod((x + r0 * c, y + r0 * sn, z0), (x + r1 * c, y + r1 * sn, z1), 0.016, "metal", sides=5)
+                cx, cy, cz = x + reach * c, y + reach * sn, lift + 0.08
+                s.tube(cx, cy, cz, cz + 0.03, 0.06, "metal", sides=8)  # the drip pan
+                s.tube(cx, cy, cz + 0.03, cz + 0.2, 0.018, "#f1ead8", sides=6)  # the candle
+                s.tube(cx, cy, cz + 0.2, cz + 0.27, 0.014, light, sides=5, top=0.002)  # the flame
+        if globe:
+            s.tube(x, y, base - 0.2, base - 0.12, 0.05, "metal", sides=8)
+            for sign in (1, -1):
+                for k in range(5):
+                    t0, t1 = math.pi / 2 * k / 5, math.pi / 2 * (k + 1) / 5
+                    z0, z1 = bottom + globe + sign * globe * math.sin(t0), bottom + globe + sign * globe * math.sin(t1)
+                    s.tube(x, y, min(z0, z1), max(z0, z1), globe * math.cos(t0 if sign > 0 else t1), glass, sides=14, top=globe * math.cos(t1 if sign > 0 else t0))
+            s.tube(x, y, bottom - 0.08, bottom, 0.02, "metal", sides=6, top=0.04)
+
+
+@generator("building", main=("metal",))
+def sconces(s, facing, at, z, kind="lantern", size=0.3, light="~#ffe1a3"):
+    """Wall lights at the distances listed in `at`, their light `z` meters up. kind "lantern" is a small glass box on
+    a bracket, "torch" an upturned glass cup, "candle" a pair of candle arms. `size` is the light's height.
+    `position` is the wall face at its south or west end, at floor level. Metal takes the component's color.
+    """
+    for x in at:
+        s.box(x - 0.08, -0.03, z - size * 0.9, x + 0.08, 0.02, z - size * 0.2, "metal")  # the back plate
+        s.rod((x, 0, z - size * 0.6), (x, -0.32, z - size * 0.45), 0.018, "metal", sides=5)
+        if kind == "lantern":
+            s.box(x - size * 0.3, -0.32 - size * 0.3, z - size * 0.5, x + size * 0.3, -0.32 + size * 0.3, z + size * 0.4, light)
+            s.tube(x, -0.32, z + size * 0.4, z + size * 0.6, size * 0.42, "metal", sides=4, top=0.02)
+            s.tube(x, -0.32, z - size * 0.58, z - size * 0.5, size * 0.36, "metal", sides=4)
+        elif kind == "torch":
+            s.tube(x, -0.32, z - size * 0.5, z + size * 0.4, size * 0.15, light, sides=10, top=size * 0.35)
+        else:
+            for side in (-1, 1):
+                s.rod((x, -0.32, z - size * 0.45), (x + side * size * 0.5, -0.32, z - size * 0.2), 0.015, "metal", sides=5)
+                s.tube(x + side * size * 0.5, -0.32, z - size * 0.2, z + size * 0.25, 0.02, "#f1ead8", sides=6)
+                s.tube(x + side * size * 0.5, -0.32, z + size * 0.25, z + size * 0.35, 0.015, light, sides=5, top=0.002)
+    _onto_wall(s, facing)
+
+
+@generator("building")
+def aedicule(s, facing, width, height, column_radius=0.18, column_color=None, pediment=0.9, attic=0, niche=True, niche_color="#a8874a", steps=0):
+    """A classical frame on a wall: two columns, an entablature and a pediment around an arched niche.
+
+    For altars and altarpieces, tomb and shrine frames, doorways and window frames. `width` and `height` are the
+    whole frame up to the top of the pediment (or of the entablature with `pediment` 0). `column_color` "+#rrggbb"
+    draws the columns in the frame's surface in another tone (a colored marble). `attic` adds a band of small
+    colonnettes that high between the entablature and the pediment. `niche` is the recess between the columns, in
+    `niche_color` (a mosaic or painted ground). `steps` raises it on that many low steps.
+    `position` is the wall face at the frame's south or west end, at its foot.
+    """
+    r, rise = column_radius, pediment
+    foot = steps * 0.15
+    for k in range(steps):
+        s.box(-0.3 + k * 0.1, -0.9 + k * 0.25, k * 0.15, width + 0.3 - k * 0.1, 0.02, (k + 1) * 0.15, "wall")
+    ent = height - rise - attic
+    col_top = ent - 0.55
+    for x in (r * 1.6, width - r * 1.6):
+        s.box(x - r * 1.5, -r * 3, foot, x + r * 1.5, 0.02, foot + 0.6, "wall")  # the plinth
+        _column(s, x, -r * 1.5, foot + 0.6, col_top, r, column_color or "wall", trim="wall")
+    s.box(-0.1, -r * 3.2, col_top, width + 0.1, 0.02, col_top + 0.3, "wall")  # architrave and frieze
+    s.box(-0.2, -r * 3.5, col_top + 0.3, width + 0.2, 0.02, ent, "wall")  # cornice
+    if attic:
+        s.box(0.1, -r * 2.6, ent, width - 0.1, 0.02, ent + attic, "wall")
+        n = max(2, int(width / 0.6))
+        for k in range(n):
+            x = 0.4 + (width - 0.8) * k / (n - 1)
+            s.tube(x, -r * 2.8, ent, ent + attic, r * 0.35, column_color or "wall", sides=10)
+        s.box(-0.15, -r * 3.3, ent + attic - 0.12, width + 0.15, 0.02, ent + attic, "wall")
+    if rise:
+        z = ent + attic
+        tri = [(-0.2, z), (width + 0.2, z), (width / 2, z + rise)]
+        s.solid([(x, -r * 3.3, zz) for x, zz in tri], [(x, 0.02, zz) for x, zz in tri], "wall")
+    if niche:
+        inner = width - r * 6
+        it = {"at": width / 2, "sill": foot + 0.6, "head": col_top - 0.15, "width": inner}
+        ring = _outline(it)
+        s.solid([(x, -0.02, z) for x, z in ring], [(x, 0.0, z) for x, z in ring], niche_color)
+        _surround(s, {**it, "sill": foot + 0.6}, 0.12, 0.06, "wall")
+    _onto_wall(s, facing)
+
+
+@generator("building")
+def room(s, width, depth, height, thickness=0.3, openings=None, lining=None, floor=0.0, ceiling=True):
+    """A hollow block: four walls with real openings, an optional floor and flat ceiling, so you can look inside.
+
+    Use it instead of `volume` when the inside will be seen (a chapel, a hall, a shop). `openings` maps a side ("N",
+    "S", "E", "W") to a list of openings as in `wall` (distances from the side's south or west end). `lining` is the
+    inside tone ("#rrggbb"), so the outside keeps the component's color. `floor` is the floor slab's thickness (0 for
+    none), `ceiling` adds a flat ceiling under the top. `position` is the south-west corner at the ground.
+    """
+    openings, t = openings or {}, thickness
+    inner = lining and f"+{lining}"
+    for face, length, at in (("S", width, (0, 0)), ("N", width, (0, depth)), ("E", depth, (width, 0)), ("W", depth, (0, 0))):
+        start, side = len(s.verts), face in "EW"
+        cut = t if side else 0
+        items = [{**i, "at": i["at"] - cut} for i in openings.get(face, [])]
+        _panel(s, length - 2 * cut, height, t, items, lining=inner)
+        for it in items:
+            _fill(s, it, t * 0.4, None)
+        _onto_wall(s, face, start, (at[0], at[1] + cut) if side else at)
+    if floor:
+        s.box(t, t, 0, width - t, depth - t, floor, "base")
+    if ceiling:
+        s.box(t, t, height - 0.15, width - t, depth - t, height - 0.02, inner or "wall")
 
 
 @generator("site", main=("paving",))

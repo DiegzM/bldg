@@ -1,0 +1,40 @@
+{
+  "id": "vestibule-vault",
+  "name": "Entrance hall vaults",
+  "generator": "vault",
+  "params": {
+    "length": 14.3,
+    "width": 4.6,
+    "spring": 3.3,
+    "bays": {
+      "claim": "c-vestibule-bays"
+    },
+    "kind": "groin",
+    "along": "y",
+    "ribs": 0.4,
+    "rib_color": "+#cdb795"
+  },
+  "position": [
+    44.9,
+    0.6,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "Painted and gilded vaults over the entrance hall.",
+  "claims": [
+    "c-built",
+    "c-color-vestibule-gold",
+    "c-finish-vestibule-vault",
+    "c-vestibule-bays",
+    "c-vestibule-vaults"
+  ],
+  "finish": {
+    "claim": "c-finish-vestibule-vault"
+  },
+  "color": {
+    "claim": "c-color-vestibule-gold"
+  }
+}

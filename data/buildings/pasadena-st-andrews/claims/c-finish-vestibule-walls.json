@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-vestibule-walls",
+  "attribute": "finish.entrance_hall_walls",
+  "value": "faux-marble",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "yelp_hall",
+    "hall_vaults_2025"
+  ],
+  "locator": "the walls are painted in soft mottled tones like marble",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

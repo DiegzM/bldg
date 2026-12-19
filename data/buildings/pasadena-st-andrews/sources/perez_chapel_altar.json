@@ -1,0 +1,35 @@
+{
+  "id": "perez_chapel_altar",
+  "url": "https://cdn.musicofourdesire.com/Venues/BenK8DsMJ66xPMkEMCn8/img-9f86e9b1.webp",
+  "title": "Joe Perez photo: a side chapel altar",
+  "kind": "photo",
+  "note": "On a concert-venue listing (Music of Our Desire); watermarked Joe Perez Photography. Which of the five chapels it is was not found.",
+  "author": "Joe Perez Photography",
+  "publisher": "Music of Our Desire (venue listing)",
+  "archive_url": null,
+  "sha256": "d94ba628fd60b769467f288b63a513c0d83150a6873e1eaee87008271af4fb2b",
+  "content_type": "other",
+  "retrieved_at": "2026-12-19",
+  "last_checked": "2026-12-19",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.1505527,
+    "lon": -118.1494732,
+    "heading_deg": 180,
+    "shows": "inside, one side chapel's altar and altarpiece, looking into the chapel",
+    "approximate": true,
+    "model": {
+      "at": [
+        13.15,
+        -3.5,
+        1.6
+      ],
+      "look": [
+        13.15,
+        -8.9,
+        3.0
+      ]
+    }
+  }
+}

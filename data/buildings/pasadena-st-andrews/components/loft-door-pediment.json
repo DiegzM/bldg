@@ -1,0 +1,35 @@
+{
+  "id": "loft-door-pediment",
+  "name": "Middle door pediment",
+  "generator": "cornice",
+  "params": {
+    "facing": "W",
+    "length": 2.8,
+    "height": 0.25,
+    "depth": 0.22,
+    "blocks": "none",
+    "rise": 0.6
+  },
+  "position": [
+    44.55,
+    6.35,
+    3.88
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "",
+  "claims": [
+    "c-built",
+    "c-color-yellow",
+    "c-finish-marble",
+    "c-loft-wall-look"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-yellow"
+  }
+}

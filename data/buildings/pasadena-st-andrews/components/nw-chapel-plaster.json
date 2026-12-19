@@ -1,0 +1,102 @@
+{
+  "id": "nw-chapel-plaster",
+  "name": "North-west chapel plaster",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          6.31,
+          20.35,
+          0.2,
+          6.33,
+          32.8,
+          8.15
+        ]
+      },
+      {
+        "box": [
+          6.31,
+          34.2,
+          0.2,
+          6.33,
+          42.65,
+          8.15
+        ]
+      },
+      {
+        "box": [
+          6.31,
+          32.8,
+          0.2,
+          6.33,
+          34.2,
+          4.6
+        ]
+      },
+      {
+        "box": [
+          6.31,
+          32.8,
+          6.4,
+          6.33,
+          34.2,
+          8.15
+        ]
+      },
+      {
+        "box": [
+          -5.93,
+          20.35,
+          0.2,
+          -5.91,
+          42.65,
+          8.15
+        ]
+      },
+      {
+        "box": [
+          -5.95,
+          20.37,
+          0.2,
+          6.35,
+          20.39,
+          8.15
+        ]
+      },
+      {
+        "box": [
+          -5.95,
+          42.61,
+          0.2,
+          6.35,
+          42.63,
+          8.15
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-nw-plaster"
+  },
+  "color": {
+    "claim": "c-color-nw-chapel"
+  },
+  "claims": [
+    "c-built",
+    "c-nw-chapel",
+    "c-nw-chapel-look",
+    "c-color-nw-chapel",
+    "c-finish-nw-plaster"
+  ],
+  "replaces": null,
+  "note": ""
+}

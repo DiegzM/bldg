@@ -1,0 +1,15 @@
+{
+  "id": "c-chandelier-look",
+  "attribute": "chandeliers.look",
+  "value": "wrought iron: a chain, a tall cage lantern with frosted glass, rings of curved candle arms, and a white glass globe hanging below",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dianablog_nave_2015"
+  ],
+  "locator": "the chandeliers over the nave",
+  "method": null,
+  "derived_from": [],
+  "note": "The real scrollwork is finer than the arms drawn here."
+}

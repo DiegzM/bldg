@@ -171,6 +171,11 @@ def validate(data):
             err("source", where, f"unknown kind '{s.get('kind')}'", f"use one of: {', '.join(SOURCE_KINDS)}")
         if s.get("status") not in SOURCE_STATUSES:
             err("source", where, f"unknown status '{s.get('status')}'", "set status to 'unchecked' and run `bldg check-links`")
+        date = s.get("date")
+        if date is not None and not re.fullmatch(r"(before )?\d{4}(-\d{2}(-\d{2})?)?(/\d{4}(-\d{2}(-\d{2})?)?)?", str(date)):
+            err("source", where, f"date {date!r} is not a date", "write YYYY, YYYY-MM, YYYY-MM-DD, a range like 2016/2026, or 'before 2025-05-10'")
+        if date is not None and not s.get("date_basis"):
+            err("source", where, "date has no date_basis", "say how the date is known in date_basis (caption, EXIF, upload date, what the picture shows)")
         if not isinstance(s.get("fail_count") or 0, int):
             err("source", where, "fail_count must be a whole number", "set it to 0 and run `bldg check-links`")
         view = s.get("view")
@@ -186,7 +191,11 @@ def validate(data):
                 err("view", where, "view.shows must say what the picture shows", fix)
             if not isinstance(view.get("approximate", False), bool):
                 err("view", where, "view.approximate must be true or false", fix)
-            extra = sorted(set(view) - {"lat", "lon", "heading_deg", "shows", "approximate"})
+            model = view.get("model")
+            if model is not None and not (isinstance(model, dict) and set(model) <= {"at", "look"} and all(
+                    isinstance(model.get(k), list) and len(model[k]) == 3 and all(_number(x) for x in model[k]) for k in ("at", "look"))):
+                err("view", where, "view.model must be {\"at\": [x, y, z], \"look\": [x, y, z]} in model meters", "give where the camera stood and a point it looked at, in the model's own axes")
+            extra = sorted(set(view) - {"lat", "lon", "heading_deg", "shows", "approximate", "model"})
             if extra:
                 err("view", where, f"unknown view field(s): {', '.join(extra)}", fix)
 
@@ -253,7 +262,7 @@ def validate(data):
             err("component", where, "position must be [x, y, z] in meters", "measure from the south-west ground corner of the main volume")
             position = []
         for key, v in params.items():
-            if isinstance(v, dict) and not _link(v) or isinstance(v, list) and '"claim":' in json.dumps(v):
+            if isinstance(v, (dict, list)) and not _link(v) and '"claim":' in json.dumps(v):  # plain lists and maps (openings by side) are fine
                 err("params", where, f"{key} cannot be read", "link a claim only as the direct value, {\"claim\": \"<id>\"}; inside lists write plain numbers")
             elif key in SIZES and not _link(v) and not (_number(v) and v > 0):
                 err("params", where, f"{key} must be a number above 0, not {v!r}", "write it in meters")

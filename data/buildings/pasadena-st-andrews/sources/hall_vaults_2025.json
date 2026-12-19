@@ -1,0 +1,37 @@
+{
+  "id": "hall_vaults_2025",
+  "url": "https://images.squarespace-cdn.com/content/v1/58260646d2b8579fec528bda/1746900832951-52L444BRN1YG2EVZNLPC/IMG_3159.jpg?format=1000w",
+  "title": "Squarespace photo: the entrance hall vaults, looking up",
+  "kind": "photo",
+  "note": "Image file on a Squarespace site; which site, and who took it, were not found.",
+  "date": "before 2025-05-10",
+  "date_basis": "upload time in the file address (1746900832951 ms = 2025-05-10 UTC)",
+  "author": null,
+  "publisher": "a Squarespace site (not identified)",
+  "archive_url": null,
+  "sha256": "2464acc8def4908aa25ac0644ebdedf02f647ad2077d33ae7491c38745a75b58",
+  "content_type": "other",
+  "retrieved_at": "2026-12-19",
+  "last_checked": "2026-12-19",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.1505931,
+    "lon": -118.1491036,
+    "heading_deg": 0,
+    "shows": "inside, the entrance hall vaults from below: painted gilded vaults, arches between bays",
+    "approximate": true,
+    "model": {
+      "at": [
+        47.2,
+        1.0,
+        1.5
+      ],
+      "look": [
+        47.2,
+        12.0,
+        5.4
+      ]
+    }
+  }
+}

@@ -9,7 +9,7 @@ Every field a file may have. A field marked required must be there (an unknown f
 |---|---|---|
 | `building.json` | `schema_version`, `id`, `name`, `address`, `type`, `place`, `summary`, `status_today`, `location`, `not_confused_with`, `orientation`, `notes`, `open_questions`, `searched` | `tags`, `also_called`, `history`, `interior`, `ended`, `seen_from` |
 | `location` | `lat`, `lon`, `bearing_deg`, `accuracy_m`, `origin`, `basis`, `sources` | - |
-| `sources/<id>.json` | `id`, `url`, `title`, `kind`, `status` | `note`, `archive_url`, `sha256`, `content_type`, `retrieved_at`, `last_checked`, `fail_count`, `view` |
+| `sources/<id>.json` | `id`, `url`, `title`, `kind`, `status` | `note`, `date`, `date_basis`, `author`, `publisher`, `archive_url`, `sha256`, `content_type`, `retrieved_at`, `last_checked`, `fail_count`, `view` |
 | `claims/<id>.json` | `id`, `attribute`, `value`, `level` | `valid_from`, `valid_to`, `sources`, `locator`, `method`, `derived_from`, `note` |
 | `components/<id>.json` | `id`, `name`, `generator`, `params`, `position`, `valid_from`, `claims` | `valid_to`, `rotation_deg`, `replaces`, `finish`, `color`, `feature`, `note`, `build_note` |
 
@@ -96,6 +96,10 @@ Next to the data files a building can have `cover.jpg` (the homepage picture). I
   "title": "HABS record: TX-3413",
   "kind": "record",
   "note": "one line on what it contains",
+  "date": "1934-06",
+  "date_basis": "caption on the sheet",
+  "author": "Historic American Buildings Survey",
+  "publisher": "Library of Congress",
   "archive_url": null,
   "sha256": null,
   "content_type": null,
@@ -107,8 +111,10 @@ Next to the data files a building can have `cover.jpg` (the homepage picture). I
 }
 ```
 - `title`: a short name, a colon, then what it is ("HABS sheet 4: section C-C and east elevation"). The viewer shows the short name and combines names that differ only in their last number.
+- `date` (optional, but find it for every photo and drawing): when it was made or taken, as precisely as you can show it: `YYYY`, `YYYY-MM`, `YYYY-MM-DD`, a range `2016/2026`, or `before 2025-05-10`. `date_basis` says how you know (a caption, the photo's EXIF data, an upload date in the page or the file address, what the picture shows, such as a part known to date from a given year); a `date` without a `date_basis` is an error. This is what lets a photo count as evidence for a given year.
+- `author` and `publisher` (optional): who made it, as credited (a watermark counts), and the site, archive or paper it is published in. Leave them out rather than guess.
 - `kind`: record | map | photo | drawing | text | rights. `photo` also covers street-level and aerial imagery; `map` is for drawn maps.
-- `view` (optional, for photos): where the camera stood and which way it looked. `lat`, `lon` in degrees, `heading_deg` clockwise from north (0 = looking north, 90 = looking east), `shows` in a few words. Set `approximate: true` when you matched the spot by eye and not from the photo's own GPS record. For a vertical aerial, give the point below the camera, `heading_deg` 0, and say "from above" in `shows`. A page with many photos gets the view of its main outside picture. The photo-match review uses these to place its cameras.
+- `view` (optional, for photos, with `model` inside for interiors): where the camera stood and which way it looked. `lat`, `lon` in degrees, `heading_deg` clockwise from north (0 = looking north, 90 = looking east), `shows` in a few words. Set `approximate: true` when you matched the spot by eye and not from the photo's own GPS record. For a photo taken inside, or of one part, add `model`: `{"at": [x, y, z], "look": [x, y, z]}` in model meters, where the camera stood and a point it looked at, so anyone can put a camera there in the viewer and compare. For a vertical aerial, give the point below the camera, `heading_deg` 0, and say "from above" in `shows`. A page with many photos gets the view of its main outside picture. The photo-match review uses these to place its cameras.
 - `status`: unchecked | ok | suspect | dead | blocked | needs_browser
 - Only `check-links` writes `status`, `fail_count`, `last_checked`, `sha256`, `content_type`, `retrieved_at`.
 

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-vestibule-gold",
+  "attribute": "color.entrance_hall_vault",
+  "value": "#c7a25a",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_vaults_2025",
+    "yelp_hall"
+  ],
+  "locator": null,
+  "method": "sampled from the gilded ground of the vaults under lamplight, toned down for daylight",
+  "derived_from": [],
+  "note": ""
+}

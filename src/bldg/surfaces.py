@@ -104,6 +104,35 @@ def _scored(u, v):
     return _blocks(u, v) * _stucco(u, v)
 
 
+def _faux_marble(u, v):
+    """Marble, real or painted (marbleized plaster): soft clouds crossed by a few dark veins."""
+    wave = math.sin(2 * math.pi * (u + v) + 6 * (_smooth(u, v, 3, 8) - 0.5))
+    vein = max(0, 1 - abs(wave) * 9)
+    return _mottle(u, v, 0.3, 3, 9) * _mottle(u, v, 0.12, 9, 11) * (1 - 0.12 * vein)
+
+
+def _stencil(u, v):
+    """Painted or gilded ornament: a repeating scroll of leaves and rosettes, drawn in dark lines on a light ground.
+
+    A generic stand-in for decorative painting; it does not copy any real pattern.
+    """
+    x, y = (u * 4) % 1 - 0.5, (v * 4) % 1 - 0.5
+    r, a = math.hypot(x, y), math.atan2(y, x)
+    rosette = abs(r - 0.16 - 0.05 * math.cos(6 * a)) < 0.025
+    scroll = abs(math.sin(8 * math.pi * u + 3 * math.sin(4 * math.pi * v))) < 0.12 and r > 0.28
+    leaf = abs(r - 0.42 - 0.04 * math.sin(10 * a)) < 0.02
+    line = 0.5 if (rosette or leaf) else 0.72 if scroll else 1
+    return line * _mottle(u, v, 0.1, 4, 10)
+
+
+_tesserae = _courses(32, 32, 0.08, 0.08, 0.3, offset=0.0, joint=0.55)
+
+
+def _mosaic(u, v):
+    """Small square tiles (tesserae), each a little different: gold or colored mosaic."""
+    return _tesserae(u, v)
+
+
 _brick = _courses(12, 4, 0.14, 0.05, 0.3, joint=0.6, bevel=0.18, speckle=0.25)
 _stone = _courses(4, 2, 0.03, 0.015, 0.12, joint=0.58, bevel=0.1)
 
@@ -117,6 +146,7 @@ SURFACES = {
     "stucco": (1.5, _stucco), "scored-stucco": (1.6, _scored), "plaster": (2.0, lambda u, v: _mottle(u, v, 0.05, 2) * _grain(u, v, 64, 0.03)),
     "concrete": (2.4, lambda u, v: (0.85 if v < 0.01 else 1) * _mottle(u, v, 0.08, 4) * _grain(u, v, 96, 0.05)),
     "painted-wood": (1.0, lambda u, v: _grain(u, v, 48, 0.03, 0.1)), "plain-wood": (1.0, _planks), "marble": (1.6, _marble),
+    "faux-marble": (2.2, _faux_marble), "stencil": (1.4, _stencil), "mosaic": (0.6, _mosaic),
 }
 
 # How deep the relief looks: 0 is flat. Joints and overlaps are deep, troweled surfaces shallow, polished ones flat.
@@ -124,6 +154,7 @@ RELIEF = {
     "clapboard": 3, "shiplap": 2, "board-and-batten": 3, "wood-shingle": 3, "asphalt-shingle": 1.5, "slate": 2,
     "clay-tile": 7, "standing-seam-metal": 2, "brick": 4, "stone": 4, "stucco": 1.2, "scored-stucco": 2.5,
     "plaster": 0.6, "concrete": 1, "painted-wood": 0.5, "plain-wood": 1.5, "marble": 0,
+    "faux-marble": 0, "stencil": 0.4, "mosaic": 2,
 }
 
 

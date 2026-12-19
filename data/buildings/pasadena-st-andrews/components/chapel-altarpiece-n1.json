@@ -1,0 +1,39 @@
+{
+  "id": "chapel-altarpiece-n1",
+  "name": "Chapel altarpiece N1",
+  "generator": "aedicule",
+  "params": {
+    "facing": "S",
+    "width": 4.0,
+    "height": 5.1,
+    "column_radius": 0.16,
+    "column_color": "+#d7a85c",
+    "pediment": 0.6,
+    "attic": 0.45,
+    "niche": true,
+    "niche_color": "#b08d45"
+  },
+  "position": [
+    10.95,
+    24.42,
+    0.4
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "",
+  "claims": [
+    "c-built",
+    "c-chapel-altarpiece",
+    "c-chapel-altarpiece-repeat",
+    "c-color-white",
+    "c-finish-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

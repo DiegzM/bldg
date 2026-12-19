@@ -1,0 +1,15 @@
+{
+  "id": "c-color-vestibule-dado",
+  "attribute": "color.entrance_hall_dado",
+  "value": "#7b3a2c",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "yelp_hall"
+  ],
+  "locator": null,
+  "method": "sampled from the red band at the foot of the left wall",
+  "derived_from": [],
+  "note": ""
+}
