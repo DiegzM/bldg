@@ -1,0 +1,16 @@
+{
+  "id": "c-early-porch-roofs",
+  "attribute": "early_porch.roof_heights",
+  "value": "roofs meet the house at 13.05 ft and end at 12.4 ft (rear) and 11.7 ft (courtyard)",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_04",
+    "habs_sheet_07"
+  ],
+  "locator": "section C-C, west elevation",
+  "method": "scaled off the drawing against its graphic scale; taken from the roofs that now cover the enclosed rooms",
+  "derived_from": [],
+  "note": ""
+}

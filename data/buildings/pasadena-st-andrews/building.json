@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "id": "pasadena-st-andrews",
+  "name": "St. Andrew Catholic Church",
+  "address": "311 N Raymond Ave, Pasadena, CA",
+  "type": "church",
+  "place": {
+    "city": "Pasadena",
+    "region": "CA",
+    "country": "US"
+  },
+  "tags": [
+    "catholic",
+    "romanesque"
+  ],
+  "status_today": "stands",
+  "location": {
+    "lat": 34.1505841,
+    "lon": -118.1496159,
+    "bearing_deg": 0.0,
+    "accuracy_m": 2,
+    "origin": "the south-west ground corner of the nave, where the west wall meets the south nave wall: model (0, 0, 0)",
+    "basis": "Fitted the footprint of the parts standing today (the 2026-12-17 build) to the LA County roof outline PAS6478 by maximum overlap: overlap 0.62 (low because the outline also covers a west wing that is not modeled), the model's outline lies a median 0.4 m and at most 1.6 m (90th percentile) from the county outline. Bearing: the county outline is square to north, North Raymond Avenue runs 359.7 to 0.6 degrees and Chestnut Street 89.8 to 89.9, and the overlap barely changes between -1 and +1 degree, so 0 degrees is taken, good to about 0.5 degrees.",
+    "sources": [
+      "la_county",
+      "osm_raymond_ave",
+      "osm_chestnut_st"
+    ]
+  },
+  "not_confused_with": [
+    {
+      "name": "the previous St. Andrew's church",
+      "address": "N Fair Oaks Ave and Walnut St, Pasadena",
+      "why": "the parish's second church, brick, used 1899 to 1928 and then demolished"
+    },
+    {
+      "name": "the first St. Andrew's church",
+      "address": "Pasadena Ave and Bellefontaine St, Pasadena",
+      "why": "the parish's first building of the 1880s"
+    },
+    {
+      "name": "St. Andrew School",
+      "address": "42 Chestnut St, Pasadena",
+      "why": "the parish school next door"
+    },
+    {
+      "name": "Saint Andrew Orthodox Christian Church",
+      "address": "elsewhere in the area",
+      "why": "another denomination with the same name"
+    }
+  ],
+  "orientation": "front facade faces east (onto N Raymond Ave); the altar is at the west end. Model axes: +X is east, +Y is north; the origin is the south-west corner of the nave",
+  "notes": "A Catholic church in the style of an early Roman basilica, designed by Ross Montgomery and built in 1927 and 1928. It is the third St. Andrew's in Pasadena. No original blueprints were found online: the outside is measured from a 2016 laser scan and photos, the inside is scaled from photos. Paintings, carving and stained glass are drawn as plain tones. The piazza and the old garden on the north side and the walled yard at the south-west are drawn too, sized from aerial photos and a plan drawing without a scale. The model stands on level ground.",
+  "open_questions": [
+    "Where are the original blueprints? None were found online. The parish, the archdiocese archive, the city permit files or the 2011 book Tower of Pasadena may have them.",
+    "How tall is the tower? The 1927 article says 150 ft, later pages say 140 ft. The laser scan gives about 152 ft to the tip of the roof, without the cross. The model follows the scan.",
+    "What did it cost? The 1927 article says $450,000 to $500,000; later accounts say $1,000,000.",
+    "How tall is the canopy over the altar? A visitor report says 40 ft; photos suggest about 33 ft. The model uses the photos.",
+    "What covered the vestibule paintings? One source says wallpaper, the parish says wood paneling.",
+    "How did the interior look between 1928 and 1930? It was unfinished at the opening and no photo of that time was found.",
+    "Which rooms lie behind the apse and in the north-east block? No floor plan was found.",
+    "The 1927 article places the church at Walnut Street. It stands at Chestnut Street.",
+    "When was the north-west wing built? It is on the 1938 aerial photo. No earlier view of that side was found.",
+    "When exactly was the piazza laid out? A May 2010 aerial still shows the tree garden; the parish showed the piazza by November 2016.",
+    "What did the north garden look like from the ground before 2010? Only aerial photos were found.",
+    "The 1983 National Register form calls the tower four-story; photos show seven stages. The model follows the photos.",
+    "The city and the National Register list the church as 273 N. Raymond; the parish uses 311 N. Raymond. Same building.",
+    "When was the walled yard at the south-west corner built? It is in photos of 1998 (palms) and 2017 (wall).",
+    "Was the clock face changed? The photo of about 1990 shows white faces; photos from 2008 on show dark faces with a pale ring. The model shows the later one for every year."
+  ],
+  "searched": [
+    {
+      "where": "UC Santa Barbara, Ross Montgomery papers",
+      "query": "drawings for St. Andrew, Pasadena",
+      "result": "the list of drawings has other churches by the architect, not this one",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Huntington Library, LA Public Library, Library of Congress photos",
+      "query": "St. Andrew church Pasadena",
+      "result": "no plans and no early photos of this building found online",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Library of Congress, Sanborn maps of Pasadena",
+      "query": "Raymond and Chestnut",
+      "result": "1903: the corner is empty on sheet 16. The editions of 1910, 1930-31 and 1951 are not online there",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "USC, Churches, 1952",
+      "query": "St. Andrew's, Pasadena",
+      "result": "the caption lists it, the picture shown is another church",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "National Register of Historic Places",
+      "query": "nomination form",
+      "result": "not found; some pages say it is listed, without a number",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "UC Santa Barbara aerial photo index (FrameFinder)",
+      "query": "frames within 1.8 km of the church",
+      "result": "21 flights from 1927 to 2002. Used 1938, 1944, 1956, 1960 and 1976. The 1927 and 1928 frames are too coarse to tell the building site apart; 1983, 1994 and 2002 are 1.5 m per dot or worse; the 1971 frame stops just short",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "Esri World Imagery Wayback",
+      "query": "all releases at the church",
+      "result": "pictures taken from May 2010 to November 2025; used the first and the last",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "National Park Service NPGallery",
+      "query": "Old Pasadena Historic District, reference 83001200",
+      "result": "nomination form found; the church is contributing building 1. The photo file has no picture captioned as the church",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "City of Pasadena historic resources inventory",
+      "query": "Raymond, architect Montgomery",
+      "result": "record for 273 N Raymond with a 2000 survey sheet (photo of 1998) and four photos of 2017",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "Calisphere",
+      "query": "\"St. Andrew\" Pasadena church; \"St. Andrew's\" Pasadena",
+      "result": "only the two items already cited and unrelated ones",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "LA Public Library photo collection (Tessa)",
+      "query": "St. Andrew's Pasadena; Saint Andrew Catholic Church Pasadena",
+      "result": "nothing",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "Huntington Digital Library",
+      "query": "St. Andrew Pasadena; Andrew Catholic Pasadena",
+      "result": "nothing about the church",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "Pasadena Digital History",
+      "query": "St. Andrew church",
+      "result": "the item page opens (same 1990 photo as Calisphere); the site's search returned an error",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "Online Archive of California; Internet Archive",
+      "query": "\"St. Andrew's\" Pasadena church",
+      "result": "nothing usable",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "University of San Diego postcard collection",
+      "query": "Saint Andrew's, Pasadena",
+      "result": "one undated Albertype card, front and back",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "Wikimedia Commons category for the church",
+      "query": "all files",
+      "result": "three photos not yet cited (2008, 2014)",
+      "date": "2026-12-16"
+    },
+    {
+      "where": "Web search",
+      "query": "historic photos 1930s to 1960s, aerial views, piazza, courtyard, fountain",
+      "result": "no ground photo from 1930 to 1989 found online",
+      "date": "2026-12-16"
+    }
+  ],
+  "interior": {
+    "eye": [
+      42.5,
+      7.75,
+      2.1
+    ],
+    "target": [
+      1.5,
+      7.75,
+      6.2
+    ],
+    "walk": [
+      [
+        10,
+        1.6
+      ],
+      [
+        43.6,
+        13.9
+      ]
+    ],
+    "ceiling": 16.5
+  },
+  "history": [
+    {
+      "year": 1886,
+      "text": "The parish is founded. Its first church stands at another address.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "year": 1899,
+      "text": "The second St. Andrew's is in use, a brick church at Fair Oaks and Walnut.",
+      "sources": [
+        "calisphere_old"
+      ]
+    },
+    {
+      "year": 1903,
+      "text": "A map shows today's corner almost empty, with one small room on it.",
+      "sources": [
+        "sanborn_1903"
+      ]
+    },
+    {
+      "year": 1926,
+      "text": "Ground is broken for the new church in November.",
+      "sources": [
+        "shipoffools"
+      ]
+    },
+    {
+      "year": 1927,
+      "text": "The foundations are poured and the architect's drawing is published. The cornerstone carries this date.",
+      "sources": [
+        "post_1927",
+        "maitai_2016"
+      ]
+    },
+    {
+      "year": 1928,
+      "text": "First Mass in May. The inside is not finished yet.",
+      "sources": [
+        "wikipedia",
+        "shipoffools"
+      ]
+    },
+    {
+      "year": 1930,
+      "text": "Carlo Wostry paints the apse. In September the Barrymore family holds a christening here.",
+      "sources": [
+        "wikipedia",
+        "barrymore_1930"
+      ]
+    },
+    {
+      "year": 1932,
+      "text": "The parish orders the Stations of the Cross from Wostry.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "year": 1935,
+      "text": "The painted Stations are complete.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "year": 1938,
+      "text": "An aerial photo shows the church with its north-west wing and a garden on the north side.",
+      "sources": [
+        "air_1938"
+      ]
+    },
+    {
+      "year": 1944,
+      "text": "A sharper aerial photo shows the same outline as today.",
+      "sources": [
+        "air_1944"
+      ]
+    },
+    {
+      "year": 1958,
+      "text": "A new rectory is built north of the garden.",
+      "sources": [
+        "nrhp_1983",
+        "chrid"
+      ]
+    },
+    {
+      "year": 1976,
+      "text": "An aerial photo shows the new freeway just north of the rectory.",
+      "sources": [
+        "air_1976"
+      ]
+    },
+    {
+      "year": 1978,
+      "text": "The painted vestibule walls are covered over, some time in the late 1970s.",
+      "sources": [
+        "tasca"
+      ]
+    },
+    {
+      "year": 1983,
+      "text": "The church is listed in the National Register as part of the Old Pasadena Historic District.",
+      "sources": [
+        "nrhp_1983",
+        "chrid_1998"
+      ]
+    },
+    {
+      "year": 1990,
+      "text": "A restoration program is under way. A color photo shows the outside in about this year.",
+      "sources": [
+        "parish_restoration",
+        "calisphere_1990"
+      ]
+    },
+    {
+      "year": 1998,
+      "text": "A state survey photographs the south side.",
+      "sources": [
+        "chrid_1998"
+      ]
+    },
+    {
+      "year": 2008,
+      "text": "Dated photos show the front and the apse mural.",
+      "sources": [
+        "commons_front_2008",
+        "commons_mural_2008"
+      ]
+    },
+    {
+      "year": 2011,
+      "text": "Some time between 2010 and 2016 the old garden becomes a paved piazza with fountains and olive trees.",
+      "sources": [
+        "air_2010",
+        "parish_piazza"
+      ]
+    },
+    {
+      "year": 2012,
+      "text": "A newspaper reviews the parish history book, Tower of Pasadena. It counts this as the third St. Andrew's.",
+      "sources": [
+        "angelus_2012"
+      ]
+    },
+    {
+      "year": 2016,
+      "text": "A laser scan records the roofs. Photos show the restored vestibule.",
+      "sources": [
+        "lidar_2016",
+        "maitai_2016"
+      ]
+    },
+    {
+      "year": 2017,
+      "text": "The city photographs all four corners.",
+      "sources": [
+        "chrid_2017"
+      ]
+    },
+    {
+      "year": 2024,
+      "text": "New photos, some taken from above the roofs.",
+      "sources": [
+        "socal_2024"
+      ]
+    }
+  ],
+  "seen_from": "south-east",
+  "summary": "A Catholic church in the style of an early Roman basilica, with a bell tower about 150 feet tall. Walk around inside, cut the building open, or go back to 1927, when only the foundations were there."
+}

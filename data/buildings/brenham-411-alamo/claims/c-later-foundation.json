@@ -1,0 +1,13 @@
+{
+  "id": "c-later-foundation",
+  "attribute": "foundation.height_m",
+  "value": 0.869,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "rooms made from porches stand on the old porch floor, so their walls start just below floor level",
+  "derived_from": [],
+  "note": ""
+}

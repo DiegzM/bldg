@@ -1,0 +1,34 @@
+{
+  "id": "sacristy-north",
+  "name": "North sacristy",
+  "generator": "volume",
+  "params": {
+    "width": 6.4,
+    "depth": 6.45,
+    "height": 4.4,
+    "rise": 2.4,
+    "high": "E"
+  },
+  "position": [
+    -6.4,
+    13.55,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-sacristy",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": "Not open inside: no photo of these rooms was found."
+}

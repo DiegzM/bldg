@@ -1,0 +1,15 @@
+{
+  "id": "c-storage",
+  "attribute": "storage_room",
+  "value": "L-shaped storage room, 18 ft 5 in x 18 ft 11 in, under the east end of the wraparound porch",
+  "valid_from": 1995,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_03"
+  ],
+  "locator": "plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

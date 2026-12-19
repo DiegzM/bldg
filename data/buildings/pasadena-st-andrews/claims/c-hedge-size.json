@@ -1,0 +1,15 @@
+{
+  "id": "c-hedge-size",
+  "attribute": "cypress hedge.height_m",
+  "value": 5.5,
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "parish_piazza"
+  ],
+  "locator": null,
+  "method": "scaled from the eaves of the north entry in the evening photo; the number of trees is not counted, 16 are drawn",
+  "derived_from": [],
+  "note": ""
+}

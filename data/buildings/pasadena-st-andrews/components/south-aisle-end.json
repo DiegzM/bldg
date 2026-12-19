@@ -1,0 +1,40 @@
+{
+  "id": "south-aisle-end",
+  "name": "South aisle, west end",
+  "generator": "wall",
+  "params": {
+    "facing": "W",
+    "length": {
+      "claim": "c-aisle-width"
+    },
+    "height": 9.65,
+    "end_rise": 1.84,
+    "thickness": 0.5,
+    "lining": "#b8a48e"
+  },
+  "position": [
+    0,
+    -4.5,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-aisle-height",
+    "c-aisle-pitch",
+    "c-aisle-width",
+    "c-color-inside",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": ""
+}

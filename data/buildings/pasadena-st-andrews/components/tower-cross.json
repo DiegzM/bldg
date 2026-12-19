@@ -1,0 +1,54 @@
+{
+  "id": "tower-cross",
+  "name": "Tower cross",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "tube": [
+          48.8,
+          -5.75,
+          46.1,
+          47.25,
+          0.32,
+          0.2,
+          8
+        ]
+      },
+      {
+        "box": [
+          48.73,
+          -5.82,
+          47.2,
+          48.87,
+          -5.68,
+          50.3
+        ]
+      },
+      {
+        "box": [
+          48.73,
+          -6.6,
+          49.2,
+          48.87,
+          -4.9,
+          49.34
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-tower-cross"
+  ],
+  "replaces": null,
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-columns-colors",
+  "attribute": "columns.colors",
+  "value": "orange, green, red, yellow, violet",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "read from photos taken inside",
+  "derived_from": [],
+  "note": "Every column differs. The order of the far ones is approximate"
+}

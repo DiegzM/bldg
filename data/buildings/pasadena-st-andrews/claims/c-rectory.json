@@ -1,0 +1,16 @@
+{
+  "id": "c-rectory",
+  "attribute": "rectory.built",
+  "value": "1958",
+  "valid_from": 1958,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "nrhp_1983",
+    "chrid"
+  ],
+  "locator": "item 7, contributing buildings, no. 1",
+  "method": null,
+  "derived_from": [],
+  "note": "A separate building north of the church, not modeled. Houses stand there on the 1956 aerial and a larger building on the 1976 one. It closes the north side of the garden and later the piazza"
+}

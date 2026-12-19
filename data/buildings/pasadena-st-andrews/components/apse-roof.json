@@ -1,0 +1,43 @@
+{
+  "id": "apse-roof",
+  "name": "Apse roof",
+  "generator": "roof",
+  "params": {
+    "type": "half-cone",
+    "width": 11.6,
+    "depth": {
+      "claim": "c-apse-radius"
+    },
+    "pitch_deg": {
+      "claim": "c-apse-pitch"
+    },
+    "high": "E",
+    "overhang": 0.35
+  },
+  "position": [
+    -5.8,
+    1.95,
+    {
+      "claim": "c-apse-height"
+    }
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-apse-radius",
+    "c-apse-pitch",
+    "c-apse-height",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ],
+  "replaces": null,
+  "note": ""
+}

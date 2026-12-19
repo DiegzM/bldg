@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-tower",
+  "attribute": "finish.tower",
+  "value": "brick",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "post_1927",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The 1927 article calls it a special Roman type"
+}

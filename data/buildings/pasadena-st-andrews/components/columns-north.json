@@ -1,0 +1,150 @@
+{
+  "id": "columns-north",
+  "name": "Columns, north row",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "column": [
+          4.35,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#e0c080"
+      },
+      {
+        "column": [
+          7.7,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#6f8566"
+      },
+      {
+        "column": [
+          11.05,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#6a76a0"
+      },
+      {
+        "column": [
+          14.4,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#a5504a"
+      },
+      {
+        "column": [
+          17.75,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#d98a50"
+      },
+      {
+        "column": [
+          21.1,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#e0c080"
+      },
+      {
+        "column": [
+          24.45,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#6f8566"
+      },
+      {
+        "column": [
+          27.8,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#a5504a"
+      },
+      {
+        "column": [
+          31.15,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#d98a50"
+      },
+      {
+        "column": [
+          34.5,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#6f8566"
+      },
+      {
+        "column": [
+          37.85,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#a58bb0"
+      },
+      {
+        "column": [
+          41.2,
+          15.2,
+          0.4,
+          6.2,
+          0.44
+        ],
+        "mat": "+#a5504a"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "claims": [
+    "c-built",
+    "c-columns",
+    "c-columns-size",
+    "c-columns-material",
+    "c-columns-colors",
+    "c-finish-marble"
+  ],
+  "replaces": null,
+  "note": "Twelve columns that look like twelve different marbles. They are polished plaster."
+}

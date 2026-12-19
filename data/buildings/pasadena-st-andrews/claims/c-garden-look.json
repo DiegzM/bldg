@@ -1,0 +1,16 @@
+{
+  "id": "c-garden-look",
+  "attribute": "north garden.look",
+  "value": "trees and paths",
+  "valid_from": 1938,
+  "valid_to": 2011,
+  "level": "inferred",
+  "sources": [
+    "air_1938",
+    "air_2010"
+  ],
+  "locator": null,
+  "method": "seen from above only; the 1938 frame shows pale paths, the 2010 one about six large crowns and two palms",
+  "derived_from": [],
+  "note": "No ground photo of the old garden was found"
+}

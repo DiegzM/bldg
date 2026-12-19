@@ -1,0 +1,15 @@
+{
+  "id": "c-color-roofs",
+  "attribute": "color.roofs",
+  "value": "#b0623c",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": "averaged from daylight color photos; they differ with the light",
+  "derived_from": [],
+  "note": ""
+}

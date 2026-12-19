@@ -1,0 +1,21 @@
+{
+  "id": "usd_postcard",
+  "url": "https://digital.sandiego.edu/pcus-pacificwestern/753",
+  "title": "Postcard: Saint Andrew's, Pasadena (Albertype Co.)",
+  "kind": "drawing",
+  "note": "An etched view on an unused postcard, not dated; the library gives 1887-1952 for the collection. Shows the tower with a clock, the five-arch porch with its canopy and three upper windows.",
+  "archive_url": null,
+  "sha256": "e3f32119b9578cd6a133741825d28a600ca73a5373ad75d4a2286bd4f16a82bb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150383,
+    "lon": -118.148697,
+    "heading_deg": 300,
+    "shows": "drawn from the south-east",
+    "approximate": true
+  }
+}

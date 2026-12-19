@@ -1,0 +1,21 @@
+{
+  "id": "parish_piazza",
+  "url": "https://www.saintandrewpasadena.org/piazza-rental",
+  "title": "Parish: the piazza, with plan drawing and photo",
+  "kind": "text",
+  "note": "Describes the piazza as a garden of fountains, olive trees and cypress hedges. Has a plan drawing (church at the bottom, rectory at the top, Raymond Avenue on the right) and an evening photo. The pictures were put on the site in November 2016.",
+  "archive_url": null,
+  "sha256": "28cc539b12cc644da3c4b058e695fb5d15b5584765c9ca4a6a3b5cc0e2e45fcc",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150878,
+    "lon": -118.149066,
+    "heading_deg": 265,
+    "shows": "the piazza from its east end, looking west",
+    "approximate": true
+  }
+}

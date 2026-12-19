@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-walls",
+  "attribute": "finish.walls",
+  "value": "stucco",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "post_1927",
+    "curator_2011"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

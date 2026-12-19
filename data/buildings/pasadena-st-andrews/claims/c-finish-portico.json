@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-portico",
+  "attribute": "finish.portico",
+  "value": "stone",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "post_1927",
+    "commons_front_2008"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

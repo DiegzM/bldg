@@ -1,0 +1,34 @@
+{
+  "id": "sw-room",
+  "name": "South-west room",
+  "generator": "volume",
+  "params": {
+    "width": 8.7,
+    "depth": 3.5,
+    "height": 4.5,
+    "rise": 0.5,
+    "high": "N"
+  },
+  "position": [
+    1.7,
+    -8,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-sw",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": ""
+}

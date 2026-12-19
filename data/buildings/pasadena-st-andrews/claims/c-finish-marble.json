@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-marble",
+  "attribute": "finish.marble",
+  "value": "marble",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "parish_restoration",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "photos show polished marble or plaster made to look like it",
+  "derived_from": [],
+  "note": ""
+}

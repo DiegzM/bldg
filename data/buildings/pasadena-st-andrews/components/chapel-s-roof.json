@@ -1,0 +1,36 @@
+{
+  "id": "chapel-s-roof",
+  "name": "South chapel, middle roof",
+  "generator": "roof",
+  "params": {
+    "type": "hip",
+    "width": 8,
+    "depth": 5.3,
+    "pitch_deg": 26,
+    "ridge": "y",
+    "overhang": 0.3,
+    "hip_ends": "start"
+  },
+  "position": [
+    18.9,
+    -9.8,
+    8.8
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-chapels",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ],
+  "replaces": null,
+  "note": ""
+}

@@ -1,0 +1,21 @@
+{
+  "id": "commons_tower_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Bell_Tower_at_St._Andrew%27s_(Pasadena,_California).JPG",
+  "title": "Commons 2008: the bell tower from below",
+  "kind": "photo",
+  "note": "April 2008. Close view of the three belfry stages and two clock faces: paired columns, cornices with pale blocks.",
+  "archive_url": null,
+  "sha256": "36a811825a735459a8f70e21c97bd7b6ff0cc7010eee706ea3cf64e396609f29",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150437,
+    "lon": -118.148947,
+    "heading_deg": 320,
+    "shows": "upper tower, looking up from the street",
+    "approximate": true
+  }
+}

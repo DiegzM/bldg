@@ -1,0 +1,15 @@
+{
+  "id": "c-altar-size",
+  "attribute": "altar.width_m",
+  "value": 3.2,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": ""
+}

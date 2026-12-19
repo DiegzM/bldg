@@ -1,0 +1,13 @@
+{
+  "id": "c-benches-size",
+  "attribute": "benches.size",
+  "value": "about 1.5 m long, 0.45 m high; three drawn",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "usual size of a garden bench; the third bench and the exact places are filler",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-apse-inside",
+  "attribute": "apse.half-dome",
+  "value": "springs near 8.8 m, 10.6 m across",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": ""
+}

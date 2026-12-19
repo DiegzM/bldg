@@ -1,0 +1,21 @@
+{
+  "id": "air_1956",
+  "url": "https://mil.library.ucsb.edu/ap_images/c-22555/c-22555_10-36.tif",
+  "title": "Aerial photo 1956: flight C-22555, frame 10-36",
+  "kind": "photo",
+  "note": "Dated 9-8-56 on the frame. About 0.6 m per dot. Church and north-west wing; houses stand where the rectory is today.",
+  "archive_url": null,
+  "sha256": "34fab7de0ebd21e8fe37e589fbeb1cec3a6ebfb57e4be7c7d6bfebb0270f5286",
+  "content_type": "image/tiff",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.15071,
+    "lon": -118.14933,
+    "heading_deg": 0,
+    "shows": "from above: whole block, north to the right on the frame",
+    "approximate": true
+  }
+}

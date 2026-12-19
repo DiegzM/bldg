@@ -1,0 +1,31 @@
+{
+  "id": "hall-roof",
+  "name": "Enclosed hall roof",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 2.256,
+    "depth": 7.264,
+    "pitch_deg": 10.3,
+    "high": "E",
+    "overhang": 0.091,
+    "thickness": 0.079
+  },
+  "position": [
+    -2.256,
+    0.0,
+    4.526
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1935,
+  "valid_to": 2008,
+  "claims": [
+    "c-later-range",
+    "c-dressing-date",
+    "c-hall-size",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": ""
+}

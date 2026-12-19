@@ -1,0 +1,30 @@
+{
+  "id": "front-steps",
+  "name": "Front steps",
+  "generator": "steps",
+  "params": {
+    "width": 21.65,
+    "depth": 0.9,
+    "height": 0.3,
+    "count": 2,
+    "attach": "W"
+  },
+  "position": [
+    53.6,
+    -2.05,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-found"
+  },
+  "claims": [
+    "c-built",
+    "c-front-steps",
+    "c-finish-found"
+  ],
+  "replaces": null,
+  "note": "The street slopes, so the real steps vary along the front."
+}

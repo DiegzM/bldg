@@ -1,0 +1,205 @@
+{
+  "id": "nave-south-wall",
+  "name": "Nave wall, south",
+  "generator": "wall",
+  "params": {
+    "facing": "S",
+    "length": 49.0,
+    "height": 12.3,
+    "thickness": {
+      "claim": "c-wall-thick"
+    },
+    "openings": [
+      {
+        "kind": "open",
+        "at": 2.075,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 5.425,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 8.775,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 12.125,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 15.475,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 18.825,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 22.175,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 25.525,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 28.875,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 32.225,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 35.575,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 38.925,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "open",
+        "at": 42.275,
+        "sill": 0,
+        "head": 1.6,
+        "width": 2.6
+      },
+      {
+        "kind": "window",
+        "at": 6.8,
+        "sill": 6.1,
+        "head": 10.2,
+        "width": 1.8,
+        "bars": [
+          4,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 13.5,
+        "sill": 6.1,
+        "head": 10.2,
+        "width": 1.8,
+        "bars": [
+          4,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 20.2,
+        "sill": 6.1,
+        "head": 10.2,
+        "width": 1.8,
+        "bars": [
+          4,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 26.9,
+        "sill": 6.1,
+        "head": 10.2,
+        "width": 1.8,
+        "bars": [
+          4,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 33.6,
+        "sill": 6.1,
+        "head": 10.2,
+        "width": 1.8,
+        "bars": [
+          4,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 40.3,
+        "sill": 6.1,
+        "head": 10.2,
+        "width": 1.8,
+        "bars": [
+          4,
+          7
+        ]
+      }
+    ],
+    "inside": "~#2b46c4",
+    "lining": "#b8a48e"
+  },
+  "position": [
+    0.6,
+    0,
+    6.2
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-form",
+    "c-nave-length",
+    "c-nave-width",
+    "c-nave-height",
+    "c-clerestory",
+    "c-clerestory-size",
+    "c-columns",
+    "c-columns-size",
+    "c-wall-thick",
+    "c-color-inside",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": "The upper wall of the nave, carried by the arches on the columns."
+}

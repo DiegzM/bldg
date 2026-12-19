@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-piazza-wall",
+  "attribute": "finish.piazza wall",
+  "value": "plaster",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chrid_2017"
+  ],
+  "locator": "photo 3",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

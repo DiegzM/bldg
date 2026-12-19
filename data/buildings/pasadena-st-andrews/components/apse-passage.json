@@ -1,0 +1,82 @@
+{
+  "id": "apse-passage",
+  "name": "Passage behind the apse",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -6.4,
+          1.95,
+          0,
+          -4.15,
+          3.6,
+          4.5
+        ]
+      },
+      {
+        "box": [
+          -6.4,
+          3.6,
+          0,
+          -5.2,
+          5.2,
+          4.5
+        ]
+      },
+      {
+        "box": [
+          -6.4,
+          5.2,
+          0,
+          -5.75,
+          10.3,
+          4.5
+        ]
+      },
+      {
+        "box": [
+          -6.4,
+          10.3,
+          0,
+          -5.2,
+          11.9,
+          4.5
+        ]
+      },
+      {
+        "box": [
+          -6.4,
+          11.9,
+          0,
+          -4.15,
+          13.55,
+          4.5
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-sacristy",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": "",
+  "build_note": "Simplified: the real roof slopes."
+}

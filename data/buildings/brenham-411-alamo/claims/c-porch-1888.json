@@ -1,0 +1,16 @@
+{
+  "id": "c-porch-1888",
+  "attribute": "front_porch",
+  "value": "prominent front porch, part of the house design; Italianate columns and a carved railing",
+  "valid_from": 1888,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_01",
+    "habs_record_api"
+  ],
+  "locator": "sheet 1, column 1",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

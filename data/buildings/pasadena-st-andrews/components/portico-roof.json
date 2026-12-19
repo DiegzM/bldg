@@ -1,0 +1,37 @@
+{
+  "id": "portico-roof",
+  "name": "Portico roof",
+  "generator": "roof",
+  "params": {
+    "type": "gable",
+    "width": 2.6,
+    "depth": 4.4,
+    "pitch_deg": 29.6,
+    "overhang": 0.2,
+    "rake_end": 0.2,
+    "filled": false
+  },
+  "position": [
+    53.1,
+    6.0,
+    6.8
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-portico",
+    "c-portico-size",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ],
+  "replaces": null,
+  "note": ""
+}

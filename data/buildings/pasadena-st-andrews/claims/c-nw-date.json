@@ -1,0 +1,16 @@
+{
+  "id": "c-nw-date",
+  "attribute": "north-west wing.built",
+  "value": "1928-1938",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "bracketed",
+  "sources": [
+    "post_1927",
+    "air_1938"
+  ],
+  "locator": "not in the 1927 drawing; on frame 58-100 of 2 Jul 1938",
+  "method": null,
+  "derived_from": [],
+  "note": "The model uses the earliest possible year. It may have been built with the church: the drawing looks from the other side"
+}

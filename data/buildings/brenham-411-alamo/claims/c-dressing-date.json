@@ -1,0 +1,16 @@
+{
+  "id": "c-dressing-date",
+  "attribute": "dressing_addition.built",
+  "value": "1935",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "earliest plausible year: sheet 1 places it after the family room",
+  "derived_from": [
+    "c-family-room-date",
+    "c-history-text"
+  ],
+  "note": ""
+}

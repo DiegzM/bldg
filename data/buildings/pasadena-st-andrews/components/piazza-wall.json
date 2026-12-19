@@ -1,0 +1,74 @@
+{
+  "id": "piazza-wall",
+  "name": "Piazza street wall",
+  "generator": "garden",
+  "params": {
+    "items": [
+      {
+        "wall": [
+          50.6,
+          25.6,
+          50.6,
+          36.2,
+          1.0,
+          0.3
+        ],
+        "piers": {
+          "every": 3.5,
+          "size": 0.5,
+          "top": "ball"
+        },
+        "gap": [
+          4.3,
+          6.9
+        ]
+      },
+      {
+        "box": [
+          49.6,
+          25.7,
+          0,
+          50.4,
+          29.7,
+          0.9
+        ],
+        "mat": "plant"
+      },
+      {
+        "box": [
+          49.6,
+          32.7,
+          0,
+          50.4,
+          36.1,
+          0.9
+        ],
+        "mat": "plant"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 2011,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-piazza-wall"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "feature": "terrace",
+  "claims": [
+    "c-piazza",
+    "c-piazza-gate",
+    "c-piazza-wall-size",
+    "c-finish-piazza-wall",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": "The low wall with ball finials and a hedge that closes the piazza toward Raymond Avenue."
+}

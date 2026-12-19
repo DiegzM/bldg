@@ -1,0 +1,14 @@
+{
+  "id": "osm_chestnut_st",
+  "url": "https://www.openstreetmap.org/way/13449634",
+  "title": "OpenStreetMap: Chestnut Street",
+  "kind": "map",
+  "note": "The street along the south side. Its segments by the church run 89.8 to 89.9 degrees, square to east.",
+  "archive_url": null,
+  "sha256": "ed549c43f779720b883cbb234bba90fb4b540ace596d0071df1f8ec3d764eb6f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-19",
+  "last_checked": "2026-12-19",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,41 @@
+{
+  "id": "windows-west-parlor",
+  "name": "West parlor windows, west",
+  "generator": "openings",
+  "params": {
+    "facing": "W",
+    "items": [
+      {
+        "kind": "window",
+        "at": 1.689,
+        "sill": 1.524,
+        "head": 4.145,
+        "width": 0.838
+      },
+      {
+        "kind": "window",
+        "at": 3.822,
+        "sill": 1.524,
+        "head": 4.145,
+        "width": 0.838
+      }
+    ]
+  },
+  "position": [
+    -8.56,
+    7.264,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1888,
+  "valid_to": 2008,
+  "claims": [
+    "c-openings-1888",
+    "c-windows-plan",
+    "c-windows-heights",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": ""
+}

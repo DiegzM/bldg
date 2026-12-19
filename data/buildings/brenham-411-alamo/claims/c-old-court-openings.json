@@ -1,0 +1,20 @@
+{
+  "id": "c-old-court-openings",
+  "attribute": "openings",
+  "value": "doorways from the entry, dining room and bedroom, and a low window from the dining room, to the courtyard porch; all now indoors",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03",
+    "habs_sheet_04",
+    "habs_sheet_05",
+    "habs_sheet_06"
+  ],
+  "locator": "plan; sections A-A, B-B and C-C",
+  "method": "openings with outside casings, in walls that the 1912 and 1920 maps show facing an open porch",
+  "derived_from": [
+    "c-court-1912"
+  ],
+  "note": "Heights follow the porch windows."
+}

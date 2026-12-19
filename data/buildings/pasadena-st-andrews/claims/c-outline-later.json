@@ -1,0 +1,17 @@
+{
+  "id": "c-outline-later",
+  "attribute": "church.outline 1956 to 1976",
+  "value": "unchanged",
+  "valid_from": 1956,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "air_1956",
+    "air_1960",
+    "air_1976"
+  ],
+  "locator": "frames 10-36 (8 Sep 1956), 1489 (20 May 1960), 13-21 (4 Mar 1976)",
+  "method": null,
+  "derived_from": [],
+  "note": "No part of today's outline is missing and none has been added"
+}

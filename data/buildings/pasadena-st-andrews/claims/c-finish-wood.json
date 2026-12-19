@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-wood",
+  "attribute": "finish.wood",
+  "value": "plain-wood",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

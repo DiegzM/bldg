@@ -1,0 +1,50 @@
+# AGENTS.md
+
+bldg builds source-cited, date-aware 3D models of historical buildings. Each building is plain JSON in `data/buildings/<id>/`, one file per record. Every fact says how well it is supported. Blender builds the model from that data, and a web viewer shows it for any year.
+
+You add or improve buildings. What you produce is data other people can check, not just a nice model.
+
+## Start
+`bldg` means `python3 -m bldg`, run from `src/`.
+1. `bldg describe`: the commands, data files and evidence levels.
+2. `bldg next`: the one thing to do now. Do that. If a command fails, read its `fix` hint before anything else.
+3. New building: `bldg new <id> --name "..." --address "..."`, then follow `playbooks/add-building.md`. Existing building: read its `open_questions` and `searched`, then follow the same playbook from step 2.
+
+## Rules
+1. **Identify before you model.** Which building is this, where exactly is it, does it still stand, what could it be confused with? A wrong building makes everything after it look fine and be wrong.
+2. **Links only. Never invent a source.** Cite what you actually opened. Never download or paste source documents (one quote under 15 words at most).
+3. **Every fact has a level:** `documented`, `bracketed`, `inferred` or `guessed`. A guess names its rule in `method`. Never raise a level without new evidence. If sources disagree, keep both claims and log it in `open_questions`.
+4. **Drawings win for size, dated photos win for what stood in a given year.** A size read off a photo is `inferred`.
+5. **Depict what the photos show, and label what you guess.** Medium-high detail with textures is the default. Do not leave something out because you are unsure, and do not invent a specific detail no source shows.
+6. **One record per file.** Add a record by creating its file, change one by editing only its file, and never reformat files you are not changing. Run `bldg validate` before `bldg build`. Parts have `valid_from` / `valid_to`: never one model per date, and no ground or trees (a garden or terrace excepted).
+
+## The data
+Full detail and every validator rule: `docs/data-model.md`. `bldg describe` prints these fields from the code. Unknown fields and missing required ones are errors. Dates are whole years, `valid_to` is the first year it is gone (`null` = still standing), lengths are meters, files are JSON indented 2 spaces.
+- `building.json`: required `schema_version`, `id`, `name`, `address`, `type`, `place`, `summary`, `status_today`, `location`, `not_confused_with`, `orientation`, `notes`, `open_questions`, `searched`; optional `tags`, `also_called`, `history`, `interior`, `ended`, `seen_from`
+- `location` (inside `building.json`, or `null`): all required: `lat`, `lon`, `bearing_deg`, `accuracy_m`, `origin`, `basis`, `sources`
+- `sources/<id>.json`: required `id`, `url`, `title`, `kind`, `status`; optional `note`, `archive_url`, `sha256`, `content_type`, `retrieved_at`, `last_checked`, `fail_count`, `view`
+- `claims/<id>.json`: required `id`, `attribute`, `value`, `level`; optional `valid_from`, `valid_to`, `sources`, `locator`, `method`, `derived_from`, `note`
+- `components/<id>.json`: required `id`, `name`, `generator`, `params`, `position`, `valid_from`, `claims`; optional `valid_to`, `rotation_deg`, `replaces`, `finish`, `color`, `feature`, `note`, `build_note`
+
+**A location is exact or `null`.** The model's (0, 0, 0) is the south-west ground corner of the main volume; `origin` says which point that is. `lat` and `lon` are that point with every decimal you measured (at least 6; 7 is about 1 cm). Fit the model's footprint to a cited outline (county or OpenStreetMap building outline, an aerial) and say how in `basis`; take `bearing_deg` from the outline and the street grid. `accuracy_m` is your honest error, not the number of digits. Never use a search or geocoder point as the origin. If you cannot pin it, leave `location` null and say why in `open_questions`. The method is in `docs/data-model.md`, "Pinning the origin".
+
+## Working with the person
+The person may be new to this, or may only know the building. Be ready to explain how any of it works, in plain words, whenever they ask or look lost: evidence levels, why the location matters, what a claim or a component is. Guide them through making or updating a building, one step at a time: say what you are about to do and why, show what you found, and ask only about choices that are theirs (which building, which years, what to leave out). Requests are often short. Handle them like this:
+- *"Take a look at <address>. Add it to the data."* Identify it first (step 1 of the playbook) and tell them which building you think it is, with the evidence, before you model it.
+- *"The claims are wrong, here are the updated notes [pasted]. Fix the data for <address>."* Find the claims and parts the notes change, edit only those files, validate, rebuild, and tell them what changed and what still disagrees with the notes. Their notes are evidence for a claim, not a source you can cite: ask for the link, or keep the claim `inferred`, and say so.
+- *"Make the <part> taller / change the date of <part> / add the <wing>."* A small edit: change the claim or the component, validate, and say which files you touched.
+Never delete a file without asking. End every task by saying which files changed.
+
+## Pictures, publishing and secrets
+- The homepage picture is `cover.jpg`, a screenshot the maintainer takes by hand (`docs/viewer-spec.md`, "Homepage"). You do not need to make one. There are no videos.
+- Publishing is the maintainer's job. Do not run `bldg publish` with `--upload`, and never read, print or ask for rclone config, keys, tokens or passwords. If something needs a secret, tell the person to enter it themselves.
+
+## Stop rules
+- Stop at the milestone you were asked for. With none named, go through step 4 of the playbook. Do the interior only when asked.
+- Do the work yourself, in one thread. No review sub-agents and no extra review rounds.
+- At most 3 attempts per problem, then log it in `open_questions` and move on. If a `fix` hint has not worked after 2 tries, stop and report.
+- Edit `src/` or the viewer only to add a generator, to fix a bug the build hit, or for texture support (once). Say which in your report.
+- Your last message: how far you got, what is done and not done, what you decided, what you need to ask. Do not recap your steps.
+
+## Done means
+`bldg validate` passes, the model is built, `reports/run-N.md` is written, and `type`, `place` and `summary` are filled in, and `location` is pinned (or `null`, with the reason in `open_questions`). The playbook has the details; `docs/data-model.md` has every field and validator rule.

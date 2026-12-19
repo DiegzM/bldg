@@ -1,0 +1,15 @@
+{
+  "id": "c-tower-cross",
+  "attribute": "tower cross.height_m",
+  "value": 3.1,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": ""
+}

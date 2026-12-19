@@ -1,0 +1,15 @@
+{
+  "id": "c-color-foyer",
+  "attribute": "color.vestibule",
+  "value": "#a9a08a",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "the main tone of the painted walls",
+  "derived_from": [],
+  "note": ""
+}

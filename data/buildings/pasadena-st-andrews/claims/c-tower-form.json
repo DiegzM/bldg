@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-form",
+  "attribute": "tower.storeys",
+  "value": "7: plain, two blind arcades, clock, three open belfries",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "socal_2024",
+    "commons_se_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

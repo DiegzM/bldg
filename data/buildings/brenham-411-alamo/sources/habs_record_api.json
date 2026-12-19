@@ -1,0 +1,14 @@
+{
+  "id": "habs_record_api",
+  "url": "https://www.loc.gov/item/tx0751/?fo=json",
+  "title": "HABS record: TX-3413 (Library of Congress JSON)",
+  "kind": "record",
+  "note": "Catalog record as opened: dates 1888 and 1925, significance note, list of 11 drawings.",
+  "archive_url": null,
+  "sha256": "e616e11bf21fdec564da47e893a7bc486beef38cab3a4215743a258cb51fd018",
+  "content_type": "application/json",
+  "retrieved_at": "2026-12-15",
+  "last_checked": "2026-12-15",
+  "status": "ok",
+  "fail_count": 0
+}

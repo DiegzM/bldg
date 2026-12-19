@@ -1,0 +1,16 @@
+{
+  "id": "c-front-size",
+  "attribute": "front.window_width_m",
+  "value": 1.75,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_front_2008",
+    "commons_se_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": ""
+}

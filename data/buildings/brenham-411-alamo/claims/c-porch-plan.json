@@ -1,0 +1,15 @@
+{
+  "id": "c-porch-plan",
+  "attribute": "front_porch.size",
+  "value": "26 ft 9 in x 8 ft 11 in; 10 in columns",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_03"
+  ],
+  "locator": "north and west strings",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

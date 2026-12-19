@@ -1,0 +1,17 @@
+{
+  "id": "c-clocks",
+  "attribute": "clock.faces",
+  "value": "south, east and west",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "maitai_2016",
+    "socal_2024",
+    "commons_south_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

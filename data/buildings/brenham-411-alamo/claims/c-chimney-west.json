@@ -1,0 +1,15 @@
+{
+  "id": "c-chimney-west",
+  "attribute": "chimney",
+  "value": "a chimney through the ridge of the west wing",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_06"
+  ],
+  "locator": "section A-A, attic",
+  "method": "a shaft rises to the ridge, and the ridge board is cut away to let it pass",
+  "derived_from": [],
+  "note": "Placed on the ridge, 19 ft west of the dining room wall."
+}

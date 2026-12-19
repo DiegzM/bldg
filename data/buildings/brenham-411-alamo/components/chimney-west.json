@@ -1,0 +1,27 @@
+{
+  "id": "chimney-west",
+  "name": "West wing chimney",
+  "generator": "chimney",
+  "params": {
+    "height": 4.171,
+    "size": 0.244
+  },
+  "position": [
+    -5.822,
+    10.02,
+    5.598
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1888,
+  "valid_to": 1950,
+  "claims": [
+    "c-chimney-west",
+    "c-chimney-top",
+    "c-chimney-gone",
+    "c-ceiling",
+    "c-floor-height",
+    "c-massing-1888"
+  ],
+  "replaces": null,
+  "note": ""
+}

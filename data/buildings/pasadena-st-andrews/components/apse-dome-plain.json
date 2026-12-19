@@ -1,0 +1,29 @@
+{
+  "id": "apse-dome-plain",
+  "name": "Half-dome, bare",
+  "generator": "apse",
+  "params": {
+    "part": "dome",
+    "radius": 5.3,
+    "height": 5.3
+  },
+  "position": [
+    0.3,
+    7.75,
+    8.8
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": 1930,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "claims": [
+    "c-built",
+    "c-dome-plain",
+    "c-apse-inside",
+    "c-finish-inside"
+  ],
+  "replaces": null,
+  "note": ""
+}

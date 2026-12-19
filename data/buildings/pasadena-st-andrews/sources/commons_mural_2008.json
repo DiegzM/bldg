@@ -1,0 +1,21 @@
+{
+  "id": "commons_mural_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Altar_mural,_St._Andrew%27s_Church,_Pasadena.JPG",
+  "title": "Commons apse photo, 2008: the mural and canopy",
+  "kind": "photo",
+  "note": "The painted half-dome with the top of the canopy.",
+  "archive_url": null,
+  "sha256": "b11ad2d11e8416efc0638974b264cf8a0db5ffc110130551fd440c563fca06a3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150705,
+    "lon": -118.149381,
+    "heading_deg": 270,
+    "shows": "inside, from the nave to the apse mural",
+    "approximate": true
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "south-porch-columns",
+  "name": "South porch columns",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "column": [
+          36.5,
+          -7.6,
+          0.3,
+          3.9,
+          0.17
+        ],
+        "mat": "#d9c9ae"
+      },
+      {
+        "column": [
+          39.52,
+          -7.6,
+          0.3,
+          3.9,
+          0.17
+        ],
+        "mat": "#d9c9ae"
+      },
+      {
+        "column": [
+          42.6,
+          -7.6,
+          0.3,
+          3.9,
+          0.17
+        ],
+        "mat": "#d9c9ae"
+      },
+      {
+        "column": [
+          44.85,
+          -7.6,
+          0.3,
+          3.9,
+          0.17
+        ],
+        "mat": "#d9c9ae"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-south-porch-look",
+    "c-south-porch-size",
+    "c-color-portico"
+  ],
+  "replaces": null,
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-south-width",
+  "attribute": "rear_block.width_m",
+  "value": 14.072,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03"
+  ],
+  "locator": "plan",
+  "method": "scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": "No printed dimension reaches the west wall of the rear block."
+}

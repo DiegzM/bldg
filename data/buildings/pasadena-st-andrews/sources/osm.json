@@ -1,0 +1,14 @@
+{
+  "id": "osm",
+  "url": "https://www.openstreetmap.org/way/312371365",
+  "title": "OpenStreetMap: outline of the church",
+  "kind": "map",
+  "note": "Named outline at Raymond and Chestnut.",
+  "archive_url": null,
+  "sha256": "b6a296b4802669808cc690246d71f92ce4b417c7fce1a992f7a4ea17307b0130",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-mural",
+  "attribute": "color.mural",
+  "value": "#b07a33",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_mural_2008"
+  ],
+  "locator": null,
+  "method": "the main tone of the gold ground",
+  "derived_from": [],
+  "note": ""
+}

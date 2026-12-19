@@ -1,0 +1,21 @@
+{
+  "id": "air_2025",
+  "url": "https://livingatlas.arcgis.com/wayback/#active=49059&mapCenter=-118.14940%2C34.15085%2C19",
+  "title": "Aerial photo 2025: Esri World Imagery, 2026 release",
+  "kind": "photo",
+  "note": "Picture taken 26 Nov 2025 at about 0.3 m (the layer's own record). Shows the piazza: a row of small round trees, a hedge along the rectory and paving.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-16",
+  "status": "needs_browser",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.15071,
+    "lon": -118.14933,
+    "heading_deg": 0,
+    "shows": "from above: church, rectory and piazza",
+    "approximate": true
+  }
+}

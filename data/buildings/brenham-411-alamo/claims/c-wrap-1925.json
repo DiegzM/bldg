@@ -1,0 +1,16 @@
+{
+  "id": "c-wrap-1925",
+  "attribute": "rear_porch.built",
+  "value": "1925",
+  "valid_from": 1925,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [],
+  "locator": null,
+  "method": "1925 is the only dated work, and it falls inside the range",
+  "derived_from": [
+    "c-work-1925",
+    "c-wrap-range"
+  ],
+  "note": ""
+}

@@ -1,0 +1,78 @@
+{
+  "id": "portico-columns",
+  "name": "Portico columns",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "column": [
+          53.5,
+          6.3,
+          0.15,
+          4.7,
+          0.23
+        ]
+      },
+      {
+        "column": [
+          53.5,
+          10.1,
+          0.15,
+          4.7,
+          0.23
+        ]
+      },
+      {
+        "column": [
+          55.45,
+          6.3,
+          0.15,
+          4.7,
+          0.23
+        ]
+      },
+      {
+        "column": [
+          55.45,
+          10.1,
+          0.15,
+          4.7,
+          0.23
+        ]
+      },
+      {
+        "box": [
+          53.1,
+          5.8,
+          0,
+          56,
+          10.6,
+          0.15
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-portico"
+  },
+  "claims": [
+    "c-built",
+    "c-portico",
+    "c-portico-size",
+    "c-finish-marble",
+    "c-color-portico"
+  ],
+  "replaces": null,
+  "note": ""
+}

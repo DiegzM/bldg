@@ -1,0 +1,16 @@
+{
+  "id": "c-foyer-place",
+  "attribute": "vestibule.place",
+  "value": "under the choir loft",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "tasca",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "photos show a vaulted hall between the porch and the nave",
+  "derived_from": [],
+  "note": "No plan was found"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sanborn_1912_s5",
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403m:g4034m:g4034bm:g4034bm_g084421912:08442_1912-0005/full/pct:25/0/default.jpg",
+  "title": "Sanborn map 1912: Brenham, October, sheet 5 (Library of Congress)",
+  "kind": "map",
+  "note": "Earliest edition found that draws this house. Block 67, printed house number 609. Read at full size from the same record's JP2.",
+  "archive_url": null,
+  "sha256": "8ae679edd23ac9c79ea474233d05268eb84464bc773d0532d461387f22b99d38",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-15",
+  "last_checked": "2026-12-15",
+  "status": "ok",
+  "fail_count": 0
+}

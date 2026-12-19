@@ -1,0 +1,16 @@
+{
+  "id": "c-hall-size",
+  "attribute": "hall.size",
+  "value": "7 ft 5 in x 23 ft 10 in; roof 11.7 to 13.05 ft above the floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03",
+    "habs_sheet_07"
+  ],
+  "locator": "plan, west elevation",
+  "method": "scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": ""
+}

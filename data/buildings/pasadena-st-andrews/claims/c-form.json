@@ -1,0 +1,16 @@
+{
+  "id": "c-form",
+  "attribute": "church.form",
+  "value": "nave, two side aisles, half-round apse",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "maitai_2016",
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

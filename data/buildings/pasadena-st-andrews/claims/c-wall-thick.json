@@ -1,0 +1,15 @@
+{
+  "id": "c-wall-thick",
+  "attribute": "walls.thickness_m",
+  "value": 0.6,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "estimated from photos",
+  "derived_from": [],
+  "note": "Read from the depth of the window openings"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-pews",
+  "attribute": "pews.layout",
+  "value": "two blocks, middle aisle 1.8 m",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": "The number of rows is fitted to the space"
+}

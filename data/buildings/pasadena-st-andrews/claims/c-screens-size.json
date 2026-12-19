@@ -1,0 +1,15 @@
+{
+  "id": "c-screens-size",
+  "attribute": "sanctuary screens.size",
+  "value": "about 6.5 m long, 2.3 m high",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline; height taken against the altar",
+  "derived_from": [],
+  "note": ""
+}

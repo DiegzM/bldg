@@ -1,0 +1,17 @@
+{
+  "id": "c-massing-1888",
+  "attribute": "footprint",
+  "value": "the solid-walled parts mapped in 1912 are the 1888 house",
+  "valid_from": 1888,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [],
+  "locator": null,
+  "method": "mapped complete in 1912, and the house history names no earlier change",
+  "derived_from": [
+    "c-built-1888",
+    "c-massing-1912",
+    "c-history-text"
+  ],
+  "note": "No map before 1912 draws this lot, so 1888 to 1912 is not covered by direct evidence."
+}

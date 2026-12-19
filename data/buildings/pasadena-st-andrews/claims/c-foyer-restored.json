@@ -1,0 +1,16 @@
+{
+  "id": "c-foyer-restored",
+  "attribute": "vestibule.restored",
+  "value": "1990-2016",
+  "valid_from": 2016,
+  "valid_to": null,
+  "level": "bracketed",
+  "sources": [
+    "parish_restoration",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Restoration began about 1990 and photos of 2016 show the paintings again. The model uses the last possible year"
+}

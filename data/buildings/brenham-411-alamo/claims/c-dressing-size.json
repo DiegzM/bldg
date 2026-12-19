@@ -1,0 +1,16 @@
+{
+  "id": "c-dressing-size",
+  "attribute": "dressing_addition.size",
+  "value": "12 ft 7 in x 13 ft 2 in; roof 11.3 to 12.75 ft above the floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03",
+    "habs_sheet_07"
+  ],
+  "locator": "plan, west elevation",
+  "method": "13'-2\" is printed; the rest is scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": ""
+}

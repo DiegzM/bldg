@@ -1,0 +1,18 @@
+{
+  "id": "c-roof-rake",
+  "attribute": "roof.gable_overhang_m",
+  "value": 0.549,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_04",
+    "habs_sheet_05",
+    "habs_sheet_06",
+    "habs_sheet_07"
+  ],
+  "locator": "elevations",
+  "method": "scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": ""
+}

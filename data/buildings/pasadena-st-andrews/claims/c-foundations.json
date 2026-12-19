@@ -1,0 +1,15 @@
+{
+  "id": "c-foundations",
+  "attribute": "foundation.built",
+  "value": 1927,
+  "valid_from": 1927,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "post_1927"
+  ],
+  "locator": "article text",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-front-steps",
+  "attribute": "front.steps",
+  "value": "low steps along the porch",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chrid_2017",
+    "calisphere_1990"
+  ],
+  "locator": "photos 1 and 2 of 2017; about 1990 from the south-east",
+  "method": null,
+  "derived_from": [],
+  "note": "The street slopes, so the number of steps changes along the front; two are drawn on this level model"
+}

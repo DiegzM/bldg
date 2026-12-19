@@ -1,0 +1,15 @@
+{
+  "id": "c-confessionals-size",
+  "attribute": "confessionals.size",
+  "value": "doors about 0.9 m wide and 2.3 m high, 1.5 m apart",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from one photo against the chairs in front, taken as 0.85 m high",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-greenhouse",
+  "attribute": "greenhouse",
+  "value": "greenhouse, 7 ft 5 in x 8 ft 0 in, under the west end of the wraparound porch",
+  "valid_from": 1995,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_03"
+  ],
+  "locator": "plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

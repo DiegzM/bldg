@@ -1,0 +1,88 @@
+{
+  "id": "tower",
+  "name": "Bell tower",
+  "generator": "tower",
+  "params": {
+    "width": {
+      "claim": "c-tower-side"
+    },
+    "depth": {
+      "claim": "c-tower-side"
+    },
+    "height": {
+      "claim": "c-tower-height"
+    },
+    "clock_faces": "SEW",
+    "storeys": [
+      {
+        "top": 11.7,
+        "kind": "plain",
+        "items": [
+          {
+            "kind": "window",
+            "at": 3.7,
+            "sill": 6.4,
+            "head": 7.7,
+            "width": 0.65
+          }
+        ]
+      },
+      {
+        "top": 16.5,
+        "kind": "blind",
+        "arches": 2
+      },
+      {
+        "top": 21.2,
+        "kind": "blind",
+        "arches": 3
+      },
+      {
+        "top": 26.3,
+        "kind": "clock"
+      },
+      {
+        "top": 31.9,
+        "kind": "open",
+        "arches": 3
+      },
+      {
+        "top": 37.8,
+        "kind": "open",
+        "arches": 3
+      },
+      {
+        "top": 44.2,
+        "kind": "open",
+        "arches": 3
+      }
+    ]
+  },
+  "position": [
+    45.1,
+    -9.45,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-tower"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "claims": [
+    "c-built",
+    "c-tower-form",
+    "c-tower-levels",
+    "c-clocks",
+    "c-tower-detail",
+    "c-tower-side",
+    "c-tower-height",
+    "c-finish-tower",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "note": "Holds the tubular chimes of 1927. The north side has no clock."
+}

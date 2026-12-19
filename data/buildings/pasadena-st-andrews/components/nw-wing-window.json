@@ -1,0 +1,31 @@
+{
+  "id": "nw-wing-window",
+  "name": "North-west wing window",
+  "generator": "openings",
+  "params": {
+    "facing": "E",
+    "items": [
+      {
+        "kind": "window",
+        "at": 13.5,
+        "sill": 4.6,
+        "head": 6.4,
+        "width": 1.3
+      }
+    ]
+  },
+  "position": [
+    6.7,
+    20,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "claims": [
+    "c-nw-date",
+    "c-nw-window"
+  ],
+  "replaces": null,
+  "note": "The one window of this wing that a photo shows."
+}

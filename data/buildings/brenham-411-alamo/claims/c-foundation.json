@@ -1,0 +1,15 @@
+{
+  "id": "c-foundation",
+  "attribute": "foundation",
+  "value": "brick piers with brick infill",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_06"
+  ],
+  "locator": "materials list",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

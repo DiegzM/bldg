@@ -1,0 +1,14 @@
+{
+  "id": "wikipedia",
+  "url": "https://en.wikipedia.org/wiki/St._Andrew%27s_Catholic_Church_(Pasadena,_California)",
+  "title": "Wikipedia: St. Andrew's Catholic Church, Pasadena",
+  "kind": "text",
+  "note": "Parish founded 1886, dedication in May 1928, dates of the Wostry paintings.",
+  "archive_url": null,
+  "sha256": "c0591e1c5566b535358362ba1c8b159978258c26f0e73b2999acbed1b5d24541",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0
+}

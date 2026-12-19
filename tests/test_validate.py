@@ -1,0 +1,348 @@
+"""Run from the repo root: python3 -m unittest discover tests"""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from bldg.data import (BUILDING_FIELDS, CLAIM_FIELDS, COMPONENT_FIELDS, LOCATION_FIELDS, SCHEMA_VERSION, SOURCE_FIELDS, BldgError, alive, buildings, data_dir, data_hash, latest_year, load, resolved, save_records, scaffold, valid_id, write_json)  # noqa: E402
+from bldg.links import check  # noqa: E402
+from bldg.surfaces import SURFACES  # noqa: E402
+from bldg.validate import validate  # noqa: E402
+
+
+def sample(**claim):
+    """A tiny valid building; keyword arguments change its one claim."""
+    return {
+        "building": scaffold("x", "X", "1 Main St")["building"],
+        "sources": [{"id": s, "url": "https://example.org/" + s, "title": "Source " + s, "kind": "record", "status": "ok"} for s in ("s1", "s2")],
+        "claims": [{"id": "c1", "attribute": "built", "value": "1888", "level": "documented", "sources": ["s1"], **claim},
+                   {"id": "c-finish", "attribute": "finish.walls", "value": "clapboard", "level": "documented", "sources": ["s1"]}],
+        "components": [{"id": "walls", "name": "Walls", "generator": "volume", "params": {"width": 5, "depth": 5, "height": 3},
+                        "position": [0, 0, 0], "valid_from": 1888, "valid_to": None, "claims": ["c1", "c-finish"],
+                        "finish": {"claim": "c-finish"}, "replaces": None}]}
+
+
+def rules(data):
+    return {e["rule"] for e in validate(data)[0]}
+
+
+class ValidatorRules(unittest.TestCase):
+    def test_good_data_passes(self):
+        self.assertEqual(validate(sample())[0], [])
+        for name in buildings():
+            self.assertEqual(validate(load(name))[0], [], name)
+
+    def test_each_level_needs_its_evidence(self):
+        bad = [dict(level="documented", sources=[]),
+               dict(level="bracketed", sources=["s1"], value="1901-1912"),
+               dict(level="bracketed", sources=["s1", "s2"], value="around 1900"),
+               dict(level="inferred", method=None),
+               dict(level="inferred", method="because", sources=[]),
+               dict(level="guessed", sources=[]),
+               dict(level="certain")]
+        good = [dict(level="bracketed", sources=["s1", "s2"], value="1901-1912"),
+                dict(level="inferred", method="scaled off the drawing"),
+                dict(level="guessed", sources=[], method="typical 1880s cottage")]
+        for claim in bad:
+            self.assertEqual(rules(sample(**claim)), {"level"}, claim)
+        for claim in good:
+            self.assertEqual(rules(sample(**claim)), set(), claim)
+
+    def test_documented_cannot_rest_on_guesses(self):
+        d = sample(derived_from=["g"])
+        d["claims"].append({"id": "g", "attribute": "a", "value": 1, "level": "guessed", "method": "prior", "sources": []})
+        self.assertEqual(rules(d), {"level"})
+
+    def test_broken_references_and_duplicate_ids(self):
+        self.assertEqual(rules(sample(sources=["nope"])), {"refs"})
+        d = sample()
+        d["claims"].append(dict(d["claims"][0]))
+        self.assertEqual(rules(d), {"ids"})
+
+    def test_view_says_where_a_photo_was_taken(self):
+        good = {"lat": 34.15, "lon": -118.15, "heading_deg": 270, "shows": "east front", "approximate": True}
+        d = sample()
+        d["sources"][0]["view"] = good
+        self.assertEqual(validate(d)[0], [])
+        for bad in ("east", {**good, "lat": 134}, {**good, "heading_deg": "west"}, {**good, "shows": ""},
+                    {**good, "approximate": "yes"}, {**good, "zoom": 2}, {"lat": 34.15, "lon": -118.15}):
+            d["sources"][0]["view"] = bad
+            self.assertEqual(rules(d), {"view"}, bad)
+
+    def test_dead_sources_do_not_count(self):
+        d = sample()
+        d["sources"][0]["status"] = "dead"
+        self.assertEqual(rules(d), {"dead"})
+        d["claims"][0]["derived_from"] = ["c2"]  # reasoning does not replace a documented claim's source
+        d["claims"].append({"id": "c2", "attribute": "a", "value": 1, "level": "documented", "sources": ["s2"]})
+        self.assertEqual(rules(d), {"dead"})
+
+    def test_replacement_happens_in_one_year(self):
+        d = sample()
+        d["components"].append({**d["components"][0], "id": "new", "valid_from": 1925, "replaces": "walls"})
+        self.assertEqual(rules(d), {"replaces"})
+        d["components"][0]["valid_to"] = 1925
+        self.assertEqual(rules(d), set())
+        self.assertEqual([[alive(c, y) for c in d["components"]] for y in (1924, 1925)], [[True, False], [False, True]])
+
+    def test_a_building_that_is_gone_ends(self):
+        self.assertEqual(latest_year([{"valid_to": 1950}, {"valid_to": 2008}]), 2007)
+        self.assertGreater(latest_year([{"valid_to": 1950}, {"valid_to": None}]), 2025)
+
+    def test_only_building_parts(self):
+        for generator, feature, expected in (("ground_plane", "building", {"parts-only"}), ("planting", "building", {"parts-only"}),
+                                             ("volume", "garden", {"parts-only"}), ("planting", "garden", set())):
+            d = sample()
+            params = {"width": 5, "depth": 5, **({"height": 3} if generator == "volume" else {})}
+            d["components"][0].update(generator=generator, feature=feature, params=params)
+            self.assertEqual(rules(d), expected, (generator, feature))
+
+    def test_params_must_fit_the_generator(self):
+        d = sample()
+        d["components"][0]["params"] = {"width": 5, "depth": 5, "hieght": 3}
+        self.assertEqual(rules(d), {"params"})
+        for bad in ("5.5", None, 0, -1, float("nan"), {"clam": "c1"}, [{"claim": "c1"}]):
+            d["components"][0]["params"] = {"width": bad, "depth": 5, "height": 3}
+            self.assertEqual(rules(d), {"params"}, bad)
+
+    def test_wrong_types_are_errors_not_crashes(self):
+        for field, bad in (("id", ["c1"]), ("level", ["documented"]), ("sources", [["s1"]]), ("derived_from", [{}]), ("sources", "s1")):
+            self.assertIn("refs", rules(sample(**{field: bad})), (field, bad))
+
+    def test_a_param_can_take_its_number_from_a_cited_claim(self):
+        d = sample(value=3.5)
+        d["components"][0]["params"]["height"] = {"claim": "c1"}
+        self.assertEqual(rules(d), set())
+        self.assertEqual(resolved(d["components"][0], {"c1": d["claims"][0]})[0]["height"], 3.5)
+        d["claims"][0]["value"] = "tall"
+        self.assertEqual(rules(d), {"params"})
+        d["components"][0]["params"]["height"] = {"claim": "c2"}
+        self.assertEqual(rules(d), {"params"})
+
+
+class Finish(unittest.TestCase):
+    def wall(self, value="brick", **component):
+        d = sample()
+        d["claims"][1]["value"] = value
+        d["components"][0].update(component)
+        return d
+
+    def test_a_wall_without_a_finish_warns(self):
+        errors, warnings = validate(self.wall(finish=None))
+        self.assertEqual((errors, [w["rule"] for w in warnings if w["rule"] == "finish"]), ([], ["finish"]))
+
+    def test_finish_and_color_need_a_cited_usable_claim(self):
+        self.assertEqual(rules(self.wall()), set())
+        self.assertEqual(rules(self.wall(value="#a8694a", finish=None, color={"claim": "c-finish"})), set())
+        for bad in (self.wall(value="gold"), self.wall(finish="brick"), self.wall(claims=["c1"]),
+                    self.wall(color={"claim": "c-finish"})):
+            self.assertEqual(rules(bad), {"finish"})
+
+    def test_every_surface_draws_a_tile_in_range(self):
+        for name, (size, draw) in SURFACES.items():
+            self.assertGreater(size, 0, name)
+            values = [draw(i / 16 + 0.01, j / 16 + 0.01) for i in range(16) for j in range(16)]
+            self.assertTrue(all(0 < v <= 1.15 for v in values), name)
+
+
+IDENTIFIED = dict(status_today="stands", type="church", place={"city": "Pasadena", "region": "CA", "country": "US"}, summary="A church.",
+                  location={"lat": 34.150584, "lon": -118.149616, "bearing_deg": 4.5, "accuracy_m": 2, "origin": "south-west ground corner of the nave",
+                            "basis": "matched on aerial imagery", "sources": ["s1"]})
+
+
+class Schema(unittest.TestCase):
+    def test_unknown_and_missing_fields_are_errors(self):
+        for kind, extra in (("claims", "levl"), ("sources", "urls"), ("components", "colour")):
+            d = sample()
+            d[kind][0][extra] = "x"
+            self.assertEqual(rules(d), {"schema"}, kind)
+        for kind, key in (("claims", "attribute"), ("sources", "title"), ("components", "claims"), ("components", "valid_from")):
+            d = sample()
+            del d[kind][0][key]
+            self.assertIn("schema", rules(d), (kind, key))
+        d = sample()
+        d["building"]["colour"] = "red"
+        self.assertEqual(rules(d), {"schema"})
+
+    def test_optional_fields_may_be_left_out(self):
+        d = sample()
+        for key in [k for k, (required, _) in COMPONENT_FIELDS.items() if not required]:
+            d["components"][0].pop(key, None)
+        d["components"][0].pop("finish", None)
+        d["components"][0]["claims"] = ["c1"]
+        for key in [k for k, (required, _) in CLAIM_FIELDS.items() if not required and k != "sources"]:
+            d["claims"][0].pop(key, None)
+        self.assertEqual(rules(d), set())
+
+    def test_the_format_version_must_match_the_code(self):
+        for version in (SCHEMA_VERSION + 1, SCHEMA_VERSION - 1, "1"):
+            d = sample()
+            d["building"]["schema_version"] = version
+            self.assertEqual(rules(d), {"schema"}, version)
+        self.assertEqual(scaffold("x", "X", "1 Main St")["building"]["schema_version"], SCHEMA_VERSION)
+
+    def test_the_docs_mention_every_field(self):
+        docs = {name: (Path(__file__).resolve().parents[1] / name).read_text() for name in ("docs/data-model.md", "AGENTS.md")}
+        for table in (BUILDING_FIELDS, LOCATION_FIELDS, SOURCE_FIELDS, CLAIM_FIELDS, COMPONENT_FIELDS):
+            for field in table:
+                for name, text in docs.items():
+                    self.assertIn(field, text, f"{name} never mentions the field '{field}'")
+
+
+class Identity(unittest.TestCase):
+    def test_an_unidentified_building_warns_but_is_valid(self):
+        errors, warnings = validate(sample())
+        self.assertEqual(errors, [])
+        self.assertEqual({w["rule"] for w in warnings}, {"identity", "catalog"})
+
+    def test_bad_status_or_location_is_an_error(self):
+        for field, value in (("status_today", "demolished"), ("location", {"lat": "x", "lon": 1}), ("location", "Brenham")):
+            data = sample()
+            data["building"][field] = value
+            self.assertIn("building", rules(data), (field, value))
+
+    def test_an_identified_building_has_no_identity_warnings(self):
+        data = sample()
+        data["building"].update(IDENTIFIED)
+        self.assertEqual(validate(data), ([], []))
+
+    def test_a_new_building_scaffold_is_valid_and_unidentified(self):
+        errors, warnings = validate(scaffold("pasadena-st-andrews", "St. Andrew Catholic Church", "311 N Raymond Ave, Pasadena, CA"))
+        self.assertEqual(errors, [])
+        self.assertEqual({w["rule"] for w in warnings}, {"identity", "catalog"})
+
+    def building(self, **change):
+        data = sample()
+        data["building"].update(IDENTIFIED)
+        data["building"].update(change)
+        return data
+
+    def test_bad_location_numbers_are_errors(self):
+        good = IDENTIFIED["location"]
+        for bad in ({**good, "lat": 91}, {**good, "lon": -181}, {**good, "bearing_deg": 360}, {**good, "bearing_deg": "north"},
+                    {**good, "accuracy_m": 0}, {**good, "sources": ["nope"]}):
+            self.assertIn("refs" if bad["sources"] == ["nope"] else "building", {e["rule"] for e in validate(self.building(location=bad))[0]}, bad)
+
+    def test_a_location_must_be_complete_and_exact(self):
+        good = IDENTIFIED["location"]
+        for key in LOCATION_FIELDS:
+            self.assertIn("schema", rules(self.building(location={k: v for k, v in good.items() if k != key})), key)
+        self.assertIn("schema", rules(self.building(location={**good, "elevation": 3})))  # unknown field
+        self.assertIn("building", rules(self.building(location={**good, "sources": []})))
+        self.assertIn("building", rules(self.building(location={**good, "origin": " "})))
+        warned = lambda **change: {w["rule"] for w in validate(self.building(location={**good, **change}))[1]}  # noqa: E731
+        self.assertEqual(warned(lat=34.1507), {"identity"})  # 4 decimals is about 11 m
+        self.assertEqual(warned(accuracy_m=12), {"identity"})
+        self.assertEqual(warned(), set())
+
+    def test_search_fields(self):
+        self.assertEqual({w["rule"] for w in validate(self.building(type="castle"))[1]}, {"catalog"})  # not in the list yet: a warning, not an error
+        self.assertEqual({w["rule"] for w in validate(self.building(summary=""))[1]}, {"catalog"})
+        for field, value in (("place", {"city": "Pasadena"}), ("place", "Pasadena, CA"), ("tags", "catholic"), ("also_called", [1])):
+            self.assertIn("building", rules(self.building(**{field: value})), (field, value))
+
+    def test_ids_are_plain_slugs(self):
+        self.assertTrue(valid_id("pasadena-st-andrews"))
+        for bad in ("", "St Andrews", "../x", "a--b", "-a", "a/b"):
+            self.assertFalse(valid_id(bad), bad)
+
+
+class LinkRules(unittest.TestCase):
+    def test_dead_takes_three_failures_on_three_days(self):
+        source = {"id": "s", "url": "https://example.org", "status": "unchecked", "fail_count": 0}
+        seen = []
+        for day in ("2026-01-01", "2026-01-01", "2026-01-02", "2026-01-03"):
+            check(source, today=day, fetcher=lambda url: (404, b"gone"))
+            seen.append((source["status"], source["fail_count"]))
+        self.assertEqual(seen, [("suspect", 1), ("suspect", 1), ("suspect", 2), ("dead", 3)])
+
+    def test_walls_are_not_death(self):
+        for code, body, status in ((403, b"<html><title>Just a moment...</title>", "blocked"),
+                                   (200, b"<!doctype html><title>Making sure you&#39;re not a bot!</title>", "needs_browser"),
+                                   (200, b"<html><title>Page not found</title></html>", "suspect"),
+                                   (200, b"<html><title>404 West Alamo Street</title>" + b"An old house. " * 9, "ok"),
+                                   (200, b"%PDF-1.4", "ok")):
+            source = {"id": "s", "url": "https://example.org"}
+            check(source, today="2026-01-01", fetcher=lambda url: (code, body))
+            self.assertEqual(source["status"], status, body)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class Layout(unittest.TestCase):
+    """One file per record: data/buildings/<id>/{sources,claims,components}/<record id>.json"""
+
+    def make(self, repo):
+        d = sample()
+        write_json(data_dir("x", repo) / "building.json", d["building"])
+        for kind in ("sources", "claims", "components"):
+            save_records("x", kind, d[kind], repo)
+        return d
+
+    def test_round_trip_is_sorted_by_id(self):
+        with tempfile.TemporaryDirectory() as repo:
+            d = self.make(repo)
+            got = load("x", repo)
+            self.assertEqual(got["building"], d["building"])
+            for kind in ("sources", "claims", "components"):
+                self.assertEqual(got[kind], sorted(d[kind], key=lambda r: r["id"]))
+            self.assertTrue((data_dir("x", repo) / "claims" / "c1.json").exists())
+
+    def test_unchanged_records_are_not_rewritten(self):
+        with tempfile.TemporaryDirectory() as repo:
+            d = self.make(repo)
+            self.assertFalse(write_json(data_dir("x", repo) / "claims" / "c1.json", d["claims"][0]))
+            self.assertTrue(write_json(data_dir("x", repo) / "claims" / "c1.json", {**d["claims"][0], "value": "1890"}))
+
+    def test_file_name_must_match_id(self):
+        with tempfile.TemporaryDirectory() as repo:
+            self.make(repo)
+            (data_dir("x", repo) / "claims" / "c1.json").rename(data_dir("x", repo) / "claims" / "other.json")
+            with self.assertRaises(BldgError):
+                load("x", repo)
+
+    def test_old_single_file_layout_gets_a_clear_error(self):
+        with tempfile.TemporaryDirectory() as repo:
+            self.make(repo)
+            write_json(data_dir("x", repo) / "claims.json", [])
+            with self.assertRaises(BldgError) as caught:
+                load("x", repo)
+            self.assertIn("old single-file layout", caught.exception.message)
+
+    def test_hash_follows_the_data_not_the_formatting(self):
+        with tempfile.TemporaryDirectory() as repo:
+            self.make(repo)
+            before = data_hash("x", repo)
+            path = data_dir("x", repo) / "claims" / "c1.json"
+            path.write_text(json.dumps(json.loads(path.read_text())))  # same data, one line
+            self.assertEqual(data_hash("x", repo), before)
+            save_records("x", "claims", [{**json.loads(path.read_text()), "value": "1890"}], repo)
+            self.assertNotEqual(data_hash("x", repo), before)
+
+    def test_ids_are_file_names(self):
+        bad = sample()
+        bad["claims"][0]["id"] = "C1"
+        bad["components"][0]["claims"] = ["C1", "c-finish"]
+        self.assertIn("ids", rules(bad))
+        with tempfile.TemporaryDirectory() as repo:
+            with self.assertRaises(BldgError):
+                save_records("x", "claims", bad["claims"], repo)
+
+
+class Safety(unittest.TestCase):
+    def test_check_links_refuses_this_computer_and_its_network(self):
+        from bldg.links import public_host
+        for url in ("http://127.0.0.1:8000/", "http://localhost/x", "http://192.168.1.1/", "http://169.254.169.254/latest/meta-data", "http://[::1]/", "file:///etc/passwd", "ftp://example.org/x"):
+            with self.assertRaises(OSError, msg=url):
+                public_host(url)
+
+    def test_publish_rejects_odd_addresses_before_doing_anything(self):
+        from types import SimpleNamespace
+        from bldg.cli import publish
+        for public_url, upload in (('https://x.example"; alert(1);//', None), ("javascript:alert(1)", None), (None, "--config=evil"), (None, "r2:bucket --foo")):
+            with self.assertRaises(BldgError, msg=f"{public_url} {upload}"):
+                publish(SimpleNamespace(public_url=public_url, upload=upload, force=False, no_upload=True), None)

@@ -1,0 +1,38 @@
+{
+  "id": "north-entry-door",
+  "name": "North entry door",
+  "generator": "openings",
+  "params": {
+    "facing": "N",
+    "items": [
+      {
+        "kind": "door",
+        "at": 4.9,
+        "sill": 0,
+        "head": 2.15,
+        "width": 1.1
+      },
+      {
+        "kind": "window",
+        "at": 2.3,
+        "sill": 1.2,
+        "head": 2.0,
+        "width": 0.8
+      }
+    ]
+  },
+  "position": [
+    36.7,
+    24.9,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-entry-door"
+  ],
+  "replaces": null,
+  "note": "Seen in the 2016 photo of the piazza."
+}

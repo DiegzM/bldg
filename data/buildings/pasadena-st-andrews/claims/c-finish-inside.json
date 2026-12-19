@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-inside",
+  "attribute": "finish.inside walls",
+  "value": "plaster",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "parish_restoration",
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,23 @@
+{
+  "id": "c-wall-height",
+  "attribute": "wall.height_m",
+  "value": 6.089,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_04",
+    "habs_sheet_05",
+    "habs_sheet_06",
+    "habs_sheet_07"
+  ],
+  "locator": "sections",
+  "method": "ridge underside (25'-2\" above the floor) plus floor height, less the rise of the roof over half the 18'-1\" span",
+  "derived_from": [
+    "c-rafter",
+    "c-roof-pitch",
+    "c-floor-height",
+    "c-module"
+  ],
+  "note": "From the ground to the line where wall and roof plane meet, behind the cornice."
+}

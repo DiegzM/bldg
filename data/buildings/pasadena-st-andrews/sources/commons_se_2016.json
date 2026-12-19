@@ -1,0 +1,21 @@
+{
+  "id": "commons_se_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Saint_Andrew%27s_Church,_Pasadena.jpg",
+  "title": "Commons tower photo, 2016: from the south-east",
+  "kind": "photo",
+  "note": "Tower, south side and porch; used to solve the camera position.",
+  "archive_url": null,
+  "sha256": "fc6355e3c9f789f61ae54591ac1f0285ca34bd1aaabbc92c020d1fa49808e0e3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150292,
+    "lon": -118.148838,
+    "heading_deg": 320,
+    "shows": "tower and south side",
+    "approximate": true
+  }
+}

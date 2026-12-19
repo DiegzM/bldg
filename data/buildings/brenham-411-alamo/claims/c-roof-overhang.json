@@ -1,0 +1,17 @@
+{
+  "id": "c-roof-overhang",
+  "attribute": "roof.overhang_m",
+  "value": 0.533,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_04",
+    "habs_sheet_06",
+    "habs_sheet_07"
+  ],
+  "locator": "elevations",
+  "method": "scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": ""
+}

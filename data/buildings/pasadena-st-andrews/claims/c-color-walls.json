@@ -1,0 +1,17 @@
+{
+  "id": "c-color-walls",
+  "attribute": "color.walls",
+  "value": "#cf9f85",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_front_2008",
+    "socal_2024",
+    "calisphere_1990"
+  ],
+  "locator": null,
+  "method": "averaged from daylight color photos; they differ with the light",
+  "derived_from": [],
+  "note": ""
+}

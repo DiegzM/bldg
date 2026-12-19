@@ -1,0 +1,15 @@
+{
+  "id": "c-color-pews",
+  "attribute": "color.pews",
+  "value": "#4a2414",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": "sampled from photos of the lit interior",
+  "derived_from": [],
+  "note": ""
+}

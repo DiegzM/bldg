@@ -1,0 +1,96 @@
+{
+  "id": "confessionals",
+  "name": "Confessional doors",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          28.5,
+          19.34,
+          0.4,
+          29.4,
+          19.46,
+          2.7
+        ],
+        "repeat": [
+          3,
+          1.5,
+          0
+        ]
+      },
+      {
+        "box": [
+          28.35,
+          19.3,
+          0.4,
+          28.5,
+          19.46,
+          2.85
+        ],
+        "mat": "trim",
+        "repeat": [
+          3,
+          1.5,
+          0
+        ]
+      },
+      {
+        "box": [
+          29.4,
+          19.3,
+          0.4,
+          29.55,
+          19.46,
+          2.85
+        ],
+        "mat": "trim",
+        "repeat": [
+          3,
+          1.5,
+          0
+        ]
+      },
+      {
+        "box": [
+          28.35,
+          19.3,
+          2.7,
+          29.55,
+          19.46,
+          2.85
+        ],
+        "mat": "trim",
+        "repeat": [
+          3,
+          1.5,
+          0
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "claims": [
+    "c-seen-2016",
+    "c-confessionals",
+    "c-confessionals-place",
+    "c-confessionals-size",
+    "c-finish-wood",
+    "c-color-confessional"
+  ],
+  "replaces": null,
+  "note": "Only the doors and their stone frames; the booths behind are not modeled.",
+  "color": {
+    "claim": "c-color-confessional"
+  }
+}

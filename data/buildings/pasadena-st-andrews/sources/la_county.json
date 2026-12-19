@@ -1,0 +1,14 @@
+{
+  "id": "la_county",
+  "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Countywide_Building_Outlines_(2017)/FeatureServer",
+  "title": "LA County building outlines 2017: outline PAS6478",
+  "kind": "map",
+  "note": "Outline and height of the building.",
+  "archive_url": null,
+  "sha256": "d15b6d613ce0173346e0213e390dde812da8c0005157c4775c091055a09d0153",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0
+}

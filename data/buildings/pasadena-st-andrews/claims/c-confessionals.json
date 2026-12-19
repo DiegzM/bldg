@@ -1,0 +1,15 @@
+{
+  "id": "c-confessionals",
+  "attribute": "confessionals.look",
+  "value": "three dark wooden doors in a row on an aisle wall",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

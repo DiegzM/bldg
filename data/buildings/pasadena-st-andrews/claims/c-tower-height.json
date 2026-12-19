@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-height",
+  "attribute": "tower.eave_height_m",
+  "value": 44.2,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lidar_2016",
+    "post_1927"
+  ],
+  "locator": null,
+  "method": "measured from the 2016 laser scan; straight edges repeat within about 3 cm, walls under an eave within about 30 cm",
+  "derived_from": [],
+  "note": "The tip of the roof is near 46.3 m, about 152 ft. The 1927 article says 150 ft, later pages say 140 ft"
+}

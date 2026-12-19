@@ -1,0 +1,49 @@
+{
+  "id": "nave-roof",
+  "name": "Nave roof",
+  "generator": "roof",
+  "params": {
+    "type": "gable",
+    "width": {
+      "claim": "c-nave-length"
+    },
+    "depth": {
+      "claim": "c-nave-width"
+    },
+    "pitch_deg": {
+      "claim": "c-nave-pitch"
+    },
+    "overhang": 0.4,
+    "rake_start": 0.35,
+    "rake_end": 0.35,
+    "filled": false
+  },
+  "position": [
+    0,
+    0,
+    {
+      "claim": "c-nave-height"
+    }
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-form",
+    "c-nave-length",
+    "c-nave-width",
+    "c-nave-pitch",
+    "c-nave-height",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ],
+  "replaces": null,
+  "note": ""
+}

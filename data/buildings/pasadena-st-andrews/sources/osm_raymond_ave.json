@@ -1,0 +1,14 @@
+{
+  "id": "osm_raymond_ave",
+  "url": "https://www.openstreetmap.org/way/415525754",
+  "title": "OpenStreetMap: North Raymond Avenue",
+  "kind": "map",
+  "note": "The street the church fronts. Its segments by the church run 359.7 to 0.6 degrees, square to north.",
+  "archive_url": null,
+  "sha256": "5a93670b07203f7b4ae7710c08bfb3edd24f5d5a9338efd6d456a8608bbeadac",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-19",
+  "last_checked": "2026-12-19",
+  "status": "ok",
+  "fail_count": 0
+}

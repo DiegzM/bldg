@@ -1,0 +1,15 @@
+{
+  "id": "c-entry-door",
+  "attribute": "north entry.openings",
+  "value": "a door in a pale surround and a small window, facing the piazza",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "parish_piazza"
+  ],
+  "locator": "evening photo, left side",
+  "method": null,
+  "derived_from": [],
+  "note": "Seen in the 2016 photo; taken to be original"
+}

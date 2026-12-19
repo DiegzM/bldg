@@ -1,0 +1,14 @@
+{
+  "id": "habs_sheet_01",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tx/tx0700/tx0751/sheet/00001v.jpg",
+  "title": "HABS sheet 1: title and history",
+  "kind": "drawing",
+  "note": "Short history of the house: owners, 1920s work, later changes.",
+  "archive_url": null,
+  "sha256": "4983095f4e2ed4d40577b02b502b1225594b2c76cd10397ab9020248b35fb553",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-15",
+  "last_checked": "2026-12-15",
+  "status": "ok",
+  "fail_count": 0
+}

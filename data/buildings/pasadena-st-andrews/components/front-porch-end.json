@@ -1,0 +1,33 @@
+{
+  "id": "front-porch-end",
+  "name": "Front porch, north end",
+  "generator": "wall",
+  "params": {
+    "facing": "N",
+    "length": 0.9,
+    "height": 9.5,
+    "thickness": 0.4
+  },
+  "position": [
+    52.2,
+    19.6,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-porch",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": ""
+}

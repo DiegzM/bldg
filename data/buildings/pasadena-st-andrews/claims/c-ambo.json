@@ -1,0 +1,16 @@
+{
+  "id": "c-ambo",
+  "attribute": "pulpit.place",
+  "value": "a white marble pulpit at the south-east corner of the sanctuary platform",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": "Shape simplified to a block on a foot"
+}

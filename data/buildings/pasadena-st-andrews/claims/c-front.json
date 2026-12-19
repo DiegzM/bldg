@@ -1,0 +1,16 @@
+{
+  "id": "c-front",
+  "attribute": "front.windows",
+  "value": "3 arched windows, 3 small round ones in the gable",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_front_2008",
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The 1927 drawing shows about seven windows; three were built (see the early postcard)"
+}

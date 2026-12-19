@@ -1,0 +1,32 @@
+{
+  "id": "dressing-roof",
+  "name": "Dressing addition roof",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 3.838,
+    "depth": 4.013,
+    "pitch_deg": 6.6,
+    "high": "E",
+    "overhang": 0.091,
+    "thickness": 0.079
+  },
+  "position": [
+    -6.094,
+    0.0,
+    4.404
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1935,
+  "valid_to": 2008,
+  "claims": [
+    "c-history-text",
+    "c-later-range",
+    "c-dressing-date",
+    "c-dressing-size",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": ""
+}

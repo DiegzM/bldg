@@ -1,0 +1,15 @@
+{
+  "id": "c-color-yellow",
+  "attribute": "color.yellow marble",
+  "value": "#d3ad6a",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "sampled from photos of the lit interior",
+  "derived_from": [],
+  "note": ""
+}

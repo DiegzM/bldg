@@ -1,0 +1,16 @@
+{
+  "id": "c-sw-yard-size",
+  "attribute": "south-west yard.outline",
+  "value": "about 17 m along the street, 4 m deep",
+  "valid_from": 1998,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "air_2025",
+    "chrid_2017"
+  ],
+  "locator": null,
+  "method": "measured on the 2025 aerial against the laser-scan outline; wall height scaled from the cars and the gate in the 2017 photo",
+  "derived_from": [],
+  "note": ""
+}

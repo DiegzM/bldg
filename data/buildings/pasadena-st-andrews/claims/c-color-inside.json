@@ -1,0 +1,16 @@
+{
+  "id": "c-color-inside",
+  "attribute": "color.inside walls",
+  "value": "#b8a48e",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "sampled from photos of the lit interior",
+  "derived_from": [],
+  "note": ""
+}

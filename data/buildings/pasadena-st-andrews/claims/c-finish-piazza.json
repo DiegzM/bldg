@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-piazza",
+  "attribute": "finish.paving",
+  "value": "brick",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "parish_piazza"
+  ],
+  "locator": "evening photo: brick laid in a herringbone pattern",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

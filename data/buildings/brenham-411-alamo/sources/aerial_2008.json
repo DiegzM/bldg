@@ -1,0 +1,14 @@
+{
+  "id": "aerial_2008",
+  "url": "https://imagery.geographic.texas.gov/server/rest/services/TOP/TOP08_CIR_50cm/ImageServer/exportImage?bbox=-96.40335,30.16510,-96.40235,30.16580&bboxSR=4326&imageSR=3857&size=1000,810&format=png&f=image",
+  "title": "Aerial photo 2008: bare ground where the house stood (Texas Geographic Information Office)",
+  "kind": "photo",
+  "note": "Color-infrared photo, taken with leaves on the trees. 503 W Alamo is at the left edge.",
+  "archive_url": null,
+  "sha256": "593d7d89e5dc41d35ec512afa1631c7e0c988919640ec7c9a69773deba35436d",
+  "content_type": "image/png",
+  "retrieved_at": "2026-12-15",
+  "last_checked": "2026-12-15",
+  "status": "ok",
+  "fail_count": 0
+}

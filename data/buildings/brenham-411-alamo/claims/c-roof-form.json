@@ -1,0 +1,18 @@
+{
+  "id": "c-roof-form",
+  "attribute": "roof.type",
+  "value": "cross gables: one north, two east, two west, none south; one ridge height",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_02",
+    "habs_sheet_04",
+    "habs_sheet_06",
+    "habs_sheet_07"
+  ],
+  "locator": "roof plan and elevations",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-early-porch-size",
+  "attribute": "early_porch.size",
+  "value": "rear porch 10 ft 4 in deep; courtyard porch 8 ft 6 in deep along the wing, 7 ft 5 in along the dining room",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03",
+    "sanborn_1912_s5",
+    "sanborn_1920_s7"
+  ],
+  "locator": "walls that later closed the porches; map outlines",
+  "method": "later walls stand on the old porch lines; the west leg is gone, so its depth is the mean of both maps",
+  "derived_from": [],
+  "note": ""
+}

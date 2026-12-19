@@ -1,0 +1,16 @@
+{
+  "id": "c-porch-look",
+  "attribute": "front porch.arches",
+  "value": "5, small windows above",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_front_2008",
+    "socal_2024"
+  ],
+  "locator": "the fifth arch is at the north end",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

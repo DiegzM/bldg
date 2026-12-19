@@ -1,0 +1,17 @@
+{
+  "id": "c-roof-cover",
+  "attribute": "roof.material",
+  "value": "shingle in 1912 and 1920, three-tab roofing in 1995",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "sanborn_1912_s5",
+    "sanborn_1920_s7",
+    "habs_sheet_06"
+  ],
+  "locator": "map symbol x; materials list",
+  "method": null,
+  "derived_from": [],
+  "note": "Not modeled: all roofs use one plain dark tone."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-piazza-layout",
+  "attribute": "piazza.layout",
+  "value": "brick paving; two four-lobed fountains; six olive trees in a long raised bed on the church side; a cypress hedge and a stone walk on the rectory side; stone benches; a palm at each end",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "parish_piazza",
+    "air_2025"
+  ],
+  "locator": "plan drawing and evening photo on the page; picture of 26 Nov 2025",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

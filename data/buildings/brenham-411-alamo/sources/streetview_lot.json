@@ -1,0 +1,14 @@
+{
+  "id": "streetview_lot",
+  "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ysxR_vIKy6NeExxI9DIMGA&heading=170&pitch=0&fov=80",
+  "title": "Street View: the lot between 409 and 503 W Alamo (Google)",
+  "kind": "photo",
+  "note": "Supplied by the project owner, who saw no house on the lot in views back to 2009. The image did not load in an automated browser, so no claim rests on it.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-15",
+  "status": "needs_browser",
+  "fail_count": 0
+}

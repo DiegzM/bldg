@@ -1,0 +1,16 @@
+{
+  "id": "c-ne-look",
+  "attribute": "north-east block.windows",
+  "value": "tall arched window to the east and to the north",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "maitai_2016",
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-rafter",
+  "attribute": "ridge.underside_m",
+  "value": 7.671,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_06"
+  ],
+  "locator": "section A-A, printed level",
+  "method": null,
+  "derived_from": [],
+  "note": "The bottom of the rafters, measured from the floor."
+}

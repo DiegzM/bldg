@@ -1,0 +1,16 @@
+{
+  "id": "c-south-porch-look",
+  "attribute": "south porch.arches",
+  "value": "3, on columns",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "maitai_2016",
+    "socal_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

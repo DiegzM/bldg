@@ -1,0 +1,16 @@
+{
+  "id": "c-porch-heights",
+  "attribute": "front_porch.heights",
+  "value": "floor -0.2 ft, railing top 2.0, frieze 9.25 to 11.2, roof 11.9 rising to 13.0 (feet from the house floor)",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_06",
+    "habs_sheet_07"
+  ],
+  "locator": "north elevation, section D-D",
+  "method": "scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-look-1990",
+  "attribute": "outside.look about 1990",
+  "value": "as today: brick tower, pale plastered walls, red tile roofs, south porch with three arches",
+  "valid_from": 1990,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "calisphere_1990"
+  ],
+  "locator": "color photo from the south-east, about 1990",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

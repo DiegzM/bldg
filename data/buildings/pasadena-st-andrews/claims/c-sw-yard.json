@@ -1,0 +1,16 @@
+{
+  "id": "c-sw-yard",
+  "attribute": "south-west yard.wall",
+  "value": "a wall about 2 m high in pale painted brick, with an iron gate between taller piers that carry urns; a tall dark tree, a palm and shrubs inside",
+  "valid_from": 1998,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chrid_2017",
+    "socal_2024"
+  ],
+  "locator": "photo 4, from the south-west; StA07",
+  "method": null,
+  "derived_from": [],
+  "note": "Palms stand here in the 1998 photo; when the wall was built is not known"
+}

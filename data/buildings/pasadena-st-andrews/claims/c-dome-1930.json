@@ -1,0 +1,15 @@
+{
+  "id": "c-dome-1930",
+  "attribute": "mural.painted",
+  "value": "1930",
+  "valid_from": 1930,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia"
+  ],
+  "locator": "section on the interior",
+  "method": null,
+  "derived_from": [],
+  "note": "By Carlo Wostry"
+}

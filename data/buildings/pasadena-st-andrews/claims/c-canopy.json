@@ -1,0 +1,16 @@
+{
+  "id": "c-canopy",
+  "attribute": "canopy.height_m",
+  "value": 10,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016",
+    "commons_mural_2008"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": "A visitor report says 40 ft (12.2 m); photos suggest less"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-siding-clapboard",
+  "attribute": "siding",
+  "value": "clapboard",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_01",
+    "habs_record_api"
+  ],
+  "locator": "sheet 1, column 1",
+  "method": null,
+  "derived_from": [],
+  "note": "Conflicts with c-siding-shiplap."
+}

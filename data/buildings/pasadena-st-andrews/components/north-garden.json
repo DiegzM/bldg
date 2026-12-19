@@ -1,0 +1,124 @@
+{
+  "id": "north-garden",
+  "name": "North garden",
+  "generator": "garden",
+  "params": {
+    "items": [
+      {
+        "box": [
+          7.0,
+          25.5,
+          0,
+          50.4,
+          36.0,
+          0.08
+        ],
+        "mat": "plant"
+      },
+      {
+        "box": [
+          9.0,
+          30.0,
+          0.08,
+          50.4,
+          31.3,
+          0.11
+        ]
+      },
+      {
+        "box": [
+          38.2,
+          25.5,
+          0.08,
+          39.4,
+          30.0,
+          0.11
+        ]
+      },
+      {
+        "tree": [
+          14.5,
+          33.2,
+          9,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          21.5,
+          28.2,
+          9,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          28.0,
+          33.4,
+          9,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          33.5,
+          28.0,
+          9,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          41.0,
+          33.6,
+          9,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          46.5,
+          28.3,
+          9,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          9.6,
+          28.4,
+          13,
+          "palm"
+        ]
+      },
+      {
+        "tree": [
+          47.5,
+          34.0,
+          10,
+          "palm"
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1938,
+  "valid_to": 2011,
+  "finish": {
+    "claim": "c-finish-garden"
+  },
+  "feature": "garden",
+  "claims": [
+    "c-garden",
+    "c-garden-look",
+    "c-garden-trees",
+    "c-finish-garden"
+  ],
+  "replaces": null,
+  "note": "The garden between the church and its neighbours, known only from above. First seen in 1938; it may be as old as the church. The trees are filler."
+}

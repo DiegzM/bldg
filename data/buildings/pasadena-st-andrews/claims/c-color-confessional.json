@@ -1,0 +1,15 @@
+{
+  "id": "c-color-confessional",
+  "attribute": "color.confessional doors",
+  "value": "#42341b",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "sampled from photos of the lit interior",
+  "derived_from": [],
+  "note": ""
+}

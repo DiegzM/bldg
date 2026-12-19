@@ -1,0 +1,15 @@
+{
+  "id": "c-confessionals-place",
+  "attribute": "confessionals.place",
+  "value": "north aisle wall, east of the middle chapel",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "the photo looks along an aisle with the wall on the left and a chapel arch nearer the camera; read as the north aisle looking east",
+  "derived_from": [],
+  "note": "It could be the south aisle looking west instead"
+}

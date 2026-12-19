@@ -1,0 +1,21 @@
+{
+  "id": "air_1938",
+  "url": "https://mil.library.ucsb.edu/ap_images/axj-1938/axj-1938_58-100.tif",
+  "title": "Aerial photo 1938: flight AXJ-1938, frame 58-100",
+  "kind": "photo",
+  "note": "Dated 7-2-38 on the frame. About 1 m per dot. The church, its tower shadow, the south chapels, the north-west wing and a garden with paths on the north side can be made out.",
+  "archive_url": null,
+  "sha256": "07cb0e029164dbf56511ce1dc7d57d1a1c63dd78806ea939afeaa9634b56ac49",
+  "content_type": "image/tiff",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.15071,
+    "lon": -118.14933,
+    "heading_deg": 0,
+    "shows": "from above: whole block, north to the right on the frame",
+    "approximate": true
+  }
+}

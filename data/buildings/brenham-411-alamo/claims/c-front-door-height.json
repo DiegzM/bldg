@@ -1,0 +1,16 @@
+{
+  "id": "c-front-door-height",
+  "attribute": "front_door.height",
+  "value": "leaves to 8.05 ft, transom to 10.0 ft above the floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_06",
+    "habs_sheet_07"
+  ],
+  "locator": "north elevation, section D-D",
+  "method": "scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": "Drawn as one panel up to the transom head."
+}

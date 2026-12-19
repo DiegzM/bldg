@@ -1,0 +1,16 @@
+{
+  "id": "c-palms-size",
+  "attribute": "palms.height",
+  "value": "about 15 m at the west end, 9 m by the street",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "parish_piazza",
+    "chrid_2017"
+  ],
+  "locator": null,
+  "method": "scaled from the wing eaves (8.3 m) and the north-east block (11.3 m), both from the laser scan",
+  "derived_from": [],
+  "note": ""
+}

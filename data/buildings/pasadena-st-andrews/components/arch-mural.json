@@ -1,0 +1,44 @@
+{
+  "id": "arch-mural",
+  "name": "Murals over the apse",
+  "generator": "wall",
+  "params": {
+    "facing": "E",
+    "length": 14.3,
+    "height": 9.6,
+    "gable_rise": 2.85,
+    "thickness": 0.07,
+    "openings": [
+      {
+        "kind": "open",
+        "at": 7.15,
+        "sill": 0,
+        "head": 5.2,
+        "width": 10.5
+      }
+    ]
+  },
+  "position": [
+    0.68,
+    0.6,
+    8.9
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "color": {
+    "claim": "c-color-mural"
+  },
+  "claims": [
+    "c-dome-1930",
+    "c-murals-place",
+    "c-apse-inside",
+    "c-finish-inside",
+    "c-color-mural"
+  ],
+  "replaces": null,
+  "note": ""
+}

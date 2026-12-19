@@ -1,0 +1,21 @@
+{
+  "id": "calisphere_1990",
+  "url": "https://calisphere.org/item/c95b017d3873a944607e765ae848aaf8/",
+  "title": "Pasadena Museum of History photo, c. 1990: the church in color",
+  "kind": "photo",
+  "note": "Outside, about 1990.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-16",
+  "status": "suspect",
+  "fail_count": 2,
+  "view": {
+    "lat": 34.150328,
+    "lon": -118.148817,
+    "heading_deg": 310,
+    "shows": "tower, south side and east front",
+    "approximate": true
+  }
+}

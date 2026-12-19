@@ -1,0 +1,16 @@
+{
+  "id": "c-color-crown",
+  "attribute": "color.mural, top",
+  "value": "#34495c",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_mural_2008",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "the dark blue ground behind the uppermost figure",
+  "derived_from": [],
+  "note": ""
+}

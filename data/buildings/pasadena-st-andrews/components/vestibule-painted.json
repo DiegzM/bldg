@@ -1,0 +1,59 @@
+{
+  "id": "vestibule-painted",
+  "name": "Vestibule paintings",
+  "generator": "wall",
+  "params": {
+    "facing": "W",
+    "length": 14.3,
+    "height": 5.6,
+    "thickness": 0.06,
+    "openings": [
+      {
+        "kind": "open",
+        "at": 3.3,
+        "sill": 0,
+        "head": 3.75,
+        "width": 2.2,
+        "round": false
+      },
+      {
+        "kind": "open",
+        "at": 7.15,
+        "sill": 0,
+        "head": 3.75,
+        "width": 2.2,
+        "round": false
+      },
+      {
+        "kind": "open",
+        "at": 11.0,
+        "sill": 0,
+        "head": 3.75,
+        "width": 2.2,
+        "round": false
+      }
+    ]
+  },
+  "position": [
+    49.5,
+    0.6,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": 1978,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "color": {
+    "claim": "c-color-foyer"
+  },
+  "claims": [
+    "c-foyer-painted",
+    "c-foyer-place",
+    "c-finish-inside",
+    "c-color-foyer"
+  ],
+  "replaces": null,
+  "note": ""
+}

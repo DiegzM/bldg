@@ -1,0 +1,17 @@
+{
+  "id": "c-tower-detail",
+  "attribute": "tower.cornices",
+  "value": "a cornice with pale blocks under a brick band at each stage; belfry arches on paired pale columns; a square pale panel behind each clock",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_tower_2008",
+    "commons_tower_2014",
+    "chrid_2017"
+  ],
+  "locator": "April 2008 from below; 26 June 2014 from the south-west",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

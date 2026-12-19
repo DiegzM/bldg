@@ -1,0 +1,16 @@
+{
+  "id": "c-outline-1944",
+  "attribute": "church.outline in 1944",
+  "value": "nave, aisles, tower at the south-east corner, three south chapels, rooms at the west end, north-west wing",
+  "valid_from": 1938,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "air_1944",
+    "air_1938"
+  ],
+  "locator": "frame 8-130, taken 7 Dec 1944; frame 58-100, 2 Jul 1938",
+  "method": null,
+  "derived_from": [],
+  "note": "Read from above at 0.4 m and 1 m per dot: the masses are clear, details are not"
+}

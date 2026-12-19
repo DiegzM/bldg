@@ -1,0 +1,14 @@
+{
+  "id": "habs_sheet_02",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tx/tx0700/tx0751/sheet/00002v.jpg",
+  "title": "HABS sheet 2: site plan, roof plan, 1920 block map",
+  "kind": "drawing",
+  "note": "Roof plan and north arrow as surveyed in 1995; block map redrawn from the 1920 Sanborn.",
+  "archive_url": null,
+  "sha256": "a19e435398bcba729cc56a214b97bbf31e5068bb32eadbcada9fb68f3099e530",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-15",
+  "last_checked": "2026-12-15",
+  "status": "ok",
+  "fail_count": 0
+}

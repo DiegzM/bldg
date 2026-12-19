@@ -1,0 +1,14 @@
+{
+  "id": "lidar_2016",
+  "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/USGS_LPC_CA_LosAngeles_2016_LAS_2018/laz/USGS_LPC_CA_LosAngeles_2016_L4_6514_1873b_LAS_2018.laz",
+  "title": "USGS lidar 2016: laser scan from the air",
+  "kind": "record",
+  "note": "Point cloud of the roofs and tower. Large file, about 100 MB.",
+  "archive_url": null,
+  "sha256": "ce49685a10940d4c30ddfef4378eabc9d58bddf4922d29f6c5bc383c0513f42f",
+  "content_type": "other",
+  "retrieved_at": "2026-12-15",
+  "last_checked": "2026-12-16",
+  "status": "blocked",
+  "fail_count": 0
+}

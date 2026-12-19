@@ -1,0 +1,16 @@
+{
+  "id": "c-court-1912",
+  "attribute": "courtyard_porch",
+  "value": "L-shaped one-story porch between the west wing and the rear block, slate or tin roof",
+  "valid_from": 1912,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "sanborn_1912_s5",
+    "sanborn_1920_s7"
+  ],
+  "locator": "dashed outline, block 67, house 609",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-north-look",
+  "attribute": "north side.look",
+  "value": "plain walls under tiled roofs",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "parish_piazza",
+    "chrid_2017"
+  ],
+  "locator": null,
+  "method": "seen from the piazza and from Raymond Avenue; the upper nave wall is pale painted brick, the low blocks are plastered",
+  "derived_from": [],
+  "note": ""
+}

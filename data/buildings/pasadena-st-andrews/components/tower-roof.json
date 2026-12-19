@@ -1,0 +1,44 @@
+{
+  "id": "tower-roof",
+  "name": "Tower roof",
+  "generator": "roof",
+  "params": {
+    "type": "hip",
+    "width": {
+      "claim": "c-tower-side"
+    },
+    "depth": {
+      "claim": "c-tower-side"
+    },
+    "pitch_deg": {
+      "claim": "c-tower-pitch"
+    },
+    "overhang": 0.45
+  },
+  "position": [
+    45.1,
+    -9.45,
+    {
+      "claim": "c-tower-height"
+    }
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-tower-side",
+    "c-tower-pitch",
+    "c-tower-height",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ],
+  "replaces": null,
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-register",
+  "attribute": "church.plan described in 1983",
+  "value": "basilica plan, arcaded narthex, chapel arcade with Corinthian columns, tower",
+  "valid_from": 1983,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "nrhp_1983"
+  ],
+  "locator": "item 7, contributing buildings, no. 1 (page 29 of the file)",
+  "method": null,
+  "derived_from": [],
+  "note": "The form calls the tower four-story. The model counts seven stages from photos"
+}

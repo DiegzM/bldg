@@ -1,0 +1,34 @@
+{
+  "id": "old-bedroom-door",
+  "name": "Bedroom courtyard door",
+  "generator": "openings",
+  "params": {
+    "facing": "N",
+    "items": [
+      {
+        "kind": "door",
+        "at": 4.56,
+        "sill": 1.052,
+        "head": 4.054,
+        "width": 0.914
+      }
+    ]
+  },
+  "position": [
+    -6.094,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1888,
+  "valid_to": 2008,
+  "claims": [
+    "c-old-court-openings",
+    "c-porch-windows-heights",
+    "c-massing-1888",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": "Hidden since the hall was closed in."
+}

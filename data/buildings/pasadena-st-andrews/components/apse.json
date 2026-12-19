@@ -1,0 +1,41 @@
+{
+  "id": "apse",
+  "name": "Apse",
+  "generator": "apse",
+  "params": {
+    "radius": {
+      "claim": "c-apse-radius"
+    },
+    "height": {
+      "claim": "c-apse-height"
+    },
+    "lining": "#d3ad6a",
+    "lining_height": 8.8
+  },
+  "position": [
+    0,
+    7.75,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-form",
+    "c-apse-inside",
+    "c-color-yellow",
+    "c-apse-radius",
+    "c-apse-height",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": "The round west end. Inside it is faced in yellow and red marble."
+}

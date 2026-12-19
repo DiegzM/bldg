@@ -1,0 +1,347 @@
+"""The bldg command line. Every command prints small JSON with a `next`, or an error with a `fix`."""
+import argparse
+import functools
+import hashlib
+import http.server
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+from types import SimpleNamespace
+
+from . import data, links
+from .blender.generators import GENERATORS
+from .data import BldgError
+from .surfaces import SURFACES
+from .validate import validate
+
+BLENDER_PATHS = ("/Applications/Blender.app/Contents/MacOS/Blender",)
+BUILD_SCRIPT = Path(__file__).parent / "blender/build_scene.py"
+COMMANDS = {
+    "new": "start a building: bldg new <id> --name \"...\" --address \"...\"; then follow playbooks/add-building.md",
+    "describe": "this overview",
+    "next": "the one most useful thing to do now, and the playbook for it",
+    "validate": "check the JSON against every rule; build needs this to pass",
+    "check-links": "open every source link and record what is there",
+    "build": "make the GLB and manifest.json in Blender (--timeline, or --date YEAR)",
+    "publish": "build what is out of date, assemble site/ and bucket/, and with --upload <rclone dest> send bucket/ there (--force, --public-url, --building)",
+    "render": "PNG views in Blender: front, 3/4 aerial, side, 3/4 rear (--date YEAR, default the latest year it stood)",
+    "serve": "serve the viewer on localhost (--port); without --building it opens the list",
+}
+
+
+def read_json(path):
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def next_action(building_id):
+    """The order here is the workflow."""
+    d, out = data.load(building_id), data.out_dir(building_id)
+    if d["building"].get("status_today") not in ("stands", "gone"):
+        return {"do": "identify the building (milestone 1)", "why": "nobody has checked yet which building this is, where it is, or whether it still stands",
+                "playbook": "playbooks/add-building.md (step 1: identify)"}
+    unchecked = [s.get("id") for s in d["sources"] if s.get("status") == "unchecked"]
+    if unchecked:
+        return {"do": "bldg check-links", "why": f"{len(unchecked)} unchecked sources", "playbook": "playbooks/add-building.md (step 2: collect evidence)"}
+    errors, _ = validate(d)
+    if errors:
+        return {"do": "fix the validate errors, then run bldg validate", "why": f"{len(errors)} errors; first: {errors[0]['where']}: {errors[0]['message']}",
+                "fix": errors[0]["fix"], "playbook": "docs/data-model.md"}
+    for name, step in (("claims", "step 2: collect evidence"), ("components", "step 3: massing model")):
+        if not d[name]:
+            return {"do": f"add {name}: one file each in data/buildings/{building_id}/{name}/", "why": f"there are no {name} yet", "playbook": f"playbooks/add-building.md ({step})"}
+    manifest = read_json(out / "manifest.json")
+    stale = not manifest or manifest["data_hash"] != data.data_hash(building_id) or not (out / "timeline.glb").exists()
+    if stale:
+        do = "bldg build --timeline" if data.is_validated(building_id) else "bldg validate, then bldg build --timeline"
+        return {"do": do, "why": "the data changed since the last build" if manifest else "nothing is built yet", "playbook": "playbooks/add-building.md (Review)"}
+    if manifest["warnings"]:
+        return {"do": f"review the {len(manifest['warnings'])} warnings in out/{building_id}/manifest.json", "why": manifest["warnings"][0]["message"],
+                "playbook": "playbooks/add-building.md (Review)"}
+    if not list((data.data_dir(building_id) / "reports").glob("run-*.md")):
+        return {"do": f"bldg render, look at the images, write data/buildings/{building_id}/reports/run-1.md", "why": "no run report yet",
+                "playbook": "playbooks/add-building.md (Review)"}
+    questions = d["building"].get("open_questions") or []
+    return {"do": "look for evidence on an open question" if questions else "nothing is pending",
+            "why": questions[0] if questions else "data, build and report are up to date", "playbook": "playbooks/add-building.md (step 2: collect evidence)"}
+
+
+def new_building(args):
+    name, address = args.name.strip(), args.address.strip()
+    if not data.valid_id(args.id):
+        raise BldgError(f"'{args.id}' is not a valid id", "use lowercase letters, digits and hyphens, such as pasadena-st-andrews")
+    if not name or not address:
+        raise BldgError("name and address must not be empty", "pass --name and --address")
+    folder = data.data_dir(args.id)
+    if folder.exists():
+        raise BldgError(f"data/buildings/{args.id} already exists", f"choose another id, or work on this one with --building {args.id}")
+    data.write_json(folder / "building.json", data.scaffold(args.id, name, address)["building"])
+    for sub in (*data.RECORDS, "reports"):
+        (folder / sub).mkdir()
+    return {"ok": True, "created": f"data/buildings/{args.id}", "next": next_action(args.id)}
+
+
+def describe(args, building_id):
+    d = data.load(building_id)
+    errors, warnings = validate(d)
+    counts = {level: sum(c.get("level") == level for c in d["claims"]) for level in data.LEVELS}
+    statuses = [s.get("status") for s in d["sources"]]
+    return {
+        "what": "source-cited, date-aware 3D models of historical buildings",
+        "commands": COMMANDS,
+        "data_files": {f"data/buildings/{building_id}/{n}": why for n, why in (
+            ("building.json", "name, address, type, place, summary, status_today, location, not_confused_with, open_questions, searched"),
+            ("sources/<id>.json", "one link per file, with check-links status"), ("claims/<id>.json", "one fact per file, with a level and its evidence"),
+            ("components/<id>.json", "one building part per file, with valid_from / valid_to"))},
+        "levels": data.LEVELS,
+        "schema": {"version": data.SCHEMA_VERSION, **{name: {f: ("required: " if req else "optional: ") + what for f, (req, what) in table.items()}
+                                                      for name, table in (("building.json", data.BUILDING_FIELDS), ("location", data.LOCATION_FIELDS), ("sources", data.SOURCE_FIELDS),
+                                                                          ("claims", data.CLAIM_FIELDS), ("components", data.COMPONENT_FIELDS))}},
+        "generators": {n: {"kind": g["kind"], "does": g["does"], "params": {p: g["defaults"].get(p, "required") for p in g["params"]}} for n, g in GENERATORS.items()},
+        "surfaces": list(SURFACES),
+        "rules": "AGENTS.md (hard rules), docs/data-model.md (schema and validator rules)",
+        "building": {"id": building_id, "sources": {s: statuses.count(s) for s in sorted(set(statuses), key=str)}, "claims": counts,
+                     "components": len(d["components"]), "errors": len(errors), "warnings": len(warnings),
+                     "validated": data.is_validated(building_id), "built": (data.out_dir(building_id) / "timeline.glb").exists()},
+        "next": next_action(building_id)}
+
+
+def cmd_next(args, building_id):
+    return {"building": building_id, "next": next_action(building_id)}
+
+
+def cmd_validate(args, building_id):
+    errors, warnings = validate(data.load(building_id))
+    stamp = data.out_dir(building_id) / ".validated"
+    if errors:
+        stamp.unlink(missing_ok=True)
+        return {"ok": False, "errors": errors, "warnings": warnings, "next": "fix each error (see its fix), then run bldg validate again"}
+    stamp.parent.mkdir(parents=True, exist_ok=True)
+    stamp.write_text(data.data_hash(building_id))
+    return {"ok": True, "errors": [], "warnings": warnings, "next": next_action(building_id)}
+
+
+def check_links(args, building_id):
+    d = data.load(building_id)
+    sources = d["sources"]
+    bad = [e for e in validate(d)[0] if e["where"].startswith("sources")]
+    if bad:
+        return {"ok": False, "errors": bad, "next": "fix these files in data/buildings/<id>/sources/, then run bldg check-links again"}
+    results = links.check_all(sources)
+    data.save_records(building_id, "sources", sources)
+    return {"building": building_id, "checked": results, "next": next_action(building_id)}
+
+
+def find_blender():
+    found = os.environ.get("BLENDER") or shutil.which("blender") or next((p for p in BLENDER_PATHS if Path(p).exists()), None)
+    if not found:
+        raise BldgError("Blender was not found", "install it from blender.org, or set BLENDER=/path/to/blender, then run this again")
+    return found
+
+
+def run_blender(building_id, *extra):
+    """Run build_scene.py headless and return the JSON it prints on its last marked line."""
+    cmd = [find_blender(), "--background", "--factory-startup", "--python-exit-code", "1", "--python", str(BUILD_SCRIPT),
+           "--", "--building", building_id, *extra]
+    try:
+        run = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    except (OSError, subprocess.TimeoutExpired) as e:
+        raise BldgError(f"could not run Blender: {e}", "check that Blender opens, or set BLENDER=/path/to/blender, then run this again")
+    marked = [line for line in run.stdout.splitlines() if line.startswith("BLDG_RESULT ")]
+    if run.returncode or not marked:
+        tail = (run.stderr.strip() or run.stdout.strip()).splitlines()[-12:]
+        raise BldgError("Blender failed:\n" + "\n".join(tail), "read the Python error above; fix the data or src/bldg/blender, then rebuild")
+    result = json.loads(marked[-1].removeprefix("BLDG_RESULT "))
+    if "error" in result:
+        raise BldgError(result["error"], result["fix"])
+    return result
+
+
+def build(args, building_id):
+    data.require_validated(building_id)
+    data.write_bundle(building_id)  # the viewer reads out/<id>/data.json
+    result = run_blender(building_id, *(["--date", str(args.date)] if args.date is not None else ["--timeline"]))
+    if args.date is None:  # the fingerprint publish compares to decide whether this model is out of date
+        (data.out_dir(building_id) / ".build_key").write_text(build_key(building_id))
+    index_path = data.REPO / "out/index.json"
+    built = {b["id"]: b for b in read_json(index_path) or []}
+    if (data.out_dir(building_id) / "timeline.glb").exists():
+        d = data.load(building_id)
+        ends = [c.get("valid_to") for c in d["components"]]
+        built[building_id] = {"id": building_id, "name": d["building"]["name"], "parts": len(d["components"]), "sources": len(d["sources"]),
+                              "type": d["building"].get("type"), "place": d["building"].get("place"), "status": d["building"].get("status_today"),
+                              "location": d["building"].get("location") and {k: d["building"]["location"][k] for k in ("lat", "lon")},
+                              "from": min(c["valid_from"] for c in d["components"]), "to": None if None in ends else max(ends)}
+    data.write_json(index_path, sorted(built.values(), key=lambda b: b["id"]))
+    return {**result, "next": next_action(building_id)}
+
+
+def code_hash():
+    """Hash of the Blender code, so changing a generator makes every model out of date."""
+    h = hashlib.sha256()
+    for path in sorted(p for p in (Path(__file__).parent / "blender").rglob("*") if p.is_file() and p.suffix != ".pyc" and "__pycache__" not in p.parts):
+        h.update(path.name.encode())
+        h.update(path.read_bytes())
+    return h.hexdigest()
+
+
+def build_key(building_id):
+    """What a model was built from: the data (which includes schema_version) plus the Blender code."""
+    return hashlib.sha256((data.data_hash(building_id) + code_hash()).encode()).hexdigest()
+
+
+def is_current(building_id):
+    out = data.out_dir(building_id)
+    key = out / ".build_key"
+    return (out / "timeline.glb").exists() and key.exists() and key.read_text().strip() == build_key(building_id)
+
+
+def make_site(public_url=None):
+    """Assemble bucket/ (the models, for the bucket) and site/ (the viewer, for the web host). With no public_url, site/ also holds a copy of the
+    models so it works on its own. Returns the ids that were assembled."""
+    site, bucket = data.REPO / "site", data.REPO / "bucket"
+    for folder in (site, bucket):
+        if folder.exists():
+            shutil.rmtree(folder)
+    shutil.copytree(data.REPO / "viewer", site / "viewer")
+    (site / "index.html").write_text('<!doctype html><meta http-equiv="refresh" content="0; url=viewer/index.html"><a href="viewer/index.html">BLDG</a>\n')
+    ids = [b for b in data.buildings() if (data.out_dir(b) / "timeline.glb").exists()]
+    for b in ids:
+        (bucket / b).mkdir(parents=True)
+        for name in ("data.json", "manifest.json", "timeline.glb"):
+            shutil.copy2(data.out_dir(b) / name, bucket / b / name)
+        (site / "data/buildings" / b).mkdir(parents=True)
+        for name in ("building.json", "cover.jpg"):
+            if (data.data_dir(b) / name).exists():
+                shutil.copy2(data.data_dir(b) / name, site / "data/buildings" / b / name)
+    data.write_json(bucket / "index.json", [e for e in read_json(data.REPO / "out/index.json") or [] if e["id"] in ids])
+    if public_url:  # the models are served from somewhere else, such as a bucket
+        (site / "viewer/config.js").write_text(f'window.BLDG_OUT = "{public_url.rstrip("/")}";\n')
+    else:
+        shutil.copytree(bucket, site / "out")
+    return ids
+
+
+def upload(destination):
+    rclone = shutil.which("rclone")
+    if not rclone:
+        raise BldgError("rclone was not found", "install it with `brew install rclone`, run `rclone config` once to add your bucket, then publish again")
+    run = subprocess.run([rclone, "copy", str(data.REPO / "bucket"), destination, "--s3-no-check-bucket"], capture_output=True, text=True, timeout=3600)
+    if run.returncode:
+        raise BldgError("rclone failed:\n" + "\n".join((run.stderr.strip() or run.stdout.strip()).splitlines()[-8:]),
+                        "check the remote and bucket name (`rclone lsd <remote>:<bucket>`), then publish again")
+
+
+def publish(args, building_id):
+    public_url = args.public_url or os.environ.get("BLDG_PUBLIC_URL")
+    destination = args.upload or os.environ.get("BLDG_UPLOAD")
+    if public_url and not re.fullmatch(r"https?://[A-Za-z0-9.\-]+(:\d+)?(/[A-Za-z0-9._~/\-]*)?", public_url):
+        raise BldgError(f"'{public_url}' is not a plain web address", "use the form https://pub-xxxx.r2.dev or https://models.example.com, with no quotes or spaces")
+    if destination and (destination.startswith("-") or any(c.isspace() for c in destination)):
+        raise BldgError(f"'{destination}' is not an rclone destination", "use the form <remote>:<bucket>, such as r2:bldg-models")
+    ids = [building_id] if building_id else data.buildings()
+    if not ids:
+        raise BldgError("there are no buildings yet", "add one with `bldg new <id> --name \"...\" --address \"...\"`")
+    for b in ids:  # check everything first, so a mistake does not appear after a long build
+        report = cmd_validate(args, b)
+        if not report["ok"]:
+            raise BldgError(f"{b} does not pass validate ({len(report['errors'])} errors)", f"run `bldg validate --building {b}`, fix each error, then publish again")
+    stale = [b for b in ids if args.force or not is_current(b)]
+    for b in stale:
+        build(SimpleNamespace(date=None), b)
+    on_site = make_site(public_url)
+    done = bool(destination) and not args.no_upload
+    if done:
+        upload(destination)
+    return {"ok": True, "built": stale, "up_to_date": [b for b in ids if b not in stale], "site": f"site/ and bucket/ ({len(on_site)} buildings)",
+            "uploaded_to": destination if done else None,
+            "next": ("upload done: put site/ on any static host (it holds no models when --public-url is set)" if done else
+                     "look at it with `python3 -m http.server -d site 8000`, then add `--upload <rclone remote>:<bucket>` to send bucket/ to your bucket")}
+
+
+def render(args, building_id):
+    data.require_validated(building_id)
+    year = args.date if args.date is not None else data.latest_year(data.load(building_id)["components"])
+    return {**run_blender(building_id, "--render", "--date", str(year)), "next": "look at the images, then log what you see in reports/run-N.md"}
+
+
+class Handler(http.server.SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if self.path == "/":  # the short address opens the homepage
+            self.send_response(302)
+            self.send_header("Location", "/viewer/index.html")
+            self.send_header("Content-Length", "0")
+            return self.end_headers()
+        super().do_GET()
+
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")  # always show the latest build
+        super().end_headers()
+
+    def log_message(self, *args):
+        pass
+
+
+def serve(args, building_id):
+    handler = functools.partial(Handler, directory=str(data.REPO))
+    try:
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", args.port), handler)
+    except (OSError, OverflowError) as e:
+        raise BldgError(f"cannot use port {args.port}: {e}", "try another one, such as `bldg serve --port 8001`")
+    show({"url": f"http://localhost:{args.port}/viewer/index.html{f'?b={building_id}' if building_id else ''}", "next": "open the url; press ctrl-c to stop"})
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+def show(value):
+    print(json.dumps(value, indent=2, ensure_ascii=False), flush=True)
+
+
+class Parser(argparse.ArgumentParser):
+    def error(self, message):
+        show({"error": message, "fix": "run `bldg describe` for the commands, or `bldg <command> --help`"})
+        sys.exit(2)
+
+
+def main(argv=None):
+    parser = Parser(prog="bldg", description="Source-cited, date-aware 3D models of historical buildings.")
+    sub = parser.add_subparsers(dest="command", required=True)
+    for name, text in COMMANDS.items():
+        p = sub.add_parser(name, help=text)
+        if name == "new":
+            p.add_argument("id", help="short lowercase id, such as pasadena-st-andrews")
+            p.add_argument("--name", required=True, help="the building's name")
+            p.add_argument("--address", required=True, help="street address, city, state")
+            continue
+        p.add_argument("--building", help="building id (default: the only one)")
+        if name in ("build", "render"):
+            which = p.add_mutually_exclusive_group()
+            which.add_argument("--date", type=int, help="only the parts alive in this year")
+        if name == "build":
+            which.add_argument("--timeline", action="store_true", help="all parts in one GLB (the default)")
+        if name == "serve":
+            p.add_argument("--port", type=int, default=8000)
+        if name == "publish":
+            p.add_argument("--force", action="store_true", help="rebuild even if the model is up to date")
+            p.add_argument("--upload", metavar="DEST", help="rclone destination for out/, such as r2:bldg-models (or set BLDG_UPLOAD)")
+            p.add_argument("--no-upload", action="store_true", help="build and assemble site/ only, even if BLDG_UPLOAD is set")
+            p.add_argument("--public-url", metavar="URL", help="where visitors fetch out/ from, such as the bucket's public address (or set BLDG_PUBLIC_URL)")
+    args = parser.parse_args(argv)
+    runs = {"describe": describe, "next": cmd_next, "validate": cmd_validate, "check-links": check_links,
+            "build": build, "publish": publish, "render": render, "serve": serve}
+    try:
+        if args.command == "new":
+            result = new_building(args)
+        else:  # serve and publish can work on all the buildings, everything else works on one
+            result = runs[args.command](args, None if args.command in ("serve", "publish") and not args.building else data.resolve(args.building))
+    except BldgError as e:
+        show({"error": e.message, "fix": e.fix})
+        sys.exit(1)
+    if result is not None:
+        show(result)
+        sys.exit(0 if result.get("ok", True) else 1)

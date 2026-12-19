@@ -1,0 +1,16 @@
+{
+  "id": "c-steps-plan",
+  "attribute": "front_steps.size",
+  "value": "6 ft 6 in deep, concrete",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_03",
+    "habs_sheet_06"
+  ],
+  "locator": "plan, east string; materials list",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

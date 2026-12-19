@@ -1,0 +1,16 @@
+{
+  "id": "c-color-brick",
+  "attribute": "color.brick",
+  "value": "#a8603d",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024",
+    "commons_se_2016"
+  ],
+  "locator": null,
+  "method": "averaged from daylight color photos; they differ with the light",
+  "derived_from": [],
+  "note": ""
+}

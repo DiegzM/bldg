@@ -1,0 +1,20 @@
+{
+  "id": "commons_south_2014",
+  "url": "https://commons.wikimedia.org/wiki/File:St._Andrew_Church,_Pasadena,_California_(14517817985).jpg",
+  "title": "Commons 2014: tower and nave roof from the south",
+  "kind": "photo",
+  "note": "26 June 2014, by Ken Lund. Taken about 130 m south on Raymond; position from the photo's own record.",
+  "archive_url": null,
+  "sha256": "613abeec0a21fec97d69bec068b76973ccc36f7cca417b3025d844371f27d1e8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.149377,
+    "lon": -118.148884,
+    "heading_deg": 352,
+    "shows": "tower south face with its clock, nave roof and clerestory"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "air_1976",
+  "url": "https://mil.library.ucsb.edu/ap_images/tg-7600/tg-7600_13-21.tif",
+  "title": "Aerial photo 1976: flight TG-7600, frame 13-21",
+  "kind": "photo",
+  "note": "Dated 3-4-76 on the frame. About 1 m per dot. The new freeway runs just north; a building stands north of the church where the rectory is.",
+  "archive_url": null,
+  "sha256": "d3329f19f2aa43d5b7dabdaac04aed15573dfb84aa14509d2a889b3dd1c3ab03",
+  "content_type": "image/tiff",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.15071,
+    "lon": -118.14933,
+    "heading_deg": 0,
+    "shows": "from above: church, rectory and freeway, north to the right on the frame",
+    "approximate": true
+  }
+}

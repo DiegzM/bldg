@@ -1,0 +1,21 @@
+{
+  "id": "commons_front_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:St._Andrew%27s_Catholic_Church_(Pasadena,_California).JPG",
+  "title": "Commons front photo, 2008: from Raymond Avenue",
+  "kind": "photo",
+  "note": "Front from Raymond Avenue.",
+  "archive_url": null,
+  "sha256": "0a939dd8de69c625ade238d444572cd394a05ad27b25393af344be713378230f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150545,
+    "lon": -118.148795,
+    "heading_deg": 285,
+    "shows": "east front and tower",
+    "approximate": true
+  }
+}

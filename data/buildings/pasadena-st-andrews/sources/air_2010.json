@@ -1,0 +1,21 @@
+{
+  "id": "air_2010",
+  "url": "https://livingatlas.arcgis.com/wayback/#active=10&mapCenter=-118.14940%2C34.15085%2C19",
+  "title": "Aerial photo 2010: Esri World Imagery, 2014 release",
+  "kind": "photo",
+  "note": "The release of 20 Feb 2014 shows a picture taken 8 May 2010 at 0.3 m (the layer's own record). The court north of the church is full of large trees.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-16",
+  "status": "needs_browser",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.15071,
+    "lon": -118.14933,
+    "heading_deg": 0,
+    "shows": "from above: church, rectory and the tree garden between them",
+    "approximate": true
+  }
+}

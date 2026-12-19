@@ -1,0 +1,41 @@
+{
+  "id": "old-courtyard-doors",
+  "name": "Dining room courtyard door",
+  "generator": "openings",
+  "params": {
+    "facing": "W",
+    "items": [
+      {
+        "kind": "door",
+        "at": 1.494,
+        "sill": 1.052,
+        "head": 4.054,
+        "width": 0.853
+      },
+      {
+        "kind": "window",
+        "at": 3.444,
+        "sill": 1.128,
+        "head": 4.054,
+        "width": 0.853
+      }
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1888,
+  "valid_to": 2008,
+  "claims": [
+    "c-old-court-openings",
+    "c-porch-windows-heights",
+    "c-massing-1888",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": "A door and a low window. Hidden since the hall was closed in."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "chimney-parlor",
+  "name": "Parlor chimney",
+  "generator": "chimney",
+  "params": {
+    "height": 4.171,
+    "size": 0.244
+  },
+  "position": [
+    2.756,
+    6.584,
+    5.598
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1888,
+  "valid_to": 1950,
+  "claims": [
+    "c-chimney-front",
+    "c-chimney-top",
+    "c-chimney-gone",
+    "c-ceiling",
+    "c-floor-height",
+    "c-massing-1888"
+  ],
+  "replaces": null,
+  "note": ""
+}

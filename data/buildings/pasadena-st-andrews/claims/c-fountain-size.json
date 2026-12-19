@@ -1,0 +1,15 @@
+{
+  "id": "c-fountain-size",
+  "attribute": "fountains.size",
+  "value": "basin about 3 m across and 0.5 m high, bowl at about 1.6 m",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "parish_piazza"
+  ],
+  "locator": null,
+  "method": "scaled from the door of the north entry beside it in the photo, taken as 2.1 m",
+  "derived_from": [],
+  "note": ""
+}

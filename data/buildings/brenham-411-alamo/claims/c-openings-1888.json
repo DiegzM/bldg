@@ -1,0 +1,17 @@
+{
+  "id": "c-openings-1888",
+  "attribute": "openings",
+  "value": "these openings are original",
+  "valid_from": 1888,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [],
+  "locator": null,
+  "method": "matching casings and sizes throughout, and the house history names no change to them",
+  "derived_from": [
+    "c-windows-plan",
+    "c-history-text",
+    "c-massing-1888"
+  ],
+  "note": "The kitchen was altered twice; its windows are taken as original because they match the others."
+}

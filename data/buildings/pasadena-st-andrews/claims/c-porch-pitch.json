@@ -1,0 +1,15 @@
+{
+  "id": "c-porch-pitch",
+  "attribute": "front porch.roof_pitch_deg",
+  "value": 26,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lidar_2016"
+  ],
+  "locator": null,
+  "method": "measured from the 2016 laser scan; straight edges repeat within about 3 cm, walls under an eave within about 30 cm",
+  "derived_from": [],
+  "note": ""
+}

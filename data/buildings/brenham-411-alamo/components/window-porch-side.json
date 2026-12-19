@@ -1,0 +1,34 @@
+{
+  "id": "window-porch-side",
+  "name": "Front porch window, side",
+  "generator": "openings",
+  "params": {
+    "facing": "W",
+    "items": [
+      {
+        "kind": "window",
+        "at": 1.206,
+        "sill": 1.094,
+        "head": 4.054,
+        "width": 0.838
+      }
+    ]
+  },
+  "position": [
+    0.0,
+    12.776,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1888,
+  "valid_to": 2008,
+  "claims": [
+    "c-openings-1888",
+    "c-windows-plan",
+    "c-porch-windows-heights",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": ""
+}

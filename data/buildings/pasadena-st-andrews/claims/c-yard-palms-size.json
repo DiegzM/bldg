@@ -1,0 +1,15 @@
+{
+  "id": "c-yard-palms-size",
+  "attribute": "south-west yard.palm height_m",
+  "value": 9,
+  "valid_from": 1998,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "chrid_2017"
+  ],
+  "locator": null,
+  "method": "scaled from the aisle eaves (7.9 m) in photo 4",
+  "derived_from": [],
+  "note": ""
+}

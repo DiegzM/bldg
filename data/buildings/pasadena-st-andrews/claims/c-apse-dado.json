@@ -1,0 +1,16 @@
+{
+  "id": "c-apse-dado",
+  "attribute": "apse.lower wall",
+  "value": "a band of red-brown marble about 3.4 m high under the yellow facing",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline; height taken against the canopy columns",
+  "derived_from": [],
+  "note": ""
+}

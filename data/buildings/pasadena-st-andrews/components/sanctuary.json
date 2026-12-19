@@ -1,0 +1,69 @@
+{
+  "id": "sanctuary",
+  "name": "Sanctuary floor and steps",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          0.3,
+          0.6,
+          0.4,
+          8.6,
+          14.9,
+          0.9
+        ]
+      },
+      {
+        "tube": [
+          0.3,
+          7.75,
+          0.4,
+          0.9,
+          5.28,
+          5.28,
+          32
+        ]
+      },
+      {
+        "box": [
+          8.6,
+          0.6,
+          0.4,
+          9.0,
+          14.9,
+          0.73
+        ]
+      },
+      {
+        "box": [
+          9.0,
+          0.6,
+          0.4,
+          9.4,
+          14.9,
+          0.57
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "claims": [
+    "c-built",
+    "c-sanctuary",
+    "c-finish-marble"
+  ],
+  "replaces": null,
+  "note": "",
+  "build_note": "Grey: the photos show dark green and black marble that reflects the lamps, so no single tone was sampled."
+}

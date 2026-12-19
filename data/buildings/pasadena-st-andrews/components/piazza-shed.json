@@ -1,0 +1,33 @@
+{
+  "id": "piazza-shed",
+  "name": "Piazza service block",
+  "generator": "volume",
+  "params": {
+    "width": 4.6,
+    "depth": 4.4,
+    "height": 2.5
+  },
+  "position": [
+    7.4,
+    31.6,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 2011,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-piazza",
+    "c-shed",
+    "c-shed-size",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": "A small block at the west end, with a kitchen for events."
+}

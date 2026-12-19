@@ -1,0 +1,27 @@
+{
+  "id": "storage-north",
+  "name": "Storage room, east side",
+  "generator": "volume",
+  "params": {
+    "width": 2.595,
+    "depth": 3.151,
+    "height": 2.621
+  },
+  "position": [
+    7.413,
+    -8.662,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1925,
+  "valid_to": 2008,
+  "claims": [
+    "c-storage",
+    "c-storage-date",
+    "c-wrap-size",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": ""
+}

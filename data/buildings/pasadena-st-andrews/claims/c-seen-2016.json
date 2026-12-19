@@ -1,0 +1,16 @@
+{
+  "id": "c-seen-2016",
+  "attribute": "fittings.first seen",
+  "value": "1928-2016",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "bracketed",
+  "sources": [
+    "parish_history",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Photographed in 2016. No source gives its own date, so the model uses the opening year, the earliest possible"
+}

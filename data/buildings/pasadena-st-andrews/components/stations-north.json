@@ -1,0 +1,126 @@
+{
+  "id": "stations-north",
+  "name": "Stations, north side",
+  "generator": "wall",
+  "params": {
+    "facing": "S",
+    "length": 43.55,
+    "height": 2.2,
+    "thickness": 0.05,
+    "openings": [
+      {
+        "kind": "open",
+        "at": 1.675,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 5.025,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 8.375,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 11.725,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 15.075,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 18.425,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 21.775,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 25.125,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 28.475,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 31.825,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 35.175,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 38.525,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      },
+      {
+        "kind": "open",
+        "at": 41.875,
+        "sill": 0,
+        "head": 0.92,
+        "width": 2.52
+      }
+    ]
+  },
+  "position": [
+    1.0,
+    14.84,
+    6.9
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1935,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "color": {
+    "claim": "c-color-stations"
+  },
+  "claims": [
+    "c-stations",
+    "c-stations-place",
+    "c-finish-inside",
+    "c-color-stations"
+  ],
+  "replaces": null,
+  "note": "The fourteen Stations of the Cross, painted by Carlo Wostry as one long band."
+}

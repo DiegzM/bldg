@@ -1,0 +1,17 @@
+{
+  "id": "c-rear-rooms-size",
+  "attribute": "rear_rooms.size",
+  "value": "43 ft 5 in x 10 ft 4 in; walls modeled up to the roof, 12.1 ft; roof 12.4 to 13.05 ft above the floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03",
+    "habs_sheet_04",
+    "habs_sheet_05"
+  ],
+  "locator": "plan, section C-C, south elevation",
+  "method": "scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": ""
+}

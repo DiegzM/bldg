@@ -1,0 +1,17 @@
+{
+  "id": "c-roof-pitch",
+  "attribute": "roof.pitch_deg",
+  "value": 43.7,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_04",
+    "habs_sheet_06",
+    "habs_sheet_07"
+  ],
+  "locator": "gables",
+  "method": "scaled off the drawing against its graphic scale; mean of 12 slopes, range 43.2 to 44.4",
+  "derived_from": [],
+  "note": "About 11 1/2 in 12"
+}

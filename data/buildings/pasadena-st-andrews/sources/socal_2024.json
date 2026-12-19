@@ -1,0 +1,21 @@
+{
+  "id": "socal_2024",
+  "url": "https://socallandmarks.com/index.php/2024/11/10/st-andrew-church/",
+  "title": "SoCal Landmarks 2024: exterior, aerial and interior photos",
+  "kind": "photo",
+  "note": "Ten large photos, with views from above the roofs.",
+  "archive_url": null,
+  "sha256": "168b67a28a625ddffa3e3ddeca53e2e50b292103bd86dc9698d054a1d3df77a3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150229,
+    "lon": -118.148534,
+    "heading_deg": 310,
+    "shows": "from the air above the south-east corner; others from the south-west, the north-east and inside",
+    "approximate": true
+  }
+}

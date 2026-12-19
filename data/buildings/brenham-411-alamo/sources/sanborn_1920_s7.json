@@ -1,0 +1,14 @@
+{
+  "id": "sanborn_1920_s7",
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403m:g4034m:g4034bm:g4034bm_g084421920:08442_1920-0007/full/pct:25/0/default.jpg",
+  "title": "Sanborn map 1920: Brenham, August, sheet 7 (Library of Congress)",
+  "kind": "map",
+  "note": "Same house, same three porches as 1912. Block 67, printed house number 609.",
+  "archive_url": null,
+  "sha256": "a181101406aa7248f65ebd494cc09d4d357c0bb5369b2a24477744510b08068d",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-15",
+  "last_checked": "2026-12-15",
+  "status": "ok",
+  "fail_count": 0
+}

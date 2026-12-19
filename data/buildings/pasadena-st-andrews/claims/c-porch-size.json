@@ -1,0 +1,16 @@
+{
+  "id": "c-porch-size",
+  "attribute": "front porch.arch_width_m",
+  "value": 3.0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_se_2016",
+    "commons_front_2008"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": ""
+}

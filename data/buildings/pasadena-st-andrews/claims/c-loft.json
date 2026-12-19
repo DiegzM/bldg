@@ -1,0 +1,15 @@
+{
+  "id": "c-loft",
+  "attribute": "choir loft.front_height_m",
+  "value": 9.5,
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": "Faced in yellow marble, with three doors below"
+}

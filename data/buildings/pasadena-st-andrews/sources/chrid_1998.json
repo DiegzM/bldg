@@ -1,0 +1,21 @@
+{
+  "id": "chrid_1998",
+  "url": "https://pasadena.cfwebtools.com/search.cfm?display=PDF&dpr_id=3971",
+  "title": "State survey sheet 2000: photo of the south side, 1998",
+  "kind": "photo",
+  "note": "One black-and-white photo dated 11 May 1998: tower, nave windows and palms from the south. Also names the builder.",
+  "archive_url": null,
+  "sha256": "df86330314708531861bb7f267f5663042dd11e916fe550673d6ce5c1c3348f4",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150094,
+    "lon": -118.149294,
+    "heading_deg": 20,
+    "shows": "south side and tower",
+    "approximate": true
+  }
+}

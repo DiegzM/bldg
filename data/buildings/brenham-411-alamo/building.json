@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "brenham-411-alamo",
+  "name": "Reichardt-Schuerenburg House",
+  "address": "411 W Alamo St, Brenham, TX",
+  "type": "house",
+  "place": {
+    "city": "Brenham",
+    "region": "TX",
+    "country": "US"
+  },
+  "tags": [
+    "victorian",
+    "frame"
+  ],
+  "status_today": "gone",
+  "location": null,
+  "not_confused_with": [
+    {
+      "name": "F. W. Schuerenberg House",
+      "address": "503 W Alamo St, Brenham, TX",
+      "why": "the famous turreted Queen Anne house two lots west of where this one stood; a different, later and larger house"
+    }
+  ],
+  "summary": "A one-story Victorian frame house, built for a merchant in 1888 and gone by 2008. The model follows drawings made in 1995 and shows how the house changed over the years.",
+  "orientation": "front facade faces north (plan north, onto W Alamo St; true bearing is roughly north-northwest). Model axes follow the house: +Y is its front, +X its east side; the origin is the south-west corner of the front range",
+  "notes": "Five-bay, one-story Victorian frame house built for the merchant Ernest Reichardt in 1888. HABS TX-3413, drawn in 1995. The lot slopes; the model stands on level ground.",
+  "open_questions": [
+    "When were the rear porch, hall and dressing addition closed in? Sheet 1 puts the family room and the dressing addition after the 1920s work, without a year, and does not mention the hall. All are on the 1995 plan. The model uses the earliest plausible years.",
+    "What was the 1925 work? The record gives only the year; the model assumes it was the wraparound porch.",
+    "Did the rear rooms have openings in their west wall? Sheet 7 draws windows and a door there, sheet 3 draws a solid wall. The model follows sheet 3.",
+    "How was the kitchen enlarged in the 1920s? The outline of the rear block is the same on the 1920 map and the 1995 plan.",
+    "Which siding is it? Sheet 1 says clapboard, the materials list on sheet 6 says shiplap.",
+    "What did the house look like between 1888 and 1912? No Sanborn edition before October 1912 draws this lot.",
+    "When did the house number change from 609 (maps of 1912 and 1920) to 411?",
+    "When were the three chimneys cut down, and how tall were they?",
+    "Is it Schuerenburg or Schuerenberg? The HABS record title says -burg. The text on sheet 1 and the National Register file for 503 W Alamo say -berg.",
+    "Was the house demolished or moved, and in which year between 1995 and 2008? No record of either was found.",
+    "Where exactly did the house stand? The OpenStreetMap address point for 411 W Alamo (30.1656416, -96.4025772) is only a lot-level hint. The model origin (south-west corner of the front range) needs a parcel map or a sharper aerial; then set location, with its bearing and accuracy."
+  ],
+  "searched": [
+    {
+      "where": "Library of Congress, HABS TX-3413",
+      "query": "record, data pages, 11 drawings",
+      "result": "all opened; the data pages are only a cover sheet; sheets 1 to 7 give the history, plan, elevations and sections; sheets 8 to 11 are interior and trim details",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Library of Congress, Sanborn maps, Brenham 1885, 1891, 1896, 1901, 1906",
+      "query": "lot of 411 W Alamo, south side, east of Jackson St",
+      "result": "key maps show the lot outside the mapped area in all five editions",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Library of Congress, Sanborn maps, Brenham 1912 and 1920",
+      "query": "same lot",
+      "result": "found: 1912 sheet 5 and 1920 sheet 7, block 67, printed number 609; same outline and same three porches",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Library of Congress, Sanborn maps, Brenham 1931 and 1947",
+      "query": "same lot",
+      "result": "catalogued but not online; other libraries not tried; these could date the enclosures",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "UT Austin, five Brenham sheet links from the project notes",
+      "query": "check-links",
+      "result": "all return 404; replaced by the Library of Congress copies",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Texas Geographic Information Office, aerial photos 1981 to 2022",
+      "query": "the lot east of 503 W Alamo",
+      "result": "house present in 1996; lot empty in 2008, 2010, 2012, 2015, 2018 and 2022; 1981 too blurred and 2004 too leafy to tell",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Web search, city Historic Preservation Board packets of 2021 and 2026",
+      "query": "Reichardt-Schuerenburg House demolished or moved",
+      "result": "nothing found",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Washington County Appraisal District and city demolition permits",
+      "query": "411 W Alamo",
+      "result": "not tried; these could give the year",
+      "date": "2026-12-15"
+    },
+    {
+      "where": "Texas Geographic Information Office, 1996 aerial (1 m infrared)",
+      "query": "find the roof corner of the house to pin the model origin",
+      "result": "too blurred to tell the house from its trees and neighbors; 2008 shows bare ground. Location left null",
+      "date": "2026-12-18"
+    }
+  ],
+  "ended": "The house is gone. An aerial photo of 1996 shows it, and one of 2008 shows bare ground in its place. Whether it was demolished or moved is not known."
+}

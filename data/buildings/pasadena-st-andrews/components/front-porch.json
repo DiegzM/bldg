@@ -1,0 +1,116 @@
+{
+  "id": "front-porch",
+  "name": "Front porch",
+  "generator": "wall",
+  "params": {
+    "facing": "E",
+    "length": 21.65,
+    "height": 9.5,
+    "thickness": 0.5,
+    "openings": [
+      {
+        "kind": "open",
+        "at": 1.65,
+        "sill": 0,
+        "head": 5.1,
+        "width": 2.9
+      },
+      {
+        "kind": "open",
+        "at": 5.95,
+        "sill": 0,
+        "head": 5.1,
+        "width": 3.0
+      },
+      {
+        "kind": "open",
+        "at": 10.25,
+        "sill": 0,
+        "head": 5.1,
+        "width": 3.0
+      },
+      {
+        "kind": "open",
+        "at": 14.55,
+        "sill": 0,
+        "head": 5.1,
+        "width": 3.0
+      },
+      {
+        "kind": "open",
+        "at": 18.85,
+        "sill": 0,
+        "head": 5.1,
+        "width": 3.0
+      },
+      {
+        "kind": "window",
+        "at": 1.65,
+        "sill": 6.6,
+        "head": 8.3,
+        "width": 0.9,
+        "bars": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 5.95,
+        "sill": 6.6,
+        "head": 8.3,
+        "width": 0.9,
+        "bars": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 14.55,
+        "sill": 6.6,
+        "head": 8.3,
+        "width": 0.9,
+        "bars": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "window",
+        "at": 18.85,
+        "sill": 6.6,
+        "head": 8.3,
+        "width": 0.9,
+        "bars": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "position": [
+    53.1,
+    -2.05,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-porch",
+    "c-porch-look",
+    "c-porch-size",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": ""
+}

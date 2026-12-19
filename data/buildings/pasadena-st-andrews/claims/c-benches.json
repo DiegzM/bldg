@@ -1,0 +1,15 @@
+{
+  "id": "c-benches",
+  "attribute": "benches.place",
+  "value": "stone benches between the trees, facing the walk",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "parish_piazza"
+  ],
+  "locator": "evening photo: two can be seen",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

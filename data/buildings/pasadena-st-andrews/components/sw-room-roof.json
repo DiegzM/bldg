@@ -1,0 +1,36 @@
+{
+  "id": "sw-room-roof",
+  "name": "South-west room roof",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 8.7,
+    "depth": 3.5,
+    "pitch_deg": 8,
+    "high": "N",
+    "overhang": 0.2,
+    "filled": false
+  },
+  "position": [
+    1.7,
+    -8,
+    4.5
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-sw",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ],
+  "replaces": null,
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-hall-door",
+  "attribute": "hall.door",
+  "value": "sliding door, 8 ft 0 in wide, 6.6 ft high",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03",
+    "habs_sheet_07"
+  ],
+  "locator": "plan, west string; west elevation",
+  "method": "width is printed; height is scaled off the drawing against its graphic scale",
+  "derived_from": [],
+  "note": ""
+}

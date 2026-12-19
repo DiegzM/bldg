@@ -1,0 +1,15 @@
+{
+  "id": "c-plan-scaled",
+  "attribute": "measured_on_the_plan",
+  "value": "dining room, kitchen north and west parlor south window positions; front steps 7 ft 4 in wide",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_sheet_03"
+  ],
+  "locator": "plan",
+  "method": "scaled off the drawing against its graphic scale; the plan prints no dimension for these",
+  "derived_from": [],
+  "note": ""
+}

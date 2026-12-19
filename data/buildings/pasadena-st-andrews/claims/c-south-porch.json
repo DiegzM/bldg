@@ -1,0 +1,16 @@
+{
+  "id": "c-south-porch",
+  "attribute": "south porch.outline",
+  "value": "8.5 m by 3.3 m",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lidar_2016",
+    "la_county"
+  ],
+  "locator": null,
+  "method": "measured from the 2016 laser scan; straight edges repeat within about 3 cm, walls under an eave within about 30 cm",
+  "derived_from": [],
+  "note": ""
+}

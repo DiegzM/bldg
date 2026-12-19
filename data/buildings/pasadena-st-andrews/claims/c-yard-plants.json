@@ -1,0 +1,16 @@
+{
+  "id": "c-yard-plants",
+  "attribute": "south-west yard.plants",
+  "value": "a palm, a tall dark tree and shrubs",
+  "valid_from": 1998,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chrid_2017",
+    "chrid_1998"
+  ],
+  "locator": "photo 4 of 2017; palms at the left of the 1998 photo",
+  "method": null,
+  "derived_from": [],
+  "note": "Two palms stand here in the 1998 photo; the model shows the 2017 planting for every year"
+}

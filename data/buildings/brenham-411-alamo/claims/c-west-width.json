@@ -1,0 +1,15 @@
+{
+  "id": "c-west-width",
+  "attribute": "west_wing.width_m",
+  "value": 8.56,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_03"
+  ],
+  "locator": "north string: 54'-3\" less 26'-2\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

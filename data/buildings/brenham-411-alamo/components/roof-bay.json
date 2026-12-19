@@ -1,0 +1,47 @@
+{
+  "id": "roof-bay",
+  "name": "Parlor bay roof",
+  "generator": "roof",
+  "params": {
+    "type": "gable",
+    "width": 3.365,
+    "depth": {
+      "claim": "c-module"
+    },
+    "pitch_deg": {
+      "claim": "c-roof-pitch"
+    },
+    "ridge": "x",
+    "overhang": {
+      "claim": "c-roof-overhang"
+    },
+    "rake_start": 0,
+    "rake_end": {
+      "claim": "c-roof-rake"
+    }
+  },
+  "position": [
+    2.756,
+    4.851,
+    {
+      "claim": "c-wall-height"
+    }
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1888,
+  "valid_to": 2008,
+  "claims": [
+    "c-massing-1888",
+    "c-roof-form",
+    "c-roof-pitch",
+    "c-roof-overhang",
+    "c-roof-rake",
+    "c-wall-height",
+    "c-module",
+    "c-bay-depth",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": "",
+  "build_note": "Its length is typed in, not linked: edit it by hand if the cited bay depth changes."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "chapel-sw-roof",
+  "name": "South chapel, west roof",
+  "generator": "roof",
+  "params": {
+    "type": "hip",
+    "width": 5.5,
+    "depth": 4.9,
+    "pitch_deg": 22,
+    "ridge": "y",
+    "overhang": 0.3,
+    "hip_ends": "start"
+  },
+  "position": [
+    10.4,
+    -9.4,
+    7.2
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-chapels",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ],
+  "replaces": null,
+  "note": ""
+}

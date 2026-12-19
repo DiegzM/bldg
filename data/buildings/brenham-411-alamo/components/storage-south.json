@@ -1,0 +1,27 @@
+{
+  "id": "storage-south",
+  "name": "Storage room, rear",
+  "generator": "volume",
+  "params": {
+    "width": 5.613,
+    "depth": 2.564,
+    "height": 2.621
+  },
+  "position": [
+    4.394,
+    -11.227,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1925,
+  "valid_to": 2008,
+  "claims": [
+    "c-storage",
+    "c-storage-date",
+    "c-wrap-size",
+    "c-floor-height",
+    "c-gone"
+  ],
+  "replaces": null,
+  "note": ""
+}

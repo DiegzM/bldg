@@ -1,0 +1,16 @@
+{
+  "id": "c-lamps",
+  "attribute": "chandeliers.layout",
+  "value": "two rows, bronze, on chains",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "socal_2024",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": "About five in each row"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-bay-depth",
+  "attribute": "parlor_bay.projection_m",
+  "value": 0.61,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_sheet_03"
+  ],
+  "locator": "north string",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

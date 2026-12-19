@@ -1,0 +1,16 @@
+{
+  "id": "c-piazza",
+  "attribute": "piazza.built",
+  "value": "2010-2016",
+  "valid_from": 2011,
+  "valid_to": null,
+  "level": "bracketed",
+  "sources": [
+    "air_2010",
+    "parish_piazza"
+  ],
+  "locator": "tree garden on the picture of 8 May 2010; piazza photos on the parish site by November 2016",
+  "method": null,
+  "derived_from": [],
+  "note": "The model uses the earliest possible year"
+}

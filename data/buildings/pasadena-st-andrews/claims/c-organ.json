@@ -1,0 +1,15 @@
+{
+  "id": "c-organ",
+  "attribute": "organ.pipes",
+  "value": "two stepped groups between the windows",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "scaled from photos against the laser-scanned outline",
+  "derived_from": [],
+  "note": ""
+}

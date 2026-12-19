@@ -1,0 +1,32 @@
+{
+  "id": "nw-wing",
+  "name": "North-west wing",
+  "generator": "volume",
+  "params": {
+    "width": 13,
+    "depth": 23,
+    "height": 8.3
+  },
+  "position": [
+    -6.3,
+    20,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-nw-date",
+    "c-nw-wing",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "replaces": null,
+  "note": "Joined to the church at the back. When it was built is not known."
+}

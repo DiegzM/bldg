@@ -1,0 +1,72 @@
+{
+  "id": "ambo",
+  "name": "Pulpit",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          7.1,
+          1.5,
+          0.9,
+          8.3,
+          2.9,
+          1.0
+        ]
+      },
+      {
+        "taper": [
+          7.3,
+          1.7,
+          1.0,
+          8.1,
+          2.7,
+          1.25,
+          0.12
+        ]
+      },
+      {
+        "box": [
+          7.2,
+          1.6,
+          1.25,
+          8.2,
+          2.8,
+          2.15
+        ]
+      },
+      {
+        "box": [
+          7.15,
+          1.55,
+          2.15,
+          8.25,
+          2.85,
+          2.23
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "claims": [
+    "c-seen-2016",
+    "c-ambo",
+    "c-finish-marble",
+    "c-color-white"
+  ],
+  "replaces": null,
+  "note": "",
+  "color": {
+    "claim": "c-color-white"
+  }
+}
