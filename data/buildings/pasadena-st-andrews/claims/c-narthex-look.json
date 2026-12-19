@@ -1,0 +1,16 @@
+{
+  "id": "c-narthex-look",
+  "attribute": "narthex.look",
+  "value": "flat pilasters between the arches, a raised ring round each arch, a dentil cornice under the roof, pierced grilles in the small windows",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_front_2008",
+    "maitai_2016"
+  ],
+  "locator": "east front, ground floor",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

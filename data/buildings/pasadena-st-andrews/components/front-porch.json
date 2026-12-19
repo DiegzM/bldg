@@ -13,35 +13,55 @@
         "at": 1.65,
         "sill": 0,
         "head": 5.1,
-        "width": 2.9
+        "width": 2.9,
+        "surround": [
+          0.3,
+          0.06
+        ]
       },
       {
         "kind": "open",
         "at": 5.95,
         "sill": 0,
         "head": 5.1,
-        "width": 3.0
+        "width": 3.0,
+        "surround": [
+          0.3,
+          0.06
+        ]
       },
       {
         "kind": "open",
         "at": 10.25,
         "sill": 0,
         "head": 5.1,
-        "width": 3.0
+        "width": 3.0,
+        "surround": [
+          0.3,
+          0.06
+        ]
       },
       {
         "kind": "open",
         "at": 14.55,
         "sill": 0,
         "head": 5.1,
-        "width": 3.0
+        "width": 3.0,
+        "surround": [
+          0.3,
+          0.06
+        ]
       },
       {
         "kind": "open",
         "at": 18.85,
         "sill": 0,
         "head": 5.1,
-        "width": 3.0
+        "width": 3.0,
+        "surround": [
+          0.3,
+          0.06
+        ]
       },
       {
         "kind": "window",
@@ -49,9 +69,13 @@
         "sill": 6.6,
         "head": 8.3,
         "width": 0.9,
-        "bars": [
-          3,
-          4
+        "grille": [
+          4,
+          7
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -60,9 +84,13 @@
         "sill": 6.6,
         "head": 8.3,
         "width": 0.9,
-        "bars": [
-          3,
-          4
+        "grille": [
+          4,
+          7
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -71,9 +99,13 @@
         "sill": 6.6,
         "head": 8.3,
         "width": 0.9,
-        "bars": [
-          3,
-          4
+        "grille": [
+          4,
+          7
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -82,9 +114,13 @@
         "sill": 6.6,
         "head": 8.3,
         "width": 0.9,
-        "bars": [
-          3,
-          4
+        "grille": [
+          4,
+          7
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       }
     ]
@@ -98,18 +134,21 @@
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-walls"
+    "claim": "c-finish-narthex"
   },
   "color": {
     "claim": "c-color-walls"
   },
   "claims": [
     "c-built",
+    "c-color-walls",
+    "c-finish-narthex",
+    "c-grille-count",
+    "c-grilles",
+    "c-narthex-look",
     "c-porch",
     "c-porch-look",
-    "c-porch-size",
-    "c-finish-walls",
-    "c-color-walls"
+    "c-porch-size"
   ],
   "replaces": null,
   "note": ""

@@ -13,7 +13,8 @@
     "pitch_deg": {
       "claim": "c-tower-pitch"
     },
-    "overhang": 0.45
+    "overhang": 0.45,
+    "cap": 0.12
   },
   "position": [
     45.1,
@@ -33,11 +34,12 @@
   },
   "claims": [
     "c-built",
-    "c-tower-side",
-    "c-tower-pitch",
-    "c-tower-height",
+    "c-color-roofs",
     "c-finish-roofs",
-    "c-color-roofs"
+    "c-ridge-tiles",
+    "c-tower-height",
+    "c-tower-pitch",
+    "c-tower-side"
   ],
   "replaces": null,
   "note": ""

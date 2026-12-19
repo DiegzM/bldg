@@ -23,9 +23,13 @@
         "sill": 12.3,
         "head": 16.6,
         "width": 1.75,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -34,9 +38,13 @@
         "sill": 12.3,
         "head": 16.6,
         "width": 1.75,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -45,9 +53,13 @@
         "sill": 12.3,
         "head": 16.6,
         "width": 1.75,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -116,17 +128,19 @@
   },
   "claims": [
     "c-built",
+    "c-color-inside",
+    "c-color-walls",
+    "c-doors",
+    "c-finish-walls",
     "c-form",
     "c-front",
     "c-front-size",
-    "c-doors",
+    "c-grille-count",
+    "c-grilles",
+    "c-nave-height",
     "c-nave-pitch",
     "c-nave-width",
-    "c-nave-height",
-    "c-wall-thick",
-    "c-color-inside",
-    "c-finish-walls",
-    "c-color-walls"
+    "c-wall-thick"
   ],
   "replaces": null,
   "note": "The drawing of 1927 shows more windows than were built."

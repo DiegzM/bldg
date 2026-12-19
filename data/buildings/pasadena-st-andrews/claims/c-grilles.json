@@ -1,0 +1,16 @@
+{
+  "id": "c-grilles",
+  "attribute": "windows.grille",
+  "value": "the arched windows are filled with pierced screens of small openings, not plain glass",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_front_2008",
+    "commons_se_2016"
+  ],
+  "locator": "front gable windows, narthex windows, clerestory windows",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

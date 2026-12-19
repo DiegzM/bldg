@@ -275,7 +275,7 @@ def validate(data):
         # 10. surface and color
         for key, rule, good, fix in (
                 ("finish", "finish", lambda v: v in SURFACES, f"use one of: {', '.join(SURFACES)}"),
-                ("color", "finish", lambda v: re.fullmatch(r"#[0-9a-fA-F]{6}", str(v)), "write the color as #rrggbb, from a source that shows or states it")):
+                ("color", "finish", lambda v: re.fullmatch(r"#[0-9a-fA-F]{6}", str(v)), "write the color as #rrggbb, from a cited color photo or guessed from the style (say which in method)")):
             v = c.get(key)
             if v is None:
                 continue

@@ -107,9 +107,13 @@
         "sill": 6.1,
         "head": 10.2,
         "width": 1.8,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -118,9 +122,13 @@
         "sill": 6.1,
         "head": 10.2,
         "width": 1.8,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -129,9 +137,13 @@
         "sill": 6.1,
         "head": 10.2,
         "width": 1.8,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -140,9 +152,13 @@
         "sill": 6.1,
         "head": 10.2,
         "width": 1.8,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -151,9 +167,13 @@
         "sill": 6.1,
         "head": 10.2,
         "width": 1.8,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       },
       {
@@ -162,9 +182,13 @@
         "sill": 6.1,
         "head": 10.2,
         "width": 1.8,
-        "bars": [
-          4,
-          7
+        "grille": [
+          6,
+          11
+        ],
+        "surround": [
+          0.14,
+          0.05
         ]
       }
     ],
@@ -187,18 +211,20 @@
   },
   "claims": [
     "c-built",
-    "c-form",
-    "c-nave-length",
-    "c-nave-width",
-    "c-nave-height",
     "c-clerestory",
     "c-clerestory-size",
+    "c-color-inside",
+    "c-color-walls",
     "c-columns",
     "c-columns-size",
-    "c-wall-thick",
-    "c-color-inside",
     "c-finish-walls",
-    "c-color-walls"
+    "c-form",
+    "c-grille-count",
+    "c-grilles",
+    "c-nave-height",
+    "c-nave-length",
+    "c-nave-width",
+    "c-wall-thick"
   ],
   "replaces": null,
   "note": ""

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-clock-panel",
+  "attribute": "color.clock_panel",
+  "value": "#dcc6a4",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_front_2008"
+  ],
+  "locator": null,
+  "method": "sampled from the sunlit panel behind the east dial, darkened as for the walls",
+  "derived_from": [],
+  "note": ""
+}

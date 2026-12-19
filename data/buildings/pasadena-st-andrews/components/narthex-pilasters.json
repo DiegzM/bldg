@@ -1,0 +1,41 @@
+{
+  "id": "narthex-pilasters",
+  "name": "Narthex pilasters",
+  "generator": "pilasters",
+  "params": {
+    "facing": "E",
+    "height": 9.0,
+    "at": [
+      3.8,
+      8.1,
+      12.4,
+      16.7
+    ],
+    "width": 0.75,
+    "depth": 0.12,
+    "capital": 0.35,
+    "base": 0.4
+  },
+  "position": [
+    53.1,
+    -2.05,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1928,
+  "valid_to": null,
+  "replaces": null,
+  "note": "",
+  "finish": {
+    "claim": "c-finish-narthex"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-narthex-look",
+    "c-finish-narthex",
+    "c-color-walls"
+  ]
+}

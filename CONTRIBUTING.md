@@ -38,6 +38,7 @@ All data is in `data/buildings/<id>/`, one JSON file per record. Every field and
 ## 4. The rules that matter
 - **Links only.** Never copy a source into the repo, and never cite one you have not opened.
 - **Every fact has a level**, and guesses say what rule they follow.
+- **Detail is the goal, guesses included.** Where the sources run out, a detailed guess labeled `guessed` is better than a blank wall; anyone can correct it later.
 - **A location is exact or `null`.** Never use a search result as the pin.
 - **One building, or one topic, per pull request.**
 

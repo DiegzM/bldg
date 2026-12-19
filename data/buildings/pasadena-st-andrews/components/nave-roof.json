@@ -16,7 +16,8 @@
     "overhang": 0.4,
     "rake_start": 0.35,
     "rake_end": 0.35,
-    "filled": false
+    "filled": false,
+    "cap": 0.12
   },
   "position": [
     0,
@@ -36,13 +37,14 @@
   },
   "claims": [
     "c-built",
-    "c-form",
-    "c-nave-length",
-    "c-nave-width",
-    "c-nave-pitch",
-    "c-nave-height",
+    "c-color-roofs",
     "c-finish-roofs",
-    "c-color-roofs"
+    "c-form",
+    "c-nave-height",
+    "c-nave-length",
+    "c-nave-pitch",
+    "c-nave-width",
+    "c-ridge-tiles"
   ],
   "replaces": null,
   "note": ""

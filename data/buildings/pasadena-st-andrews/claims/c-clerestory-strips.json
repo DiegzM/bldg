@@ -1,0 +1,15 @@
+{
+  "id": "c-clerestory-strips",
+  "attribute": "clerestory.strips",
+  "value": "plain vertical strips between the clerestory windows",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_se_2016"
+  ],
+  "locator": null,
+  "method": "thin vertical lines between the windows in the photo; they could be downspouts rather than strips",
+  "derived_from": [],
+  "note": ""
+}

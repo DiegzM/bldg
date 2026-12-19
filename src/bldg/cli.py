@@ -180,9 +180,11 @@ def build(args, building_id):
 
 
 def code_hash():
-    """Hash of the Blender code, so changing a generator makes every model out of date."""
+    """Hash of the code that draws the models (generators and textures), so changing it makes every model out of date."""
     h = hashlib.sha256()
-    for path in sorted(p for p in (Path(__file__).parent / "blender").rglob("*") if p.is_file() and p.suffix != ".pyc" and "__pycache__" not in p.parts):
+    here = Path(__file__).parent
+    code = [p for p in (here / "blender").rglob("*") if p.is_file() and p.suffix != ".pyc" and "__pycache__" not in p.parts]
+    for path in sorted(code + [here / "surfaces.py"]):
         h.update(path.name.encode())
         h.update(path.read_bytes())
     return h.hexdigest()

@@ -10,7 +10,7 @@ or stair that touches the building, `high` is the upper side of a shed roof.
 import inspect
 import math
 
-from ..surfaces import PIXELS, SURFACES, pixels
+from ..surfaces import PIXELS, SURFACES, normals, pixels
 
 try:
     import bpy
@@ -61,6 +61,20 @@ class Shape:
             self.wraps[first + i] = {start + i: (u, z0), start + j: (u + step, z0), start + sides + j: (u + step, z1), start + sides + i: (u, z1)}
         self.solid([(x + radius * c, y + radius * s, z0) for c, s in ring],
                    [(x + top * c, y + top * s, z1) for c, s in ring], mat)
+
+    def rod(self, p, q, radius, mat, sides=8, flat=False):
+        """A round bar from point p to point q: ridge tiles, pipes, rails. `flat` keeps only the upper half (a ridge cap)."""
+        axis = [b - a for a, b in zip(p, q)]
+        length = math.sqrt(sum(c * c for c in axis)) or 1
+        axis = [c / length for c in axis]
+        helper = (0, 0, 1) if abs(axis[2]) < 0.9 else (1, 0, 0)
+        side = [axis[1] * helper[2] - axis[2] * helper[1], axis[2] * helper[0] - axis[0] * helper[2], axis[0] * helper[1] - axis[1] * helper[0]]
+        n = math.sqrt(sum(c * c for c in side))
+        side = [c / n for c in side]
+        up = [axis[1] * side[2] - axis[2] * side[1], axis[2] * side[0] - axis[0] * side[2], axis[0] * side[1] - axis[1] * side[0]]
+        angles = [math.pi * i / sides for i in range(sides + 1)] if flat else [2 * math.pi * i / sides for i in range(sides)]
+        ring = [[radius * (math.cos(a) * side[k] + math.sin(a) * up[k]) for k in range(3)] for a in angles]
+        self.solid([tuple(p[k] + r[k] for k in range(3)) for r in ring], [tuple(q[k] + r[k] for k in range(3)) for r in ring], mat)
 
     def turn(self, side, width, depth, start=0):
         """Parts below are drawn with the building on their north side. Turn them to `side`."""
@@ -161,15 +175,27 @@ def _material(name, finish=None, color=None):
         links.new(texture.outputs["Color"], mix.inputs[6])
         mix.inputs[7].default_value = tone
         links.new(mix.outputs[2], bsdf.inputs["Base Color"])
+        relief = _image(finish, relief=True)
+        if relief:  # joints and overlaps catch the light; glTF exports it as the normal texture
+            bump, normal = nodes.new("ShaderNodeTexImage"), nodes.new("ShaderNodeNormalMap")
+            bump.image = relief
+            links.new(bump.outputs["Color"], normal.inputs["Color"])
+            links.new(normal.outputs["Normal"], bsdf.inputs["Normal"])
     return mat
 
 
-def _image(finish):
-    key = f"bldg_{finish}"
+def _image(finish, relief=False):
+    """The tile for a surface, made once per build. With `relief`, its normal map, or None if the surface is flat."""
+    key = f"bldg_{finish}{'_relief' if relief else ''}"
     image = bpy.data.images.get(key)
     if not image:
-        image = bpy.data.images.new(key, PIXELS, PIXELS)
-        image.pixels.foreach_set(pixels(finish))
+        values = normals(finish) if relief else pixels(finish)
+        if values is None:
+            return None
+        image = bpy.data.images.new(key, PIXELS, PIXELS, is_data=relief)
+        if relief:
+            image.colorspace_settings.name = "Non-Color"
+        image.pixels.foreach_set(values)
         image.pack()
     return image
 
@@ -212,7 +238,7 @@ def volume(s, width, depth, height, base_height=0, rise=0, high="N"):
 
 
 @generator("building", main=("roof", "metal"))
-def roof(s, type, width, depth, pitch_deg, ridge="x", high="N", overhang=0, rake_start=0, rake_end=0, thickness=0.12, filled=True, hip_ends="both"):
+def roof(s, type, width, depth, pitch_deg, ridge="x", high="N", overhang=0, rake_start=0, rake_end=0, thickness=0.12, filled=True, hip_ends="both", cap=0):
     """gable, hip, shed or half-cone over a width x depth plan. Place it at the top of the walls.
 
     `filled` closes the space under a gable or shed roof. Turn it off where a room is open to the rafters.
@@ -223,6 +249,7 @@ def roof(s, type, width, depth, pitch_deg, ridge="x", high="N", overhang=0, rake
     `ridge` is the axis the ridge runs along. `rake_start`/`rake_end` are the gable-end overhangs
     (west/east for ridge x, south/north for ridge y). Where two gables meet, run one to the
     other's ridge and let them interpenetrate: that draws the valleys.
+    `cap` is the radius of half-round tiles laid along the ridge and the hips (about 0.12 for clay tile, 0 for none).
     """
     slope = math.tan(math.radians(pitch_deg))
     if type == "shed":
@@ -250,6 +277,8 @@ def roof(s, type, width, depth, pitch_deg, ridge="x", high="N", overhang=0, rake
         x0, x1 = -rake_start, length + rake_end
         for eave, mid in ((-o, span / 2), (span + o, span / 2)):
             s.slab([(x0, eave, -o * slope), (x1, eave, -o * slope), (x1, mid, rise), (x0, mid, rise)], thickness, "roof")
+        if cap:
+            s.rod((x0, span / 2, rise + thickness), (x1, span / 2, rise + thickness), cap, "roof", flat=True)
     elif type == "hip":
         top, inset, low = rise + thickness, min(span, length) / 2, -o * slope
         eave = [(-o, -o), (length + o, -o), (length + o, span + o), (-o, span + o)]
@@ -260,6 +289,13 @@ def roof(s, type, width, depth, pitch_deg, ridge="x", high="N", overhang=0, rake
             eave[0], eave[3] = (0, -o), (0, span + o)
         ridge_ring = [(near, span / 2), (far, span / 2), (far, span / 2), (near, span / 2)]
         s.solid([(x, y, low) for x, y in eave], [(x, y, top) for x, y in ridge_ring], "roof")
+        if cap:
+            ends = [(near, span / 2, top), (far, span / 2, top)]
+            if far - near > 0.01:
+                s.rod(ends[0], ends[1], cap, "roof", flat=True)
+            hips = {"both": (0, 1, 2, 3), "start": (0, 3), "end": (1, 2)}[hip_ends]
+            for k in hips:
+                s.rod((*eave[k], low + thickness), (ends[0], ends[1], ends[1], ends[0])[k], cap, "roof", flat=True)
     else:
         raise ValueError(f"roof type must be gable, hip, shed or half-cone, not {type!r}")
     if ridge == "y":
@@ -356,6 +392,76 @@ def ornament_strip(s, facing, length, height, brackets=(), bracket_depth=0.4, st
     _onto_wall(s, facing)
 
 
+@generator("building", main=("trim",))
+def cornice(s, facing, length, height=0.6, depth=0.45, blocks="dentil", spacing=0.3, arches=0, returns=(0, 0), rise=0):
+    """A molded cornice along the top of one wall: a band, a row of blocks, a projecting shelf and a cap.
+
+    `blocks` is "dentil" (small close teeth), "modillion" (deeper brackets) or "none". `arches` is the width of each
+    small arch in an arched corbel table hung under the band (Romanesque, Lombard and Mission styles), 0 for none.
+    `returns` turn the cornice back around the corners at the start and the end, by that many meters.
+    With `rise`, it is the raking cornice up both slopes of a gable instead: `length` is the gable's width and `rise`
+    its height, and `position` is the foot of the slopes (put it `height` below the top of the wall).
+    `position` is the outside face of the wall at its south or west end, at the cornice's foot. Works for most
+    classical, Italianate, Romanesque and commercial buildings; set `depth` to how far it sticks out.
+    """
+    if rise:
+        run = length / 2
+        slope = math.hypot(run, rise)
+        cos, sin = run / slope, rise / slope
+        for mirror in (False, True):
+            start = len(s.verts)
+            _cornice_run(s, slope, height, depth, "none", spacing, 0, (0, 0))
+            turned = [(x * cos - z * sin, y, x * sin + z * cos) for x, y, z in s.verts[start:]]
+            s.verts[start:] = [((length - x) if mirror else x, y, z) for x, y, z in turned]
+    else:
+        _cornice_run(s, length, height, depth, blocks, spacing, arches, returns)
+    _onto_wall(s, facing)
+
+
+def _cornice_run(s, length, height, depth, blocks, spacing, arches, returns):
+    """One straight cornice on a south-facing wall, from x = 0 to `length`."""
+    h, d = height, depth
+    layers = ((0, 0.22, 0.08), (0.62, 0.86, d), (0.86, 1.0, d * 1.1))  # band, shelf (corona), cap
+    a, b = -returns[0], length + returns[1]
+    for z0, z1, out in layers:
+        s.box(a - (out if returns[0] else 0), -out, z0 * h, b + (out if returns[1] else 0), 0.02, z1 * h, "trim")
+    s.box(a, -0.1, 0.22 * h, b, 0.02, 0.62 * h, "trim")  # the bed behind the blocks
+    if blocks != "none":
+        reach = d * (0.55 if blocks == "dentil" else 0.9)
+        width = spacing * (0.5 if blocks == "dentil" else 0.32)
+        for k in range(int(length / spacing) + 1):
+            x = (length - int(length / spacing) * spacing) / 2 + k * spacing
+            z0 = 0.4 * h if blocks == "dentil" else 0.24 * h
+            s.box(x - width / 2, -reach, z0, x + width / 2, 0.02, 0.62 * h, "trim")
+    if arches:
+        count = max(1, round(length / arches))
+        step = length / count
+        items = [{"kind": "open", "at": step * (k + 0.5), "sill": 0, "head": step * 0.42, "width": step * 0.7} for k in range(count)]
+        start, first = len(s.verts), len(s.mats)
+        _panel(s, length, step * 0.55, 0.07, items)  # a strip whose lower edge is cut into arches
+        s.verts[start:] = [(x, y - 0.09, z - step * 0.55) for x, y, z in s.verts[start:]]
+        s.mats[first:] = ["trim"] * (len(s.mats) - first)
+
+
+@generator("building")
+def pilasters(s, facing, height, at, width=0.6, depth=0.1, capital=0.3, base=0.3):
+    """Flat pilasters or plain strips on one wall, at the distances listed in `at` (their centers).
+
+    `capital` and `base` are the heights of a slightly wider block at the top and the foot; 0 leaves them out, which
+    gives the plain strips (lesenes) of Romanesque and Mission walls. In the wall's own surface.
+    `position` is the outside face of the wall at its south or west end, at the foot of the pilasters.
+    """
+    for x in at:
+        w = width / 2
+        s.box(x - w, -depth, base, x + w, 0.02, height - capital, "wall")
+        if base:
+            s.box(x - w - 0.05, -depth - 0.05, 0, x + w + 0.05, 0.02, base, "wall")
+        if capital:
+            s.box(x - w - 0.04, -depth - 0.04, height - capital, x + w + 0.04, 0.02, height - capital * 0.35, "wall")
+            s.box(x - w - 0.09, -depth - 0.09, height - capital * 0.35, x + w + 0.09, 0.02, height, "wall")
+    _onto_wall(s, facing)
+
+
 def _onto_wall(s, facing, start=0, at=(0, 0), z0=0):
     """Drawn on a wall that faces south (outside is -y). Distances run east, or north for E/W walls."""
     moves = {"S": lambda x, y: (x, y), "N": lambda x, y: (x, -y), "E": lambda x, y: (-y, x), "W": lambda x, y: (y, x)}
@@ -406,6 +512,34 @@ def _panel(s, length, height, thickness, items, rise=0, end_rise=0, lining=None)
     s.mats += ["wall"] * len(triangles) + [lining or "wall"] * (len(faces) - len(triangles))
 
 
+def _surround(s, it, width, depth=0.08, mat="trim"):
+    """A raised band around one opening on a south-facing wall: an architrave, or the ring of an arch (archivolt).
+
+    Windows get it on all sides; doors and arches that reach the ground only on the sides and over the top.
+    """
+    closed = it["sill"] > 0 or it.get("round") == "full"
+    inner = _outline(it)
+    outer = _outline({**it, "sill": it["sill"] - (width if closed and it.get("round") != "full" else 0)}, width)
+    if len(inner) != len(outer):
+        return
+    if closed and it.get("round") != "full":  # the outlines are open at the bottom: run the band under the sill too
+        inner, outer = inner + [inner[0]], outer + [outer[0]]
+    elif it.get("round") == "full":
+        inner, outer = inner + [inner[0]], outer + [outer[0]]
+    start = len(s.verts)
+    for (ax, az), (bx, bz) in zip(inner, outer):
+        s.verts += [(ax, -depth, az), (bx, -depth, bz), (ax, 0.02, az), (bx, 0.02, bz)]
+    for k in range(len(inner) - 1):
+        a, b = start + 4 * k, start + 4 * (k + 1)
+        s.faces += [(a, b, b + 1, a + 1), (a + 1, b + 1, b + 3, a + 3), (a + 2, b + 2, b, a)]
+        s.mats += [mat] * 3
+    if not closed:  # cap the two feet
+        for k in (0, len(inner) - 1):
+            a = start + 4 * k
+            s.faces.append((a, a + 1, a + 3, a + 2))
+            s.mats.append(mat)
+
+
 def _fill(s, it, depth, inside):
     """What closes one opening: glass with bars, or a door. Kind "open" stays open."""
     if it["kind"] == "open":
@@ -421,15 +555,16 @@ def _fill(s, it, depth, inside):
         s.box(it["at"] - 0.03, y - 0.05, sill, it["at"] + 0.03, y + 0.1, head, "trim")
         s.box(it["at"] - half, y - 0.05, (sill + head) / 2 - 0.03, it["at"] + half, y + 0.1, (sill + head) / 2 + 0.03, "trim")
         return
-    across, up = it.get("bars", (2, 1) if it["kind"] == "door" else (1, 1))
+    across, up = it.get("grille") or it.get("bars", (2, 1) if it["kind"] == "door" else (1, 1))
+    bar = 0.022 if it.get("grille") else 0.035
     for i in range(1, across):
         x = -half + it["width"] * i / across
         top = spring + math.sqrt(max(0, half * half - x * x)) * (head - spring) / half if head > spring else head
-        s.box(it["at"] + x - 0.035, y - 0.05, sill, it["at"] + x + 0.035, y + 0.1, top, "trim")
+        s.box(it["at"] + x - bar, y - 0.05, sill, it["at"] + x + bar, y + 0.1, top, "trim")
     for j in range(1, up):
         z = sill + (head - sill) * j / up
         reach = half if z <= spring else half * math.sqrt(max(0, 1 - ((z - spring) / (head - spring)) ** 2))
-        s.box(it["at"] - reach, y - 0.05, z - 0.035, it["at"] + reach, y + 0.1, z + 0.035, "trim")
+        s.box(it["at"] - reach, y - 0.05, z - bar, it["at"] + reach, y + 0.1, z + bar, "trim")
 
 
 @generator("building")
@@ -441,6 +576,8 @@ def wall(s, facing, length, height, thickness=0.5, openings=(), gable_rise=0, en
     arch and "full" a circle, `bars` [across, up] divides the glass. Openings from z = 0 side by side make an arcade.
     `gable_rise` adds a triangle on top; `end_rise` slopes the top up (or down) toward the north or east end.
     `returns` are the lengths of two plain side walls running back from the start and the end. `inside` is the color of the glass from the room, "~#rrggbb" if it glows, and `lining` the tone of the wall on that side.
+    An opening's `surround` [width, depth] draws a raised frame or arch ring around it, in the wall's own surface;
+    `grille` [across, up] fills it with a lattice of thin bars (pierced screens, leaded lights) instead of `bars`.
     """
     _panel(s, length, height, thickness, openings, gable_rise, end_rise, lining and f"+{lining}")
     for x, back, top in ((0, returns[0], height), (length - thickness, returns[1], height + end_rise)):
@@ -451,16 +588,20 @@ def wall(s, facing, length, height, thickness=0.5, openings=(), gable_rise=0, en
                 s.box(skin, thickness, 0, skin + 0.02, back, top - 0.02, f"+{lining}")
     for it in openings:
         _fill(s, it, thickness * 0.4, inside)
+        if it.get("surround"):
+            _surround(s, it, *it["surround"], mat="wall")
     _onto_wall(s, facing)
 
 
 @generator("building")
-def tower(s, width, depth, height, storeys, thickness=0.7, clock_faces=""):
+def tower(s, width, depth, height, storeys, thickness=0.7, clock_faces="", rings=0.2, corners=0.5):
     """A square campanile. `storeys` go up from the bottom: {"top": z, "kind": ..., "arches": n, "items": [...]}.
 
     kind "plain" is bare wall, "blind" has shallow arched recesses, "open" has arches on colonnettes, "clock" carries
     the dials on the sides named in `clock_faces`. `items` are openings as in `wall`, on the south and east sides.
-    Every storey ends in a cornice on small brackets.
+    A storey's "panel": "#rrggbb" sets a smooth panel of that tone behind its dials or arches.
+    Every storey ends in a cornice on small brackets. `rings` is the width of the raised ring around each arch,
+    `corners` the width of the flat strips (lesenes) that stiffen the corners; 0 leaves either out.
     """
     z0 = 0
     for n, storey in enumerate(storeys):
@@ -482,6 +623,15 @@ def tower(s, width, depth, height, storeys, thickness=0.7, clock_faces=""):
                 _fill(s, it, thickness * 0.4, None)
             if kind == "blind":
                 s.box(local[0]["at"] - 1, 0.16, 0.05, local[-1]["at"] + 1, 0.4, tall * 0.8, "wall")
+            if rings and kind in ("blind", "open"):
+                for it in local:
+                    _surround(s, it, rings, 0.07, "wall")
+            if corners:  # lesenes: flat strips up each corner, stopping under the cornice
+                for x0 in (-cut, length - cut - corners):  # E and W faces start `cut` in: their strips cover the corner
+                    s.box(x0, -0.06, 0, x0 + corners, 0.02, tall - 0.46, "wall")
+            if storey.get("panel") and (kind == "plain" or (kind == "clock" and face in clock_faces)):
+                margin = min(tall, length) * 0.08
+                s.box(corners + margin - cut, -0.03, margin, length - corners - margin - cut, 0.02, tall - 0.46 - margin, storey["panel"])
             if kind == "open":
                 for a, b in zip(local, local[1:]):
                     x, top = (a["at"] + b["at"]) / 2, a["head"] - a["width"] / 2
@@ -510,19 +660,27 @@ def tower(s, width, depth, height, storeys, thickness=0.7, clock_faces=""):
 
 
 def _dial(s, x, z, r):
-    """A clock face on a wall that faces south."""
-    def disc(y0, y1, radius, mat):
-        ring = [(x + radius * math.cos(a), z + radius * math.sin(a)) for a in (2 * math.pi * i / 32 for i in range(32))]
+    """A clock face on a wall that faces south: a light ring, a white face, dark hour marks and hands."""
+    def disc(y0, y1, radius, mat, n=48):
+        ring = [(x + radius * math.cos(a), z + radius * math.sin(a)) for a in (2 * math.pi * i / n for i in range(n))]
         s.solid([(a, y0, b) for a, b in ring], [(a, y1, b) for a, b in ring], mat)
     disc(-0.12, 0.02, r, "trim")
-    disc(-0.15, -0.1, r * 0.88, "metal")
-    disc(-0.17, -0.14, r * 0.5, "trim")
-    disc(-0.18, -0.16, r * 0.44, "metal")
-    for hour in range(12):
+    disc(-0.15, -0.1, r * 0.9, "#f2efe6")
+    disc(-0.16, -0.14, r * 0.62, "#e4e2da")
+    for hour in range(12):  # Roman numerals read as one to four strokes from below
         a = math.pi * hour / 6
-        s.box(x + r * 0.7 * math.sin(a) - 0.05, -0.19, z + r * 0.7 * math.cos(a) - 0.12, x + r * 0.7 * math.sin(a) + 0.05, -0.14, z + r * 0.7 * math.cos(a) + 0.12, "trim")
-    s.box(x - 0.06, -0.24, z - 0.1, x + 0.06, -0.18, z + r * 0.7, "glass")
-    s.box(x - 0.1, -0.22, z - 0.06, x + r * 0.45, -0.18, z + 0.06, "glass")
+        cx, cz = x + r * 0.76 * math.sin(a), z + r * 0.76 * math.cos(a)
+        strokes = 1 + hour % 4 if hour else 3
+        for k in range(strokes):
+            off = (k - (strokes - 1) / 2) * 0.07
+            px, pz = cx + off * math.cos(a), cz - off * math.sin(a)
+            s.box(px - 0.025, -0.18, pz - 0.13, px + 0.025, -0.15, pz + 0.13, "#1d1d1d")
+    for t in range(60):  # the minute ring
+        a = math.pi * t / 30
+        px, pz = x + r * 0.88 * math.sin(a), z + r * 0.88 * math.cos(a)
+        s.box(px - 0.012, -0.17, pz - 0.012, px + 0.012, -0.15, pz + 0.012, "#1d1d1d")
+    s.box(x - 0.05, -0.24, z - 0.1, x + 0.05, -0.18, z + r * 0.68, "#151515")
+    s.box(x - 0.09, -0.22, z - 0.06, x + r * 0.48, -0.18, z + 0.06, "#151515")
 
 
 @generator("building", main=("wall", "dome"))
@@ -586,7 +744,8 @@ def fittings(s, items):
     """Simple solids for furniture and small parts: pews, altars, columns, lanterns, crosses, slabs.
 
     Each item has one shape: "box" [x0, y0, z0, x1, y1, z1], "taper" [the same, then inset of the top], "tube" [x, y, z0,
-    z1, radius, top radius, sides], or "column" [x, y, z0, z1, radius] with a base and a spreading capital.
+    z1, radius, top radius, sides], "dome" [x, y, z, radius, height, sides] (a cupola or lantern cap, round over its
+    base ring), or "column" [x, y, z0, z1, radius] with a base and a spreading capital.
     `repeat` [n, dx, dy] makes a row and can be a list of two for a grid. `mat` is a material name, "#rrggbb" or
     "~#rrggbb" for a light or "+#rrggbb" for the component's surface in another tone; the default "base" takes the component's finish and color.
     """
@@ -603,6 +762,12 @@ def fittings(s, items):
                 low = [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
                 high = [(x0 + i, y0 + i), (x1 - i, y0 + i), (x1 - i, y1 - i), (x0 + i, y1 - i)]
                 s.solid([(x + dx, y + dy, z0) for x, y in low], [(x + dx, y + dy, z1) for x, y in high], mat)
+            elif "dome" in it:
+                x, y, z, r, h, *rest = it["dome"]
+                sides, bands = int(rest[0]) if rest else 16, 6
+                for k in range(bands):
+                    t0, t1 = math.pi / 2 * k / bands, math.pi / 2 * (k + 1) / bands
+                    s.tube(x + dx, y + dy, z + h * math.sin(t0), z + h * math.sin(t1), r * math.cos(t0), mat, sides=sides, top=max(0.005, r * math.cos(t1)))
             elif "tube" in it:
                 x, y, z0, z1, r, *rest = it["tube"]
                 s.tube(x + dx, y + dy, z0, z1, r, mat, sides=int(rest[1]) if len(rest) > 1 else 16, top=rest[0] if rest else r)

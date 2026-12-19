@@ -2,6 +2,7 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { cutGlb } from "./glb.js";
 
 // Auto-rotate runs by default and a click or drag STOPS it. Set to false to make a click start it instead.
@@ -142,7 +143,15 @@ function createScene(model, { orientation, seen_from, interior }) {
   renderer.shadowMap.enabled = true;
   renderer.localClippingEnabled = true; // for the cutaway
   renderer.shadowMap.type = THREE.PCFShadowMap;
+  // Light that reads as daylight without costing much: a soft environment for the shade (made once, not per frame),
+  // one sun that casts shadows, filmic tone mapping so bright walls and dark arches both keep detail.
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.05;
   const scene = new THREE.Scene();
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = 0.32;
+  pmrem.dispose();
   const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 1000);
   const controls = new OrbitControls(camera, canvas);
 
@@ -150,7 +159,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   const items = new Map();
   model.traverse((node) => {
     if (!node.userData.component_id) return;
-    const item = { node, data: node.userData, materials: [], edges: [], opacity: 0, target: 0 };
+    const item = { node, data: node.userData, materials: [], edges: [], lines: [], opacity: 0, target: 0 };
     const meshes = [];
     node.traverse((m) => m.isMesh && meshes.push(m));
     for (const mesh of meshes) {
@@ -158,10 +167,12 @@ function createScene(model, { orientation, seen_from, interior }) {
       mesh.castShadow = mesh.receiveShadow = true;
       const line = new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry, 30), new THREE.LineBasicMaterial({ transparent: true }));
       line.raycast = () => {};
+      line.visible = false; // outlines only on the selected part: everywhere, they make the model look drawn
       mesh.add(line);
       mesh.material.userData.glow = mesh.material.emissive.clone(); // lamps and lit windows
       item.materials.push(mesh.material);
       item.edges.push(line.material);
+      item.lines.push(line);
     }
     items.set(item.data.component_id, item);
   });
@@ -173,7 +184,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   const reach = Math.hypot(size.x, size.z), radius = (Math.max(size.x, size.z) * FLOOR_SCALE) / 2;
   addFloor(scene, radius);
 
-  const sky = new THREE.HemisphereLight(0xffffff, 0x555555, 1.5);
+  const sky = new THREE.HemisphereLight(0xdfe8f5, 0x5e5247, 0.7); // cool sky above, warm ground bounce below
   scene.add(sky);
   // The first view is a corner view: mostly the front, partly one side. The light comes from the same corner.
   const facing = /faces\D*?\b(north|south|east|west)/i.exec(orientation)?.[1].toLowerCase(); // same rule as build_scene.py
@@ -182,7 +193,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   const side = (seen_from ?? "").split("-").map((w) => compass[w]).find((v) => v && v[0] * front[0] + v[1] * front[1] === 0) ?? [front[1], -front[0]];
   const corner = (f, s, up) => new THREE.Vector3(front[0] * f + side[0] * s, up, front[1] * f + side[1] * s);
 
-  const key = new THREE.DirectionalLight(0xffffff, 2.4);
+  const key = new THREE.DirectionalLight(0xfff1de, 3.2); // the sun, a little warm
   key.position.copy(corner(0.65, 0.5, 0.9)).multiplyScalar(reach);
   key.castShadow = true;
   key.shadow.mapSize.set(2048, 2048);
@@ -191,7 +202,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   key.shadow.bias = -0.0008;
   const cast = reach * 0.8 + size.y; // tall parts throw long shadows
   Object.assign(key.shadow.camera, { left: -cast, right: cast, top: cast, bottom: -cast, near: 0.1, far: reach * 3 });
-  const fill = new THREE.DirectionalLight(0xffffff, 0.8);
+  const fill = new THREE.DirectionalLight(0xdfe8f5, 0.35);
   fill.position.copy(corner(-1, -1, 0.5)).multiplyScalar(reach);
   scene.add(key, fill);
 
@@ -262,9 +273,10 @@ function createScene(model, { orientation, seen_from, interior }) {
           if (on) m.emissive.addScalar(0.16);
         }
         for (const m of item.edges) {
-          m.color.set(on ? 0xffffff : 0x000000);
-          m.opacity = item.opacity * (on ? 1 : 0.35);
+          m.color.set(0xffffff);
+          m.opacity = item.opacity;
         }
+        for (const line of item.lines) line.visible = on;
       }
       renderer.render(scene, camera);
     },
@@ -447,7 +459,8 @@ function createViews({ interior, model, box, size, reach, scene, sky, camera, co
     controls.target.set(0, open ? interior.target[2] + 3 : middle, 0); // look at the rooms, not at the middle of a tower
     document.body.classList.toggle("moving", moving);
     camera.fov = fov;
-    sky.intensity = inside ? 1.15 : 1.5;
+    sky.intensity = inside ? 0.55 : 0.7;
+    scene.environmentIntensity = inside ? 0.22 : 0.32; // the soft environment light knows no walls: less of it indoors
     for (const lamp of lamps) lamp.intensity = inside ? 26 : 0;
     if (open !== (before === "cutaway")) {
       for (const item of items.values()) {

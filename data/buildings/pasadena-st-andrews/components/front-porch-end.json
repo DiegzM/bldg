@@ -17,16 +17,16 @@
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-walls"
+    "claim": "c-finish-narthex"
   },
   "color": {
     "claim": "c-color-walls"
   },
   "claims": [
     "c-built",
-    "c-porch",
-    "c-finish-walls",
-    "c-color-walls"
+    "c-color-walls",
+    "c-finish-narthex",
+    "c-porch"
   ],
   "replaces": null,
   "note": ""

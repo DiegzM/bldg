@@ -112,7 +112,8 @@ def export(objects, path):
     for obj in objects.values():
         obj.select_set(True)
     bpy.ops.export_scene.gltf(filepath=str(path), export_format="GLB", use_selection=True, export_extras=True,
-                              export_cameras=False, export_lights=False, export_yup=True, export_animations=False)
+                              export_cameras=False, export_lights=False, export_yup=True, export_animations=False,
+                              export_image_format="JPEG", export_jpeg_quality=85)  # tiles are photos of noise: JPEG is a fraction of PNG
     raw = path.read_bytes()
     gltf = json.loads(raw[20:20 + struct.unpack("<I", raw[12:16])[0]])
     return sorted(n["name"] for n in gltf["nodes"])
@@ -181,7 +182,7 @@ def render_views(repo, building_id, date=None, out_dir=None):
         scene.camera, scene.world, render.engine = camera, world, "BLENDER_WORKBENCH"
         render.resolution_x, render.resolution_y, render.resolution_percentage = 1600, 1000, 100
         render.image_settings.file_format, render.film_transparent = "PNG", False
-        shading.light, shading.color_type = "STUDIO", "MATERIAL"
+        shading.light, shading.color_type = "STUDIO", "MATERIAL"  # the cited colors; check textures in the viewer
         shading.show_shadows = shading.show_cavity = shading.show_object_outline = True
         view.view_transform, view.exposure = "Standard", 1.3
         camera.data.clip_end = size * 10

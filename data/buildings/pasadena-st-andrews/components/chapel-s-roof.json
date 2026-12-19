@@ -9,7 +9,8 @@
     "pitch_deg": 26,
     "ridge": "y",
     "overhang": 0.3,
-    "hip_ends": "start"
+    "hip_ends": "start",
+    "cap": 0.12
   },
   "position": [
     18.9,
@@ -28,8 +29,9 @@
   "claims": [
     "c-built",
     "c-chapels",
+    "c-color-roofs",
     "c-finish-roofs",
-    "c-color-roofs"
+    "c-ridge-tiles"
   ],
   "replaces": null,
   "note": ""

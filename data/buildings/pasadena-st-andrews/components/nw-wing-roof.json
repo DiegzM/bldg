@@ -8,7 +8,8 @@
     "depth": 23,
     "pitch_deg": 20.3,
     "ridge": "y",
-    "overhang": 0.4
+    "overhang": 0.4,
+    "cap": 0.12
   },
   "position": [
     -6.3,
@@ -25,10 +26,11 @@
     "claim": "c-color-roofs"
   },
   "claims": [
+    "c-color-roofs",
+    "c-finish-roofs",
     "c-nw-date",
     "c-nw-wing",
-    "c-finish-roofs",
-    "c-color-roofs"
+    "c-ridge-tiles"
   ],
   "replaces": null,
   "note": ""

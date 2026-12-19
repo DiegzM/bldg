@@ -9,7 +9,8 @@
     "pitch_deg": 29.6,
     "overhang": 0.2,
     "rake_end": 0.2,
-    "filled": false
+    "filled": false,
+    "cap": 0.12
   },
   "position": [
     53.1,
@@ -27,10 +28,11 @@
   },
   "claims": [
     "c-built",
+    "c-color-roofs",
+    "c-finish-roofs",
     "c-portico",
     "c-portico-size",
-    "c-finish-roofs",
-    "c-color-roofs"
+    "c-ridge-tiles"
   ],
   "replaces": null,
   "note": ""

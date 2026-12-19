@@ -1,0 +1,15 @@
+{
+  "id": "c-lantern-domes",
+  "attribute": "south chapels.lanterns",
+  "value": "round drums with small domes and a cross on top",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_se_2016"
+  ],
+  "locator": "the two lanterns over the south chapels",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

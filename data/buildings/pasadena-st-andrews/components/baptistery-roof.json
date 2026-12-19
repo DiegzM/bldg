@@ -11,7 +11,8 @@
     "overhang": 0.35,
     "rake_start": 0,
     "rake_end": 0.35,
-    "filled": false
+    "filled": false,
+    "cap": 0.12
   },
   "position": [
     44.3,
@@ -29,9 +30,10 @@
   },
   "claims": [
     "c-built",
-    "c-ne-block",
+    "c-color-roofs",
     "c-finish-roofs",
-    "c-color-roofs"
+    "c-ne-block",
+    "c-ridge-tiles"
   ],
   "replaces": null,
   "note": ""

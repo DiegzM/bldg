@@ -1,21 +1,21 @@
 # AGENTS.md
 
-bldg builds source-cited, date-aware 3D models of historical buildings. Each building is plain JSON in `data/buildings/<id>/`, one file per record. Every fact says how well it is supported. Blender builds the model from that data, and a web viewer shows it for any year.
+bldg builds source-cited, date-aware 3D models of historical buildings. Each building is plain JSON in `data/buildings/<id>/`, one file per record, and every fact says how well it is supported. Blender builds the model from that data and a web viewer shows it for any year.
 
-You add or improve buildings. What you produce is data other people can check, not just a nice model.
+You add or improve buildings. The result is a detailed model that people can check claim by claim and correct.
 
 ## Start
 `bldg` means `python3 -m bldg`, run from `src/`.
-1. `bldg describe`: the commands, data files and evidence levels.
+1. `bldg describe`: the commands, data fields, generators and surfaces.
 2. `bldg next`: the one thing to do now. Do that. If a command fails, read its `fix` hint before anything else.
 3. New building: `bldg new <id> --name "..." --address "..."`, then follow `playbooks/add-building.md`. Existing building: read its `open_questions` and `searched`, then follow the same playbook from step 2.
 
 ## Rules
 1. **Identify before you model.** Which building is this, where exactly is it, does it still stand, what could it be confused with? A wrong building makes everything after it look fine and be wrong.
-2. **Links only. Never invent a source.** Cite what you actually opened. Never download or paste source documents (one quote under 15 words at most).
+2. **Links only. Never invent a source.** Cite what you actually opened. Never download or paste source documents into the repo (one quote under 15 words at most).
 3. **Every fact has a level:** `documented`, `bracketed`, `inferred` or `guessed`. A guess names its rule in `method`. Never raise a level without new evidence. If sources disagree, keep both claims and log it in `open_questions`.
 4. **Drawings win for size, dated photos win for what stood in a given year.** A size read off a photo is `inferred`.
-5. **Depict what the photos show, and label what you guess.** Medium-high detail with textures is the default. Do not leave something out because you are unsure, and do not invent a specific detail no source shows.
+5. **High detail, honestly labeled.** Model everything a person across the street would see. Where the sources run out, draw the most likely detail for the style, period and region and mark it `guessed` with its prior: a labeled guess beats a blank wall, and anyone can fix the claim later. Never invent a specific, checkable fact no source shows (an inscription, a date stone, a named statue). Keep it light: textures and relief instead of modeled bricks and tiles, about 150k triangles and 10 MB for a large building (playbook, step 4).
 6. **One record per file.** Add a record by creating its file, change one by editing only its file, and never reformat files you are not changing. Run `bldg validate` before `bldg build`. Parts have `valid_from` / `valid_to`: never one model per date, and no ground or trees (a garden or terrace excepted).
 
 ## The data
@@ -35,16 +35,18 @@ The person may be new to this, or may only know the building. Be ready to explai
 - *"Make the <part> taller / change the date of <part> / add the <wing>."* A small edit: change the claim or the component, validate, and say which files you touched.
 Never delete a file without asking. End every task by saying which files changed.
 
+## Reuse and extend the detail kit
+Before writing code, look in the detail kit (playbook, step 4): cornices, raking cornices, pilasters, arch rings, grilles, ridge tiles, towers, domes, columns, and surfaces such as `scored-stucco`. If a building needs a kind of shape that many buildings have and the kit lacks it, add it in a general form (a parameter on an existing generator, or one new generator), explain its parameters in its docstring, add a row to the kit table, and build and check it before the next. A shape that appears once is composed from `fittings`. Touch `src/` or the viewer only for that, to fix a bug the build hit, or to add a surface, and say which in your report.
+
 ## Pictures, publishing and secrets
 - The homepage picture is `cover.jpg`, a screenshot the maintainer takes by hand (`docs/viewer-spec.md`, "Homepage"). You do not need to make one. There are no videos.
-- Publishing is the maintainer's job. Do not run `bldg publish` with `--upload`, and never read, print or ask for rclone config, keys, tokens or passwords. If something needs a secret, tell the person to enter it themselves.
+- `bldg publish` without `--upload` is safe to run: it builds what is out of date and assembles `site/` and `bucket/`. Uploading (`--upload`) and deploying the site are the maintainer's job. Never read, print or ask for rclone config, keys, tokens or passwords; if something needs a secret, tell the person to enter it themselves.
 
 ## Stop rules
 - Stop at the milestone you were asked for. With none named, go through step 4 of the playbook. Do the interior only when asked.
 - Do the work yourself, in one thread. No review sub-agents and no extra review rounds.
 - At most 3 attempts per problem, then log it in `open_questions` and move on. If a `fix` hint has not worked after 2 tries, stop and report.
-- Edit `src/` or the viewer only to add a generator, to fix a bug the build hit, or for texture support (once). Say which in your report.
 - Your last message: how far you got, what is done and not done, what you decided, what you need to ask. Do not recap your steps.
 
 ## Done means
-`bldg validate` passes, the model is built, `reports/run-N.md` is written, and `type`, `place` and `summary` are filled in, and `location` is pinned (or `null`, with the reason in `open_questions`). The playbook has the details; `docs/data-model.md` has every field and validator rule.
+`bldg validate` passes, the model is built and looked at in the viewer, `reports/run-N.md` is written, `type`, `place` and `summary` are filled in, and `location` is pinned (or `null`, with the reason in `open_questions`). The playbook has the method; `docs/data-model.md` has every field and validator rule.

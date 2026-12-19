@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-narthex",
+  "attribute": "finish.narthex",
+  "value": "scored-stucco",
+  "valid_from": 1928,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_front_2008"
+  ],
+  "locator": "lower east front: the stucco is scored in courses, like stone blocks",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}
