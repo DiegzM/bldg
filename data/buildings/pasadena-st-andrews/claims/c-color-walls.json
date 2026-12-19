@@ -1,7 +1,7 @@
 {
   "id": "c-color-walls",
   "attribute": "color.walls",
-  "value": "#d8bea2",
+  "value": "#d3ae93",
   "valid_from": 1928,
   "valid_to": null,
   "level": "inferred",
@@ -14,5 +14,5 @@
   "locator": null,
   "method": "averaged from daylight color photos; they differ with the light",
   "derived_from": [],
-  "note": "Re-sampled 2026-12: sunlit stucco reads about #ebdabf, shaded much darker; the model tone sits between. Earlier value #cf9f85 read too pink."
+  "note": "Re-sampled 2026-12: sunlit stucco reads about #ebdabf, shaded much darker. #cf9f85 read too pink and #d8bea2 too pale; the model uses a tone between them."
 }

@@ -1,7 +1,7 @@
 {
   "id": "c-color-clock-panel",
   "attribute": "color.clock_panel",
-  "value": "#dcc6a4",
+  "value": "#c39168",
   "valid_from": 1928,
   "valid_to": null,
   "level": "inferred",
@@ -9,7 +9,7 @@
     "commons_front_2008"
   ],
   "locator": null,
-  "method": "sampled from the sunlit panel behind the east dial, darkened as for the walls",
+  "method": "the smooth square behind each dial reads only a little lighter than the brick around it in the photo; brick tone lightened slightly",
   "derived_from": [],
   "note": ""
 }

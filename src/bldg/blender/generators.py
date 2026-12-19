@@ -599,7 +599,7 @@ def tower(s, width, depth, height, storeys, thickness=0.7, clock_faces="", rings
 
     kind "plain" is bare wall, "blind" has shallow arched recesses, "open" has arches on colonnettes, "clock" carries
     the dials on the sides named in `clock_faces`. `items` are openings as in `wall`, on the south and east sides.
-    A storey's "panel": "#rrggbb" sets a smooth panel of that tone behind its dials or arches.
+    A storey's "panel": "#rrggbb" sets a smooth square of that tone centered behind each dial.
     Every storey ends in a cornice on small brackets. `rings` is the width of the raised ring around each arch,
     `corners` the width of the flat strips (lesenes) that stiffen the corners; 0 leaves either out.
     """
@@ -629,9 +629,10 @@ def tower(s, width, depth, height, storeys, thickness=0.7, clock_faces="", rings
             if corners:  # lesenes: flat strips up each corner, stopping under the cornice
                 for x0 in (-cut, length - cut - corners):  # E and W faces start `cut` in: their strips cover the corner
                     s.box(x0, -0.06, 0, x0 + corners, 0.02, tall - 0.46, "wall")
-            if storey.get("panel") and (kind == "plain" or (kind == "clock" and face in clock_faces)):
-                margin = min(tall, length) * 0.08
-                s.box(corners + margin - cut, -0.03, margin, length - corners - margin - cut, 0.02, tall - 0.46 - margin, storey["panel"])
+            if storey.get("panel") and (kind == "plain" or (kind == "clock" and face in clock_faces)):  # a square centered behind the dial
+                half = min(tall, length) * 0.37 * 1.22
+                x, z = length / 2 - cut, tall / 2
+                s.box(x - half, -0.03, z - half, x + half, 0.02, z + half, storey["panel"])
             if kind == "open":
                 for a, b in zip(local, local[1:]):
                     x, top = (a["at"] + b["at"]) / 2, a["head"] - a["width"] / 2

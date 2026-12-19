@@ -7,14 +7,14 @@
 ## What changed in the data
 | Change | Evidence | Level |
 |---|---|---|
-| Wall tone `#cf9f85` to `#d8bea2`, brick `#a8603d` to `#b47a50` | re-sampled from the 2008 and 2016 photos, sunlit and shaded | inferred |
+| Wall tone `#cf9f85` to `#d3ae93`, brick `#a8603d` to `#b47a50` | re-sampled from the 2008 and 2016 photos, sunlit and shaded | inferred |
 | Narthex walls `stucco` to `scored-stucco` | stucco scored in courses, 2008 front photo | documented |
 | Narthex: pilasters between the arches, rings round the arches, a dentil cornice | 2008 front photo, 2016 MaiTai Tom photos | documented |
 | Pierced grilles in the arched windows (front, narthex, clerestory) | 2008 and 2016 photos | documented; the cell count is inferred and the real pattern is finer |
 | Dentil cornices on the nave and front, replacing bracket strips | 2008 front photo | documented |
 | Raking cornice up the front pediment | 2008 front photo | documented |
 | Plain strips between the clerestory windows | 2016 south-east photo | inferred: they may be downspouts |
-| Tower: rings round every arch, corner strips, a light panel behind each clock, white dials with dark numerals | 2008 front photo, 2014 tower photo | documented; the panel tone is inferred |
+| Tower: rings round every arch, corner strips, a light square centered behind each clock, white dials with dark numerals | 2008 front photo, 2014 tower photo | documented; the panel tone is inferred |
 | Lanterns: round drums with domes and a cross | 2016 south-east photo | documented |
 | Half-round ridge tiles on the clay gable and hip roofs | no photo is close enough | guessed, prior named |
 
