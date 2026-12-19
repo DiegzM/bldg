@@ -34,8 +34,8 @@ A drawing outranks a photo for size. A dated photo outranks a drawing for what s
 
 ## 3. Massing model
 Main volumes and roofs only, each tied to claims, before any ornament or small openings. A wrong mass makes all the detail wrong.
-1. Start with the oldest documented state. One component per physical part that can change independently (main volume, roof, porch, chimney, window run, later addition), in `components/`.
-2. Pick the closest generator (`bldg describe` lists them). Put real numbers in `params` (meters), or point at a claim with `{"claim": "<id>"}`. Every number should trace to a claim; if one has none, add a `guessed` claim naming the prior.
+1. Start with the oldest documented state. One component per physical part that can change independently (main volume, roof, porch, chimney, window run, later addition), in `components/`. **Never a whole model per year:** each part exists once, with the years it stood, and a change is a new part that `replaces` the old one, not a new copy of the building. If one window changes in 1950, only that window gets a second component.
+2. Pick the closest generator (`bldg kit` lists them). Put real numbers in `params` (meters), or point at a claim with `{"claim": "<id>"}`. Every number should trace to a claim; if one has none, add a `guessed` claim naming the prior.
 3. Fill `valid_from` / `valid_to` from the claims. If a date is only bracketed, use the earliest plausible year and say so in `note`. For a change, add a component with `replaces` set to the old one in the same year. For a demolition, set `valid_to`.
 4. Parts must connect: sit on the ground (min Z near 0) or touch another part alive at the same time.
 5. `bldg validate`, then `bldg build --timeline`, then read the `warnings` in `manifest.json`. Check the scale against a documented dimension, render, review (below).
@@ -51,32 +51,40 @@ Main volumes and roofs only, each tied to claims, before any ornament or small o
 - **Never put ground or non-building objects in a component** (no ground plane, terrain, lawn, road, trees, fences, cars, people), except a garden or terrace marked with `feature`. The ground is just Z = 0; the viewer draws its own floor.
 - Take the homepage picture when you finish (`docs/viewer-spec.md`, "Homepage").
 
-### The detail kit (reuse before you write code)
-`bldg kit` lists every generator and surface; `bldg kit <name>` prints one in full with examples from built buildings to copy (the docstrings in `src/bldg/blender/generators.py` are the same text). The pieces that fit most buildings:
+### How parts are made: three layers
+Every part is drawn by code from its component's numbers, so the model can be rebuilt from the data for any year. Within that, draw whatever the photos show, as finely as it needs: you are not limited to the existing shapes. Use the lowest layer that does the job well.
+1. **Shared generators** (`src/bldg/blender/generators.py`): parts many buildings have. `bldg kit` lists them; `bldg kit <name>` prints one in full with examples to copy. Use one when it fits what the photo shows, not when it is merely close: a blocky stand-in is worse than a custom part.
+2. **The building's own generators** (`src/bldg/blender/custom/<building_id>.py`, the id with underscores): for parts only this building has, such as its own chandelier, altarpiece, tracery or iron gate. Register each with `@generator("building", building="<id>")`; the validator keeps other buildings from using it. When a second building needs one, move it to `generators.py` and make it general.
+3. **The shape tools** that both are built from (methods of `Shape` and helpers in `generators.py`): `lathe` (spin an outline: columns, balusters, finials, urns, globes, lamp bodies), `sweep` (pull a profile along a path: moldings, cornices, arch rings, rails, curved iron arms), `prism` (extrude a drawn outline: pediments, brackets, cut panels), `molding` and `PROFILES` (cyma, ovolo, cavetto, torus, fillet stacked into a real profile), `arc` and `bezier` (curves for paths and outlines), plus `box`, `tube`, `rod`, `solid` and `sheet`. Draw curves as curves and moldings as profiles; boxes are for things that are boxes. A component's optional `bevel` (about 0.02 m) rounds sharp edges, at a cost in triangles.
+
+**Study before you draw.** For each part worth detail, open the best photo, crop and zoom it, and list what you see with proportions (heights as fractions of the whole, counts, spacing, which curves turn which way). Draw from that list, then render or screenshot from the photo's camera (`view.model` in its source) and compare side by side. Fix the biggest difference and look again.
+
+**Blender's window (the GUI)** is allowed, not recommended: it is much slower, an agent cannot repeat it, and every later change means remodeling by hand. If you or a contributor model a part there, save that one part (transforms applied, origin at its south-west foot, meters, under 2 MB) as `data/buildings/<id>/parts/<name>.glb` and make a component with generator `mesh_file`, with its own years and claims. Never save a whole building, and never one model per year.
+
 | You see | Use |
 |---|---|
-| A molded cornice, with dentils or brackets, or an arched corbel table | `cornice` (`blocks`, `arches`, `returns`) |
+| A molded cornice, with dentils, modillions or an arched corbel table | `cornice` (`blocks`, `arches`, `returns`) |
 | The sloped cornice of a gable or pediment | `cornice` with `rise` |
 | Pilasters, flat strips (lesenes), engaged piers | `pilasters` (`capital` 0 and `base` 0 for plain strips) |
-| A frame round a window, the ring of an arch | `surround` [width, depth] on an opening in `wall` |
+| A molded frame round a window, the ring of an arch | `surround` [width, depth] on an opening in `wall` |
 | A grille, a pierced screen, leaded lights | `grille` [across, up] on an opening in `wall` |
 | Ridge and hip tiles | `cap` on a gable or hip `roof` |
 | A campanile with arches, clocks, corner strips | `tower` (`rings`, `corners`, a storey's `panel`) |
-| A lantern, cupola or small dome | `fittings` item `dome` on a `tube` drum |
-| Columns with bases and capitals, altars, benches, crosses | `fittings` items `column`, `box`, `taper`, `tube` |
-| Stucco scored to look like stone blocks | surface `scored-stucco` |
 | A vaulted ceiling: barrel or groin vaults, arches between bays | `vault` (`bays`, `kind`, `ribs`, `along`) |
 | A room you will see inside (a chapel, a hall) instead of a solid block | `room` (`openings` by side, `floor`, `ceiling`) |
-| Chandeliers, pendant lanterns | `chandelier` (one component, a point per light in `at`) |
+| Chandeliers, pendant lanterns | `chandelier`, or the building's own when its design differs |
 | Wall lights | `sconces` (`kind` lantern, torch or candle) |
 | An altarpiece, shrine, tomb or door frame with columns and a pediment | `aedicule` (`attic`, `niche`, `steps`) |
-| Marble or painted marbleizing, painted ornament, mosaic | surfaces `faux-marble`, `stencil`, `mosaic` |
+| A lantern, cupola or small dome | `fittings` item `dome` on a `tube` drum, or `lathe` for a shaped one |
+| Columns with bases and capitals, altars, benches, crosses | `fittings` items `column`, `box`, `taper`, `tube` |
+| A part made in Blender's window | `mesh_file` (not recommended, see above) |
+| Stucco scored like stone; marble or marbleizing; painted ornament; mosaic | surfaces `scored-stucco`, `faux-marble`, `stencil`, `mosaic` |
 
-**When the kit is missing something,** compose it from `fittings` if it appears once. If it is a kind of shape that many buildings have (a dormer, a bay window, a balustrade, a rose window, a dome), add it to the kit: a parameter on an existing generator if it is a variation, otherwise one new generator, general enough for other buildings, with its parameters explained in its docstring and a line in the table above. Build and check it before the next one. A new look for a material is a new pattern in `surfaces.py`, built from its helpers. Never hand-model a one-off mesh in Blender: it cannot be rebuilt from data.
+A new look for a material is a new pattern in `surfaces.py`, built from its helpers.
 
 ## 5. Interior (only when asked)
 The same detail rules as outside. Build in order, checking each: the shell (floor, walls with thickness and window reveals, ceiling or roof structure) -> structural rhythm (columns, piers, arches: count and spacing from photos) -> the focal area on a raised platform with steps and rail -> fixed furnishings (seating in rows with aisles, doors, fixtures) -> ornament.
-- Ornament is **flat panels:** a mural or stained-glass window is a framed panel at the right place and size, its color sampled from a cited photo (`color.*` claim).
+- Carved and cast ornament (capitals, brackets, moldings, rails, light fittings) is modeled with the shape tools. Painted ornament is a surface or a flat panel: a mural or stained-glass window is a framed panel at the right place and size, its color sampled from a cited photo (`color.*` claim), never a copy of the picture.
 - Scale from a known size (a door, column spacing) and name it in `method`; label the result `inferred`.
 - Quality bar: right proportions and rhythm, nothing floating or hollow, every surface textured. A room no photo shows stays closed.
 
@@ -89,4 +97,4 @@ The same detail rules as outside. Build in order, checking each: the shell (floo
 6. Once per building, change one fact (say a roof pitch), validate, build, and compare `shape_hash` in `manifest.json`. Only the parts that take a number from that claim should change. If more did, the dependencies are wrong.
 
 ## Blender
-All logic lives in functions in `src/bldg/blender/`. The headless entry point is `blender --background --python src/bldg/blender/build_scene.py -- --building <id> [--date YEAR] [--timeline] [--render] [--out PATH]`. In a live session use `build(repo, building_id, date=None)` from the same file. A live session is for looking; fix problems in the data or the generators and rebuild.
+All logic lives in functions in `src/bldg/blender/`. The headless entry point is `blender --background --python src/bldg/blender/build_scene.py -- --building <id> [--date YEAR] [--timeline] [--render] [--out PATH]`; `bldg build` runs it for you, so Blender's window never needs to open. In a live session use `build(repo, building_id, date=None)` from the same file to look around; make changes in the data or the generators and rebuild (or, not recommended, see "How parts are made" for a part modeled by hand).

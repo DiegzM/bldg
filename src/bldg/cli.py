@@ -114,9 +114,18 @@ def kit(args):
     """The detail kit: what each generator and surface is for, and how buildings already use it."""
     import inspect
     if not args.name:
-        return {"generators": {n: {"kind": g["kind"], "does": g["does"], "params": {p: g["defaults"].get(p, "required") for p in g["params"]}} for n, g in GENERATORS.items()},
+        from .blender.generators import PROFILES
+        return {"shape_tools": {
+                    "lathe(x, y, profile, mat, sides, z)": "spin an outline [(radius, height)]: columns, balusters, finials, urns, globes, lamp bodies",
+                    "sweep(profile, path, mat, closed, up)": "pull a closed profile [(out, up)] along a path of points: moldings, cornices, arch rings, rails, curved arms",
+                    "prism(outline, y0, y1, mat)": "extrude a drawn outline [(x, z)]: pediments, brackets, cut panels",
+                    "molding(*parts, depth, height)": f"stack named profiles into one molding profile; PROFILES: {', '.join(PROFILES)}",
+                    "arc(cx, cz, r, a0, a1, n) / bezier(p0, p1, p2, p3, n)": "points on circles and smooth curves, for outlines and paths",
+                    "box / tube / rod / solid / sheet": "boxes, round tubes, bars between two points, closed rings, curved shells"},
+                "generators": {n: {"kind": g["kind"], "does": g["does"], "params": {p: g["defaults"].get(p, "required") for p in g["params"]},
+                               **({"only_for": g["building"]} if g.get("building") else {})} for n, g in GENERATORS.items()},
                 "surfaces": {n: {"tile_m": size, "relief": RELIEF.get(n, 0)} for n, (size, _) in SURFACES.items()},
-                "next": "bldg kit <name> for one part in full, with examples; playbooks/add-building.md step 4 says which to use for what"}
+                "next": "bldg kit <name> for one part in full, with examples; playbooks/add-building.md, 'How parts are made', says which layer to use"}
     examples = []
     for b in data.buildings():
         for c in data.load(b)["components"]:

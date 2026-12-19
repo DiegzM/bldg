@@ -58,4 +58,4 @@ Or open an issue with a link to the source, or send a pull request with the new 
 - `CONTRIBUTING.md`: how to add or update a building
 - `AGENTS.md` and `playbooks/add-building.md`: the instructions for agents
 - `docs/data-model.md`: every field, the location rules and every validator rule
-- `src/bldg/`: the `bldg` command, validator and Blender build. `viewer/`: the web page. `tests/`: run `python3 -m unittest discover tests` from the repo root
+- `src/bldg/`: the `bldg` command, validator and Blender build; shapes are drawn by code in `src/bldg/blender/generators.py` (shared) and `src/bldg/blender/custom/` (one file per building). `viewer/`: the web page. `tests/`: run `python3 -m unittest discover tests` from the repo root

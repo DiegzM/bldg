@@ -90,6 +90,7 @@ COMPONENT_FIELDS = {
     "replaces": (False, "id of the part this one swaps out"), "finish": (False, "{\"claim\": id}: surface texture"),
     "color": (False, "{\"claim\": id}: a #rrggbb color claim"), "feature": (False, "garden or terrace, for site parts only"),
     "note": (False, "shown to visitors"), "build_note": (False, "for whoever edits the model"),
+    "bevel": (False, "round sharp edges by this many meters (0.01 to 0.05)"),
 }
 
 

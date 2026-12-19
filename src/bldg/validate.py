@@ -4,6 +4,7 @@ import math
 import re
 from collections import Counter
 
+from .data import REPO
 from .blender.generators import GENERATORS
 from .data import (BUILDING_FIELDS, BUILDING_STATUSES, BUILDING_TYPES, CLAIM_FIELDS, COMPONENT_FIELDS, LEVELS, LOCATION_FIELDS, RECORD_ID, SCHEMA_VERSION,
                    SOURCE_FIELDS, SOURCE_KINDS, SOURCE_STATUSES, linked_claims)
@@ -308,6 +309,21 @@ def validate(data):
                 err("generator", where, f"unknown generator '{name}'", f"use one of: {', '.join(GENERATORS)}")
             continue
         gen = GENERATORS[name]
+        own = (data.get("building") or {}).get("id")
+        if gen.get("building") and gen["building"] != own:
+            err("generator", where, f"'{name}' is {gen['building']}'s own generator", "move it into src/bldg/blender/generators.py and make it general, then use it here")
+        bevel = c.get("bevel")
+        if bevel is not None and not (_number(bevel) and 0 < bevel <= 0.1):
+            err("params", where, "bevel must be a number of meters above 0 and at most 0.1", "use about 0.02 for stone and plaster edges, or leave it out")
+        if name == "mesh_file":
+            file = str(params.get("file", ""))
+            path = REPO / file
+            if not file.startswith(f"data/buildings/{own}/parts/") or not file.endswith(".glb") or ".." in file:
+                err("params", where, f"mesh_file file {file!r} must be data/buildings/{own}/parts/<name>.glb", "save the part as a GLB in that folder")
+            elif not path.is_file():
+                err("params", where, f"{file} does not exist", "save the part there, or fix the path")
+            elif path.stat().st_size > 2_000_000:
+                err("params", where, f"{file} is over 2 MB", "lower its polygon count, or build the part with generators instead")
         if gen["kind"] == "site" and feature not in SITE_FEATURES:
             err("parts-only", where, f"'{name}' is a site generator on a building part", "set feature to garden or terrace if a source shows one, else remove it")
         if gen["kind"] == "building" and feature in SITE_FEATURES:

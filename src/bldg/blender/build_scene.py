@@ -45,6 +45,10 @@ def build(repo, building_id, date=None):
         except Exception as e:
             raise data.BldgError(f"{c['id']}: the {c['generator']} generator failed: {type(e).__name__}: {e}",
                                  f"check the params in components/{c['id']}.json, then validate and build again") from e
+        if c.get("bevel"):  # round the sharp edges a little: real stone and plaster are never knife-edged
+            bevel = obj.modifiers.new("bevel", "BEVEL")
+            bevel.width, bevel.segments, bevel.limit_method = c["bevel"], 2, "ANGLE"
+            bevel.angle_limit = math.radians(40)
         obj.location = position
         obj.rotation_euler.z = math.radians(c.get("rotation_deg", 0))
         obj["component_id"] = c["id"]
@@ -111,7 +115,7 @@ def export(objects, path):
     bpy.ops.object.select_all(action="DESELECT")
     for obj in objects.values():
         obj.select_set(True)
-    bpy.ops.export_scene.gltf(filepath=str(path), export_format="GLB", use_selection=True, export_extras=True,
+    bpy.ops.export_scene.gltf(filepath=str(path), export_format="GLB", use_selection=True, export_extras=True, export_apply=True,
                               export_cameras=False, export_lights=False, export_yup=True, export_animations=False,
                               export_image_format="JPEG", export_jpeg_quality=85)  # tiles are photos of noise: JPEG is a fraction of PNG
     raw = path.read_bytes()

@@ -368,3 +368,38 @@ class Sources(unittest.TestCase):
         self.assertNotIn("view", rules(d))
         d["sources"][0]["view"]["model"] = {"at": [1, 2]}
         self.assertIn("view", rules(d))
+
+
+class Generators(unittest.TestCase):
+    def test_a_buildings_own_generator_is_only_for_it(self):
+        from bldg.blender.generators import GENERATORS
+        GENERATORS["only_here"] = {**GENERATORS["volume"], "building": "elsewhere"}
+        try:
+            d = sample()
+            d["components"][0]["generator"] = "only_here"
+            self.assertIn("generator", rules(d))
+            GENERATORS["only_here"]["building"] = "x"
+            self.assertNotIn("generator", rules(d))
+        finally:
+            del GENERATORS["only_here"]
+
+    def test_bevel_and_mesh_file_are_checked(self):
+        d = sample()
+        d["components"][0]["bevel"] = 0.5
+        self.assertIn("params", rules(d))
+        d["components"][0]["bevel"] = 0.02
+        self.assertNotIn("params", rules(d))
+        d["components"][0].update(generator="mesh_file", params={"file": "elsewhere/part.glb"})
+        self.assertIn("params", rules(d))
+
+    def test_the_shape_tools_exist(self):
+        from bldg.blender.generators import PROFILES, Shape, arc, bezier, molding
+        s = Shape()
+        s.lathe(0, 0, [(0.2, 0), (0.25, 0.5), (0.1, 1.0)], "wall")
+        s.sweep(molding(("fascia", 1, 0.1), ("cyma recta", 1, 0.3), depth=0.3, height=0.4), [(0, 0, 0), (2, 0, 0), (2, 2, 0)], "trim")
+        s.prism([(0, 0), (1, 0), (0.5, 0.6)], 0, 0.1, "wall")
+        self.assertTrue(s.faces and len(s.faces) == len(s.mats))
+        self.assertTrue(all(max(f) < len(s.verts) for f in s.faces))
+        self.assertEqual(len(bezier((0, 0), (1, 0), (1, 1), (2, 1), 8)), 9)
+        self.assertEqual(len(arc(0, 0, 1, 0, 90, 4)), 5)
+        self.assertIn("cyma recta", PROFILES)

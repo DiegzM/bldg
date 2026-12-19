@@ -60,4 +60,6 @@ A fresh clone has no models, because built files are not stored in git, so the h
 A maintainer reviews every pull request. The validator checks structure, not truth, so the reviewer checks that it is the right building and that the sources support the claims. Merged data is built and published by a maintainer.
 
 ## Changing the code or the format
-Open an issue first. Changes to the data format follow `docs/data-model.md`, "Changing the schema".
+Shapes are drawn by code: shared generators in `src/bldg/blender/generators.py`, a building's own in `src/bldg/blender/custom/<building_id>.py` (see the playbook, "How parts are made"). Adding or improving these is welcome in a pull request with the building that uses them; say what you changed. You may model a part in Blender's window instead, though it is slower and nobody can rebuild it from numbers: save that one part as `data/buildings/<id>/parts/<name>.glb` and use it through a `mesh_file` component with its own years. Never save a whole building, or one model per year.
+
+For changes to the data format, open an issue first; they follow `docs/data-model.md`, "Changing the schema".

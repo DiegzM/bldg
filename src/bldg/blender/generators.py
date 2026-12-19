@@ -76,6 +76,73 @@ class Shape:
         ring = [[radius * (math.cos(a) * side[k] + math.sin(a) * up[k]) for k in range(3)] for a in angles]
         self.solid([tuple(p[k] + r[k] for k in range(3)) for r in ring], [tuple(q[k] + r[k] for k in range(3)) for r in ring], mat)
 
+    def lathe(self, x, y, profile, mat, sides=16, z=0):
+        """Spin an outline around a vertical axis at (x, y): `profile` is [(radius, height), ...] from the bottom up.
+
+        Columns, balusters, finials, urns, globes, lamp bodies, bells. Shaded smooth where the outline curves.
+        """
+        start, first = len(self.verts), len(self.faces)
+        for r, h in profile:
+            self.verts += [(x + r * math.cos(2 * math.pi * i / sides), y + r * math.sin(2 * math.pi * i / sides), z + h) for i in range(sides)]
+        length = 0
+        for k in range(len(profile) - 1):
+            (r0, h0), (r1, h1) = profile[k], profile[k + 1]
+            seg = math.hypot(r1 - r0, h1 - h0)
+            curved = _curved(profile, k)
+            for i in range(sides):
+                j = (i + 1) % sides
+                a, b = start + k * sides + i, start + k * sides + j
+                self.faces.append((a, b, b + sides, a + sides))
+                self.mats.append(mat)
+                if curved:
+                    step = 2 * math.pi * max(r0, r1, 0.01) / sides
+                    self.wraps[len(self.faces) - 1] = {a: (i * step, length), b: ((i + 1) * step, length), b + sides: ((i + 1) * step, length + seg), a + sides: (i * step, length + seg)}
+            length += seg
+        for k, flip in ((0, True), (len(profile) - 1, False)):  # close the ends that are not points
+            if profile[k][0] > 1e-4:
+                ring = tuple(start + k * sides + i for i in range(sides))
+                self.faces.append(ring[::-1] if flip else ring)
+                self.mats.append(mat)
+
+    def sweep(self, profile, path, mat, closed=False, up=(0, 0, 1)):
+        """Pull a closed 2D `profile` [(out, up), ...] along a 3D `path` of points: moldings, arch rings, rails, arms.
+
+        `out` points away from the path's left side as seen from above when `up` is Z (for a path running east, out
+        is south, so a molding on a south-facing wall is drawn with out > 0). For a path drawn in a wall's plane, give
+        `up` as the wall's outward direction, (0, -1, 0) for a south-facing wall: then `out` points into the curve.
+        Corners are mitered. `closed` joins the path's end to its start (a window frame), otherwise the ends are capped.
+        """
+        n, rings, start = len(profile), [], len(self.verts)
+        count = len(path)
+        for k in range(count):
+            p = path[k]
+            prev = path[k - 1] if (k or closed) else p
+            nxt = path[(k + 1) % count] if (k < count - 1 or closed) else p
+            t0, t1 = _unit(_sub(p, prev)) if prev is not p else None, _unit(_sub(nxt, p)) if nxt is not p else None
+            t = _unit(_add(t0 or t1, t1 or t0))
+            side = _unit(_cross(t, up))
+            lift = _cross(side, t)
+            miter = 1 / max(0.35, _dot(t, t1 or t0))  # keep the profile's width round a corner
+            rings.append([tuple(p[i] + a * miter * side[i] + b * lift[i] for i in range(3)) for a, b in profile])
+        for ring in rings:
+            self.verts += ring
+        segs = count if closed else count - 1
+        for k in range(segs):
+            a0, b0 = start + k * n, start + ((k + 1) % count) * n
+            for i in range(n):
+                j = (i + 1) % n
+                self.faces.append((a0 + i, a0 + j, b0 + j, b0 + i))
+                self.mats.append(mat)
+                if _curved(profile + profile[:1], i):
+                    self.wraps[len(self.faces) - 1] = {}
+        if not closed:
+            self.faces += [tuple(range(start + n - 1, start - 1, -1)), tuple(range(start + (count - 1) * n, start + count * n))]
+            self.mats += [mat, mat]
+
+    def prism(self, outline, y0, y1, mat):
+        """Extrude a drawn outline [(x, z), ...] from y0 to y1: pediments, brackets, cut panels, letters, shields."""
+        self.solid([(x, y0, z) for x, z in outline], [(x, y1, z) for x, z in outline], mat)
+
     def turn(self, side, width, depth, start=0):
         """Parts below are drawn with the building on their north side. Turn them to `side`."""
         moves = {"N": lambda x, y: (x, y), "S": lambda x, y: (width - x, depth - y),
@@ -124,6 +191,78 @@ class Shape:
         bm.to_mesh(mesh)
         bm.free()
         return bpy.data.objects.new(name, mesh)
+
+
+def _sub(a, b):
+    return tuple(x - y for x, y in zip(a, b))
+
+
+def _add(a, b):
+    return tuple(x + y for x, y in zip(a, b))
+
+
+def _dot(a, b):
+    return sum(x * y for x, y in zip(a, b))
+
+
+def _cross(a, b):
+    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+
+
+def _unit(a):
+    n = math.sqrt(_dot(a, a)) or 1
+    return tuple(x / n for x in a)
+
+
+def _curved(points, k):
+    """Is segment k of an outline part of a curve (shade it smooth) rather than a crisp edge?"""
+    def angle(i):
+        if i <= 0 or i >= len(points) - 1:
+            return 180
+        a, b = _sub(points[i], points[i - 1]), _sub(points[i + 1], points[i])
+        na, nb = math.hypot(*a), math.hypot(*b)
+        return math.degrees(math.acos(max(-1, min(1, _dot(a, b) / ((na * nb) or 1)))))
+    return angle(k) < 35 and angle(k + 1) < 35
+
+
+def arc(cx, cz, r, a0, a1, n=12):
+    """Points on a circle around (cx, cz) from angle a0 to a1 in degrees, counter-clockwise; for profiles and paths."""
+    return [(cx + r * math.cos(math.radians(a0 + (a1 - a0) * i / n)), cz + r * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
+
+
+def bezier(p0, p1, p2, p3, n=12):
+    """Points on a smooth curve from p0 to p3 pulled toward p1 and p2 (2D or 3D): scrolls, S-curves, brackets."""
+    return [tuple((1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t * t * c + t ** 3 * d for a, b, c, d in zip(p0, p1, p2, p3))
+            for t in (i / n for i in range(n + 1))]
+
+
+def molding(*parts, depth=1.0, height=1.0):
+    """A molding profile [(out, up), ...] stacked from named PROFILES, bottom to top, closed back to the wall.
+
+    Each part is (name, height share, projection share at its top). The result fills depth x height meters.
+    """
+    pts, z, total = [(0.0, 0.0)], 0.0, sum(h for _, h, _ in parts)
+    out = 0.0
+    for name, h, reach in parts:
+        dz = h / total * height
+        for u, v in PROFILES[name]:
+            pts.append((out + (reach * depth - out) * u, z + dz * v))
+        z, out = z + dz, reach * depth
+    pts.append((0.0, height))
+    return pts
+
+
+# Classic molding shapes in a unit square: u = how far out (0 at the start, 1 at the end), v = how far up.
+PROFILES = {
+    "fillet": [(0, 0), (1, 0), (1, 1)],  # a flat step
+    "fascia": [(1, 0), (1, 1)],  # a plain vertical band
+    "cyma recta": [(0.5 - 0.5 * math.cos(math.pi * t), t) for t in (i / 10 for i in range(11))],  # S-curve, hollow below, round above
+    "cyma reversa": [(t + 0.16 * math.sin(2 * math.pi * t), t) for t in (i / 10 for i in range(11))],  # S-curve, round below, hollow above
+    "ovolo": [(math.sin(math.pi / 2 * t), 1 - math.cos(math.pi / 2 * t)) for t in (i / 8 for i in range(9))],  # quarter round
+    "cavetto": [(1 - math.cos(math.pi / 2 * t), math.sin(math.pi / 2 * t)) for t in (i / 8 for i in range(9))],  # hollow quarter
+    "torus": [(0.5 + 0.5 * math.sin(math.pi * t), t) for t in (i / 10 for i in range(11))],  # a fat half-round
+    "bead": [(0.5 + 0.5 * math.sin(math.pi * t), t) for t in (i / 6 for i in range(7))],
+}
 
 
 def _unwrap(bm, tile, slots, wraps):
@@ -200,10 +339,11 @@ def _image(finish, relief=False):
     return image
 
 
-def generator(kind, main=("wall",)):
+def generator(kind, main=("wall",), building=None):
     """Register a function that draws into a Shape; calling it returns one Blender object.
 
-    `main` names the materials that take the component's `finish` and `color`.
+    `main` names the materials that take the component's `finish` and `color`. `building` marks a building's own
+    generator (in custom/<building_id>.py): only that building may use it.
     """
     def register(draw):
         params = list(inspect.signature(draw).parameters.values())[1:]
@@ -214,7 +354,7 @@ def generator(kind, main=("wall",)):
             return shape.to_object(name, finish, color, main)
 
         GENERATORS[draw.__name__] = {
-            "kind": kind, "run": run, "main": main, "draw": draw, "params": [p.name for p in params],
+            "kind": kind, "run": run, "main": main, "draw": draw, "building": building, "params": [p.name for p in params],
             "required": [p.name for p in params if p.default is inspect.Parameter.empty],
             "defaults": {p.name: p.default for p in params if p.default is not inspect.Parameter.empty},
             "does": (inspect.getdoc(draw) or "").split("\n\n")[0].replace("\n", " ")}
@@ -419,20 +559,26 @@ def cornice(s, facing, length, height=0.6, depth=0.45, blocks="dentil", spacing=
 
 
 def _cornice_run(s, length, height, depth, blocks, spacing, arches, returns):
-    """One straight cornice on a south-facing wall, from x = 0 to `length`."""
+    """One straight cornice on a south-facing wall, from x = 0 to `length`: a real molded profile swept along it."""
     h, d = height, depth
-    layers = ((0, 0.22, 0.08), (0.62, 0.86, d), (0.86, 1.0, d * 1.1))  # band, shelf (corona), cap
-    a, b = -returns[0], length + returns[1]
-    for z0, z1, out in layers:
-        s.box(a - (out if returns[0] else 0), -out, z0 * h, b + (out if returns[1] else 0), 0.02, z1 * h, "trim")
-    s.box(a, -0.1, 0.22 * h, b, 0.02, 0.62 * h, "trim")  # the bed behind the blocks
+    profile = molding(("fascia", 0.22, 0.08), ("fillet", 0.04, 0.12), ("fascia", 0.32, 0.12), ("cyma reversa", 0.06, 0.25),
+                      ("cavetto", 0.06, 0.9), ("fascia", 0.16, 0.9), ("cyma recta", 0.14, 1.1), depth=d, height=h)
+    path = [(0.0, returns[0], 0.0)] if returns[0] else []  # a return runs back along the side wall first
+    path += [(0.0, 0.0, 0.0), (length, 0.0, 0.0)]
+    path += [(length, returns[1], 0.0)] if returns[1] else []
+    s.sweep(profile, path, "trim")
     if blocks != "none":
-        reach = d * (0.55 if blocks == "dentil" else 0.9)
+        reach = d * (0.55 if blocks == "dentil" else 0.85)
         width = spacing * (0.5 if blocks == "dentil" else 0.32)
+        z0, z1 = (0.3 * h, 0.58 * h) if blocks == "dentil" else (0.26 * h, 0.62 * h)
         for k in range(int(length / spacing) + 1):
             x = (length - int(length / spacing) * spacing) / 2 + k * spacing
-            z0 = 0.4 * h if blocks == "dentil" else 0.24 * h
-            s.box(x - width / 2, -reach, z0, x + width / 2, 0.02, 0.62 * h, "trim")
+            if blocks == "dentil":
+                s.box(x - width / 2, -reach, z0, x + width / 2, 0.02, z1, "trim")
+            else:  # a modillion: a scrolled bracket, drawn as a side outline and extruded across
+                side = [(0.0, z1)] + [(-reach * u, z1 - (z1 - z0) * 0.35 * v) for u, v in ((0.3, 0.0), (0.7, 0.1), (1.0, 0.4))]
+                side += [(-reach * 0.95, z1 - (z1 - z0) * 0.8), (-reach * 0.6, z1 - (z1 - z0) * 0.75), (-reach * 0.25, z0), (0.0, z0)]
+                s.solid([(x - width / 2, y, z) for y, z in side], [(x + width / 2, y, z) for y, z in side], "trim")
     if arches:
         count = max(1, round(length / arches))
         step = length / count
@@ -513,31 +659,20 @@ def _panel(s, length, height, thickness, items, rise=0, end_rise=0, lining=None)
 
 
 def _surround(s, it, width, depth=0.08, mat="trim"):
-    """A raised band around one opening on a south-facing wall: an architrave, or the ring of an arch (archivolt).
+    """A molded frame around one opening on a south-facing wall: an architrave, or the ring of an arch (archivolt).
 
     Windows get it on all sides; doors and arches that reach the ground only on the sides and over the top.
     """
     closed = it["sill"] > 0 or it.get("round") == "full"
-    inner = _outline(it)
-    outer = _outline({**it, "sill": it["sill"] - (width if closed and it.get("round") != "full" else 0)}, width)
-    if len(inner) != len(outer):
-        return
-    if closed and it.get("round") != "full":  # the outlines are open at the bottom: run the band under the sill too
-        inner, outer = inner + [inner[0]], outer + [outer[0]]
-    elif it.get("round") == "full":
-        inner, outer = inner + [inner[0]], outer + [outer[0]]
-    start = len(s.verts)
-    for (ax, az), (bx, bz) in zip(inner, outer):
-        s.verts += [(ax, -depth, az), (bx, -depth, bz), (ax, 0.02, az), (bx, 0.02, bz)]
-    for k in range(len(inner) - 1):
-        a, b = start + 4 * k, start + 4 * (k + 1)
-        s.faces += [(a, b, b + 1, a + 1), (a + 1, b + 1, b + 3, a + 3), (a + 2, b + 2, b, a)]
-        s.mats += [mat] * 3
-    if not closed:  # cap the two feet
-        for k in (0, len(inner) - 1):
-            a = start + 4 * k
-            s.faces.append((a, a + 1, a + 3, a + 2))
-            s.mats.append(mat)
+    mid = _outline(it, width / 2)
+    if not closed and len(mid) > 1:  # stand the feet on the floor
+        mid = [(mid[0][0], 0.0)] + mid[1:-1] + [(mid[-1][0], 0.0)]
+    elif closed and it.get("round") != "full":
+        mid = [(x, z - (width / 2 if z <= it["sill"] + 1e-6 else 0)) for x, z in mid]
+    w, d = width / 2, depth
+    profile = [(-w, 0.0), (-w, d * 0.55), (-w * 0.75, d * 0.7), (-w * 0.45, d), (w * 0.15, d), (w * 0.4, d * 0.75), (w * 0.55, d * 0.75), (w, d * 0.35), (w, 0.0)]
+    path = [(x, 0.0, z) for x, z in mid]
+    s.sweep(profile, path, mat, closed=closed, up=(0, -1, 0))
 
 
 def _fill(s, it, depth, inside):
@@ -1071,3 +1206,47 @@ def _tree(s, x, y, h, kind):
     else:
         s.tube(x, y, 0, h * 0.45, 0.1, "wood", sides=8)
         crown(h * 0.68, h * 0.3, h * 0.32)
+
+
+@generator("building")
+def mesh_file(s, file, scale=1.0):
+    """A part made by hand in Blender's window (or any 3D program) and saved as a small GLB in the building's
+    parts/ folder: `file` is its path from the repo root, data/buildings/<id>/parts/<name>.glb.
+
+    Allowed, not recommended: it is slower, an agent cannot repeat it, and a change means remodeling by hand. Save one
+    part with its transforms applied, its origin at its south-west foot, meters, under 2 MB. It is still one component
+    with its own years, so the timeline works; never save a whole building for one year. Its faces take the
+    component's surface and color.
+    """
+    import json, struct
+    from .. import data
+    raw = (data.REPO / file).read_bytes()
+    size = struct.unpack("<I", raw[12:16])[0]
+    gltf, binary = json.loads(raw[20:20 + size]), raw[28 + size:]
+
+    def read(index, fmt, width):
+        acc = gltf["accessors"][index]
+        view = gltf["bufferViews"][acc["bufferView"]]
+        at = view.get("byteOffset", 0) + acc.get("byteOffset", 0)
+        stride = view.get("byteStride", width * struct.calcsize("<" + fmt))
+        return [struct.unpack_from("<" + fmt * width, binary, at + i * stride) for i in range(acc["count"])]
+    for mesh in gltf["meshes"]:
+        for prim in mesh["primitives"]:
+            start = len(s.verts)
+            s.verts += [(x * scale, -z * scale, y * scale) for x, y, z in read(prim["attributes"]["POSITION"], "f", 3)]  # glTF is Y up
+            kind = {5121: "B", 5123: "H", 5125: "I"}[gltf["accessors"][prim["indices"]]["componentType"]]
+            flat = [i for (i,) in read(prim["indices"], kind, 1)]
+            s.faces += [(start + flat[k], start + flat[k + 1], start + flat[k + 2]) for k in range(0, len(flat), 3)]
+            s.mats += ["wall"] * (len(flat) // 3)
+
+
+def _load_custom():
+    """Import each building's own generators from custom/, so they register like the shared ones."""
+    import importlib
+    import pkgutil
+    from . import custom
+    for module in pkgutil.iter_modules(custom.__path__):
+        importlib.import_module(f"{custom.__name__}.{module.name}")
+
+
+_load_custom()

@@ -8,7 +8,7 @@ Step 1. Check the connection. Print `bpy.app.version_string` and tell me if it d
 
 Step 2. Read the instructions from the repo. If you have a file tool, use it; otherwise use the connector's Python tool, e.g. `print(open("{{REPO_PATH}}/AGENTS.md").read())`. Read `AGENTS.md` first, then `playbooks/add-building.md`, then `docs/data-model.md`. Do not work from memory of what these files might say.
 
-Step 3. Build the house in this live scene using the repo's code, not hand-modelling:
+Step 3. Build the house in this live scene with the repo's code, so every part keeps its years and can be rebuilt (do not model parts by hand in the scene; see the playbook, "How parts are made"):
 ```python
 import sys; sys.path.insert(0, "{{REPO_PATH}}/src")
 from bldg.blender import build_scene
@@ -26,7 +26,7 @@ Step 4. Review what you see. Use the connector's viewport/screenshot tool if it 
 
 Step 5. Write the review to `{{REPO_PATH}}/data/buildings/{{BUILDING_ID}}/reports/run-N.md` (next unused N), using the format in `playbooks/add-building.md`. Label each problem `data gap`, `generation error`, `source conflict`, or `validator miss`.
 
-Step 6. Fix only through the repo: edit the files in `components/` and `claims/` (or a generator in `src/bldg/blender/generators.py` if the generator is wrong), run validate, rebuild, and compare. After editing a Python file, reload it before rebuilding:
+Step 6. Fix only through the repo: edit the files in `components/` and `claims/`, a generator in `src/bldg/blender/generators.py`, or the building's own in `src/bldg/blender/custom/`, run validate, rebuild, and compare. After editing a Python file, reload it before rebuilding:
 ```python
 import importlib, bldg.data, bldg.blender.generators
 for m in (bldg.data, bldg.blender.generators, build_scene): importlib.reload(m)
