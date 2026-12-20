@@ -1,19 +1,18 @@
 {
   "id": "canfield-house",
-  "name": "Canfield house (first church)",
+  "name": "Albert Canfield house (the first church)",
   "generator": "volume",
   "params": {
-    "width": 12.0,
-    "depth": 10.0,
-    "height": 6.4,
-    "base_height": 0.6
+    "width": 12,
+    "depth": 10,
+    "height": 6.2,
+    "base_height": 0.5
   },
   "position": [
-    28.0,
-    4.0,
+    27.0,
+    -6.0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1927,
   "valid_to": 1951,
   "finish": {
@@ -27,6 +26,5 @@
     "c-canfield-size",
     "c-finish-canfield",
     "c-color-canfield"
-  ],
-  "note": "The parish's first church, 1927; moved off the corner about 1950"
+  ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "sanctuary-wall-s",
+  "name": "Sanctuary south wall, lower part",
+  "generator": "wall",
+  "params": {
+    "facing": "S",
+    "length": 4.699999999999999,
+    "height": 4.3,
+    "thickness": 0.4,
+    "lining": "#e9dfcf",
+    "openings": [
+      {
+        "kind": "open",
+        "at": 2.35,
+        "sill": 0,
+        "head": 4.3,
+        "width": 3.9,
+        "round": false
+      }
+    ]
+  },
+  "position": [
+    10.0,
+    3.33,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-sanctuary",
+    "c-transept-s",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

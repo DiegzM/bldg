@@ -1,19 +1,47 @@
 {
   "id": "wing-sw",
-  "name": "Low wing beside the west end (south)",
-  "generator": "volume",
+  "name": "South-west wing (sacristy)",
+  "generator": "inca_block",
   "params": {
-    "width": 7.2,
-    "depth": 2.1,
-    "height": 4.8
+    "length": 7.3,
+    "width": 4.98,
+    "height": 4.8,
+    "parapet": 0.3,
+    "openings": {
+      "S": [
+        {
+          "kind": "window",
+          "at": 4.5,
+          "sill": 1.1,
+          "head": 2.3,
+          "width": 0.7
+        },
+        {
+          "kind": "door",
+          "at": 6.3,
+          "sill": 0,
+          "head": 2.3,
+          "width": 1.0
+        }
+      ],
+      "W": [
+        {
+          "kind": "window",
+          "at": 2.5,
+          "sill": 1.2,
+          "head": 2.3,
+          "width": 0.7
+        }
+      ]
+    }
   },
   "position": [
     0,
-    -1.7,
+    -1.65,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1952,
+  "valid_to": null,
   "finish": {
     "claim": "c-finish-walls"
   },
@@ -21,10 +49,9 @@
     "claim": "c-color-walls"
   },
   "claims": [
-    "c-south-wing",
-    "c-footprint",
-    "c-color-walls",
-    "c-finish-walls"
+    "c-wings",
+    "c-finish-walls",
+    "c-color-walls"
   ],
-  "note": ""
+  "bevel": 0.02
 }

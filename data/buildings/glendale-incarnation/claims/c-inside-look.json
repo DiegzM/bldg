@@ -1,17 +1,14 @@
 {
   "id": "c-inside-look",
   "attribute": "inside.look",
-  "value": "a single wide nave under a canted, coffered timber ceiling; square piers carry deep beams; low flat ceilings over narrow side aisles with a lit cove; clerestory windows over them",
+  "value": "a tall nave under a canted coffered timber ceiling; square piers carry the clerestory walls; low flat ceilings over the aisles with a lit cove along the top of the arcade; a salmon strip with green diamond tiles runs up the wall over each pier to a ceiling beam",
   "valid_from": 1952,
   "valid_to": null,
   "level": "documented",
   "sources": [
     "santo_loftwide_2010",
     "santo_nave_2010",
-    "santo_loft_2010"
-  ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+    "santo_loft_2010",
+    "santo_lanterns_2010"
+  ]
 }

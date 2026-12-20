@@ -1,0 +1,43 @@
+{
+  "id": "sanctuary-west-wall",
+  "name": "Sanctuary west gable with its round window",
+  "generator": "wall",
+  "params": {
+    "facing": "W",
+    "length": 12.6,
+    "height": 9.0,
+    "thickness": 0.4,
+    "gable_rise": 1.75,
+    "lining": "#e9dfcf",
+    "openings": [
+      {
+        "kind": "window",
+        "at": 6.3,
+        "sill": 9.25,
+        "head": 10.05,
+        "width": 0.8,
+        "round": "full"
+      }
+    ]
+  },
+  "position": [
+    10.0,
+    3.33,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-sanctuary",
+    "c-wall-height",
+    "c-roof-pitch",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

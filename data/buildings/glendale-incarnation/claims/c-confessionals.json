@@ -1,0 +1,12 @@
+{
+  "id": "c-confessionals",
+  "attribute": "inside.confessionals",
+  "value": "confessionals with wooden doors in the aisles' outer walls",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "glendale_pab2097_2024",
+    "santo_southaisle_2010"
+  ]
+}

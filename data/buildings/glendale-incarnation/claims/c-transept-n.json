@@ -1,0 +1,13 @@
+{
+  "id": "c-transept-n",
+  "attribute": "plan.transept_north",
+  "value": "the north transept fills the outline's north bump (x 8.34-25.64, out to y 23.47), drawn like the south one: a tall east part (x 16.5-25.64) and a one-storey west part",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [
+    "la_county_2017",
+    "glendale_pab2097_2024"
+  ],
+  "method": "no photo shows the north side west of the tower; the outline gives its plan, and the city record says transepts flank the altar on both sides, so it is drawn like the south transept"
+}

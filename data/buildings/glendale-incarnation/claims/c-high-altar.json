@@ -1,0 +1,12 @@
+{
+  "id": "c-high-altar",
+  "attribute": "inside.high_altar",
+  "value": "a marble altar against the reredos with a dark green front panel bearing a Chi-Rho in a circle between alpha and omega, a gold tabernacle on it",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_altar_2010",
+    "santo_tabernacle_2010"
+  ]
+}

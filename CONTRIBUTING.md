@@ -38,7 +38,7 @@ All data is in `data/buildings/<id>/`, one JSON file per record. Every field and
 ## 4. The rules that matter
 - **Links only.** Never copy a source into the repo, and never cite one you have not opened.
 - **Every fact has a level**, and guesses say what rule they follow.
-- **Detail is the goal, guesses included.** Where the sources run out, a detailed guess labeled `guessed` is better than a blank wall; anyone can correct it later.
+- **Learn as much about the building as you can, in all its years.** Every source is a witness; a confirmed drawing weighs most but photos still count. Where the sources run out, a reasonable detailed guess labeled `guessed` beats a blank wall; anyone can correct it later.
 - **A location is exact or `null`.** Never use a search result as the pin.
 - **One building, or one topic, per pull request.**
 
@@ -61,6 +61,6 @@ A fresh clone has no models, because built files are not stored in git, so the h
 A maintainer reviews every pull request. The validator checks structure, not truth, so the reviewer checks that it is the right building and that the sources support the claims. Merged data is built and published by a maintainer.
 
 ## Changing the code or the format
-Shapes are drawn by code: shared generators in `src/bldg/blender/generators.py`, a building's own in `src/bldg/blender/custom/<building_id>.py` (see the playbook, "How parts are made"). Adding or improving these is welcome in a pull request with the building that uses them; say what you changed. You may model a part in Blender's window instead, though it is slower and nobody can rebuild it from numbers: save that one part as `data/buildings/<id>/parts/<name>.glb` and use it through a `mesh_file` component with its own years. Never save a whole building, or one model per year.
+Shapes are drawn by code: shared generators in `src/bldg/blender/generators.py`, a building's own in `src/bldg/blender/custom/<building_id>.py` (see the playbook, "How parts are made"). Adding or improving these is welcome in a pull request with the building that uses them; say what you changed. A building's own generators may use any Blender Python. You may also model a part in Blender's window, though it is slower to change: save that one part as `data/buildings/<id>/parts/<name>.glb` and use it through a `mesh_file` component with its own years. Never save a whole building, or one model per year.
 
 For changes to the data format, open an issue first; they follow `docs/data-model.md`, "Changing the schema".

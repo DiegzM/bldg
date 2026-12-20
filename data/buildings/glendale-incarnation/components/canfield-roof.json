@@ -4,18 +4,18 @@
   "generator": "roof",
   "params": {
     "type": "gable",
-    "width": 12.0,
-    "depth": 10.0,
-    "pitch_deg": 40,
-    "ridge": "y",
-    "overhang": 0.4
+    "width": 12,
+    "depth": 10,
+    "pitch_deg": 35,
+    "ridge": "x",
+    "overhang": 0.4,
+    "cap": 0
   },
   "position": [
-    28.0,
-    4.0,
-    6.4
+    27.0,
+    -6.0,
+    6.2
   ],
-  "rotation_deg": 0,
   "valid_from": 1927,
   "valid_to": 1951,
   "finish": {
@@ -29,6 +29,5 @@
     "c-canfield-size",
     "c-finish-canfield-roof",
     "c-color-canfield-roof"
-  ],
-  "note": ""
+  ]
 }

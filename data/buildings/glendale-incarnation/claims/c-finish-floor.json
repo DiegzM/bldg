@@ -1,0 +1,14 @@
+{
+  "id": "c-finish-floor",
+  "attribute": "finish.floor",
+  "value": "marble",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_nave_2010",
+    "santo_doorway_2010",
+    "santo_southaisle_2010"
+  ],
+  "note": "Polished terrazzo; drawn with the marble surface, the nearest in the list."
+}

@@ -171,8 +171,8 @@ Next to the data files a building can have `cover.jpg` (the homepage picture). I
 - Units are meters. Blender axes: Z up. The origin is the point named in `location.origin`, normally the south-west ground corner of the main volume; +X and +Y are the model's own axes. `location` in `building.json` gives the lat/lon of that origin and `bearing_deg` the true bearing of +Y, so the model can be placed on Earth.
 - A component's displayed level is the **weakest** level among its `claims`.
 - `name` should fit on one line of the panel, about 28 characters. `note` is shown to visitors; put remarks for whoever edits the model in `build_note`.
-- `generator` is a shared generator, the building's own (from `src/bldg/blender/custom/<building_id>.py`; another building cannot use it), or `mesh_file` for a part modeled by hand and saved as `data/buildings/<id>/parts/<name>.glb` (under 2 MB; allowed, not recommended).
-- `bevel` (optional): round the part's sharp edges by that many meters, 0.01 to 0.05 for stone and plaster. It adds triangles, so use it where edges are seen close.
+- `generator` is a shared generator, the building's own (from `src/bldg/blender/custom/<building_id>.py`; another building cannot use it), or `mesh_file` for a part modeled by hand and saved as `data/buildings/<id>/parts/<name>.glb` (under 10 MB).
+- `bevel` (optional): round the part's sharp edges by that many meters, 0.01 to 0.05 for stone and plaster, up to 0.3 for very rounded forms. It adds triangles.
 - **One part, many years; never one model per year.** A part that changes gets a new component that `replaces` the old one, so a change to one window adds one small component, not a new building.
 - `replaces`: id of the component this one swaps out. The replaced component's `valid_to` must equal this one's `valid_from` (same-year swap, no overlap).
 - Renovation = several components that each replace an old one on the same year. Demolition = set `valid_to`. A rebuild on the same lot = new components, no `replaces`.

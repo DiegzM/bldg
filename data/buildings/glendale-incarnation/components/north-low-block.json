@@ -1,105 +1,42 @@
 {
   "id": "north-low-block",
-  "name": "Low block by the tower",
-  "generator": "fittings",
+  "name": "Low block by the tower, with the papal keys",
+  "generator": "inca_block",
   "params": {
-    "items": [
-      {
-        "box": [
-          31.0,
-          19.2,
-          0,
-          38.9,
-          20.8,
-          5.3
-        ]
-      },
-      {
-        "box": [
-          30.95,
-          19.2,
-          5.0,
-          38.95,
-          20.85,
-          5.3
-        ],
-        "mat": "+#d29d86"
-      },
-      {
-        "box": [
-          30.95,
-          19.2,
-          0,
-          38.95,
-          20.83,
-          0.45
-        ],
-        "mat": "+#d29d86"
-      },
-      {
-        "box": [
-          34.3,
-          20.8,
-          3.6,
-          35.1,
-          20.86,
-          4.5
-        ],
-        "mat": "+#c4876c"
-      },
-      {
-        "box": [
-          34.62,
-          20.86,
-          3.65,
-          34.78,
-          20.9,
-          4.45
-        ],
-        "mat": "+#a86a52"
-      },
-      {
-        "box": [
-          34.35,
-          20.86,
-          3.97,
-          35.05,
-          20.9,
-          4.13
-        ],
-        "mat": "+#a86a52"
-      },
-      {
-        "box": [
-          32.0,
-          20.8,
-          1.3,
-          32.3,
-          20.83,
-          2.6
-        ],
-        "mat": "glass"
-      },
-      {
-        "box": [
-          36.8,
-          20.8,
-          1.3,
-          37.1,
-          20.83,
-          2.6
-        ],
-        "mat": "glass"
-      }
-    ]
+    "length": 5.719999999999999,
+    "width": 1.54,
+    "height": 5.3,
+    "emblem": [
+      "N",
+      2.3,
+      4.0
+    ],
+    "openings": {
+      "N": [
+        {
+          "kind": "window",
+          "at": 1.5,
+          "sill": 1.3,
+          "head": 2.1,
+          "width": 0.35
+        },
+        {
+          "kind": "window",
+          "at": 4.2,
+          "sill": 1.3,
+          "head": 2.1,
+          "width": 0.35
+        }
+      ]
+    }
   },
   "position": [
-    0,
-    0,
+    33.36,
+    19.29,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1952,
+  "valid_to": null,
   "finish": {
     "claim": "c-finish-walls"
   },
@@ -108,8 +45,9 @@
   },
   "claims": [
     "c-north-block",
+    "c-keys",
     "c-finish-walls",
     "c-color-walls"
   ],
-  "note": ""
+  "bevel": 0.02
 }

@@ -8,10 +8,8 @@
   "sources": [
     "spinelli_front_2014",
     "santo_tower_2010",
-    "spinelli_south_2015"
+    "spinelli_south_2015",
+    "locke_southeast_2017"
   ],
-  "locator": null,
-  "method": "sampled from sunlit stucco in the daylight photos",
-  "derived_from": [],
-  "note": ""
+  "method": "sampled from sunlit and shaded stucco in the daylight photos"
 }

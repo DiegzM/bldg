@@ -3,21 +3,17 @@
   "name": "Bell tower",
   "generator": "inca_tower",
   "params": {
-    "width": 4.4,
-    "depth": 4.4,
-    "base": 10.15,
     "height": {
       "claim": "c-tower-height"
-    },
-    "pier": 1.45
+    }
   },
   "position": [
     38.9,
-    15.2,
+    15.24,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1952,
+  "valid_to": null,
   "finish": {
     "claim": "c-finish-tower"
   },
@@ -25,12 +21,11 @@
     "claim": "c-color-walls"
   },
   "claims": [
-    "c-tower-height",
-    "c-tower-look",
     "c-tower-place",
+    "c-tower-look",
     "c-tower-not-spire",
     "c-finish-tower",
-    "c-color-walls"
-  ],
-  "note": ""
+    "c-color-walls",
+    "c-tower-height"
+  ]
 }

@@ -1,0 +1,80 @@
+{
+  "id": "transept-s",
+  "name": "South transept, tall part",
+  "generator": "inca_block",
+  "params": {
+    "length": 9.45,
+    "width": 7.66,
+    "height": 7.5,
+    "parapet": 0.5,
+    "gable": 0.5,
+    "hollow": true,
+    "ceiling": 5.6,
+    "walls": "SEW",
+    "lining": "#e9dfcf",
+    "openings": {
+      "S": [
+        {
+          "kind": "window",
+          "at": 3.6999999999999993,
+          "sill": 2.6,
+          "head": 5.0,
+          "width": 0.5
+        },
+        {
+          "kind": "window",
+          "at": 4.800000000000001,
+          "sill": 2.6,
+          "head": 5.0,
+          "width": 0.5
+        },
+        {
+          "kind": "window",
+          "at": 5.899999999999999,
+          "sill": 2.6,
+          "head": 5.0,
+          "width": 0.5
+        }
+      ],
+      "E": [
+        {
+          "kind": "open",
+          "at": 6.22,
+          "sill": 0,
+          "head": 4.3,
+          "width": 2.7
+        }
+      ],
+      "W": [
+        {
+          "kind": "open",
+          "at": 3.8,
+          "sill": 0,
+          "head": 4.3,
+          "width": 7.0
+        }
+      ]
+    }
+  },
+  "position": [
+    16.5,
+    -4.33,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-transept-s",
+    "c-irish-windows",
+    "c-inside-heights",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "bevel": 0.02
+}

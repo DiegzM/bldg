@@ -9,8 +9,5 @@
     "spinelli_towertop_2014",
     "spinelli_ihs_2014"
   ],
-  "locator": "close views show a smooth troweled surface on cast blocks",
-  "method": null,
-  "derived_from": [],
-  "note": ""
+  "locator": "close views show a troweled surface on cast blocks"
 }

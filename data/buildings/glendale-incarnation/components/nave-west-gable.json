@@ -1,22 +1,22 @@
 {
   "id": "nave-west-gable",
-  "name": "Nave west wall over the west block roof",
+  "name": "Nave west gable over the sanctuary roof",
   "generator": "wall",
   "params": {
     "facing": "W",
-    "length": 18.8,
-    "height": 0.01,
-    "gable_rise": 1.66,
+    "length": 12.6,
+    "height": 1.3000000000000007,
     "thickness": 0.4,
+    "gable_rise": 1.75,
     "lining": "#e9dfcf"
   },
   "position": [
     14.7,
-    0.4,
-    9.7
+    3.33,
+    8.2
   ],
-  "rotation_deg": 0,
   "valid_from": 1952,
+  "valid_to": null,
   "finish": {
     "claim": "c-finish-walls"
   },
@@ -24,10 +24,9 @@
     "claim": "c-color-walls"
   },
   "claims": [
-    "c-west-end",
+    "c-sanctuary",
     "c-roof-pitch",
-    "c-color-walls",
-    "c-finish-walls"
-  ],
-  "note": ""
+    "c-finish-walls",
+    "c-color-walls"
+  ]
 }

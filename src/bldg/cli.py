@@ -48,12 +48,12 @@ def next_action(building_id):
                 "playbook": "playbooks/add-building.md (step 1: identify)"}
     unchecked = [s.get("id") for s in d["sources"] if s.get("status") == "unchecked"]
     if unchecked:
-        return {"do": "bldg check-links", "why": f"{len(unchecked)} unchecked sources", "playbook": "playbooks/add-building.md (step 2: collect evidence)"}
+        return {"do": "bldg check-links", "why": f"{len(unchecked)} unchecked sources", "playbook": "playbooks/add-building.md (step 2: gather everything)"}
     errors, _ = validate(d)
     if errors:
         return {"do": "fix the validate errors, then run bldg validate", "why": f"{len(errors)} errors; first: {errors[0]['where']}: {errors[0]['message']}",
                 "fix": errors[0]["fix"], "playbook": "docs/data-model.md"}
-    for name, step in (("claims", "step 2: collect evidence"), ("components", "step 3: massing model")):
+    for name, step in (("claims", "step 3: understand it from all the witnesses"), ("components", "step 4: block it out")):
         if not d[name]:
             return {"do": f"add {name}: one file each in data/buildings/{building_id}/{name}/", "why": f"there are no {name} yet", "playbook": f"playbooks/add-building.md ({step})"}
     manifest = read_json(out / "manifest.json")
@@ -69,7 +69,7 @@ def next_action(building_id):
                 "playbook": "playbooks/add-building.md (Review)"}
     questions = d["building"].get("open_questions") or []
     return {"do": "look for evidence on an open question" if questions else "nothing is pending",
-            "why": questions[0] if questions else "data, build and report are up to date", "playbook": "playbooks/add-building.md (step 2: collect evidence)"}
+            "why": questions[0] if questions else "data, build and report are up to date", "playbook": "playbooks/add-building.md (step 2: gather everything)"}
 
 
 def new_building(args):
@@ -127,7 +127,7 @@ def kit(args):
                 "generators": {n: {"kind": g["kind"], "does": g["does"], "params": {p: g["defaults"].get(p, "required") for p in g["params"]},
                                **({"only_for": g["building"]} if g.get("building") else {})} for n, g in GENERATORS.items()},
                 "surfaces": {n: {"tile_m": size, "relief": RELIEF.get(n, 0)} for n, (size, _) in SURFACES.items()},
-                "next": "bldg kit <name> for one part in full, with examples; playbooks/add-building.md, 'How parts are made', says which layer to use"}
+                "next": "bldg kit <name> for one part in full, with examples; playbooks/add-building.md, 'How parts are drawn', says which layer to use"}
     examples = []
     for b in data.buildings():
         for c in data.load(b)["components"]:
@@ -388,7 +388,7 @@ def inspect(args, building_id):
             gridded(tile, origin[0] + x0, origin[1] + y0, args.grid, scale).save(f, quality=92)
             files.append(str(f))
     return {"image": src, "copy": str(path), "size_px": [image.width, image.height], "origin_px": list(origin), "files": files,
-            "next": "open whole.jpg and then every tile yourself; list each element with its grid position; convert to meters against a known size in the same plane (playbook, Inspect before you draw)"}
+            "next": "open whole.jpg and then every tile yourself; write what it shows (masses, what is flush, rhythm, details) next to what the other photos show (playbook, step 3)"}
 
 
 def _point(text):

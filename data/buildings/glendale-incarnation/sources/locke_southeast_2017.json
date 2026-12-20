@@ -1,0 +1,32 @@
+{
+  "id": "locke_southeast_2017",
+  "url": "https://www.flickr.com/photos/michael_locke/32782837152/",
+  "title": "Michael Locke on Flickr: Church of the Incarnation c.1951, from the south-east across Brand and Glenoaks (2017-02-14)",
+  "kind": "photo",
+  "status": "unchecked",
+  "date": "2017-02-14",
+  "date_basis": "date taken on the Flickr page",
+  "author": "Michael Locke",
+  "publisher": "Flickr",
+  "note": "The widest view of the south side: west end block with tile roof, the low flat-roofed south blocks with three tall windows and a doorway, the nave wall and roof edge behind a tree, the low south block in front of the south pylon, the front bay and the tower's south and east faces.",
+  "view": {
+    "lat": 34.1597,
+    "lon": -118.2549,
+    "heading_deg": 300,
+    "shows": "outside from the south-east corner of Brand and Glenoaks: south side, front and tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        70.284,
+        -42.144,
+        12.183
+      ],
+      "look": [
+        40.534,
+        10.657,
+        10.61
+      ],
+      "fov": 47.175
+    }
+  }
+}

@@ -16,7 +16,7 @@
     "lon": -118.2558114,
     "bearing_deg": 0.0,
     "accuracy_m": 3,
-    "origin": "the south-west ground corner of the church's main block (the west end of its south wall): model (0, 0, 0)",
+    "origin": "the point in line with the south face of the front's low south block, at the west edge of the county outline: model (0, 0, 0) (the same frame as rounds 1-3)",
     "basis": "LA County roof outline GLEN59402, whose edges run square to north; the Wikipedia point 34.160056, -118.2554 falls on the Brand front of that outline. Not yet checked against a built model.",
     "sources": [
       "la_county_2017",
@@ -50,13 +50,17 @@
       "why": "same name"
     }
   ],
-  "orientation": "front faces east onto N Brand Blvd; the altar is at the west end; the tower stands at the north-east corner. Model axes: +X east, +Y north; origin at the south-west corner of the main block",
-  "notes": "Designed by Gene Verge Sr. (designed 1948 per the city), ground broken spring 1951, first Mass 15 August 1952, dedicated 12 October 1952, cost about $360,000. Verge's rendering shows a different tower (a Gothic lantern spire) and front window than were built. Inside: a nave with a canted, coffered timber ceiling, square piers, narrow aisles lined with confessionals, transepts beside the altar, a choir loft over the narthex, and a gold mosaic reredos.",
+  "orientation": "front faces east onto N Brand Blvd; the altar is at the west end; the tower stands at the north-east corner. Model axes: +X east, +Y north; origin at the south edge of the Brand front (the low south block's outer face), x 0 at the west edge of the county outline",
+  "notes": "Designed by Gene Verge Sr., ground broken spring 1951, first Mass 15 August 1952, dedicated 12 October 1952, cost about $360,000. The church is a tall clerestory hull 12.6 m wide, flush with the two front pylons, with low tile-roofed aisles along both sides, a short sanctuary block with a west gable and round window, low transepts at the west end (a tall block over the east part of each) and one-storey rooms at the west corners. Verge's rendering shows the same massing with a Gothic lantern spire and traceried window that were not built. Inside: a canted coffered timber ceiling, square piers, aisles lined with confessionals, transepts beside the altar, a choir loft at the east end, and a gold mosaic reredos.",
   "open_questions": [
-    "No photo of the church between 1952 and 2008 was found, except a parish snapshot with the tower in the background. Old Glendale News-Press and Tidings issues (1951-52) would have them; none were found online.",
+    "No photo of the church between 1952 and 2008 was found, except a parish snapshot with the tower in the background. Glendale News-Press and Tidings issues of 1951-52 would have them; none were found online.",
+    "The south transept's tall block reads about 2 m longer to the east in the 2015 photo than the county outline allows (ends at 28 vs 25.95 m); the outline is followed.",
+    "The 2015 photo's readings of the sanctuary block's eave and window heights disagree by about 0.5 m (gutters hide the wall tops); the nave is drawn 9.5 m, the sanctuary 9.0 m.",
+    "The north side west of the tower (north transept, north-west wing) is not in any photo found; it is drawn like the south side, to the outline.",
+    "What is inside the one-storey rooms west of the sanctuary (x 0-10)? Drawn closed, as sacristies.",
+    "The 2010 north-east photo has strong lens distortion and no camera could be fitted; the north side is checked against it only by eye.",
+    "When exactly were the 1972-86 changes made (altar facing the people, paneling over the plaster, the German organ)?",
     "Were the tower and front changed from Verge's rendering before or during building? The rendering is undated; the built tower has no spire.",
-    "When exactly were the 1972-86 changes made (altar turned to the people, paneling over the plaster, the German organ)?",
-    "How tall are the nave walls and the tower? The county outline has no height; heights are scaled from a straight-on 2014 photo of the front.",
     "The parish's 2008 history page (archived on the Wayback Machine) was not opened."
   ],
   "searched": [
@@ -72,30 +76,33 @@
     "Internet Archive Glendale newspapers (none after 1930s)",
     "LA County building outlines 2017",
     "Crescenta Valley Weekly",
-    "Yelp and Tripadvisor (both refuse automated browsers)"
+    "Yelp and Tripadvisor (both refuse automated browsers)",
+    "Calisphere search for Incarnation Glendale (three Glendale church items, none of this church)",
+    "Michael Locke's San Fernando Valley album on Flickr (one 2017 photo, added)",
+    "Wikimedia Commons category search (nothing new)"
   ],
   "interior": {
     "eye": [
-      35.5,
-      9.8,
+      38.0,
+      9.63,
       1.7
     ],
     "target": [
-      1.5,
-      9.8,
-      5.0
+      10.5,
+      9.63,
+      4.0
     ],
     "walk": [
       [
-        0.6,
-        0.6
+        7.7,
+        -3.9
       ],
       [
-        42.6,
-        19.0
+        41.8,
+        23.0
       ]
     ],
-    "ceiling": 14.0
+    "ceiling": 10.3
   },
   "seen_from": "south-east"
 }

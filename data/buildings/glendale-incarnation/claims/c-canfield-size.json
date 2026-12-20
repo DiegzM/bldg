@@ -1,15 +1,12 @@
 {
   "id": "c-canfield-size",
   "attribute": "site.before_size",
-  "value": "a two-storey cross-gabled house, about 12 by 10 m",
+  "value": "a two-storey cross-gabled frame house, about 12 by 10 m, on the Glenoaks and Brand corner",
   "valid_from": 1927,
   "valid_to": 1951,
   "level": "guessed",
   "sources": [
     "parish_canfield"
   ],
-  "locator": null,
-  "method": "from the one photo, by comparing with its windows and doors",
-  "derived_from": [],
-  "note": ""
+  "method": "size from its windows and doors in the one photo; where on the corner is not known"
 }

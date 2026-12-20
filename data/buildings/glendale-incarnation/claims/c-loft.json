@@ -1,16 +1,15 @@
 {
   "id": "c-loft",
   "attribute": "inside.loft",
-  "value": "a choir loft over the entrance, with the organ either side of the front window",
+  "value": "a choir loft at the east end from x 37.0, its floor about 3.6 m up, reaching into the front's deep bay",
   "valid_from": 1952,
   "valid_to": null,
-  "level": "documented",
+  "level": "inferred",
   "sources": [
     "glendale_pab2097_2024",
-    "santo_altarview_2010"
+    "santo_altarview_2010",
+    "santo_loftwide_2010",
+    "santo_nave_2010"
   ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+  "method": "the loft photos are taken from about 5 m up, eye height above a floor of about 3.6 m; the 2010 nave photo, from behind the last pews, sees the ceiling straight above, so the loft ends east of about x 37"
 }

@@ -1,0 +1,12 @@
+{
+  "id": "c-plaster-dado",
+  "attribute": "inside.plaster_1952",
+  "value": "plain plaster on the aisle walls before the paneling",
+  "valid_from": 1952,
+  "valid_to": 1978,
+  "level": "guessed",
+  "sources": [
+    "parish_history"
+  ],
+  "method": "the parish history says paneling covered chipped plaster"
+}

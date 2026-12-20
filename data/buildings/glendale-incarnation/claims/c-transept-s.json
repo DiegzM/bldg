@@ -1,0 +1,19 @@
+{
+  "id": "c-transept-s",
+  "attribute": "plan.transept_south",
+  "value": "the south transept fills the outline's south bump (x 7.3-26, out to y -4.33): its east part (x 16.5-26) a tall flat-roofed block, its parapet about 8 m up and rising to a shallow gable over three tall narrow windows (about 2.6-5.0 m up) centered near x 21.3; its west part (x 7.3-16.5) one storey",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_south_2015",
+    "spinelli_wide_2015",
+    "la_county_2017",
+    "glendale_pab2097_2024"
+  ],
+  "method": "through the 2015 camera (solved from the tower and the nave windows), the block's visible ends at 435 and 650 px fall at x 16.6 and 28 on the bump's south face, its windows at x 20.4-22.6 under its gable at x 22.3, and its parapet line at 455 px needs about 8 m there; a tree hides everything west of x 16.5, drawn one storey like the corner wings",
+  "derived_from": [
+    "c-footprint"
+  ],
+  "note": "The block's east end reads about 2 m past the outline's (25.95); the outline is followed. The first build drew the whole bump 6.5 m high at x 7.3-22.5, which put the windows 14 m west of where the photo shows them."
+}

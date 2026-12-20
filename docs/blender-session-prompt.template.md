@@ -31,6 +31,6 @@ Step 6. Fix only through the repo: edit the files in `components/` and `claims/`
 import importlib, bldg.data, bldg.blender.generators
 for m in (bldg.data, bldg.blender.generators, build_scene): importlib.reload(m)
 ```
-When you are done, run `python3 -m bldg build --timeline` the same way as `validate`, so the web viewer gets the new model. Do at most 3 fix rounds, then stop and tell me what is still wrong. Do not invent facts to make the render look better. If something needs a number we do not have, add a `guessed` claim that names its rule.
+When you are done, run `python3 -m bldg build --timeline` the same way as `validate`, so the web viewer gets the new model. Fix until the model agrees with every photo you have, then tell me what is still wrong. Do not invent facts to make the render look better. If something needs a number we do not have, add a `guessed` claim that names its rule.
 
 Report at the end: what you built, what problems remain, and which of them are data gaps versus generation errors.

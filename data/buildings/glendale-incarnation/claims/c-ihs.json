@@ -1,0 +1,12 @@
+{
+  "id": "c-ihs",
+  "attribute": "front.ihs",
+  "value": "a sunk salmon panel with a carved IHS monogram, in green",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "spinelli_ihs_2014"
+  ],
+  "note": "Drawn at the middle of the hood over the bay: the photo is a close-up, and where on the front it sits is inferred from its salmon band and the hood's shape."
+}

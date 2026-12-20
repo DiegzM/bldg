@@ -1,52 +1,30 @@
 {
   "id": "aisle-paneling",
-  "name": "Aisle wood paneling",
+  "name": "Wood paneling on the aisle walls",
   "generator": "fittings",
   "params": {
     "items": [
       {
         "box": [
-          15.1,
+          22.6,
           0.8,
           0,
-          38.6,
-          0.88,
-          2.4
+          38.8,
+          0.8200000000000001,
+          2.45
         ],
-        "mat": "base"
+        "mat": "#8a5a36"
       },
       {
         "box": [
-          15.1,
-          18.72,
+          25.7,
+          18.92,
           0,
-          38.6,
-          18.8,
-          2.4
+          38.85,
+          18.94,
+          2.45
         ],
-        "mat": "base"
-      },
-      {
-        "box": [
-          15.1,
-          0.8,
-          2.4,
-          38.6,
-          0.95,
-          2.5
-        ],
-        "mat": "base"
-      },
-      {
-        "box": [
-          15.1,
-          18.65,
-          2.4,
-          38.6,
-          18.8,
-          2.5
-        ],
-        "mat": "base"
+        "mat": "#8a5a36"
       }
     ]
   },
@@ -55,15 +33,10 @@
     0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1978,
-  "color": {
-    "claim": "c-color-wood"
-  },
+  "valid_to": null,
   "claims": [
-    "c-paneling",
-    "c-color-wood"
+    "c-paneling"
   ],
-  "replaces": "aisle-plaster",
-  "note": ""
+  "replaces": "aisle-dado-1952"
 }

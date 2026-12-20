@@ -16,16 +16,17 @@
     "approximate": true,
     "model": {
       "at": [
-        103.3,
-        9.73,
-        12.56
+        343.3,
+        9.68,
+        12.38
       ],
       "look": [
         43.3,
-        9.73,
-        12.56
+        9.68,
+        12.38
       ],
-      "fov": 25.41
+      "fov": 5.178
     }
-  }
+  },
+  "note": "The photo is perspective-corrected (parallel verticals); its model camera is a distant narrow one that reproduces its flat scale."
 }

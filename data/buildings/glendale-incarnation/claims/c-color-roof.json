@@ -7,10 +7,8 @@
   "level": "inferred",
   "sources": [
     "cbl62_side_2008",
-    "spinelli_south_2015"
+    "spinelli_south_2015",
+    "locke_southeast_2017"
   ],
-  "locator": null,
-  "method": "sampled from the tile in daylight",
-  "derived_from": [],
-  "note": ""
+  "method": "sampled from the tile in daylight"
 }

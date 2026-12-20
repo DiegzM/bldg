@@ -1,0 +1,12 @@
+{
+  "id": "c-finish-wood",
+  "attribute": "finish.wood",
+  "value": "plain-wood",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_nave_2010",
+    "santo_loftside_2010"
+  ]
+}

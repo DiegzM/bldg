@@ -1,0 +1,14 @@
+{
+  "id": "c-wings",
+  "attribute": "plan.west_wings",
+  "value": "one-storey flat-roofed wings at the west corners (sacristies): on the south 7.3 by 5 m with a door and windows, on the north 8.3 by 9.4 m",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_wide_2015",
+    "spinelli_south_2015",
+    "la_county_2017"
+  ],
+  "method": "the outline's west end; the south wing seen low in front of the sanctuary in the 2015 views, the north one drawn to the outline at the same height"
+}

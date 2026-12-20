@@ -1,0 +1,23 @@
+{
+  "id": "c-aisles",
+  "attribute": "plan.aisles",
+  "value": "low aisles along both sides of the nave, 2.9 m on the south (y 0.45-3.33) and 3.4 m on the north (y 15.93-19.29), under red clay tile lean-to roofs from about 4.4 m at the outer wall to 5.2 m against the hull; the low block at the south end of the front and the tower's base are their east ends",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "locke_southeast_2017",
+    "spinelli_wide_2015",
+    "santo_tower_2010",
+    "santo_southaisle_2010",
+    "santo_aisle_2010",
+    "santo_loftwide_2010",
+    "la_county_2017",
+    "verge_rendering"
+  ],
+  "method": "the outline's body (18.9 m) minus the hull (12.6 m); the 2015 town view shows a tile lean-to roof east of the south blocks, the 2010 north-east view a low roof past the block by the tower, and the 2010 interiors flat aisle ceilings about a third of the wall's height",
+  "derived_from": [
+    "c-hull",
+    "c-footprint"
+  ]
+}

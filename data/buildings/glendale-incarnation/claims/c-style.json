@@ -1,16 +1,12 @@
 {
   "id": "c-style",
   "attribute": "design.style",
-  "value": "Classical Moderne (PWA Moderne): Beaux-Arts massing with Art Deco detail",
+  "value": "Classical Moderne: Beaux-Arts massing with Art Deco detail",
   "valid_from": 1952,
   "valid_to": null,
   "level": "documented",
   "sources": [
     "glendale_pab2097_2024",
     "tghs_tour"
-  ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+  ]
 }

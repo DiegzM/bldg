@@ -7,10 +7,7 @@
   "level": "documented",
   "sources": [
     "cbl62_side_2008",
-    "spinelli_south_2015"
-  ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+    "spinelli_south_2015",
+    "spinelli_wide_2015"
+  ]
 }

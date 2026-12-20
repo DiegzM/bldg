@@ -1,0 +1,41 @@
+{
+  "id": "aisle-dado-1952",
+  "name": "Plaster dado on the aisle walls",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          22.6,
+          0.8,
+          0,
+          38.8,
+          0.8200000000000001,
+          1.2
+        ],
+        "mat": "#d8cdb9"
+      },
+      {
+        "box": [
+          25.7,
+          18.92,
+          0,
+          38.85,
+          18.94,
+          1.2
+        ],
+        "mat": "#d8cdb9"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": 1978,
+  "claims": [
+    "c-plaster-dado"
+  ]
+}

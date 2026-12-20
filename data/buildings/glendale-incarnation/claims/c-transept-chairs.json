@@ -1,0 +1,11 @@
+{
+  "id": "c-transept-chairs",
+  "attribute": "inside.transept_seats",
+  "value": "rows of red upholstered seats in the transepts either side of the sanctuary",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_altarview_2010"
+  ]
+}

@@ -1,15 +1,12 @@
 {
   "id": "c-frieze",
   "attribute": "front.frieze",
-  "value": "a salmon band of square rosettes over the doors, with two standing saints carved on the posts between them",
+  "value": "a salmon frieze of five round rosettes over each door in four designs (a cross, a diamond, a shell, open hands), with a crowned king and a robed saint carved on the posts between the doors",
   "valid_from": 1952,
   "valid_to": null,
   "level": "documented",
   "sources": [
-    "spinelli_frieze_2014"
-  ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+    "spinelli_frieze_2014",
+    "santo_doors_2010"
+  ]
 }

@@ -1,16 +1,14 @@
 {
   "id": "c-roof",
   "attribute": "roof.kind",
-  "value": "a broad low gable of red clay tile over the whole nave; a lower gable over the west end",
+  "value": "red clay tile gables over the nave and the sanctuary, tile lean-tos over the aisles, flat roofs behind parapets over the transepts and wings",
   "valid_from": 1952,
   "valid_to": null,
   "level": "documented",
   "sources": [
     "cbl62_side_2008",
-    "spinelli_south_2015"
-  ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+    "spinelli_south_2015",
+    "spinelli_wide_2015",
+    "locke_southeast_2017"
+  ]
 }

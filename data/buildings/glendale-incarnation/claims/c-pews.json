@@ -1,16 +1,14 @@
 {
   "id": "c-pews",
   "attribute": "inside.pews",
-  "value": "two banks of wooden pews, about 26 rows",
+  "value": "two banks of wooden pews, about 20 rows, each reaching from the middle aisle across the pier line into the side aisle",
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
   "sources": [
     "santo_nave_2010",
-    "glendale_pab2097_2024"
+    "santo_loftwide_2010",
+    "santo_southaisle_2010"
   ],
-  "locator": null,
-  "method": "rows counted in the photos; 759 seats fits two banks of 26 rows of about 14",
-  "derived_from": [],
-  "note": ""
+  "method": "rows counted in the 2010 photos"
 }

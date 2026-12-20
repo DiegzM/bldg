@@ -1,0 +1,13 @@
+{
+  "id": "c-finish-inside",
+  "attribute": "finish.inside",
+  "value": "plaster",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_windows_2010",
+    "santo_loftwide_2010"
+  ],
+  "locator": "the rough plaster beside the windows"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-front-sizes",
+  "attribute": "front.sizes_m",
+  "value": "widths south to north: low block 3.33, pylon 2.8, bay 7.0, pylon 2.8 (partly behind the tower), tower 4.4; heights: low block 4.7, pylons 11.2, bay 11.9, gable peak 12.6, tower base block 10.15",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_front_2014",
+    "spinelli_frontup_2014"
+  ],
+  "method": "read off a pixel grid on the straight-on 2014 photo, scaled by the county outline's 19.64 m front (south block's outer corner to the tower's north face, 506 px): 0.0387 m per pixel",
+  "derived_from": [
+    "c-footprint"
+  ]
+}

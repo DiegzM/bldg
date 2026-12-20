@@ -1,18 +1,17 @@
 {
   "id": "c-front-window",
   "attribute": "front.window",
-  "value": "three flat-topped lancets of stained glass with thick salmon mullions, about 3.2 m across, from about 4.6 m to 9.9 m",
+  "value": "three flat-topped lancets of stained glass about 3.2 m across, from about 4.6 to 9.9 m, set about 1.4 m back from the pylons' faces",
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
   "sources": [
     "spinelli_front_2014",
+    "spinelli_frontup_2014",
     "santo_altarview_2010"
   ],
-  "locator": null,
-  "method": "read off a pixel grid on the straight-on 2014 photo (1024 px wide), scaled by the county outline's 19.6 m front (south block to tower, 508 px): 0.0386 m per pixel; the five front widths add up to the outline within 5 cm",
+  "method": "read off a pixel grid on the straight-on 2014 photo, scaled by the county outline's 19.64 m front (south block's outer corner to the tower's north face, 506 px): 0.0387 m per pixel",
   "derived_from": [
     "c-front-look"
-  ],
-  "note": ""
+  ]
 }

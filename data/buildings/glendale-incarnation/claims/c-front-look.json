@@ -1,16 +1,13 @@
 {
   "id": "c-front-look",
   "attribute": "front.look",
-  "value": "two plain pylons with relief panels near the top, a recessed middle bay with three tall lancets and two columns of small square tiles, a low gable with a cross, a low block to the south",
+  "value": "two plain pylons with sunk panels of robed figures near the top, a deep middle bay with three tall lancets between thick salmon mullions and six carved square tiles up each side, a salmon hood and low gable with a cross; a low block to the south",
   "valid_from": 1952,
   "valid_to": null,
   "level": "documented",
   "sources": [
     "spinelli_front_2014",
-    "spinelli_frontup_2014"
-  ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+    "spinelli_frontup_2014",
+    "flickr_christmas_2014"
+  ]
 }

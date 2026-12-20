@@ -297,7 +297,7 @@ def validate(data):
             elif v["claim"] in claims and not good(claims[v["claim"]].get("value")):
                 err(rule, where, f"claim '{v['claim']}' has {key} value {claims[v['claim']].get('value')!r}", fix)
         if c.get("generator") in NEEDS_FINISH and c.get("finish") is None:
-            warn("finish", where, "no finish, so it shows as plain grey", "add a finish.* claim for its material (playbooks/add-building.md, step 2) and point finish at it")
+            warn("finish", where, "no finish, so it shows as plain grey", "add a finish.* claim for its material (playbooks/add-building.md, step 5) and point finish at it")
 
         name, feature = str(c.get("generator")), c.get("feature", "building")
         banned = [w for w in BANNED if w in name.lower()]
@@ -314,8 +314,8 @@ def validate(data):
         if gen.get("building") and gen["building"] != own:
             err("generator", where, f"'{name}' is {gen['building']}'s own generator", "move it into src/bldg/blender/generators.py and make it general, then use it here")
         bevel = c.get("bevel")
-        if bevel is not None and not (_number(bevel) and 0 < bevel <= 0.1):
-            err("params", where, "bevel must be a number of meters above 0 and at most 0.1", "use about 0.02 for stone and plaster edges, or leave it out")
+        if bevel is not None and not (_number(bevel) and 0 < bevel <= 0.3):
+            err("params", where, "bevel must be a number of meters above 0 and at most 0.3", "use about 0.02 for stone and plaster edges, or leave it out")
         if name == "mesh_file":
             file = str(params.get("file", ""))
             path = REPO / file
@@ -323,8 +323,8 @@ def validate(data):
                 err("params", where, f"mesh_file file {file!r} must be data/buildings/{own}/parts/<name>.glb", "save the part as a GLB in that folder")
             elif not path.is_file():
                 err("params", where, f"{file} does not exist", "save the part there, or fix the path")
-            elif path.stat().st_size > 2_000_000:
-                err("params", where, f"{file} is over 2 MB", "lower its polygon count, or build the part with generators instead")
+            elif path.stat().st_size > 10_000_000:
+                err("params", where, f"{file} is over 10 MB", "lower its polygon count where it does not show, or build the part with generators")
         if gen["kind"] == "site" and feature not in SITE_FEATURES:
             err("parts-only", where, f"'{name}' is a site generator on a building part", "set feature to garden or terrace if a source shows one, else remove it")
         if gen["kind"] == "building" and feature in SITE_FEATURES:

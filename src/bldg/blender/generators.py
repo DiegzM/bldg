@@ -172,6 +172,26 @@ class Shape:
         self.faces += faces
         self.mats += [upper if above is not None and n // (2 * (cols - 1)) >= above and n < 2 * (rows - 1) * (cols - 1) else mat for n in range(len(faces))]
 
+    def blender(self, obj, mat="wall", smooth=None):
+        """Take any Blender object (built with bpy, bmesh, modifiers, curves, booleans...) into this part with `mat`.
+        Its modifiers are applied, it is placed by its own transform, and the object itself is removed."""
+        depsgraph = bpy.context.evaluated_depsgraph_get()
+        if obj.name not in bpy.context.scene.collection.objects and not obj.users_collection:
+            bpy.context.scene.collection.objects.link(obj)
+            depsgraph.update()
+        ev = obj.evaluated_get(depsgraph)
+        mesh = ev.to_mesh()
+        m = obj.matrix_world
+        base = len(self.verts)
+        self.verts += [tuple(m @ v.co) for v in mesh.vertices]
+        for poly in mesh.polygons:
+            self.faces.append(tuple(base + i for i in poly.vertices))
+            self.mats.append(mat)
+            if (poly.use_smooth if smooth is None else smooth):  # smooth shading, textured by position
+                self.wraps[len(self.faces) - 1] = {base + i: (self.verts[base + i][0] + self.verts[base + i][1], self.verts[base + i][2]) for i in poly.vertices}
+        ev.to_mesh_clear()
+        bpy.data.objects.remove(obj, do_unlink=True)
+
     def to_object(self, name, finish=None, color=None, main=()):
         """`finish` is the surface and `color` the cited tone of the `main` materials. The rest keep their plain grey."""
         import bmesh
@@ -1214,7 +1234,7 @@ def mesh_file(s, file, scale=1.0):
     parts/ folder: `file` is its path from the repo root, data/buildings/<id>/parts/<name>.glb.
 
     Allowed, not recommended: it is slower, an agent cannot repeat it, and a change means remodeling by hand. Save one
-    part with its transforms applied, its origin at its south-west foot, meters, under 2 MB. It is still one component
+    part with its transforms applied, its origin at its south-west foot, meters, under 10 MB. It is still one component
     with its own years, so the timeline works; never save a whole building for one year. Its faces take the
     component's surface and color.
     """

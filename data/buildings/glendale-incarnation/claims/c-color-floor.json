@@ -1,0 +1,13 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.floor",
+  "value": "#d8c7a8",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "santo_nave_2010",
+    "santo_southaisle_2010"
+  ],
+  "method": "the polished terrazzo"
+}

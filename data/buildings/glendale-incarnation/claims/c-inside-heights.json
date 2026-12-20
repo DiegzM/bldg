@@ -1,0 +1,26 @@
+{
+  "id": "c-inside-heights",
+  "attribute": "inside.heights_m",
+  "value": {
+    "nave_wall_top": 9.0,
+    "nave_crown": 10.3,
+    "sanctuary_wall_top": 8.2,
+    "sanctuary_crown": 9.3,
+    "aisle_ceiling": 4.3,
+    "paneling": 2.45
+  },
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "santo_nave_2010",
+    "santo_loftwide_2010",
+    "santo_aisle_2010",
+    "santo_sanctuary_2010"
+  ],
+  "method": "the 2010 nave photo's camera found from the pier spacing (4.35 m) in round 3 gave a crown of about 10.65; lowered to 10.3 to fit under the 15.5 degree roof; the sanctuary's from its ceiling step against the nave's",
+  "derived_from": [
+    "c-wall-height",
+    "c-roof-pitch"
+  ]
+}

@@ -1,19 +1,18 @@
 {
   "id": "c-wall-height",
   "attribute": "walls.height_m",
-  "value": 9.7,
+  "value": {
+    "nave": 9.5,
+    "sanctuary": 9.0
+  },
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
   "sources": [
     "cbl62_side_2008",
-    "santo_tower_2010",
+    "locke_southeast_2017",
     "spinelli_south_2015"
   ],
-  "locator": null,
-  "method": "the eave back-projected through the solved and overlay-checked camera of the 2008 photo: 9.67 m at both ends of the visible wall (12.9 m and 36.9 m from the west end)",
-  "derived_from": [
-    "c-front-heights"
-  ],
-  "note": ""
+  "method": "the pylon (11.2 m) and the nave eave in one plane in the 2008 view give about 9.2 m; the 2015 camera puts the roof edge at about 9.3; the 2017 view about 10.3 m (a rough reading); the sanctuary's eave about 0.5 m lower in the 2015 view",
+  "note": "The 2015 readings of the sanctuary's eave and windows disagree by about 0.5 m (gutters and fascia hide the wall tops); the middle is drawn."
 }

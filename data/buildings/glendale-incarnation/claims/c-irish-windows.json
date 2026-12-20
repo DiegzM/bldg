@@ -1,7 +1,7 @@
 {
   "id": "c-irish-windows",
-  "attribute": "inside.windows",
-  "value": "stained glass saints in the clerestory, among them Patrick, Brigid and Columba (Colmcille) on the south side",
+  "attribute": "inside.saints_windows",
+  "value": "three tall windows of Irish saints (Brigid, Patrick, Columba) side by side, evenly spaced in salmon frames",
   "valid_from": 1952,
   "valid_to": null,
   "level": "documented",
@@ -9,8 +9,5 @@
     "santo_windows_2010",
     "parish_history"
   ],
-  "locator": null,
-  "method": null,
-  "derived_from": [],
-  "note": ""
+  "note": "They match the three evenly spaced windows of the south transept's south face seen in 2015, so they are drawn there (inferred)."
 }

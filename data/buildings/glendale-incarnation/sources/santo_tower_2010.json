@@ -3,7 +3,7 @@
   "url": "https://www.flickr.com/photos/dougsanto/8110389239/",
   "title": "Doug Santo on Flickr: outside",
   "kind": "photo",
-  "note": "HDR photo; colors are boosted",
+  "note": "HDR photo; colors are boosted A wide-angle HDR image with strong lens distortion: no plain camera fits it (residuals over 80 px), so it has no model camera.",
   "date": "2010-04-14",
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
@@ -14,19 +14,6 @@
     "lon": -118.2554,
     "heading_deg": 270,
     "shows": "outside from the north-east: the tower, the Brand front and the north side",
-    "approximate": true,
-    "model": {
-      "at": [
-        94.38,
-        95.7,
-        1.6
-      ],
-      "look": [
-        40.78,
-        16.61,
-        13.03
-      ],
-      "fov": 17.8
-    }
+    "approximate": true
   }
 }

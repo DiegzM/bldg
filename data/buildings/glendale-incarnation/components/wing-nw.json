@@ -1,19 +1,54 @@
 {
   "id": "wing-nw",
-  "name": "Low wing beside the west end (north)",
-  "generator": "volume",
+  "name": "North-west wing (sacristy)",
+  "generator": "inca_block",
   "params": {
-    "width": 8.3,
-    "depth": 6.1,
-    "height": 4.8
+    "length": 8.34,
+    "width": 9.440000000000001,
+    "height": 4.8,
+    "parapet": 0.3,
+    "openings": {
+      "N": [
+        {
+          "kind": "window",
+          "at": 2.5,
+          "sill": 1.1,
+          "head": 2.3,
+          "width": 0.7
+        },
+        {
+          "kind": "window",
+          "at": 5.8,
+          "sill": 1.1,
+          "head": 2.3,
+          "width": 0.7
+        }
+      ],
+      "W": [
+        {
+          "kind": "window",
+          "at": 3.0,
+          "sill": 1.2,
+          "head": 2.3,
+          "width": 0.7
+        },
+        {
+          "kind": "window",
+          "at": 6.5,
+          "sill": 1.2,
+          "head": 2.3,
+          "width": 0.7
+        }
+      ]
+    }
   },
   "position": [
     0,
-    19.2,
+    15.93,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1952,
+  "valid_to": null,
   "finish": {
     "claim": "c-finish-walls"
   },
@@ -21,10 +56,9 @@
     "claim": "c-color-walls"
   },
   "claims": [
-    "c-north-wing",
-    "c-footprint",
-    "c-color-walls",
-    "c-finish-walls"
+    "c-wings",
+    "c-finish-walls",
+    "c-color-walls"
   ],
-  "note": ""
+  "bevel": 0.02
 }
