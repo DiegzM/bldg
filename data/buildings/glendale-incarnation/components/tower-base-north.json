@@ -1,0 +1,105 @@
+{
+  "id": "tower-base-north",
+  "name": "Tower base, north side and door",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          38.5,
+          19.6,
+          0,
+          43.2,
+          19.9,
+          11.4
+        ]
+      },
+      {
+        "box": [
+          40.1,
+          19.9,
+          0,
+          41.7,
+          19.96,
+          2.8
+        ],
+        "mat": "#6b4426"
+      },
+      {
+        "box": [
+          39.85,
+          19.9,
+          2.8,
+          41.95,
+          20.05,
+          3.15
+        ],
+        "mat": "+#c4876c"
+      },
+      {
+        "box": [
+          39.85,
+          19.9,
+          0,
+          40.1,
+          20.05,
+          2.8
+        ],
+        "mat": "+#c4876c"
+      },
+      {
+        "box": [
+          41.7,
+          19.9,
+          0,
+          41.95,
+          20.05,
+          2.8
+        ],
+        "mat": "+#c4876c"
+      },
+      {
+        "box": [
+          38.5,
+          19.9,
+          0,
+          43.2,
+          19.93,
+          0.5
+        ],
+        "mat": "+#d29d86"
+      },
+      {
+        "box": [
+          39.8,
+          19.9,
+          0,
+          42.0,
+          21.1,
+          0.17
+        ],
+        "mat": "#d3cbbf"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-tower-place",
+    "c-tower-look",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "note": ""
+}

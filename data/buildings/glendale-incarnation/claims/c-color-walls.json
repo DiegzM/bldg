@@ -1,0 +1,17 @@
+{
+  "id": "c-color-walls",
+  "attribute": "color.walls",
+  "value": "#e8d9c8",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_front_2014",
+    "santo_tower_2010",
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": "sampled from sunlit stucco in the daylight photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -73,5 +73,29 @@
     "LA County building outlines 2017",
     "Crescenta Valley Weekly",
     "Yelp and Tripadvisor (both refuse automated browsers)"
-  ]
+  ],
+  "interior": {
+    "eye": [
+      35.5,
+      9.8,
+      1.7
+    ],
+    "target": [
+      1.5,
+      9.8,
+      5.0
+    ],
+    "walk": [
+      [
+        0.6,
+        0.6
+      ],
+      [
+        42.6,
+        19.0
+      ]
+    ],
+    "ceiling": 14.0
+  },
+  "seen_from": "south-east"
 }

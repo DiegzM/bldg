@@ -1,0 +1,16 @@
+{
+  "id": "c-loft",
+  "attribute": "inside.loft",
+  "value": "a choir loft over the entrance, with the organ either side of the front window",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "glendale_pab2097_2024",
+    "santo_altarview_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

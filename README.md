@@ -35,6 +35,7 @@ Needs Python 3.9+ to read and check data, and Blender (tested with 5.2 LTS on ma
     python3 -m bldg validate     # check data (no Blender needed)
     python3 -m bldg kit          # the reusable parts, with examples
     python3 -m bldg shot --building <id> --source <photo id>   # the model as the viewer shows it, from that photo's camera
+    python3 -m bldg inspect <photo file or url> --building <id>  # the photo whole and in zoomed tiles with a pixel grid, to measure from
     python3 -m bldg build --timeline
 
 ## Publish (maintainer only)

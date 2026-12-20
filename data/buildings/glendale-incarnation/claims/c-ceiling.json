@@ -1,0 +1,16 @@
+{
+  "id": "c-ceiling",
+  "attribute": "inside.ceiling",
+  "value": "flat middle and sloping sides, deep beams at each bay, a grid of lighter ribs, pale panels",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_loftwide_2010",
+    "santo_loftside_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-canfield",
+  "attribute": "finish.before",
+  "value": "clapboard",
+  "valid_from": 1927,
+  "valid_to": 1951,
+  "level": "guessed",
+  "sources": [
+    "parish_canfield"
+  ],
+  "locator": null,
+  "method": "the photo is too small to read the siding; clapboard is usual for a house of about 1900",
+  "derived_from": [],
+  "note": ""
+}

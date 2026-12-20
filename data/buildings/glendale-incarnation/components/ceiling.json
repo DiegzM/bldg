@@ -1,0 +1,33 @@
+{
+  "id": "ceiling",
+  "name": "Coffered ceiling",
+  "generator": "inca_ceiling",
+  "params": {
+    "length": 30.3,
+    "width": 18.0,
+    "wall_top": 10.4,
+    "crown": 12.0,
+    "flat": 7.6,
+    "bays": 6,
+    "coffers": [
+      6,
+      5
+    ]
+  },
+  "position": [
+    8.7,
+    0.8,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-ceiling",
+    "c-ceiling-heights",
+    "c-color-wood"
+  ],
+  "note": ""
+}

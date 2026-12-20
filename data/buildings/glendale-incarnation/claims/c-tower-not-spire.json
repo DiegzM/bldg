@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-not-spire",
+  "attribute": "tower.as_built",
+  "value": "built without the Gothic lantern spire shown in Verge's rendering",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "verge_rendering",
+    "spinelli_tower_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The rendering also shows a traceried front window and statues in niches; the built front is plainer."
+}

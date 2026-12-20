@@ -1,0 +1,16 @@
+{
+  "id": "c-color-inside",
+  "attribute": "color.inside",
+  "value": "#e9dfcf",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "santo_nave_2010",
+    "santo_loft_2010"
+  ],
+  "locator": null,
+  "method": "the plaster between the HDR highlights",
+  "derived_from": [],
+  "note": ""
+}

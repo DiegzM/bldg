@@ -1,0 +1,16 @@
+{
+  "id": "c-organ-1980",
+  "attribute": "loft.organ",
+  "value": "a new organ from Germany installed under Msgr. O'Brien (1972-86)",
+  "valid_from": 1980,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "parish_history",
+    "santo_altarview_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The year 1980 is a placeholder inside 1972-86; the 2010 photo shows pipes either side of the front window."
+}

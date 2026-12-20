@@ -1,0 +1,15 @@
+{
+  "id": "c-footprint",
+  "attribute": "plan.outline",
+  "value": "about 43.3 m east to west; 19.6 m across the Brand front; about 27.7 m across the west part with its side wings",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "la_county_2017"
+  ],
+  "locator": "outline GLEN59402",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

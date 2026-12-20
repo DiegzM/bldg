@@ -1,0 +1,18 @@
+{
+  "id": "c-wall-height",
+  "attribute": "walls.height_m",
+  "value": 11.3,
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_south_2015",
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "the side walls meet the roof just under the pylon tops (12.0 m) in the 2015 view",
+  "derived_from": [
+    "c-front-heights"
+  ],
+  "note": ""
+}

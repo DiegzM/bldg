@@ -13,18 +13,18 @@
     "lat": 34.160056,
     "lon": -118.2554,
     "heading_deg": 270,
-    "shows": "outside, the tower and front from the south-east",
+    "shows": "outside from the north-east: the tower, the Brand front and the north side",
     "approximate": true,
     "model": {
       "at": [
-        61.2,
-        -8.2,
+        72.0,
+        48.0,
         1.6
       ],
       "look": [
-        43.2,
-        19.8,
-        18
+        38.0,
+        16.0,
+        13.0
       ]
     }
   }

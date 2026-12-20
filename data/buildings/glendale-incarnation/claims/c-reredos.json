@@ -1,0 +1,17 @@
+{
+  "id": "c-reredos",
+  "attribute": "inside.reredos",
+  "value": "a gold mosaic panel in a marble frame with a large crucifix, under a Chi-Rho star, in a tall niche with pale curtains either side",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_reredos_2010",
+    "santo_altar_2010",
+    "santo_tabernacle_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-tower",
+  "attribute": "finish.tower",
+  "value": "scored-stucco",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "spinelli_tower_2014",
+    "spinelli_towertop_2014"
+  ],
+  "locator": "the tower's cast stone shows horizontal joints every course",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

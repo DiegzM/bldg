@@ -1,0 +1,15 @@
+{
+  "id": "c-north-block",
+  "attribute": "north.low_block",
+  "value": "a low block on the north side beside the tower base, with a salmon cap and base and a small carved emblem",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_tower_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Size scaled from the photo; not in the county outline, which may have merged it."
+}

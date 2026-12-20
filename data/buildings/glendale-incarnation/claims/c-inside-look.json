@@ -1,0 +1,17 @@
+{
+  "id": "c-inside-look",
+  "attribute": "inside.look",
+  "value": "a single wide nave under a canted, coffered timber ceiling; square piers carry deep beams; low flat ceilings over narrow side aisles with a lit cove; clerestory windows over them",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_loftwide_2010",
+    "santo_nave_2010",
+    "santo_loft_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

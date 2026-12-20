@@ -1,0 +1,18 @@
+{
+  "id": "c-tower-place",
+  "attribute": "tower.place",
+  "value": "at the north-east corner on a cream base block flush with the front; the shaft set back about 1.8 m and standing 1.2 m out past the north wall",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "la_county_2017",
+    "spinelli_front_2014",
+    "flickr_christmas_2014",
+    "santo_tower_2010"
+  ],
+  "locator": null,
+  "method": "the county outline puts the shaft 4.2 m behind the front, but outlines of tall towers shift with the aerial camera's lean; the 2010 view from the north-east shows the shaft nearly over the front, so a middle value is taken",
+  "derived_from": [],
+  "note": ""
+}

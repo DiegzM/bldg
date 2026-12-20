@@ -1,0 +1,16 @@
+{
+  "id": "c-architect",
+  "attribute": "design.architect",
+  "value": "Gene Verge Sr., AIA; designed 1948",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "glendale_pab2097_2024",
+    "tghs_tour"
+  ],
+  "locator": "'designed by Architect Gene Verge'",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

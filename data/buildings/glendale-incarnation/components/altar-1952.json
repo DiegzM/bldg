@@ -1,0 +1,43 @@
+{
+  "id": "altar-1952",
+  "name": "Main altar (against the reredos)",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          2.3,
+          7.9,
+          0.5,
+          3.3,
+          11.7,
+          1.5
+        ],
+        "mat": "#e7dfcf"
+      },
+      {
+        "box": [
+          2.25,
+          7.85,
+          1.5,
+          3.35,
+          11.75,
+          1.58
+        ],
+        "mat": "#c8a24a"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "valid_to": 1976,
+  "claims": [
+    "c-altar-1952"
+  ],
+  "note": ""
+}

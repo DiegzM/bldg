@@ -1,0 +1,15 @@
+{
+  "id": "c-doors",
+  "attribute": "front.doors",
+  "value": "three paired wooden doors with round-pane grilles; inscription above: DOMUS MEA DOMUS ORATIONIS VOCABITUR DICIT DOMINUS MATT 21.13",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_doors_2010"
+  ],
+  "locator": "the photo of the doors",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-roof",
+  "attribute": "roof.kind",
+  "value": "a broad low gable of red clay tile over the whole nave; a lower gable over the west end",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "cbl62_side_2008",
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

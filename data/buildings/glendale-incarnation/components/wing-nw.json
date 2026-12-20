@@ -1,0 +1,30 @@
+{
+  "id": "wing-nw",
+  "name": "Low wing beside the west end (north)",
+  "generator": "volume",
+  "params": {
+    "width": 8.3,
+    "depth": 8.7,
+    "height": 5.5
+  },
+  "position": [
+    0,
+    16.6,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-north-wing",
+    "c-footprint",
+    "c-color-walls",
+    "c-finish-walls"
+  ],
+  "note": ""
+}

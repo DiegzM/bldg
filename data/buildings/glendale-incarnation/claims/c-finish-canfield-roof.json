@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-canfield-roof",
+  "attribute": "finish.before_roof",
+  "value": "wood-shingle",
+  "valid_from": 1927,
+  "valid_to": 1951,
+  "level": "guessed",
+  "sources": [
+    "parish_canfield"
+  ],
+  "locator": null,
+  "method": "usual for the time",
+  "derived_from": [],
+  "note": ""
+}

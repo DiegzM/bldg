@@ -1,0 +1,17 @@
+{
+  "id": "c-tower-look",
+  "attribute": "tower.look",
+  "value": "a square shaft with corner piers that step up past the parapet, deep salmon recesses near the top filled with a pierced grille of rings, green fins at the middle of each face, slit windows, a metal cross",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "spinelli_tower_2014",
+    "spinelli_towertop_2014",
+    "santo_tower_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

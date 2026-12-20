@@ -1,0 +1,68 @@
+{
+  "id": "loft",
+  "name": "Choir loft",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          36.6,
+          3.2,
+          4.3,
+          39.0,
+          16.4,
+          4.6
+        ],
+        "mat": "+#e9dfcf"
+      },
+      {
+        "box": [
+          36.6,
+          3.2,
+          4.6,
+          36.8,
+          16.4,
+          5.65
+        ],
+        "mat": "base"
+      },
+      {
+        "box": [
+          36.55,
+          3.2,
+          5.6,
+          36.85,
+          16.4,
+          5.7
+        ],
+        "mat": "base"
+      },
+      {
+        "box": [
+          39.0,
+          6.4,
+          4.3,
+          41.3,
+          13.7,
+          4.6
+        ],
+        "mat": "+#e9dfcf"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-loft",
+    "c-color-wood"
+  ],
+  "note": ""
+}

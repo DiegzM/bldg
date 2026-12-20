@@ -1,0 +1,15 @@
+{
+  "id": "c-frieze",
+  "attribute": "front.frieze",
+  "value": "a salmon band of square rosettes over the doors, with two standing saints carved on the posts between them",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "spinelli_frieze_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

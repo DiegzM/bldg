@@ -1,0 +1,16 @@
+{
+  "id": "c-color-roof",
+  "attribute": "color.roof",
+  "value": "#93493a",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "cbl62_side_2008",
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": "sampled from the tile in daylight",
+  "derived_from": [],
+  "note": ""
+}

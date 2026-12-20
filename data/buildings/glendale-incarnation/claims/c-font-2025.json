@@ -1,0 +1,15 @@
+{
+  "id": "c-font-2025",
+  "attribute": "inside.font",
+  "value": "the baptismal font moved into the nave near the St. Joseph altar in 2025",
+  "valid_from": 2025,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "parish_history"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Where in the nave is not said; drawn near the front of the south side."
+}

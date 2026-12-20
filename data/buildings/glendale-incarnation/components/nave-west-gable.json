@@ -1,0 +1,33 @@
+{
+  "id": "nave-west-gable",
+  "name": "Nave west wall over the sanctuary",
+  "generator": "wall",
+  "params": {
+    "facing": "W",
+    "length": 18.8,
+    "height": 1.3,
+    "gable_rise": 2.0,
+    "thickness": 0.4,
+    "lining": "#e9dfcf"
+  },
+  "position": [
+    8.3,
+    0.4,
+    10.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-west-end",
+    "c-roof-pitch",
+    "c-color-walls",
+    "c-finish-walls"
+  ],
+  "note": ""
+}

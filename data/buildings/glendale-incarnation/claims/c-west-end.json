@@ -1,0 +1,15 @@
+{
+  "id": "c-west-end",
+  "attribute": "west_end",
+  "value": "a lower west block with its own gable, a round window high in it and narrow windows below",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

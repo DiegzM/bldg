@@ -1,0 +1,17 @@
+{
+  "id": "c-tower-height",
+  "attribute": "tower.height_m",
+  "value": 26.5,
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "scaled from the straight-on 2014 photo of the front, using the three double doors (about 6.6 m across) for scale, about 0.034 m per pixel; parts set back from the front corrected by about 8%; the cross adds about 2.2 m",
+  "derived_from": [
+    "c-front-heights"
+  ],
+  "note": ""
+}

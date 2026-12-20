@@ -1,0 +1,17 @@
+{
+  "id": "c-front-heights",
+  "attribute": "front.heights_m",
+  "value": "pylons 12.0, gable peak 13.4, cross top 14.6, south block 5.2, tower base block 11.4",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "scaled from the straight-on 2014 photo of the front, using the three double doors (about 6.6 m across) for scale, about 0.034 m per pixel; parts set back from the front corrected by about 8%",
+  "derived_from": [
+    "c-footprint"
+  ],
+  "note": ""
+}

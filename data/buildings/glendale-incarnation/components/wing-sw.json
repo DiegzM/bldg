@@ -1,0 +1,30 @@
+{
+  "id": "wing-sw",
+  "name": "Low wing beside the west end (south)",
+  "generator": "volume",
+  "params": {
+    "width": 7.2,
+    "depth": 4.7,
+    "height": 5.5
+  },
+  "position": [
+    0,
+    -1.7,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-south-wing",
+    "c-footprint",
+    "c-color-walls",
+    "c-finish-walls"
+  ],
+  "note": ""
+}

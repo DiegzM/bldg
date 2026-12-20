@@ -1,0 +1,16 @@
+{
+  "id": "c-front-look",
+  "attribute": "front.look",
+  "value": "two plain pylons with relief panels near the top, a recessed middle bay with three tall lancets and two columns of small square tiles, a low gable with a cross, a low block to the south",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "spinelli_front_2014",
+    "spinelli_frontup_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

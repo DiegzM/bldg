@@ -1,0 +1,16 @@
+{
+  "id": "c-irish-windows",
+  "attribute": "inside.windows",
+  "value": "stained glass saints in the clerestory, among them Patrick, Brigid and Columba (Colmcille) on the south side",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_windows_2010",
+    "parish_history"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

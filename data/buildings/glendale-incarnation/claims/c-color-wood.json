@@ -1,0 +1,15 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.wood",
+  "value": "#7a4c2c",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "santo_nave_2010"
+  ],
+  "locator": null,
+  "method": "beams, pews and paneling",
+  "derived_from": [],
+  "note": ""
+}

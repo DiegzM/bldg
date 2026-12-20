@@ -1,0 +1,16 @@
+{
+  "id": "c-floor",
+  "attribute": "inside.floor",
+  "value": "polished terrazzo with a red and green border along the middle aisle",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_nave_2010",
+    "santo_doorway_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

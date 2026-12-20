@@ -440,9 +440,12 @@ function createViews({ interior, model, box, size, reach, scene, sky, camera, co
   const cut = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0); // keeps what lies north of it
   const fov = camera.fov, near = controls.minDistance, middle = controls.target.y;
   const [low, high] = (interior?.walk ?? []).map((p) => at(p));
+  // Two warm lamps in the room, a third of the way up to the ceiling, dimmer under a low ceiling so it does not wash out
+  const lampHeight = interior && interior.eye[2] + 0.35 * ((interior.ceiling ?? interior.eye[2] + 17) - interior.eye[2]);
+  const lampPower = interior && Math.min(26, 26 * (((interior.ceiling ?? lampHeight + 9) - lampHeight) / 9) ** 2);
   const lamps = !interior ? [] : [0.25, 0.75].map((f) => {
     const lamp = new THREE.PointLight(0xffe2b8, 0, 0, 1.4);
-    lamp.position.lerpVectors(low, high, f).setComponent(2, at(interior.eye).z).setComponent(1, interior.eye[2] + 6);
+    lamp.position.lerpVectors(low, high, f).setComponent(2, at(interior.eye).z).setComponent(1, lampHeight);
     scene.add(lamp);
     return lamp;
   });
@@ -479,7 +482,7 @@ function createViews({ interior, model, box, size, reach, scene, sky, camera, co
     camera.fov = fov;
     sky.intensity = inside ? 0.55 : 0.7;
     scene.environmentIntensity = inside ? 0.22 : 0.32; // the soft environment light knows no walls: less of it indoors
-    for (const lamp of lamps) lamp.intensity = inside ? 26 : 0;
+    for (const lamp of lamps) lamp.intensity = inside ? lampPower : 0;
     if (open !== (before === "cutaway")) {
       for (const item of items.values()) {
         for (const m of [...item.materials, ...item.edges]) {

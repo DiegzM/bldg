@@ -1,0 +1,33 @@
+{
+  "id": "nave-east-gable",
+  "name": "Nave east gable behind the front",
+  "generator": "wall",
+  "params": {
+    "facing": "E",
+    "length": 18.8,
+    "height": 0.01,
+    "gable_rise": 2.0,
+    "thickness": 0.4,
+    "lining": "#e9dfcf"
+  },
+  "position": [
+    39.0,
+    0.4,
+    11.3
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-roof-pitch",
+    "c-wall-height",
+    "c-color-walls",
+    "c-finish-walls"
+  ],
+  "note": ""
+}

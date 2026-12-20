@@ -1,5 +1,6 @@
 """Run from the repo root: python3 -m unittest discover tests"""
 import json
+import shutil
 import sys
 import tempfile
 import unittest
@@ -340,6 +341,25 @@ class Shot(unittest.TestCase):
         for bad in ("1,2", "a,b,c", "1,2,3,4"):
             with self.assertRaises(BldgError):
                 _point(bad)
+
+
+class Inspect(unittest.TestCase):
+    def test_tiles_with_grid(self):
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow not installed")
+        from types import SimpleNamespace
+        from bldg import cli
+        with tempfile.TemporaryDirectory() as tmp:
+            photo = Path(tmp) / "photo.png"
+            Image.new("RGB", (600, 400), (200, 180, 160)).save(photo)
+            out = cli.inspect(SimpleNamespace(image=str(photo), tiles=2, grid=50, crop=None), None)
+            self.assertEqual(out["size_px"], [600, 400])
+            self.assertEqual(len(out["files"]), 5)  # whole picture and four tiles
+            for f in out["files"]:
+                self.assertTrue((cli.data.REPO / f).exists())
+            shutil.rmtree(cli.data.REPO / "out" / "inspect" / "photo", ignore_errors=True)
 
 
 class Safety(unittest.TestCase):

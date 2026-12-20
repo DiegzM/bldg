@@ -1,0 +1,16 @@
+{
+  "id": "c-piers",
+  "attribute": "inside.piers",
+  "value": "square piers in two rows, painted with tall stems and small green diamond tiles",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_aisle_2010",
+    "santo_lanterns_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

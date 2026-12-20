@@ -1,0 +1,16 @@
+{
+  "id": "c-side-windows",
+  "attribute": "walls.windows",
+  "value": "pairs of tall narrow lancets high in each bay of the side walls, six bays",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_south_2015",
+    "santo_loftwide_2010"
+  ],
+  "locator": null,
+  "method": "six pairs counted on the south wall in the 2015 photo; the same rhythm inside",
+  "derived_from": [],
+  "note": ""
+}

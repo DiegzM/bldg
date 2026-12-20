@@ -1,0 +1,18 @@
+{
+  "id": "c-front-window",
+  "attribute": "front.window",
+  "value": "three flat-topped lancets of stained glass in a salmon frame, about 3.5 m wide, from about 4.6 m to 10.3 m",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_front_2014",
+    "santo_altarview_2010"
+  ],
+  "locator": null,
+  "method": "scaled from the straight-on 2014 photo of the front, using the three double doors (about 6.6 m across) for scale, about 0.034 m per pixel; parts set back from the front corrected by about 8%",
+  "derived_from": [
+    "c-front-look"
+  ],
+  "note": ""
+}

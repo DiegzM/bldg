@@ -1,0 +1,16 @@
+{
+  "id": "c-color-trim",
+  "attribute": "color.trim",
+  "value": "#c4876c",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_front_2014",
+    "spinelli_towertop_2014"
+  ],
+  "locator": null,
+  "method": "the salmon recesses and bands in daylight",
+  "derived_from": [],
+  "note": ""
+}

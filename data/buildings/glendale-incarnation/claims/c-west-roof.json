@@ -1,0 +1,15 @@
+{
+  "id": "c-west-roof",
+  "attribute": "west_end.pitch_deg",
+  "value": 20,
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": "the west gable rises more steeply than the nave roof in the 2015 view, and stays below the nave ridge",
+  "derived_from": [],
+  "note": ""
+}

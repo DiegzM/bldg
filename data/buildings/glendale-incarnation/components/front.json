@@ -1,0 +1,41 @@
+{
+  "id": "front",
+  "name": "The Brand front",
+  "generator": "inca_front",
+  "params": {
+    "depth": 4.2,
+    "low_width": 3.5,
+    "low": 5.2,
+    "pylon": 3.4,
+    "bay": 6.3,
+    "height": 12.0,
+    "apex": 13.4,
+    "recess": 1.4,
+    "base_width": 3.3
+  },
+  "position": [
+    39.0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-architect",
+    "c-front-heights",
+    "c-front-look",
+    "c-front-window",
+    "c-doors",
+    "c-frieze",
+    "c-finish-walls",
+    "c-color-walls"
+  ],
+  "note": ""
+}

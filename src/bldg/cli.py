@@ -29,6 +29,7 @@ COMMANDS = {
     "check-links": "open every source link and record what is there",
     "build": "make the GLB and manifest.json in Blender (--timeline, or --date YEAR)",
     "publish": "build what is out of date, assemble site/ and bucket/, and with --upload <rclone dest> send bucket/ there (--force, --public-url, --building)",
+    "inspect": "full inspection of a photo: bldg inspect <file or url> saves it whole and in zoomed tiles, each with a labeled pixel grid, to read positions and measure from (--tiles, --grid, --crop x0,y0,x1,y1)",
     "shot": "a picture of the model as visitors see it (textures, light) from a photo's camera: --source <id>, or --at x,y,z --look x,y,z; needs Playwright",
     "render": "PNG views in Blender: front, 3/4 aerial, side, 3/4 rear (--date YEAR, default the latest year it stood)",
     "serve": "serve the viewer on localhost (--port); without --building it opens the list",
@@ -305,6 +306,70 @@ def render(args, building_id):
     return {**run_blender(building_id, "--render", "--date", str(year)), "next": "look at the images, then log what you see in reports/run-N.md"}
 
 
+def inspect(args, building_id):
+    """Save a photo whole and in zoomed tiles, each with a labeled pixel grid in the original's pixels, so an agent
+    can look at every part at full resolution and read positions off the grid to measure."""
+    try:
+        from PIL import Image, ImageDraw
+    except ImportError:
+        raise BldgError("bldg inspect needs Pillow", "pip install pillow")
+    import io
+    import urllib.request
+    src = args.image
+    if re.match(r"^https?://", src):
+        if not links.public_host(urllib.parse.urlparse(src).hostname or ""):
+            raise BldgError("that address is not a public web host", "give a public http(s) link or a file path")
+        req = urllib.request.Request(src, headers={"User-Agent": "bldg-inspect/1"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read(40_000_000)
+        name = re.sub(r"[^A-Za-z0-9_.-]+", "_", urllib.parse.urlparse(src).path.rsplit("/", 1)[-1] or "image")
+    else:
+        path = Path(src).expanduser()
+        if not path.is_file():
+            raise BldgError(f"no file at {src}", "give a file path or an http(s) link")
+        raw, name = path.read_bytes(), path.name
+    image = Image.open(io.BytesIO(raw)).convert("RGB")
+    if args.crop:
+        x0, y0, x1, y1 = (int(float(v)) for v in args.crop.split(","))
+        image, origin = image.crop((x0, y0, x1, y1)), (x0, y0)
+    else:
+        origin = (0, 0)
+    out = (data.out_dir(building_id) if building_id else data.REPO / "out") / "inspect" / Path(name).stem
+    out.mkdir(parents=True, exist_ok=True)
+
+    def gridded(img, ox, oy, step, scale):
+        img = img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS) if scale != 1 else img.copy()
+        d = ImageDraw.Draw(img)
+        first_x, first_y = (-ox) % step, (-oy) % step
+        for x in range(first_x, round(img.width / scale), step):
+            X = round(x * scale)
+            d.line([(X, 0), (X, img.height)], fill=(255, 0, 255) if (x + ox) % (step * 5) == 0 else (0, 230, 255), width=1)
+            d.text((X + 2, 2), str(x + ox), fill=(255, 255, 0))
+        for y in range(first_y, round(img.height / scale), step):
+            Y = round(y * scale)
+            d.line([(0, Y), (img.width, Y)], fill=(255, 0, 255) if (y + oy) % (step * 5) == 0 else (0, 230, 255), width=1)
+            d.text((2, Y + 2), str(y + oy), fill=(255, 255, 0))
+        return img
+    whole_scale = min(1.0, 1600 / max(image.size))
+    files = []
+    whole = gridded(image, *origin, args.grid * 2, whole_scale)
+    whole.save(out / "whole.jpg", quality=90)
+    files.append(str((out / "whole.jpg").relative_to(data.REPO)))
+    n = args.tiles
+    tw, th = image.width / n, image.height / n
+    for j in range(n):
+        for i in range(n):  # tiles overlap by 10% so nothing is cut at an edge
+            x0, y0 = max(0, int(i * tw - tw * 0.1)), max(0, int(j * th - th * 0.1))
+            x1, y1 = min(image.width, int((i + 1) * tw + tw * 0.1)), min(image.height, int((j + 1) * th + th * 0.1))
+            tile = image.crop((x0, y0, x1, y1))
+            scale = min(3.0, 1400 / max(tile.size))
+            f = out / f"tile-r{j + 1}c{i + 1}.jpg"
+            gridded(tile, origin[0] + x0, origin[1] + y0, args.grid, scale).save(f, quality=92)
+            files.append(str(f.relative_to(data.REPO)))
+    return {"image": src, "size_px": [image.width, image.height], "origin_px": list(origin), "files": files,
+            "next": "open whole.jpg and then every tile yourself; list each element with its grid position; convert to meters against a known size in the same plane (playbook, Inspect before you draw)"}
+
+
 def _point(text):
     try:
         x, y, z = (float(v) for v in text.split(","))
@@ -334,6 +399,8 @@ def shot(args, building_id):
         if not (args.at and args.look):
             raise BldgError("give both --at and --look", "for example --at 47.2,1.4,1.6 --look 47.2,14.5,3.2")
         camera = (_point(args.at), _point(args.look))
+    if camera and inside and not d["building"].get("interior"):
+        raise BldgError("this building has no inside view yet", "add `interior` {eye, target, walk, ceiling} to building.json (docs/data-model.md), or leave out --inside")
     path = data.out_dir(building_id) / "shots" / f"{name or 'cover'}{f'-{args.date}' if args.date else ''}.png"
     path.parent.mkdir(parents=True, exist_ok=True)
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Handler, directory=str(data.REPO)))
@@ -426,6 +493,11 @@ def main(argv=None):
         if name in ("build", "render"):
             which = p.add_mutually_exclusive_group()
             which.add_argument("--date", type=int, help="only the parts alive in this year")
+        if name == "inspect":
+            p.add_argument("image", help="a photo file or an http(s) link")
+            p.add_argument("--tiles", type=int, default=3, help="tiles across and down (default 3: nine tiles)")
+            p.add_argument("--grid", type=int, default=50, help="grid spacing in the photo's pixels")
+            p.add_argument("--crop", help="only this part: x0,y0,x1,y1 in the photo's pixels")
         if name == "shot":
             p.add_argument("--source", help="a photo source whose view.model gives the camera")
             p.add_argument("--at", help="camera position x,y,z in model meters")
@@ -446,14 +518,14 @@ def main(argv=None):
             p.add_argument("--public-url", metavar="URL", help="where visitors fetch out/ from, such as the bucket's public address (or set BLDG_PUBLIC_URL)")
     args = parser.parse_args(argv)
     runs = {"describe": describe, "next": cmd_next, "validate": cmd_validate, "check-links": check_links,
-            "build": build, "publish": publish, "render": render, "serve": serve, "shot": shot}
+            "build": build, "publish": publish, "render": render, "serve": serve, "shot": shot, "inspect": inspect}
     try:
         if args.command == "new":
             result = new_building(args)
         elif args.command == "kit":
             result = kit(args)
         else:  # serve and publish can work on all the buildings, everything else works on one
-            result = runs[args.command](args, None if args.command in ("serve", "publish") and not args.building else data.resolve(args.building))
+            result = runs[args.command](args, None if args.command in ("serve", "publish", "inspect") and not args.building else data.resolve(args.building))
     except BldgError as e:
         show({"error": e.message, "fix": e.fix})
         sys.exit(1)

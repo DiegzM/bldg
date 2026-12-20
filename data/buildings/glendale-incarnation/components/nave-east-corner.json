@@ -1,0 +1,32 @@
+{
+  "id": "nave-east-corner",
+  "name": "Nave wall over the south block",
+  "generator": "wall",
+  "params": {
+    "facing": "E",
+    "length": 3.1,
+    "height": 6.1,
+    "thickness": 0.4,
+    "lining": "#e9dfcf"
+  },
+  "position": [
+    39.0,
+    0.4,
+    5.2
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-front-heights",
+    "c-wall-height",
+    "c-color-walls",
+    "c-finish-walls"
+  ],
+  "note": ""
+}

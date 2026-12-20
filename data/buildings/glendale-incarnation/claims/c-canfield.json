@@ -1,0 +1,17 @@
+{
+  "id": "c-canfield",
+  "attribute": "site.before",
+  "value": "the Albert Canfield house, the parish's first church, stood on this corner of Glenoaks and Brand until it was moved to make room for the church",
+  "valid_from": 1927,
+  "valid_to": 1951,
+  "level": "documented",
+  "sources": [
+    "parish_history",
+    "parish_canfield",
+    "pcad_6712"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Where on the corner, and its size, are guessed from the photo."
+}

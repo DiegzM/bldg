@@ -81,5 +81,7 @@ Search, accounts, editing from the page, annotations, mobile polish beyond the l
 ## Testing
 Serve it, load Brenham, and check: it loads with no console errors; the timeline changes which parts are visible; the model rotates and stops on click; the panel opens and closes; a source link opens. If a headless browser (for example Playwright with Chromium) works in your environment, take screenshots at two different years. If WebGL will not run headless, say so and list what you could not check.
 
+- Inside, two warm lamps hang a third of the way up to `interior.ceiling`, dimmer under a low ceiling so the ceiling does not wash out.
+
 ## For tools
 - `?y=<year>` opens that year. With `?cover` or `?debug`, `window.bldg.api.look(from, at, inside)` puts the camera at a model point (meters, Z up, as in the data) looking at another, outside or in the walking view; `bldg shot` uses it to match a photo's camera.

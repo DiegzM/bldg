@@ -1,0 +1,91 @@
+{
+  "id": "aisle-ceilings",
+  "name": "Aisle ceilings and coves",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          8.7,
+          0.8,
+          3.9,
+          38.6,
+          3.2,
+          4.2
+        ],
+        "mat": "+#e9dfcf"
+      },
+      {
+        "box": [
+          8.7,
+          16.4,
+          3.9,
+          38.6,
+          18.8,
+          4.2
+        ],
+        "mat": "+#e9dfcf"
+      },
+      {
+        "box": [
+          8.7,
+          3.15,
+          4.2,
+          38.6,
+          3.25,
+          4.45
+        ],
+        "mat": "+#e9dfcf"
+      },
+      {
+        "box": [
+          8.7,
+          16.35,
+          4.2,
+          38.6,
+          16.45,
+          4.45
+        ],
+        "mat": "+#e9dfcf"
+      },
+      {
+        "box": [
+          8.7,
+          2.9,
+          4.2,
+          38.6,
+          3.15,
+          4.24
+        ],
+        "mat": "~#ffd9a0"
+      },
+      {
+        "box": [
+          8.7,
+          16.45,
+          4.2,
+          38.6,
+          16.7,
+          4.24
+        ],
+        "mat": "~#ffd9a0"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-inside-look",
+    "c-ceiling-heights",
+    "c-color-inside"
+  ],
+  "note": ""
+}

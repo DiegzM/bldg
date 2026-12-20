@@ -1,0 +1,45 @@
+{
+  "id": "organ-1952",
+  "name": "Organ (earlier)",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          39.4,
+          7.1,
+          4.6,
+          41.2,
+          9.9,
+          7.2
+        ]
+      },
+      {
+        "box": [
+          39.4,
+          10.2,
+          4.6,
+          41.2,
+          13.0,
+          7.2
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1952,
+  "valid_to": 1980,
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-organ-1952",
+    "c-color-wood"
+  ],
+  "note": ""
+}

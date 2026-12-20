@@ -1,0 +1,16 @@
+{
+  "id": "c-window-frames",
+  "attribute": "walls.window_frames",
+  "value": "the window pairs have salmon frames; a thin coping runs along the top of the walls and a salmon band along the base",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_tower_2010",
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

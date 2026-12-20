@@ -1,0 +1,16 @@
+{
+  "id": "c-lanterns",
+  "attribute": "inside.lanterns",
+  "value": "long iron pendants with a stepped open spire and three shallow glass bowls, one in front of each pier",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "santo_lanterns_2010",
+    "santo_nave_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}
