@@ -202,17 +202,25 @@ def build(args, building_id):
     result = run_blender(building_id, *(["--date", str(args.date)] if args.date is not None else ["--timeline"]))
     if args.date is None:  # the fingerprint publish compares to decide whether this model is out of date
         (data.out_dir(building_id) / ".build_key").write_text(build_key(building_id))
-    index_path = data.REPO / "out/index.json"
-    built = {b["id"]: b for b in read_json(index_path) or []}
-    if (data.out_dir(building_id) / "timeline.glb").exists():
+    write_index()
+    return {**result, "next": next_action(building_id)}
+
+
+def write_index():
+    """List every building that has a built model in out/index.json, the homepage's list. Rebuilt from the data and out/
+    each time, so a model built elsewhere and copied in still shows up."""
+    built = []
+    for out in sorted((data.REPO / "out").glob("*/timeline.glb")):
+        building_id = out.parent.name
+        if not (data.REPO / "data/buildings" / building_id / "building.json").exists():
+            continue
         d = data.load(building_id)
         ends = [c.get("valid_to") for c in d["components"]]
-        built[building_id] = {"id": building_id, "name": d["building"]["name"], "parts": len(d["components"]), "sources": len(d["sources"]),
-                              "type": d["building"].get("type"), "place": d["building"].get("place"), "status": d["building"].get("status_today"),
-                              "location": d["building"].get("location") and {k: d["building"]["location"][k] for k in ("lat", "lon")},
-                              "from": min(c["valid_from"] for c in d["components"]), "to": None if None in ends else max(ends)}
-    data.write_json(index_path, sorted(built.values(), key=lambda b: b["id"]))
-    return {**result, "next": next_action(building_id)}
+        built.append({"id": building_id, "name": d["building"]["name"], "parts": len(d["components"]), "sources": len(d["sources"]),
+                      "type": d["building"].get("type"), "place": d["building"].get("place"), "status": d["building"].get("status_today"),
+                      "location": d["building"].get("location") and {k: d["building"]["location"][k] for k in ("lat", "lon")},
+                      "from": min(c["valid_from"] for c in d["components"]), "to": None if None in ends else max(ends)})
+    data.write_json(data.REPO / "out/index.json", built)
 
 
 def code_hash():
@@ -255,6 +263,7 @@ def make_site(public_url=None):
         for name in ("building.json", "cover.jpg"):
             if (data.data_dir(b) / name).exists():
                 shutil.copy2(data.data_dir(b) / name, site / "data/buildings" / b / name)
+    write_index()
     data.write_json(bucket / "index.json", [e for e in read_json(data.REPO / "out/index.json") or [] if e["id"] in ids])
     if public_url:  # the models are served from somewhere else, such as a bucket
         (site / "viewer/config.js").write_text(f'window.BLDG_OUT = "{public_url.rstrip("/")}";\n')
