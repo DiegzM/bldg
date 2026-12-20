@@ -1,16 +1,17 @@
 {
   "id": "c-side-windows",
   "attribute": "walls.windows",
-  "value": "pairs of tall narrow lancets high in each bay of the side walls, six bays",
+  "value": "five pairs of narrow lancets (about 0.4 m) high in the nave walls, 4.35 m apart, centered at 16.6 to 34.0 m from the west end, about 6.2 to 8.6 m up",
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
   "sources": [
     "spinelli_south_2015",
+    "cbl62_side_2008",
     "santo_loftwide_2010"
   ],
   "locator": null,
-  "method": "six pairs counted on the south wall in the 2015 photo; the same rhythm inside",
+  "method": "the 2008 photo's camera was solved from the tower and pylon corners (OpenCV) and checked by an overlay; the window pairs back-projected onto the south wall fall at 16.6, 20.95 and 25.3 m, at 6.2-8.5 m, and the eave at 9.67 m; the 2015 view shows five pairs on the nave and one on the west block",
   "derived_from": [],
   "note": ""
 }

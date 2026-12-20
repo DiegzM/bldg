@@ -1,22 +1,23 @@
 {
   "id": "west-end-roof",
-  "name": "West end roof",
+  "name": "West block roof",
   "generator": "roof",
   "params": {
     "type": "gable",
-    "width": 8.3,
-    "depth": 13.6,
+    "width": 14.7,
+    "depth": 18.8,
     "pitch_deg": {
       "claim": "c-west-roof"
     },
     "ridge": "x",
     "overhang": 0.3,
-    "cap": 0.1
+    "cap": 0.1,
+    "filled": false
   },
   "position": [
     0,
-    3.0,
-    10.0
+    0.4,
+    9.7
   ],
   "rotation_deg": 0,
   "valid_from": 1952,

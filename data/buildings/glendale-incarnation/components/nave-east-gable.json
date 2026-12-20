@@ -6,14 +6,14 @@
     "facing": "E",
     "length": 18.8,
     "height": 0.01,
-    "gable_rise": 2.0,
+    "gable_rise": 1.66,
     "thickness": 0.4,
     "lining": "#e9dfcf"
   },
   "position": [
     39.0,
     0.4,
-    11.3
+    9.7
   ],
   "rotation_deg": 0,
   "valid_from": 1952,

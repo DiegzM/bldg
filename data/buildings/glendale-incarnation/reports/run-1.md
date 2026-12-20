@@ -44,3 +44,23 @@ photos were inspected in a browser at full size, region by region, instead of wi
 - Relief figures, carved tiles and door grilles read only from close by.
 - The north wing, the transepts inside, the confessionals and the St. Joseph altar are not drawn from photos yet.
 - All 44 sources are unchecked (`bldg check-links` not run this session).
+
+## Round 3 (2026-12-20): sizes checked by overlays
+The maintainer said the sizes were still wrong; they were. The photos were downloaded into the temporary scratch folder
+(not the repo), inspected with `bldg inspect`, and every main size checked by laying a shot from the photo's own camera
+over the photo (`bldg shot --overlay`).
+- Front: read off a 10 px grid on the straight-on 2014 photo, scaled by the county outline's 19.6 m front (0.0386 m/px).
+  Pylons 11.46 m (was 12.0), gable 12.78 m (13.4), tower parapet 23.5 m (26.5), base of the shaft 10.15 m, south block
+  4.9 m (5.2), window 4.63-9.88 m, doors 2.08 m. The five front widths add up to the outline within 5 cm.
+- Side: the 2008 photo's camera was solved with OpenCV from the tower and pylon corners (a 9.5 degree telephoto from
+  about 160 m); window pairs back-projected onto the south wall fall at 16.6, 20.95 and 25.3 m: bays of 4.35 m (were
+  5.12 m), eave 9.67 m (was 11.3). The 2015 view, fitted to those places, shows five nave pairs and one on the west
+  block: the nave runs 14.7-39.0 m and the west block 0-14.7 m (was 8.3 m), with the same eave under a flatter roof.
+- Inside: the 2010 nave photo's camera follows from the pier spacing (4.35 m again); the walls rise to about 9.1 m, the
+  aisle ceilings to about 4.3 m, the paneling to about 2.4 m.
+- viewer: the orbit controls lifted any camera looking up (they hold it 2 degrees above level), so shots from street
+  photos were off; `api.look` now places the camera exactly. Source cameras may give `fov`.
+- source conflict: the 2010 north-east photo (wide lens, HDR) fits a taller tower (26-27 m) best; the 2008 telephoto and
+  the 2014 front agree on about 23.5 m, and that is kept. It fits the 10.15 m shaft base better than 11.3 m.
+- Still off: the ceiling near the back reads a little low against the 2010 photo; the roof pitch (10 degrees) is a
+  compromise with the 2008 roof band (about 7.5 degrees); the sanctuary and the north side are not overlay-checked yet.

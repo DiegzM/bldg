@@ -4,7 +4,7 @@
   "generator": "wall",
   "params": {
     "facing": "S",
-    "length": 30.7,
+    "length": 24.3,
     "height": {
       "claim": "c-wall-height"
     },
@@ -14,9 +14,9 @@
     "openings": [
       {
         "kind": "window",
-        "at": 2.138,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 1.48,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -26,9 +26,9 @@
       },
       {
         "kind": "window",
-        "at": 2.978,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 2.32,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -38,9 +38,9 @@
       },
       {
         "kind": "window",
-        "at": 7.255,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 5.83,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -50,9 +50,9 @@
       },
       {
         "kind": "window",
-        "at": 8.095,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 6.67,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -62,9 +62,9 @@
       },
       {
         "kind": "window",
-        "at": 12.372,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 10.18,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -74,9 +74,9 @@
       },
       {
         "kind": "window",
-        "at": 13.212,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 11.02,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -86,9 +86,9 @@
       },
       {
         "kind": "window",
-        "at": 17.488,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 14.53,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -98,9 +98,9 @@
       },
       {
         "kind": "window",
-        "at": 18.328,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 15.37,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -110,9 +110,9 @@
       },
       {
         "kind": "window",
-        "at": 22.605,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 18.88,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -122,33 +122,9 @@
       },
       {
         "kind": "window",
-        "at": 23.445,
-        "sill": 7.2,
-        "head": 10.4,
-        "width": 0.42,
-        "round": false,
-        "bars": [
-          1,
-          7
-        ]
-      },
-      {
-        "kind": "window",
-        "at": 27.722,
-        "sill": 7.2,
-        "head": 10.4,
-        "width": 0.42,
-        "round": false,
-        "bars": [
-          1,
-          7
-        ]
-      },
-      {
-        "kind": "window",
-        "at": 28.562,
-        "sill": 7.2,
-        "head": 10.4,
+        "at": 19.72,
+        "sill": 6.2,
+        "head": 8.6,
         "width": 0.42,
         "round": false,
         "bars": [
@@ -159,7 +135,7 @@
     ]
   },
   "position": [
-    8.3,
+    14.7,
     0.4,
     0
   ],

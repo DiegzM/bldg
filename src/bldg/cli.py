@@ -306,6 +306,41 @@ def render(args, building_id):
     return {**run_blender(building_id, "--render", "--date", str(year)), "next": "look at the images, then log what you see in reports/run-N.md"}
 
 
+def scratch(building_id, *parts):
+    """A folder for downloaded photos and pictures made from them: in the system's temporary folder, which the system
+    wipes, never in the repo (sources are links only)."""
+    import tempfile
+    path = Path(tempfile.gettempdir()) / "bldg-scratch" / (building_id or "any")
+    for p in parts:
+        path = path / p
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def fetch_image(src, building_id):
+    """Open a photo from a file or a public link; a downloaded copy is kept in the scratch folder, never in the repo."""
+    import io
+    import urllib.request
+    from PIL import Image
+    if re.match(r"^https?://", src):
+        try:
+            links.public_host(src)
+        except OSError as e:
+            raise BldgError(str(e), "give a public http(s) link or a file path")
+        name = re.sub(r"[^A-Za-z0-9_.-]+", "_", urllib.parse.urlparse(src).path.rsplit("/", 1)[-1] or "image")
+        keep = scratch(building_id, "photos") / name
+        if not keep.exists():
+            req = urllib.request.Request(src, headers={"User-Agent": "bldg-inspect/1"})
+            with urllib.request.build_opener(links._PublicRedirects).open(req, timeout=60) as r:
+                keep.write_bytes(r.read(40_000_000))
+        path = keep
+    else:
+        path = Path(src).expanduser()
+        if not path.is_file():
+            raise BldgError(f"no file at {src}", "give a file path or an http(s) link")
+    return Image.open(io.BytesIO(path.read_bytes())).convert("RGB"), path
+
+
 def inspect(args, building_id):
     """Save a photo whole and in zoomed tiles, each with a labeled pixel grid in the original's pixels, so an agent
     can look at every part at full resolution and read positions off the grid to measure."""
@@ -313,29 +348,15 @@ def inspect(args, building_id):
         from PIL import Image, ImageDraw
     except ImportError:
         raise BldgError("bldg inspect needs Pillow", "pip install pillow")
-    import io
-    import urllib.request
     src = args.image
-    if re.match(r"^https?://", src):
-        if not links.public_host(urllib.parse.urlparse(src).hostname or ""):
-            raise BldgError("that address is not a public web host", "give a public http(s) link or a file path")
-        req = urllib.request.Request(src, headers={"User-Agent": "bldg-inspect/1"})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            raw = r.read(40_000_000)
-        name = re.sub(r"[^A-Za-z0-9_.-]+", "_", urllib.parse.urlparse(src).path.rsplit("/", 1)[-1] or "image")
-    else:
-        path = Path(src).expanduser()
-        if not path.is_file():
-            raise BldgError(f"no file at {src}", "give a file path or an http(s) link")
-        raw, name = path.read_bytes(), path.name
-    image = Image.open(io.BytesIO(raw)).convert("RGB")
+    image, path = fetch_image(src, building_id)
+    name = path.name
     if args.crop:
         x0, y0, x1, y1 = (int(float(v)) for v in args.crop.split(","))
         image, origin = image.crop((x0, y0, x1, y1)), (x0, y0)
     else:
         origin = (0, 0)
-    out = (data.out_dir(building_id) if building_id else data.REPO / "out") / "inspect" / Path(name).stem
-    out.mkdir(parents=True, exist_ok=True)
+    out = scratch(building_id, "inspect", Path(name).stem + (f"-crop{origin[0]}_{origin[1]}" if args.crop else ""))
 
     def gridded(img, ox, oy, step, scale):
         img = img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS) if scale != 1 else img.copy()
@@ -354,7 +375,7 @@ def inspect(args, building_id):
     files = []
     whole = gridded(image, *origin, args.grid * 2, whole_scale)
     whole.save(out / "whole.jpg", quality=90)
-    files.append(str((out / "whole.jpg").relative_to(data.REPO)))
+    files.append(str(out / "whole.jpg"))
     n = args.tiles
     tw, th = image.width / n, image.height / n
     for j in range(n):
@@ -365,8 +386,8 @@ def inspect(args, building_id):
             scale = min(3.0, 1400 / max(tile.size))
             f = out / f"tile-r{j + 1}c{i + 1}.jpg"
             gridded(tile, origin[0] + x0, origin[1] + y0, args.grid, scale).save(f, quality=92)
-            files.append(str(f.relative_to(data.REPO)))
-    return {"image": src, "size_px": [image.width, image.height], "origin_px": list(origin), "files": files,
+            files.append(str(f))
+    return {"image": src, "copy": str(path), "size_px": [image.width, image.height], "origin_px": list(origin), "files": files,
             "next": "open whole.jpg and then every tile yourself; list each element with its grid position; convert to meters against a known size in the same plane (playbook, Inspect before you draw)"}
 
 
@@ -394,6 +415,7 @@ def shot(args, building_id):
         if not model:
             raise BldgError(f"source '{args.source}' has no view.model camera", "add view.model {at, look} to the source (docs/data-model.md), or use --at and --look")
         camera, name = (model["at"], model["look"]), name or args.source
+        args.fov = args.fov or model.get("fov")
         inside = inside or str(src["view"].get("shows", "")).lower().startswith("inside")
     elif args.at or args.look:
         if not (args.at and args.look):
@@ -401,6 +423,11 @@ def shot(args, building_id):
         camera = (_point(args.at), _point(args.look))
     if camera and inside and not d["building"].get("interior"):
         raise BldgError("this building has no inside view yet", "add `interior` {eye, target, walk, ceiling} to building.json (docs/data-model.md), or leave out --inside")
+    photo = None
+    if args.overlay:  # match the photo's shape so the two line up
+        photo, _ = fetch_image(args.overlay, building_id)
+        args.height = args.height or 900
+        args.width = round(args.height * photo.width / photo.height)
     path = data.out_dir(building_id) / "shots" / f"{name or 'cover'}{f'-{args.date}' if args.date else ''}.png"
     path.parent.mkdir(parents=True, exist_ok=True)
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Handler, directory=str(data.REPO)))
@@ -422,7 +449,7 @@ def shot(args, building_id):
             page.goto(url, wait_until="networkidle", timeout=120000)
             page.wait_for_function("window.bldg && window.bldg.items && window.bldg.items.size > 0", timeout=120000)
             if camera:
-                page.evaluate("([from, at, inside]) => window.bldg.api.look(from, at, inside)", [camera[0], camera[1], bool(inside)])
+                page.evaluate("([from, at, inside, fov]) => window.bldg.api.look(from, at, inside, fov)", [camera[0], camera[1], bool(inside), args.fov])
             page.wait_for_timeout(3500)  # let parts fade in and the camera settle
             page.screenshot(path=str(path))
             browser.close()
@@ -432,7 +459,17 @@ def shot(args, building_id):
         raise BldgError(f"the browser failed: {type(e).__name__}: {e}", "check that Chrome or Playwright's Chromium is installed (python3 -m playwright install chromium)")
     finally:
         server.shutdown()
-    return {"shot": str(path.relative_to(data.REPO)), "camera": camera and {"at": camera[0], "look": camera[1], "inside": bool(inside)}, "year": args.date,
+    compare = None
+    if photo is not None:  # the photo and the shot side by side, and the shot laid over the photo at half strength
+        from PIL import Image
+        shot_img = Image.open(path).convert("RGB").resize(photo.size)
+        both = Image.new("RGB", (photo.width * 2, photo.height))
+        both.paste(photo, (0, 0)); both.paste(shot_img, (photo.width, 0))
+        out = scratch(building_id, "overlay")
+        both.save(out / f"{path.stem}-side-by-side.jpg", quality=90)
+        Image.blend(photo, shot_img, 0.5).save(out / f"{path.stem}-overlay.jpg", quality=90)
+        compare = [str(out / f"{path.stem}-side-by-side.jpg"), str(out / f"{path.stem}-overlay.jpg")]
+    return {"shot": str(path.relative_to(data.REPO)), "compare": compare, "camera": camera and {"at": camera[0], "look": camera[1], "inside": bool(inside), "fov": args.fov}, "year": args.date,
             "page_errors": errors, "next": "open it next to the photo; list the differences, fix the biggest, build, and shoot again"}
 
 
@@ -507,6 +544,8 @@ def main(argv=None):
             p.add_argument("--out", help="file name, without .png")
             p.add_argument("--width", type=int, default=1600)
             p.add_argument("--height", type=int, default=1000)
+            p.add_argument("--fov", type=float, help="vertical field of view in degrees, to match the photo's lens (default: the viewer's 32)")
+            p.add_argument("--overlay", help="a photo file or link: also save the photo and the shot side by side and laid over each other, in the scratch folder")
         if name == "build":
             which.add_argument("--timeline", action="store_true", help="all parts in one GLB (the default)")
         if name == "serve":

@@ -1,7 +1,7 @@
 {
   "id": "c-tower-place",
   "attribute": "tower.place",
-  "value": "at the north-east corner on a cream base block flush with the front; the shaft set back about 1.8 m and standing 1.2 m out past the north wall",
+  "value": "at the north-east corner: a cream base block flush with the front to 10.2 m, the 4.4 m shaft above it, its south edge 15.2 m from the south corner",
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
@@ -12,7 +12,7 @@
     "santo_tower_2010"
   ],
   "locator": null,
-  "method": "the county outline puts the shaft 4.2 m behind the front, but outlines of tall towers shift with the aerial camera's lean; the 2010 view from the north-east shows the shaft nearly over the front, so a middle value is taken",
+  "method": "the 2010 north-east view shows the base and shaft in one plane with the front; the 2014 front gives the shaft 113 px (4.4 m) wide from 655 to 768 px; the outline's bump behind the front is the low north block",
   "derived_from": [],
   "note": ""
 }

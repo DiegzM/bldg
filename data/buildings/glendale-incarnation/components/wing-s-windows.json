@@ -9,21 +9,21 @@
         "kind": "window",
         "at": 5.6,
         "sill": 1.0,
-        "head": 4.1,
+        "head": 3.8,
         "width": 0.5
       },
       {
         "kind": "window",
         "at": 7.0,
         "sill": 1.0,
-        "head": 4.1,
+        "head": 3.8,
         "width": 0.5
       },
       {
         "kind": "window",
         "at": 8.4,
         "sill": 1.0,
-        "head": 4.1,
+        "head": 3.8,
         "width": 0.5
       }
     ]

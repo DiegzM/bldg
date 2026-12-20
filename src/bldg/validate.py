@@ -193,9 +193,10 @@ def validate(data):
             if not isinstance(view.get("approximate", False), bool):
                 err("view", where, "view.approximate must be true or false", fix)
             model = view.get("model")
-            if model is not None and not (isinstance(model, dict) and set(model) <= {"at", "look"} and all(
-                    isinstance(model.get(k), list) and len(model[k]) == 3 and all(_number(x) for x in model[k]) for k in ("at", "look"))):
-                err("view", where, "view.model must be {\"at\": [x, y, z], \"look\": [x, y, z]} in model meters", "give where the camera stood and a point it looked at, in the model's own axes")
+            if model is not None and not (isinstance(model, dict) and set(model) <= {"at", "look", "fov"} and all(
+                    isinstance(model.get(k), list) and len(model[k]) == 3 and all(_number(x) for x in model[k]) for k in ("at", "look"))
+                    and (model.get("fov") is None or (_number(model["fov"]) and 5 <= model["fov"] <= 120))):
+                err("view", where, "view.model must be {\"at\": [x, y, z], \"look\": [x, y, z], \"fov\": degrees (optional)} in model meters", "give where the camera stood, a point it looked at, in the model's own axes, and optionally the photo's vertical field of view (5 to 120)")
             extra = sorted(set(view) - {"lat", "lon", "heading_deg", "shows", "approximate", "model"})
             if extra:
                 err("view", where, f"unknown view field(s): {', '.join(extra)}", fix)

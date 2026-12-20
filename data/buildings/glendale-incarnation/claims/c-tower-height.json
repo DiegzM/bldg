@@ -1,7 +1,7 @@
 {
   "id": "c-tower-height",
   "attribute": "tower.height_m",
-  "value": 26.5,
+  "value": 23.5,
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
@@ -9,7 +9,7 @@
     "spinelli_front_2014"
   ],
   "locator": null,
-  "method": "scaled from the straight-on 2014 photo of the front, using the three double doors (about 6.6 m across) for scale, about 0.034 m per pixel; parts set back from the front corrected by about 8%; the cross adds about 2.2 m",
+  "method": "read off a pixel grid on the straight-on 2014 photo (1024 px wide), scaled by the county outline's 19.6 m front (south block to tower, 508 px): 0.0386 m per pixel; the five front widths add up to the outline within 5 cm; parapet at 610 px above the ground, the cross to about 25.5 m",
   "derived_from": [
     "c-front-heights"
   ],

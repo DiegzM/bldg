@@ -1,16 +1,17 @@
 {
   "id": "c-wall-height",
   "attribute": "walls.height_m",
-  "value": 11.3,
+  "value": 9.7,
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
   "sources": [
-    "spinelli_south_2015",
-    "spinelli_front_2014"
+    "cbl62_side_2008",
+    "santo_tower_2010",
+    "spinelli_south_2015"
   ],
   "locator": null,
-  "method": "the side walls meet the roof just under the pylon tops (12.0 m) in the 2015 view",
+  "method": "the eave back-projected through the solved and overlay-checked camera of the 2008 photo: 9.67 m at both ends of the visible wall (12.9 m and 36.9 m from the west end)",
   "derived_from": [
     "c-front-heights"
   ],

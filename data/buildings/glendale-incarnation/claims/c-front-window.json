@@ -1,7 +1,7 @@
 {
   "id": "c-front-window",
   "attribute": "front.window",
-  "value": "three flat-topped lancets of stained glass in a salmon frame, about 3.5 m wide, from about 4.6 m to 10.3 m",
+  "value": "three flat-topped lancets of stained glass with thick salmon mullions, about 3.2 m across, from about 4.6 m to 9.9 m",
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
@@ -10,7 +10,7 @@
     "santo_altarview_2010"
   ],
   "locator": null,
-  "method": "scaled from the straight-on 2014 photo of the front, using the three double doors (about 6.6 m across) for scale, about 0.034 m per pixel; parts set back from the front corrected by about 8%",
+  "method": "read off a pixel grid on the straight-on 2014 photo (1024 px wide), scaled by the county outline's 19.6 m front (south block to tower, 508 px): 0.0386 m per pixel; the five front widths add up to the outline within 5 cm",
   "derived_from": [
     "c-front-look"
   ],

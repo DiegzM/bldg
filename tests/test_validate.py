@@ -358,8 +358,9 @@ class Inspect(unittest.TestCase):
             self.assertEqual(out["size_px"], [600, 400])
             self.assertEqual(len(out["files"]), 5)  # whole picture and four tiles
             for f in out["files"]:
-                self.assertTrue((cli.data.REPO / f).exists())
-            shutil.rmtree(cli.data.REPO / "out" / "inspect" / "photo", ignore_errors=True)
+                self.assertTrue(Path(f).exists())
+                self.assertNotIn(str(cli.data.REPO), f)  # pictures go to the temporary scratch folder, never the repo
+            shutil.rmtree(cli.scratch(None, "inspect", "photo"), ignore_errors=True)
 
 
 class Safety(unittest.TestCase):

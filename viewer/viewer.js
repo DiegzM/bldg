@@ -220,6 +220,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   let inset = { x: 0, y: 0 }, insetTarget = { x: 0, y: 0 };
   let width = 1, height = 1;
   function resetView() {
+    if (api.fixed) return; // a camera put exactly for a photo stays where it is
     const free = (width - insetTarget.x) / Math.max(1, height - insetTarget.y);
     const distance = (reach * 0.56 + Math.max(0, size.y - reach * 0.3) * 0.35) / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) / Math.min(1, free * 0.8);
     controls.maxDistance = Math.max(reach * 4, distance * 1.5);
@@ -262,7 +263,7 @@ function createScene(model, { orientation, seen_from, interior }) {
       inset.x += (insetTarget.x - inset.x) * Math.min(1, dt * 7);
       inset.y += (insetTarget.y - inset.y) * Math.min(1, dt * 7);
       camera.setViewOffset(width, height, inset.x / 2, inset.y / 2, width, height); // center the model in the free area
-      if (mover.active) mover.tick(dt); else controls.update(dt);
+      if (mover.active) mover.tick(dt); else if (!api.fixed) controls.update(dt);
       const step = reducedMotion ? 1 : (dt * 1000) / FADE_MS;
       for (const [partId, item] of items) {
         item.opacity += clamp(item.target - item.opacity, -step, step);
@@ -297,20 +298,23 @@ function createScene(model, { orientation, seen_from, interior }) {
   });
   const partOf = (node) => { while (node && !node.userData.component_id) node = node.parent; return node && items.get(node.userData.component_id); };
   // Put the camera at a point of the model (meters, Z up, as in the data) looking at another: how bldg shot matches a photo.
-  api.look = (from, at, inside = false) => {
+  api.look = (from, at, inside = false, fov = null) => {
     const point = ([x, y, z]) => new THREE.Vector3(x, z, -y).add(model.position);
     const eye = point(from), target = point(at);
+    const lens = () => { if (fov) { camera.fov = fov; camera.updateProjectionMatrix(); } };
     if (inside) {
       api.setView("inside", true);
-      mover.start(eye, target.clone().sub(eye), { slowest: 0.5, usual: 3, fastest: 9, level: true, keep() {} });
+      mover.start(eye, target.clone().sub(eye), { slowest: 0.5, usual: 3, fastest: 9, level: false, keep() {} });
+      lens();
       return;
     }
+    lens();
     spin.wanted = false;
-    controls.minDistance = 0.1;
-    controls.maxDistance = Math.max(controls.maxDistance, eye.distanceTo(target) * 2);
+    api.fixed = true; // an exact camera for comparing with a photo: the orbit controls would lift a camera that looks up
+    controls.enabled = false;
     controls.target.copy(target);
     camera.position.copy(eye);
-    controls.update();
+    camera.lookAt(target);
   };
   if (/[?&](debug|cover)\b/.test(location.search)) window.bldg = { api, items, camera, scene, size }; // for tests and the console
   return api;

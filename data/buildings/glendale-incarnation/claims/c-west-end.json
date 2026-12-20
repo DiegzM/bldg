@@ -1,15 +1,16 @@
 {
   "id": "c-west-end",
   "attribute": "west_end",
-  "value": "a lower west block with its own gable, a round window high in it and narrow windows below",
+  "value": "a lower west block, about 14.7 m long, with its own gable and a round window high in it, and one window pair on its side",
   "valid_from": 1952,
   "valid_to": null,
-  "level": "documented",
+  "level": "inferred",
   "sources": [
-    "spinelli_south_2015"
+    "spinelli_south_2015",
+    "cbl62_side_2008"
   ],
   "locator": null,
-  "method": null,
+  "method": "the 2015 view, its perspective fitted to the five nave window pairs at their measured places, puts the change of roof at 14.7 m and the block's own window pair at 12.4 m",
   "derived_from": [],
   "note": ""
 }

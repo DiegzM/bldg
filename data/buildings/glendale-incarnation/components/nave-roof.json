@@ -4,7 +4,7 @@
   "generator": "roof",
   "params": {
     "type": "gable",
-    "width": 30.7,
+    "width": 24.3,
     "depth": 18.8,
     "pitch_deg": {
       "claim": "c-roof-pitch"
@@ -15,9 +15,9 @@
     "filled": false
   },
   "position": [
-    8.3,
+    14.7,
     0.4,
-    11.3
+    9.7
   ],
   "rotation_deg": 0,
   "valid_from": 1952,

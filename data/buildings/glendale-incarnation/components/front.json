@@ -4,14 +4,15 @@
   "generator": "inca_front",
   "params": {
     "depth": 4.2,
-    "low_width": 3.5,
-    "low": 5.2,
-    "pylon": 3.4,
-    "bay": 6.3,
-    "height": 12.0,
-    "apex": 13.4,
+    "low_width": 3.4,
+    "low": 4.9,
+    "pylon": 3.24,
+    "bay": 6.5,
+    "height": 11.46,
+    "apex": 12.78,
     "recess": 1.4,
-    "base_width": 3.3
+    "base_width": 3.22,
+    "base": 10.15
   },
   "position": [
     39.0,

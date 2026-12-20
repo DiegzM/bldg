@@ -47,7 +47,7 @@ def _ybox(s, x0, x1, y0, y1, z0, z1, mat):
 
 @generator("building", building="glendale-incarnation")
 def inca_front(s, depth=4.2, low_width=3.5, low=5.2, pylon=3.4, strip=0.5, bay=6.3, height=12.0, apex=13.4, recess=1.4,
-               window=(4.63, 10.36, 3.05), band=(2.5, 3.26, 4.29), base=11.4, base_width=3.0):
+               window=(4.63, 9.88, 3.2), band=(2.08, 2.82, 4.17), base=10.15, base_width=3.22, hood=10.27, relief=(8.7, 9.96), small=(1.08, 1.9)):
     """The Brand Boulevard front, from the 2014 straight-on photo and the 2010 and Christmas 2014 close views.
 
     South to north: a low block, a pylon (an outer pier and a stepped inner strip), the deep middle bay under a hood
@@ -71,16 +71,17 @@ def inca_front(s, depth=4.2, low_width=3.5, low=5.2, pylon=3.4, strip=0.5, bay=6
         s.box(e - 0.02, outer[0] - 0.08, height - 0.22, e + 0.1, outer[1] + 0.08, height, "wall")  # thin cap slab
         s.box(e, outer[0], height - 0.62, e + 0.01, outer[1], height - 0.58, "#b9a796")  # score line under it
         c = (outer[0] + outer[1]) / 2
-        s.box(e - 0.12, c - 0.95, 9.0, e + 0.01, c + 0.95, 10.5, DEEP)         # sunk relief panel
+        r0, r1 = relief
+        s.box(e - 0.12, c - 0.83, r0, e + 0.01, c + 0.83, r1, DEEP)             # sunk relief panel
         for k in range(6):                                                      # standing robed figures in it
-            fy = c - 0.75 + k * 0.3
-            s.solid([(e - 0.12, fy - 0.12, 9.08), (e - 0.12, fy + 0.12, 9.08), (e - 0.12, fy + 0.08, 10.15), (e - 0.12, fy - 0.08, 10.15)],
-                    [(e + 0.0, fy - 0.1, 9.08), (e + 0.0, fy + 0.1, 9.08), (e + 0.0, fy + 0.06, 10.15), (e + 0.0, fy - 0.06, 10.15)], "+#e8c9b6")
-            s.tube(e - 0.06, fy, 10.15, 10.4, 0.07, "+#e8c9b6", sides=8)
-            s.box(e - 0.12, fy - 0.11, 9.6, e + 0.01, fy + 0.11, 9.66, "+#c98f76")
+            fy = c - 0.65 + k * 0.26
+            h0, h1 = r0 + 0.06, r1 - 0.3
+            s.solid([(e - 0.12, fy - 0.1, h0), (e - 0.12, fy + 0.1, h0), (e - 0.12, fy + 0.07, h1), (e - 0.12, fy - 0.07, h1)],
+                    [(e + 0.0, fy - 0.08, h0), (e + 0.0, fy + 0.08, h0), (e + 0.0, fy + 0.05, h1), (e + 0.0, fy - 0.05, h1)], "+#e8c9b6")
+            s.tube(e - 0.06, fy, h1, h1 + 0.22, 0.06, "+#e8c9b6", sides=8)
         s.box(e, outer[0], 0, e + 0.03, outer[1], 0.5, SALMON)                 # base band
         wy = c + (0.6 if side == 1 else -0.6)
-        s.box(e - 0.1, wy - 0.17, 1.4, e + 0.005, wy + 0.17, 2.1, "glass")     # small low window
+        s.box(e - 0.1, wy - 0.13, small[0], e + 0.005, wy + 0.13, small[1], "glass")  # small low window
     m0, m1 = y0 + low_width + pylon, y0 + low_width + pylon + bay
     mid = (m0 + m1) / 2
     w = e - recess                                                              # face of the window wall
@@ -89,7 +90,7 @@ def inca_front(s, depth=4.2, low_width=3.5, low=5.2, pylon=3.4, strip=0.5, bay=6
     s.box(w, m0, band[2], e - 0.25, m0 + 0.01, height, DEEP)                    # salmon sides of the recess
     s.box(w, m1 - 0.01, band[2], e - 0.25, m1, height, DEEP)
     sill, head, ww = window
-    for a0, a1, b0, b1 in ((m0, mid - ww / 2 - 0.3, sill - 0.05, 10.46), (mid + ww / 2 + 0.3, m1, sill - 0.05, 10.46), (mid - ww / 2 - 0.3, mid + ww / 2 + 0.3, head + 0.12, 10.46)):
+    for a0, a1, b0, b1 in ((m0, mid - ww / 2 - 0.3, sill - 0.05, hood), (mid + ww / 2 + 0.3, m1, sill - 0.05, hood), (mid - ww / 2 - 0.3, mid + ww / 2 + 0.3, head + 0.12, hood)):
         s.box(w, a0, b0, w + 0.02, a1, b1, SALMON)                             # salmon field around the window
     lw = (ww - 2 * 0.28) / 3
     for i in range(3):                                                         # three lancets, deep in the wall
@@ -117,9 +118,9 @@ def inca_front(s, depth=4.2, low_width=3.5, low=5.2, pylon=3.4, strip=0.5, bay=6
             s.box(w + 0.07, ty - 0.13, z - 0.04, w + 0.1, ty + 0.13, z + 0.04, "+#a86a52")
             s.box(w + 0.07, ty - 0.04, z - 0.13, w + 0.1, ty + 0.04, z + 0.13, "+#a86a52")
     # -- hood and low gable over the bay, flush with the pylons
-    s.box(w, m0 - strip, 10.46, e, m1 + strip, height, SALMON)                  # hood face
+    s.box(w, m0 - strip, hood, e, m1 + strip, height, SALMON)                  # hood face
     for k in range(3):                                                          # downlights in its soffit
-        s.box(w + 0.3 + k * 0.35, mid - 0.15, 10.44, w + 0.5 + k * 0.35, mid + 0.15, 10.46, "~#ffe7bd")
+        s.box(w + 0.3 + k * 0.35, mid - 0.15, 10.44, w + 0.5 + k * 0.35, mid + 0.15, hood, "~#ffe7bd")
     gable = [(m0 - strip - 0.15, height), (m1 + strip + 0.15, height), (mid + 0.9, apex), (mid - 0.9, apex)]
     s.solid([(w, y, z) for y, z in gable], [(e, y, z) for y, z in gable], SALMON)
     s.box(e - 0.3, mid - 0.25, apex, e, mid + 0.25, apex + 0.3, "#8d8a84")         # cross on a small block
@@ -150,17 +151,19 @@ def inca_front(s, depth=4.2, low_width=3.5, low=5.2, pylon=3.4, strip=0.5, bay=6
         s.box(e - 0.12, a, 0, e - 0.06, a + dw, dtop, "#6b4426")
         s.box(e - 0.06, a + dw / 2 - 0.02, 0, e - 0.02, a + dw / 2 + 0.02, dtop, "#3a2616")
         for l0, l1 in ((a + 0.1, a + dw / 2 - 0.1), (a + dw / 2 + 0.1, a + dw - 0.1)):
-            for z0, z1 in ((0.2, 0.85), (1.0, 1.45)):
+            for z0, z1 in ((0.08 * dtop, 0.4 * dtop), (0.46 * dtop, 0.66 * dtop)):
                 s.box(e - 0.06, l0, z0, e - 0.03, l1, z1, "#5a3820")
-            s.box(e - 0.06, l0 + 0.05, 1.6, e - 0.02, l1 - 0.05, 2.3, "#2b2b30")      # round-pane grille
+            g0, g1 = 0.71 * dtop, 0.95 * dtop
+            s.box(e - 0.06, l0 + 0.05, g0, e - 0.02, l1 - 0.05, g1, "#2b2b30")      # round-pane grille
             for gy in range(3):
                 for gz in range(3):
-                    s.box(e - 0.02, l0 + 0.12 + gy * (l1 - l0 - 0.24) / 2 - 0.06, 1.7 + gz * 0.25, e - 0.0, l0 + 0.12 + gy * (l1 - l0 - 0.24) / 2 + 0.06, 1.82 + gz * 0.25, "#8a7a5a")
+                    cy, cz = l0 + 0.12 + gy * (l1 - l0 - 0.24) / 2, g0 + (gz + 0.5) * (g1 - g0) / 3
+                    s.box(e - 0.02, cy - 0.06, cz - 0.06, e - 0.0, cy + 0.06, cz + 0.06, "#8a7a5a")
         if k < 2:
             c = a + dw + 0.21
             s.box(e - 0.12, c - 0.21, 0, e + 0.12, c + 0.21, dtop, DEEP)        # post
-            s.box(e + 0.12, c - 0.13, 1.15, e + 0.3, c + 0.13, 2.35, SALMON)     # saint
-            s.box(e + 0.12, c - 0.09, 2.35, e + 0.28, c + 0.09, 2.5, SALMON)
+            s.box(e + 0.12, c - 0.13, 0.45 * dtop, e + 0.3, c + 0.13, 0.9 * dtop, SALMON)     # saint
+            s.box(e + 0.12, c - 0.09, 0.9 * dtop, e + 0.28, c + 0.09, 0.98 * dtop, SALMON)
     for jy in (m0 - strip, m1 + strip - 0.25):
         s.box(e - 0.12, jy, 0, e + 0.05, jy + 0.25, dtop, DEEP)
     s.box(e, m0 - strip, 0, e + 1.6, m1 + strip, 0.16, "#d3cbbf")              # steps
@@ -173,7 +176,7 @@ def inca_front(s, depth=4.2, low_width=3.5, low=5.2, pylon=3.4, strip=0.5, bay=6
 
 
 @generator("building", building="glendale-incarnation")
-def inca_tower(s, width=5.7, depth=5.7, base=11.4, height=26.5, pier=1.55, step=0.3, recess=0.45, grille=(3.0, 1.2), cross=2.2):
+def inca_tower(s, width=4.4, depth=4.4, base=10.15, height=23.5, pier=1.45, step=0.25, recess=0.4, grille=(2.3, 1.2), upper=4.7, cross=2.0):
     """The Moderne bell tower shaft, from the 2010 and 2014 photos: salmon corner piers with a stepped outer corner,
     a deep recess down the middle of each face (cream below with a slit window, darker salmon at the top with a
     pierced grille of rings), piers rising past a low parapet, a green fin at the middle of each face, and a cross.
@@ -182,7 +185,7 @@ def inca_tower(s, width=5.7, depth=5.7, base=11.4, height=26.5, pier=1.55, step=
     """
     w, d, h = width, depth, height
     z0 = base - 0.3
-    upper = h - 5.4
+    upper = h - upper
     # core inside the recesses
     s.box(recess, recess, z0, w - recess, d - recess, h - 0.4, "wall")
 
@@ -222,7 +225,7 @@ def inca_tower(s, width=5.7, depth=5.7, base=11.4, height=26.5, pier=1.55, step=
 
 
 @generator("building", building="glendale-incarnation", main=("wood",))
-def inca_ceiling(s, length, width, wall_top, crown, flat, bays, beam=0.45, rib=0.12, coffers=(9, 5), panel="#efe9dc"):
+def inca_ceiling(s, length, width, wall_top, crown, flat, bays, beam=0.45, rib=0.12, coffers=(9, 5), panel="#efe9dc", beams=None):
     """The canted coffered ceiling: a flat middle and two sloping sides, crossed by deep timber beams at each bay and
     a grid of lighter ribs, with pale panels between. `flat` is the width of the flat middle, `crown` its height.
 
@@ -241,9 +244,13 @@ def inca_ceiling(s, length, width, wall_top, crown, flat, bays, beam=0.45, rib=0
     for (y0, z0), (y1, z1) in zip(sec, sec[1:]):
         s.solid([(0, y0, z0), (length, y0, z0), (length, y1, z1), (0, y1, z1)],
                 [(0, y0, z0 + 0.06), (length, y0, z0 + 0.06), (length, y1, z1 + 0.06), (0, y1, z1 + 0.06)], panel)
-    step = length / bays
-    for b in range(bays + 1):  # main beams, following the section, with a small bracket at each wall
-        x = min(max(b * step, beam / 2), length - beam / 2)
+    xs = sorted(beams) if beams else [length * b / bays for b in range(bays + 1)]  # beams over the piers, if given
+    if xs[0] > 0.01:
+        xs = [0.0] + xs
+    if xs[-1] < length - 0.01:
+        xs = xs + [length]
+    for x in xs:  # main beams, following the section, with a small bracket at each wall
+        x = min(max(x, beam / 2), length - beam / 2)
         for (y0, z0), (y1, z1) in zip(sec, sec[1:]):
             s.solid([(x - beam / 2, y0, z0 - beam), (x + beam / 2, y0, z0 - beam), (x + beam / 2, y1, z1 - beam), (x - beam / 2, y1, z1 - beam)],
                     [(x - beam / 2, y0, z0), (x + beam / 2, y0, z0), (x + beam / 2, y1, z1), (x - beam / 2, y1, z1)], "wood")
@@ -255,9 +262,9 @@ def inca_ceiling(s, length, width, wall_top, crown, flat, bays, beam=0.45, rib=0
         y = width * j / (ny * 3)
         z = z_at(y)
         s.box(0, y - rib / 2, z - rib * 1.6, length, y + rib / 2, z, "wood")
-    for b in range(bays):
+    for x0, x1 in zip(xs, xs[1:]):
         for i in range(1, nx):
-            x = b * step + step * i / nx
+            x = x0 + (x1 - x0) * i / nx
             for (y0, z0), (y1, z1) in zip(sec, sec[1:]):
                 s.solid([(x - rib / 2, y0, z0 - rib * 1.6), (x + rib / 2, y0, z0 - rib * 1.6), (x + rib / 2, y1, z1 - rib * 1.6), (x - rib / 2, y1, z1 - rib * 1.6)],
                         [(x - rib / 2, y0, z0), (x + rib / 2, y0, z0), (x + rib / 2, y1, z1), (x - rib / 2, y1, z1)], "wood")

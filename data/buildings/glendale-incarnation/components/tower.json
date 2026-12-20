@@ -3,16 +3,16 @@
   "name": "Bell tower",
   "generator": "inca_tower",
   "params": {
-    "width": 4.7,
-    "depth": 4.7,
-    "base": 11.4,
+    "width": 4.4,
+    "depth": 4.4,
+    "base": 10.15,
     "height": {
       "claim": "c-tower-height"
     },
-    "pier": 1.25
+    "pier": 1.45
   },
   "position": [
-    38.5,
+    38.9,
     15.2,
     0
   ],

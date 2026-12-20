@@ -1,15 +1,16 @@
 {
   "id": "c-front-heights",
   "attribute": "front.heights_m",
-  "value": "pylons 12.0, gable peak 13.4, cross top 14.6, south block 5.2, tower base block 11.4",
+  "value": "pylons 11.5, gable peak 12.8, cross top 13.9, south block 4.9, tower base block 10.15 (the 2010 north-east view, solved with each choice, fits 10.15 better than 11.3); widths south block 3.4, pylons 3.24, bay 6.5, tower 3.3",
   "valid_from": 1952,
   "valid_to": null,
   "level": "inferred",
   "sources": [
-    "spinelli_front_2014"
+    "spinelli_front_2014",
+    "cbl62_side_2008"
   ],
   "locator": null,
-  "method": "scaled from the straight-on 2014 photo of the front, using the three double doors (about 6.6 m across) for scale, about 0.034 m per pixel; parts set back from the front corrected by about 8%",
+  "method": "read off a pixel grid on the straight-on 2014 photo (1024 px wide), scaled by the county outline's 19.6 m front (south block to tower, 508 px): 0.0386 m per pixel; the five front widths add up to the outline within 5 cm",
   "derived_from": [
     "c-footprint"
   ],
