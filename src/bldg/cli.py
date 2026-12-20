@@ -29,6 +29,7 @@ COMMANDS = {
     "check-links": "open every source link and record what is there",
     "build": "make the GLB and manifest.json in Blender (--timeline, or --date YEAR)",
     "publish": "build what is out of date, assemble site/ and bucket/, and with --upload <rclone dest> send bucket/ there (--force, --public-url, --building)",
+    "shot": "a picture of the model as visitors see it (textures, light) from a photo's camera: --source <id>, or --at x,y,z --look x,y,z; needs Playwright",
     "render": "PNG views in Blender: front, 3/4 aerial, side, 3/4 rear (--date YEAR, default the latest year it stood)",
     "serve": "serve the viewer on localhost (--port); without --building it opens the list",
 }
@@ -304,6 +305,70 @@ def render(args, building_id):
     return {**run_blender(building_id, "--render", "--date", str(year)), "next": "look at the images, then log what you see in reports/run-N.md"}
 
 
+def _point(text):
+    try:
+        x, y, z = (float(v) for v in text.split(","))
+        return [x, y, z]
+    except ValueError:
+        raise BldgError(f"'{text}' is not a point", "write x,y,z in model meters, such as 47.2,1.4,1.6")
+
+
+def shot(args, building_id):
+    """Open the viewer headless and save what it shows: the check that `render` cannot give (textures, light, glass)."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        raise BldgError("bldg shot needs Playwright", "pip install playwright, then python3 -m playwright install chromium (or set CHROME=/path/to/chrome), then run this again")
+    if not (data.out_dir(building_id) / "timeline.glb").exists():
+        raise BldgError("there is no built model to look at", f"run `bldg build --timeline --building {building_id}` first")
+    d = data.load(building_id)
+    camera, inside, name = None, args.inside, args.out
+    if args.source:
+        src = next((s for s in d["sources"] if s["id"] == args.source), None)
+        model = ((src or {}).get("view") or {}).get("model")
+        if not model:
+            raise BldgError(f"source '{args.source}' has no view.model camera", "add view.model {at, look} to the source (docs/data-model.md), or use --at and --look")
+        camera, name = (model["at"], model["look"]), name or args.source
+        inside = inside or str(src["view"].get("shows", "")).lower().startswith("inside")
+    elif args.at or args.look:
+        if not (args.at and args.look):
+            raise BldgError("give both --at and --look", "for example --at 47.2,1.4,1.6 --look 47.2,14.5,3.2")
+        camera = (_point(args.at), _point(args.look))
+    path = data.out_dir(building_id) / "shots" / f"{name or 'cover'}{f'-{args.date}' if args.date else ''}.png"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Handler, directory=str(data.REPO)))
+    import threading
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    url = f"http://127.0.0.1:{server.server_port}/viewer/index.html?b={building_id}&cover" + (f"&y={args.date}" if args.date else "")
+    flags = ["--ignore-gpu-blocklist", "--enable-unsafe-swiftshader"] + (["--use-angle=swiftshader"] if sys.platform.startswith("linux") else [])
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+    try:
+        with sync_playwright() as p:
+            options = {"args": flags, **({"proxy": {"server": proxy, "bypass": "127.0.0.1,localhost"}} if proxy else {})}
+            try:
+                browser = p.chromium.launch(executable_path=os.environ.get("CHROME") or None, **options)
+            except Exception:
+                browser = p.chromium.launch(channel="chrome", **options)  # the installed Google Chrome
+            page = browser.new_page(viewport={"width": args.width, "height": args.height}, ignore_https_errors=True)
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.goto(url, wait_until="networkidle", timeout=120000)
+            page.wait_for_function("window.bldg && window.bldg.items && window.bldg.items.size > 0", timeout=120000)
+            if camera:
+                page.evaluate("([from, at, inside]) => window.bldg.api.look(from, at, inside)", [camera[0], camera[1], bool(inside)])
+            page.wait_for_timeout(3500)  # let parts fade in and the camera settle
+            page.screenshot(path=str(path))
+            browser.close()
+    except BldgError:
+        raise
+    except Exception as e:
+        raise BldgError(f"the browser failed: {type(e).__name__}: {e}", "check that Chrome or Playwright's Chromium is installed (python3 -m playwright install chromium)")
+    finally:
+        server.shutdown()
+    return {"shot": str(path.relative_to(data.REPO)), "camera": camera and {"at": camera[0], "look": camera[1], "inside": bool(inside)}, "year": args.date,
+            "page_errors": errors, "next": "open it next to the photo; list the differences, fix the biggest, build, and shoot again"}
+
+
 class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/":  # the short address opens the homepage
@@ -361,6 +426,15 @@ def main(argv=None):
         if name in ("build", "render"):
             which = p.add_mutually_exclusive_group()
             which.add_argument("--date", type=int, help="only the parts alive in this year")
+        if name == "shot":
+            p.add_argument("--source", help="a photo source whose view.model gives the camera")
+            p.add_argument("--at", help="camera position x,y,z in model meters")
+            p.add_argument("--look", help="point it looks at, x,y,z")
+            p.add_argument("--inside", action="store_true", help="use the walking view (indoor light); on by itself for sources that show an inside")
+            p.add_argument("--date", type=int, help="the year to show")
+            p.add_argument("--out", help="file name, without .png")
+            p.add_argument("--width", type=int, default=1600)
+            p.add_argument("--height", type=int, default=1000)
         if name == "build":
             which.add_argument("--timeline", action="store_true", help="all parts in one GLB (the default)")
         if name == "serve":
@@ -372,7 +446,7 @@ def main(argv=None):
             p.add_argument("--public-url", metavar="URL", help="where visitors fetch out/ from, such as the bucket's public address (or set BLDG_PUBLIC_URL)")
     args = parser.parse_args(argv)
     runs = {"describe": describe, "next": cmd_next, "validate": cmd_validate, "check-links": check_links,
-            "build": build, "publish": publish, "render": render, "serve": serve}
+            "build": build, "publish": publish, "render": render, "serve": serve, "shot": shot}
     try:
         if args.command == "new":
             result = new_building(args)

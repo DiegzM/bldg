@@ -34,9 +34,12 @@ Needs Python 3.9+ to read and check data, and Blender (tested with 5.2 LTS on ma
     python3 -m bldg next         # what to do next on a building
     python3 -m bldg validate     # check data (no Blender needed)
     python3 -m bldg kit          # the reusable parts, with examples
+    python3 -m bldg shot --building <id> --source <photo id>   # the model as the viewer shows it, from that photo's camera
     python3 -m bldg build --timeline
 
 ## Publish (maintainer only)
+`bldg shot` needs `pip install playwright` and either `python3 -m playwright install chromium` or Google Chrome (set `CHROME=/path` if it is somewhere unusual). Pictures go to `out/<id>/shots/`.
+
 `bldg publish` checks every building, builds only the ones whose data or Blender code changed, and assembles two folders: `bucket/` (the models) and `site/` (the viewer, which also holds a copy of the models unless `--public-url` is set). Try it locally with `python3 -m http.server -d site 8000`. Add `--upload <rclone remote>:<bucket>` to send `bucket/` to your bucket, and `--public-url <address>` so the site loads models from there; then `site/` is all a static host needs. The bucket key lives in your own rclone config (`rclone config`), never in this repo, so only the person who holds it can upload. `--force` rebuilds everything.
 
 ## What a fact looks like

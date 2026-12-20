@@ -333,6 +333,15 @@ class Layout(unittest.TestCase):
                 save_records("x", "claims", bad["claims"], repo)
 
 
+class Shot(unittest.TestCase):
+    def test_points(self):
+        from bldg.cli import _point
+        self.assertEqual(_point("1,2.5,-3"), [1.0, 2.5, -3.0])
+        for bad in ("1,2", "a,b,c", "1,2,3,4"):
+            with self.assertRaises(BldgError):
+                _point(bad)
+
+
 class Safety(unittest.TestCase):
     def test_check_links_refuses_this_computer_and_its_network(self):
         from bldg.links import public_host

@@ -42,7 +42,7 @@ Every part is drawn by code from its component's numbers (`bldg build` runs Blen
 2. **The building's own generators** in `src/bldg/blender/custom/<building_id>.py` for parts only it has (its chandelier, its altarpiece). When a second building needs one, move it into the shared generators.
 3. **The shape tools** both are built from: `lathe` (spin an outline), `sweep` (pull a profile along a path), `prism` (extrude an outline), `molding`/`PROFILES`, `arc`, `bezier`, and boxes, tubes and rods. Curves as curves, moldings as profiles.
 
-Study each detailed part in a zoomed photo before drawing it, then compare a render from the photo's camera side by side (playbook, step 4). Blender's window is allowed but not recommended (slower, not repeatable): a part modeled there is saved alone as `data/buildings/<id>/parts/<name>.glb` and used through `mesh_file`, still with its own years. Touch the viewer only to fix a bug, and say in your report which code you added or changed.
+Study each detailed part in a zoomed photo before drawing it, then shoot the model from the photo's camera with `bldg shot --source <id>` (the viewer's real textures and light) and compare side by side (playbook, Review). Blender's window is allowed but not recommended (slower, not repeatable): a part modeled there is saved alone as `data/buildings/<id>/parts/<name>.glb` and used through `mesh_file`, still with its own years. Touch the viewer only to fix a bug, and say in your report which code you added or changed.
 
 ## Pictures, publishing and secrets
 - The homepage picture is `cover.jpg`, a screenshot the maintainer takes by hand (`docs/viewer-spec.md`, "Homepage"). You do not need to make one. There are no videos.
@@ -50,8 +50,9 @@ Study each detailed part in a zoomed photo before drawing it, then compare a ren
 
 ## Stop rules
 - Stop at the milestone you were asked for. With none named, go through step 4 of the playbook. Do the interior only when asked.
-- Do the work yourself, in one thread. No review sub-agents and no extra review rounds.
-- At most 3 attempts per problem, then log it in `open_questions` and move on. If a `fix` hint has not worked after 2 tries, stop and report.
+- Do the work yourself, in one thread. No review sub-agents.
+- Photo-match rounds are the work, not extra: shoot, list differences, fix the biggest, rebuild, shoot again. Stop when the shot reads as the photo from viewing distance, or after 5 rounds on one view, and log what is still off in `open_questions`.
+- Bugs and validator errors: at most 3 attempts per problem, then log it in `open_questions` and move on. If a `fix` hint has not worked after 2 tries, stop and report.
 - Your last message: how far you got, what is done and not done, what you decided, what you need to ask. Do not recap your steps.
 
 ## Done means

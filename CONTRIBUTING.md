@@ -48,6 +48,7 @@ You never need the bucket, a key or any account. The published models live in a 
 1. `python3 -m bldg validate --building <id>` checks the data. This needs only Python.
 2. `python3 -m bldg build --timeline --building <id>` makes the model. This needs Blender (free, from blender.org).
 3. `python3 -m bldg serve` prints a link. Open it to see the homepage and the viewer, reading the models you just built.
+4. Optional: `python3 -m bldg shot --building <id> --source <photo id>` saves the model as seen from that photo's camera, to compare with the photo (needs Playwright, see README).
 
 A fresh clone has no models, because built files are not stored in git, so the homepage says "Nothing is built yet" until you build. Without Blender you can still add and validate data and open a pull request. The maintainer builds and checks the model before publishing it.
 

@@ -39,7 +39,7 @@ Nothing in the page is specific to Brenham. Title, address, years, parts and doc
 - Parts have no outlines (outlines make the model look drawn). Click on a part: highlight it (slightly brighter, with an outline) and show its evidence in the panel, with a light background behind its row. Click on empty space clears the selection.
 - Resize with a `ResizeObserver`; cap device pixel ratio at 2. Frame the model automatically on load.
 - Components appear and disappear with a short fade (about 300 ms) when the year changes, instead of popping. If fading is awkward, switching visibility instantly is acceptable for v1.
-- Components with `level: guessed` are drawn ghosted (about 55% opacity) when "Show evidence levels" is on in Settings (on by default).
+- Components with `level: guessed` are drawn solid, like the rest: the panel shows their level. "Fade guessed parts" in Settings (off by default) draws them ghosted (about 55% opacity).
 - **Outside, Cutaway, Inside** (buttons under the address, only when `building.json` has `interior`). Cutaway removes everything south of a plane that a slider moves; parts behind the cut can be clicked. Inside stands at eye level in the main room, with free move on.
 - **Two ways to get around**, one switch ("Move freely"). Off by default: the view turns around the middle of the building, as above. On:
   - W A S D or the arrow keys move, Space goes up, Shift goes down. Forward goes where you look; inside it keeps your height. The arrows then move the camera instead of the year, unless the ruler has the focus.
@@ -68,7 +68,7 @@ Nothing in the page is specific to Brenham. Title, address, years, parts and doc
   5. **All parts in {year}**, with a count. One line per part: name, start year, evidence word. Clicking a row opens it and selects the part on the model; clicking again closes it. Only one part is open at a time.
   6. **About the building** (closed): name, address, notes, and `open_questions` (shown as "Unresolved").
   7. **References** (closed, with a count): every source as a link (new tab), and its link status in words when it is not `ok`. Dead sources are shown but dimmed.
-  8. **Settings** (closed): auto-rotate on/off and speed, show evidence levels, show gardens and terraces, reset view.
+  8. **Settings** (closed): auto-rotate on/off and speed, show evidence levels, fade guessed parts, show gardens and terraces, reset view.
 - An open part shows a tally ("3 documented, 1 guessed"), then each claim with its reasoning and sources. A part picked on the canvas opens in place and scrolls into view.
 - No raw data keys in the text. Labels are made from the key's words ("dressing_addition.windows" reads "Windows" inside that part); the key itself is behind a small "Details" button.
 - Sources of one kind are combined: "HABS sheets 4–7" is one link. It leads to those rows in References, where each sheet has its own link.
@@ -80,3 +80,6 @@ Search, accounts, editing from the page, annotations, mobile polish beyond the l
 
 ## Testing
 Serve it, load Brenham, and check: it loads with no console errors; the timeline changes which parts are visible; the model rotates and stops on click; the panel opens and closes; a source link opens. If a headless browser (for example Playwright with Chromium) works in your environment, take screenshots at two different years. If WebGL will not run headless, say so and list what you could not check.
+
+## For tools
+- `?y=<year>` opens that year. With `?cover` or `?debug`, `window.bldg.api.look(from, at, inside)` puts the camera at a model point (meters, Z up, as in the data) looking at another, outside or in the walking view; `bldg shot` uses it to match a photo's camera.

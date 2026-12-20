@@ -98,6 +98,8 @@ async function open(id) {
   });
 
   panel.onYear = timeline.go;
+  const askedYear = Number(new URLSearchParams(location.search).get("y")); // ?y=1930 opens that year (bldg shot uses it)
+  if (askedYear) timeline.go(askedYear);
   bindSettings(scene);
   bindViews(scene, building.interior);
   const inset = () => { // the panel covers the right side, or the bottom on a phone
@@ -245,14 +247,14 @@ function createScene(model, { orientation, seen_from, interior }) {
   addEventListener("pointercancel", () => { held = false; down = null; });
 
   const api = {
-    onPick: () => {}, controls, spin, resetView, showEvidence: true, showSite: true, selected: null, year: null, view: "outside",
+    onPick: () => {}, controls, spin, resetView, showEvidence: true, fadeGuessed: false, showSite: true, selected: null, year: null, view: "outside",
     setInset(x, y) { insetTarget = { x, y }; },
     select(partId) { api.selected = partId; },
     showYear(year) { api.year = year; api.refresh(); },
     refresh() {
       for (const item of items.values()) {
         const shown = alive(item.data, api.year) && (item.data.feature === "building" || api.showSite);
-        item.target = !shown ? 0 : api.showEvidence && item.data.level === "guessed" ? GHOST_OPACITY : 1;
+        item.target = !shown ? 0 : api.fadeGuessed && item.data.level === "guessed" ? GHOST_OPACITY : 1; // guesses are drawn solid unless asked
       }
     },
     tick(dt) {
@@ -294,6 +296,22 @@ function createScene(model, { orientation, seen_from, interior }) {
     api.onPick(hit ? partOf(hit.object).data.component_id : null);
   });
   const partOf = (node) => { while (node && !node.userData.component_id) node = node.parent; return node && items.get(node.userData.component_id); };
+  // Put the camera at a point of the model (meters, Z up, as in the data) looking at another: how bldg shot matches a photo.
+  api.look = (from, at, inside = false) => {
+    const point = ([x, y, z]) => new THREE.Vector3(x, z, -y).add(model.position);
+    const eye = point(from), target = point(at);
+    if (inside) {
+      api.setView("inside", true);
+      mover.start(eye, target.clone().sub(eye), { slowest: 0.5, usual: 3, fastest: 9, level: true, keep() {} });
+      return;
+    }
+    spin.wanted = false;
+    controls.minDistance = 0.1;
+    controls.maxDistance = Math.max(controls.maxDistance, eye.distanceTo(target) * 2);
+    controls.target.copy(target);
+    camera.position.copy(eye);
+    controls.update();
+  };
   if (/[?&](debug|cover)\b/.test(location.search)) window.bldg = { api, items, camera, scene, size }; // for tests and the console
   return api;
 }
@@ -975,5 +993,6 @@ function bindSettings(scene) {
   on("rotate", "change", () => { scene.spin.wanted = $("rotate").checked; scene.spin.pausedUntil = 0; });
   on("speed", "input", () => { scene.controls.autoRotateSpeed = Number($("speed").value); });
   on("evidence", "change", () => { scene.showEvidence = $("evidence").checked; document.body.classList.toggle("plain", !scene.showEvidence); scene.refresh(); });
+  on("fade", "change", () => { scene.fadeGuessed = $("fade").checked; scene.refresh(); });
   on("gardens", "change", () => { scene.showSite = $("gardens").checked; scene.refresh(); });
 }
