@@ -1,0 +1,31 @@
+{
+  "id": "santo_loft_2010",
+  "url": "https://www.flickr.com/photos/dougsanto/8359692604/",
+  "title": "Doug Santo on Flickr: inside from the choir loft",
+  "kind": "photo",
+  "note": "HDR photo; colors are boosted",
+  "date": "2010-04-18",
+  "date_basis": "EXIF date taken shown on Flickr",
+  "author": "Doug Santo",
+  "publisher": "Flickr",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 270,
+    "shows": "inside from the choir loft, down the nave to the altar",
+    "approximate": true,
+    "model": {
+      "at": [
+        40.2,
+        9.8,
+        7
+      ],
+      "look": [
+        -6.8,
+        9.8,
+        5
+      ]
+    }
+  }
+}

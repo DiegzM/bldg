@@ -1,0 +1,31 @@
+{
+  "id": "santo_loftwide_2010",
+  "url": "https://www.flickr.com/photos/dougsanto/8110394041/",
+  "title": "Doug Santo on Flickr: inside from the loft",
+  "kind": "photo",
+  "note": "HDR photo; colors are boosted",
+  "date": "2010-04-14",
+  "date_basis": "EXIF date taken shown on Flickr",
+  "author": "Doug Santo",
+  "publisher": "Flickr",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 270,
+    "shows": "inside from the loft, wide: ceiling, clerestory, aisles",
+    "approximate": true,
+    "model": {
+      "at": [
+        41.2,
+        9.8,
+        7.5
+      ],
+      "look": [
+        -6.8,
+        9.8,
+        6
+      ]
+    }
+  }
+}

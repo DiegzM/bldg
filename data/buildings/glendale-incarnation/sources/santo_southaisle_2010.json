@@ -1,0 +1,31 @@
+{
+  "id": "santo_southaisle_2010",
+  "url": "https://www.flickr.com/photos/dougsanto/8358626849/",
+  "title": "Doug Santo on Flickr: inside",
+  "kind": "photo",
+  "note": "HDR photo; colors are boosted",
+  "date": "2010-04-14",
+  "date_basis": "EXIF date taken shown on Flickr",
+  "author": "Doug Santo",
+  "publisher": "Flickr",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 270,
+    "shows": "inside, along the south aisle past the piers",
+    "approximate": true,
+    "model": {
+      "at": [
+        37.2,
+        -0.2,
+        1.6
+      ],
+      "look": [
+        -1.8,
+        -0.2,
+        3
+      ]
+    }
+  }
+}

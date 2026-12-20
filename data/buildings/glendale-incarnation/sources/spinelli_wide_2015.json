@@ -1,0 +1,30 @@
+{
+  "id": "spinelli_wide_2015",
+  "url": "https://www.flickr.com/photos/7398381@N04/21466567521/",
+  "title": "Darren Spinelli on Flickr: the church in the town",
+  "kind": "photo",
+  "date": "2015-08-15",
+  "date_basis": "EXIF date taken shown on Flickr",
+  "author": "Darren Spinelli",
+  "publisher": "Flickr",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 270,
+    "shows": "outside from far to the south-west, the church among the town",
+    "approximate": true,
+    "model": {
+      "at": [
+        -136.8,
+        -162.2,
+        30
+      ],
+      "look": [
+        18.2,
+        11.8,
+        5
+      ]
+    }
+  }
+}

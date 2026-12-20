@@ -1,0 +1,31 @@
+{
+  "id": "verge_rendering",
+  "url": "https://files.ecatholic.com/24775/pictures/2024/6/incarnation%201972-1.png",
+  "title": "Architect's rendering: Incarnation Parish Church by Gene Verge",
+  "kind": "drawing",
+  "note": "The design differs from what was built: a Gothic lantern spire on the tower and a traceried front window",
+  "date": "1948/1951",
+  "date_basis": "signed Gene Verge, architect, with Rev. Michael Carvill as pastor; the city record says the church was designed in 1948; the file name says 1972 but the drawing is the design before building",
+  "author": "Gene Verge",
+  "publisher": "Incarnation Catholic Church",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 300,
+    "shows": "outside from the south-east: the Brand front, the tower, the south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        88.2,
+        -37.2,
+        2
+      ],
+      "look": [
+        33.2,
+        11.8,
+        12
+      ]
+    }
+  }
+}

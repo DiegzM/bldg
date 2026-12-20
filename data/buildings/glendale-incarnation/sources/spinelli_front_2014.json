@@ -1,0 +1,30 @@
+{
+  "id": "spinelli_front_2014",
+  "url": "https://www.flickr.com/photos/7398381@N04/15306194759/",
+  "title": "Darren Spinelli on Flickr: outside",
+  "kind": "photo",
+  "date": "2014-09-20",
+  "date_basis": "EXIF date taken shown on Flickr",
+  "author": "Darren Spinelli",
+  "publisher": "Flickr",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 270,
+    "shows": "outside, the whole Brand front straight on",
+    "approximate": true,
+    "model": {
+      "at": [
+        93.2,
+        9.8,
+        1.6
+      ],
+      "look": [
+        43.2,
+        9.8,
+        10
+      ]
+    }
+  }
+}

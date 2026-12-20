@@ -1,0 +1,31 @@
+{
+  "id": "cbl62_front_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Incarnation_Catholic_Church_Front_(Glendale,_California).JPG",
+  "title": "Wikimedia Commons: the front on Brand",
+  "kind": "photo",
+  "note": "CC BY-SA 3.0; image not opened here (the server refused)",
+  "date": "2008-04",
+  "date_basis": "date on the file page",
+  "author": "Cbl62",
+  "publisher": "Wikimedia Commons",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 270,
+    "shows": "outside, the Brand front",
+    "approximate": true,
+    "model": {
+      "at": [
+        78.2,
+        9.8,
+        1.6
+      ],
+      "look": [
+        43.2,
+        9.8,
+        10
+      ]
+    }
+  }
+}

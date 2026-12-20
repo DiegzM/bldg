@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "glendale-incarnation",
+  "name": "Incarnation Catholic Church",
+  "address": "1001 N Brand Blvd, Glendale, CA",
+  "type": "church",
+  "place": {
+    "city": "Glendale",
+    "region": "CA",
+    "country": "US"
+  },
+  "summary": "A Catholic parish church on North Brand Boulevard in Glendale, designed by Gene Verge Sr. in the Classical (or PWA) Moderne style and built in 1951-52, with a tall square bell tower.",
+  "status_today": "stands",
+  "location": {
+    "lat": 34.1599782,
+    "lon": -118.2558114,
+    "bearing_deg": 0.0,
+    "accuracy_m": 3,
+    "origin": "the south-west ground corner of the church's main block (the west end of its south wall): model (0, 0, 0)",
+    "basis": "LA County roof outline GLEN59402, whose edges run square to north; the Wikipedia point 34.160056, -118.2554 falls on the Brand front of that outline. Not yet checked against a built model.",
+    "sources": [
+      "la_county_2017",
+      "wikipedia"
+    ]
+  },
+  "not_confused_with": [
+    {
+      "name": "The Hall",
+      "address": "Central Ave side of the same block, Glendale",
+      "why": "the parish's first church, a wood-frame hall of 1928, later the parish hall"
+    },
+    {
+      "name": "Incarnation School",
+      "address": "1020 N Central Ave, Glendale",
+      "why": "the parish school of 1937 on the same block; not part of this record"
+    },
+    {
+      "name": "Incarnation Community Center",
+      "address": "214 W Fairview Ave / 1015 N Central Ave, Glendale",
+      "why": "the former North Glendale Methodist church, owned by the parish 2006-2023"
+    },
+    {
+      "name": "St. Mark's Episcopal Church",
+      "address": "1020 N Brand Blvd, Glendale",
+      "why": "another church on the same stretch of Brand"
+    },
+    {
+      "name": "Church of the Incarnation (other cities)",
+      "address": "Minneapolis, Baltimore, Nashville and elsewhere",
+      "why": "same name"
+    }
+  ],
+  "orientation": "front faces east onto N Brand Blvd; the altar is at the west end; the tower stands at the north-east corner. Model axes: +X east, +Y north; origin at the south-west corner of the main block",
+  "notes": "Designed by Gene Verge Sr. (designed 1948 per the city), ground broken spring 1951, first Mass 15 August 1952, dedicated 12 October 1952, cost about $360,000. Verge's rendering shows a different tower (a Gothic lantern spire) and front window than were built. Inside: a nave with a canted, coffered timber ceiling, square piers, narrow aisles lined with confessionals, transepts beside the altar, a choir loft over the narthex, and a gold mosaic reredos.",
+  "open_questions": [
+    "No photo of the church between 1952 and 2008 was found, except a parish snapshot with the tower in the background. Old Glendale News-Press and Tidings issues (1951-52) would have them; none were found online.",
+    "Were the tower and front changed from Verge's rendering before or during building? The rendering is undated; the built tower has no spire.",
+    "When exactly were the 1972-86 changes made (altar turned to the people, paneling over the plaster, the German organ)?",
+    "How tall are the nave walls and the tower? The county outline has no height; heights are scaled from a straight-on 2014 photo of the front.",
+    "The parish's 2008 history page (archived on the Wayback Machine) was not opened."
+  ],
+  "searched": [
+    "Wikipedia",
+    "PCAD (Pacific Coast Architecture Database)",
+    "incaglendale.org (History & Mission, Centennial, Inca in a Minute, Parish Memories, Art & Environment)",
+    "City of Glendale planning document",
+    "Glendale Historical Society",
+    "Wikimedia Commons",
+    "Flickr",
+    "LAPL Tessa photo collection (one 1959 photo, people only)",
+    "Calisphere",
+    "Internet Archive Glendale newspapers (none after 1930s)",
+    "LA County building outlines 2017",
+    "Crescenta Valley Weekly",
+    "Yelp and Tripadvisor (both refuse automated browsers)"
+  ]
+}

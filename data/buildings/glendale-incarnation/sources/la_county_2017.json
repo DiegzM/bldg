@@ -1,0 +1,11 @@
+{
+  "id": "la_county_2017",
+  "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Countywide_Building_Outlines_(2017)/FeatureServer",
+  "title": "LA County building outlines 2017: outline GLEN59402",
+  "kind": "map",
+  "note": "Roof outline of the church: about 43.3 m east to west, 19.6 m across the Brand front, 29.6 m across the west part; 11,334 sq ft; no height given",
+  "date": "2017",
+  "date_basis": "name of the dataset",
+  "publisher": "Los Angeles County",
+  "status": "unchecked"
+}

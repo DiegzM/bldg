@@ -1,0 +1,30 @@
+{
+  "id": "spinelli_south_2015",
+  "url": "https://www.flickr.com/photos/7398381@N04/20836910703/",
+  "title": "Darren Spinelli on Flickr: the church from the south-west",
+  "kind": "photo",
+  "date": "2015-08-15",
+  "date_basis": "EXIF date taken shown on Flickr",
+  "author": "Darren Spinelli",
+  "publisher": "Flickr",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 270,
+    "shows": "outside from high in the south-west: south side and roofs",
+    "approximate": true,
+    "model": {
+      "at": [
+        -51.8,
+        -62.2,
+        20
+      ],
+      "look": [
+        18.2,
+        11.8,
+        8
+      ]
+    }
+  }
+}

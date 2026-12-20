@@ -1,0 +1,31 @@
+{
+  "id": "cbl62_side_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Incarnation_Catholic_Church,_Glendale,_California.JPG",
+  "title": "Wikimedia Commons: the church from Brand and Glenoaks",
+  "kind": "photo",
+  "note": "CC BY-SA 3.0",
+  "date": "2008-04",
+  "date_basis": "date on the file page",
+  "author": "Cbl62",
+  "publisher": "Wikimedia Commons",
+  "status": "unchecked",
+  "view": {
+    "lat": 34.160056,
+    "lon": -118.2554,
+    "heading_deg": 320,
+    "shows": "outside from the south-east across the intersection: south side, tile roof, tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        73.2,
+        -57.2,
+        1.6
+      ],
+      "look": [
+        31.2,
+        13.8,
+        9
+      ]
+    }
+  }
+}
