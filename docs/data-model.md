@@ -20,6 +20,8 @@ Every field a file may have. A field marked required must be there (an unknown f
 data/buildings/<building-id>/
   building.json              the building itself (identity, status, location, notes)
   sources/<source-id>.json   one link per file
+  sources/<source-id>.fit.json  a photo's pixel <-> model pairs for bldg fit-camera (not a record; see "Fitting a camera")
+  solves/<name>.json           points read in several photos, for bldg solve (not a record; see "Solving photos together")
   claims/<claim-id>.json     one fact per file
   components/<part-id>.json  one building part per file
   reports/run-N.md           what each build review found
@@ -76,7 +78,7 @@ With these a viewer can put the model on a globe exactly where it stood. A pin f
 `searched` records negative and partial searches so nobody repeats them.
 `history` (optional): `[{"year": 1903, "text": "one sentence", "sources": ["sanborn_1903"]}]`. Dated events, also from before the building or where the model does not change. The viewer lists them and marks them on the timeline.
 `summary`: one to three plain sentences on what the building is, for the homepage box and for search. Required (a warning if missing).
-`interior` (optional, only when rooms are modeled): `{"eye": [x, y, z], "target": [x, y, z], "walk": [[x0, y0], [x1, y1]], "ceiling": z}` in model meters: where you stand, what you look at, the floor area you can move over, and how high you can go (leave `ceiling` out to stay at eye level). It switches on the Cutaway and Inside views.
+`interior` (optional, only when rooms are modeled): `{"eye": [x, y, z], "target": [x, y, z], "walk": [[x0, y0], [x1, y1]], "ceiling": z}` in model meters: where you stand, what you look at, the floor area you can move over, and how high you can go (leave `ceiling` out to stay at eye level). An optional `cut` (a model y) is the line where the cutaway first opens; without it, the south edge of `walk`. Give one when `walk` takes in a south aisle or wing, or the cutaway opens on its wall and not on the main room. It switches on the Cutaway and Inside views.
 `seen_from` (optional): the corner the viewer opens on, such as `"south-east"`.
 
 Next to the data files a building can have `cover.jpg` (the homepage picture). It is a picture of our own model, never of a source. There are no videos. How to make it: `docs/viewer-spec.md`, "Homepage".
@@ -114,9 +116,55 @@ Next to the data files a building can have `cover.jpg` (the homepage picture). I
 - `date` (optional, but find it for every photo and drawing): when it was made or taken, as precisely as you can show it: `YYYY`, `YYYY-MM`, `YYYY-MM-DD`, a range `2016/2026`, or `before 2025-05-10`. `date_basis` says how you know (a caption, the photo's EXIF data, an upload date in the page or the file address, what the picture shows, such as a part known to date from a given year); a `date` without a `date_basis` is an error. This is what lets a photo count as evidence for a given year.
 - `author` and `publisher` (optional): who made it, as credited (a watermark counts), and the site, archive or paper it is published in. Leave them out rather than guess.
 - `kind`: record | map | photo | drawing | text | rights. `photo` also covers street-level and aerial imagery; `map` is for drawn maps.
-- `view` (optional, for photos, with `model` inside for interiors): where the camera stood and which way it looked. `lat`, `lon` in degrees, `heading_deg` clockwise from north (0 = looking north, 90 = looking east), `shows` in a few words. Set `approximate: true` when you matched the spot by eye and not from the photo's own GPS record. For a photo taken inside, or of one part, add `model`: `{"at": [x, y, z], "look": [x, y, z], "fov": 50}` in model meters, where the camera stood, a point it looked at, and optionally the photo's vertical field of view in degrees (5 to 120; the viewer's own is 32), so anyone can put a camera there and compare (`bldg shot --source <id> --overlay <photo>`). For a vertical aerial, give the point below the camera, `heading_deg` 0, and say "from above" in `shows`. A page with many photos gets the view of its main outside picture. The photo-match review uses these to place its cameras.
+- `view` (optional, for photos, with `model` inside for interiors): where the camera stood and which way it looked. `lat`, `lon` in degrees, `heading_deg` clockwise from north (0 = looking north, 90 = looking east), `shows` in a few words. Set `approximate: true` when you matched the spot by eye and not from the photo's own GPS record. For a photo taken inside, or of one part, add `model`: `{"at": [x, y, z], "look": [x, y, z], "fov": 50}` in model meters, where the camera stood, a point it looked at, and optionally the photo's vertical field of view in degrees (5 to 120; the viewer's own is 32), so anyone can put a camera there and compare (`bldg shot --source <id> --overlay <photo>`). For a vertical aerial, give the point below the camera, `heading_deg` 0, and say "from above" in `shows`. A page with many photos gets the view of its main outside picture. The photo-match review uses these to place its cameras. Fit `model` with `bldg fit-camera` rather than by eye: it also writes the fields below.
+- `view.model`, fields `bldg fit-camera` writes (all optional): `shift` `[x, y]`, where the photo's center of view lies, as fractions of its width and height from the middle, right and down positive (a perspective-corrected photo is a level camera whose center of view slid down: `[0, 0.3]`); `roll_deg`, the camera's roll; `size_px` `[w, h]`, the photo size it was fitted on (needed with a shift or roll); `residual_px`, the rms error of the fit in those pixels; `quality`, `good`, `rough` or `failed`. `fov` is then the vertical angle of the photo's own height. `bldg shot` and `bldg overlays` render such cameras wider and crop them to the photo's frame.
 - `status`: unchecked | ok | suspect | dead | blocked | needs_browser
 - Only `check-links` writes `status`, `fail_count`, `last_checked`, `sha256`, `content_type`, `retrieved_at`.
+
+## Fitting a camera
+A photo's camera is fitted, not guessed: `bldg fit-camera <source>` reads `sources/<source>.fit.json`, pairs of photo pixels and model points, and finds where the eye stood, which way it looked, and its lens. The file is kept in the repo next to its source, so anyone can check and extend the fit; it holds measurements, not a copy of the photo.
+```json
+{
+  "source": "spinelli_front_2014",
+  "image": "https://live.staticflickr.com/.../photo_b.jpg",
+  "size_px": [1024, 1278],
+  "points": [{"px": [212, 1201], "at": [43.3, 2.1, 0.0], "what": "south pylon's foot at the street"}],
+  "lines": [{"px": [[880, 1180], [884, 260]], "dir": "z", "what": "the tower's south-east corner"}],
+  "horizon": [[0, 1012], [1024, 1012]],
+  "eye": 1.6,
+  "level": true,
+  "fov": [40, 90],
+  "note": "perspective-corrected: verticals parallel"
+}
+```
+- `image`: a direct link to the picture file (not the page; that is the source's `url`). `size_px`: the size of the picture the pixels were read on (`bldg inspect` prints it). Pixels run right and down from the top-left corner.
+- `points`: a pixel and the model point it shows, in model meters. Pick 6 or more, spread across the picture and in depth (near and far corners, the ground and the top), on things the model and the photo surely share: corners of masses, the feet of walls, a roof's ends. A point the model has wrong spoils the fit: leave it out, or fit and read the errors.
+- `lines` (optional): a straight edge in the photo and the model direction it runs along, `"x"`, `"y"`, `"z"` or `[dx, dy, dz]`. Uprights (`"z"`) are the most useful: they fix the tilt. Add `at`, any model point on the edge, when you know which edge it is (a corner of a mass whose ends are hidden): then the segment must lie on that edge's image, which also fixes where the camera stands. A far edge seen beside a near one (the side of a tower showing past its front) is the best cure for a photo of one flat front. `horizon` (optional): two points on the horizon line. `bldg vp <photo>` finds both.
+- `eye` fixes the eye's height (model z); `level: true` fits a level camera with a vertical shift, for perspective-corrected photos (parallel verticals); `fov` bounds the vertical field of view, `[least, most]` or one value (5 to 120); `roll: true` also fits a roll; `min_z` is the lowest the eye may stand (default 0.3); `year` the year the photo shows (default the source's date). The command line's `--eye`, `--level`, `--fov`, `--roll`, `--min-z`, `--year` override these.
+- How it fits: from 60 starting cameras spread all round the points, near and far, high and low, wide and long, each refined by least squares. Cameras below ground, inside a solid part of the model, or that would see most points through walls are refused. When another camera fits nearly as well from somewhere else, the fit is ambiguous and says so: add an eye height, an upright, or a point in depth.
+- `quality`: `good` when the rms error is at most 5 px per 1000 px of the photo's long side, no point is off by more than three times that, the pairs say more than the unknowns by 4 or more, no rival camera fits nearly as well, and the eye's place is known to 5% of its distance (`uncertainty` in the output: one standard deviation of the eye's place and of the fov, from how the errors change as the camera moves; points nearly in one plane seen square on, or a long lens, leave distance and lens trading off); `rough` up to 15 px per 1000 px, or good but thin, ambiguous or with one far-off point; `failed` beyond that or when every camera was refused. A failed fit writes nothing. `bldg overlays` draws good and rough cameras, closest fit first, and marks weak ones, over 5 px per 1000 (`--good-only` leaves rough ones out).
+- It writes `view.model` (with `residual_px` and `quality`) into the source, prints each pair's error worst first and, when the building is pinned, `view_from_fit` (the camera's `lat`, `lon`, `heading_deg`; copy them into `view` if they are better than the ones you had), and saves to the scratch folder the photo with each pair marked (green: the photo, red: where the camera puts the model point) laid over the model.
+- The source needs a `view` first (`lat`, `lon`, `heading_deg`, `shows`, approximate is fine). `bldg fit-camera <source> --photo <link>` starts the pairs file with the picture's size.
+
+## Solving photos together
+`bldg solve <name>` reads `solves/<name>.json`: things seen in several photos, with their unknown sizes named. It finds the sizes and every photo's camera at once, so no photo is fitted to a size someone guessed.
+```json
+{
+  "unknowns": {"ridge": 8, "deep": {"start": 2, "min": 0, "max": 5}, "floor": {"start": 0, "near": [0.3, 0.1], "what": "a drawing says 0.3"}},
+  "points": {"south-west foot": [0, 0, 0], "west ridge": [0, 4, "ridge"], "porch corner": [4, "-deep", 3.1], "foot of the wall": [null, 0, "floor"]},
+  "photos": {
+    "front_1950": {"size_px": [1600, 1200], "px": {"west ridge": [412, 230], "foot of the wall": [[300, 900], [710, 880]]}, "eye": 1.6}
+  },
+  "check": ["side_1962"],
+  "note": "what you decided and why"
+}
+```
+- `unknowns`: meters. A number is only the starting guess; `min` and `max` bound it; `near` `[value, give]` adds what another witness says and how far it may be off.
+- `points`: model coordinates, each a number, an unknown or a sum of them (`"mid - half"`, `"2*bay + 0.3"`). `null` (one per point) slides along that axis, for an edge whose place along its length is not known; every reading of it slides on its own. Known numbers, such as a plan read off an aerial, set the scale: give enough of them.
+- `photos`: by source id, `size_px` and `px` (point name to pixel, or a list of pixels), and `lines`, `horizon`, `eye`, `level`, `fov`, `roll`, `min_z` as in a pairs file. Use photos from years when the building looked the same. Each needs about 5 points that do not slide. `stretch: true` also fits an upright stretch of the picture; photos given the same word share one. A stretch hides heights: with it, a floor or eye height may need another witness.
+- `check`: photos held back. They set nothing. Each gives `error_m`, how far the solved points lie from where it shows them, and `alone_says`, what that photo by itself would make each size: the independent error to report.
+- Read `sd_m` (one standard deviation; `null` means these photos leave the size open), `warnings` and each photo's worst readings. `sd_m` assumes the known numbers and the readings' names are right, so trust the held-back photos over it.
+- `--hold name=value` compares the misfit with a held value and without; `--start a,b --check c` begins the file from those sources' pairs files; `--write-fits` puts the solved points into them.
 
 ## claims/<id>.json
 ```json
@@ -211,7 +259,9 @@ Errors are printed as JSON with a `fix` hint. Warnings do not block.
 ## Build outputs (`out/<building-id>/`, git-ignored)
 - `timeline.glb`: all components as separate nodes. Each node has glTF `extras`: `component_id`, `valid_from`, `valid_to`, `level`, `feature`, `claim_ids`, `source_ids`. `valid_to` is left out when it is null, because Blender cannot store null.
 - `<id>-<year>.glb`: only components alive that year, with its own `<id>-<year>.manifest.json` so it never overwrites the timeline's `manifest.json`.
-- `manifest.json`: node -> component -> claims -> sources, plus the `schema_version` and `data_hash` it was built from and `warnings` (floating parts, GLB nodes that are not components). Each component entry includes `feature` (`building`, `garden` or `terrace`) and `level`, plus `surface` (the finish word, or null) and a `shape_hash` that changes only when the part's geometry or surface does. `glb_nodes` is read back from the exported file.
+- `manifest.json`: node -> component -> claims -> sources, plus the `schema_version` and `data_hash` it was built from and `warnings` (floating parts, GLB nodes that are not components). Each component entry includes `feature` (`building`, `garden` or `terrace`) and `level`, plus `surface` (the finish word, or null) and a `shape_hash` that changes only when the part's geometry or surface does. `glb_nodes` is read back from the exported file. `overlaps` lists the pairs of faces that would flicker. `build` reads the GLB back with `src/bldg/overlaps.py` and fails while the list is not empty; `bldg check --overlaps` prints it again.
+  - The rule: two faces pointing the same way (within 2°), less than 5 mm apart, overlapping by at least 1 cm² and 3 mm across, with different materials, on parts that stand in the same years.
+  - Faces pointing opposite ways, and undersides on the ground, are ignored.
 - `out/index.json`: list of built buildings for the viewer (`id`, `name`, `type`, `place`, `status`, the `lat`/`lon` of the origin, and counts).
 - `renders/`: PNG views.
 - `data.json`: the building's data in one file (building, sources, claims, components), written by `build`. The viewer reads it and refuses a `schema_version` it does not know.

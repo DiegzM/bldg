@@ -36,10 +36,15 @@ Needs Python 3.9+ to read and check data, and Blender (tested with 5.2 LTS on ma
     python3 -m bldg kit          # the reusable parts, with examples
     python3 -m bldg shot --building <id> --source <photo id>   # the model as the viewer shows it, from that photo's camera
     python3 -m bldg inspect <photo file or url> --building <id>  # the photo whole and in zoomed tiles with a pixel grid, to measure from
+    python3 -m bldg vp <photo file or url>                    # its straight lines, vanishing points, horizon, eye height
+    python3 -m bldg solve <name> --building <id>              # find sizes from several photos at once, tested on photos held back
+    python3 -m bldg fit-camera <source id> --building <id>    # fit that photo's camera from pairs in sources/<id>.fit.json
+    python3 -m bldg overlays --building <id>                  # every fitted camera rendered over its photo, with contact sheets
+    python3 -m bldg check --closed --building <id>            # is any space open to the sky (build runs it too)
     python3 -m bldg build --timeline
 
 ## Publish (maintainer only)
-`bldg shot` needs `pip install playwright` and either `python3 -m playwright install chromium` or Google Chrome (set `CHROME=/path` if it is somewhere unusual). Pictures go to `out/<id>/shots/`.
+Checking a model against photos needs a few Python packages: `pip install numpy scipy opencv-python-headless pillow playwright` (numpy is also needed by `bldg build`, which runs `check --closed`). `bldg shot`, `overlays` and `fit-camera`'s overlay need Playwright and either `python3 -m playwright install chromium` or Google Chrome (set `CHROME=/path` if it is somewhere unusual). Pictures go to `out/<id>/shots/`.
 
 `bldg publish` checks every building, builds only the ones whose data or Blender code changed, and assembles two folders: `bucket/` (the models) and `site/` (the viewer, which also holds a copy of the models unless `--public-url` is set). Try it locally with `python3 -m http.server -d site 8000`. Add `--upload <rclone remote>:<bucket>` to send `bucket/` to your bucket, and `--public-url <address>` so the site loads models from there; then `site/` is all a static host needs. The bucket key lives in your own rclone config (`rclone config`), never in this repo, so only the person who holds it can upload. `--force` rebuilds everything.
 

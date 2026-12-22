@@ -492,7 +492,7 @@ def porch(s, width, depth, attach, floor_height, eave_height, attach_height, col
     if inset_right:
         s.slab([(right, -o, low), (right, depth, low), (width - inset_right, depth, up), (width - inset_right, high_y, up)], thickness, "metal")
     if columns:  # the beam the posts carry
-        s.box(0, 0.1, low - beam_height, width, 0.25, low + 0.02, "trim")
+        s.box(0.01, 0.1, low - beam_height, width - 0.01, 0.25, low + 0.02, "trim")  # its ends tuck 1 cm inside the roof's
     s.turn(attach, width, depth)
 
 
@@ -514,12 +514,15 @@ def openings(s, facing, items, frame=0.12):
     for it in items:
         half, sill, head = it["width"] / 2, it["sill"], it["head"]
         x0, x1, door = it["at"] - half, it["at"] + half, it["kind"] == "door"
-        s.box(x0, -0.05, sill, x1, 0.02, head, "door" if door else "glass")
+        if door:  # its top tucks into the head; its back stops 1 cm short of the frame's, so they share no face
+            s.box(x0, -0.05, sill, x1, 0.01, head + 0.01, "door")
+        else:  # the glass tucks 1 cm into the frame all round
+            s.box(x0 - 0.01, -0.05, sill - 0.01, x1 + 0.01, 0.01, head + 0.01, "glass")
         for a, b in ((x0 - frame, x0), (x1, x1 + frame)):
             s.box(a, -0.09, sill, b, 0.02, head, "trim")
         s.box(x0 - frame - 0.04, -0.13, head, x1 + frame + 0.04, 0.02, head + 1.6 * frame, "trim")
         if door:
-            s.box(it["at"] - 0.02, -0.07, sill, it["at"] + 0.02, 0.02, head, "trim")
+            s.box(it["at"] - 0.02, -0.07, sill + (0.006 if sill > 0 else 0), it["at"] + 0.02, 0.02, head, "trim")
         else:
             s.box(x0 - frame - 0.02, -0.12, sill - 0.07, x1 + frame + 0.02, 0.02, sill, "trim")
             mid = (sill + head) / 2
@@ -543,8 +546,8 @@ def chimney(s, height, size=0.5, round=False):
 @generator("building", main=("trim",))
 def ornament_strip(s, facing, length, height, brackets=(), bracket_depth=0.4, strip_depth=0.05):
     """A frieze board under the eaves with scroll brackets at the listed distances along it."""
-    s.box(0, -strip_depth, 0, length, 0.02, height, "trim")
-    s.box(0, -strip_depth - 0.03, 0, length, 0.02, 0.06, "trim")
+    s.box(0, -strip_depth, 0, length, 0.0, height, "trim")  # its back lies on the wall face: tucked in, its ends would show on a side wall
+    s.box(0, -strip_depth - 0.03, 0, length, 0.0, 0.06, "trim")
     for at in brackets:
         a, b = at - 0.05, at + 0.05
         profile = [(0.02, 0), (0.02, height), (-bracket_depth, height), (-bracket_depth, height * 0.8), (-0.12, 0)]
@@ -700,6 +703,8 @@ def _fill(s, it, depth, inside):
     if it["kind"] == "open":
         return
     ring = _outline(it, 0.02)
+    if it.get("round") != "full":  # tucked 1 cm below the sill too, so the bars standing on the sill share no face with it
+        ring = [(x, z - 0.01 if z <= it["sill"] + 1e-6 else z) for x, z in ring]
     y, mat = depth, "door" if it["kind"] == "door" else "glass"
     s.solid([(x, y, z) for x, z in ring], [(x, y + 0.04, z) for x, z in ring], mat)
     if it["kind"] == "window" and inside:  # the color of the glass seen from the room
@@ -787,7 +792,7 @@ def tower(s, width, depth, height, storeys, thickness=0.7, clock_faces="", rings
             if storey.get("panel") and (kind == "plain" or (kind == "clock" and face in clock_faces)):  # a square centered behind the dial
                 half = min(tall, length) * 0.37 * 1.22
                 x, z = length / 2 - cut, tall / 2
-                s.box(x - half, -0.03, z - half, x + half, 0.02, z + half, storey["panel"])
+                s.box(x - half, -0.03, z - half, x + half, 0.01, z + half, storey["panel"])  # its back stops short of the brackets' and the dial's
             if kind == "open":
                 for a, b in zip(local, local[1:]):
                     x, top = (a["at"] + b["at"]) / 2, a["head"] - a["width"] / 2
@@ -820,7 +825,7 @@ def _dial(s, x, z, r):
     def disc(y0, y1, radius, mat, n=48):
         ring = [(x + radius * math.cos(a), z + radius * math.sin(a)) for a in (2 * math.pi * i / n for i in range(n))]
         s.solid([(a, y0, b) for a, b in ring], [(a, y1, b) for a, b in ring], mat)
-    disc(-0.12, 0.02, r, "trim")
+    disc(-0.12, 0.0, r, "trim")  # its back stops short of a panel's behind it
     disc(-0.15, -0.1, r * 0.9, "#f2efe6")
     disc(-0.16, -0.14, r * 0.62, "#e4e2da")
     for hour in range(12):  # Roman numerals read as one to four strokes from below
@@ -862,7 +867,7 @@ def apse(s, radius, height, part="wall", attach="E", thickness=0.45, lining=None
     s.sheet([arc(radius - thickness, 0), arc(radius - thickness, height)], [arc(radius, 0), arc(radius, height)], "wall")
     if lining:
         s.sheet([arc(radius - thickness - 0.06, 0), arc(radius - thickness - 0.06, lining_height)],
-                [arc(radius - thickness + 0.01, 0), arc(radius - thickness + 0.01, lining_height)], lining)
+                [arc(radius - thickness, 0), arc(radius - thickness, lining_height)], lining)  # on the wall's inner face: overlapping, their ends would share a plane
 
 
 @generator("building", main=("wood",))
@@ -1010,7 +1015,7 @@ def chandelier(s, at, drop, radius=0.8, arms=8, tiers=1, lantern=0.35, lantern_h
         s.tube(x, y, body, body + 0.25, 0.06, "metal", sides=8, top=0.02)
         base = body - max(lantern_height, 0.4)
         if lantern:
-            s.tube(x, y, base, body - 0.08, lantern * 0.85, glass, sides=12)
+            s.tube(x, y, base + 0.01, body - 0.08, lantern * 0.85, glass, sides=12)  # its foot tucks into the band
             for k in range(12):
                 a = 2 * math.pi * k / 12
                 s.rod((x + lantern * math.cos(a), y + lantern * math.sin(a), base), (x + lantern * math.cos(a), y + lantern * math.sin(a), body - 0.08), 0.014, "metal", sides=4)
@@ -1089,7 +1094,7 @@ def aedicule(s, facing, width, height, column_radius=0.18, column_color=None, pe
         n = max(2, int(width / 0.6))
         for k in range(n):
             x = 0.4 + (width - 0.8) * k / (n - 1)
-            s.tube(x, -r * 2.8, ent, ent + attic, r * 0.35, column_color or "wall", sides=10)
+            s.tube(x, -r * 2.8, ent - 0.01, ent + attic - 0.01, r * 0.35, column_color or "wall", sides=10)  # tucked into the cornice and the band
         s.box(-0.15, -r * 3.3, ent + attic - 0.12, width + 0.15, 0.02, ent + attic, "wall")
     if rise:
         z = ent + attic
@@ -1171,7 +1176,7 @@ def garden(s, items):
                 x, y = x + dx, y + dy
                 for ox, oy in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)):
                     s.tube(x + ox * r * 0.5, y + oy * r * 0.5, 0, 0.5, r * 0.55, mat, sides=16)
-                    s.tube(x + ox * r * 0.5, y + oy * r * 0.5, 0.5, 0.52, r * 0.55 - 0.18, "metal", sides=16)  # water
+                    s.tube(x + ox * r * 0.5, y + oy * r * 0.5, 0.49, 0.52, r * 0.55 - 0.18, "metal", sides=16)  # water, tucked into the basin
                 s.solid(*[[(x + a * w, y + b * w, z) for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))] for w, z in ((0.34, 0.5), (0.28, 1.2))], mat)
                 s.tube(x, y, 1.2, 1.32, 0.36, mat, sides=16, top=0.2)
                 s.tube(x, y, 1.32, 1.62, 0.2, mat, sides=16, top=r * 0.42)

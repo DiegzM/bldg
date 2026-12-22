@@ -11,6 +11,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 RECORDS = ("sources", "claims", "components")  # a folder each, one <id>.json per record
+FIT_SUFFIX = ".fit.json"  # sources/<id>.fit.json: the pixel <-> model pairs bldg fit-camera reads
 RECORD_ID = re.compile(r"[a-z0-9][a-z0-9_-]*")  # ids are file names; lowercase so macOS and Linux agree
 
 # Strongest first. A component shows the weakest level among its claims.
@@ -48,7 +49,7 @@ BUILDING_FIELDS = {
     "tags": (False, "lowercase words: style, denomination, architect, era"),
     "also_called": (False, "other names people use for it"),
     "history": (False, "dated events: [{year, text, sources}]"),
-    "interior": (False, "{eye, target, walk, ceiling} in model meters; switches on the Cutaway and Inside views"),
+    "interior": (False, "{eye, target, walk, ceiling, cut} in model meters; switches on the Cutaway and Inside views"),
     "ended": (False, "only for a gone building: how we know it is gone"),
     "seen_from": (False, "the corner the viewer opens on, such as south-east"),
 }
@@ -156,6 +157,8 @@ def load(building_id, repo=REPO):
             raise BldgError(f"{kind}.json is the old single-file layout", f"put each record in {kind}/<id>.json instead (docs/data-model.md)")
         data[kind] = []
         for path in sorted((folder / kind).glob("*.json"), key=lambda p: p.stem):
+            if path.name.endswith(FIT_SUFFIX):
+                continue  # a camera fit's pairs, next to its source (bldg fit-camera), not a record
             record = _read(path)
             if not isinstance(record, dict):
                 raise BldgError(f"{kind}/{path.name} must be an object", "see docs/data-model.md")

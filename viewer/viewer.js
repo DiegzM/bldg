@@ -15,6 +15,21 @@ const LEVELS = ["documented", "bracketed", "inferred", "guessed"]; // strongest 
 const THIS_YEAR = new Date().getFullYear();
 const SCHEMA = 1; // the data format this page reads: keep equal to SCHEMA_VERSION in src/bldg/data.py
 const OUT = window.BLDG_OUT ?? "../out"; // viewer/config.js sets it when the models are served from a bucket
+// Picture quality, chosen in Settings (kept in localStorage) or with ?q=low|medium|high. None of them traces rays.
+//   low: as cheap as it gets: one pixel per CSS pixel, a small shadow map with little softening, a studio
+//   environment light.
+//   medium: a sky environment light (blue from above, a darker ground bounce), a larger, softer shadow map, up to 1.5
+//   pixels per CSS pixel.
+//   high: medium plus ambient occlusion (GTAO: corners, joints and the ground under the walls darken as they do in
+//   daylight) and multisampled anti-aliasing, through a post-processing pass, at up to 2 pixels per CSS pixel.
+// Every quality draws a frame only when something changed, and redraws the shadow map only when the parts, the cut or
+// the light changed: an idle page costs next to nothing.
+const QUALITIES = ["low", "medium", "high"];
+const QUALITY = {
+  low: { pixels: 1, shadow: 1024, radius: 1, env: "room", ao: false, light: { sky: 0.7, skyIn: 0.55, env: 0.32, envIn: 0.22 } },
+  medium: { pixels: 1.5, shadow: 4096, radius: 9, env: "sky", ao: false, light: { sky: 0.45, skyIn: 0.4, env: 0.62, envIn: 0.36 } },
+  high: { pixels: 2, shadow: 4096, radius: 9, env: "sky", ao: true, light: { sky: 0.45, skyIn: 0.4, env: 0.72, envIn: 0.42 } },
+};
 
 const $ = (id) => document.getElementById(id);
 const id = new URLSearchParams(location.search).get("b"); // index.html only loads this file when it is a valid id
@@ -101,8 +116,14 @@ async function open(id) {
   const askedYear = Number(new URLSearchParams(location.search).get("y")); // ?y=1930 opens that year (bldg shot uses it)
   if (askedYear) timeline.go(askedYear);
   bindSettings(scene);
+  $("open-settings").addEventListener("click", () => { // Settings from the 3D view: open the panel at it
+    panel.toggle(true);
+    $("settings-box").open = true;
+    requestAnimationFrame(() => $("settings-box").scrollIntoView({ block: "start", behavior: reducedMotion ? "auto" : "smooth" }));
+  });
   bindViews(scene, building.interior);
   const inset = () => { // the panel covers the right side, or the bottom on a phone
+    if (document.body.classList.contains("cover")) return scene.setInset(0, 0); // only the model: a resize must not slide it (bldg overlays resizes between photos)
     const open = $("panel").classList.contains("open"), low = narrow.matches;
     scene.setInset(open && !low ? $("panel").offsetWidth : 0, $("timeline").offsetHeight + (open && low ? innerHeight * 0.52 : 0)); // 52vh in style.css
   };
@@ -140,9 +161,12 @@ function download(glb, building, ids, year, parts) {
 
 function createScene(model, { orientation, seen_from, interior }) {
   const canvas = $("scene");
+  // An ordinary depth buffer: faces that would flicker are kept out of the model by `bldg check --overlaps` at build
+  // time, and the near and far planes are fitted to each view (clip below), which keeps the depth precise.
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
   renderer.setClearColor(0x0a0a0a);
   renderer.shadowMap.enabled = true;
+  renderer.shadowMap.autoUpdate = false; // redrawn only when something that casts or cuts changed (reshadow)
   renderer.localClippingEnabled = true; // for the cutaway
   renderer.shadowMap.type = THREE.PCFShadowMap;
   // Light that reads as daylight without costing much: a soft environment for the shade (made once, not per frame),
@@ -150,11 +174,13 @@ function createScene(model, { orientation, seen_from, interior }) {
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
   const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0a0a0a); // as well as the clear color: post-processing targets get it in their own colour space
   const pmrem = new THREE.PMREMGenerator(renderer);
-  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  const envs = { room: pmrem.fromScene(new RoomEnvironment(), 0.04).texture, sky: pmrem.fromScene(skyDome(), 0).texture };
+  scene.environment = envs.room;
   scene.environmentIntensity = 0.32;
   pmrem.dispose();
-  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 1000);
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.5, 1000); // near and far are set to fit the building and the view below
   const controls = new OrbitControls(camera, canvas);
 
   // The GLB puts each component in one node; nodes with several materials become groups.
@@ -184,7 +210,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   const size = box.getSize(new THREE.Vector3()), center = box.getCenter(new THREE.Vector3());
   model.position.set(-center.x, 0, -center.z);
   const reach = Math.hypot(size.x, size.z), radius = (Math.max(size.x, size.z) * FLOOR_SCALE) / 2;
-  addFloor(scene, radius);
+  addFloor(scene, radius, model, box.min.y);
 
   const sky = new THREE.HemisphereLight(0xdfe8f5, 0x5e5247, 0.7); // cool sky above, warm ground bounce below
   scene.add(sky);
@@ -216,6 +242,20 @@ function createScene(model, { orientation, seen_from, interior }) {
   controls.minDistance = reach * 0.6;
   controls.maxDistance = reach * 4;
   controls.target.set(0, size.y * 0.42, 0);
+  // The depth range: the near plane as far out as the view allows (close up when you walk, further out when you orbit),
+  // the far plane just past what can be seen from there (the floor's edge from the furthest the orbit may go).
+  const clip = (near, far = reach * 10 + radius * 2) => {
+    camera.near = near;
+    camera.far = far;
+    camera.updateProjectionMatrix();
+    invalidate();
+  };
+  // Draw only when needed: a frame is drawn when the camera moved, a part faded, a setting changed or the window
+  // resized, and the shadow map is redrawn only when what casts shadows changed.
+  let dirty = true;
+  const invalidate = () => { dirty = true; };
+  const reshadow = () => { renderer.shadowMap.needsUpdate = true; dirty = true; };
+  clip(Math.max(0.2, reach * 0.02));
 
   let inset = { x: 0, y: 0 }, insetTarget = { x: 0, y: 0 };
   let width = 1, height = 1;
@@ -228,15 +268,69 @@ function createScene(model, { orientation, seen_from, interior }) {
     controls.update();
   }
   let framed = false;
+  const fit = () => { // the canvas's size and pixel density for this window and quality
+    renderer.setPixelRatio(Math.min(devicePixelRatio, QUALITY[api.quality].pixels));
+    renderer.setSize(width, height, false);
+    post?.composer.setPixelRatio(renderer.getPixelRatio());
+    post?.composer.setSize(width, height);
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
+  };
   new ResizeObserver(() => {
     width = canvas.clientWidth;
     height = canvas.clientHeight;
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-    renderer.setSize(width, height, false);
-    camera.aspect = width / height;
+    fit();
     if (!framed) { framed = true; resetView(); }
-    renderer.render(scene, camera); // resizing clears the canvas
+    draw(); // resizing clears the canvas
+    dirty = false;
   }).observe(canvas);
+
+  // Picture quality: what low, medium and high change (QUALITY at the top). The post-processing for high is loaded
+  // the first time it is asked for, so low and medium never download it.
+  let post = null; // { composer, ao } while high is on
+  const draw = () => {
+    if (!post) return renderer.render(scene, camera);
+    post.ao.normalMaterial.clippingPlanes = api.clipping; // the cutaway: occlusion only from what is drawn
+    post.composer.render();
+  };
+  const setShadow = (size, soft) => {
+    if (key.shadow.mapSize.x !== size) {
+      key.shadow.mapSize.set(size, size);
+      key.shadow.map?.dispose();
+      key.shadow.map = null; // made again at the new size on the next frame
+    }
+    key.shadow.radius = soft;
+  };
+  async function setQuality(name) {
+    const q = QUALITY[name] ?? QUALITY.high;
+    api.quality = QUALITY[name] ? name : "high";
+    setShadow(q.shadow, q.radius);
+    scene.environment = envs[q.env];
+    api.light();
+    if (!q.ao && post) {
+      post.composer.dispose();
+      post = null;
+    }
+    fit();
+    reshadow();
+    if (q.ao && !post) {
+      const made = await highPass(renderer, scene, camera, width, height);
+      if (api.quality === "high" && made && !post) {
+        post = made;
+        fit(); // the window may have changed size while it loaded
+        reshadow();
+      } else made?.composer.dispose();
+    }
+  }
+
+  // Whether the camera moved since the last frame: position, direction, lens, depth range or the panel's offset.
+  const seen = [];
+  const moved = () => {
+    const now = [...camera.position.toArray(), ...camera.quaternion.toArray(), camera.fov, camera.near, camera.far, camera.aspect, inset.x, inset.y];
+    const changed = now.some((v, i) => seen[i] === undefined || Math.abs(v - seen[i]) > 1e-4); // 0.1 mm: the tail of the damping is invisible
+    if (changed) now.forEach((v, i) => { seen[i] = v; });
+    return changed;
+  };
 
   // Auto-rotate: on by default, pauses while the user is in control.
   const spin = { wanted: !reducedMotion, pausedUntil: 0, started: CLICK_STOPS_ROTATION };
@@ -248,9 +342,17 @@ function createScene(model, { orientation, seen_from, interior }) {
   addEventListener("pointercancel", () => { held = false; down = null; });
 
   const api = {
-    onPick: () => {}, controls, spin, resetView, showEvidence: true, fadeGuessed: false, showSite: true, selected: null, year: null, view: "outside",
+    onPick: () => {}, controls, spin, resetView, clip, showEvidence: true, fadeGuessed: false, showSite: true, selected: null, year: null, view: "outside",
+    quality: "low", clipping: null, invalidate, reshadow,
+    setQuality: (name) => setQuality(name),
+    light(inside = api.view === "inside") { // the sky and environment light for this quality, less of it indoors
+      const l = QUALITY[api.quality].light;
+      sky.intensity = inside ? l.skyIn : l.sky;
+      scene.environmentIntensity = inside ? l.envIn : l.env; // the soft environment light knows no walls
+      invalidate();
+    },
     setInset(x, y) { insetTarget = { x, y }; },
-    select(partId) { api.selected = partId; },
+    select(partId) { api.selected = partId; invalidate(); },
     showYear(year) { api.year = year; api.refresh(); },
     refresh() {
       for (const item of items.values()) {
@@ -260,15 +362,23 @@ function createScene(model, { orientation, seen_from, interior }) {
     },
     tick(dt) {
       controls.autoRotate = api.view === "outside" && !mover.active && spin.wanted && spin.started && !held && performance.now() > spin.pausedUntil;
-      inset.x += (insetTarget.x - inset.x) * Math.min(1, dt * 7);
-      inset.y += (insetTarget.y - inset.y) * Math.min(1, dt * 7);
-      camera.setViewOffset(width, height, inset.x / 2, inset.y / 2, width, height); // center the model in the free area
+      for (const k of ["x", "y"]) { // the model slides over when the panel opens
+        const gap = insetTarget[k] - inset[k];
+        inset[k] = Math.abs(gap) < 0.5 ? insetTarget[k] : inset[k] + gap * Math.min(1, dt * 7);
+      }
       if (mover.active) mover.tick(dt); else if (!api.fixed) controls.update(dt);
+      if (moved()) dirty = true;
       const step = reducedMotion ? 1 : (dt * 1000) / FADE_MS;
       for (const [partId, item] of items) {
+        const on = partId === api.selected;
+        if (item.opacity === item.target && item.on === on) continue; // nothing to change on this part
+        const was = item.node.visible;
         item.opacity += clamp(item.target - item.opacity, -step, step);
+        item.on = on;
         item.node.visible = item.opacity > 0.01;
-        const on = partId === api.selected, solid = item.opacity > 0.99;
+        if (item.node.visible !== was || item.opacity === item.target) reshadow(); // a part came or went: its shadow too
+        dirty = true;
+        const solid = item.opacity > 0.99;
         for (const m of item.materials) {
           if (m.transparent === solid) { m.transparent = !solid; m.needsUpdate = true; }
           m.opacity = item.opacity;
@@ -281,7 +391,10 @@ function createScene(model, { orientation, seen_from, interior }) {
         }
         for (const line of item.lines) line.visible = on;
       }
-      renderer.render(scene, camera);
+      if (!dirty) return;
+      dirty = false;
+      camera.setViewOffset(width, height, inset.x / 2, inset.y / 2, width, height); // center the model in the free area
+      draw();
     },
   };
 
@@ -309,6 +422,8 @@ function createScene(model, { orientation, seen_from, interior }) {
       return;
     }
     lens();
+    clip(0.2);
+    invalidate();
     spin.wanted = false;
     api.fixed = true; // an exact camera for comparing with a photo: the orbit controls would lift a camera that looks up
     controls.enabled = false;
@@ -316,7 +431,7 @@ function createScene(model, { orientation, seen_from, interior }) {
     camera.position.copy(eye);
     camera.lookAt(target);
   };
-  if (/[?&](debug|cover)\b/.test(location.search)) window.bldg = { api, items, camera, scene, size }; // for tests and the console
+  if (/[?&](debug|cover)\b/.test(location.search)) window.bldg = { api, items, camera, scene, size, renderer, post: () => post, frames: () => renderer.info.render.frame }; // for tests and the console
   return api;
 }
 
@@ -473,8 +588,8 @@ function createViews({ interior, model, box, size, reach, scene, sky, camera, co
     },
   };
 
-  api.firstCut = interior && (south - low.z - 0.3) / (south - north); // takes away the near side of the main room
-  api.setCut = (share) => { cut.constant = south + (north - south) * share; };
+  api.firstCut = interior && (south - (interior.cut == null ? low.z + 0.3 : at([0, interior.cut]).z)) / (south - north); // opens the near side of the main room, or at the line `cut` gives
+  api.setCut = (share) => { cut.constant = south + (north - south) * share; api.reshadow(); };
   api.setView = (view, moving) => {
     const before = api.view, inside = view === "inside", open = view === "cutaway";
     api.view = view;
@@ -484,9 +599,13 @@ function createViews({ interior, model, box, size, reach, scene, sky, camera, co
     controls.target.set(0, open ? interior.target[2] + 3 : middle, 0); // look at the rooms, not at the middle of a tower
     document.body.classList.toggle("moving", moving);
     camera.fov = fov;
-    sky.intensity = inside ? 0.55 : 0.7;
-    scene.environmentIntensity = inside ? 0.22 : 0.32; // the soft environment light knows no walls: less of it indoors
+    api.light(inside);
     for (const lamp of lamps) lamp.intensity = inside ? lampPower : 0;
+    api.clipping = open ? [cut] : null;
+    if (moving && inside) api.clip(0.05, reach * 2); // a room and what shows through its windows
+    else if (moving) api.clip(0.1, reach * 4);       // walking round outside: as far as the walk may go, and the floor
+    else api.clip(Math.max(0.2, reach * (open ? 0.01 : 0.02)));
+    api.reshadow(); // the cut also cuts shadows
     if (open !== (before === "cutaway")) {
       for (const item of items.values()) {
         for (const m of [...item.materials, ...item.edges]) {
@@ -518,22 +637,134 @@ function createViews({ interior, model, box, size, reach, scene, sky, camera, co
   return { hidden: (point) => api.view === "cutaway" && cut.distanceToPoint(point) < 0 };
 }
 
-/** The museum plinth: a soft grey disc that fades to black. Drawn here, never part of the model. */
-function addFloor(scene, radius) {
-  const c = el("canvas", { width: 512, height: 512 }), g = c.getContext("2d");
-  const fade = g.createRadialGradient(256, 256, 0, 256, 256, 256);
-  [[0, "#c4c4c1"], [0.45, "#8f8f8d"], [0.75, "#3a3a39"], [1, "#0a0a0a"]].forEach(([at, color]) => fade.addColorStop(at, color));
-  g.fillStyle = fade;
-  g.fillRect(0, 0, 512, 512);
+/** The daylight the medium and high qualities light with: a sky dome, blue overhead, pale at the horizon, a darker
+ *  warm ground below, so tops and sunny sides get sky light and undersides only the ground's bounce. The background
+ *  stays the page's dark; this only lights. */
+function skyDome() {
+  const scene = new THREE.Scene();
+  const material = new THREE.ShaderMaterial({
+    side: THREE.BackSide,
+    depthWrite: false,
+    vertexShader: "varying vec3 vDir; void main() { vDir = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+    fragmentShader: `varying vec3 vDir;
+      void main() {
+        float h = normalize(vDir).y;
+        vec3 zenith = vec3(0.32, 0.47, 0.8), horizon = vec3(0.86, 0.87, 0.88), ground = vec3(0.25, 0.22, 0.19);
+        vec3 c = h > 0.0 ? mix(horizon, zenith, pow(h, 0.55)) : mix(horizon * 0.5, ground, pow(-h, 0.35));
+        gl_FragColor = vec4(c, 1.0);
+      }`,
+  });
+  scene.add(new THREE.Mesh(new THREE.SphereGeometry(10, 48, 24), material));
+  return scene;
+}
+
+/**
+ * The high quality's post-processing: the scene drawn multisampled into a half-float target, ambient occlusion
+ * (three's GTAOPass, denoised), then tone mapping and colour (OutputPass). Returns null, and the page stays on the
+ * medium look, if a part fails to load or cannot be fitted.
+ */
+async function highPass(renderer, scene, camera, width, height) {
+  try {
+    const base = "three/addons/postprocessing/";
+    const [{ EffectComposer }, { RenderPass }, { GTAOPass }, { OutputPass }] = await Promise.all(
+      ["EffectComposer", "RenderPass", "GTAOPass", "OutputPass"].map((name) => import(`${base}${name}.js`)));
+    const ratio = renderer.getPixelRatio();
+    const target = new THREE.WebGLRenderTarget(width * ratio, height * ratio, { type: THREE.HalfFloatType, samples: ratio >= 1.5 ? 2 : 4 });
+    const composer = new EffectComposer(renderer, target);
+    composer.setPixelRatio(ratio);
+    composer.setSize(width, height);
+    composer.addPass(new RenderPass(scene, camera));
+    const ao = new GTAOPass(scene, camera, width * ratio, height * ratio);
+    // Meters: a reach of nearly two metres darkens the inside of corners, under cornices and along the foot of the walls.
+    ao.updateGtaoMaterial({ radius: 1.8, distanceExponent: 1.6, thickness: 3, scale: 1.9, samples: 16, distanceFallOff: 1, screenSpaceRadius: false });
+    ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
+    ao.blendIntensity = 1;
+    ao.normalMaterial.side = THREE.DoubleSide; // as the model's materials are: a cut must show the same faces to the AO as to the eye
+    composer.addPass(ao);
+    composer.addPass(new OutputPass());
+    const dispose = composer.dispose.bind(composer);
+    composer.dispose = () => { ao.dispose(); dispose(); };
+    return { composer, ao };
+  } catch (error) {
+    console.warn("bldg: high quality is not available here, staying on medium:", error);
+    return null;
+  }
+}
+
+/** The museum plinth: a soft pool of light that spreads out and melts into the background. Drawn here, never part
+ *  of the model. The fade follows a bell curve and reaches the background's own #0a0a0a just inside the disc's edge,
+ *  the disc skips tone mapping so that tone matches the clear color exactly (no rim), and a little noise hides the
+ *  banding a dark 8-bit gradient would show. */
+/** The display floor, at street level (y 0) in every view. Where the model goes below the street it is cut open, with a
+ * second floor at the model's foot, so it never runs through a sunken room. */
+function addFloor(scene, radius, model, lowest) {
+  const n = 1024, c = el("canvas", { width: n, height: n }), g = c.getContext("2d");
+  const img = g.createImageData(n, n), px = img.data, bg = [10, 10, 10], top = [196, 196, 193];
+  for (let y = 0; y < n; y++) {
+    for (let x = 0; x < n; x++) {
+      const t = Math.hypot(x - n / 2 + 0.5, y - n / 2 + 0.5) / (n / 2);   // 0 at the middle, 1 at the edge
+      const f = t >= 0.96 ? 0 : Math.exp(-1.7 * (t / 0.96) ** 2) * (1 - (t / 0.96) ** 4);
+      const noise = (Math.random() - 0.5) * 2.2 * Math.min(1, f * 8);
+      const i = (y * n + x) * 4;
+      for (let k = 0; k < 3; k++) px[i + k] = Math.round(bg[k] + (top[k] - bg[k]) * f + noise);
+      px[i + 3] = 255;
+    }
+  }
+  g.putImageData(img, 0, 0);
   const map = new THREE.CanvasTexture(c);
   map.colorSpace = THREE.SRGBColorSpace;
-  const disc = new THREE.Mesh(new THREE.CircleGeometry(radius, 96), new THREE.MeshBasicMaterial({ map }));
+  const disc = new THREE.Mesh(new THREE.CircleGeometry(radius, 128), new THREE.MeshBasicMaterial({ map, toneMapped: false }));
   const shadow = new THREE.Mesh(disc.geometry, new THREE.ShadowMaterial({ opacity: 0.42 }));
   disc.rotation.x = shadow.rotation.x = -Math.PI / 2;
   disc.position.y = -0.04;
   shadow.position.y = -0.02;
   shadow.receiveShadow = true;
   scene.add(disc, shadow);
+  if (lowest > -0.3) return; // nothing below the street
+  const hole = buriedMask(model, radius);
+  for (const mesh of [disc, shadow]) {
+    const foot = mesh.clone(); // keeps the uncut material
+    foot.position.y += lowest;
+    scene.add(foot);
+  }
+  disc.material = disc.material.clone();
+  disc.material.alphaMap = hole;
+  disc.material.alphaTest = 0.5;
+  shadow.material = holedShadow(shadow.material, hole);
+}
+
+/** A shadow material that skips the opening (three's ShadowMaterial takes no alpha map). */
+function holedShadow(material, hole) {
+  const m = material.clone();
+  m.onBeforeCompile = (shader) => {
+    shader.uniforms.hole = { value: hole };
+    shader.vertexShader = shader.vertexShader.replace("void main() {", "varying vec2 vHole;\nvoid main() {\n  vHole = uv;");
+    shader.fragmentShader = shader.fragmentShader.replace("void main() {", "uniform sampler2D hole;\nvarying vec2 vHole;\nvoid main() {\n  if (texture2D(hole, vHole).g < 0.5) discard;");
+  };
+  return m;
+}
+
+/** The floor's mask: white, with everything the model has below the street drawn black, seen from above. */
+function buriedMask(model, radius) {
+  const n = 2048, c = el("canvas", { width: n, height: n }), g = c.getContext("2d"), v = new THREE.Vector3();
+  g.fillStyle = "#fff";
+  g.fillRect(0, 0, n, n);
+  g.fillStyle = "#000";
+  const px = (a) => (a / radius + 1) * n / 2;
+  model.updateMatrixWorld(true);
+  model.traverse((mesh) => {
+    const pos = mesh.isMesh && mesh.geometry.attributes.position, index = pos && mesh.geometry.index;
+    if (!pos) return;
+    for (let i = 0, count = index ? index.count : pos.count; i < count; i += 3) {
+      const t = [0, 1, 2].map((k) => { v.fromBufferAttribute(pos, index ? index.getX(i + k) : i + k).applyMatrix4(mesh.matrixWorld); return [v.x, v.y, v.z]; });
+      if (t.some((p) => p[1] > -0.1)) continue;
+      if (Math.abs((t[1][0] - t[0][0]) * (t[2][2] - t[0][2]) - (t[2][0] - t[0][0]) * (t[1][2] - t[0][2])) < 1e-4) continue; // upright
+      g.beginPath();
+      for (const p of t) g.lineTo(px(p[0]), px(p[2]));
+      g.fill();
+    }
+  });
+  return new THREE.CanvasTexture(c);
 }
 
 /* ---------- Timeline ---------- */
@@ -553,7 +784,7 @@ function createTimeline(parts, history, onYear) {
   const min = years[0] - 8, gone = parts.every((p) => p.valid_to != null);
   const max = gone ? Math.min(years.at(-1), THIS_YEAR) : THIS_YEAR; // the ruler ends when the building does
   let pos = gone ? max - 1 : max, velocity = 0, target = null, scale = 9; // scale: pixels per year
-  let width = 0, height = 0, shown = null, playing = null, drag = null, wheeled = 0;
+  let width = 0, height = 0, shown = null, playing = null, drag = null, wheeled = 0, drawn = "";
   const touches = new Map();
 
   new ResizeObserver(() => {
@@ -701,7 +932,8 @@ function createTimeline(parts, history, onYear) {
         canvas.setAttribute("aria-valuenow", year);
         onYear(year);
       }
-      draw();
+      const look = `${pos} ${scale} ${width} ${height} ${$("evidence").checked}`;
+      if (look !== drawn) { drawn = look; draw(); } // the ruler is redrawn only when it changed
     },
   };
 }
@@ -996,6 +1228,16 @@ function bindViews(scene, interior) {
 
 function bindSettings(scene) {
   const on = (id, event, fn) => { $(id).addEventListener(event, fn); fn(); };
+  const asked = new URLSearchParams(location.search).get("q"); // ?q= for this visit only (bldg shot uses it)
+  let saved = null;
+  try { saved = localStorage.getItem("bldg.quality"); } catch { /* storage may be off */ }
+  const quality = (name, keep) => {
+    scene.setQuality(name);
+    for (const b of $("quality").querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.q === scene.quality);
+    if (keep) try { localStorage.setItem("bldg.quality", name); } catch { /* storage may be off */ }
+  };
+  for (const b of $("quality").querySelectorAll("button")) b.addEventListener("click", () => quality(b.dataset.q, true));
+  quality([asked, saved].find((q) => QUALITIES.includes(q)) ?? "high", false);
   $("rotate").checked = scene.spin.wanted;
   on("rotate", "change", () => { scene.spin.wanted = $("rotate").checked; scene.spin.pausedUntil = 0; });
   on("speed", "input", () => { scene.controls.autoRotateSpeed = Number($("speed").value); });

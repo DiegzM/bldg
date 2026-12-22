@@ -46,6 +46,27 @@ def _fields(err, where, item, table):
             err("schema", where, f"missing field '{key}'", f"add \"{key}\" ({what}); see docs/data-model.md")
 
 
+MODEL_EXTRA = {"shift", "roll_deg", "size_px", "residual_px", "quality"}  # written by bldg fit-camera
+
+
+def _fitted(model):
+    """What is wrong with the fields bldg fit-camera adds to view.model."""
+    found = []
+    if "shift" in model and not (isinstance(model["shift"], list) and len(model["shift"]) == 2 and all(_number(v) and -2 <= v <= 2 for v in model["shift"])):
+        found.append("shift must be [x, y], each from -2 to 2 (fractions of the photo's width and height)")
+    if "roll_deg" in model and not (_number(model["roll_deg"]) and -45 <= model["roll_deg"] <= 45):
+        found.append("roll_deg must be a number from -45 to 45")
+    if "size_px" in model and not (isinstance(model["size_px"], list) and len(model["size_px"]) == 2 and all(isinstance(v, int) and v > 0 for v in model["size_px"])):
+        found.append("size_px must be [width, height] in whole pixels")
+    if "residual_px" in model and not (_number(model["residual_px"]) and model["residual_px"] >= 0):
+        found.append("residual_px must be a number of pixels, 0 or more")
+    if "quality" in model and model["quality"] not in ("good", "rough", "failed"):
+        found.append("quality must be good, rough or failed")
+    if ("shift" in model or "roll_deg" in model) and "size_px" not in model:
+        found.append("a shift or roll needs size_px, the photo's size it was fitted on")
+    return found
+
+
 def validate(data):
     """Return (errors, warnings), each a list of {rule, where, message, fix}."""
     errors, warnings = [], []
@@ -193,10 +214,13 @@ def validate(data):
             if not isinstance(view.get("approximate", False), bool):
                 err("view", where, "view.approximate must be true or false", fix)
             model = view.get("model")
-            if model is not None and not (isinstance(model, dict) and set(model) <= {"at", "look", "fov"} and all(
+            if model is not None and not (isinstance(model, dict) and set(model) <= {"at", "look", "fov"} | MODEL_EXTRA and all(
                     isinstance(model.get(k), list) and len(model[k]) == 3 and all(_number(x) for x in model[k]) for k in ("at", "look"))
                     and (model.get("fov") is None or (_number(model["fov"]) and 5 <= model["fov"] <= 120))):
                 err("view", where, "view.model must be {\"at\": [x, y, z], \"look\": [x, y, z], \"fov\": degrees (optional)} in model meters", "give where the camera stood, a point it looked at, in the model's own axes, and optionally the photo's vertical field of view (5 to 120)")
+            elif model is not None:
+                for problem in _fitted(model):
+                    err("view", where, f"view.model: {problem}", "run `bldg fit-camera <source>` again, which writes these, or remove the field (docs/data-model.md, Fitting a camera)")
             extra = sorted(set(view) - {"lat", "lon", "heading_deg", "shows", "approximate", "model"})
             if extra:
                 err("view", where, f"unknown view field(s): {', '.join(extra)}", fix)

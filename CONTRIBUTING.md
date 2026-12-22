@@ -16,7 +16,7 @@ Open the repo folder in an agent that can read files and run commands (Claude Co
 
 Things you can say:
 - *"Take a look at 311 N Raymond Ave, Pasadena. Add it to the data."*
-- *"The claims are wrong, here are the updated notes: [paste]. Please fix the data for 411 W Alamo St, Brenham."*
+- *"The claims are wrong, here are the updated notes/images: [paste]. Please fix the data for 411 W Alamo St, Brenham."*
 - *"The tower on St. Andrew's is too short. Sheet 4 of the drawings gives its height. Fix it."*
 
 Ask it to explain anything ("what is a claim?", "why is this one only inferred?"). You still review the result: is it the right building, and does each source link open and say what its claim says?

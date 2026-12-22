@@ -186,6 +186,13 @@ button:disabled { opacity: .5; cursor: default; border-color: var(--rule); }
 .source.dead { opacity: .6; }
 #settings { display: grid; gap: 14px; justify-items: start; padding: 4px 0 18px; }
 #settings label { display: flex; align-items: center; gap: 10px; }
+#quality-row { display: flex; align-items: center; gap: 10px; }
+#quality-row button { background: rgba(10, 10, 10, .72); }
+#open-settings { margin-left: 4px; }
+.switch { display: flex; }
+.switch button + button { margin-left: -1px; }
+.switch button[aria-pressed="true"] { border-color: var(--ink); }
+.switch button[aria-pressed="false"] { color: var(--grey); }
 input { accent-color: var(--ink); margin: 0; }
 
 @media (min-width: 761px) { .with-panel header { max-width: min(30rem, calc(100vw - var(--panel) - 72px)); } }
