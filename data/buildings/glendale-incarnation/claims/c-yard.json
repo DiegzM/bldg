@@ -1,0 +1,16 @@
+{
+  "id": "c-yard",
+  "attribute": "west_yard",
+  "value": "the ground behind the back wall lies about 1.05 m below the Brand sidewalk, with a basement window (St. Michael's Hall is under the church)",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "parish_history"
+  ],
+  "locator": null,
+  "method": "foot of the back door in the solved 2015 camera",
+  "derived_from": [],
+  "note": "The viewer has one flat floor at sidewalk level, so the lowest part of the back wall, its door foot and the basement window do not show"
+}

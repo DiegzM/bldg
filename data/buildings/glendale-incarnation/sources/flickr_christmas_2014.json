@@ -7,7 +7,7 @@
   "date": "2014-12-25",
   "date_basis": "EXIF date taken shown on Flickr",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
     "lat": 34.160056,
     "lon": -118.2554,
@@ -18,13 +18,18 @@
       "at": [
         51.2,
         -4.2,
-        1.5
+        1.6
       ],
       "look": [
         43.2,
         17.8,
-        20
+        19
       ]
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "5e0c01074b4eff7dca86ab9208459f3aa8640558c4e8ead71d3bea4089937918",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

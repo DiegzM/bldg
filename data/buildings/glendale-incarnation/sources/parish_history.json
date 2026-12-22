@@ -7,5 +7,10 @@
   "date": "2025/2026",
   "date_basis": "the page covers events up to 2025; read 2026-12-19",
   "publisher": "Incarnation Catholic Church",
-  "status": "unchecked"
+  "status": "ok",
+  "last_checked": "2026-12-21",
+  "fail_count": 0,
+  "sha256": "89d6a3f4e0d536d83e9519ae4da9edd303ffec60d5b956125ca14eb3bd0bad86",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21"
 }

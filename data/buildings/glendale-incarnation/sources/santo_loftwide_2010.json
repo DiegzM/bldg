@@ -8,24 +8,37 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
+    "lat": 34.160063,
+    "lon": -118.255385,
     "heading_deg": 270,
     "shows": "inside from the loft, wide: ceiling, clerestory, aisles",
     "approximate": true,
     "model": {
       "at": [
-        37.0,
-        9.8,
-        7.0
+        38.344,
+        8.463,
+        4.918
       ],
       "look": [
-        0,
-        9.8,
-        6.0
-      ]
+        21.743,
+        8.909,
+        5.577
+      ],
+      "fov": 78.896,
+      "roll_deg": -0.256,
+      "size_px": [
+        1024,
+        680
+      ],
+      "residual_px": 6.4,
+      "quality": "rough"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "48113aefba96045b43d341a1c7fe90110f432c9916d8af0b070ade88caa7e974",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

@@ -1,0 +1,67 @@
+{
+  "id": "sanctuary-seats",
+  "name": "Sanctuary furniture",
+  "generator": "inca_sanctuary_seats",
+  "params": {
+    "z": 1.05,
+    "chair": [
+      6.6,
+      12.9
+    ],
+    "ambo": [
+      6.6,
+      6.6
+    ],
+    "rail": [
+      [
+        7.95,
+        6.3,
+        1.0
+      ],
+      [
+        7.95,
+        13.3,
+        1.0
+      ]
+    ],
+    "candles": [
+      [
+        6.0,
+        7.5,
+        1.1,
+        true
+      ],
+      [
+        5.2,
+        7.3,
+        1.2,
+        false
+      ],
+      [
+        5.2,
+        12.3,
+        1.2,
+        false
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1986,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-altar-turned",
+    "c-sanctuary-furniture",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

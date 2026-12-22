@@ -1,54 +1,43 @@
 {
   "id": "loft",
-  "name": "Choir loft",
-  "generator": "fittings",
+  "name": "Choir loft and inner doors",
+  "generator": "inca_loft",
   "params": {
-    "items": [
-      {
-        "box": [
-          37.0,
-          3.73,
-          3.5,
-          38.8,
-          15.53,
-          3.8
-        ],
-        "mat": "#e9dfcf"
-      },
-      {
-        "box": [
-          38.8,
-          6.13,
-          3.5,
-          41.9,
-          13.13,
-          3.8
-        ],
-        "mat": "#e9dfcf"
-      },
-      {
-        "box": [
-          36.95,
-          3.73,
-          3.8,
-          37.1,
-          15.53,
-          4.85
-        ],
-        "mat": "#7a4c2c"
-      },
-      {
-        "box": [
-          36.9,
-          3.73,
-          4.8,
-          37.15,
-          15.53,
-          4.9
-        ],
-        "mat": "#5e3a22"
-      }
-    ]
+    "x0": 37.77,
+    "x1": 41.52,
+    "y0": 3.76,
+    "y1": 15.85,
+    "slab": [
+      3.75,
+      4.0
+    ],
+    "parapet": 4.85,
+    "doors": [
+      [
+        5.1,
+        6.7
+      ],
+      [
+        8.9,
+        10.7
+      ],
+      [
+        12.9,
+        14.5
+      ]
+    ],
+    "posts": [
+      [
+        39.6,
+        7.4
+      ],
+      [
+        39.6,
+        12.2
+      ]
+    ],
+    "clock_z": 4.45,
+    "floor": 0.3
   },
   "position": [
     0,
@@ -57,8 +46,15 @@
   ],
   "valid_from": 1952,
   "valid_to": null,
+  "color": {
+    "claim": "c-color-plaster"
+  },
   "claims": [
+    "c-built",
     "c-loft",
-    "c-program"
+    "c-inner-doors",
+    "c-inner-doors",
+    "c-color-wood",
+    "c-color-plaster"
   ]
 }

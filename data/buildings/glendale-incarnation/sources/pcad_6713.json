@@ -5,5 +5,10 @@
   "kind": "record",
   "note": "Small wood-frame church facing Central Avenue, finished December 1928",
   "publisher": "Pacific Coast Architecture Database",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "f3982a154f80581e29b9b0d00645a79ca60e60a2b8a43452289c2055aecac077",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

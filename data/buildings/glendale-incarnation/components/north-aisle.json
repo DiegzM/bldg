@@ -1,0 +1,47 @@
+{
+  "id": "north-aisle",
+  "name": "North aisle",
+  "generator": "inca_aisle",
+  "params": {
+    "side": "N",
+    "x0": 22.47,
+    "x1": 33.4,
+    "wall": 19.35,
+    "inner": 16.24,
+    "top": 4.37,
+    "ceiling": 4.4,
+    "slits": [
+      27.0,
+      30.75
+    ],
+    "niches": [
+      [
+        22.75,
+        23.95,
+        0.2,
+        2.6
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-aisles",
+    "c-north-side",
+    "c-color-trim",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

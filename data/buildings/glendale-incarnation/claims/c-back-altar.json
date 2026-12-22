@@ -1,0 +1,17 @@
+{
+  "id": "c-back-altar",
+  "attribute": "sanctuary.back_altar",
+  "value": "a marble altar 3.2 m wide against the back on pale steps, with alpha, Chi-Rho and omega on its front and the domed gold tabernacle on top",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_altar_2010",
+    "santo_tabernacle_2010",
+    "santo_sanctuary_2010"
+  ],
+  "locator": null,
+  "method": "widths from the altar photo, heights from the joint solve, corrected for the stretch in c-floor-level; four low steps, counted roughly",
+  "derived_from": [],
+  "note": ""
+}

@@ -7,5 +7,10 @@
   "date": "1927/1950",
   "date_basis": "the house was the first church from 1927 and was moved off the site before 1951",
   "publisher": "Incarnation Catholic Church",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "ba21bce8020342de0415fef5e54bf897cace0df2652a95cb6c3934d86dcd7c0b",
+  "content_type": "image/png",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

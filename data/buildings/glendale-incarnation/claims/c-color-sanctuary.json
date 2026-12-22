@@ -1,0 +1,16 @@
+{
+  "id": "c-color-sanctuary",
+  "attribute": "color.sanctuary",
+  "value": "#d9b79a",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_altar_2010",
+    "santo_sanctuary_2010"
+  ],
+  "locator": null,
+  "method": "peach screen (#735943), lifted; mosaic gold #c9952f; marble #9b6f5e",
+  "derived_from": [],
+  "note": ""
+}

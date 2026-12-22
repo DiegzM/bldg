@@ -1,17 +1,17 @@
 {
   "id": "c-piers",
-  "attribute": "inside.piers",
-  "value": "square piers between the window pairs, at 18.78, 23.13, 27.48, 31.83 and 36.18 m, painted with tall teal stems",
-  "valid_from": 1952,
-  "valid_to": null,
+  "attribute": "nave.piers",
+  "value": "wood-faced fluted piers 0.5 m wide under a beam at 4.38 m, on green terrazzo feet, stenciled in green: a stem with leaves on some, a notched line on others",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
     "santo_aisle_2010",
     "santo_southaisle_2010",
-    "santo_loftwide_2010"
+    "santo_nave_2010"
   ],
-  "method": "halfway between the window pairs, as every interior photo shows them",
-  "derived_from": [
-    "c-window-pairs"
-  ]
+  "locator": null,
+  "method": "four 2010 inside photos solved together against the plan from the aerial (2 to 10 px in 1024); which pier carries which stencil is not readable for all, so they alternate",
+  "derived_from": [],
+  "note": ""
 }

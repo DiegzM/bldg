@@ -3,17 +3,45 @@
   "url": "https://www.flickr.com/photos/dougsanto/8110389239/",
   "title": "Doug Santo on Flickr: outside",
   "kind": "photo",
-  "note": "HDR photo; colors are boosted A wide-angle HDR image with strong lens distortion: no plain camera fits it (residuals over 80 px), so it has no model camera.",
+  "note": "HDR photo; colors are boosted. Perspective-corrected (upright verticals): it fits as the top 1024 rows of a level 680x1797 view from the stored camera (fov 89.4), residuals under 6 px on the tower and nave windows except one window pair (15 px); a tilted camera does not fit.",
   "date": "2010-04-14",
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
+    "lat": 34.160324,
+    "lon": -118.255184,
+    "heading_deg": 219,
     "shows": "outside from the north-east: the tower, the Brand front and the north side",
-    "approximate": true
-  }
+    "approximate": true,
+    "model": {
+      "at": [
+        54.302,
+        36.344,
+        1.6
+      ],
+      "look": [
+        42.12,
+        18.595,
+        1.6
+      ],
+      "fov": 73.415,
+      "shift": [
+        0.0,
+        0.3638
+      ],
+      "size_px": [
+        680,
+        1024
+      ],
+      "residual_px": 14.6,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "fcac4929871f733be83964fdfa753661bd14c4a8982502657b8efe53703e6d05",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

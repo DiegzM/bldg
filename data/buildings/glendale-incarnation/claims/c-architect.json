@@ -1,13 +1,17 @@
 {
   "id": "c-architect",
-  "attribute": "design.architect",
+  "attribute": "architect",
   "value": "Gene Verge Sr.",
-  "valid_from": 1952,
-  "valid_to": null,
   "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
+    "tghs_tour",
     "glendale_pab2097_2024",
-    "tghs_tour"
+    "verge_wikipedia"
   ],
-  "locator": "'designed by Architect Gene Verge'"
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
 }

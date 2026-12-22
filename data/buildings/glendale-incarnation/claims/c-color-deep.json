@@ -1,0 +1,16 @@
+{
+  "id": "c-color-deep",
+  "attribute": "color.deep_salmon",
+  "value": "#a8705c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_towertop_2014",
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "sampled from the tower recess and slab (#8c7064, #7a6155), lifted for haze",
+  "derived_from": [],
+  "note": ""
+}

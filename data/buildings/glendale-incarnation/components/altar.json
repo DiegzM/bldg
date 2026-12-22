@@ -1,0 +1,30 @@
+{
+  "id": "altar",
+  "name": "Altar facing the people",
+  "generator": "inca_altar",
+  "params": {
+    "x": 6.3,
+    "y": 9.8,
+    "z": 1.05,
+    "half": 1.2,
+    "depth": 0.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1986,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-altar-turned",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

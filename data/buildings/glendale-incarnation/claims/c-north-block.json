@@ -1,17 +1,17 @@
 {
   "id": "c-north-block",
-  "attribute": "north.low_block",
-  "value": "a low block beside the tower on the north side, about 5.7 by 1.5 m and 5.3 m high, with a salmon cap and base and the carved papal cross and keys",
-  "valid_from": 1952,
-  "valid_to": null,
+  "attribute": "north_block",
+  "value": "a flat-roofed block west of the tower, x 33.31 to 39.04, out to y 20.9 and about 5.45 m high, with a salmon band, a small upright relief panel of crossing rays and narrow windows",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
     "santo_tower_2010",
-    "spinelli_keys_2014",
+    "air_2026",
     "la_county_2017"
   ],
-  "method": "the outline's bump by the tower; height from the 2010 view against the tower base",
-  "derived_from": [
-    "c-footprint"
-  ]
+  "locator": null,
+  "method": "plan from the aerial and outline; height, panel and the window nearest the tower from the 2010 photo, the second window by pattern",
+  "derived_from": [],
+  "note": ""
 }

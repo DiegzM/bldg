@@ -1,15 +1,19 @@
 {
   "id": "c-loft",
-  "attribute": "inside.loft",
-  "value": "a choir loft at the east end from x 37.0, its floor about 3.6 m up, reaching into the front's deep bay",
-  "valid_from": 1952,
-  "valid_to": null,
+  "attribute": "loft",
+  "value": "a choir loft over the entrance, its front at about x 37.8 m, floor about 4.0 m (3.7 m above the nave), a paneled front with small framed reliefs and a clock",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
-    "glendale_pab2097_2024",
     "santo_altarview_2010",
+    "santo_loft_2010",
     "santo_loftwide_2010",
-    "santo_nave_2010"
+    "santo_loftside_2010",
+    "glendale_pab2097_2024"
   ],
-  "method": "the loft photos are taken from about 5 m up, eye height above a floor of about 3.6 m; the 2010 nave photo, from behind the last pews, sees the ceiling straight above, so the loft ends east of about x 37"
+  "locator": null,
+  "method": "its front from the view behind the altar, confirmed by the rail in the loft-side photo (its edge falls at x 37.5 at three points); the floor from the solved height of the cameras standing on it, corrected for the stretch in c-floor-level (5.1 to 5.7 m)",
+  "derived_from": [],
+  "note": ""
 }

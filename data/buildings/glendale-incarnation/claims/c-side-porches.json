@@ -1,0 +1,20 @@
+{
+  "id": "c-side-porches",
+  "attribute": "side_entries",
+  "value": "a small flat block 3.4 m long in the corner of each wing and aisle (x 22.47 to 25.9), 3.97 m high, with a deep door in its east face, facing Brand, under a plain salmon lintel",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "locke_southeast_2017",
+    "spinelli_south_2015",
+    "cbl62_side_2008",
+    "air_2026",
+    "air_2024",
+    "la_county_2017"
+  ],
+  "locator": null,
+  "method": "four outside photos solved together by least squares against one set of points (3 px in 1000 for three of them, 6 for the street view of the front), with the plan held to the aerial and the county outline; the south door is seen in 2017, the north one is drawn as its mirror",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,12 +1,17 @@
 {
   "id": "c-confessionals",
-  "attribute": "inside.confessionals",
-  "value": "confessionals with wooden doors in the aisles' outer walls",
-  "valid_from": 1952,
-  "valid_to": null,
+  "attribute": "confessionals",
+  "value": "confessionals in the aisles' outer walls: narrow wood doors about 2.4 m tall under a pale lintel with a round pierced grille",
   "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
     "glendale_pab2097_2024",
-    "santo_southaisle_2010"
-  ]
+    "santo_southaisle_2010",
+    "santo_loftwide_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Two places back-projected from the loft photo (centres x 28.1 south, 28.7 north); the third is a guess"
 }

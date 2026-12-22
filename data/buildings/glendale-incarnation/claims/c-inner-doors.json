@@ -1,0 +1,15 @@
+{
+  "id": "c-inner-doors",
+  "attribute": "narthex.doors",
+  "value": "oak doors between the entrance and the nave: each leaf glazed above over a raised panel, with a dark push plate; they open toward the street",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doorway_2010"
+  ],
+  "locator": null,
+  "method": "one pair is seen, on the middle aisle; the two side pairs are drawn alike. The place of the doors is under the loft front",
+  "derived_from": [],
+  "note": ""
+}

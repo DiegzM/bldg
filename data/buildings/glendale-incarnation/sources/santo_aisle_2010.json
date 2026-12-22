@@ -8,24 +8,30 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
-    "shows": "inside, the stenciled piers and the south aisle",
+    "lat": 34.160003,
+    "lon": -118.255448,
+    "heading_deg": 282,
+    "shows": "inside, west along the south arcade's piers from the south aisle (long lens)",
     "approximate": true,
     "model": {
       "at": [
-        33.2,
-        1.8,
-        1.6
+        38.3,
+        2.4,
+        1.71
       ],
       "look": [
-        -1.8,
-        3.8,
-        3
-      ]
+        8,
+        5.2,
+        2.68
+      ],
+      "fov": 50
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "cf5115ebffdc26de491f542c8aede148738fd06a32b5fa27f93c4254fbd19b9c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

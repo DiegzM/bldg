@@ -1,14 +1,19 @@
 {
   "id": "c-tower-look",
   "attribute": "tower.look",
-  "value": "a square shaft with corner piers that step back toward the top and rise past a two-layer cap; deep recesses down each face, cream below with slit windows, salmon at the top with a pierced grille of ringed crosses and square holes; a green fin at the middle of each face; a metal cross on a turned finial",
-  "valid_from": 1952,
+  "value": "tan-pink corner piers stepping back near the top; recessed faces, cream below and deep salmon above, a terracotta grille of ringed crosses (3 by 7) in each under a tall salmon lintel; over the lintels a light salmon collar, a cream band and a salmon slab, set in behind the piers; a grey-green fin standing on the middle of each lintel and rising above the slab; a metal cross with its arms facing east",
+  "level": "inferred",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "spinelli_tower_2014",
     "spinelli_towertop_2014",
+    "spinelli_front_2014",
     "santo_tower_2010",
-    "locke_southeast_2017"
-  ]
+    "cbl62_front_2008"
+  ],
+  "locator": null,
+  "method": "read from the close tower photos",
+  "derived_from": [],
+  "note": ""
 }

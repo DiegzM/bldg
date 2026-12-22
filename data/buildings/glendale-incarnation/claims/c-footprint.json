@@ -1,13 +1,15 @@
 {
   "id": "c-footprint",
   "attribute": "plan.outline",
-  "value": "roof outline about 43.3 m east to west: 19.64 m across the Brand front, 18.9 m across the body behind it, a 4.7 m bump south and a 4.2 m bump north along the west half, 27 m across the west end; 11,334 sq ft",
-  "valid_from": 1952,
-  "valid_to": null,
+  "value": "county roof outline GLEN59402: 19.57 m on Brand, 43.3 m deep, wings to y -4.3 and 23.6, the back rooms 27 m across",
   "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
     "la_county_2017"
   ],
-  "locator": "outline GLEN59402",
-  "note": "An outline traced from aerials merges every roof under one line: it gives the outer edges, not which parts are tall."
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
 }

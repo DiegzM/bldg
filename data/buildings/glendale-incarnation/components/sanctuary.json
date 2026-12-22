@@ -1,0 +1,80 @@
+{
+  "id": "sanctuary",
+  "name": "Sanctuary block",
+  "generator": "inca_sanctuary",
+  "params": {
+    "x0": 1.58,
+    "x1": 6.85,
+    "y0": 3.35,
+    "y1": 16.26,
+    "roof_line": [
+      9.8,
+      11.87,
+      0.271
+    ],
+    "low": 3.4,
+    "middle": [
+      6.75,
+      12.95,
+      0.48
+    ],
+    "slits": [
+      [
+        6.33,
+        6.7
+      ],
+      [
+        13.0,
+        13.37
+      ],
+      3.8,
+      8.1
+    ],
+    "oculus": [
+      10.45,
+      0.6
+    ],
+    "pair": [
+      6.08,
+      9.22,
+      0.26,
+      0.3,
+      4.7
+    ],
+    "arch": [
+      4.72,
+      14.88,
+      9.65,
+      11.2,
+      2.0
+    ],
+    "nave_roof": [
+      9.8,
+      12.8,
+      0.275
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-sanctuary-block",
+    "c-west-gable",
+    "c-sanctuary-opening",
+    "c-color-trim",
+    "c-color-sanctuary",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

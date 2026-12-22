@@ -1,14 +1,18 @@
 {
   "id": "c-pews",
-  "attribute": "inside.pews",
-  "value": "two banks of wooden pews, about 20 rows, each reaching from the middle aisle across the pier line into the side aisle",
-  "valid_from": 1952,
-  "valid_to": null,
+  "attribute": "nave.pews",
+  "value": "oak bench pews in two blocks with a center aisle, and pews facing the nave in the south wing (759 seats in all)",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
+    "glendale_pab2097_2024",
     "santo_nave_2010",
-    "santo_loftwide_2010",
-    "santo_southaisle_2010"
+    "santo_altarview_2010",
+    "santo_loft_2010"
   ],
-  "method": "rows counted in the 2010 photos"
+  "locator": null,
+  "method": "blocks from the inside photos; row spacing 0.93 m is the usual one",
+  "derived_from": [],
+  "note": ""
 }

@@ -1,13 +1,16 @@
 {
   "id": "c-altar-turned",
-  "attribute": "altar.turned",
-  "value": "a free-standing altar facing the people was added in front under Msgr. O'Brien (pastor 1972-86)",
-  "valid_from": 1976,
+  "attribute": "altar.turned_to_people",
+  "value": "1972-1986",
+  "level": "bracketed",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "parish_history",
     "santo_altar_2010"
   ],
-  "note": "The year 1976 is a placeholder inside 1972-86."
+  "locator": "1972-86: altar turned to face the people; seen in 2010",
+  "method": null,
+  "derived_from": [],
+  "note": "A table altar facing the people on the raised floor; drawn from 1986"
 }

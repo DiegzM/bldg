@@ -1,0 +1,180 @@
+{
+  "source": "cbl62_front_2008",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Incarnation_Catholic_Church_Front_%28Glendale%2C_California%29.JPG/1920px-Incarnation_Catholic_Church_Front_%28Glendale%2C_California%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size_px": [
+    1920,
+    2356
+  ],
+  "points": [
+    {
+      "px": [
+        550,
+        1010
+      ],
+      "at": [
+        43.25,
+        3.35,
+        11.93
+      ],
+      "what": "south pylon, top south corner"
+    },
+    {
+      "px": [
+        463,
+        2330
+      ],
+      "at": [
+        43.25,
+        3.35,
+        0.3
+      ],
+      "what": "south pylon, foot of its south corner"
+    },
+    {
+      "px": [
+        842,
+        1082
+      ],
+      "at": [
+        43.25,
+        6.62,
+        11.93
+      ],
+      "what": "south pylon, top north corner"
+    },
+    {
+      "px": [
+        95,
+        1680
+      ],
+      "at": [
+        43.25,
+        0,
+        5.33
+      ],
+      "what": "low south block, top corner"
+    },
+    {
+      "px": [
+        483,
+        1722
+      ],
+      "at": [
+        43.25,
+        3.35,
+        5.33
+      ],
+      "what": "low south block, top where it meets the pylon"
+    },
+    {
+      "px": [
+        50,
+        2287
+      ],
+      "at": [
+        43.25,
+        0,
+        0.3
+      ],
+      "what": "low south block, foot of the corner"
+    },
+    {
+      "px": [
+        1338,
+        1203
+      ],
+      "at": [
+        43.25,
+        13.1,
+        11.93
+      ],
+      "what": "north pylon, top south corner"
+    },
+    {
+      "px": [
+        1547,
+        1247
+      ],
+      "at": [
+        43.25,
+        16.26,
+        11.93
+      ],
+      "what": "north pylon, top north corner"
+    },
+    {
+      "px": [
+        1738,
+        1422
+      ],
+      "at": [
+        43.25,
+        19.57,
+        10.53
+      ],
+      "what": "tower base, north-east corner at the ledge"
+    },
+    {
+      "px": [
+        1757,
+        2333
+      ],
+      "at": [
+        43.25,
+        19.57,
+        0.3
+      ],
+      "what": "tower base, foot of the north-east corner"
+    },
+    {
+      "px": [
+        1687,
+        312
+      ],
+      "at": [
+        42.9,
+        19.54,
+        25.43
+      ],
+      "what": "tower, top of the north-east pier"
+    },
+    {
+      "px": [
+        1280,
+        330
+      ],
+      "at": [
+        39.07,
+        15.76,
+        25.43
+      ],
+      "what": "tower, top of the south-west pier"
+    },
+    {
+      "px": [
+        1080,
+        1012
+      ],
+      "at": [
+        42.95,
+        9.86,
+        13.45
+      ],
+      "what": "front gable, peak"
+    },
+    {
+      "px": [
+        1358,
+        1162
+      ],
+      "at": [
+        42.95,
+        13.57,
+        12.56
+      ],
+      "what": "front gable, north shoulder"
+    }
+  ],
+  "note": "A tilted camera close to the front; rolled. Points from the run-5 joint solve.",
+  "roll": true
+}

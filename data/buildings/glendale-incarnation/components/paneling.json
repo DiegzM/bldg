@@ -1,0 +1,53 @@
+{
+  "id": "paneling",
+  "name": "Wood paneling in the wings",
+  "generator": "inca_paneling",
+  "params": {
+    "runs": [
+      [
+        "N",
+        -3.98,
+        7.62,
+        22.1
+      ],
+      [
+        "W",
+        22.12,
+        -3.92,
+        0.7
+      ],
+      [
+        "S",
+        23.22,
+        7.62,
+        22.1
+      ],
+      [
+        "W",
+        22.12,
+        19.1,
+        23.16
+      ]
+    ],
+    "z0": 0.3,
+    "z1": 1.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1986,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-paneling",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

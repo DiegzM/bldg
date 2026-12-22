@@ -8,24 +8,30 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
+    "lat": 34.160095,
+    "lon": -118.255396,
+    "heading_deg": 285,
     "shows": "inside, the hanging lanterns and the north arcade",
     "approximate": true,
     "model": {
       "at": [
-        19.2,
-        2.8,
-        1.6
+        38.4,
+        12.6,
+        5.93
       ],
       "look": [
-        -3.8,
-        12.8,
-        6
-      ]
+        8,
+        12.4,
+        5.23
+      ],
+      "fov": 38
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "4bead74ecb02fb55e24e38b996431d3b5a79323052c79c5c91e1b77b65139c26",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

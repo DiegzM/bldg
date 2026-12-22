@@ -8,7 +8,7 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
     "lat": 34.160056,
     "lon": -118.2554,
@@ -17,15 +17,28 @@
     "approximate": true,
     "model": {
       "at": [
-        37.0,
-        9.8,
-        6.6
+        38.906,
+        10.694,
+        5.074
       ],
       "look": [
-        0,
-        9.8,
-        4.5
-      ]
+        19.697,
+        10.133,
+        4.56
+      ],
+      "fov": 67.0,
+      "roll_deg": -0.567,
+      "size_px": [
+        1024,
+        789
+      ],
+      "residual_px": 12.2,
+      "quality": "rough"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "a16ba447665616bba389a1dff0c1ee0bb856dd8f11e6e028d263e1485d54ef15",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

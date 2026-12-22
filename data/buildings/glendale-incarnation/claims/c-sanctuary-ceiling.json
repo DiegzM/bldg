@@ -1,0 +1,17 @@
+{
+  "id": "c-sanctuary-ceiling",
+  "attribute": "sanctuary.ceiling",
+  "value": "a gabled coffered ceiling under the sanctuary roof, 9.85 m at the walls to 11.55 m",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_sanctuary_2010",
+    "santo_altar_2010",
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": "the coffers show over the screen; the height is limited by the roof outside, which is fitted",
+  "derived_from": [],
+  "note": ""
+}

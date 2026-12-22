@@ -1,0 +1,17 @@
+{
+  "id": "c-tower-door",
+  "attribute": "tower.door",
+  "value": "a door at the foot of the north face in a salmon frame under a deep plain lintel, two steps and green rails; one narrow slit on the east, west and north faces of the shaft and one on the base",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_tower_2010",
+    "spinelli_front_2014",
+    "cbl62_front_2008"
+  ],
+  "locator": null,
+  "method": "placed with the solved cameras",
+  "derived_from": [],
+  "note": ""
+}

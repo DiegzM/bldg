@@ -1,0 +1,33 @@
+{
+  "id": "front-roof",
+  "name": "Roof over the front bay",
+  "generator": "inca_roof",
+  "params": {
+    "x0": 38.755,
+    "x1": 42.6,
+    "ridge_y": 9.8,
+    "ridge_z": 12.8,
+    "slope": 0.275,
+    "south": 6.57,
+    "north": 13.15,
+    "rake": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "claims": [
+    "c-roof",
+    "c-finish-roof",
+    "c-color-roof"
+  ]
+}

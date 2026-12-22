@@ -1,0 +1,18 @@
+{
+  "id": "c-entrance",
+  "attribute": "front.entrance",
+  "value": "three paired wooden doors with two raised panels and a round-paned light per leaf; salmon posts with carved saints on the inner two; a salmon frieze of roundels between saw-tooth bands; a lettered panel standing forward on a lit soffit, green square tiles at its ends; a ledge on eight small blocks",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doors_2010",
+    "spinelli_frieze_2014",
+    "spinelli_frontup_2014",
+    "cbl62_front_2008"
+  ],
+  "locator": null,
+  "method": "read from the close photos, sizes scaled from the bay's 6.48 m",
+  "derived_from": [],
+  "note": ""
+}

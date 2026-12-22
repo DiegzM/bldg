@@ -1,20 +1,144 @@
 {
   "id": "front",
-  "name": "The Brand front",
+  "name": "Brand front",
   "generator": "inca_front",
   "params": {
-    "depth": 4.5,
-    "low_width": 3.33,
-    "low": 4.7,
-    "pylon": 2.8,
-    "bay": 7.0,
-    "height": 11.2,
-    "bay_top": 11.9,
-    "apex": 12.6,
-    "tower_from": 15.24
+    "x": 43.25,
+    "low": [
+      0,
+      3.35
+    ],
+    "south": [
+      3.35,
+      6.62
+    ],
+    "bay": [
+      6.62,
+      13.1
+    ],
+    "north": [
+      13.1,
+      16.26
+    ],
+    "pylon_top": 11.93,
+    "low_top": 5.33,
+    "west": 38.75,
+    "soffit": 10.52,
+    "gable": [
+      12.56,
+      13.45,
+      7.42
+    ],
+    "cross_top": 14.6,
+    "ledge": [
+      4.5,
+      4.72
+    ],
+    "panel": [
+      3.48,
+      4.43
+    ],
+    "door_plane": 1.1,
+    "doors": [
+      [
+        6.97,
+        8.597
+      ],
+      [
+        9.047,
+        10.673
+      ],
+      [
+        11.123,
+        12.75
+      ]
+    ],
+    "door_head": 2.7,
+    "lancets": [
+      [
+        8.23,
+        9.15
+      ],
+      [
+        9.4,
+        10.32
+      ],
+      [
+        10.57,
+        11.49
+      ]
+    ],
+    "glass": [
+      5.75,
+      10.35
+    ],
+    "tiles": {
+      "z": [
+        5.6,
+        6.65,
+        7.7,
+        8.75,
+        9.8
+      ],
+      "size": 0.46,
+      "bars": [
+        6.9,
+        8.05,
+        9.2
+      ]
+    },
+    "figures": [
+      [
+        4.2,
+        5.95,
+        8.85,
+        10.4
+      ],
+      [
+        13.77,
+        15.52,
+        8.85,
+        10.4
+      ]
+    ],
+    "slits": [
+      [
+        4.85,
+        5.15,
+        1.45,
+        2.4
+      ],
+      [
+        14.55,
+        14.85,
+        1.45,
+        2.4
+      ]
+    ],
+    "side_door": [
+      40.3,
+      42.1,
+      0.32,
+      2.38
+    ],
+    "keys": [
+      40.6,
+      41.6,
+      9.0,
+      10.3
+    ],
+    "roof_line": [
+      9.8,
+      12.8,
+      0.275
+    ],
+    "plaque": [
+      0.98,
+      1.42
+    ]
   },
   "position": [
-    38.8,
+    0,
     0,
     0
   ],
@@ -27,13 +151,25 @@
     "claim": "c-color-walls"
   },
   "claims": [
+    "c-built",
+    "c-architect",
+    "c-style",
+    "c-footprint",
     "c-front-sizes",
-    "c-front-look",
+    "c-front-heights",
+    "c-entrance",
+    "c-inscription",
     "c-front-window",
-    "c-doors",
-    "c-frieze",
-    "c-ihs",
-    "c-hull",
+    "c-pylon-panels",
+    "c-gable",
+    "c-side-door",
+    "c-ihs-place",
+    "c-front-inside",
+    "c-color-bay",
+    "c-color-trim",
+    "c-color-green",
+    "c-color-glass",
+    "c-color-doors",
     "c-finish-walls",
     "c-color-walls"
   ]

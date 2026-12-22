@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-ceiling",
+  "attribute": "finish.ceiling",
+  "value": "plaster",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_loftwide_2010"
+  ],
+  "locator": null,
+  "method": "pale panels",
+  "derived_from": [],
+  "note": ""
+}

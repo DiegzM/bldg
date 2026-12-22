@@ -1,14 +1,15 @@
 {
   "id": "c-finish-floor",
   "attribute": "finish.floor",
-  "value": "marble",
-  "valid_from": 1952,
+  "value": "concrete",
+  "level": "inferred",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "santo_nave_2010",
-    "santo_doorway_2010",
-    "santo_southaisle_2010"
+    "santo_nave_2010"
   ],
-  "note": "Polished terrazzo; drawn with the marble surface, the nearest in the list."
+  "locator": null,
+  "method": "terrazzo (cement and stone chips); the nearest surface",
+  "derived_from": [],
+  "note": ""
 }

@@ -3,29 +3,122 @@
   "name": "Bell tower",
   "generator": "inca_tower",
   "params": {
-    "height": {
-      "claim": "c-tower-height"
-    }
+    "base": [
+      39.04,
+      43.25,
+      16.26,
+      19.57
+    ],
+    "base_top": 10.53,
+    "shaft": [
+      39.07,
+      42.9,
+      15.76,
+      19.54
+    ],
+    "pier": 0.78,
+    "recess": 0.32,
+    "salmon": 20.0,
+    "grille": [
+      21.25,
+      23.85,
+      1.5
+    ],
+    "lintel": 25.05,
+    "steps": [
+      [
+        20.6,
+        0.06
+      ],
+      [
+        22.2,
+        0.12
+      ]
+    ],
+    "pier_top": 25.43,
+    "crown": [
+      [
+        1.4,
+        25.2,
+        "#d3a08a"
+      ],
+      [
+        1.32,
+        25.55,
+        "#e9dccb"
+      ],
+      [
+        1.42,
+        25.9,
+        "#c08670"
+      ]
+    ],
+    "fin_top": 26.3,
+    "cross": [
+      29.4,
+      28.7,
+      1.0
+    ],
+    "slits": [
+      [
+        "E",
+        17.4,
+        17.2,
+        18.1
+      ],
+      [
+        "W",
+        17.87,
+        17.2,
+        18.1
+      ],
+      [
+        "N",
+        41.0,
+        12.75,
+        13.75
+      ]
+    ],
+    "base_slit": [
+      17.3,
+      17.64,
+      7.0,
+      8.0
+    ],
+    "door": [
+      40.2,
+      42.0,
+      0.32,
+      2.5,
+      0.75
+    ]
   },
   "position": [
-    38.9,
-    15.24,
+    0,
+    0,
     0
   ],
   "valid_from": 1952,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-tower"
+    "claim": "c-finish-walls"
   },
   "color": {
     "claim": "c-color-walls"
   },
   "claims": [
+    "c-built",
     "c-tower-place",
     "c-tower-look",
-    "c-tower-not-spire",
-    "c-finish-tower",
-    "c-color-walls",
-    "c-tower-height"
+    "c-tower-heights",
+    "c-tower-door",
+    "c-tower-west",
+    "c-color-trim",
+    "c-color-deep",
+    "c-color-piers",
+    "c-color-fins",
+    "c-color-doors",
+    "c-finish-walls",
+    "c-color-walls"
   ]
 }

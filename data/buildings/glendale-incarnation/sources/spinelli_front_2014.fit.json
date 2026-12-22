@@ -1,0 +1,121 @@
+{
+  "source": "spinelli_front_2014",
+  "image": "https://live.staticflickr.com/3931/15306194759_b7acb463e0_b.jpg",
+  "size_px": [
+    1024,
+    701
+  ],
+  "points": [
+    {
+      "px": [
+        260,
+        546
+      ],
+      "at": [
+        43.25,
+        0,
+        5.33
+      ],
+      "what": "low south block, top south-east corner"
+    },
+    {
+      "px": [
+        260,
+        677
+      ],
+      "at": [
+        43.25,
+        0,
+        0.3
+      ],
+      "what": "low south block, foot of its south-east corner"
+    },
+    {
+      "px": [
+        347.6,
+        377
+      ],
+      "at": [
+        43.25,
+        3.35,
+        11.93
+      ],
+      "what": "south pylon, top south corner"
+    },
+    {
+      "px": [
+        430.7,
+        377
+      ],
+      "at": [
+        43.25,
+        6.62,
+        11.93
+      ],
+      "what": "south pylon, top north corner"
+    },
+    {
+      "px": [
+        515.8,
+        341
+      ],
+      "at": [
+        42.9,
+        9.86,
+        13.45
+      ],
+      "what": "gable peak under the cross"
+    },
+    {
+      "px": [
+        600,
+        378.6
+      ],
+      "at": [
+        43.25,
+        13.1,
+        11.93
+      ],
+      "what": "north pylon, top south corner"
+    },
+    {
+      "px": [
+        680.6,
+        378.6
+      ],
+      "at": [
+        43.25,
+        16.26,
+        11.93
+      ],
+      "what": "north pylon, top north corner"
+    },
+    {
+      "px": [
+        767.7,
+        73
+      ],
+      "at": [
+        42.9,
+        19.54,
+        25.43
+      ],
+      "what": "tower, top of the north-east pier"
+    },
+    {
+      "px": [
+        431,
+        677
+      ],
+      "at": [
+        43.25,
+        6.62,
+        0.3
+      ],
+      "what": "south pylon's north edge at the platform"
+    }
+  ],
+  "note": "Straightened afterwards, and unevenly: one meter is 25.7 px below about 10 m but 23 px above, so no single camera fits it. Used for widths and for what the parts look like, not for the tower's heights.",
+  "level": true,
+  "eye": 1.6
+}

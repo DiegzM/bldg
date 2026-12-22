@@ -1,0 +1,19 @@
+{
+  "id": "c-floor",
+  "attribute": "nave.floor",
+  "value": "cream terrazzo in large squares, green and dark red border strips along the center aisle and the side aisles, a gold and red star let into the center aisle and a small medallion before the steps",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_nave_2010",
+    "santo_southaisle_2010",
+    "santo_doorway_2010",
+    "santo_sanctuary_2010",
+    "santo_loftwide_2010"
+  ],
+  "locator": null,
+  "method": "read in full-size crops; the aisle is 2.1 m wide between the outer strips and the star lies at x 22.5 (five 2010 inside photos solved together with shared unknown levels (12 runs with different lens assumptions))",
+  "derived_from": [],
+  "note": ""
+}

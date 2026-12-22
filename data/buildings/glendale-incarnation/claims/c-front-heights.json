@@ -1,0 +1,18 @@
+{
+  "id": "c-front-heights",
+  "attribute": "front.heights",
+  "value": "low block 5.33, pylons 11.93, hood soffit 10.52, gable shoulders 12.56 rising to 13.45, ringed cross to 14.6 m",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "cbl62_front_2008",
+    "locke_southeast_2017",
+    "santo_tower_2010",
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "four outside photos solved together by least squares against one set of points (3 px in 1000 for three of them, 6 for the street view of the front), with the plan held to the aerial and the county outline. Heights are above the Brand sidewalk.",
+  "derived_from": [],
+  "note": "The straight-on 2014 photo was stretched when it was straightened: its scale shrinks above about 10 m, so heights there come from the other photos"
+}

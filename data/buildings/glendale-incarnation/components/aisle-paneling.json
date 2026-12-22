@@ -1,42 +1,81 @@
 {
   "id": "aisle-paneling",
-  "name": "Wood paneling on the aisle walls",
-  "generator": "fittings",
+  "name": "Wood paneling in the aisles",
+  "generator": "inca_paneling",
   "params": {
-    "items": [
-      {
-        "box": [
-          22.6,
-          0.8,
-          0,
-          38.8,
-          0.8200000000000001,
-          2.45
-        ],
-        "mat": "#8a5a36"
-      },
-      {
-        "box": [
-          25.7,
-          18.92,
-          0,
-          38.85,
-          18.94,
-          2.45
-        ],
-        "mat": "#8a5a36"
-      }
-    ]
+    "runs": [
+      [
+        "N",
+        0.78,
+        24.0,
+        26.58
+      ],
+      [
+        "N",
+        0.78,
+        29.62,
+        32.08
+      ],
+      [
+        "N",
+        0.78,
+        35.12,
+        38.7
+      ],
+      [
+        "S",
+        19.0,
+        24.0,
+        27.18
+      ],
+      [
+        "S",
+        19.0,
+        30.22,
+        33.25
+      ]
+    ],
+    "vents": [
+      [
+        "N",
+        0.78,
+        25.3
+      ],
+      [
+        "N",
+        0.78,
+        30.85
+      ],
+      [
+        "S",
+        19.0,
+        25.6
+      ],
+      [
+        "S",
+        19.0,
+        31.7
+      ]
+    ],
+    "z0": 0.3,
+    "z1": 2.6
   },
   "position": [
     0,
     0,
     0
   ],
-  "valid_from": 1978,
+  "valid_from": 1986,
   "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
   "claims": [
-    "c-paneling"
-  ],
-  "replaces": "aisle-dado-1952"
+    "c-paneling",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
 }

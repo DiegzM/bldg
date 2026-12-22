@@ -7,25 +7,36 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Darren Spinelli",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
+    "lat": 34.158537,
+    "lon": -118.256473,
+    "heading_deg": 28,
     "shows": "outside from high in the south-west: south side and roofs",
     "approximate": true,
     "model": {
       "at": [
-        -11.478,
-        -65.294,
-        24.795
+        -70.652,
+        -119.337,
+        23.28
       ],
       "look": [
-        27.718,
-        9.473,
-        10.612
+        19.144,
+        3.139,
+        13.096
       ],
-      "fov": 24.821
+      "fov": 13.838,
+      "size_px": [
+        1024,
+        683
+      ],
+      "residual_px": 3.7,
+      "quality": "rough"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "8995a1861b3338f57e18392540e3b9bdb42732a6a035f633fe69995aa7201889",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

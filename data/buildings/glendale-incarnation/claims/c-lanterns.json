@@ -1,13 +1,19 @@
 {
   "id": "c-lanterns",
-  "attribute": "inside.lanterns",
-  "value": "long iron pendants with a stepped open spire and three shallow glass bowls, hung in line with the piers near each wall",
-  "valid_from": 1952,
+  "attribute": "lanterns",
+  "value": "iron lanterns hung by chains in line with the frames, bowls about 4.6 m above the floor: a pointed cap with a small cross, a tall spire of four rods with looped cages, a square of brackets with four glowing bowls under dark domed caps; bowl lamps in the aisles and wings",
+  "level": "inferred",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "santo_lanterns_2010",
     "santo_nave_2010",
+    "santo_altarview_2010",
+    "santo_sanctuary_2010",
     "santo_loftwide_2010"
-  ]
+  ],
+  "locator": null,
+  "method": "height and place back-projected in two photos, corrected for the stretch in c-floor-level (about 4.9 m above the sidewalk)",
+  "derived_from": [],
+  "note": ""
 }

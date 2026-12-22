@@ -1,0 +1,15 @@
+{
+  "id": "c-color-organ",
+  "attribute": "color.organ",
+  "value": "#b9b4a8",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_altarview_2010"
+  ],
+  "locator": null,
+  "method": "read from the photo, by eye",
+  "derived_from": [],
+  "note": ""
+}

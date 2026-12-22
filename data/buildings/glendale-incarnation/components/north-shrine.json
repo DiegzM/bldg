@@ -1,0 +1,33 @@
+{
+  "id": "north-shrine",
+  "name": "North side altar",
+  "generator": "inca_shrine",
+  "params": {
+    "x": 7.6,
+    "y": 19.6,
+    "floor": 0.3,
+    "z": 4.75,
+    "statue": 2.7,
+    "squares": [
+      16.7,
+      22.85
+    ],
+    "tone": "#6d4a35"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-built",
+    "c-side-altars",
+    "c-north-side",
+    "c-color-plaster"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-color-pier-wood",
+  "attribute": "color.pier_wood",
+  "value": "#c49a7c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_southaisle_2010",
+    "santo_aisle_2010",
+    "santo_nave_2010"
+  ],
+  "locator": null,
+  "method": "pinkish tan wood (#4b3933 in shade); lightened to match the lit piers in the straight nave view",
+  "derived_from": [],
+  "note": ""
+}

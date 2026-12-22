@@ -7,7 +7,7 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Darren Spinelli",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
     "lat": 34.160056,
     "lon": -118.2554,
@@ -16,17 +16,32 @@
     "approximate": true,
     "model": {
       "at": [
-        343.3,
-        9.68,
-        12.38
+        53.856,
+        9.291,
+        1.6
       ],
       "look": [
-        43.3,
-        9.68,
-        12.38
+        43.205,
+        9.582,
+        1.6
       ],
-      "fov": 5.178
+      "fov": 104.067,
+      "shift": [
+        0.0,
+        0.4187
+      ],
+      "size_px": [
+        1024,
+        701
+      ],
+      "residual_px": 6.8,
+      "quality": "rough"
     }
   },
-  "note": "The photo is perspective-corrected (parallel verticals); its model camera is a distant narrow one that reproduces its flat scale."
+  "note": "The photo is perspective-corrected (parallel verticals); its model camera is a distant narrow one that reproduces its flat scale, right only for the front plane. It was taken from about 36 m at eye level (the tower's south face shows 0.58 m wide): to judge depth, render a level camera at [79.6, 9.68, 1.6] looking west, vertical fov 68.8 at 1024x1278, and compare its top 701 rows.",
+  "fail_count": 0,
+  "sha256": "3f374e9d0a95d1481c291f72358207b000ad6a1d8b935357a0fcfff6f1b843e3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

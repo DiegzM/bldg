@@ -1,0 +1,16 @@
+{
+  "id": "c-gutters",
+  "attribute": "roofs.eaves",
+  "value": "cream eave boards with gutters along the sides and cream boards up the west gables",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "locke_southeast_2017"
+  ],
+  "locator": null,
+  "method": "read in crops; downpipes are not drawn",
+  "derived_from": [],
+  "note": ""
+}

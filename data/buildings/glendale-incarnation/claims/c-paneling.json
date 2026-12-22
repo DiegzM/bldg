@@ -1,13 +1,16 @@
 {
   "id": "c-paneling",
-  "attribute": "inside.paneling",
-  "value": "wood paneling covered the chipped plaster along the aisle walls under Msgr. O'Brien (1972-86)",
-  "valid_from": 1978,
+  "attribute": "paneling",
+  "value": "1972-1986",
+  "level": "bracketed",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "parish_history",
     "santo_southaisle_2010"
   ],
-  "note": "The year 1978 is a placeholder inside 1972-86."
+  "locator": "1972-86: paneling over the plaster; seen in 2010",
+  "method": null,
+  "derived_from": [],
+  "note": "Flat oak paneling about 2.3 m tall in the aisles, lower in the wings under the saints' windows, with low heating grilles; drawn from 1986"
 }

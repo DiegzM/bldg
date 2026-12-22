@@ -1,0 +1,16 @@
+{
+  "id": "c-color-piers",
+  "attribute": "color.tower_piers",
+  "value": "#d6b49f",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_towertop_2014",
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "sampled on the 2014 front (#8e725f, the tower in cloud shadow, base #97887b against the same stucco's #e4dbcf) and scaled back",
+  "derived_from": [],
+  "note": ""
+}

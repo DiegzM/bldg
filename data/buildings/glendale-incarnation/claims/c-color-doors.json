@@ -1,0 +1,15 @@
+{
+  "id": "c-color-doors",
+  "attribute": "color.doors",
+  "value": "#6b3f22",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doors_2010"
+  ],
+  "locator": null,
+  "method": "sampled (#492912), lifted for the HDR",
+  "derived_from": [],
+  "note": ""
+}

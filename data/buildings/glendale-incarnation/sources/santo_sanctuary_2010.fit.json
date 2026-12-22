@@ -1,0 +1,73 @@
+{
+  "source": "santo_sanctuary_2010",
+  "image": "https://live.staticflickr.com/8077/8359681572_b3c0fe07fd_b.jpg",
+  "size_px": [
+    687,
+    1023
+  ],
+  "points": [
+    {
+      "px": [
+        302.5,
+        89.2
+      ],
+      "at": [
+        12.4,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 12.4, underside at the ridge"
+    },
+    {
+      "px": [
+        270.8,
+        6.7
+      ],
+      "at": [
+        17.4,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 17.4, underside at the ridge"
+    },
+    {
+      "px": [
+        320.8,
+        200.0
+      ],
+      "at": [
+        7.25,
+        9.8,
+        11.2
+      ],
+      "what": "sanctuary opening, peak"
+    },
+    {
+      "px": [
+        95.0,
+        272.5
+      ],
+      "at": [
+        7.25,
+        4.72,
+        9.65
+      ],
+      "what": "sanctuary opening, south shoulder"
+    },
+    {
+      "px": [
+        555.8,
+        268.3
+      ],
+      "at": [
+        7.25,
+        14.88,
+        9.65
+      ],
+      "what": "sanctuary opening, north shoulder"
+    }
+  ],
+  "note": "From the loft, a longer lens. Five points nearly in one plane, so the eye height is fixed at 6 m, about where the loft-side photo's camera stood; it then falls just behind the rail.",
+  "roll": true,
+  "eye": 6.0
+}

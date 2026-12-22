@@ -1,0 +1,18 @@
+{
+  "id": "c-ceiling",
+  "attribute": "nave.ceiling",
+  "value": "a straight gabled ceiling following the roof, no flat middle: pale panels in a grid of wood ribs, about 10.85 m at the walls and 12.5 m at the ridge",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_nave_2010",
+    "santo_loftwide_2010",
+    "santo_loftside_2010",
+    "santo_sanctuary_2010"
+  ],
+  "locator": null,
+  "method": "four 2010 inside photos solved together against the plan from the aerial (2 to 10 px in 1024); the ribs counted in the loft photo (about four across and five along in each bay of a slope)",
+  "derived_from": [],
+  "note": "Runs 1-4 drew it canted with a flat middle; the ribs run straight to the ridge in the photos"
+}

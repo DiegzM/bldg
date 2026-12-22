@@ -1,0 +1,844 @@
+{
+  "unknowns": {
+    "floor": {
+      "start": 0.3,
+      "near": [
+        0.3,
+        0.1
+      ],
+      "what": "a visitor says the floor is level with the front platform"
+    },
+    "sanctuary_floor": {
+      "start": 0.5
+    },
+    "aisle": {
+      "start": 1.2
+    },
+    "panel_top": {
+      "start": 2
+    },
+    "top_stripe": {
+      "start": 2.4
+    },
+    "low_stripe": {
+      "start": 0.8
+    },
+    "crucifix_top": {
+      "start": 5.9
+    },
+    "crucifix_foot": {
+      "start": 3.4
+    },
+    "opening_peak": {
+      "start": 11
+    },
+    "opening_shoulder": {
+      "start": 9.5
+    },
+    "ridge": {
+      "start": 12.2,
+      "near": [
+        12.2,
+        0.5
+      ]
+    },
+    "beam_foot": {
+      "start": 4.4
+    },
+    "recess_shoulder": {
+      "start": 7.7
+    },
+    "recess_peak": {
+      "start": 8.4
+    },
+    "frame_top": {
+      "start": 6.4
+    }
+  },
+  "points": {
+    "south wall, window head at x 30.67": [
+      30.67,
+      3.75,
+      9.83
+    ],
+    "south wall, window head at x 29.33": [
+      29.33,
+      3.75,
+      9.83
+    ],
+    "south wall, window head at x 25.65": [
+      25.65,
+      3.75,
+      9.83
+    ],
+    "south wall, window head at x 24.3": [
+      24.3,
+      3.75,
+      9.83
+    ],
+    "north wall, window head at x 29.33": [
+      29.33,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 30.67": [
+      30.67,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 24.3": [
+      24.3,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 25.65": [
+      25.65,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 19.25": [
+      19.25,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 20.55": [
+      20.55,
+      15.86,
+      9.83
+    ],
+    "frame at x 27.5, underside at the ridge": [
+      27.5,
+      9.8,
+      "ridge"
+    ],
+    "frame at x 22.45, underside at the ridge": [
+      22.45,
+      9.8,
+      "ridge"
+    ],
+    "frame at x 17.4, underside at the ridge": [
+      17.4,
+      9.8,
+      "ridge"
+    ],
+    "frame at x 12.4, underside at the ridge": [
+      12.4,
+      9.8,
+      "ridge"
+    ],
+    "sanctuary opening, peak": [
+      7.25,
+      9.8,
+      "opening_peak"
+    ],
+    "sanctuary opening, south shoulder": [
+      7.25,
+      4.72,
+      "opening_shoulder"
+    ],
+    "sanctuary opening, north shoulder": [
+      7.25,
+      14.88,
+      "opening_shoulder"
+    ],
+    "south beam, underside at x 27.5": [
+      27.5,
+      3.75,
+      "beam_foot"
+    ],
+    "north beam, underside at x 27.5": [
+      27.5,
+      15.86,
+      "beam_foot"
+    ],
+    "south beam, underside at x 22.45": [
+      22.45,
+      3.75,
+      "beam_foot"
+    ],
+    "south wall, foot of the paneling": [
+      null,
+      0.75,
+      "floor"
+    ],
+    "north wall, foot of the paneling": [
+      null,
+      19.03,
+      "floor"
+    ],
+    "south wall, top of the paneling": [
+      null,
+      0.75,
+      "panel_top"
+    ],
+    "north wall, top of the paneling": [
+      null,
+      19.03,
+      "panel_top"
+    ],
+    "aisle stripe, south edge": [
+      null,
+      "9.8 - aisle",
+      "floor"
+    ],
+    "aisle stripe, north edge": [
+      null,
+      "9.8 + aisle",
+      "floor"
+    ],
+    "top wall stripe": [
+      1.98,
+      4.4,
+      "top_stripe"
+    ],
+    "lower wall stripe": [
+      1.98,
+      4.4,
+      "low_stripe"
+    ],
+    "sanctuary floor at the back wall": [
+      1.98,
+      4.4,
+      "sanctuary_floor"
+    ],
+    "crucifix, top": [
+      2.17,
+      9.8,
+      "crucifix_top"
+    ],
+    "crucifix, foot": [
+      2.17,
+      9.8,
+      "crucifix_foot"
+    ],
+    "south wall, window head at x 14.2": [
+      14.2,
+      3.75,
+      9.83
+    ],
+    "north wall, window head at x 14.2": [
+      14.2,
+      15.86,
+      9.83
+    ],
+    "screen recess, peak": [
+      2.48,
+      9.8,
+      "recess_peak"
+    ],
+    "screen recess, south shoulder": [
+      2.48,
+      7.76,
+      "recess_shoulder"
+    ],
+    "screen recess, north shoulder": [
+      2.48,
+      11.84,
+      "recess_shoulder"
+    ],
+    "marble frame, top south corner": [
+      2.15,
+      8.77,
+      "frame_top"
+    ],
+    "marble frame, top north corner": [
+      2.15,
+      10.84,
+      "frame_top"
+    ],
+    "north wall, window head at x 20.57": [
+      20.57,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 19.23": [
+      19.23,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 15.52": [
+      15.52,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 24.33": [
+      24.33,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 25.67": [
+      25.67,
+      15.86,
+      9.83
+    ],
+    "north wall, window head at x 34.3": [
+      34.3,
+      15.86,
+      9.83
+    ],
+    "frame at x 32.5, underside at the ridge": [
+      32.5,
+      9.8,
+      "ridge"
+    ],
+    "north beam, underside at x 32.5": [
+      32.5,
+      15.86,
+      "beam_foot"
+    ]
+  },
+  "photos": {
+    "santo_loftwide_2010": {
+      "size_px": [
+        1024,
+        680
+      ],
+      "px": {
+        "south wall, window head at x 30.67": [
+          248.7,
+          98.7
+        ],
+        "south wall, window head at x 29.33": [
+          291.3,
+          130.7
+        ],
+        "south wall, window head at x 25.65": [
+          351.3,
+          202.0
+        ],
+        "south wall, window head at x 24.3": [
+          368.0,
+          217.3
+        ],
+        "north wall, window head at x 29.33": [
+          819.3,
+          138.7
+        ],
+        "north wall, window head at x 30.67": [
+          882.0,
+          103.3
+        ],
+        "north wall, window head at x 24.3": [
+          706.7,
+          220.0
+        ],
+        "north wall, window head at x 25.65": [
+          731.3,
+          203.3
+        ],
+        "north wall, window head at x 19.25": [
+          653.3,
+          252.0
+        ],
+        "north wall, window head at x 20.55": [
+          665.3,
+          246.7
+        ],
+        "frame at x 27.5, underside at the ridge": [
+          548.0,
+          78.7
+        ],
+        "frame at x 22.45, underside at the ridge": [
+          533.3,
+          166.7
+        ],
+        "frame at x 17.4, underside at the ridge": [
+          526.7,
+          212.0
+        ],
+        "frame at x 12.4, underside at the ridge": [
+          524.0,
+          238.7
+        ],
+        "sanctuary opening, peak": [
+          522.0,
+          268.7
+        ],
+        "sanctuary opening, south shoulder": [
+          450.7,
+          293.3
+        ],
+        "sanctuary opening, north shoulder": [
+          586.7,
+          292.0
+        ],
+        "south beam, underside at x 27.5": [
+          308.0,
+          378.7
+        ],
+        "north beam, underside at x 27.5": [
+          793.3,
+          373.3
+        ],
+        "south beam, underside at x 22.45": [
+          372.0,
+          368.0
+        ],
+        "south wall, foot of the paneling": [
+          [
+            218,
+            582
+          ],
+          [
+            250,
+            555
+          ],
+          [
+            300,
+            513
+          ]
+        ],
+        "north wall, foot of the paneling": [
+          [
+            806,
+            518
+          ],
+          [
+            870,
+            561
+          ],
+          [
+            958,
+            618
+          ]
+        ],
+        "south wall, top of the paneling": [
+          [
+            10,
+            570
+          ],
+          [
+            250,
+            468
+          ]
+        ],
+        "north wall, top of the paneling": [
+          [
+            806,
+            446
+          ],
+          [
+            880,
+            468
+          ]
+        ],
+        "aisle stripe, south edge": [
+          [
+            515,
+            560
+          ],
+          [
+            524,
+            660
+          ]
+        ],
+        "aisle stripe, north edge": [
+          [
+            600,
+            560
+          ],
+          [
+            634,
+            660
+          ]
+        ]
+      },
+      "roll": true,
+      "stretch": "santo"
+    },
+    "santo_loft_2010": {
+      "size_px": [
+        1024,
+        789
+      ],
+      "px": {
+        "south wall, window head at x 30.67": [
+          49.2,
+          61.5
+        ],
+        "south wall, window head at x 29.33": [
+          76.9,
+          76.9
+        ],
+        "south wall, window head at x 25.65": [
+          204.6,
+          163.1
+        ],
+        "south wall, window head at x 24.3": [
+          239.2,
+          180.0
+        ],
+        "north wall, window head at x 24.3": [
+          743.1,
+          175.4
+        ],
+        "north wall, window head at x 25.65": [
+          770.0,
+          156.2
+        ],
+        "north wall, window head at x 19.25": [
+          685.4,
+          230.8
+        ],
+        "north wall, window head at x 20.55": [
+          698.5,
+          224.6
+        ],
+        "frame at x 22.45, underside at the ridge": [
+          500.0,
+          107.7
+        ],
+        "frame at x 17.4, underside at the ridge": [
+          503.8,
+          175.4
+        ],
+        "frame at x 12.4, underside at the ridge": [
+          505.4,
+          215.4
+        ],
+        "sanctuary opening, peak": [
+          513.8,
+          269.2
+        ],
+        "sanctuary opening, south shoulder": [
+          413.1,
+          300.0
+        ],
+        "sanctuary opening, north shoulder": [
+          611.5,
+          298.5
+        ]
+      },
+      "fov": [
+        67,
+        90
+      ],
+      "roll": true,
+      "stretch": "santo"
+    },
+    "santo_sanctuary_2010": {
+      "size_px": [
+        687,
+        1023
+      ],
+      "px": {
+        "frame at x 12.4, underside at the ridge": [
+          302.5,
+          89.2
+        ],
+        "frame at x 17.4, underside at the ridge": [
+          270.8,
+          6.7
+        ],
+        "sanctuary opening, peak": [
+          320.8,
+          200.0
+        ],
+        "sanctuary opening, south shoulder": [
+          95.0,
+          272.5
+        ],
+        "sanctuary opening, north shoulder": [
+          555.8,
+          268.3
+        ],
+        "top wall stripe": [
+          [
+            130,
+            588
+          ]
+        ],
+        "lower wall stripe": [
+          [
+            130,
+            650
+          ]
+        ],
+        "sanctuary floor at the back wall": [
+          [
+            130,
+            695
+          ]
+        ],
+        "crucifix, top": [
+          [
+            342,
+            453
+          ]
+        ],
+        "crucifix, foot": [
+          [
+            342,
+            552
+          ]
+        ],
+        "aisle stripe, south edge": [
+          [
+            147,
+            960
+          ],
+          [
+            219,
+            860
+          ]
+        ]
+      },
+      "roll": true,
+      "stretch": "santo"
+    },
+    "santo_nave_2010": {
+      "size_px": [
+        1024,
+        680
+      ],
+      "px": {
+        "frame at x 17.4, underside at the ridge": [
+          528.7,
+          43.3
+        ],
+        "frame at x 12.4, underside at the ridge": [
+          528.7,
+          103.3
+        ],
+        "sanctuary opening, peak": [
+          528.7,
+          166.7
+        ],
+        "sanctuary opening, south shoulder": [
+          430.0,
+          196.7
+        ],
+        "sanctuary opening, north shoulder": [
+          628.0,
+          196.7
+        ],
+        "south wall, window head at x 14.2": [
+          374.7,
+          141.3
+        ],
+        "north wall, window head at x 14.2": [
+          684.0,
+          141.3
+        ],
+        "north wall, top of the paneling": [
+          [
+            890.9,
+            299.0
+          ],
+          [
+            1008.6,
+            312.3
+          ]
+        ],
+        "south wall, top of the paneling": [
+          [
+            51.2,
+            311.3
+          ]
+        ],
+        "aisle stripe, south edge": [
+          [
+            358.4,
+            624.6
+          ],
+          [
+            462.8,
+            460.8
+          ]
+        ],
+        "aisle stripe, north edge": [
+          [
+            677.9,
+            624.6
+          ],
+          [
+            588.8,
+            460.8
+          ]
+        ],
+        "crucifix, top": [
+          [
+            526.3,
+            287.7
+          ]
+        ],
+        "crucifix, foot": [
+          [
+            526.3,
+            324.6
+          ]
+        ]
+      },
+      "roll": true,
+      "stretch": "santo"
+    },
+    "santo_doorway_2010": {
+      "size_px": [
+        1024,
+        680
+      ],
+      "px": {
+        "sanctuary opening, peak": [
+          513.9,
+          142.8
+        ],
+        "sanctuary opening, south shoulder": [
+          408.3,
+          174.7
+        ],
+        "sanctuary opening, north shoulder": [
+          618.9,
+          176
+        ],
+        "screen recess, peak": [
+          513.9,
+          215
+        ],
+        "screen recess, south shoulder": [
+          476.4,
+          229.7
+        ],
+        "screen recess, north shoulder": [
+          552.2,
+          228.9
+        ],
+        "marble frame, top south corner": [
+          495.3,
+          253
+        ],
+        "marble frame, top north corner": [
+          532.8,
+          253
+        ],
+        "frame at x 12.4, underside at the ridge": [
+          513.9,
+          80.8
+        ],
+        "north wall, window head at x 20.57": [
+          713.9,
+          62.8
+        ],
+        "north wall, window head at x 19.23": [
+          701.4,
+          74.7
+        ],
+        "north wall, window head at x 15.52": [
+          668.9,
+          128.3
+        ],
+        "top wall stripe": [
+          [
+            413,
+            331
+          ]
+        ],
+        "sanctuary floor at the back wall": [
+          [
+            413,
+            371
+          ]
+        ],
+        "crucifix, top": [
+          [
+            514,
+            271
+          ]
+        ],
+        "crucifix, foot": [
+          [
+            514,
+            316
+          ]
+        ],
+        "aisle stripe, south edge": [
+          [
+            351,
+            560
+          ],
+          [
+            430,
+            470
+          ]
+        ],
+        "aisle stripe, north edge": [
+          [
+            612,
+            560
+          ],
+          [
+            575,
+            470
+          ]
+        ]
+      },
+      "fov": [
+        58,
+        62
+      ],
+      "roll": true,
+      "stretch": "santo"
+    },
+    "santo_loftside_2010": {
+      "size_px": [
+        680,
+        1024
+      ],
+      "px": {
+        "north wall, window head at x 29.33": [
+          453,
+          385.6
+        ],
+        "north wall, window head at x 30.67": [
+          492.5,
+          375
+        ],
+        "north wall, window head at x 24.33": [
+          359.4,
+          415
+        ],
+        "north wall, window head at x 25.67": [
+          382.5,
+          409
+        ],
+        "north wall, window head at x 19.23": [
+          301,
+          434
+        ],
+        "north wall, window head at x 20.57": [
+          315.6,
+          431
+        ],
+        "north wall, window head at x 34.3": [
+          625,
+          331
+        ],
+        "frame at x 32.5, underside at the ridge": [
+          387.5,
+          170
+        ],
+        "frame at x 27.5, underside at the ridge": [
+          278,
+          285.6
+        ],
+        "frame at x 22.45, underside at the ridge": [
+          212.5,
+          347
+        ],
+        "north beam, underside at x 32.5": [
+          554,
+          550.6
+        ],
+        "north beam, underside at x 27.5": [
+          412.5,
+          541
+        ]
+      },
+      "roll": true,
+      "stretch": "santo"
+    }
+  },
+  "check": [
+    "santo_loftside_2010"
+  ],
+  "note": "Heights inside above the Brand sidewalk; x, y and the window heads come from the outside. Written after run 5 from its readings. The photos are by one photographer and share one stretch here: with it they cannot tell the floor's height by themselves, so the visitor's word sets it. Without `stretch` and `near` they put the floor near -1.0 m."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "air_2026",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "title": "Esri World Imagery (Nearmap): the church from above, 2026",
+  "kind": "photo",
+  "date": "2026-04-09",
+  "date_basis": "capture date in the service metadata",
+  "note": "About 7 cm a pixel, stated accuracy 0.26 m. Read with the county outline to get every wall and roof line on the plan",
+  "publisher": "Esri",
+  "status": "ok",
+  "view": {
+    "lat": 34.160066,
+    "lon": -118.255576,
+    "heading_deg": 0,
+    "shows": "from above, straight down: all the roofs and the yard at the back",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "03417316c9eca89a8dfd3a3889e0f45a9687e54c1bfd2bcd796bafe077e338db",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
+}

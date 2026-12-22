@@ -7,12 +7,18 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Darren Spinelli",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
     "lat": 34.160056,
     "lon": -118.2554,
     "heading_deg": 270,
-    "shows": "outside, a carved panel of crossed keys",
+    "shows": "outside, the carved papal arms (two-barred cross over crossed keys) high on the south pylon's south face",
     "approximate": true
-  }
+  },
+  "note": "Placed by the 2008 front photo, which shows the same narrow panel high on the south pylon's south face.",
+  "fail_count": 0,
+  "sha256": "1fb43b096618e019ddfc8940a8198a0f96137e14905977c5d9e2d86167ca5cf4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

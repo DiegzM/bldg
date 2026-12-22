@@ -8,24 +8,30 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
+    "lat": 34.160067,
+    "lon": -118.255675,
     "heading_deg": 270,
     "shows": "inside, the crucifix on gold mosaic and the Chi-Rho above",
     "approximate": true,
     "model": {
       "at": [
-        -0.8,
+        4.6,
         9.8,
-        1.6
+        2.68
       ],
       "look": [
-        -6.8,
+        2.1,
         9.8,
-        6
-      ]
+        5.05
+      ],
+      "fov": 70
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "4852c0e313c1b9b9dc1746d7f01e027a187130640b07a578b5aa58920b18cdfd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

@@ -8,24 +8,37 @@
   "date_basis": "date on the file page",
   "author": "Cbl62",
   "publisher": "Wikimedia Commons",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
+    "lat": 34.15982,
+    "lon": -118.254976,
+    "heading_deg": 307,
     "shows": "outside, the Brand front",
     "approximate": true,
     "model": {
       "at": [
-        78.2,
-        9.8,
-        1.6
+        70.183,
+        -10.459,
+        1.752
       ],
       "look": [
-        43.2,
-        9.8,
-        10
-      ]
+        42.273,
+        8.844,
+        11.563
+      ],
+      "fov": 38.306,
+      "roll_deg": 2.42,
+      "size_px": [
+        1920,
+        2356
+      ],
+      "residual_px": 14.9,
+      "quality": "rough"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "442480d427099c0d8ba060369ea9b0cfc9699c2fb1b5c05e36a0432c87c1c525",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

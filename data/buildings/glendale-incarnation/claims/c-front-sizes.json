@@ -1,16 +1,19 @@
 {
   "id": "c-front-sizes",
-  "attribute": "front.sizes_m",
-  "value": "widths south to north: low block 3.33, pylon 2.8, bay 7.0, pylon 2.8 (partly behind the tower), tower 4.4; heights: low block 4.7, pylons 11.2, bay 11.9, gable peak 12.6, tower base block 10.15",
-  "valid_from": 1952,
-  "valid_to": null,
+  "attribute": "front.widths",
+  "value": "south to north: low block 3.35, south pylon 3.27, window bay 6.48, north pylon 3.16 m, all on the line x 43.25; the tower base 3.31 beyond",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
     "spinelli_front_2014",
-    "spinelli_frontup_2014"
+    "cbl62_front_2008",
+    "air_2026",
+    "air_2024",
+    "la_county_2017"
   ],
-  "method": "read off a pixel grid on the straight-on 2014 photo, scaled by the county outline's 19.64 m front (south block's outer corner to the tower's north face, 506 px): 0.0387 m per pixel",
-  "derived_from": [
-    "c-footprint"
-  ]
+  "locator": null,
+  "method": "widths from the straight-on 2014 photo scaled to the outline; the aerial agrees within 0.2 m",
+  "derived_from": [],
+  "note": ""
 }

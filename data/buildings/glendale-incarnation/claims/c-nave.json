@@ -1,0 +1,21 @@
+{
+  "id": "c-nave",
+  "attribute": "nave.walls",
+  "value": "hull 12.9 m wide outside (y 3.35 to 16.26), nave x 6.85 to 38.75, walls 0.4 m; eaves 10.92 m, ridge 12.8 m",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "locke_southeast_2017",
+    "cbl62_side_2008",
+    "cbl62_front_2008",
+    "air_2026",
+    "air_2024",
+    "la_county_2017"
+  ],
+  "locator": null,
+  "method": "four outside photos solved together by least squares against one set of points (3 px in 1000 for three of them, 6 for the street view of the front), with the plan held to the aerial and the county outline; wall thickness from the depth of the window reveals. Heights are above the Brand sidewalk.",
+  "derived_from": [],
+  "note": ""
+}

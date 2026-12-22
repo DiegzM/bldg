@@ -1,0 +1,16 @@
+{
+  "id": "c-color-ceiling",
+  "attribute": "color.ceiling",
+  "value": "#ece5cf",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_nave_2010",
+    "santo_loftwide_2010"
+  ],
+  "locator": null,
+  "method": "pale panels",
+  "derived_from": [],
+  "note": ""
+}

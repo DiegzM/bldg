@@ -1,0 +1,18 @@
+{
+  "id": "c-clerestory-inside",
+  "attribute": "nave.clerestory",
+  "value": "a lit cove ledge along the beams, rough plaster panels beside each window pair, salmon returns, two fleur-de-lis tiles over the sanctuary opening",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_loftwide_2010",
+    "santo_loft_2010",
+    "santo_lanterns_2010",
+    "santo_sanctuary_2010"
+  ],
+  "locator": null,
+  "method": "seen in all four; sizes from the solved inside cameras",
+  "derived_from": [],
+  "note": ""
+}

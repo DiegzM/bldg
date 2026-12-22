@@ -1,0 +1,18 @@
+{
+  "id": "c-rooms",
+  "attribute": "west_rooms",
+  "value": "one-storey flat-roofed rooms wrapped round the sanctuary, x 0.03 to 7.25, y -1.67 to 23.5, parapet 3.85 m, a lower strip along the north (to y 25.43) and a small housing on the north roof",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "air_2024",
+    "air_2026",
+    "la_county_2017"
+  ],
+  "locator": null,
+  "method": "four outside photos solved together by least squares against one set of points (3 px in 1000 for three of them, 6 for the street view of the front), with the plan held to the aerial and the county outline; the strip and housing from the aerials only, their heights judged from the shadows",
+  "derived_from": [],
+  "note": "Taken to be sacristies; the inside is unknown and drawn empty"
+}

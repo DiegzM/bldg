@@ -8,25 +8,37 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
+    "lat": 34.160067,
+    "lon": -118.255421,
     "heading_deg": 270,
     "shows": "inside from the back pews, down the nave",
     "approximate": true,
     "model": {
       "at": [
-        39.6,
-        9.85,
-        1.25
+        36.514,
+        9.934,
+        1.95
       ],
       "look": [
-        0,
-        9.85,
-        1.25
+        11.364,
+        9.159,
+        2.179
       ],
-      "fov": 86.0
+      "fov": 61.571,
+      "roll_deg": 0.577,
+      "size_px": [
+        1024,
+        680
+      ],
+      "residual_px": 2.1,
+      "quality": "good"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "4b0c51439f32b20a6dd2aa0fc68f1e488767d59163be9ac2c28b7a3179f41818",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

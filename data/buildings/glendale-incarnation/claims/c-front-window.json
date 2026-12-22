@@ -1,17 +1,18 @@
 {
   "id": "c-front-window",
   "attribute": "front.window",
-  "value": "three flat-topped lancets of stained glass about 3.2 m across, from about 4.6 to 9.9 m, set about 1.4 m back from the pylons' faces",
-  "valid_from": 1952,
-  "valid_to": null,
+  "value": "three lancets 0.92 m wide between salmon mullions 0.25 m wide that stand out as fins, leaded grey glass 5.75 to 10.35 m over a salmon apron, set 1.4 m deep in a bay whose side walls splay back to it; five bronze-green tiles each side, fleur-de-lis and leaf by turns; three lights in the soffit",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
     "spinelli_front_2014",
     "spinelli_frontup_2014",
-    "santo_altarview_2010"
+    "cbl62_front_2008",
+    "flickr_christmas_2014"
   ],
-  "method": "read off a pixel grid on the straight-on 2014 photo, scaled by the county outline's 19.64 m front (south block's outer corner to the tower's north face, 506 px): 0.0387 m per pixel",
-  "derived_from": [
-    "c-front-look"
-  ]
+  "locator": null,
+  "method": "widths and tile places from the straight-on 2014 photo scaled to the outline; depth judged from the oblique front photos",
+  "derived_from": [],
+  "note": ""
 }

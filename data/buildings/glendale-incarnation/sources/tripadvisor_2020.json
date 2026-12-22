@@ -8,5 +8,6 @@
   "date_basis": "review date shown in search results",
   "author": "permia",
   "publisher": "Tripadvisor",
-  "status": "unchecked"
+  "status": "blocked",
+  "last_checked": "2026-12-21"
 }

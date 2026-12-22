@@ -1,0 +1,15 @@
+{
+  "id": "c-entry-steps",
+  "attribute": "entries.steps",
+  "value": "no steps inside the entries: the floor runs in level from the platform at the Brand doors and the two side entries",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "first-hand account of a visitor who has been inside (2026, no link), for the front doors; the side entries are taken to be the same",
+  "derived_from": [
+    "c-floor-level"
+  ],
+  "note": "Run 5 first drew nine steps down here, worked out from the inside photos alone"
+}

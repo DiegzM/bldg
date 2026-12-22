@@ -1,0 +1,23 @@
+{
+  "id": "air_2020",
+  "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/11135/{level}/{row}/{col}",
+  "title": "Esri World Imagery Wayback, release 2020-06-10: the church from above",
+  "kind": "photo",
+  "date": "2020-06-10",
+  "date_basis": "release date of the archive layer; the picture itself may be older",
+  "note": "The same roofs",
+  "publisher": "Esri",
+  "status": "ok",
+  "view": {
+    "lat": 34.160066,
+    "lon": -118.255576,
+    "heading_deg": 0,
+    "shows": "from above, straight down: all the roofs and the yard at the back",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "6bf1a69cadd0c4f2a677d1436dd4e9737fa3ffb1b7e0ebaad50c234ac82aef6c",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
+}

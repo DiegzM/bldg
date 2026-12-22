@@ -1,0 +1,16 @@
+{
+  "id": "c-organ",
+  "attribute": "organ.installed",
+  "value": "1972-1986",
+  "level": "bracketed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "parish_history",
+    "santo_altarview_2010"
+  ],
+  "locator": "1972-86: a new German organ; pipes seen in 2010",
+  "method": null,
+  "derived_from": [],
+  "note": "Organ pipes standing either side of the front window; installed between 1972 and 1986, drawn from 1986"
+}

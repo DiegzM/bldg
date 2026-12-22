@@ -8,24 +8,40 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
+    "lat": 34.160067,
+    "lon": -118.255486,
     "heading_deg": 270,
     "shows": "inside, the sanctuary straight on",
     "approximate": true,
     "model": {
       "at": [
-        15.2,
-        9.8,
-        1.6
+        10.003,
+        9.808,
+        7.3
       ],
       "look": [
-        -6.8,
-        9.8,
-        5
-      ]
+        2.585,
+        9.825,
+        7.3
+      ],
+      "fov": 70.428,
+      "shift": [
+        0.0,
+        -0.2958
+      ],
+      "size_px": [
+        687,
+        1024
+      ],
+      "residual_px": 6.9,
+      "quality": "rough"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "b11a2859612edf25055e487afb9591f0582e2523520923fd4d9eaf6ff13969e5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

@@ -8,24 +8,30 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
+    "lat": 34.160067,
+    "lon": -118.255659,
     "heading_deg": 270,
     "shows": "inside, the tabernacle against the mosaic",
     "approximate": true,
     "model": {
       "at": [
-        -2.8,
+        6.0,
         9.8,
-        1.5
+        2.5
       ],
       "look": [
-        -6.8,
+        2.6,
         9.8,
-        1.6
-      ]
+        2.72
+      ],
+      "fov": 38
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "1b7d9197ae22e3407c64845f74d7b2dcd0b2d99e5ca407480d52eb4706d921e7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

@@ -8,5 +8,10 @@
   "date_basis": "article date",
   "author": "CV Weekly",
   "publisher": "Crescenta Valley Weekly",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "a432b66cc39faf69e39fb96409d97eb60dd19eec053fd84e3aeef2a0c5a6d7e6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

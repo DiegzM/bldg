@@ -1,0 +1,17 @@
+{
+  "id": "c-color-terrazzo",
+  "attribute": "color.floor",
+  "value": "#dccba6",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_nave_2010",
+    "santo_doorway_2010",
+    "santo_southaisle_2010"
+  ],
+  "locator": null,
+  "method": "warm cream terrazzo; the photo is a strongly toned HDR picture, so the color is toned down",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-glass",
+  "attribute": "color.glass",
+  "value": "#2e3238",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_front_2014",
+    "spinelli_frontup_2014"
+  ],
+  "locator": null,
+  "method": "dark grey leaded glass from outside",
+  "derived_from": [],
+  "note": ""
+}

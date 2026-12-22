@@ -1,0 +1,19 @@
+{
+  "id": "c-steps",
+  "attribute": "front.steps",
+  "value": "a paved platform 3 m deep before the three doors, two steps up with white-painted edges and green pipe rails; smaller ones at the south door and the tower door; low salmon planters against the wall each side; a dark plaque under the south slit",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doors_2010",
+    "spinelli_front_2014",
+    "cbl62_front_2008",
+    "santo_tower_2010",
+    "air_2026"
+  ],
+  "locator": null,
+  "method": "steps counted in the photos, 0.15 m each; the main platform's size from the aerial, the rest judged from the photos",
+  "derived_from": [],
+  "note": "The plaque's words are not readable; the planters are drawn empty"
+}

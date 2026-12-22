@@ -1,0 +1,97 @@
+{
+  "source": "santo_tower_2010",
+  "image": "https://live.staticflickr.com/8046/8110389239_80cc019877_b.jpg",
+  "size_px": [
+    680,
+    1024
+  ],
+  "points": [
+    {
+      "px": [
+        326,
+        562
+      ],
+      "at": [
+        43.25,
+        19.57,
+        10.53
+      ],
+      "what": "tower base, north-east corner at the ledge"
+    },
+    {
+      "px": [
+        444.3,
+        600
+      ],
+      "at": [
+        39.04,
+        19.57,
+        10.53
+      ],
+      "what": "tower base, north-west corner at the ledge"
+    },
+    {
+      "px": [
+        265,
+        608
+      ],
+      "at": [
+        43.25,
+        16.26,
+        10.53
+      ],
+      "what": "ledge on the east face at the pylon"
+    },
+    {
+      "px": [
+        326,
+        951
+      ],
+      "at": [
+        43.25,
+        19.57,
+        0.3
+      ],
+      "what": "tower base, north-east corner at the ground"
+    },
+    {
+      "px": [
+        445.3,
+        763
+      ],
+      "at": [
+        39.04,
+        19.57,
+        5.45
+      ],
+      "what": "north block's top at the tower's north-west corner"
+    },
+    {
+      "px": [
+        329,
+        87
+      ],
+      "at": [
+        42.9,
+        19.54,
+        25.43
+      ],
+      "what": "tower, top of the north-east pier"
+    },
+    {
+      "px": [
+        430,
+        166.7
+      ],
+      "at": [
+        39.07,
+        19.54,
+        25.43
+      ],
+      "what": "tower, top of the north-west pier"
+    }
+  ],
+  "note": "Wide lens on the sidewalk to the north-east, straightened afterwards (parallel verticals), so a level camera with a shift.",
+  "level": true,
+  "eye": 1.6
+}

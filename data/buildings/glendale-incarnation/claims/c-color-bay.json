@@ -1,0 +1,15 @@
+{
+  "id": "c-color-bay",
+  "attribute": "color.bay",
+  "value": "#cfae9a",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "sampled on the gable and window wall (#a68b7c beside pylons at #beb2a8) and scaled to the walls' #e4dbcf",
+  "derived_from": [],
+  "note": ""
+}

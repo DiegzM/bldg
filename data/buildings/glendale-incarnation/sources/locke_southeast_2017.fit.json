@@ -1,0 +1,251 @@
+{
+  "source": "locke_southeast_2017",
+  "image": "https://live.staticflickr.com/607/32782837152_644e78c8b1_b.jpg",
+  "size_px": [
+    1024,
+    683
+  ],
+  "points": [
+    {
+      "px": [
+        584.5,
+        191.5
+      ],
+      "at": [
+        42.9,
+        15.76,
+        25.43
+      ],
+      "what": "tower, top of the south-east pier"
+    },
+    {
+      "px": [
+        601.5,
+        202
+      ],
+      "at": [
+        42.9,
+        19.54,
+        25.43
+      ],
+      "what": "tower, top of the north-east pier"
+    },
+    {
+      "px": [
+        540.5,
+        200
+      ],
+      "at": [
+        39.07,
+        15.76,
+        25.43
+      ],
+      "what": "tower, top of the south-west pier"
+    },
+    {
+      "px": [
+        604,
+        370
+      ],
+      "at": [
+        43.25,
+        19.57,
+        10.53
+      ],
+      "what": "tower base, north-east corner at the ledge"
+    },
+    {
+      "px": [
+        481.7,
+        332.7
+      ],
+      "at": [
+        43.25,
+        3.35,
+        11.93
+      ],
+      "what": "south pylon, top south-east corner"
+    },
+    {
+      "px": [
+        436.7,
+        335
+      ],
+      "at": [
+        38.75,
+        3.35,
+        11.93
+      ],
+      "what": "south pylon, top south-west corner"
+    },
+    {
+      "px": [
+        442.8,
+        419.4
+      ],
+      "at": [
+        43.25,
+        0,
+        5.33
+      ],
+      "what": "low south block, top south-east corner"
+    },
+    {
+      "px": [
+        400.5,
+        420.5
+      ],
+      "at": [
+        38.75,
+        0,
+        5.33
+      ],
+      "what": "low south block, top south-west corner"
+    },
+    {
+      "px": [
+        535,
+        323
+      ],
+      "at": [
+        42.9,
+        9.86,
+        13.45
+      ],
+      "what": "front gable, peak"
+    },
+    {
+      "px": [
+        152.8,
+        436.4
+      ],
+      "at": [
+        13.65,
+        -4.75,
+        4.6
+      ],
+      "what": "south wing, west saint window, head"
+    },
+    {
+      "px": [
+        160.2,
+        436.4
+      ],
+      "at": [
+        14.85,
+        -4.75,
+        4.6
+      ],
+      "what": "south wing, middle saint window, head"
+    },
+    {
+      "px": [
+        167.7,
+        436.2
+      ],
+      "at": [
+        16.1,
+        -4.75,
+        4.6
+      ],
+      "what": "south wing, east saint window, head"
+    },
+    {
+      "px": [
+        191.1,
+        401.4
+      ],
+      "at": [
+        19.5,
+        -4.75,
+        7.16
+      ],
+      "what": "south wing, gable's east shoulder"
+    },
+    {
+      "px": [
+        163.3,
+        396
+      ],
+      "at": [
+        14.9,
+        -4.75,
+        7.93
+      ],
+      "what": "south wing, gable peak"
+    },
+    {
+      "px": [
+        215,
+        408.9
+      ],
+      "at": [
+        22.47,
+        -4.33,
+        6.65
+      ],
+      "what": "south wing, top south-east corner"
+    },
+    {
+      "px": [
+        242.2,
+        442.8
+      ],
+      "at": [
+        25.9,
+        -3.57,
+        3.97
+      ],
+      "what": "south side entry, top south-east corner"
+    },
+    {
+      "px": [
+        215.8,
+        385.3
+      ],
+      "at": [
+        9.9,
+        3.35,
+        9.83
+      ],
+      "what": "nave window pair 1, head"
+    },
+    {
+      "px": [
+        186,
+        394.1
+      ],
+      "at": [
+        4.7,
+        3.35,
+        9.22
+      ],
+      "what": "sanctuary pair, head"
+    },
+    {
+      "px": [
+        441,
+        497
+      ],
+      "at": [
+        43.25,
+        0,
+        0.3
+      ],
+      "what": "low south block, foot of its south-east corner"
+    },
+    {
+      "px": [
+        240,
+        497
+      ],
+      "at": [
+        25.9,
+        -3.57,
+        0.3
+      ],
+      "what": "south side entry, foot of its south-east corner"
+    }
+  ],
+  "note": "From across Brand and Glenoaks. Points from the run-5 joint solve."
+}

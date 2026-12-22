@@ -1,0 +1,17 @@
+{
+  "id": "c-sanctuary-furniture",
+  "attribute": "sanctuary.furniture",
+  "value": "a presider's chair, a wooden ambo, two lengths of marble-topped rail, a paschal candle and floor candlesticks",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_altar_2010",
+    "santo_sanctuary_2010",
+    "santo_altarview_2010"
+  ],
+  "locator": null,
+  "method": "seen in 2010; exact places and the date they came are not known, drawn from 1986 with the turned altar",
+  "derived_from": [],
+  "note": ""
+}

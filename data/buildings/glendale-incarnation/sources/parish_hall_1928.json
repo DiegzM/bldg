@@ -7,5 +7,10 @@
   "date": "1928/1952",
   "date_basis": "caption; the hall was built in 1928 and served as the church until 1937, then as the parish hall",
   "publisher": "Incarnation Catholic Church",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "a75bfe4d4f35df08d04e1b3b69b29623399b6befcee9c92522021032d1ad5b3b",
+  "content_type": "image/png",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

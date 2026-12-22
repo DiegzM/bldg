@@ -8,24 +8,37 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
-    "shows": "inside from the loft's north end, across the nave",
+    "lat": 34.160055,
+    "lon": -118.255412,
+    "heading_deg": 304,
+    "shows": "inside from the loft, looking north-west across the nave to the north wall",
     "approximate": true,
     "model": {
       "at": [
-        41.2,
-        16.8,
-        7.5
+        38.153,
+        4.218,
+        5.52
       ],
       "look": [
-        3.2,
-        3.8,
-        3
-      ]
+        26.252,
+        13.075,
+        5.566
+      ],
+      "fov": 103.067,
+      "roll_deg": -1.082,
+      "size_px": [
+        680,
+        1024
+      ],
+      "residual_px": 3.6,
+      "quality": "good"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "8911e9fbe1a9b3ab339ec2ae5a498615031ea4e8d30fc305b4457ac278d97f09",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

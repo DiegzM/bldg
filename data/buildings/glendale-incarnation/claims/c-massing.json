@@ -1,0 +1,23 @@
+{
+  "id": "c-massing",
+  "attribute": "massing",
+  "value": "a tall hull flush with the two front pylons; a lower sanctuary block with its own west gable; two broad low wings beside the altar, each with a gabled middle; small entry blocks in the corners; tile-roofed aisles; a flat block beside the tower; one-storey rooms wrapped round the west end; the tower at the north-east corner",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "locke_southeast_2017",
+    "cbl62_side_2008",
+    "cbl62_front_2008",
+    "air_2026",
+    "air_2024",
+    "la_county_2017",
+    "santo_tower_2010",
+    "spinelli_wide_2015"
+  ],
+  "locator": null,
+  "method": "read from the 2026 aerial and checked in every outside photo",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,13 +1,16 @@
 {
   "id": "c-stations",
-  "attribute": "inside.stations",
-  "value": "framed Stations of the Cross on the clerestory walls just above the cove ledge, seven a side",
-  "valid_from": 1952,
-  "valid_to": null,
+  "attribute": "nave.stations",
+  "value": "a framed Station of the Cross under each pair of windows",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
     "santo_loftwide_2010",
-    "santo_loft_2010"
+    "santo_loftside_2010"
   ],
-  "method": "small framed pictures sit above the ledge in each bay in the loft photos"
+  "locator": null,
+  "method": "framed pictures under the pairs, taken as the Stations from their place and number; drawn as one plain figure each",
+  "derived_from": [],
+  "note": ""
 }

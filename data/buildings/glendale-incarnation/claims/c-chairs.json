@@ -1,0 +1,16 @@
+{
+  "id": "c-chairs",
+  "attribute": "transepts.chairs",
+  "value": "rows of red chairs in the north wing",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_altarview_2010",
+    "santo_loft_2010"
+  ],
+  "locator": null,
+  "method": "seen in 2010; when they came is not known, drawn from 1986 with the other late changes; number and rows are approximate",
+  "derived_from": [],
+  "note": ""
+}

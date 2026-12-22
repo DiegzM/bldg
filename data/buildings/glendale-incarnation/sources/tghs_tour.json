@@ -7,5 +7,10 @@
   "date": "2019",
   "date_basis": "the page says the tour was canceled and hoped for in 2020",
   "publisher": "The Glendale Historical Society",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "0c03891149cfa7b79c6c0d21036bb376f93d733ed7244987a668bfd4f166e7a1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

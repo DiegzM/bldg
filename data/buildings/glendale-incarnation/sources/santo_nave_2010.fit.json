@@ -1,0 +1,97 @@
+{
+  "source": "santo_nave_2010",
+  "image": "https://live.staticflickr.com/8186/8110391505_5c0950ea3d_b.jpg",
+  "size_px": [
+    1024,
+    680
+  ],
+  "points": [
+    {
+      "px": [
+        528.7,
+        43.3
+      ],
+      "at": [
+        17.4,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 17.4, underside at the ridge"
+    },
+    {
+      "px": [
+        528.7,
+        103.3
+      ],
+      "at": [
+        12.4,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 12.4, underside at the ridge"
+    },
+    {
+      "px": [
+        528.7,
+        166.7
+      ],
+      "at": [
+        7.25,
+        9.8,
+        11.2
+      ],
+      "what": "sanctuary opening, peak"
+    },
+    {
+      "px": [
+        430.0,
+        196.7
+      ],
+      "at": [
+        7.25,
+        4.72,
+        9.65
+      ],
+      "what": "sanctuary opening, south shoulder"
+    },
+    {
+      "px": [
+        628.0,
+        196.7
+      ],
+      "at": [
+        7.25,
+        14.88,
+        9.65
+      ],
+      "what": "sanctuary opening, north shoulder"
+    },
+    {
+      "px": [
+        374.7,
+        141.3
+      ],
+      "at": [
+        14.2,
+        3.75,
+        9.83
+      ],
+      "what": "south wall, window head at x 14.2"
+    },
+    {
+      "px": [
+        684.0,
+        141.3
+      ],
+      "at": [
+        14.2,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 14.2"
+    }
+  ],
+  "note": "From the back pews, standing: the eye is fixed 1.65 m above the nave floor (z 0.3, level with the front platform). The photo itself would rather have a lower floor; see c-floor-level.",
+  "roll": true,
+  "eye": 1.95
+}

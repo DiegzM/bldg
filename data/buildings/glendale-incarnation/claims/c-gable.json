@@ -1,0 +1,17 @@
+{
+  "id": "c-gable",
+  "attribute": "front.gable",
+  "value": "a stucco gable the warm tan of the window wall, 0.47 m wider than the bay each side with square shoulders above the pylon tops, set back behind the pylon fronts; a bronze block on the peak carrying a green ringed cross",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_front_2014",
+    "cbl62_front_2008",
+    "flickr_christmas_2014"
+  ],
+  "locator": null,
+  "method": "read from the photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-fins",
+  "attribute": "color.fins",
+  "value": "#6f776c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_towertop_2014"
+  ],
+  "locator": null,
+  "method": "sampled (#62645d)",
+  "derived_from": [],
+  "note": ""
+}

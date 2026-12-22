@@ -1,0 +1,19 @@
+{
+  "id": "c-sanctuary-inside",
+  "attribute": "sanctuary.walls",
+  "value": "white walls with thin brown marble stripes about 0.5 m apart, the lowest at the floor; a salmon mass 5.5 m wide with a tall recess, stepped at the top and lit from hidden slits at its sides; a hanging lamp each side",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_altar_2010",
+    "santo_sanctuary_2010",
+    "santo_lanterns_2010",
+    "santo_loftwide_2010",
+    "santo_doorway_2010"
+  ],
+  "locator": null,
+  "method": "five 2010 inside photos solved together with shared unknown levels (12 runs with different lens assumptions)",
+  "derived_from": [],
+  "note": "The tall slits in the west wall outside do not show inside: they fall behind the salmon mass and light the recess"
+}

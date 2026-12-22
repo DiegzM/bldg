@@ -1,0 +1,13 @@
+{
+  "id": "c-gate",
+  "attribute": "north_block.inside",
+  "value": "a small chapel off the north aisle behind a wrought-iron gate",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "the parish history mentions a small side chapel at the back of the church that held the font until 2025; this block is the only room of that size there besides the low south front block. The iron gate is a common way to close a baptistery of the time",
+  "derived_from": [],
+  "note": ""
+}

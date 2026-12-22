@@ -1,0 +1,13 @@
+{
+  "id": "c-north-side",
+  "attribute": "north_side",
+  "value": "the north wing, side entry and back rooms drawn like the south, to the lines of the aerial",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "the aerials give the north roofs, which mirror the south; no photo found shows the walls",
+  "derived_from": [],
+  "note": ""
+}

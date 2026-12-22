@@ -1,0 +1,108 @@
+{
+  "source": "cbl62_side_2008",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Incarnation_Catholic_Church%2C_Glendale%2C_California.JPG/1920px-Incarnation_Catholic_Church%2C_Glendale%2C_California.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size_px": [
+    1920,
+    1414
+  ],
+  "points": [
+    {
+      "px": [
+        1437.5,
+        220
+      ],
+      "at": [
+        39.07,
+        15.76,
+        25.43
+      ],
+      "what": "tower, top of the south-west pier"
+    },
+    {
+      "px": [
+        1607.5,
+        210.6
+      ],
+      "at": [
+        42.9,
+        15.76,
+        25.43
+      ],
+      "what": "tower, top of the south-east pier"
+    },
+    {
+      "px": [
+        1642.5,
+        232
+      ],
+      "at": [
+        42.9,
+        19.54,
+        25.43
+      ],
+      "what": "tower, top of the north-east pier"
+    },
+    {
+      "px": [
+        1482,
+        771
+      ],
+      "at": [
+        43.25,
+        3.35,
+        11.93
+      ],
+      "what": "south pylon, top south-east corner"
+    },
+    {
+      "px": [
+        1266,
+        771
+      ],
+      "at": [
+        38.75,
+        3.35,
+        11.93
+      ],
+      "what": "south pylon, top south-west corner"
+    },
+    {
+      "px": [
+        652,
+        876
+      ],
+      "at": [
+        25.0,
+        3.35,
+        9.83
+      ],
+      "what": "nave window pair 4, head"
+    },
+    {
+      "px": [
+        430,
+        880
+      ],
+      "at": [
+        19.9,
+        3.35,
+        9.83
+      ],
+      "what": "nave window pair 3, head"
+    },
+    {
+      "px": [
+        210,
+        884
+      ],
+      "at": [
+        14.85,
+        3.35,
+        9.83
+      ],
+      "what": "nave window pair 2, head"
+    }
+  ],
+  "note": "A long lens down Brand from the south. Only eight clean points; trees hide the lower half.",
+  "min_z": -6
+}

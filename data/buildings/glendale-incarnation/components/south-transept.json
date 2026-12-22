@@ -1,0 +1,54 @@
+{
+  "id": "south-transept",
+  "name": "South transept",
+  "generator": "inca_transept",
+  "params": {
+    "side": "S",
+    "x0": 7.25,
+    "x1": 22.47,
+    "wall": -4.33,
+    "face": -4.75,
+    "bar": [
+      10.3,
+      19.5
+    ],
+    "inner": 3.352,
+    "flank_top": 6.65,
+    "shoulder": 7.16,
+    "peak": 7.93,
+    "windows": [
+      2.27,
+      4.6,
+      0.24,
+      1.22
+    ],
+    "ceiling": 5.5,
+    "tee": [
+      0.78,
+      3.36,
+      0.2,
+      4.33
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-transepts",
+    "c-saints-windows",
+    "c-color-trim",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

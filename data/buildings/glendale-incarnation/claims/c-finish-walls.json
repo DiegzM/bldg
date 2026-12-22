@@ -2,12 +2,16 @@
   "id": "c-finish-walls",
   "attribute": "finish.walls",
   "value": "stucco",
-  "valid_from": 1952,
+  "level": "inferred",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "spinelli_towertop_2014",
-    "spinelli_ihs_2014"
+    "spinelli_keys_2014",
+    "spinelli_ihs_2014",
+    "spinelli_towertop_2014"
   ],
-  "locator": "close views show a troweled surface on cast blocks"
+  "locator": null,
+  "method": "pitted cast or plastered surface in the close photos",
+  "derived_from": [],
+  "note": ""
 }

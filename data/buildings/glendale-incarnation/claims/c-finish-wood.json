@@ -1,12 +1,16 @@
 {
   "id": "c-finish-wood",
   "attribute": "finish.wood",
-  "value": "plain-wood",
-  "valid_from": 1952,
+  "value": "painted-wood",
+  "level": "inferred",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "santo_nave_2010",
-    "santo_loftside_2010"
-  ]
+    "santo_doorway_2010",
+    "santo_aisle_2010"
+  ],
+  "locator": null,
+  "method": "smooth varnished oak and finely reeded piers, with no plank joints; the nearest surface has a fine upright grain",
+  "derived_from": [],
+  "note": ""
 }

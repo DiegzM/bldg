@@ -1,0 +1,15 @@
+{
+  "id": "c-color-iron",
+  "attribute": "color.iron",
+  "value": "#2e2a26",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_lanterns_2010"
+  ],
+  "locator": null,
+  "method": "black iron",
+  "derived_from": [],
+  "note": ""
+}

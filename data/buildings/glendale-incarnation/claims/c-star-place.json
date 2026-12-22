@@ -1,0 +1,16 @@
+{
+  "id": "c-star-place",
+  "attribute": "sanctuary.star_place",
+  "value": "the star with the IX cross is on the underside of a thin wood-edged canopy on top of the mosaic frame, about 1.76 m wide and 1.2 m deep",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_reredos_2010",
+    "santo_altar_2010"
+  ],
+  "locator": "looking up at the canopy; canopy edge above the frame",
+  "method": "the close upward photo shows the star on a level soffit (its sides widen toward the camera); the straight-on photo shows only the canopy's edge with the star's points under it; width scaled from the mosaic (1.3 m), depth guessed from the star's size",
+  "derived_from": [],
+  "note": "Run 3 had the star on the recess wall, which the straight-on photo contradicts"
+}

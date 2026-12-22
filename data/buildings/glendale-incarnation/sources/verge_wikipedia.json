@@ -5,5 +5,10 @@
   "kind": "text",
   "note": "The architect, 1893-1953, trained at the Ecole des beaux-arts de Montreal",
   "publisher": "Wikipedia",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "d2364a112b676c8de14c7a8ab0bf8b6fc8db231e3396363dfeb21c0a1aa375b6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

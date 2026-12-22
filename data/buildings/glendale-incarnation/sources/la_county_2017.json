@@ -7,5 +7,10 @@
   "date": "2017",
   "date_basis": "name of the dataset",
   "publisher": "Los Angeles County",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "d15b6d613ce0173346e0213e390dde812da8c0005157c4775c091055a09d0153",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

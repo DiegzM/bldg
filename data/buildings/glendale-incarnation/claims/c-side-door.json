@@ -1,0 +1,16 @@
+{
+  "id": "c-side-door",
+  "attribute": "front.south_door",
+  "value": "a double door in the low block's south face, set deep under a salmon lintel, with a round relief above it",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "locke_southeast_2017",
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": "placed with the solved cameras (x 40.3 to 42.1); the relief is too small to read and drawn as a plain wheel",
+  "derived_from": [],
+  "note": ""
+}

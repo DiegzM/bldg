@@ -1,0 +1,16 @@
+{
+  "id": "c-inscription",
+  "attribute": "front.inscription",
+  "value": "DOMUS MEA DOMUS ORATIONIS VOCABITUR DICIT DOMINUS. MATT 21,13",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doors_2010",
+    "cbl62_front_2008"
+  ],
+  "locator": "the panel over the doors",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

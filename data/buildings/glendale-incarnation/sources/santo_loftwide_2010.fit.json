@@ -1,0 +1,252 @@
+{
+  "source": "santo_loftwide_2010",
+  "image": "https://live.staticflickr.com/8330/8110394041_c1db7bd5fa_b.jpg",
+  "size_px": [
+    1024,
+    680
+  ],
+  "points": [
+    {
+      "px": [
+        248.7,
+        98.7
+      ],
+      "at": [
+        30.67,
+        3.75,
+        9.83
+      ],
+      "what": "south wall, window head at x 30.67"
+    },
+    {
+      "px": [
+        291.3,
+        130.7
+      ],
+      "at": [
+        29.33,
+        3.75,
+        9.83
+      ],
+      "what": "south wall, window head at x 29.33"
+    },
+    {
+      "px": [
+        351.3,
+        202.0
+      ],
+      "at": [
+        25.65,
+        3.75,
+        9.83
+      ],
+      "what": "south wall, window head at x 25.65"
+    },
+    {
+      "px": [
+        368.0,
+        217.3
+      ],
+      "at": [
+        24.3,
+        3.75,
+        9.83
+      ],
+      "what": "south wall, window head at x 24.3"
+    },
+    {
+      "px": [
+        819.3,
+        138.7
+      ],
+      "at": [
+        29.33,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 29.33"
+    },
+    {
+      "px": [
+        882.0,
+        103.3
+      ],
+      "at": [
+        30.67,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 30.67"
+    },
+    {
+      "px": [
+        706.7,
+        220.0
+      ],
+      "at": [
+        24.3,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 24.3"
+    },
+    {
+      "px": [
+        731.3,
+        203.3
+      ],
+      "at": [
+        25.65,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 25.65"
+    },
+    {
+      "px": [
+        653.3,
+        252.0
+      ],
+      "at": [
+        19.25,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 19.25"
+    },
+    {
+      "px": [
+        665.3,
+        246.7
+      ],
+      "at": [
+        20.55,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 20.55"
+    },
+    {
+      "px": [
+        548.0,
+        78.7
+      ],
+      "at": [
+        27.5,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 27.5, underside at the ridge"
+    },
+    {
+      "px": [
+        533.3,
+        166.7
+      ],
+      "at": [
+        22.45,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 22.45, underside at the ridge"
+    },
+    {
+      "px": [
+        526.7,
+        212.0
+      ],
+      "at": [
+        17.4,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 17.4, underside at the ridge"
+    },
+    {
+      "px": [
+        524.0,
+        238.7
+      ],
+      "at": [
+        12.4,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 12.4, underside at the ridge"
+    },
+    {
+      "px": [
+        522.0,
+        268.7
+      ],
+      "at": [
+        7.25,
+        9.8,
+        11.2
+      ],
+      "what": "sanctuary opening, peak"
+    },
+    {
+      "px": [
+        450.7,
+        293.3
+      ],
+      "at": [
+        7.25,
+        4.72,
+        9.65
+      ],
+      "what": "sanctuary opening, south shoulder"
+    },
+    {
+      "px": [
+        586.7,
+        292.0
+      ],
+      "at": [
+        7.25,
+        14.88,
+        9.65
+      ],
+      "what": "sanctuary opening, north shoulder"
+    },
+    {
+      "px": [
+        308.0,
+        378.7
+      ],
+      "at": [
+        27.5,
+        3.75,
+        4.38
+      ],
+      "what": "south beam, underside at x 27.5"
+    },
+    {
+      "px": [
+        793.3,
+        373.3
+      ],
+      "at": [
+        27.5,
+        15.86,
+        4.38
+      ],
+      "what": "north beam, underside at x 27.5"
+    },
+    {
+      "px": [
+        372.0,
+        368.0
+      ],
+      "at": [
+        22.45,
+        3.75,
+        4.38
+      ],
+      "what": "south beam, underside at x 22.45"
+    }
+  ],
+  "note": "From the loft, a wide lens. Points from the run-5 inside solve.",
+  "roll": true
+}

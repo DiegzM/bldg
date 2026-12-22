@@ -8,24 +8,30 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
+    "lat": 34.160067,
+    "lon": -118.255674,
+    "heading_deg": 90,
     "shows": "inside from behind the altar, toward the loft and organ",
     "approximate": true,
     "model": {
       "at": [
-        -0.8,
+        3.9,
         9.8,
-        1.8
+        2.94
       ],
       "look": [
-        43.2,
+        40,
         9.8,
-        4
-      ]
+        2.41
+      ],
+      "fov": 70
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "9f5ef591261775b0a63f45b57bbc82a7508246ee1b03bc14f340b6a11fc87162",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

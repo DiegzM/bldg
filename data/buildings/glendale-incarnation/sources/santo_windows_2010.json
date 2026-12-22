@@ -8,24 +8,30 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
-    "shows": "inside, three clerestory windows: Saints Brigid, Patrick and Columba",
+    "lat": 34.159938,
+    "lon": -118.255588,
+    "heading_deg": 180,
+    "shows": "inside, the three saints' windows (Brigid, Patrick, Columba) in the south transept's south wall",
     "approximate": true,
     "model": {
       "at": [
-        18.2,
-        9.8,
-        7
+        14.85,
+        1.5,
+        2.3
       ],
       "look": [
-        18.2,
-        -2.2,
-        8
-      ]
+        14.85,
+        -4.7,
+        3.4
+      ],
+      "fov": 32
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "ffc4e3daa3ca3117a10548a9ee021a7d87eef5b0df080ac9277a2afd20edaa2b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

@@ -1,0 +1,42 @@
+{
+  "id": "north-porch",
+  "name": "North side entry",
+  "generator": "inca_porch",
+  "params": {
+    "side": "N",
+    "x0": 22.46,
+    "x1": 25.9,
+    "wall": 23.57,
+    "inner": 19.34,
+    "top": 3.97,
+    "door": [
+      21.5,
+      23.0,
+      0.32,
+      2.4,
+      0.55
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-side-porches",
+    "c-north-side",
+    "c-color-trim",
+    "c-color-doors",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

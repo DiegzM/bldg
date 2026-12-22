@@ -1,0 +1,50 @@
+{
+  "id": "north-block",
+  "name": "North block beside the tower",
+  "generator": "inca_north_block",
+  "params": {
+    "x0": 33.31,
+    "x1": 39.04,
+    "wall": 20.9,
+    "inner": 16.25,
+    "top": 5.45,
+    "windows": [
+      34.6,
+      37.9
+    ],
+    "panel": [
+      36.7,
+      4.1,
+      0.75,
+      1.0
+    ],
+    "gate": [
+      34.4,
+      36.6,
+      1.7
+    ],
+    "east": 19.57
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-north-block",
+    "c-gate",
+    "c-color-trim",
+    "c-color-iron",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

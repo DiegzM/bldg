@@ -1,15 +1,16 @@
 {
   "id": "c-color-walls",
   "attribute": "color.walls",
-  "value": "#e8d9c8",
-  "valid_from": 1952,
-  "valid_to": null,
+  "value": "#e4dbcf",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
-    "spinelli_front_2014",
-    "santo_tower_2010",
     "spinelli_south_2015",
-    "locke_southeast_2017"
+    "spinelli_front_2014"
   ],
-  "method": "sampled from sunlit and shaded stucco in the daylight photos"
+  "locator": null,
+  "method": "sampled from sunlit and shaded walls (#deddd5, #b9aba0) and set between",
+  "derived_from": [],
+  "note": ""
 }

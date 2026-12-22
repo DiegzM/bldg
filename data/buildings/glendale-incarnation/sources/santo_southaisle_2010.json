@@ -8,24 +8,30 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
-    "shows": "inside, along the south aisle past the piers",
+    "lat": 34.160004,
+    "lon": -118.255549,
+    "heading_deg": 91,
+    "shows": "inside, east along the south aisle past the piers and the confessionals",
     "approximate": true,
     "model": {
       "at": [
-        37.2,
-        -0.2,
-        1.6
+        33.0,
+        17.3,
+        1.71
       ],
       "look": [
-        -1.8,
-        -0.2,
-        3
-      ]
+        8,
+        15.6,
+        2.68
+      ],
+      "fov": 60
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "69e805871da7f00f7773bcf9f476e0cace16b386818dc8afd62cde3d18bf4139",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

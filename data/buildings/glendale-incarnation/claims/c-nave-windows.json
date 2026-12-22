@@ -1,0 +1,21 @@
+{
+  "id": "c-nave-windows",
+  "attribute": "nave.windows",
+  "value": "six pairs of tall narrow windows a side, one pair to each 5 m bay (centres x 9.9, 14.85, 19.9, 25.0, 30.0, 34.97); each light 0.52 m wide, sill 6.72 m, head 9.83 m, in salmon reveals with a sloped sill; leaded stained glass with figures",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "locke_southeast_2017",
+    "cbl62_side_2008",
+    "cbl62_front_2008",
+    "santo_loftwide_2010",
+    "santo_loftside_2010",
+    "santo_tower_2010"
+  ],
+  "locator": null,
+  "method": "four outside photos solved together by least squares against one set of points (3 px in 1000 for three of them, 6 for the street view of the front), with the plan held to the aerial and the county outline; the pairs counted outside and inside. The figures are too small to name and are drawn as plain robed shapes",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,14 +1,18 @@
 {
   "id": "c-reredos",
-  "attribute": "inside.reredos",
-  "value": "a tall white niche with a faceted canopy and angled shoulders, a gold mosaic panel in a marble frame with a large crucifix, gold drapery either side, a carved star above; brown marble bands along the sanctuary walls",
-  "valid_from": 1952,
+  "attribute": "sanctuary.reredos",
+  "value": "in the recess, a cream wall scored with V-shaped lines, one inside the other; a red marble frame 2.07 m wide round a gold mosaic 1.24 m wide; a large crucifix; a gold curtain on each side",
+  "level": "inferred",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "santo_reredos_2010",
     "santo_altar_2010",
     "santo_tabernacle_2010",
     "santo_sanctuary_2010"
-  ]
+  ],
+  "locator": null,
+  "method": "five 2010 inside photos solved together with shared unknown levels (12 runs with different lens assumptions); the mosaic's pattern is drawn as loose gold squares",
+  "derived_from": [],
+  "note": ""
 }

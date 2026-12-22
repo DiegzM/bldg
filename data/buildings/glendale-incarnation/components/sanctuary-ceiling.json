@@ -3,36 +3,34 @@
   "name": "Sanctuary ceiling",
   "generator": "inca_ceiling",
   "params": {
-    "length": 4.199999999999999,
-    "width": 11.799999999999999,
-    "wall_top": 8.2,
-    "crown": 9.3,
-    "flat": 3.6,
-    "beams": [
-      2.1
-    ],
-    "coffers": [
-      4,
-      3
-    ]
+    "x0": 1.94,
+    "x1": 6.83,
+    "y0": 3.72,
+    "y1": 15.89,
+    "frames": [],
+    "ridge": 11.55,
+    "spring": 9.85,
+    "slope_ribs": 5,
+    "cross_ribs": 4
   },
   "position": [
-    10.4,
-    3.73,
+    0,
+    0,
     0
   ],
   "valid_from": 1952,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-wood"
+    "claim": "c-finish-ceiling"
   },
   "color": {
-    "claim": "c-color-wood"
+    "claim": "c-color-ceiling"
   },
   "claims": [
-    "c-sanctuary",
-    "c-inside-heights",
-    "c-finish-wood",
-    "c-color-wood"
+    "c-built",
+    "c-sanctuary-ceiling",
+    "c-color-beams",
+    "c-finish-ceiling",
+    "c-color-ceiling"
   ]
 }

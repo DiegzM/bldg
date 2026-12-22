@@ -1,0 +1,16 @@
+{
+  "id": "c-color-trim",
+  "attribute": "color.trim",
+  "value": "#c08670",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doors_2010",
+    "spinelli_front_2014"
+  ],
+  "locator": null,
+  "method": "sampled from the frieze and reveals (#a06a55 in shade), lifted",
+  "derived_from": [],
+  "note": ""
+}

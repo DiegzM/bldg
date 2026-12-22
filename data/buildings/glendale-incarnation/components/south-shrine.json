@@ -1,0 +1,31 @@
+{
+  "id": "south-shrine",
+  "name": "South side altar",
+  "generator": "inca_shrine",
+  "params": {
+    "x": 7.6,
+    "y": 0.0,
+    "floor": 0.3,
+    "z": 4.75,
+    "statue": 2.7,
+    "squares": [
+      -3.4,
+      2.9
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-built",
+    "c-side-altars",
+    "c-color-plaster"
+  ]
+}

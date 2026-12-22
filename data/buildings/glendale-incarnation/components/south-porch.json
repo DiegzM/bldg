@@ -1,0 +1,41 @@
+{
+  "id": "south-porch",
+  "name": "South side entry",
+  "generator": "inca_porch",
+  "params": {
+    "side": "S",
+    "x0": 22.46,
+    "x1": 25.9,
+    "wall": -3.57,
+    "inner": 0.44,
+    "top": 3.97,
+    "door": [
+      -3.2,
+      -1.7,
+      0.32,
+      2.4,
+      0.55
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-side-porches",
+    "c-color-trim",
+    "c-color-doors",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

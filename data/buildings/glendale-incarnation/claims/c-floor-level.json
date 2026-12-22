@@ -1,0 +1,22 @@
+{
+  "id": "c-floor-level",
+  "attribute": "nave.floor_level",
+  "value": "one level floor: the nave, wings and aisles are level with the top of the front steps, about 0.3 m above the Brand sidewalk, with no steps going down inside; the sanctuary floor is about 0.75 m higher",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_loftwide_2010",
+    "santo_sanctuary_2010",
+    "santo_nave_2010",
+    "santo_doorway_2010",
+    "santo_loft_2010",
+    "cbl62_front_2008",
+    "spinelli_front_2014",
+    "locke_southeast_2017"
+  ],
+  "locator": null,
+  "method": "first-hand account of a visitor who has been inside (2026, no link), for the level floor; the platform height from the outside photos. The inside photos, solved together with one shared upright stretch (bldg solve inside), fit a level floor as well as any other height",
+  "derived_from": [],
+  "note": "Read without a stretch the photos put the floor about 1.3 m lower. That they were stretched, by about 14 percent, is an assumption; heights inside below the windows depend on it"
+}

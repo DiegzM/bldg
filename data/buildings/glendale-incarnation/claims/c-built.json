@@ -1,13 +1,17 @@
 {
   "id": "c-built",
-  "attribute": "dates.built",
-  "value": "ground broken spring 1951; first Masses 15 August 1952; dedicated 12 October 1952",
+  "attribute": "built",
+  "value": "1951-1952",
+  "level": "documented",
   "valid_from": 1952,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "pcad_6712",
-    "parish_history"
+    "parish_history",
+    "wikipedia"
   ],
-  "locator": "building history"
+  "locator": "ground broken spring 1951; first Masses 15 August 1952; dedicated 12 October 1952",
+  "method": null,
+  "derived_from": [],
+  "note": ""
 }

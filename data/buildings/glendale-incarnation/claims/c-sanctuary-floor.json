@@ -1,0 +1,17 @@
+{
+  "id": "c-sanctuary-floor",
+  "attribute": "sanctuary.floor",
+  "value": "green steps in two flights with a cream landing band between, up about 0.75 m in all; a geometric inlay on the floor under the altar",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_loft_2010",
+    "santo_sanctuary_2010",
+    "santo_doorway_2010"
+  ],
+  "locator": null,
+  "method": "five 2010 inside photos solved together with shared unknown levels (12 runs with different lens assumptions) for the heights, corrected for the stretch in c-floor-level; three risers a flight counted in the crop; the inlay is simplified",
+  "derived_from": [],
+  "note": ""
+}

@@ -8,25 +8,36 @@
   "date_basis": "date on the file page",
   "author": "Cbl62",
   "publisher": "Wikimedia Commons",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 320,
-    "shows": "outside from the south-east across the intersection: south side, tile roof, tower",
+    "lat": 34.158342,
+    "lon": -118.255095,
+    "heading_deg": 350,
+    "shows": "outside from Brand Boulevard to the south at street level: south side, tile roof, tower",
     "approximate": true,
     "model": {
       "at": [
-        56.55,
-        -161.92,
-        1.62
+        81.821,
+        -145.209,
+        -1.066
       ],
       "look": [
-        29.88,
-        10.0,
-        12.37
+        30.466,
+        7.747,
+        13.832
       ],
-      "fov": 9.47
+      "fov": 10.829,
+      "size_px": [
+        1920,
+        1414
+      ],
+      "residual_px": 7.6,
+      "quality": "rough"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "e00d6a103fd1c663b750c5c7dedf21d60aeb6dff3af984b477182c6cebcf08c7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

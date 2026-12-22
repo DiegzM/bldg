@@ -1,0 +1,15 @@
+{
+  "id": "c-color-steps",
+  "attribute": "color.steps",
+  "value": "#c9bfb2",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doors_2010"
+  ],
+  "locator": null,
+  "method": "read from the photo, by eye",
+  "derived_from": [],
+  "note": ""
+}

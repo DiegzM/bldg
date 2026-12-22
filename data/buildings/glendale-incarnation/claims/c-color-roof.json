@@ -1,14 +1,15 @@
 {
   "id": "c-color-roof",
   "attribute": "color.roof",
-  "value": "#93493a",
-  "valid_from": 1952,
-  "valid_to": null,
+  "value": "#9a6050",
   "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
   "sources": [
-    "cbl62_side_2008",
-    "spinelli_south_2015",
-    "locke_southeast_2017"
+    "spinelli_south_2015"
   ],
-  "method": "sampled from the tile in daylight"
+  "locator": null,
+  "method": "sampled (#987d74 through haze) and set to clay red",
+  "derived_from": [],
+  "note": ""
 }

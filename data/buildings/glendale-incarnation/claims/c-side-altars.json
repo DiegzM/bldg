@@ -1,0 +1,17 @@
+{
+  "id": "c-side-altars",
+  "attribute": "transepts.side_altars",
+  "value": "a side altar on the west wall of each wing: a lit pale niche with a robed statue over a small marble altar, with pierced plaster squares beside it",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_sanctuary_2010",
+    "santo_loftwide_2010",
+    "santo_nave_2010"
+  ],
+  "locator": null,
+  "method": "partly seen past the sanctuary's sides; form completed from what shows. The statues are not identified",
+  "derived_from": [],
+  "note": "The parish history speaks of a St. Joseph altar; which side it is on was not found"
+}

@@ -1,0 +1,766 @@
+{
+  "unknowns": {
+    "tower_top": {
+      "start": 22.9
+    },
+    "gable_peak": {
+      "start": 12.1
+    },
+    "gable_shoulder": {
+      "start": 11.3
+    },
+    "pylon_top": {
+      "start": 10.7
+    },
+    "base_top": {
+      "start": 9.5
+    },
+    "low_block_top": {
+      "start": 4.8
+    },
+    "window_head": {
+      "start": 8.8
+    },
+    "window_sill": {
+      "start": 6.0
+    },
+    "sanctuary_head": {
+      "start": 8.3
+    },
+    "sanctuary_sill": {
+      "start": 5.5
+    },
+    "saint_head": {
+      "start": 4.1
+    },
+    "saint_sill": {
+      "start": 2.0
+    },
+    "wing_shoulder": {
+      "start": 6.4
+    },
+    "wing_peak": {
+      "start": 7.1
+    },
+    "wing_top": {
+      "start": 6.0
+    },
+    "side_entry_top": {
+      "start": 3.6
+    }
+  },
+  "points": {
+    "tower, top of the south-west pier": [
+      39.07,
+      15.76,
+      "tower_top"
+    ],
+    "tower, top of the north-west pier": [
+      39.07,
+      19.54,
+      "tower_top"
+    ],
+    "tower, top of the south-east pier": [
+      42.9,
+      15.76,
+      "tower_top"
+    ],
+    "front gable, peak": [
+      42.95,
+      9.86,
+      "gable_peak"
+    ],
+    "front gable, south shoulder": [
+      42.9,
+      6.15,
+      "gable_shoulder"
+    ],
+    "nave window pair 1, head": [
+      9.9,
+      3.35,
+      "window_head"
+    ],
+    "nave window pair 2, head": [
+      14.85,
+      3.35,
+      "window_head"
+    ],
+    "nave window pair 3, head": [
+      19.9,
+      3.35,
+      "window_head"
+    ],
+    "nave window pair 4, head": [
+      25.0,
+      3.35,
+      "window_head"
+    ],
+    "nave window pair 5, head": [
+      30.0,
+      3.35,
+      "window_head"
+    ],
+    "nave window pair 2, sill": [
+      14.85,
+      3.35,
+      "window_sill"
+    ],
+    "nave window pair 3, sill": [
+      19.9,
+      3.35,
+      "window_sill"
+    ],
+    "nave window pair 5, sill": [
+      30.0,
+      3.35,
+      "window_sill"
+    ],
+    "sanctuary pair, head": [
+      4.7,
+      3.35,
+      "sanctuary_head"
+    ],
+    "sanctuary pair, sill": [
+      4.7,
+      3.35,
+      "sanctuary_sill"
+    ],
+    "south wing, west saint window, head": [
+      13.65,
+      -4.75,
+      "saint_head"
+    ],
+    "south wing, middle saint window, head": [
+      14.85,
+      -4.75,
+      "saint_head"
+    ],
+    "south wing, east saint window, head": [
+      16.1,
+      -4.75,
+      "saint_head"
+    ],
+    "south wing, west saint window, sill": [
+      13.65,
+      -4.75,
+      "saint_sill"
+    ],
+    "south wing, middle saint window, sill": [
+      14.85,
+      -4.75,
+      "saint_sill"
+    ],
+    "south wing, east saint window, sill": [
+      16.1,
+      -4.75,
+      "saint_sill"
+    ],
+    "south wing, gable's west shoulder": [
+      10.3,
+      -4.75,
+      "wing_shoulder"
+    ],
+    "south wing, gable peak": [
+      14.9,
+      -4.75,
+      "wing_peak"
+    ],
+    "south wing, gable's east shoulder": [
+      19.5,
+      -4.75,
+      "wing_shoulder"
+    ],
+    "south wing, top south-east corner": [
+      22.47,
+      -4.33,
+      "wing_top"
+    ],
+    "south side entry, top south-east corner": [
+      25.9,
+      -3.57,
+      "side_entry_top"
+    ],
+    "back rooms, top south-west corner": [
+      0.03,
+      -1.67,
+      3.85
+    ],
+    "round window, centre": [
+      1.1,
+      9.8,
+      10.45
+    ],
+    "tower, top of the north-east pier": [
+      42.9,
+      19.54,
+      "tower_top"
+    ],
+    "tower base, north-east corner at the ledge": [
+      43.25,
+      19.57,
+      "base_top"
+    ],
+    "south pylon, top south-east corner": [
+      43.25,
+      3.35,
+      "pylon_top"
+    ],
+    "south pylon, top south-west corner": [
+      38.75,
+      3.35,
+      "pylon_top"
+    ],
+    "low south block, top south-east corner": [
+      43.25,
+      0,
+      "low_block_top"
+    ],
+    "low south block, top south-west corner": [
+      38.75,
+      0,
+      "low_block_top"
+    ],
+    "low south block, foot of its south-east corner": [
+      43.25,
+      0,
+      0.3
+    ],
+    "south side entry, foot of its south-east corner": [
+      25.9,
+      -3.57,
+      0.3
+    ],
+    "south pylon, foot of its south corner": [
+      43.25,
+      3.35,
+      0.3
+    ],
+    "south pylon, top north corner": [
+      43.25,
+      6.62,
+      "pylon_top"
+    ],
+    "low south block, top where it meets the pylon": [
+      43.25,
+      3.35,
+      "low_block_top"
+    ],
+    "north pylon, top south corner": [
+      43.25,
+      13.1,
+      "pylon_top"
+    ],
+    "north pylon, top north corner": [
+      43.25,
+      16.26,
+      "pylon_top"
+    ],
+    "tower base, foot of the north-east corner": [
+      43.25,
+      19.57,
+      0.3
+    ],
+    "front gable, north shoulder": [
+      42.95,
+      13.57,
+      "gable_shoulder"
+    ],
+    "tower base, north-west corner at the ledge": [
+      39.04,
+      19.57,
+      "base_top"
+    ],
+    "ledge on the east face at the pylon": [
+      43.25,
+      16.26,
+      "base_top"
+    ],
+    "north block's top at the tower's north-west corner": [
+      39.04,
+      19.57,
+      5.45
+    ],
+    "gable peak under the cross": [
+      42.9,
+      9.86,
+      "gable_peak"
+    ],
+    "south pylon's north edge at the platform": [
+      43.25,
+      6.62,
+      0.3
+    ]
+  },
+  "photos": {
+    "spinelli_south_2015": {
+      "size_px": [
+        1024,
+        683
+      ],
+      "px": {
+        "tower, top of the south-west pier": [
+          651.5,
+          119
+        ],
+        "tower, top of the north-west pier": [
+          613.5,
+          119
+        ],
+        "tower, top of the south-east pier": [
+          699.5,
+          119
+        ],
+        "front gable, peak": [
+          766,
+          314
+        ],
+        "front gable, south shoulder": [
+          802,
+          333
+        ],
+        "nave window pair 1, head": [
+          365.6,
+          411
+        ],
+        "nave window pair 2, head": [
+          443.8,
+          405
+        ],
+        "nave window pair 3, head": [
+          519,
+          400
+        ],
+        "nave window pair 4, head": [
+          591.6,
+          395
+        ],
+        "nave window pair 5, head": [
+          661.6,
+          390.6
+        ],
+        "nave window pair 2, sill": [
+          443.8,
+          463.8
+        ],
+        "nave window pair 3, sill": [
+          519,
+          454
+        ],
+        "nave window pair 5, sill": [
+          661.6,
+          445.6
+        ],
+        "sanctuary pair, head": [
+          281.6,
+          427.5
+        ],
+        "sanctuary pair, sill": [
+          281.6,
+          487.5
+        ],
+        "south wing, west saint window, head": [
+          516.5,
+          518
+        ],
+        "south wing, middle saint window, head": [
+          535.5,
+          516
+        ],
+        "south wing, east saint window, head": [
+          554.3,
+          514
+        ],
+        "south wing, west saint window, sill": [
+          516.5,
+          573
+        ],
+        "south wing, middle saint window, sill": [
+          535.5,
+          569
+        ],
+        "south wing, east saint window, sill": [
+          554.3,
+          567
+        ],
+        "south wing, gable's west shoulder": [
+          461,
+          471.5
+        ],
+        "south wing, gable peak": [
+          537,
+          452
+        ],
+        "south wing, gable's east shoulder": [
+          605.7,
+          468.6
+        ],
+        "south wing, top south-east corner": [
+          648,
+          465
+        ],
+        "south side entry, top south-east corner": [
+          695,
+          510
+        ],
+        "back rooms, top south-west corner": [
+          258.7,
+          553
+        ],
+        "round window, centre": [
+          162.6,
+          400.3
+        ]
+      },
+      "min_z": 10
+    },
+    "locke_southeast_2017": {
+      "size_px": [
+        1024,
+        683
+      ],
+      "px": {
+        "tower, top of the south-east pier": [
+          584.5,
+          191.5
+        ],
+        "tower, top of the north-east pier": [
+          601.5,
+          202
+        ],
+        "tower, top of the south-west pier": [
+          540.5,
+          200
+        ],
+        "tower base, north-east corner at the ledge": [
+          604,
+          370
+        ],
+        "south pylon, top south-east corner": [
+          481.7,
+          332.7
+        ],
+        "south pylon, top south-west corner": [
+          436.7,
+          335
+        ],
+        "low south block, top south-east corner": [
+          442.8,
+          419.4
+        ],
+        "low south block, top south-west corner": [
+          400.5,
+          420.5
+        ],
+        "front gable, peak": [
+          535,
+          323
+        ],
+        "south wing, west saint window, head": [
+          152.8,
+          436.4
+        ],
+        "south wing, middle saint window, head": [
+          160.2,
+          436.4
+        ],
+        "south wing, east saint window, head": [
+          167.7,
+          436.2
+        ],
+        "south wing, gable's east shoulder": [
+          191.1,
+          401.4
+        ],
+        "south wing, gable peak": [
+          163.3,
+          396
+        ],
+        "south wing, top south-east corner": [
+          215,
+          408.9
+        ],
+        "south side entry, top south-east corner": [
+          242.2,
+          442.8
+        ],
+        "nave window pair 1, head": [
+          215.8,
+          385.3
+        ],
+        "sanctuary pair, head": [
+          186,
+          394.1
+        ],
+        "low south block, foot of its south-east corner": [
+          441,
+          497
+        ],
+        "south side entry, foot of its south-east corner": [
+          240,
+          497
+        ]
+      }
+    },
+    "cbl62_side_2008": {
+      "size_px": [
+        1920,
+        1414
+      ],
+      "px": {
+        "tower, top of the south-west pier": [
+          1437.5,
+          220
+        ],
+        "tower, top of the south-east pier": [
+          1607.5,
+          210.6
+        ],
+        "tower, top of the north-east pier": [
+          1642.5,
+          232
+        ],
+        "south pylon, top south-east corner": [
+          1482,
+          771
+        ],
+        "south pylon, top south-west corner": [
+          1266,
+          771
+        ],
+        "nave window pair 4, head": [
+          652,
+          876
+        ],
+        "nave window pair 3, head": [
+          430,
+          880
+        ],
+        "nave window pair 2, head": [
+          210,
+          884
+        ]
+      },
+      "min_z": -6
+    },
+    "cbl62_front_2008": {
+      "size_px": [
+        1920,
+        2356
+      ],
+      "px": {
+        "south pylon, top south-east corner": [
+          550,
+          1010
+        ],
+        "south pylon, foot of its south corner": [
+          463,
+          2330
+        ],
+        "south pylon, top north corner": [
+          842,
+          1082
+        ],
+        "low south block, top south-east corner": [
+          95,
+          1680
+        ],
+        "low south block, top where it meets the pylon": [
+          483,
+          1722
+        ],
+        "low south block, foot of its south-east corner": [
+          50,
+          2287
+        ],
+        "north pylon, top south corner": [
+          1338,
+          1203
+        ],
+        "north pylon, top north corner": [
+          1547,
+          1247
+        ],
+        "tower base, north-east corner at the ledge": [
+          1738,
+          1422
+        ],
+        "tower base, foot of the north-east corner": [
+          1757,
+          2333
+        ],
+        "tower, top of the north-east pier": [
+          1687,
+          312
+        ],
+        "tower, top of the south-west pier": [
+          1280,
+          330
+        ],
+        "front gable, peak": [
+          1080,
+          1012
+        ],
+        "front gable, north shoulder": [
+          1358,
+          1162
+        ]
+      },
+      "roll": true
+    },
+    "spinelli_wide_2015": {
+      "size_px": [
+        1024,
+        576
+      ],
+      "px": {
+        "nave window pair 1, head": [
+          717.5,
+          332.8
+        ],
+        "nave window pair 2, head": [
+          748.3,
+          331.8
+        ],
+        "nave window pair 3, head": [
+          778,
+          331
+        ],
+        "nave window pair 5, head": [
+          836.3,
+          328.8
+        ],
+        "sanctuary pair, head": [
+          684.8,
+          338.3
+        ],
+        "sanctuary pair, sill": [
+          684.5,
+          358
+        ],
+        "round window, centre": [
+          642,
+          324.3
+        ],
+        "tower, top of the south-west pier": [
+          841.3,
+          221.5
+        ],
+        "tower, top of the north-west pier": [
+          825.5,
+          224
+        ],
+        "tower, top of the south-east pier": [
+          860,
+          223.7
+        ],
+        "south wing, west saint window, head": [
+          773.3,
+          375.8
+        ],
+        "south wing, middle saint window, head": [
+          781.3,
+          375.5
+        ],
+        "south wing, east saint window, head": [
+          789,
+          375.3
+        ],
+        "south wing, gable's west shoulder": [
+          752.5,
+          358.3
+        ]
+      },
+      "min_z": 10
+    },
+    "santo_tower_2010": {
+      "size_px": [
+        680,
+        1024
+      ],
+      "px": {
+        "tower base, north-east corner at the ledge": [
+          326,
+          562
+        ],
+        "tower base, north-west corner at the ledge": [
+          444.3,
+          600
+        ],
+        "ledge on the east face at the pylon": [
+          265,
+          608
+        ],
+        "tower base, foot of the north-east corner": [
+          326,
+          951
+        ],
+        "north block's top at the tower's north-west corner": [
+          445.3,
+          763
+        ],
+        "tower, top of the north-east pier": [
+          329,
+          87
+        ],
+        "tower, top of the north-west pier": [
+          430,
+          166.7
+        ]
+      },
+      "eye": 1.6,
+      "level": true
+    },
+    "spinelli_front_2014": {
+      "size_px": [
+        1024,
+        701
+      ],
+      "px": {
+        "low south block, top south-east corner": [
+          260,
+          546
+        ],
+        "low south block, foot of its south-east corner": [
+          260,
+          677
+        ],
+        "south pylon, top south-east corner": [
+          347.6,
+          377
+        ],
+        "south pylon, top north corner": [
+          430.7,
+          377
+        ],
+        "gable peak under the cross": [
+          515.8,
+          341
+        ],
+        "north pylon, top south corner": [
+          600,
+          378.6
+        ],
+        "north pylon, top north corner": [
+          680.6,
+          378.6
+        ],
+        "tower, top of the north-east pier": [
+          767.7,
+          73
+        ],
+        "south pylon's north edge at the platform": [
+          431,
+          677
+        ]
+      },
+      "eye": 1.6,
+      "level": true
+    }
+  },
+  "check": [
+    "spinelli_wide_2015",
+    "santo_tower_2010",
+    "spinelli_front_2014"
+  ],
+  "note": "Heights of the outside above the Brand sidewalk; the plan (x and y) is held to the 2026 aerial and the county outline. Written after run 5 from its readings."
+}

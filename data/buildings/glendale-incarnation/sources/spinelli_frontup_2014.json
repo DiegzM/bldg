@@ -7,7 +7,7 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Darren Spinelli",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
     "lat": 34.160056,
     "lon": -118.2554,
@@ -16,15 +16,21 @@
     "approximate": true,
     "model": {
       "at": [
-        49.2,
-        5.8,
-        1.4
+        57,
+        8,
+        1.7
       ],
       "look": [
         43.2,
-        10.8,
-        11
-      ]
+        13.2,
+        9.5
+      ],
+      "fov": 75
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "6d15f04d61be5f1e941d8e3f5b550b55796008ba8ff54f71ae932c332247609b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

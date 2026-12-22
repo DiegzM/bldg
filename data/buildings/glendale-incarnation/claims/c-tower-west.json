@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-west",
+  "attribute": "tower.west_face",
+  "value": "like the east face, with a narrow slit at 17.2 to 18.1 m",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "spinelli_wide_2015"
+  ],
+  "locator": null,
+  "method": "the west face shows in both 2015 photos; its details below the grille are too small to read",
+  "derived_from": [],
+  "note": ""
+}

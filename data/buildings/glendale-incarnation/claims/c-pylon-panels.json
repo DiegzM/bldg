@@ -1,0 +1,19 @@
+{
+  "id": "c-pylon-panels",
+  "attribute": "front.pylon_panels",
+  "value": "salmon panels of carved standing figures on the pylons' east faces (8.85 to 10.4 m); on the south pylon's south face a narrow framed panel with the papal arms, a two-barred cross over crossed keys (9.0 to 10.3 m); a small window low on each pylon",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_front_2014",
+    "cbl62_front_2008",
+    "spinelli_keys_2014",
+    "flickr_christmas_2014",
+    "spinelli_frontup_2014"
+  ],
+  "locator": null,
+  "method": "read from the photos; the keys panel placed by back-projecting its corners through the fitted 2008 camera and matched to the close keys photo; the figures are drawn as simple robed shapes",
+  "derived_from": [],
+  "note": "Figure count simplified to five per panel"
+}

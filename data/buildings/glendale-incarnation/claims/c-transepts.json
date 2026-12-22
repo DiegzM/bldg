@@ -1,0 +1,22 @@
+{
+  "id": "c-transepts",
+  "attribute": "transepts",
+  "value": "two wings beside the altar, x 7.25 to 22.47 m, three bays long: the south to y -4.33, its middle (x 10.3 to 19.5) 0.4 m further out under a shallow gable; flat roofs, parapet 6.65 m, gable 7.16 to 7.93 m; open to the nave between the piers, ceiling about 5.5 m",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015",
+    "spinelli_wide_2015",
+    "locke_southeast_2017",
+    "santo_altarview_2010",
+    "glendale_pab2097_2024",
+    "air_2026",
+    "air_2024",
+    "la_county_2017"
+  ],
+  "locator": null,
+  "method": "four outside photos solved together by least squares against one set of points (3 px in 1000 for three of them, 6 for the street view of the front), with the plan held to the aerial and the county outline",
+  "derived_from": [],
+  "note": "Run 4 put the south wing 3 m too far out; the aerial settles it, and with the right plan the photos agree with the county outline"
+}

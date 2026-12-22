@@ -1,0 +1,120 @@
+{
+  "source": "santo_altar_2010",
+  "image": "https://live.staticflickr.com/8491/8359682448_ce6c5b3fc9_b.jpg",
+  "size_px": [
+    687,
+    1024
+  ],
+  "points": [
+    {
+      "px": [
+        150,
+        140
+      ],
+      "at": [
+        2.48,
+        7.76,
+        8.0
+      ],
+      "what": "screen recess, south shoulder"
+    },
+    {
+      "px": [
+        532,
+        140
+      ],
+      "at": [
+        2.48,
+        11.84,
+        8.0
+      ],
+      "what": "screen recess, north shoulder"
+    },
+    {
+      "px": [
+        341,
+        76
+      ],
+      "at": [
+        2.48,
+        9.8,
+        8.62
+      ],
+      "what": "screen recess, peak"
+    },
+    {
+      "px": [
+        191,
+        114.5
+      ],
+      "at": [
+        2.48,
+        8.23,
+        8.22
+      ],
+      "what": "screen recess, inner south shoulder"
+    },
+    {
+      "px": [
+        488.5,
+        114.5
+      ],
+      "at": [
+        2.48,
+        11.37,
+        8.22
+      ],
+      "what": "screen recess, inner north shoulder"
+    },
+    {
+      "px": [
+        246,
+        262
+      ],
+      "at": [
+        2.15,
+        8.77,
+        6.81
+      ],
+      "what": "marble frame, top south corner"
+    },
+    {
+      "px": [
+        438,
+        262
+      ],
+      "at": [
+        2.15,
+        10.84,
+        6.81
+      ],
+      "what": "marble frame, top north corner"
+    },
+    {
+      "px": [
+        174,
+        734
+      ],
+      "at": [
+        3.28,
+        8.18,
+        2.46
+      ],
+      "what": "back altar, top south corner"
+    },
+    {
+      "px": [
+        509,
+        734
+      ],
+      "at": [
+        3.28,
+        11.42,
+        2.46
+      ],
+      "what": "back altar, top north corner"
+    }
+  ],
+  "note": "Straight down the axis from the front of the nave, not from the loft: the back altar is drawn at a clearly larger scale than the screen behind it.",
+  "level": true
+}

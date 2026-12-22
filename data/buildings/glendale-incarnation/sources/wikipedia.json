@@ -5,5 +5,10 @@
   "kind": "text",
   "note": "Parish founded 1927, current church completed 1952, coordinates 34.160056, -118.2554",
   "publisher": "Wikipedia",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "2eeada343431ba5050fd686e3a1db4356763ac5ca61b149371074afd8db5b34e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

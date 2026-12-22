@@ -8,7 +8,7 @@
   "date_basis": "signed Gene Verge, architect, with Rev. Michael Carvill as pastor; the city record says the church was designed in 1948; the file name says 1972 but the drawing is the design before building",
   "author": "Gene Verge",
   "publisher": "Incarnation Catholic Church",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
     "lat": 34.160056,
     "lon": -118.2554,
@@ -27,5 +27,10 @@
         12
       ]
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "5093627896b7c532fab5c6153d9bc82333940b54f0caf8a4759766ca8e96b4e2",
+  "content_type": "image/png",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

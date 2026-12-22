@@ -1,0 +1,15 @@
+{
+  "id": "c-color-green",
+  "attribute": "color.green",
+  "value": "#5f8c7c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_doors_2010"
+  ],
+  "locator": null,
+  "method": "sampled from tiles and rails (#6d857d, #75978d)",
+  "derived_from": [],
+  "note": ""
+}

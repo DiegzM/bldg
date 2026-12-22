@@ -7,5 +7,10 @@
   "date": "1952/1986",
   "date_basis": "the tower stands; the sisters lived in the convent until it became offices in the mid-1980s",
   "publisher": "Incarnation Catholic Church",
-  "status": "unchecked"
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "727f0eb823207e3b2651f42237d82d6814579eced568c4353467a97e89597068",
+  "content_type": "image/png",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

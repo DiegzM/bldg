@@ -1,0 +1,161 @@
+{
+  "source": "santo_doorway_2010",
+  "image": "https://live.staticflickr.com/8335/8110406532_e0798710a3_b.jpg",
+  "size_px": [
+    1024,
+    680
+  ],
+  "points": [
+    {
+      "px": [
+        513.9,
+        142.8
+      ],
+      "at": [
+        7.25,
+        9.8,
+        11.2
+      ],
+      "what": "sanctuary opening, peak"
+    },
+    {
+      "px": [
+        408.3,
+        174.7
+      ],
+      "at": [
+        7.25,
+        4.72,
+        9.65
+      ],
+      "what": "sanctuary opening, south shoulder"
+    },
+    {
+      "px": [
+        618.9,
+        176
+      ],
+      "at": [
+        7.25,
+        14.88,
+        9.65
+      ],
+      "what": "sanctuary opening, north shoulder"
+    },
+    {
+      "px": [
+        513.9,
+        215
+      ],
+      "at": [
+        2.48,
+        9.8,
+        8.62
+      ],
+      "what": "screen recess, peak"
+    },
+    {
+      "px": [
+        476.4,
+        229.7
+      ],
+      "at": [
+        2.48,
+        7.76,
+        8.0
+      ],
+      "what": "screen recess, south shoulder"
+    },
+    {
+      "px": [
+        552.2,
+        228.9
+      ],
+      "at": [
+        2.48,
+        11.84,
+        8.0
+      ],
+      "what": "screen recess, north shoulder"
+    },
+    {
+      "px": [
+        495.3,
+        253
+      ],
+      "at": [
+        2.15,
+        8.77,
+        6.81
+      ],
+      "what": "marble frame, top south corner"
+    },
+    {
+      "px": [
+        532.8,
+        253
+      ],
+      "at": [
+        2.15,
+        10.84,
+        6.81
+      ],
+      "what": "marble frame, top north corner"
+    },
+    {
+      "px": [
+        513.9,
+        80.8
+      ],
+      "at": [
+        12.4,
+        9.8,
+        12.2
+      ],
+      "what": "frame at x 12.4, underside at the ridge"
+    },
+    {
+      "px": [
+        713.9,
+        62.8
+      ],
+      "at": [
+        20.57,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 20.57"
+    },
+    {
+      "px": [
+        701.4,
+        74.7
+      ],
+      "at": [
+        19.23,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 19.23"
+    },
+    {
+      "px": [
+        668.9,
+        128.3
+      ],
+      "at": [
+        15.52,
+        15.86,
+        9.83
+      ],
+      "what": "north wall, window head at x 15.52"
+    }
+  ],
+  "note": "Through the inner doors at the head of the middle aisle. The points lie far off, so the eye (standing on the floor at z 0.3) and the lens are bounded to keep the camera in the narthex.",
+  "roll": true,
+  "eye": 1.95,
+  "fov": [
+    58,
+    62
+  ]
+}

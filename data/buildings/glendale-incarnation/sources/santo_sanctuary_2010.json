@@ -8,24 +8,37 @@
   "date_basis": "EXIF date taken shown on Flickr",
   "author": "Doug Santo",
   "publisher": "Flickr",
-  "status": "unchecked",
+  "status": "ok",
   "view": {
-    "lat": 34.160056,
-    "lon": -118.2554,
-    "heading_deg": 270,
+    "lat": 34.160075,
+    "lon": -118.255421,
+    "heading_deg": 268,
     "shows": "inside, the sanctuary and the mosaic reredos",
     "approximate": true,
     "model": {
       "at": [
-        13.2,
-        9.8,
-        1.6
+        37.257,
+        11.965,
+        6.0
       ],
       "look": [
-        -6.8,
-        9.8,
-        6
-      ]
+        10.631,
+        10.44,
+        4.526
+      ],
+      "fov": 41.25,
+      "roll_deg": -0.134,
+      "size_px": [
+        687,
+        1023
+      ],
+      "residual_px": 2.1,
+      "quality": "good"
     }
-  }
+  },
+  "fail_count": 0,
+  "sha256": "702bf61a10bda38a90555acf62ada03a5dc2ba87ea485ee7ed600ea4faf929f9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21"
 }

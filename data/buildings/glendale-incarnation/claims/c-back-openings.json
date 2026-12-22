@@ -1,0 +1,15 @@
+{
+  "id": "c-back-openings",
+  "attribute": "west_rooms.openings",
+  "value": "in the back (west) wall: a door near the south corner, a window, and a wide three-part window behind the altar, in salmon frames",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "spinelli_south_2015"
+  ],
+  "locator": null,
+  "method": "placed with the solved camera; the two windows north of the sanctuary and the one on the south side are guesses from this pattern",
+  "derived_from": [],
+  "note": ""
+}

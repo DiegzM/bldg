@@ -1,0 +1,16 @@
+{
+  "id": "c-color-plaster",
+  "attribute": "color.inside_walls",
+  "value": "#ebe5da",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_loftwide_2010",
+    "santo_nave_2010"
+  ],
+  "locator": null,
+  "method": "pale grey-white plaster in the interiors",
+  "derived_from": [],
+  "note": ""
+}

@@ -2,12 +2,15 @@
   "id": "c-finish-roof",
   "attribute": "finish.roof",
   "value": "clay-tile",
-  "valid_from": 1952,
+  "level": "inferred",
+  "valid_from": null,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "cbl62_side_2008",
     "spinelli_south_2015",
-    "spinelli_wide_2015"
-  ]
+    "cbl62_side_2008"
+  ],
+  "locator": null,
+  "method": "red barrel tiles in the photos",
+  "derived_from": [],
+  "note": ""
 }

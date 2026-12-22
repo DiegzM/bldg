@@ -1,0 +1,46 @@
+{
+  "id": "south-aisle",
+  "name": "South aisle",
+  "generator": "inca_aisle",
+  "params": {
+    "side": "S",
+    "x0": 22.47,
+    "x1": 38.75,
+    "wall": 0.43,
+    "inner": 3.36,
+    "top": 4.37,
+    "ceiling": 4.4,
+    "slits": [
+      30.75,
+      36.4
+    ],
+    "niches": [
+      [
+        22.75,
+        23.95,
+        0.2,
+        2.6
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-aisles",
+    "c-color-trim",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

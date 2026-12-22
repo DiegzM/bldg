@@ -1,0 +1,15 @@
+{
+  "id": "c-color-beams",
+  "attribute": "color.beams",
+  "value": "#b08458",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_loftwide_2010"
+  ],
+  "locator": null,
+  "method": "sampled (#70603d in shade), lifted",
+  "derived_from": [],
+  "note": ""
+}

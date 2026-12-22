@@ -1,0 +1,15 @@
+{
+  "id": "c-organ-place",
+  "attribute": "organ.place",
+  "value": "pipes on the loft each side of the front window, rising toward the side walls",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "santo_altarview_2010"
+  ],
+  "locator": null,
+  "method": "seen from behind the altar; the number of pipes is approximate",
+  "derived_from": [],
+  "note": ""
+}
