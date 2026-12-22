@@ -1,0 +1,100 @@
+{
+  "source": "perez_chapel_altar",
+  "image": "https://cdn.musicofourdesire.com/Venues/BenK8DsMJ66xPMkEMCn8/img-9f86e9b1.webp",
+  "size_px": [
+    1200,
+    1200
+  ],
+  "points": [
+    {
+      "px": [
+        437,
+        512
+      ],
+      "at": [
+        24.644,
+        -9.11,
+        3.9
+      ],
+      "what": "east (image left) column, top of capital"
+    },
+    {
+      "px": [
+        757,
+        512
+      ],
+      "at": [
+        21.156,
+        -9.11,
+        3.9
+      ],
+      "what": "west (image right) column, top of capital"
+    },
+    {
+      "px": [
+        437,
+        990
+      ],
+      "at": [
+        24.644,
+        -9.11,
+        1.0
+      ],
+      "what": "east column, foot of shaft"
+    },
+    {
+      "px": [
+        757,
+        990
+      ],
+      "at": [
+        21.156,
+        -9.11,
+        1.0
+      ],
+      "what": "west column, foot of shaft"
+    },
+    {
+      "px": [
+        598,
+        268
+      ],
+      "at": [
+        22.9,
+        -8.9,
+        5.5
+      ],
+      "what": "pediment apex (foot of the cross)"
+    },
+    {
+      "px": [
+        415,
+        395
+      ],
+      "at": [
+        25.1,
+        -8.9,
+        4.9
+      ],
+      "what": "pediment, east base corner"
+    },
+    {
+      "px": [
+        780,
+        395
+      ],
+      "at": [
+        20.7,
+        -8.9,
+        4.9
+      ],
+      "what": "pediment, west base corner"
+    }
+  ],
+  "fov": [
+    30,
+    90
+  ],
+  "note": "Points matched to chapel-altarpiece-s2 (the tallest; which chapel it is is still unknown; the 1200x1200 frame is a portrait photo padded with blurred fill, x 213-985). No camera fits: eye 1.6 gives 44 px rms with the eye inside a pew/wall; a free camera gives 82 px at the fov limit 120. Reason is the model, not the photo: in the photo the column shafts are about 1.5x as tall as the column spacing (490 px vs 320 px, frontal view) and stand on low bases, while the aedicule generator gives shafts about 0.6x the spacing on 0.6 m plinths. The altarpiece is far taller and narrower than modeled (roughly 3.5 m between columns and 5+ m shafts, or a narrower frame), with an attic of five colonnettes and a pediment, set in an arched mosaic niche. Not written.",
+  "eye": 1.6
+}

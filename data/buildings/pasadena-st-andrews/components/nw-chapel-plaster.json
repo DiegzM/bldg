@@ -7,7 +7,7 @@
       {
         "box": [
           6.31,
-          20.35,
+          20.36,
           0.2,
           6.33,
           32.8,
@@ -20,7 +20,7 @@
           34.2,
           0.2,
           6.33,
-          42.65,
+          42.64,
           8.15
         ]
       },
@@ -47,10 +47,10 @@
       {
         "box": [
           -5.93,
-          20.35,
+          20.36,
           0.2,
           -5.91,
-          42.65,
+          42.64,
           8.15
         ]
       },
@@ -66,11 +66,11 @@
       },
       {
         "box": [
-          -5.95,
-          42.61,
-          0.2,
-          6.35,
-          42.63,
+          -5.94,
+          42.62,
+          0.19,
+          6.34,
+          42.64,
           8.15
         ]
       }
@@ -98,5 +98,6 @@
     "c-finish-nw-plaster"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "Side linings stop 1 cm short of the end walls, so their ends share no face with the beams and the end linings. The north end lining sits 1 cm further back, 1 cm lower and 1 cm short of each side wall, clear of the altarpiece's steps and column bases."
 }

@@ -4,7 +4,7 @@
   "generator": "wall",
   "params": {
     "facing": "S",
-    "length": 45.1,
+    "length": 45.09,
     "height": {
       "claim": "c-aisle-height"
     },
@@ -14,28 +14,28 @@
     "openings": [
       {
         "kind": "open",
-        "at": 13.15,
+        "at": 13.14,
         "sill": 0,
         "head": 5.8,
         "width": 3.6
       },
       {
         "kind": "open",
-        "at": 22.9,
+        "at": 22.89,
         "sill": 0,
         "head": 6.6,
         "width": 5
       },
       {
         "kind": "open",
-        "at": 33.3,
+        "at": 33.29,
         "sill": 0,
         "head": 5.8,
         "width": 3.6
       },
       {
         "kind": "door",
-        "at": 40.6,
+        "at": 40.59,
         "sill": 0,
         "head": 3.6,
         "width": 2,
@@ -43,7 +43,7 @@
       },
       {
         "kind": "window",
-        "at": 4.5,
+        "at": 4.49,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -55,7 +55,7 @@
       },
       {
         "kind": "window",
-        "at": 8.2,
+        "at": 8.19,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -67,7 +67,7 @@
       },
       {
         "kind": "window",
-        "at": 17.4,
+        "at": 17.39,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -79,7 +79,7 @@
       },
       {
         "kind": "window",
-        "at": 28.6,
+        "at": 28.59,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -91,7 +91,7 @@
       },
       {
         "kind": "window",
-        "at": 38.4,
+        "at": 38.39,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -103,7 +103,7 @@
       },
       {
         "kind": "window",
-        "at": 42.8,
+        "at": 42.79,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -116,7 +116,7 @@
     ]
   },
   "position": [
-    0,
+    0.01,
     -4.5,
     0
   ],
@@ -140,5 +140,6 @@
     "c-color-walls"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "Moved 1 cm so its end tucks inside the wall it meets at the corner, instead of lying flush with that wall's face (no shared faces). Openings measured from the old start."
 }

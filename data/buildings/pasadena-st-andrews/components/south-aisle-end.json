@@ -13,8 +13,8 @@
     "lining": "#b8a48e"
   },
   "position": [
-    0,
-    -4.5,
+    0.0,
+    -4.49,
     0
   ],
   "rotation_deg": 0,
@@ -36,5 +36,6 @@
     "c-color-walls"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "Moved 1 cm so its end tucks inside the wall it meets at the corner, instead of lying flush with that wall's face (no shared faces)."
 }

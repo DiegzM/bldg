@@ -8,7 +8,7 @@
         "column": [
           53.5,
           6.3,
-          0.15,
+          0.16,
           4.7,
           0.23
         ]
@@ -17,7 +17,7 @@
         "column": [
           53.5,
           10.1,
-          0.15,
+          0.16,
           4.7,
           0.23
         ]
@@ -26,7 +26,7 @@
         "column": [
           55.45,
           6.3,
-          0.15,
+          0.16,
           4.7,
           0.23
         ]
@@ -35,19 +35,19 @@
         "column": [
           55.45,
           10.1,
-          0.15,
+          0.16,
           4.7,
           0.23
         ]
       },
       {
         "box": [
-          53.1,
+          53.09,
           5.8,
           0,
           56,
           10.6,
-          0.15
+          0.16
         ]
       }
     ]
@@ -74,5 +74,6 @@
     "c-color-portico"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "The plinth stands 1 cm above the first step and tucks 1 cm into the porch wall; the columns stand on it."
 }

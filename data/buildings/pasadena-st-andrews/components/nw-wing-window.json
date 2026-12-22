@@ -8,9 +8,9 @@
       {
         "kind": "window",
         "at": 13.5,
-        "sill": 4.6,
-        "head": 6.4,
-        "width": 1.3
+        "sill": 4.61,
+        "head": 6.39,
+        "width": 1.28
       }
     ]
   },
@@ -27,5 +27,6 @@
     "c-nw-window"
   ],
   "replaces": null,
-  "note": "The one window of this wing that a photo shows."
+  "note": "The one window of this wing that a photo shows.",
+  "build_note": "Frame 1 cm inside the room's real opening all round, so its faces do not lie on the opening's sides."
 }

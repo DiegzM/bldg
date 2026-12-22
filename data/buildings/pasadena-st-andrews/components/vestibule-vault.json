@@ -4,7 +4,7 @@
   "generator": "vault",
   "params": {
     "length": 14.3,
-    "width": 4.6,
+    "width": 4.58,
     "spring": 3.3,
     "bays": {
       "claim": "c-vestibule-bays"
@@ -15,7 +15,7 @@
     "rib_color": "+#cdb795"
   },
   "position": [
-    44.9,
+    44.91,
     0.6,
     0
   ],
@@ -36,5 +36,6 @@
   },
   "color": {
     "claim": "c-color-vestibule-gold"
-  }
+  },
+  "build_note": "1 cm narrower each side, so its edges tuck into the wall linings instead of lying on their faces."
 }

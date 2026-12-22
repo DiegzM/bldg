@@ -4,7 +4,7 @@
   "generator": "roof",
   "params": {
     "type": "shed",
-    "width": 2.256,
+    "width": 2.266,
     "depth": 7.264,
     "pitch_deg": 10.3,
     "high": "E",
@@ -27,5 +27,6 @@
     "c-gone"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "Drawn 1 cm wider than measured, so its high edge tucks into the front range instead of lying flush with the west wing's side."
 }

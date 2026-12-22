@@ -5,7 +5,7 @@
   "params": {
     "type": "shed",
     "width": 8.9,
-    "depth": 3.3,
+    "depth": 3.32,
     "pitch_deg": 20,
     "high": "N",
     "overhang": 0.3,
@@ -32,5 +32,6 @@
     "c-color-roofs"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "2 cm longer on the side where it meets a wall, so its edge tucks into that wall instead of lying flush with it."
 }

@@ -4,12 +4,12 @@
   "generator": "wall",
   "params": {
     "facing": "N",
-    "length": 0.9,
+    "length": 0.89,
     "height": 9.5,
     "thickness": 0.4
   },
   "position": [
-    52.2,
+    52.21,
     19.6,
     0
   ],
@@ -29,5 +29,6 @@
     "c-porch"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "Starts 1 cm east of the baptistery wall's inner face, so its end is not flush with it."
 }

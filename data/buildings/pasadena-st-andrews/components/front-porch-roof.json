@@ -4,7 +4,7 @@
   "generator": "roof",
   "params": {
     "type": "shed",
-    "width": 2.9,
+    "width": 2.91,
     "depth": 21.65,
     "pitch_deg": {
       "claim": "c-porch-pitch"
@@ -14,7 +14,7 @@
     "filled": false
   },
   "position": [
-    50.2,
+    50.19,
     -2.05,
     9.5
   ],
@@ -35,5 +35,6 @@
     "c-color-roofs"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "1 cm longer on the side where it meets a wall, so its edge tucks into that wall instead of lying flush with it."
 }

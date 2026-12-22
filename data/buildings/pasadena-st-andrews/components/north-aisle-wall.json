@@ -4,7 +4,7 @@
   "generator": "wall",
   "params": {
     "facing": "N",
-    "length": 44.3,
+    "length": 44.29,
     "height": {
       "claim": "c-aisle-height"
     },
@@ -14,21 +14,21 @@
     "openings": [
       {
         "kind": "open",
-        "at": 12.95,
+        "at": 12.94,
         "sill": 0,
         "head": 5.8,
         "width": 3.6
       },
       {
         "kind": "open",
-        "at": 23.15,
+        "at": 23.14,
         "sill": 0,
         "head": 6.6,
         "width": 4.6
       },
       {
         "kind": "door",
-        "at": 40.2,
+        "at": 40.19,
         "sill": 0,
         "head": 3.2,
         "width": 2,
@@ -36,7 +36,7 @@
       },
       {
         "kind": "window",
-        "at": 8.2,
+        "at": 8.19,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -48,7 +48,7 @@
       },
       {
         "kind": "window",
-        "at": 17.6,
+        "at": 17.59,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -60,7 +60,7 @@
       },
       {
         "kind": "window",
-        "at": 28.7,
+        "at": 28.69,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -72,7 +72,7 @@
       },
       {
         "kind": "window",
-        "at": 33.5,
+        "at": 33.49,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -84,7 +84,7 @@
       },
       {
         "kind": "window",
-        "at": 38.4,
+        "at": 38.39,
         "sill": 8.1,
         "head": 8.9,
         "width": 0.8,
@@ -97,8 +97,8 @@
     ]
   },
   "position": [
-    0,
-    20,
+    0.01,
+    20.0,
     0
   ],
   "rotation_deg": 0,
@@ -121,5 +121,6 @@
     "c-color-walls"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "Moved 1 cm so its end tucks inside the wall it meets at the corner, instead of lying flush with that wall's face (no shared faces). Openings measured from the old start."
 }

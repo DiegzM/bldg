@@ -3,7 +3,7 @@
   "name": "Marble band in the apse",
   "generator": "apse",
   "params": {
-    "radius": 5.3,
+    "radius": 5.29,
     "height": 3.4,
     "thickness": 0.07
   },
@@ -29,5 +29,6 @@
   "note": "Sits against the yellow facing of the apse wall, from the sanctuary floor up.",
   "color": {
     "claim": "c-color-apse-dado"
-  }
+  },
+  "build_note": "Radius 5.29 so it lies on the apse lining's inner face (5.8 - 0.45 - 0.06) instead of overlapping it."
 }

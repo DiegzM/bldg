@@ -1,0 +1,88 @@
+{
+  "source": "hall_vaults_2025",
+  "image": "https://images.squarespace-cdn.com/content/v1/58260646d2b8579fec528bda/1746900832951-52L444BRN1YG2EVZNLPC/IMG_3159.jpg",
+  "size_px": [
+    2500,
+    3333
+  ],
+  "points": [
+    {
+      "px": [
+        1341,
+        1635
+      ],
+      "at": [
+        47.2,
+        4.89,
+        5.6
+      ],
+      "what": "groin crossing of the second bay"
+    },
+    {
+      "px": [
+        1367,
+        2353
+      ],
+      "at": [
+        47.2,
+        7.75,
+        5.6
+      ],
+      "what": "groin crossing of the third bay"
+    },
+    {
+      "px": [
+        796,
+        2666
+      ],
+      "at": [
+        44.91,
+        6.32,
+        3.3
+      ],
+      "what": "west impost of the second rib arch, top"
+    },
+    {
+      "px": [
+        1961,
+        2627
+      ],
+      "at": [
+        49.49,
+        6.32,
+        3.3
+      ],
+      "what": "east impost of the second rib arch, top"
+    },
+    {
+      "px": [
+        1005,
+        3045
+      ],
+      "at": [
+        44.91,
+        9.18,
+        3.3
+      ],
+      "what": "west impost of the third rib arch, top"
+    },
+    {
+      "px": [
+        1804,
+        3012
+      ],
+      "at": [
+        49.49,
+        9.18,
+        3.3
+      ],
+      "what": "east impost of the third rib arch, top"
+    }
+  ],
+  "eye": 1.6,
+  "fov": [
+    45,
+    85
+  ],
+  "note": "Looking up and north along the entrance hall's groin vaults from its south bay. Rib arches taken at the bay boundaries the model uses (lanterns every 2.86 m from y 2.03): y 6.32 and 9.18, springing at z 3.3 from the wall faces; crossings at the vault's crown (z 5.6). The first rib arch overhead is left out: only its gilded imposts show, cut by the frame. Result 2026-12-21: no camera fits (eye 1.6: 170 px rms with the eye outside the hall; free: 134 px with the eye on the floor; one bay further south: same pattern). Dropping the worst crossing and allowing 120 degrees gives 42 px with the fov pinned at the limit. Either the photo is an ultra-wide (iPhone 0.5x, about 120 degrees or more) or the model's hall proportions are off (springing 3.3 m against crown 5.6 m, five bays). Not written."
+}

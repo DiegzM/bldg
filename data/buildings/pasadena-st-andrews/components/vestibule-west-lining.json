@@ -4,13 +4,13 @@
   "generator": "wall",
   "params": {
     "facing": "E",
-    "length": 14.3,
+    "length": 14.32,
     "height": 5.6,
     "thickness": 0.06,
     "openings": [
       {
         "kind": "open",
-        "at": 3.3,
+        "at": 3.31,
         "sill": 0,
         "head": 3.4,
         "width": 1.9,
@@ -22,7 +22,7 @@
       },
       {
         "kind": "open",
-        "at": 7.15,
+        "at": 7.16,
         "sill": 0,
         "head": 3.4,
         "width": 1.9,
@@ -34,7 +34,7 @@
       },
       {
         "kind": "open",
-        "at": 11.0,
+        "at": 11.01,
         "sill": 0,
         "head": 3.4,
         "width": 1.9,
@@ -48,7 +48,7 @@
   },
   "position": [
     44.96,
-    0.6,
+    0.59,
     0
   ],
   "rotation_deg": 0,
@@ -66,5 +66,6 @@
   },
   "color": {
     "claim": "c-color-vestibule-walls"
-  }
+  },
+  "build_note": "1 cm longer at each end, so its ends tuck into the end walls instead of lying flush with the vault's end arches."
 }

@@ -5,7 +5,7 @@
   "params": {
     "type": "gable",
     "width": 8.4,
-    "depth": 9.9,
+    "depth": 9.91,
     "pitch_deg": 20,
     "ridge": "y",
     "overhang": 0.35,
@@ -16,7 +16,7 @@
   },
   "position": [
     44.3,
-    15.5,
+    15.49,
     11.3
   ],
   "rotation_deg": 0,
@@ -36,5 +36,6 @@
     "c-ridge-tiles"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "1 cm longer on the side where it meets a wall, so its edge tucks into that wall instead of lying flush with it."
 }

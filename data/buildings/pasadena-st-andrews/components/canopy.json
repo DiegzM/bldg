@@ -8,7 +8,7 @@
         "column": [
           0.0,
           5.65,
-          0.9,
+          0.89,
           5.9,
           0.27
         ],
@@ -18,7 +18,7 @@
         "column": [
           0.0,
           9.85,
-          0.9,
+          0.89,
           5.9,
           0.27
         ],
@@ -28,7 +28,7 @@
         "column": [
           3.2,
           5.65,
-          0.9,
+          0.89,
           5.9,
           0.27
         ],
@@ -38,7 +38,7 @@
         "column": [
           3.2,
           9.85,
-          0.9,
+          0.89,
           5.9,
           0.27
         ],
@@ -616,5 +616,6 @@
     "c-color-white"
   ],
   "replaces": null,
-  "note": "A baldachin: a stone canopy on four red columns over the high altar."
+  "note": "A baldachin: a stone canopy on four red columns over the high altar.",
+  "build_note": "Column feet start 1 cm down in the platform, so they share no face with the altar."
 }

@@ -4,7 +4,7 @@
   "generator": "roof",
   "params": {
     "type": "shed",
-    "width": 6.4,
+    "width": 6.41,
     "depth": 6.45,
     "pitch_deg": 20.6,
     "high": "E",
@@ -32,5 +32,6 @@
     "c-color-roofs"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "1 cm longer on the side where it meets a wall, so its edge tucks into that wall instead of lying flush with it."
 }

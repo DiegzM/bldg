@@ -1,0 +1,188 @@
+{
+  "source": "commons_front_2008",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/St._Andrew%27s_Catholic_Church_(Pasadena,_California).JPG?width=1600",
+  "size_px": [
+    1920,
+    2446
+  ],
+  "points": [
+    {
+      "px": [
+        500,
+        1609
+      ],
+      "at": [
+        52.5,
+        -9.45,
+        11.7
+      ],
+      "what": "tower SE corner, top of the first cornice"
+    },
+    {
+      "px": [
+        500,
+        1058
+      ],
+      "at": [
+        52.5,
+        -9.45,
+        21.2
+      ],
+      "what": "tower SE corner, top of the cornice under the clock storey"
+    },
+    {
+      "px": [
+        500,
+        543
+      ],
+      "at": [
+        52.5,
+        -9.45,
+        31.9
+      ],
+      "what": "tower SE corner, top of the cornice under the middle belfry"
+    },
+    {
+      "px": [
+        896,
+        1613
+      ],
+      "at": [
+        52.5,
+        -2.05,
+        11.7
+      ],
+      "what": "tower NE corner, top of the first cornice"
+    },
+    {
+      "px": [
+        1281,
+        1200
+      ],
+      "at": [
+        50.6,
+        7.75,
+        21.65
+      ],
+      "what": "front pediment apex (foot of the cross)"
+    },
+    {
+      "px": [
+        1613,
+        1399
+      ],
+      "at": [
+        50.6,
+        15.9,
+        18.45
+      ],
+      "what": "front pediment, north end of the cornice"
+    },
+    {
+      "px": [
+        1315,
+        1452
+      ],
+      "at": [
+        50.2,
+        7.75,
+        16.6
+      ],
+      "what": "front middle window, top of the arch"
+    },
+    {
+      "px": [
+        1315,
+        1654
+      ],
+      "at": [
+        50.2,
+        7.75,
+        12.3
+      ],
+      "what": "front middle window, sill"
+    },
+    {
+      "px": [
+        1137,
+        1437
+      ],
+      "at": [
+        50.2,
+        3.9,
+        16.6
+      ],
+      "what": "front south window, top of the arch"
+    },
+    {
+      "px": [
+        1472,
+        1468
+      ],
+      "at": [
+        50.2,
+        11.6,
+        16.6
+      ],
+      "what": "front north window, top of the arch"
+    },
+    {
+      "px": [
+        1472,
+        1666
+      ],
+      "at": [
+        50.2,
+        11.6,
+        12.3
+      ],
+      "what": "front north window, sill"
+    }
+  ],
+  "lines": [
+    {
+      "px": [
+        [
+          500,
+          2400
+        ],
+        [
+          503,
+          1700
+        ]
+      ],
+      "dir": "z",
+      "at": [
+        52.5,
+        -9.45,
+        0
+      ],
+      "what": "tower SE corner"
+    },
+    {
+      "px": [
+        [
+          896,
+          2380
+        ],
+        [
+          886,
+          1700
+        ]
+      ],
+      "dir": "z",
+      "at": [
+        52.5,
+        -2.05,
+        0
+      ],
+      "what": "tower NE corner"
+    }
+  ],
+  "fov": [
+    30,
+    80
+  ],
+  "note": "Tower corners (lesene edges as vertical lines), tower cornice tops at the corners, front pediment and the three front windows. Sidewalk point at the tower foot dropped: 70 px off, grade and plinth unclear. level:true fails (41 px), so the camera tilts up. Eye 1.6 and free eye give the same camera (~20 px). Overlay agrees on the front, windows, porch and tower storeys; remaining error is mostly cornice projection (points taken at the corner, cornices stand ~0.3 m proud). The fit puts the camera ~60 m east of the tower, farther than the stated view (~25 m nearer); the view in the source is left as it was.",
+  "eye": 1.6
+}

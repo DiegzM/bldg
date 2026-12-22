@@ -16,6 +16,25 @@
     "lon": -118.148795,
     "heading_deg": 285,
     "shows": "east front and tower",
-    "approximate": true
+    "approximate": true,
+    "model": {
+      "at": [
+        108.859,
+        -27.126,
+        1.6
+      ],
+      "look": [
+        50.552,
+        0.143,
+        20.188
+      ],
+      "fov": 38.949,
+      "size_px": [
+        1920,
+        2446
+      ],
+      "residual_px": 20.3,
+      "quality": "rough"
+    }
   }
 }

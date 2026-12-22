@@ -23,7 +23,7 @@
         0.195
       ],
       [
-        8.026,
+        8.016,
         0.195
       ]
     ],
@@ -67,5 +67,6 @@
     "c-gone"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "The corner post is set 1 cm in from the roof's end, so they share no face."
 }

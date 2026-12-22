@@ -7,7 +7,7 @@
       {
         "box": [
           11.65,
-          -8.95,
+          -8.94,
           0.4,
           14.65,
           -7.999999999999999,
@@ -27,7 +27,7 @@
       {
         "box": [
           21.4,
-          -9.35,
+          -9.34,
           0.4,
           24.4,
           -8.4,
@@ -47,7 +47,7 @@
       {
         "box": [
           31.799999999999997,
-          -8.95,
+          -8.94,
           0.4,
           34.8,
           -7.999999999999999,
@@ -241,5 +241,6 @@
   "note": "Altar tables and tabernacles; the altarpieces behind them are their own parts.",
   "color": {
     "claim": "c-color-white"
-  }
+  },
+  "build_note": "The south altars stand 1 cm off the wall, so their backs do not share a plane with the altarpiece niches."
 }

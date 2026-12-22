@@ -30,7 +30,7 @@
         "box": [
           45.32,
           0.95,
-          0.43,
+          0.435,
           49.14,
           14.55,
           0.44
@@ -56,5 +56,6 @@
     "c-finish-marble"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "The inner panel stands on the dark border, so their undersides do not share a plane."
 }

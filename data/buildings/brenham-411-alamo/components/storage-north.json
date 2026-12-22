@@ -4,12 +4,12 @@
   "generator": "volume",
   "params": {
     "width": 2.595,
-    "depth": 3.151,
+    "depth": 3.171,
     "height": 2.621
   },
   "position": [
     7.413,
-    -8.662,
+    -8.672,
     0.0
   ],
   "rotation_deg": 0,
@@ -23,5 +23,6 @@
     "c-gone"
   ],
   "replaces": null,
-  "note": ""
+  "note": "",
+  "build_note": "Drawn 1 cm deeper than measured at the front and the back, so its walls stand clear of the rear porch floor that runs into it (no shared faces)."
 }
