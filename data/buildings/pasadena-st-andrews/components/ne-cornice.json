@@ -1,0 +1,132 @@
+{
+  "id": "ne-cornice",
+  "name": "Cornice of the north-east block",
+  "generator": "moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            52.3,
+            17.02,
+            11.72
+          ],
+          [
+            52.3,
+            25.38,
+            11.72
+          ]
+        ],
+        "shape": "eave",
+        "d": 0.3,
+        "h": 0.4,
+        "dentils": [
+          0.13,
+          0.28,
+          0.13,
+          0.17
+        ]
+      },
+      {
+        "path": [
+          [
+            52.28,
+            25.4,
+            11.72
+          ],
+          [
+            44.62,
+            25.4,
+            11.72
+          ]
+        ],
+        "shape": "eave",
+        "d": 0.26,
+        "h": 0.36,
+        "dentils": [
+          0.13,
+          0.28,
+          0.13,
+          0.14
+        ]
+      },
+      {
+        "path": [
+          [
+            44.6,
+            25.38,
+            11.72
+          ],
+          [
+            44.6,
+            20.65,
+            11.72
+          ]
+        ],
+        "shape": "eave",
+        "d": 0.3,
+        "h": 0.4,
+        "dentils": [
+          0.13,
+          0.28,
+          0.13,
+          0.17
+        ]
+      },
+      {
+        "path": [
+          [
+            52.28,
+            25.4,
+            12.1
+          ],
+          [
+            48.45,
+            25.4,
+            13.5
+          ]
+        ],
+        "shape": "string",
+        "d": 0.2,
+        "h": 0.22
+      },
+      {
+        "path": [
+          [
+            48.45,
+            25.4,
+            13.5
+          ],
+          [
+            44.62,
+            25.4,
+            12.1
+          ]
+        ],
+        "shape": "string",
+        "d": 0.2,
+        "h": 0.22
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-trim"
+  },
+  "color": {
+    "claim": "c-color-trim"
+  },
+  "claims": [
+    "c-built",
+    "c-cornices",
+    "c-ne-block",
+    "c-finish-trim",
+    "c-color-trim"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-roofs",
+  "attribute": "roofs",
+  "value": "Half-round clay tiles on pole rafters replaced earth and reed roofs.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "savage_1880s",
+    "habs_1a_3"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Slopes come from the drawings; for the lost north and west ranges they are guessed."
+}

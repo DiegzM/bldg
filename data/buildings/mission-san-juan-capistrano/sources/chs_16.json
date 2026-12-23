@@ -1,0 +1,24 @@
+{
+  "id": "chs_16",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_Mission_San_Juan_Capistrano_Bell_Tower_from_front,_1900_(CHS-16).jpg",
+  "title": "CHS photo 16: bell wall from the front",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4a9d5b9315991f070aba3105508f5f2552dc40b2b5d82a3b48a89c84d781f61a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 4,
+    "shows": "four bells in arched openings, plaster off below",
+    "approximate": true
+  }
+}

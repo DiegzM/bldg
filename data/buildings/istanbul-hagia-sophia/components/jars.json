@@ -1,0 +1,35 @@
+{
+  "id": "jars",
+  "name": "Marble water jars",
+  "generator": "hsoph_urns",
+  "params": {
+    "at": [
+      [
+        -27.6,
+        12.0
+      ],
+      [
+        -27.6,
+        -12.0
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1580,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-jars",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

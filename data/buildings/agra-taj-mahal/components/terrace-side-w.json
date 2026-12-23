@@ -1,0 +1,38 @@
+{
+ "id": "terrace-side-w",
+ "name": "Side wall of the terrace, west",
+ "generator": "tajm_boxes",
+ "params": {
+  "boxes": [
+   [
+    -150.6,
+    -56.0,
+    -10.5,
+    -150.0,
+    56.0,
+    0.02,
+    "wall",
+    "b"
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

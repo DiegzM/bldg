@@ -1,0 +1,33 @@
+{
+  "id": "church-sacristy-vault-1",
+  "name": "Sacristy vault, south bay",
+  "generator": "ala_vault",
+  "params": {
+    "x0": 12.7,
+    "y0": 14.46,
+    "x1": 17.65,
+    "y1": 18.1,
+    "spring": 2.9,
+    "rise": 2.0,
+    "top": 5.4
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1772,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-1772",
+    "c-church-plan",
+    "finish-walls",
+    "color-walls"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "loc_south",
+  "url": "https://www.loc.gov/item/2025708517/",
+  "title": "Postcard: south side",
+  "kind": "photo",
+  "note": "Whole south side from the river: towers, transept front, spire, choir, sacristy.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8512,
+    "lon": 2.3508,
+    "heading_deg": 340,
+    "shows": "south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        141.751,
+        -124.29,
+        0.3
+      ],
+      "look": [
+        78.428,
+        -8.79,
+        0.3
+      ],
+      "fov": 40.309,
+      "shift": [
+        0.0,
+        0.4471
+      ],
+      "size_px": [
+        1024,
+        666
+      ],
+      "residual_px": 5.6,
+      "quality": "rough"
+    }
+  },
+  "date": "1900/1930",
+  "date_basis": "postcard; the library gives a range, and the look of the card is of about 1900 to 1930",
+  "publisher": "Library of Congress",
+  "author": "Neurdein (ND)"
+}

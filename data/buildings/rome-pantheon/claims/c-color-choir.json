@@ -1,0 +1,15 @@
+{
+  "id": "c-color-choir",
+  "attribute": "color.choir_stalls",
+  "value": "#4f3126",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "sample #4a2d2b",
+  "derived_from": [],
+  "note": ""
+}

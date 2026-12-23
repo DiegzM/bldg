@@ -1,0 +1,25 @@
+{
+  "id": "commons_entrance_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:2015-07_k2_CDMX_015.jpg",
+  "title": "Commons: entrance on the avenue, July 2015",
+  "kind": "photo",
+  "note": "Doors, transom and columns of the main entrance.",
+  "date": "2015-07-13",
+  "date_basis": "date taken, on the file page",
+  "author": "Ziko",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "69b42c94e46c4694d4daeed5b95529b121ff91868de0ca890bdf64e870aaa759",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433923,
+    "lon": -99.14086,
+    "heading_deg": 99,
+    "shows": "main entrance",
+    "approximate": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "fl_scaffold_2023",
+  "url": "https://www.flickr.com/photos/chemose/53161059473/",
+  "title": "Photo 2023: scaffolding from the south",
+  "kind": "photo",
+  "note": "South front and crossing wrapped in scaffolding, temporary roof over the choir.",
+  "archive_url": null,
+  "sha256": "f3cbfed6fcf34260c02519bc08398bb2e129c5b2d95766f613aeb3f9e975adc3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8513,
+    "lon": 2.3497,
+    "heading_deg": 20,
+    "shows": "south side",
+    "approximate": true
+  },
+  "date": "2023-06-30",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

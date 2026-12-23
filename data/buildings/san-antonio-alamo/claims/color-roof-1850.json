@@ -1,0 +1,13 @@
+{
+  "id": "color-roof-1850",
+  "attribute": "color.roof_1850",
+  "value": "#8d8478",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Chosen for the material: weathered shingles.",
+  "derived_from": [],
+  "note": ""
+}

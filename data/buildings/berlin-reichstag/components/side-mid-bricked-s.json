@@ -1,0 +1,74 @@
+{
+ "id": "side-mid-bricked-s",
+ "name": "Side pavilion windows, bricked up, south",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     17.62,
+     -0.7
+    ],
+    "b": [
+     35.58,
+     -0.7
+    ],
+    "openings": [
+     {
+      "at": 8.98,
+      "w": 3.2,
+      "sill": 8.2,
+      "head": 15.36,
+      "top": "round"
+     },
+     {
+      "at": 7.48,
+      "w": 0.95,
+      "sill": 17.7,
+      "head": 21.0,
+      "top": "flat"
+     },
+     {
+      "at": 8.98,
+      "w": 0.95,
+      "sill": 17.7,
+      "head": 21.0,
+      "top": "flat"
+     },
+     {
+      "at": 10.48,
+      "w": 0.95,
+      "sill": 17.7,
+      "head": 21.0,
+      "top": "flat"
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-south-front",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

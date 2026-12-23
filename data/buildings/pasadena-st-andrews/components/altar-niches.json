@@ -1,0 +1,91 @@
+{
+  "id": "altar-niches",
+  "name": "Arched niches round the side altars",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          1.02,
+          -4.78
+        ],
+        "b": [
+          1.02,
+          -0.02
+        ],
+        "t": 0.295,
+        "top": [
+          [
+            0,
+            10.38
+          ],
+          [
+            4.76,
+            12.28
+          ]
+        ],
+        "z0": 1.41,
+        "openings": [
+          {
+            "at": 2.38,
+            "w": 3.94,
+            "sill": 1.38,
+            "head": 9.85,
+            "fill": "open"
+          }
+        ]
+      },
+      {
+        "a": [
+          1.02,
+          15.52
+        ],
+        "b": [
+          1.02,
+          19.48
+        ],
+        "t": 0.295,
+        "top": [
+          [
+            0,
+            11.95
+          ],
+          [
+            3.96,
+            10.38
+          ]
+        ],
+        "z0": 1.41,
+        "openings": [
+          {
+            "at": 1.98,
+            "w": 3.5,
+            "sill": 1.38,
+            "head": 9.85,
+            "fill": "open"
+          }
+        ]
+      }
+    ],
+    "lining": null
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stencil"
+  },
+  "color": {
+    "claim": "c-color-mural"
+  },
+  "claims": [
+    "c-built",
+    "c-side-altars",
+    "c-finish-stencil",
+    "c-color-mural"
+  ]
+}

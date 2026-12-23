@@ -1,0 +1,15 @@
+{
+  "id": "c-minaret-equal",
+  "attribute": "minarets.1849 change",
+  "value": "minarets repaired and altered to be of equal height",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": "Renovation of 1847-1849",
+  "method": null,
+  "derived_from": [],
+  "note": "Heights before that are not known, so one form is drawn for all years."
+}

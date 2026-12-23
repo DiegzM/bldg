@@ -1,0 +1,33 @@
+{
+  "id": "buddha-head-1185",
+  "name": "Head of 1185",
+  "generator": "ndj_head",
+  "params": {
+    "at": [
+      0,
+      0.05,
+      15.75
+    ],
+    "height": 6.58,
+    "width": 4.75,
+    "deep": 4.7,
+    "knob": 0.17,
+    "curls": 9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1185,
+  "valid_to": 1567,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-color-bronze"
+  ],
+  "color": {
+    "claim": "c-color-bronze"
+  }
+}

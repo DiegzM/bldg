@@ -1,0 +1,39 @@
+{
+  "id": "court-glass-south",
+  "name": "Glass roof over the wagon court, south",
+  "generator": "pnyc_shedroof",
+  "params": {
+    "w": 46.5,
+    "d": 31.8,
+    "z": 6.1,
+    "rise": 4.4,
+    "monitor": [
+      6.2,
+      1.5
+    ],
+    "curb": 0.4
+  },
+  "position": [
+    184.15,
+    32.965,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1966,
+  "claims": [
+    "c-sheds",
+    "c-opened-1910",
+    "c-gone-arcade",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "note": ""
+}

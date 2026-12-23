@@ -1,0 +1,58 @@
+{
+ "id": "court-south",
+ "name": "Court Room, south wall",
+ "generator": "ihall_paneling",
+ "params": {
+  "a": [
+   12.98,
+   0.66
+  ],
+  "b": [
+   1.02,
+   0.66
+  ],
+  "openings": [
+   {
+    "at": 10.4,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 6.88,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 3.37,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   }
+  ],
+  "z0": 0.772,
+  "z1": 6.83,
+  "dado": 1.13,
+  "entab": 0.5,
+  "rail": 9,
+  "teeth": 0,
+  "crown": 0.3,
+  "thick": 0.045,
+  "casing": 0.16
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1968,
+ "valid_to": null,
+ "claims": [
+  "c-court-furniture",
+  "c-color-court"
+ ],
+ "color": {
+  "claim": "c-color-court"
+ }
+}

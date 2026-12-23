@@ -1,0 +1,41 @@
+{
+ "id": "east-wing-link-roof",
+ "name": "East Wing link, flat roof",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    85.35,
+    -2.07
+   ],
+   [
+    92.97,
+    -2.07
+   ],
+   [
+    92.97,
+    3.82
+   ],
+   [
+    85.35,
+    3.82
+   ]
+  ],
+  "z0": 3.63,
+  "z1": 3.96
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-wing-1942",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

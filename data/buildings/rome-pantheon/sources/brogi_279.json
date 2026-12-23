@@ -1,0 +1,45 @@
+{
+  "id": "brogi_279",
+  "url": "https://commons.wikimedia.org/wiki/File:Brogi,_Giacomo_(1822-1881)_-_n._0279_-_Roma_-_Pantheon_d%27Agrippa_(1870s).jpg",
+  "title": "Brogi no. 279: front after the towers were removed",
+  "kind": "photo",
+  "note": "The page says 1870s, but the towers are gone, so it was taken in 1883 or later. The bronze letters are still missing from the frieze.",
+  "date": "1883/1895",
+  "date_basis": "towers gone (1883), bronze letters not yet back",
+  "author": "Giacomo Brogi (firm)",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5f549a61b6cd8de49ff76e55b48e3df237cefb14e3141b75df26b619067c783e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8994,
+    "lon": 12.47655,
+    "heading_deg": 165,
+    "shows": "front and west side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -12.838,
+        103.184,
+        11.132
+      ],
+      "look": [
+        -5.272,
+        45.669,
+        10.684
+      ],
+      "fov": 44.982,
+      "roll_deg": 2.603,
+      "size_px": [
+        1280,
+        1016
+      ],
+      "residual_px": 5.0,
+      "quality": "rough"
+    }
+  }
+}

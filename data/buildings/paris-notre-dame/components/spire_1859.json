@@ -1,0 +1,78 @@
+{
+  "id": "spire_1859",
+  "name": "Spire of 1859",
+  "generator": "ndame_spire",
+  "params": {
+    "stages": [
+      {
+        "kind": "skirt",
+        "z0": 40.5,
+        "z1": 46.88,
+        "r0": 4.5,
+        "r1": 3.7
+      },
+      {
+        "kind": "open",
+        "z0": 46.88,
+        "z1": 54.08,
+        "r0": 3.5,
+        "r1": 3.15,
+        "post": 0.3,
+        "arch": [
+          51.488,
+          53.312
+        ],
+        "rail": 1.0,
+        "lancets": 2,
+        "gable": 1.8,
+        "pins": 4.6
+      },
+      {
+        "kind": "open",
+        "z0": 54.08,
+        "z1": 61.28,
+        "r0": 3.1,
+        "r1": 2.6,
+        "post": 0.28,
+        "arch": [
+          58.592,
+          60.416
+        ],
+        "rail": 1.0,
+        "lancets": 2,
+        "gable": 2.6,
+        "pins": 7.4
+      },
+      {
+        "kind": "needle",
+        "z0": 61.28,
+        "z1": 88.736,
+        "r0": 2.35,
+        "crockets": 13
+      },
+      {
+        "kind": "cross",
+        "z": 88.544,
+        "h": 4.4,
+        "bird": true
+      }
+    ]
+  },
+  "position": [
+    71.1,
+    0,
+    0
+  ],
+  "valid_from": 1859,
+  "valid_to": 2019,
+  "color": {
+    "claim": "c-color-spire"
+  },
+  "claims": [
+    "c-spire-1859",
+    "c-spire-1859-form",
+    "c-spire-1859-sizes",
+    "c-fire-2019",
+    "c-color-spire"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "roof_f",
+  "url": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_-_Techo.jpg",
+  "title": "Tiled roofs, before March 2007",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Roofs of the hall and choir in yellow-brown clay tile.",
+  "date": "before 2007-03-03",
+  "date_basis": "upload date in the page",
+  "author": "Pistachoveloz",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879542,
+    "lon": -4.78032,
+    "heading_deg": 141.1,
+    "shows": "roofs from the north",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "505b60855d8e5afea97c80f0421002107bf6d82a8dfdce080878187572066162",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

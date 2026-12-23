@@ -1,0 +1,15 @@
+{
+  "id": "c-color-east-room",
+  "attribute": "color.east_room",
+  "value": "#f0ece0",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wiki_east_room"
+  ],
+  "locator": null,
+  "method": "white painted wood, named white in the histories",
+  "derived_from": [],
+  "note": ""
+}

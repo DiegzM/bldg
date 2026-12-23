@@ -1,0 +1,59 @@
+{
+  "id": "chapel-passage",
+  "name": "Passage south of the chapel",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 3.15,
+    "depth": 8.18,
+    "height": 5.77,
+    "walls": [
+      1.45,
+      1.24,
+      0.3,
+      0.3
+    ],
+    "S": [
+      {
+        "at": 1.57,
+        "w": 1.95,
+        "sill": 0,
+        "head": 3.24,
+        "top": "round"
+      }
+    ],
+    "N": [
+      {
+        "at": 1.57,
+        "w": 1.95,
+        "sill": 0,
+        "head": 3.24,
+        "top": "round"
+      }
+    ],
+    "open_sides": "WE",
+    "floor": 0.03,
+    "ceiling": 4.42,
+    "beams": 0.6,
+    "lining": "#f1ead9"
+  },
+  "position": [
+    -15.405,
+    66.249,
+    0
+  ],
+  "valid_from": 1782,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-chapel-plan",
+    "c-passage",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

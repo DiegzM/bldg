@@ -1,0 +1,17 @@
+{
+  "id": "c-rotunda",
+  "attribute": "room.rotunda",
+  "value": "Round room 29.26 m (96 ft) across; under the old dome also 96 ft high with a 24 ft opening",
+  "valid_from": 1824,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "brown_old_complete",
+    "allen_04",
+    "dome_section_1859"
+  ],
+  "locator": "chapter VI; chapter 4",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

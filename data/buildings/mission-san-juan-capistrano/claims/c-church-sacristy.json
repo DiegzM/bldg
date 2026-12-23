@@ -1,0 +1,17 @@
+{
+  "id": "c-church-sacristy",
+  "attribute": "sacristy",
+  "value": "Vaulted sacristy in the corner between sanctuary and west transept, with a barred north window and a west door.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "habs_1a_1",
+    "habs_1a_21"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

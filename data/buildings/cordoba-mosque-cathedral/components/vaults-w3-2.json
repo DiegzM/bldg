@@ -1,0 +1,35 @@
+{
+  "id": "vaults-w3-2",
+  "name": "Plaster vaults, aisles W3, W4, part 2",
+  "generator": "mqc_groins",
+  "params": {
+    "width": 5.81,
+    "length": 12.0,
+    "n": 4,
+    "z": 8.05,
+    "rise": 1.35,
+    "xs": [
+      0,
+      6.86
+    ]
+  },
+  "position": [
+    -17.12,
+    -41.0,
+    0
+  ],
+  "valid_from": 1713,
+  "valid_to": 1975,
+  "claims": [
+    "c-vaults-1713",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "replaces": "ceiling-w3-2",
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

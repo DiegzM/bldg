@@ -1,0 +1,38 @@
+{
+  "id": "s4b-frog-altar-bare",
+  "name": "Altar of the frogs, bare stone",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -38.6,
+          7.6,
+          -36.43,
+          10.9
+        ],
+        "z0": -4.6,
+        "z1": -2.46
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-frogs",
+    "c-stage4b-date",
+    "c-finish-ruin",
+    "c-color-carved"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-carved"
+  },
+  "replaces": "s4b-frog-altar"
+}

@@ -1,0 +1,229 @@
+{
+  "id": "old-north-end-windows",
+  "name": "Outer end of the north (old Senate) wing, windows",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -18.5,
+          0
+        ],
+        "b": [
+          18.5,
+          0
+        ],
+        "openings": [
+          {
+            "at": 3.9,
+            "w": 1.45,
+            "sill": 2.0,
+            "head": 4.6,
+            "case": 0.22,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3
+          },
+          {
+            "at": 3.9,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "arc",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 3.9,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          },
+          {
+            "at": 10.1,
+            "w": 1.45,
+            "sill": 2.0,
+            "head": 4.6,
+            "case": 0.22,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3
+          },
+          {
+            "at": 10.1,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "arc",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 10.1,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          },
+          {
+            "at": 18.5,
+            "w": 1.45,
+            "sill": 2.0,
+            "head": 4.6,
+            "case": 0.22,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3
+          },
+          {
+            "at": 18.5,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "arc",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 18.5,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          },
+          {
+            "at": 26.9,
+            "w": 1.45,
+            "sill": 2.0,
+            "head": 4.6,
+            "case": 0.22,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3
+          },
+          {
+            "at": 26.9,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "arc",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 26.9,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          },
+          {
+            "at": 33.1,
+            "w": 1.45,
+            "sill": 2.0,
+            "head": 4.6,
+            "case": 0.22,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3
+          },
+          {
+            "at": 33.1,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "arc",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 33.1,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.32
+  },
+  "position": [
+    -0.2,
+    53.55,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1800,
+  "valid_to": 1814,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-color-sandstone"
+  ],
+  "color": {
+    "claim": "c-color-sandstone"
+  }
+}

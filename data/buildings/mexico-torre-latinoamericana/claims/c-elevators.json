@@ -1,0 +1,16 @@
+{
+  "id": "c-elevators",
+  "attribute": "elevators.count",
+  "value": 7,
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "chilango_facts",
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Other pages say 4 or 8"
+}

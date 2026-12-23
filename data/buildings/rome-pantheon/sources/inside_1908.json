@@ -1,0 +1,25 @@
+{
+  "id": "inside_1908",
+  "url": "https://commons.wikimedia.org/wiki/File:Angeli_-_Roma,_parte_I_-_Serie_Italia_Artistica,_Bergamo,_1908_(page_105_crop).jpg",
+  "title": "Inside, towards the apse, printed in 1908",
+  "kind": "photo",
+  "note": "Apse with its half dome still dark, altar under a hanging canopy, marble rail, altar tables on steps before the shrines, attic of the 1750s all the way round.",
+  "date": "1890/1908",
+  "date_basis": "printed in Diego Angeli, Roma, part I, 1908; the west tomb of 1885 is there",
+  "author": "Alinari",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "70478283a18687a321c7bcdb4e1493ca4ac24a60e79787ec0f8a03cb162f813d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89863,
+    "lon": 12.4769,
+    "heading_deg": 195,
+    "shows": "inside: apse and south-west side",
+    "approximate": true
+  }
+}

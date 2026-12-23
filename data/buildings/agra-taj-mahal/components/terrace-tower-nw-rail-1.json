@@ -1,0 +1,29 @@
+{
+ "id": "terrace-tower-nw-rail-1",
+ "name": "Corner tower of the terrace, nw, railing 1",
+ "generator": "tajm_railring",
+ "params": {
+  "ap": 7.3,
+  "h": 0.88,
+  "posts": 2
+ },
+ "position": [
+  -147,
+  53,
+  5.32
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-towers",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

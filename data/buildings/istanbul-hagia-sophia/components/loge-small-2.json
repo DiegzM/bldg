@@ -1,0 +1,33 @@
+{
+  "id": "loge-small-2",
+  "name": "Small marble platform",
+  "generator": "hsoph_loge",
+  "params": {
+    "width": 2.6,
+    "depth": 2.6,
+    "height": 2.3,
+    "across": 1,
+    "deep": 1,
+    "post": 2.6,
+    "sides": 6,
+    "arched": 0.8
+  },
+  "position": [
+    -16.3,
+    -15.2,
+    0.0
+  ],
+  "valid_from": 1590,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-loges",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

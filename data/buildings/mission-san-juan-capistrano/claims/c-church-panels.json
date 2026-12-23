@@ -1,0 +1,18 @@
+{
+  "id": "c-church-panels",
+  "attribute": "nave.arches",
+  "value": "Each nave bay has a deep round arch on both sides, stepping back three times, between paired pilasters.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_09",
+    "habs_1a_10",
+    "habs_1a_11",
+    "chs_5862"
+  ],
+  "locator": "sheet 9, east interior elevation",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

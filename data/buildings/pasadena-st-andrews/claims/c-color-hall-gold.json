@@ -1,0 +1,16 @@
+{
+  "id": "c-color-hall-gold",
+  "attribute": "hall.vault_color",
+  "value": "#c7a25a",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "hall_vaults_2025",
+    "yelp_hall"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

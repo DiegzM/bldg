@@ -1,0 +1,94 @@
+{
+ "id": "main-south-middle-dressings",
+ "name": "Belts and arches, rear middle",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   0,
+   0
+  ],
+  "b": [
+   32.576,
+   0
+  ],
+  "belts": [
+   [
+    11.05,
+    21.51,
+    5.45,
+    0.3,
+    0.03
+   ],
+   [
+    11.05,
+    15.38,
+    8.0,
+    0.25,
+    0.03
+   ],
+   [
+    17.18,
+    21.51,
+    8.0,
+    0.25,
+    0.03
+   ]
+  ],
+  "heads": [
+   {
+    "at": 16.28,
+    "w": 1.8,
+    "sill": 0.78,
+    "head": 4.6,
+    "floor": true,
+    "arch": 0.34,
+    "key": false
+   },
+   {
+    "at": 16.28,
+    "w": 1.5,
+    "sill": 6.6,
+    "head": 10.5,
+    "top": "round",
+    "arch": 0.3,
+    "key": false
+   },
+   {
+    "at": 13.12,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   },
+   {
+    "at": 19.42,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   }
+  ],
+  "stone": "wall"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": 1753,
+ "claims": [
+  "c-rear-before-tower",
+  "c-main-built",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

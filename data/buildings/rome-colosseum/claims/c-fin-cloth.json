@@ -1,0 +1,13 @@
+{
+  "id": "c-fin-cloth",
+  "attribute": "finish.cloth",
+  "value": "plaster",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Cloth has no texture of its own in the list.",
+  "derived_from": [],
+  "note": ""
+}

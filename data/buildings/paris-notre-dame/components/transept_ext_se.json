@@ -1,0 +1,55 @@
+{
+  "id": "transept_ext_se",
+  "name": "Transept wall by the great rose",
+  "generator": "ndame_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          78.9,
+          -24.6
+        ],
+        "b": [
+          78.9,
+          -18.5
+        ],
+        "t": 1.8,
+        "z0": 0,
+        "top": 34.0,
+        "openings": [
+          {
+            "at": 3.05,
+            "w": 2.0,
+            "sill": 22.5,
+            "spring": 28.5,
+            "head": 30.8,
+            "fill": "glass",
+            "set": 0.6,
+            "frame": [
+              0.2,
+              0.08
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

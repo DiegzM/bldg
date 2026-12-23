@@ -1,0 +1,15 @@
+{
+  "id": "c-chapels-nave",
+  "attribute": "nave_chapels.built",
+  "value": "from about 1235 to the late 1250s, between the buttresses",
+  "level": "documented",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": "Shown from the stage year 1245."
+}

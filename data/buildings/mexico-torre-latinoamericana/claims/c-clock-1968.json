@@ -1,0 +1,16 @@
+{
+  "id": "c-clock-1968",
+  "attribute": "clock.first",
+  "value": "an electronic clock was lit for the 1968 Olympics; a second one followed a little higher",
+  "level": "documented",
+  "valid_from": 1968,
+  "valid_to": null,
+  "sources": [
+    "nmas_clock_2026",
+    "chilango_clocks"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The place of the first one was not found, so only the second is drawn, from a guessed 1975"
+}

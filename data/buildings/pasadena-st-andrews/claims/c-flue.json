@@ -1,15 +1,17 @@
 {
   "id": "c-flue",
-  "attribute": "chimney.height_m",
-  "value": 21.2,
+  "attribute": "flue.form",
+  "value": "round, pale, 0.9 across, top at 21.4",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
+    "fl_rear_2009",
+    "fl_sw_2007",
     "lidar_2016"
   ],
   "locator": null,
-  "method": "measured from the 2016 laser scan; straight edges repeat within about 3 cm, walls under an eave within about 30 cm",
+  "method": null,
   "derived_from": [],
   "note": ""
 }

@@ -1,0 +1,32 @@
+{
+  "id": "roof-gal-n2",
+  "name": "Roof of the north gallery, middle",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "rise": 2.1,
+    "eave": 0.0,
+    "z": 7.95,
+    "width": 6.4,
+    "length": 29.55
+  },
+  "position": [
+    7.05,
+    59.15,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 951,
+  "valid_to": null,
+  "claims": [
+    "c-galleries",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

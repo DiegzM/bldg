@@ -1,0 +1,54 @@
+{
+  "id": "map-north",
+  "name": "Painted map, north end",
+  "generator": "pnyc_panels",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -9.0,
+          0
+        ],
+        "b": [
+          9.0,
+          0
+        ],
+        "items": [
+          [
+            0,
+            18.0,
+            14.6,
+            22.6
+          ]
+        ]
+      }
+    ],
+    "frame": 0.6,
+    "proud": 0.16,
+    "fill": "#a9b7a6"
+  },
+  "position": [
+    115.25,
+    111.9,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-maps",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-travertine",
+    "c-color-travertine",
+    "c-color-maps"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

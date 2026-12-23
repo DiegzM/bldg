@@ -1,0 +1,54 @@
+{
+  "id": "nave_chapel_end_walls",
+  "name": "West end walls of the nave chapels",
+  "generator": "ndame_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          16.3,
+          -18.7
+        ],
+        "b": [
+          22.3,
+          -18.7
+        ],
+        "t": 0.6,
+        "z0": 0,
+        "top": 12.0
+      },
+      {
+        "a": [
+          22.3,
+          18.7
+        ],
+        "b": [
+          16.3,
+          18.7
+        ],
+        "t": 0.6,
+        "z0": 0,
+        "top": 12.0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-chapels-nave",
+    "c-plan-nave",
+    "c-heights",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "east-wing-block",
+ "name": "East Wing, ceiling and roof block",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    93.2,
+    -19.23
+   ],
+   [
+    110.03,
+    -19.23
+   ],
+   [
+    110.03,
+    21.93
+   ],
+   [
+    93.2,
+    21.93
+   ]
+  ],
+  "z0": 4.61,
+  "z1": 7.25
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-wing-1942",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

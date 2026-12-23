@@ -1,0 +1,19 @@
+{
+  "id": "c-look-2",
+  "attribute": "form.second_hall",
+  "value": "eleven bays, both roofs equally wide, carried by rows of bracket arms run through tall columns, as the South Gate still shows",
+  "valid_from": 1195,
+  "valid_to": 1567,
+  "level": "inferred",
+  "sources": [
+    "model_hall2",
+    "model_hall2_front",
+    "paintings_1300s"
+  ],
+  "locator": null,
+  "method": "follows the 1:50 model made in 2004 and shown in the hall; a 14th-century painting confirms two hipped roofs but draws the upper one narrower, so the equal width rests on the model",
+  "derived_from": [
+    "c-plan-1"
+  ],
+  "note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "alinari_5817",
+  "url": "https://commons.wikimedia.org/wiki/File:Colis%C3%A9e_ou_Amphith%C3%A9%C3%A2tre_Flavien_-_(It.I.A.a.97)_-_(It.I.A.a.97).jpg",
+  "title": "Alinari 5817: south-west side",
+  "kind": "photo",
+  "note": "South wall with a lighter, rebuilt stretch at its east end; ring 2 end with plaque.",
+  "date": "1870/1890",
+  "date_basis": "plate number and the state of the square",
+  "author": "Fratelli Alinari",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a6ebb55a7c0e1dfc811f864a75ac42447fac6ca0d213e714f597854656cd5377",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8893,
+    "lon": 12.4902,
+    "heading_deg": 55,
+    "shows": "south-west side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -230.564,
+        -105.304,
+        23.938
+      ],
+      "look": [
+        -56.805,
+        -27.344,
+        8.671
+      ],
+      "fov": 37.467,
+      "size_px": [
+        1280,
+        1003
+      ],
+      "residual_px": 4.2,
+      "quality": "rough"
+    }
+  }
+}

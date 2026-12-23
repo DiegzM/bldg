@@ -1,0 +1,16 @@
+{
+  "id": "c-screen",
+  "attribute": "altar screen",
+  "value": "12 green marble columns about 4.9 m tall, 15.5 m wide and 9 m deep",
+  "valid_from": 537,
+  "valid_to": 1453,
+  "level": "inferred",
+  "sources": [
+    "pallas_sanctuary",
+    "lethaby_1894"
+  ],
+  "locator": "screen after Xydis",
+  "method": "feet turned to meters; the place is set by the piers",
+  "derived_from": [],
+  "note": "Silver plating left out; plain parts."
+}

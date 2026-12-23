@@ -1,0 +1,78 @@
+{
+ "id": "east-link-windows",
+ "name": "Link to the east terrace, windows",
+ "generator": "wh_sashes",
+ "params": {
+  "path": [
+   [
+    51.67,
+    4.45
+   ],
+   [
+    60.22,
+    4.45
+   ],
+   [
+    60.22,
+    14.4
+   ],
+   [
+    51.67,
+    14.4
+   ],
+   [
+    51.67,
+    4.45
+   ]
+  ],
+  "openings": [
+   {
+    "at": 1.425,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 4.275,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 7.125,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75,
+    "panes": [
+     3,
+     4
+    ]
+   }
+  ],
+  "deep": 0.1,
+  "frame": 0.07,
+  "inside": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-terrace-1902",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

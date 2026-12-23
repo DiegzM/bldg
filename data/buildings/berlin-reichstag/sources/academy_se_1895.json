@@ -1,0 +1,42 @@
+{
+  "id": "academy_se_1895",
+  "url": "https://commons.wikimedia.org/wiki/File:Academy_Architecture_1895_Deutsches_Reichstagsgeb%C3%A4ude_Berlin_Geheimrath_Prof_Paul_Wallot_Architect_Dresden_003.jpg",
+  "title": "Academy Architecture 1895: south front from the south-east, building site in front",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Eagles on the blocks beside the pediment, figure groups on the towers, dome colonnade.",
+  "date": "1894",
+  "date_basis": "printed 1895, the ground is still a building site",
+  "author": "Paul Wallot (architect)",
+  "view": {
+    "lat": 52.517451,
+    "lon": 13.377468,
+    "heading_deg": 312.7,
+    "shows": "south and east fronts from a raised window",
+    "approximate": true,
+    "model": {
+      "at": [
+        127.431,
+        92.631,
+        17.427
+      ],
+      "look": [
+        63.496,
+        23.233,
+        23.757
+      ],
+      "fov": 34.626,
+      "size_px": [
+        1280,
+        1102
+      ],
+      "residual_px": 7.9,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "060e4f62f2cc550f325a796dcb9d67f10c4a6a2a42aaef0feafe27763cee0826",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "temple_history",
+  "url": "https://www.todaiji.or.jp/history/",
+  "title": "Todai-ji's own page: history",
+  "kind": "text",
+  "note": "Cast 749, consecrated 752, head fell 855, burned 1180, eye-opening 1185, hall dedicated 1195, burned 1567, eye-opening 1692, hall dedicated 1709, Meiji and Showa repairs.",
+  "publisher": "Todai-ji",
+  "archive_url": null,
+  "sha256": "7458c047934e1e74c5e71c48951f4c217ef39873e80ce56b296ff15d794d0a0d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

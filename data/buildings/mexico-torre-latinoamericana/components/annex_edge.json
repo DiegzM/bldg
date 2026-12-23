@@ -1,0 +1,48 @@
+{
+  "id": "annex_edge",
+  "name": "Parapet of the low extension",
+  "generator": "terrace_edge",
+  "params": {
+    "runs": [
+      [
+        [
+          14.0,
+          -4.0
+        ],
+        [
+          33.55,
+          -4.0
+        ]
+      ],
+      [
+        [
+          33.55,
+          -4.0
+        ],
+        [
+          33.55,
+          0
+        ]
+      ]
+    ],
+    "z": 14.44
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-annex",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

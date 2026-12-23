@@ -1,0 +1,39 @@
+{
+  "id": "minaret",
+  "name": "Minaret on the tower",
+  "generator": "parth_minaret",
+  "params": {
+    "x": 8.66,
+    "y": 8.3,
+    "z0": 14.58,
+    "radius": 1.0,
+    "balcony": 29,
+    "top": 34.6,
+    "cone": 6.0,
+    "foot": [
+      1.5,
+      3.6
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1460,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-minaret",
+    "c-minaret-size",
+    "c-tower",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "tower_top"
+}

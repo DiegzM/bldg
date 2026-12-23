@@ -1,0 +1,42 @@
+{
+  "id": "tower_piers",
+  "name": "Piers under the towers",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        16.2,
+        -7.05
+      ],
+      [
+        16.2,
+        7.05
+      ]
+    ],
+    "r": 1.5,
+    "cap": 25.6,
+    "ring": 12,
+    "ring_r": 0.2,
+    "abacus": 1.15,
+    "base": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

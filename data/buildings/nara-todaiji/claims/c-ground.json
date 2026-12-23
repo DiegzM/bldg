@@ -1,0 +1,15 @@
+{
+  "id": "c-ground",
+  "attribute": "ground.heights",
+  "value": "ground beside the hall: 0 at the front steps, about half a meter lower at the middle gate, 0.5 to 0.7 m higher at the sides and back",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "gsi_lidar"
+  ],
+  "locator": "readings round the hall, less 101.9 m",
+  "method": null,
+  "derived_from": [],
+  "note": "Today's ground; no older heights were found, so it stands for all years."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-visitor-center",
+  "attribute": "plaza.visitor_center",
+  "value": "Underground visitor center opened 2008; above ground only two big and four small skylights and two stairs in the east plaza",
+  "valid_from": 2008,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "cvc_plaza_2008",
+    "osm_outline"
+  ],
+  "locator": "aerial; outline",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

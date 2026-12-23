@@ -1,0 +1,42 @@
+{
+  "id": "bower_bay_roof",
+  "name": "Bower: roof of the many-sided bay",
+  "generator": "nsw_cones",
+  "params": {
+    "at": [
+      [
+        13.1,
+        -20.6,
+        3.6,
+        13.05,
+        16.8,
+        8,
+        22.5
+      ]
+    ],
+    "flare": 0,
+    "finial": [
+      1.2,
+      0.14
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-turret-cone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-roof",
+    "c-col-turret-cone",
+    "c-col-iron"
+  ]
+}

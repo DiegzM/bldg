@@ -1,0 +1,25 @@
+{
+  "id": "photo_e_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Parthenon,_Acropolis,_Athens_6_23_13_(10045604196).jpg",
+  "title": "Photo 2013: east front, south half",
+  "kind": "photo",
+  "note": "Behind the front three porch columns whole with capitals; cranes and work huts inside; stepped wall ends beyond.",
+  "date": "2013-06-23",
+  "date_basis": "date on the page",
+  "author": "Sharon Mollerus",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "bbc4ad203fb6e98474f6cbd5bcb4fd7fd97ceee0b8faf532dbb2ab7848b723fa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9717,
+    "lon": 23.7277,
+    "heading_deg": 257,
+    "shows": "east front, looking in",
+    "approximate": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "chapel-baptistry",
+  "name": "Baptistry",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 4.191,
+    "depth": 5.2,
+    "height": 3.25,
+    "walls": [
+      0.56,
+      0.3,
+      0.56,
+      0.56
+    ],
+    "W": [
+      {
+        "at": 2.24,
+        "w": 0.5,
+        "sill": 1.9,
+        "head": 2.4,
+        "fill": "bars",
+        "splay": 0.1,
+        "count": 3
+      }
+    ],
+    "E": [
+      {
+        "at": 2.24,
+        "w": 0.5,
+        "sill": 1.9,
+        "head": 2.4,
+        "fill": "bars",
+        "splay": 0.1,
+        "count": 3
+      }
+    ],
+    "open_sides": "N",
+    "floor": 0.02,
+    "lining": "#f1ead9",
+    "floor_color": "#8f7a60"
+  },
+  "position": [
+    -9.898,
+    73.449,
+    0
+  ],
+  "valid_from": 1782,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-ochre"
+  },
+  "claims": [
+    "c-baptistry",
+    "c-finish-plaster",
+    "c-color-ochre"
+  ]
+}

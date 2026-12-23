@@ -1,0 +1,57 @@
+{
+  "id": "perdon-s",
+  "name": "Gate of Forgiveness, court front",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -0.95,
+      50.5
+    ],
+    "b": [
+      6.95,
+      50.5
+    ],
+    "z0": -1,
+    "z1": 13.0,
+    "t": 1.4,
+    "openings": [
+      {
+        "at": 3.95,
+        "w": 3.7,
+        "sill": -0.6,
+        "head": 8.0,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 14,
+        "leaf": 4.6,
+        "tone": "#8a6a3a",
+        "stud": "#a5834a"
+      }
+    ],
+    "bands": [
+      {
+        "z": 12.4,
+        "h": 0.35,
+        "out": 0.25
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1377,
+  "valid_to": null,
+  "claims": [
+    "c-perdon",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

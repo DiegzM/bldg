@@ -1,0 +1,65 @@
+{
+  "id": "palas_belts_low",
+  "name": "Palas: lower string course",
+  "generator": "nsw_belts",
+  "params": {
+    "path": [
+      [
+        -32.2,
+        -8.35
+      ],
+      [
+        0,
+        -8.35
+      ],
+      [
+        0,
+        7.1
+      ],
+      [
+        -9.7,
+        7.1
+      ],
+      [
+        -9.7,
+        8.35
+      ],
+      [
+        -32.2,
+        8.35
+      ]
+    ],
+    "at": [
+      [
+        4.05,
+        0.22,
+        0.12
+      ]
+    ],
+    "skip": [
+      1,
+      2,
+      3,
+      5
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

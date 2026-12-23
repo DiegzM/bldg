@@ -1,0 +1,17 @@
+{
+  "id": "c-chimeras",
+  "attribute": "balcony.beasts",
+  "value": "carved beasts along the balcony between and around the towers",
+  "level": "inferred",
+  "valid_from": 1859,
+  "valid_to": null,
+  "sources": [
+    "loc_towers",
+    "loc_baldus_west",
+    "bisson_west"
+  ],
+  "locator": null,
+  "method": "the photo printed in 1853 shows a bare balcony and later photos show beasts",
+  "derived_from": [],
+  "note": "The model uses plain stand-ins, not copies of the real beasts, and their number and places are approximate."
+}

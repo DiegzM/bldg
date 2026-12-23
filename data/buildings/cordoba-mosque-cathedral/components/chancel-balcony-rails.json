@@ -1,0 +1,71 @@
+{
+  "id": "chancel-balcony-rails",
+  "name": "Main chapel, balustrades of the balconies",
+  "generator": "mqc_rail",
+  "params": {
+    "runs": [
+      [
+        [
+          52.6,
+          -58.6
+        ],
+        [
+          57.6,
+          -58.6
+        ]
+      ],
+      [
+        [
+          57.6,
+          -58.35
+        ],
+        [
+          57.6,
+          -56.05
+        ]
+      ],
+      [
+        [
+          57.6,
+          -43.4
+        ],
+        [
+          52.6,
+          -43.4
+        ]
+      ],
+      [
+        [
+          57.6,
+          -45.95
+        ],
+        [
+          57.6,
+          -43.65
+        ]
+      ]
+    ],
+    "z": 18.97,
+    "h": 1.1
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

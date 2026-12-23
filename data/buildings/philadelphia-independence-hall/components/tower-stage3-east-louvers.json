@@ -1,0 +1,40 @@
+{
+ "id": "tower-stage3-east-louvers",
+ "name": "Third stage louvers, east",
+ "generator": "ihall_louvers",
+ "params": {
+  "a": [
+   21.23,
+   -9.12
+  ],
+  "b": [
+   21.23,
+   0.78
+  ],
+  "openings": [
+   {
+    "at": 4.95,
+    "w": 1.67,
+    "sill": 17.4,
+    "head": 19.75
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1781,
+ "valid_to": 1828,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-low-roof",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ },
+ "replaces": "tower-stage3-east-first-window"
+}

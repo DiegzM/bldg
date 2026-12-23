@@ -1,0 +1,16 @@
+{
+  "id": "c-old-offices",
+  "attribute": "old_offices.form",
+  "value": "plain stone office building of five storeys with a corner tower, shops below, rebuilt for the insurer in 1937",
+  "level": "inferred",
+  "valid_from": 1937,
+  "valid_to": 1948,
+  "sources": [
+    "zeevaert_1986",
+    "scielo_2011"
+  ],
+  "locator": null,
+  "method": "drawn from one old photo in the 1986 lecture as two wings on the streets with an open yard behind; the sides it does not show repeat the pattern",
+  "derived_from": [],
+  "note": ""
+}

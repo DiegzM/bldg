@@ -1,0 +1,61 @@
+{
+  "id": "west-wall-ends",
+  "name": "West wall beside the narthex",
+  "generator": "hsoph_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          -39.03,
+          35.98
+        ],
+        [
+          -39.03,
+          31.72
+        ]
+      ],
+      [
+        [
+          -39.03,
+          -31.72
+        ],
+        [
+          -39.03,
+          -35.98
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 24.0,
+    "thickness": 0.1,
+    "tops": [
+      [
+        21.4,
+        23.9
+      ],
+      [
+        23.9,
+        21.4
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": 1849,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-early"
+  },
+  "claims": [
+    "c-aisles",
+    "c-plan",
+    "c-fin-render",
+    "c-col-outer-early"
+  ]
+}

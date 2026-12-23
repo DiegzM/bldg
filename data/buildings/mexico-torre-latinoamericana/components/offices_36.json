@@ -1,0 +1,34 @@
+{
+  "id": "offices_36",
+  "name": "Offices on floors 36 and 37",
+  "generator": "office_floors",
+  "params": {
+    "x0": 6.74,
+    "y0": 14,
+    "x1": 27.54,
+    "y1": 27.4,
+    "corridor": 15.6,
+    "levels": [
+      113.388,
+      116.592
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": 2006,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "claims": [
+    "c-offices",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

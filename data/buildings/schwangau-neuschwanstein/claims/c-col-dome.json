@@ -1,0 +1,15 @@
+{
+  "id": "c-col-dome",
+  "attribute": "color.throne_hall_dome",
+  "value": "#7fa3a0",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "throne_loc"
+  ],
+  "locator": null,
+  "method": "Read off the hand-colored print; the tones are those of the printer.",
+  "derived_from": [],
+  "note": ""
+}

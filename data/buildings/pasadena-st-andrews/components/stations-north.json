@@ -1,126 +1,34 @@
 {
   "id": "stations-north",
-  "name": "Stations, north side",
-  "generator": "wall",
+  "name": "Painted Stations of the Cross, north side",
+  "generator": "stations_band",
   "params": {
+    "x0": 2.625,
+    "pitch": 3.175,
+    "count": 13,
+    "y": 14.8,
     "facing": "S",
-    "length": 43.55,
-    "height": 2.2,
-    "thickness": 0.05,
-    "openings": [
-      {
-        "kind": "open",
-        "at": 1.675,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 5.025,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 8.375,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 11.725,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 15.075,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 18.425,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 21.775,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 25.125,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 28.475,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 31.825,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 35.175,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 38.525,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      },
-      {
-        "kind": "open",
-        "at": 41.875,
-        "sill": 0,
-        "head": 0.92,
-        "width": 2.52
-      }
-    ]
+    "z0": 7.51,
+    "z1": 10.25
   },
   "position": [
-    1.0,
-    14.84,
-    6.9
+    0,
+    0,
+    0
   ],
-  "rotation_deg": 0,
   "valid_from": 1935,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-inside"
+    "claim": "c-finish-stencil"
   },
   "color": {
-    "claim": "c-color-stations"
+    "claim": "c-color-mural"
   },
+  "replaces": "band-plain-north",
   "claims": [
     "c-stations",
-    "c-stations-place",
-    "c-finish-inside",
-    "c-color-stations"
-  ],
-  "replaces": null,
-  "note": "The fourteen Stations of the Cross, painted by Carlo Wostry as one long band."
+    "c-stations-look",
+    "c-finish-stencil",
+    "c-color-mural"
+  ]
 }

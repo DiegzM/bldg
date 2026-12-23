@@ -1,0 +1,16 @@
+{
+  "id": "c-color-shingle",
+  "attribute": "color.roof",
+  "value": "#77706a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "highsmith_north",
+    "highsmith_2013_south"
+  ],
+  "locator": null,
+  "method": "roof slope reads #4a4033 in shade and #acadb5 in glare",
+  "derived_from": [],
+  "note": ""
+}

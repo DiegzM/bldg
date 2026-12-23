@@ -1,0 +1,45 @@
+{
+  "id": "photo_sw_2025a",
+  "url": "https://commons.wikimedia.org/wiki/File:1010_Parthenon_of_the_Acropolis_of_Athens_Photo_by_Giles_Laurent.jpg",
+  "title": "Photo 2025: south-west corner",
+  "kind": "photo",
+  "note": "West front without scaffolding, restored corner capital and tympanum patches in new marble; south side with triglyphs and open gaps.",
+  "date": "2025-10-06",
+  "date_basis": "photo data",
+  "author": "Giles Laurent",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "60ded5319514dd32f82649f82ed2c333a197d16570690faac54522894ec8d476",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97105,
+    "lon": 23.72615,
+    "heading_deg": 60,
+    "shows": "west front and south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -15.764,
+        -9.299,
+        -1.515
+      ],
+      "look": [
+        10.051,
+        9.794,
+        11.703
+      ],
+      "fov": 53.562,
+      "roll_deg": 2.448,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 3.7,
+      "quality": "good"
+    }
+  }
+}

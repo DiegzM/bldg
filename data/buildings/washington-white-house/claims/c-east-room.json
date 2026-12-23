@@ -1,0 +1,18 @@
+{
+  "id": "c-east-room",
+  "attribute": "east_room",
+  "value": "white paneled walls with fluted Corinthian pilasters, three cut-glass chandeliers, four shallow mantels with mirrors, oak parquet; 6.0 m high",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_palladian",
+    "habs_photo_er_ne",
+    "habs_photo_er_w",
+    "wiki_east_room"
+  ],
+  "locator": "interior elevation at 3/4 inch to the foot; photos; sections on 1902 and 1952",
+  "method": null,
+  "derived_from": [],
+  "note": "The article gives the ceiling as 22 feet (6.7 m); the measured drawing gives 6.0 m and is used."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "roof-front",
+  "name": "Flat roof behind the front",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        218.05,
+        0.9
+      ],
+      [
+        237.6,
+        0.9
+      ],
+      [
+        237.6,
+        17.9
+      ],
+      [
+        233.9,
+        17.9
+      ],
+      [
+        233.9,
+        48.9
+      ],
+      [
+        237.6,
+        48.9
+      ],
+      [
+        237.6,
+        78.7
+      ],
+      [
+        233.9,
+        78.7
+      ],
+      [
+        233.9,
+        109.7
+      ],
+      [
+        237.6,
+        109.7
+      ],
+      [
+        237.6,
+        126.7
+      ],
+      [
+        218.05,
+        126.7
+      ]
+    ],
+    "z": 14.12,
+    "thick": 0.25
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-flat",
+    "c-color-flat"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-flat"
+  },
+  "color": {
+    "claim": "c-color-flat"
+  },
+  "note": ""
+}

@@ -1,0 +1,23 @@
+{
+  "id": "esri_aerial",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "title": "Esri World Imagery: aerial of the complex",
+  "kind": "photo",
+  "note": "Zoom 19, 0.27 m pixels; leans west, so only ground-level edges were used",
+  "date": "2017/2026",
+  "date_basis": "current mosaic when read on 22 December 2026; the tile date is not given",
+  "publisher": "Esri",
+  "view": {
+    "lat": 27.175,
+    "lon": 78.0421,
+    "heading_deg": 0,
+    "shows": "the whole complex from above",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "03417316c9eca89a8dfd3a3889e0f45a9687e54c1bfd2bcd796bafe077e338db",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

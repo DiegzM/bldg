@@ -1,0 +1,44 @@
+{
+  "id": "senate-end-sides",
+  "name": "Sides of the end portico basement of the Senate extension",
+  "generator": "uscap_boxes",
+  "params": {
+    "items": [
+      [
+        -18.95,
+        -3.1499999999999972,
+        0,
+        -18.05,
+        -0.1,
+        6.04
+      ],
+      [
+        18.05,
+        -3.1499999999999972,
+        0,
+        18.95,
+        -0.1,
+        6.04
+      ]
+    ]
+  },
+  "position": [
+    0,
+    110.45,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1859,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

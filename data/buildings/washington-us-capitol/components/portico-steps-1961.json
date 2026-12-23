@@ -1,0 +1,41 @@
+{
+  "id": "portico-steps-1961",
+  "name": "Grand stair of the east portico",
+  "generator": "uscap_steps",
+  "params": {
+    "a": [
+      26.85,
+      -7.4
+    ],
+    "b": [
+      26.85,
+      7.4
+    ],
+    "z0": 0,
+    "z1": 6.4,
+    "n": 36,
+    "go": 0.37,
+    "landing": [
+      17,
+      2.0
+    ]
+  },
+  "position": [
+    9.9,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-eastfront-1962",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "portico-steps",
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

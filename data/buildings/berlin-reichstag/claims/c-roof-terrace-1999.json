@@ -1,0 +1,16 @@
+{
+  "id": "c-roof-terrace-1999",
+  "attribute": "terrace",
+  "value": "pale paved terrace at 30.45 m with long glass roofs over the four wings",
+  "valid_from": 1999,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dom_2025",
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

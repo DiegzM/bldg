@@ -1,0 +1,240 @@
+{
+ "source": "south_2011",
+ "size_px": [
+  1280,
+  853
+ ],
+ "points": [
+  {
+   "px": [
+    741.0,
+    657.0
+   ],
+   "at": [
+    68.07,
+    31.39,
+    7.84
+   ],
+   "what": "SE S2 base"
+  },
+  {
+   "px": [
+    741.0,
+    420.0
+   ],
+   "at": [
+    68.03,
+    31.34,
+    22.61
+   ],
+   "what": "SE S2 cap"
+  },
+  {
+   "px": [
+    863.0,
+    650.0
+   ],
+   "at": [
+    68.18,
+    41.07,
+    7.82
+   ],
+   "what": "SE S1 base"
+  },
+  {
+   "px": [
+    852.0,
+    380.0
+   ],
+   "at": [
+    68.13,
+    41.02,
+    22.57
+   ],
+   "what": "SE S1 cap"
+  },
+  {
+   "px": [
+    1002.0,
+    643.0
+   ],
+   "at": [
+    62.59,
+    46.13,
+    7.83
+   ],
+   "what": "SE E1 base"
+  },
+  {
+   "px": [
+    983.0,
+    378.0
+   ],
+   "at": [
+    62.54,
+    46.09,
+    22.58
+   ],
+   "what": "SE E1 cap"
+  },
+  {
+   "px": [
+    1099.0,
+    652.0
+   ],
+   "at": [
+    52.86,
+    46.03,
+    7.84
+   ],
+   "what": "SE E2 base"
+  },
+  {
+   "px": [
+    1073.0,
+    410.0
+   ],
+   "at": [
+    52.81,
+    46.0,
+    22.63
+   ],
+   "what": "SE E2 cap"
+  },
+  {
+   "px": [
+    899.0,
+    152.0
+   ],
+   "at": [
+    65.62,
+    43.53,
+    38.94
+   ],
+   "what": "tower cornice SE"
+  },
+  {
+   "px": [
+    730.0,
+    227.0
+   ],
+   "at": [
+    65.5,
+    27.18,
+    39.03
+   ],
+   "what": "tower cornice S far"
+  },
+  {
+   "px": [
+    1055.0,
+    212.0
+   ],
+   "at": [
+    48.99,
+    43.41,
+    39.05
+   ],
+   "what": "tower cornice E far"
+  },
+  {
+   "px": [
+    900.0,
+    123.0
+   ],
+   "at": [
+    64.61,
+    42.53,
+    40.93
+   ],
+   "what": "low parapet SE"
+  },
+  {
+   "px": [
+    755.0,
+    200.0
+   ],
+   "at": [
+    64.51,
+    28.15,
+    41.01
+   ],
+   "what": "low parapet S far"
+  },
+  {
+   "px": [
+    1023.0,
+    190.0
+   ],
+   "at": [
+    49.96,
+    42.42,
+    41.03
+   ],
+   "what": "low parapet E far"
+  },
+  {
+   "px": [
+    415.0,
+    408.0
+   ],
+   "at": [
+    65.19,
+    -24.71,
+    39.26
+   ],
+   "what": "SW cornice near"
+  },
+  {
+   "px": [
+    360.0,
+    437.0
+   ],
+   "at": [
+    65.13,
+    -41.23,
+    39.31
+   ],
+   "what": "SW cornice far"
+  },
+  {
+   "px": [
+    375.0,
+    552.0
+   ],
+   "at": [
+    67.62,
+    -28.75,
+    22.79
+   ],
+   "what": "SW S1 cap"
+  },
+  {
+   "px": [
+    363.0,
+    693.0
+   ],
+   "at": [
+    67.62,
+    -28.73,
+    7.89
+   ],
+   "what": "SW S1 base"
+  },
+  {
+   "px": [
+    339.0,
+    565.0
+   ],
+   "at": [
+    67.57,
+    -38.53,
+    22.81
+   ],
+   "what": "SW S2 cap"
+  }
+ ],
+ "eye": 1.7,
+ "note": "Each point stands 1.6 m in front of the axis or edge it names, on the line of sight, so that it lies outside the model's surface.",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Reichstagsgeb%C3%A4ude_-_S%C3%BCdansicht.jpg/1280px-Reichstagsgeb%C3%A4ude_-_S%C3%BCdansicht.jpg"
+}

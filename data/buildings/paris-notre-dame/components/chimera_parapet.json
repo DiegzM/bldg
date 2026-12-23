@@ -1,0 +1,74 @@
+{
+  "id": "chimera_parapet",
+  "name": "Parapet of the balcony",
+  "generator": "ndame_balustrades",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            19.3,
+            4.6
+          ],
+          [
+            19.3,
+            23.9
+          ],
+          [
+            1.7,
+            23.9
+          ],
+          [
+            1.7,
+            -23.2
+          ],
+          [
+            19.3,
+            -23.2
+          ],
+          [
+            19.3,
+            -5.1
+          ]
+        ],
+        "z": 44.947,
+        "h": 1.268,
+        "pitch": 1.4,
+        "t": 0.25,
+        "fine": true
+      },
+      {
+        "path": [
+          [
+            4.3,
+            -5.3
+          ],
+          [
+            4.3,
+            4.8
+          ]
+        ],
+        "z": 44.957,
+        "h": 1.248,
+        "pitch": 1.5,
+        "t": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-towers-form",
+    "c-towers-size",
+    "c-towers-built",
+    "c-plan-west",
+    "c-color-stone"
+  ]
+}

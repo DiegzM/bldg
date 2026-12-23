@@ -1,0 +1,33 @@
+{
+  "id": "gate-santa-catalina",
+  "name": "Gate of Saint Catherine",
+  "generator": "mqc_portal",
+  "params": {
+    "w": 2.8,
+    "h": 4.8,
+    "pier": 0.9,
+    "top": 8.4,
+    "d": 0.5,
+    "niches": 1
+  },
+  "position": [
+    88.2,
+    10.0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-court-3",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

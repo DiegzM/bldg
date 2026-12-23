@@ -1,0 +1,17 @@
+{
+  "id": "c-arena-earth",
+  "attribute": "arena.earth",
+  "value": "level earth over the filled underground, from the end of the shows until the diggings",
+  "level": "inferred",
+  "valid_from": 523,
+  "valid_to": 1938,
+  "sources": [
+    "piranesi_1776",
+    "altobelli_1860",
+    "tcn_underground"
+  ],
+  "locator": null,
+  "method": "Every view before 1874 shows level ground; a shallow digging of 1811 to 1814 was covered again.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "culture_steps",
+  "url": "https://www.culture.gouv.fr/actualites/special-notre-dame-de-paris-1-6-les-grandes-etapes-d-une-renaissance",
+  "title": "French Ministry of Culture: the steps of the rebuilding",
+  "kind": "text",
+  "note": "Dates from the fire of 15 April 2019 to the opening on 8 December 2024.",
+  "archive_url": null,
+  "sha256": "5da68e7153d3bbde2626c506bb54c1c5279d26613baf2cb6d4a597b1aa76453b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "publisher": "Ministère de la Culture"
+}

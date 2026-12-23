@@ -1,0 +1,65 @@
+{
+  "id": "sign_seguros",
+  "name": "SEGUROS on floors 40 and 41",
+  "generator": "roof_sign",
+  "params": {
+    "runs": [
+      [
+        [
+          9.04,
+          8.9
+        ],
+        [
+          25.24,
+          8.9
+        ]
+      ],
+      [
+        [
+          25.24,
+          8.9
+        ],
+        [
+          25.24,
+          25.1
+        ]
+      ],
+      [
+        [
+          25.24,
+          25.1
+        ],
+        [
+          9.04,
+          25.1
+        ]
+      ],
+      [
+        [
+          9.04,
+          25.1
+        ],
+        [
+          9.04,
+          8.9
+        ]
+      ]
+    ],
+    "text": "SEGUROS",
+    "z0": 127.55,
+    "z1": 129.75,
+    "margin": 4.2,
+    "stand": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1968,
+  "valid_to": 2015,
+  "claims": [
+    "c-sign-seguros",
+    "c-sign-year"
+  ]
+}

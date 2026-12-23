@@ -1,0 +1,58 @@
+{
+ "id": "side-doors-n",
+ "name": "Side entrance doors, north",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     17.62,
+     -1.6
+    ],
+    "b": [
+     35.58,
+     -1.6
+    ],
+    "openings": [
+     {
+      "at": 8.98,
+      "w": 3.2,
+      "sill": 0.3,
+      "head": 5.15,
+      "top": "flat",
+      "panes": [
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.6,
+  "tone": "trim",
+  "glass": "#3b2c20"
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1894,
+ "valid_to": 1961,
+ "claims": [
+  "c-south-front",
+  "c-opened-1894",
+  "c-rebuilt-1960s",
+  "c-finish-wood",
+  "c-color-wood"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-wood"
+ },
+ "color": {
+  "claim": "c-color-wood"
+ },
+ "note": ""
+}

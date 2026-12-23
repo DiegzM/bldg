@@ -1,0 +1,44 @@
+{
+  "id": "fl_nw_2017",
+  "url": "https://www.flickr.com/photos/66613897@N04/23615254808/",
+  "title": "Flickr 2017: from the north-west at dusk",
+  "kind": "photo",
+  "note": "North clerestory, flue, lit belfries.",
+  "date": "2017-09-15",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "mandrevz",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "d3a79204edfa6ae0bac01f2b5265d0c03adfd119c53d8437925d71ab60f3547f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.151125,
+    "lon": -118.150103,
+    "heading_deg": 130,
+    "shows": "north side of the nave, flue, tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -80.401,
+        111.527,
+        4.605
+      ],
+      "look": [
+        31.243,
+        11.717,
+        35.061
+      ],
+      "fov": 15.822,
+      "size_px": [
+        799,
+        533
+      ],
+      "residual_px": 5.7,
+      "quality": "rough"
+    }
+  }
+}

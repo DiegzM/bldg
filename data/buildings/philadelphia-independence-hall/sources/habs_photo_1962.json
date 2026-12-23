@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_1962",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0900/pa0939/photos/139609pv.jpg",
+  "title": "HABS photo: survey team measuring the steeple, 1962",
+  "kind": "photo",
+  "note": "stage 3 brickwork, north door-window, dials, wreaths and urns close up",
+  "date": "1962",
+  "date_basis": "survey caption",
+  "author": "Jack Boucher",
+  "publisher": "Historic American Buildings Survey, Library of Congress",
+  "archive_url": null,
+  "sha256": "b6b544c520d5cd9cc659820cd18177c7797bac643f978e2239bf797631463f9a",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9489,
+    "lon": -75.15,
+    "heading_deg": 150,
+    "shows": "tower stage 3 and dials from the main roof",
+    "approximate": true
+  }
+}

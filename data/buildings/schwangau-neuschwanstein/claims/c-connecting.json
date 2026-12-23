@@ -1,0 +1,16 @@
+{
+  "id": "c-connecting",
+  "attribute": "connecting_building.size",
+  "value": "19 by 5 m, ridge 5.0 m above the upper court",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lod2_2026",
+    "plan_gesamt"
+  ],
+  "locator": null,
+  "method": "Roof edges and corners taken from the laser roofs of the survey model; heights it leaves out solved from four photographs together (solves/outside.json).",
+  "derived_from": [],
+  "note": ""
+}

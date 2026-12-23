@@ -1,0 +1,36 @@
+{
+  "id": "sacred-heart-gate",
+  "name": "Low iron gate of the Sacred Heart Chapel",
+  "generator": "railing",
+  "params": {
+    "runs": [
+      [
+        [
+          20.75,
+          -5.15
+        ],
+        [
+          25.55,
+          -5.15
+        ],
+        1.395,
+        1.15
+      ]
+    ],
+    "spacing": 0.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "color": {
+    "claim": "c-color-iron"
+  },
+  "claims": [
+    "c-sacred-heart",
+    "c-color-iron"
+  ]
+}

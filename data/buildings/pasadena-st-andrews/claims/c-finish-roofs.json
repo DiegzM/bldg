@@ -1,12 +1,12 @@
 {
   "id": "c-finish-roofs",
-  "attribute": "finish.roofs",
+  "attribute": "roofs.finish",
   "value": "clay-tile",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "socal_2024"
+    "socal_se_2024"
   ],
   "locator": null,
   "method": null,

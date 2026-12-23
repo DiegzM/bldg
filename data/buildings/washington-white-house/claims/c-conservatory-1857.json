@@ -1,0 +1,17 @@
+{
+  "id": "c-conservatory-1857",
+  "attribute": "conservatory.first",
+  "value": "glazed conservatory on the west terrace roof, about 42 m long with a ridge at 10.3 m, a cross-gabled pavilion at its west end",
+  "valid_from": 1857,
+  "valid_to": 1867,
+  "level": "inferred",
+  "sources": [
+    "ppmsca_1857_west",
+    "ppmsca_1857_south",
+    "whha_landscapes"
+  ],
+  "locator": "photos of 1857; entries for 1857 and 1867",
+  "method": "sizes measured in the photo with its fitted camera; widths north-south taken from the terrace under it",
+  "derived_from": [],
+  "note": ""
+}

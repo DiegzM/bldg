@@ -1,0 +1,50 @@
+{
+  "id": "corner-side-wall-north",
+  "name": "Corner pavilion, north wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      18.3,
+      0
+    ],
+    "openings": [
+      {
+        "at": 11.3,
+        "w": 1.9,
+        "sill": -0.6,
+        "head": 4.2,
+        "top": "flat"
+      }
+    ],
+    "z0": -3.55,
+    "z1": 11.545,
+    "t": 2.3
+  },
+  "position": [
+    236.3,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

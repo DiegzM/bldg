@@ -4,16 +4,11 @@
   "generator": "roof",
   "params": {
     "type": "gable",
-    "width": {
-      "claim": "c-nave-length"
-    },
-    "depth": {
-      "claim": "c-nave-width"
-    },
-    "pitch_deg": {
-      "claim": "c-nave-pitch"
-    },
-    "overhang": 0.4,
+    "width": 50.3,
+    "depth": 15.5,
+    "pitch_deg": 22.4,
+    "ridge": "x",
+    "overhang": 0.45,
     "rake_start": 0.35,
     "rake_end": 0.35,
     "filled": false,
@@ -22,11 +17,8 @@
   "position": [
     0,
     0,
-    {
-      "claim": "c-nave-height"
-    }
+    19.47
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
@@ -37,15 +29,8 @@
   },
   "claims": [
     "c-built",
-    "c-color-roofs",
+    "c-nave-size",
     "c-finish-roofs",
-    "c-form",
-    "c-nave-height",
-    "c-nave-length",
-    "c-nave-pitch",
-    "c-nave-width",
-    "c-ridge-tiles"
-  ],
-  "replaces": null,
-  "note": ""
+    "c-color-roofs"
+  ]
 }

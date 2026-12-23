@@ -1,0 +1,25 @@
+{
+  "id": "chapel-font",
+  "name": "Baptismal font",
+  "generator": "baptismal_font",
+  "params": {},
+  "position": [
+    -12.308,
+    75.647,
+    0.02
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-smooth-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-baptistry",
+    "c-finish-smooth-stone",
+    "c-color-stone"
+  ]
+}

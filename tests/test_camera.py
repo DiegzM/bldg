@@ -162,9 +162,9 @@ class Geometry(unittest.TestCase):
 
 @unittest.skipIf(np is None, "needs numpy")
 class Closed(unittest.TestCase):
-    def find(self, parts, rooms=()):
+    def find(self, parts, rooms=(), roofless=()):
         from bldg import closed
-        d = {"building": {"interior": {"eye": [5, 5, 1.6], "target": [0, 5, 2], "walk": [[1, 1], [9, 9]]}}, "components": list(rooms)}
+        d = {"building": {"interior": {"eye": [5, 5, 1.6], "target": [0, 5, 2], "walk": [[1, 1], [9, 9]], "roofless": list(roofless)}}, "components": list(rooms)}
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "m.glb"
             path.write_bytes(glb(parts))
@@ -198,6 +198,11 @@ class Closed(unittest.TestCase):
         parts = self.hall(roof_to=1950) + [("new-roof", 1960, None, box(-0.2, -0.2, 5, 10.2, 10.2, 5.3))]
         found, _ = self.find(parts)
         self.assertEqual(sorted({y for f in found for y in f["years"]}), [1950])
+
+    def test_a_declared_ruin_is_left_out_only_in_its_years(self):
+        parts = self.hall(roof_to=1950) + [("new-roof", 1960, None, box(-0.2, -0.2, 5, 10.2, 10.2, 5.3))]
+        self.assertEqual(self.find(parts, roofless=[{"valid_from": 1950, "valid_to": 1960}])[0], [])
+        self.assertTrue(self.find(parts, roofless=[{"valid_from": 1960, "valid_to": 1970}])[0])
 
     def test_room_parts_are_spaces(self):
         room = {"id": "chapel", "generator": "room", "params": {"width": 10, "depth": 10, "height": 5, "thickness": 0.3}, "position": [20, 0, 0],
@@ -269,6 +274,29 @@ class FitFilesAndViews(unittest.TestCase):
                           ({k: v for k, v in good.items() if k != "size_px"}, False), (dict(good, size_px=[1.5, 2]), False)):
             view["model"] = model
             self.assertEqual(not [e for e in validate(d)[0] if e["rule"] == "view"], ok, model)
+
+
+class Photos(unittest.TestCase):
+    def test_links_that_end_alike_stay_apart(self):
+        import io
+        from unittest import mock
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("needs Pillow")
+        from bldg import cli
+
+        def open_link(req, timeout=0):
+            data = io.BytesIO()
+            Image.new("RGB", (4, 4), (255, 0, 0) if "/one/" in req.full_url else (0, 0, 255)).save(data, "PNG")
+            return io.BytesIO(data.getvalue())
+
+        with tempfile.TemporaryDirectory() as tmp, mock.patch("tempfile.gettempdir", return_value=tmp), \
+                mock.patch.object(cli.links, "public_host"), mock.patch("urllib.request.build_opener") as opener:
+            opener.return_value.open = open_link
+            one, _ = cli.fetch_image("https://example.org/one/default.jpg", "x")
+            two, _ = cli.fetch_image("https://example.org/two/default.jpg", "x")
+        self.assertEqual((one.getpixel((0, 0)), two.getpixel((0, 0))), ((255, 0, 0), (0, 0, 255)))
 
 
 if __name__ == "__main__":

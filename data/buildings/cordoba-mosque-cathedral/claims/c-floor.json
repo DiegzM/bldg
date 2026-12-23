@@ -1,0 +1,18 @@
+{
+  "id": "c-floor",
+  "attribute": "floor",
+  "value": "one level floor in the whole hall",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mae_section_1873",
+    "villanueva_1776",
+    "chapter_history",
+    "chapter_abd1"
+  ],
+  "locator": null,
+  "method": "both sections draw the floor level from north to south",
+  "derived_from": [],
+  "note": "First floor: mortar on beaten earth. White marble from about 1900; the first hall was lowered a little in 1931 to 1936."
+}

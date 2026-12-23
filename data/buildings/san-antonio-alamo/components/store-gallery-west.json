@@ -1,0 +1,43 @@
+{
+  "id": "store-gallery-west",
+  "name": "Store: west gallery",
+  "generator": "ala_gallery",
+  "params": {
+    "length": 58.25,
+    "depth": 2.6,
+    "floors": [
+      0.12,
+      3.4
+    ],
+    "eave": 6.3,
+    "high": 6.33,
+    "posts": 19,
+    "over": 0.03,
+    "ends": [
+      true,
+      false
+    ],
+    "foot": -0.7
+  },
+  "position": [
+    2.94,
+    41.307,
+    0
+  ],
+  "rotation_deg": -92.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-grenet-store",
+    "c-store-size",
+    "c-store-gone",
+    "finish-wood",
+    "color-store"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-carved",
+  "attribute": "color.carved stone today",
+  "value": "#9d9189",
+  "valid_from": 1978,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "disc_2024",
+    "serpents_2013"
+  ],
+  "locator": "",
+  "method": "Sampled on the platform and disc (157, 145, 137), a little darker for shade.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,38 @@
+{
+ "id": "lantern",
+ "name": "Lantern of the dome",
+ "generator": "brt_lantern",
+ "params": {
+  "hx": 2.2,
+  "hy": 2.2,
+  "z0": 58.64,
+  "z1": 66.0,
+  "n": [
+   1,
+   1
+  ],
+  "post": 0.85,
+  "base": 0.3,
+  "head": 1.6,
+  "roof": 0
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-lantern-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

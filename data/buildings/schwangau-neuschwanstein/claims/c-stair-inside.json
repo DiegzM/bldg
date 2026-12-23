@@ -1,0 +1,16 @@
+{
+  "id": "c-stair-inside",
+  "attribute": "palas.main_stair",
+  "value": "spiral stair in the north tower",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "plan_third",
+    "plan_gesamt"
+  ],
+  "locator": "room 3",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

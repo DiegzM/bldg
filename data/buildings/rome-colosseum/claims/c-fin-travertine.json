@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-travertine",
+  "attribute": "finish.travertine",
+  "value": "stone",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_north_2021",
+    "tcn_general"
+  ],
+  "locator": null,
+  "method": "Texts name travertine; photos show large blocks.",
+  "derived_from": [],
+  "note": ""
+}

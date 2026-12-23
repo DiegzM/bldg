@@ -1,0 +1,250 @@
+{
+ "source": "chs_5864",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/View_of_the_mission_bells_next_to_the_old_stone_church_from_the_southeast_corner_of_the_mission_grounds%2C_Orange_County%2C_California%2C_ca.1900_%28CHS-5864%29.jpg/1920px-View_of_the_mission_bells_next_to_the_old_stone_church_from_the_southeast_corner_of_the_mission_grounds%2C_Orange_County%2C_California%2C_ca.1900_%28CHS-5864%29.jpg",
+ "size_px": [
+  1920,
+  1543
+ ],
+ "points": [
+  {
+   "px": [
+    902.4,
+    697.6
+   ],
+   "at": [
+    -16.04,
+    35.792,
+    3.05
+   ],
+   "what": "bell 1 sill left"
+  },
+  {
+   "px": [
+    930.6,
+    697.6
+   ],
+   "at": [
+    -14.59,
+    35.777,
+    3.05
+   ],
+   "what": "bell 1 sill right"
+  },
+  {
+   "px": [
+    916.5,
+    611.8
+   ],
+   "at": [
+    -15.315,
+    35.785,
+    5.42
+   ],
+   "what": "bell 1 head"
+  },
+  {
+   "px": [
+    945.9,
+    700.2
+   ],
+   "at": [
+    -13.93,
+    35.77,
+    3.05
+   ],
+   "what": "bell 2 sill left"
+  },
+  {
+   "px": [
+    966.4,
+    700.2
+   ],
+   "at": [
+    -12.53,
+    35.756,
+    3.05
+   ],
+   "what": "bell 2 sill right"
+  },
+  {
+   "px": [
+    956.2,
+    619.5
+   ],
+   "at": [
+    -13.23,
+    35.763,
+    5.42
+   ],
+   "what": "bell 2 head"
+  },
+  {
+   "px": [
+    984.3,
+    700.2
+   ],
+   "at": [
+    -11.84,
+    35.748,
+    3.05
+   ],
+   "what": "bell 3 sill left"
+  },
+  {
+   "px": [
+    999.7,
+    700.2
+   ],
+   "at": [
+    -10.875,
+    35.738,
+    3.05
+   ],
+   "what": "bell 3 sill right"
+  },
+  {
+   "px": [
+    992.0,
+    622.1
+   ],
+   "at": [
+    -11.358,
+    35.743,
+    5.46
+   ],
+   "what": "bell 3 head"
+  },
+  {
+   "px": [
+    1015.0,
+    701.4
+   ],
+   "at": [
+    -10.185,
+    35.731,
+    3.05
+   ],
+   "what": "bell 4 sill left"
+  },
+  {
+   "px": [
+    1029.1,
+    701.4
+   ],
+   "at": [
+    -9.245,
+    35.721,
+    3.05
+   ],
+   "what": "bell 4 sill right"
+  },
+  {
+   "px": [
+    1022.1,
+    627.2
+   ],
+   "at": [
+    -9.715,
+    35.726,
+    5.46
+   ],
+   "what": "bell 4 head"
+  },
+  {
+   "px": [
+    800.0,
+    518.4
+   ],
+   "at": [
+    -20.49,
+    35.905,
+    7.75
+   ],
+   "what": "front arc top"
+  },
+  {
+   "px": [
+    797.4,
+    465.9
+   ],
+   "at": [
+    -20.49,
+    35.905,
+    9.32
+   ],
+   "what": "front cross top"
+  },
+  {
+   "px": [
+    691.2,
+    572.2
+   ],
+   "at": [
+    -24.147,
+    36.058,
+    5.87
+   ],
+   "what": "front shoulder west"
+  },
+  {
+   "px": [
+    1039.4,
+    559.4
+   ],
+   "at": [
+    -8.79,
+    35.65,
+    7.69
+   ],
+   "what": "west transept corner"
+  },
+  {
+   "px": [
+    1510.4,
+    608.0
+   ],
+   "at": [
+    8.63,
+    27.9,
+    7.57
+   ],
+   "what": "east nave pilaster, top"
+  },
+  {
+   "px": [
+    1673.0,
+    683.5
+   ],
+   "at": [
+    10.29,
+    21.25,
+    4.2
+   ],
+   "what": "adobe opening, top north"
+  },
+  {
+   "px": [
+    1715.2,
+    683.5
+   ],
+   "at": [
+    10.29,
+    19.45,
+    4.2
+   ],
+   "what": "adobe opening, top south"
+  },
+  {
+   "px": [
+    1673.0,
+    742.4
+   ],
+   "at": [
+    10.29,
+    21.25,
+    1.9
+   ],
+   "what": "adobe opening, sill north"
+  }
+ ]
+}

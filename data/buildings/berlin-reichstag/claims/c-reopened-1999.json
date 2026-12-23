@@ -1,0 +1,16 @@
+{
+  "id": "c-reopened-1999",
+  "attribute": "dates.reopened",
+  "value": "19 April 1999",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bt_geschichte",
+    "wiki_de"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

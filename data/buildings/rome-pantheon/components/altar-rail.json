@@ -1,0 +1,57 @@
+{
+  "id": "altar-rail",
+  "name": "Marble rail before the altar",
+  "generator": "panth_balustrade",
+  "params": {
+    "runs": [
+      [
+        [
+          -8,
+          -18.8
+        ],
+        [
+          -8,
+          -15
+        ],
+        [
+          -1.6,
+          -15
+        ]
+      ],
+      [
+        [
+          1.6,
+          -15
+        ],
+        [
+          8,
+          -15
+        ],
+        [
+          8,
+          -18.8
+        ]
+      ]
+    ],
+    "z": 0.014,
+    "height": 0.95,
+    "spacing": 0.55,
+    "posts": 9,
+    "thick": 0.26
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1711,
+  "valid_to": 1930,
+  "claims": [
+    "c-altar-rail",
+    "c-color-white-marble"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  },
+  "build_note": "open in the middle"
+}

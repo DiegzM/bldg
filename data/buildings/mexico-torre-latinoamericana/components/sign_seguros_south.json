@@ -1,0 +1,35 @@
+{
+  "id": "sign_seguros_south",
+  "name": "LATINO SEGUROS on the south",
+  "generator": "roof_sign",
+  "params": {
+    "runs": [
+      [
+        [
+          6.64,
+          6.5
+        ],
+        [
+          27.64,
+          6.5
+        ]
+      ]
+    ],
+    "text": "LATINO SEGUROS",
+    "panel": "#1d3a86",
+    "letters": "#e4e6e8",
+    "z0": 119.98,
+    "z1": 122.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2016,
+  "valid_to": null,
+  "replaces": "sign_name_south",
+  "claims": [
+    "c-sign-south"
+  ]
+}

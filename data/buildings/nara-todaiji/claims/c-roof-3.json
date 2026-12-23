@@ -1,0 +1,17 @@
+{
+  "id": "c-roof-3",
+  "attribute": "roof.type",
+  "value": "two roofs: a lean-to roof all round and a hipped upper roof with a short ridge, both sagging and lifting at the corners",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "front_2011",
+    "front_2007",
+    "bunka_156975"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

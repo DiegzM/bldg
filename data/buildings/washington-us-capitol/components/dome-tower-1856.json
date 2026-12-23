@@ -1,0 +1,28 @@
+{
+  "id": "dome-tower-1856",
+  "name": "Timber tower in the Rotunda for raising the iron",
+  "generator": "uscap_tower",
+  "params": {
+    "x": 0,
+    "y": 0,
+    "half": 2.75,
+    "z0": 6.4,
+    "z1": 38,
+    "levels": 7
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1856,
+  "valid_to": 1864,
+  "claims": [
+    "c-dome-scaffold",
+    "c-dome-iron-built",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

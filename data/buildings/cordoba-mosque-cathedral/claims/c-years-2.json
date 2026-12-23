@@ -1,0 +1,16 @@
+{
+  "id": "c-years-2",
+  "attribute": "mosque.first_extension",
+  "value": "eight bays added to the south under Abd al-Rahman II, 833 to 848, finished by 855",
+  "valid_from": 833,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

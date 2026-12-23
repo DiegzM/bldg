@@ -1,0 +1,15 @@
+{
+  "id": "color-barrack",
+  "attribute": "color.long_barrack",
+  "value": "#b8ab93",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "photo_barrack_window_2013"
+  ],
+  "locator": null,
+  "method": "Mean of the pale and the lichen-grey stones round one opening.",
+  "derived_from": [],
+  "note": ""
+}

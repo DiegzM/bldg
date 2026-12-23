@@ -1,0 +1,17 @@
+{
+  "id": "c-color-plaster",
+  "attribute": "color.walls",
+  "value": "#dccdb0",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "plaza_2019",
+    "highsmith_2012",
+    "south_wing_2013"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

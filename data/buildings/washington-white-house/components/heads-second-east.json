@@ -1,0 +1,60 @@
+{
+ "id": "heads-second-east",
+ "name": "Second floor frames, east",
+ "generator": "wh_heads",
+ "params": {
+  "a": [
+   51.24,
+   0
+  ],
+  "b": [
+   51.24,
+   26.05
+  ],
+  "openings": [
+   {
+    "at": 2.93,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 7.38,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 18.61,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 22.95,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   }
+  ],
+  "frame": 0.24,
+  "proud": 0.06,
+  "ledge": 0.18,
+  "consoles": 0.01
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

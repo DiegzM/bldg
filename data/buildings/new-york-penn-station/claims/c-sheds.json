@@ -1,0 +1,15 @@
+{
+  "id": "c-sheds",
+  "attribute": "train_sheds.size",
+  "value": "two glass hipped roofs 46.5 x 35.2 m with a monitor of 27.8 x 6.2 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_steel"
+  ],
+  "locator": "ASCE p. 193 (152 ft 8 in by 115 ft 6 in; monitor 91 ft by 20 ft 4 in)",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

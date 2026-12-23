@@ -1,0 +1,55 @@
+{
+ "id": "side-a-band-n1",
+ "name": "String course, north, east half",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    0.01,
+    0.58,
+    17.355,
+    5.73,
+    0.91,
+    17.675
+   ],
+   [
+    7.47,
+    0.58,
+    17.355,
+    11.73,
+    0.91,
+    17.675
+   ],
+   [
+    13.47,
+    0.58,
+    17.355,
+    17.59,
+    0.91,
+    17.675
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

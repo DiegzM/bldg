@@ -1,0 +1,25 @@
+{
+  "id": "plaza_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Mission_San_Juan_Capistrano_plaza_and_arcade_1.jpg",
+  "title": "Plaza and arcade photo: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ab0b3fb997fa1f42c8a8ff0e395f470031ba992682bbc00bbee78cca508d40b1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 353,
+    "shows": "south wing: arches, taller part, chimneys",
+    "approximate": true
+  }
+}

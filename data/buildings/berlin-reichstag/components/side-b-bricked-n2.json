@@ -1,0 +1,112 @@
+{
+ "id": "side-b-bricked-n2",
+ "name": "Wing windows, bricked up, north, west half",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0,
+     0.9
+    ],
+    "b": [
+     17.6,
+     0.9
+    ],
+    "openings": [
+     {
+      "at": 2.3,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat"
+     },
+     {
+      "at": 2.3,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat"
+     },
+     {
+      "at": 2.3,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "rise": 0.75
+     },
+     {
+      "at": 8.0,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat"
+     },
+     {
+      "at": 8.0,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat"
+     },
+     {
+      "at": 8.0,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "rise": 0.75
+     },
+     {
+      "at": 14.0,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat"
+     },
+     {
+      "at": 14.0,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat"
+     },
+     {
+      "at": 14.0,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "rise": 0.75
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  -64.9,
+  -9.0,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-south-front",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

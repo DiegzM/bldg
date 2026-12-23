@@ -1,0 +1,71 @@
+{
+ "id": "wing-c-band-se",
+ "name": "String course, south-east",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    0.01,
+    0.58,
+    17.355,
+    5.33,
+    0.91,
+    17.675
+   ],
+   [
+    7.07,
+    0.58,
+    17.355,
+    11.33,
+    0.91,
+    17.675
+   ],
+   [
+    13.07,
+    0.58,
+    17.355,
+    17.33,
+    0.91,
+    17.675
+   ],
+   [
+    19.07,
+    0.58,
+    17.355,
+    23.23,
+    0.91,
+    17.675
+   ],
+   [
+    24.97,
+    0.58,
+    17.355,
+    28.79,
+    0.91,
+    17.675
+   ]
+  ]
+ },
+ "position": [
+  48.2,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

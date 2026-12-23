@@ -1,0 +1,34 @@
+{
+  "id": "hall-painted",
+  "name": "Painted walls of the entrance hall",
+  "generator": "hall_walls",
+  "params": {
+    "x0": 44.6,
+    "x1": 49.6,
+    "y0": 0.72,
+    "y1": 14.78,
+    "z": 1.395,
+    "spring": 4.72,
+    "west_doors": [
+      1
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": 1978,
+  "finish": {
+    "claim": "c-finish-hall"
+  },
+  "color": {
+    "claim": "c-color-hall"
+  },
+  "claims": [
+    "c-hall-painted",
+    "c-finish-hall",
+    "c-color-hall"
+  ]
+}

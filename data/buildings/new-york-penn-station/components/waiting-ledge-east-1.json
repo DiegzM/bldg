@@ -1,0 +1,41 @@
+{
+  "id": "waiting-ledge-east-1",
+  "name": "Ledge under the windows, east 1",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 24.6,
+    "height": 0.75,
+    "depth": 0.45,
+    "path": [
+      [
+        -12.4,
+        0
+      ],
+      [
+        12.4,
+        0
+      ]
+    ],
+    "parts": "cornice",
+    "teeth": 0
+  },
+  "position": [
+    131.4,
+    36.8,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-room",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

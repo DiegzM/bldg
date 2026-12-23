@@ -1,0 +1,41 @@
+{
+ "id": "east-terrace-first-pavement",
+ "name": "First east terrace, pavement",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    60.24,
+    4.25
+   ],
+   [
+    93.0,
+    4.25
+   ],
+   [
+    93.0,
+    7.39
+   ],
+   [
+    60.24,
+    7.39
+   ]
+  ],
+  "z0": 0,
+  "z1": 0.05
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1866,
+ "claims": [
+  "c-east-terrace-1807",
+  "c-color-paving"
+ ],
+ "color": {
+  "claim": "c-color-paving"
+ }
+}

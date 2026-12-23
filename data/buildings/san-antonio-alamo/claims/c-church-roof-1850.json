@@ -1,0 +1,16 @@
+{
+  "id": "c-church-roof-1850",
+  "attribute": "church.first_roof",
+  "value": "first full roof, of wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_roof",
+    "habs_record"
+  ],
+  "locator": "caption of figure 1",
+  "method": null,
+  "derived_from": [],
+  "note": "It burned in 1861 and was built again; tin covering in January 1878."
+}

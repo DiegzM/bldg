@@ -1,0 +1,16 @@
+{
+  "id": "c-color-attic-posi",
+  "attribute": "color.attic_posi",
+  "value": "#c4aa9c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013",
+    "inside_dome_2022"
+  ],
+  "locator": null,
+  "method": "pale pink panel fields between #988b88 in shade and #e0d9d7 in glare; frames white, borders #485865, wall round them #7c7a80",
+  "derived_from": [],
+  "note": ""
+}

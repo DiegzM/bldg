@@ -1,0 +1,17 @@
+{
+  "id": "c-mast",
+  "attribute": "mast.top_m",
+  "value": "181.33",
+  "level": "documented",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "elceo",
+    "skyscraperpage"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Lists give 166 to the steel top and 181 to 188 to the tip; one gives 204, which counts from below ground. The photos give 179.9, give or take 0.7"
+}

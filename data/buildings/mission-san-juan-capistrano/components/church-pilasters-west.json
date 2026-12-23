@@ -1,0 +1,46 @@
+{
+  "id": "church-pilasters-west",
+  "name": "Nave pilasters, west side",
+  "generator": "stone_pilasters",
+  "params": {
+    "spring": 7.9,
+    "items": [
+      {
+        "at": [
+          0.27,
+          18.8
+        ],
+        "deg": 0,
+        "w": 1.75,
+        "out": 1.1
+      },
+      {
+        "at": [
+          0.27,
+          27.9
+        ],
+        "deg": 0,
+        "w": 1.75,
+        "out": 1.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-church-pilasters",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

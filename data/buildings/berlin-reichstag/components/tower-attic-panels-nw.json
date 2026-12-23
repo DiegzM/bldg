@@ -1,0 +1,105 @@
+{
+ "id": "tower-attic-panels-nw",
+ "name": "Tower inscription panels, north-west",
+ "generator": "brt_panels",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -8.02,
+     -8.02
+    ],
+    "b": [
+     8.02,
+     -8.02
+    ],
+    "items": [
+     [
+      3.0,
+      13.0,
+      27.4,
+      30.0
+     ]
+    ]
+   },
+   {
+    "a": [
+     8.02,
+     -8.02
+    ],
+    "b": [
+     8.02,
+     8.02
+    ],
+    "items": [
+     [
+      3.0,
+      13.0,
+      27.4,
+      30.0
+     ]
+    ]
+   },
+   {
+    "a": [
+     8.02,
+     8.02
+    ],
+    "b": [
+     -8.02,
+     8.02
+    ],
+    "items": [
+     [
+      3.0,
+      13.0,
+      27.4,
+      30.0
+     ]
+    ]
+   },
+   {
+    "a": [
+     -8.02,
+     8.02
+    ],
+    "b": [
+     -8.02,
+     -8.02
+    ],
+    "items": [
+     [
+      3.0,
+      13.0,
+      27.4,
+      30.0
+     ]
+    ]
+   }
+  ],
+  "frame": 0.3,
+  "proud": 0.12
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "The names cut into the real panels are not reproduced."
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gate-e2-1908",
+  "name": "Gate of the Baptistery, restored",
+  "generator": "mqc_gate",
+  "params": {
+    "w": 9.15,
+    "door": {
+      "w": 2.0,
+      "h": 3.7
+    },
+    "z0": 0.0,
+    "arch": {
+      "spring": 3.75,
+      "r": 1.1,
+      "ring": 0.94,
+      "n": 21,
+      "drop": 22,
+      "up": 0.478
+    },
+    "alfiz": 0.5,
+    "side": {
+      "at": 3.76,
+      "w": 0.7,
+      "sill": 5.7,
+      "head": 7.4,
+      "pair": [
+        4.05,
+        5.35
+      ]
+    },
+    "upper": {
+      "z": 7.62,
+      "h": 2.2,
+      "n": 6,
+      "w": 4.7,
+      "col": 0.6
+    },
+    "stripe": {
+      "w": 4.9,
+      "z": 10.1,
+      "h": 0.7
+    },
+    "red": "#8c5142",
+    "cream": "#bfa580",
+    "panel": "+#96604a",
+    "carve": "+#a8895f"
+  },
+  "position": [
+    88.2,
+    -33.7,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1908,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-red"
+  ],
+  "replaces": "gate-e2",
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

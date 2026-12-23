@@ -1,0 +1,15 @@
+{
+  "id": "c-annex-old",
+  "attribute": "annex.old_form",
+  "value": "blind block walls",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": 2003,
+  "sources": [
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": "the visible end is blind; the south side is assumed the same. Its first year is guessed",
+  "derived_from": [],
+  "note": ""
+}

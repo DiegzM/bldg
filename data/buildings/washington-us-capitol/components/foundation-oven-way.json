@@ -1,0 +1,47 @@
+{
+  "id": "foundation-oven-way",
+  "name": "Foundation under the passage to the Oven",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -1.95,
+        -25
+      ],
+      [
+        1.95,
+        -25
+      ],
+      [
+        1.95,
+        15.06
+      ],
+      [
+        -1.95,
+        15.06
+      ]
+    ],
+    "z0": -4.8,
+    "z1": 0.012,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1801,
+  "valid_to": 1804,
+  "claims": [
+    "c-foundations",
+    "c-oven",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

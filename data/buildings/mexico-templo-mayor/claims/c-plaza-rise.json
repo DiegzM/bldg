@@ -1,0 +1,15 @@
+{
+  "id": "c-plaza-rise",
+  "attribute": "plaza.rise",
+  "value": "5.84 m from Stage IV to Stage VII, in 14 raisings",
+  "valid_from": 1440,
+  "valid_to": 1520,
+  "level": "documented",
+  "sources": [
+    "ptm_1991_2017"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

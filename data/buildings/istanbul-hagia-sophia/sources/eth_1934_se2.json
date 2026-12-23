@@ -1,0 +1,25 @@
+{
+  "id": "eth_1934_se2",
+  "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Hagia_Sophia,_Instanbul-Weitere-LBS_MH02-27-0063.tif",
+  "title": "Hagia Sophia from the air, second picture, 28 June 1934",
+  "kind": "photo",
+  "note": "Same flight, a little farther round. Same roofs; used to check the apse ring and the gallery roofs.",
+  "date": "1934-06-28",
+  "date_basis": "caption of the ETH library",
+  "author": "Walter Mittelholzer",
+  "publisher": "ETH-Bibliothek Zürich, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "491f5b10681ab975be47f391dc5b70982be8333325ef7992bc25fb1c367f7819",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0072,
+    "lon": 28.9825,
+    "heading_deg": 315,
+    "shows": "aerial from the south-east",
+    "approximate": true
+  }
+}

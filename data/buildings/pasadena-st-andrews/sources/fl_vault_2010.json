@@ -1,0 +1,25 @@
+{
+  "id": "fl_vault_2010",
+  "url": "https://www.flickr.com/photos/wudv/4393490537/",
+  "title": "Flickr 2010: a painted vault of the entrance hall",
+  "kind": "photo",
+  "note": "A groin vault and patterned rib, uncovered in February 2010.",
+  "date": "2010-02-27",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "wudv",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "5619949c69f10645f1b7022c313b03a67561bd46cac3f79f2c151312feb034fe",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150656,
+    "lon": -118.149052,
+    "heading_deg": 0,
+    "shows": "inside, entrance hall vault",
+    "approximate": true
+  }
+}

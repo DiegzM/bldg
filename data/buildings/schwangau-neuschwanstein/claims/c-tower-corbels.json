@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-corbels",
+  "attribute": "square_tower.corbel_arches",
+  "value": "three large round arches on each side of the head, on tapering corbels",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bridge_2025",
+    "loc_photochrom"
+  ],
+  "locator": "head of the Square Tower",
+  "method": "Counted on the south side; the other sides are taken as the same.",
+  "derived_from": [],
+  "note": ""
+}

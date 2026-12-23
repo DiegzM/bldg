@@ -1,0 +1,16 @@
+{
+  "id": "c-flyers",
+  "attribute": "flying_buttresses.form",
+  "value": "one thin arch from the high wall over both aisles to a pier 18.5 to 24.4 m from the middle line",
+  "level": "inferred",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "mono_nave_section",
+    "osm_outline"
+  ],
+  "locator": null,
+  "method": "scaled from plate 54; places checked on the map outline",
+  "derived_from": [],
+  "note": ""
+}

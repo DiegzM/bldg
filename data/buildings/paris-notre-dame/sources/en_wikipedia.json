@@ -1,0 +1,14 @@
+{
+  "id": "en_wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+  "title": "Wikipedia: Notre-Dame de Paris",
+  "kind": "text",
+  "note": "Building stages, the changes of the 1700s, the restoration, the fire of 2019: the vault under the crossing and two other vault cells fell.",
+  "archive_url": null,
+  "sha256": "6064b414acbb90ff177a70f75fd41ae1035ec05dce36e0f070ad89eae088e126",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

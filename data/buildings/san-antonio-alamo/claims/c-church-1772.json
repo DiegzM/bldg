@@ -1,0 +1,16 @@
+{
+  "id": "c-church-1772",
+  "attribute": "church.unfinished",
+  "value": "stopped by 1772: vault only over the altar end, four crossing arches, two of three nave ribs, no dome, no towers, no roof",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_roof",
+    "northwall_report"
+  ],
+  "locator": "inventories of 1772 and 1793, pages 127-132 of the article",
+  "method": null,
+  "derived_from": [],
+  "note": "Never finished as a mission church."
+}

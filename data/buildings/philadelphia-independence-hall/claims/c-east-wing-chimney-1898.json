@@ -1,0 +1,13 @@
+{
+  "id": "c-east-wing-chimney-1898",
+  "attribute": "wings.east_chimney_first",
+  "value": "one plain brick chimney on the ridge of the east wing, about 1.2 m wide, top about 10.8 m up",
+  "level": "bracketed",
+  "valid_from": 1898,
+  "valid_to": 1930,
+  "sources": [
+    "detroit_1900",
+    "habs_photo_east_wing_n"
+  ],
+  "method": "Seen in 1900, placed on the ridge by rays from the fitted camera, good to about 1 m. A larger one stands in its place in 1959; 1930 stands for some year between."
+}

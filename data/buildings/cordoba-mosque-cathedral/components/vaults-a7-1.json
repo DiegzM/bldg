@@ -1,0 +1,34 @@
+{
+  "id": "vaults-a7-1",
+  "name": "Plaster vaults, Almanzor's last aisle, part 1",
+  "generator": "mqc_groins",
+  "params": {
+    "width": 4.985,
+    "length": 26.0,
+    "n": 8,
+    "z": 8.05,
+    "rise": 1.35,
+    "xs": [
+      0
+    ]
+  },
+  "position": [
+    81.625,
+    -29.0,
+    0
+  ],
+  "valid_from": 1713,
+  "valid_to": null,
+  "claims": [
+    "c-vaults-1713",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "replaces": "ceiling-a7-1",
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

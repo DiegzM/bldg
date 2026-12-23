@@ -1,0 +1,52 @@
+{
+ "id": "tower-crests-sw",
+ "name": "Figures bearing crowns, south-west",
+ "generator": "brt_crowned",
+ "params": {
+  "items": [
+   [
+    -6.6,
+    -6.6,
+    44.68,
+    4.1
+   ],
+   [
+    6.6,
+    -6.6,
+    44.68,
+    4.1
+   ],
+   [
+    6.6,
+    6.6,
+    44.68,
+    4.1
+   ],
+   [
+    -6.6,
+    6.6,
+    44.68,
+    4.1
+   ]
+  ]
+ },
+ "position": [
+  57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-tower-crowns",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "Figures are plain stand-ins: size and place are right, likeness is not claimed."
+}

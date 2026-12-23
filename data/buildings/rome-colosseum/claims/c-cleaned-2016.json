@@ -1,0 +1,16 @@
+{
+  "id": "c-cleaned-2016",
+  "attribute": "front.cleaned",
+  "value": "the outer wall was washed between 2013 and 2016",
+  "level": "inferred",
+  "valid_from": 2016,
+  "valid_to": null,
+  "sources": [
+    "tcn_restoration",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "The sources give the first stage of the works; drawn from 2016.",
+  "derived_from": [],
+  "note": ""
+}

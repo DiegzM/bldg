@@ -1,0 +1,44 @@
+{
+  "id": "ttu_general_view",
+  "url": "https://exhibits.lib.ttu.edu/s/openarch/item/42450",
+  "title": "Texas Tech University: Torre Latinoamericana, north-west view",
+  "kind": "photo",
+  "note": "The corner of Madero and the avenue with the street clock, both signs, the bulb clock, and floor 42 set back behind open leaning steel.",
+  "date": "1970/1989",
+  "date_basis": "what the picture shows: bulb clock and the two signs in place, taller streets of cars of the period; the page gives no date",
+  "author": "Michael Peters",
+  "publisher": "Texas Tech University Libraries",
+  "archive_url": null,
+  "sha256": "ca3e84cc0636a1baeda553f52f50a28732b667f1e105ce73188289f27d23ea9a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.435399,
+    "lon": -99.142254,
+    "heading_deg": 134,
+    "shows": "north and west fronts, whole tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -177.21,
+        158.183,
+        0.718
+      ],
+      "look": [
+        7.22,
+        21.985,
+        73.81
+      ],
+      "fov": 39.887,
+      "size_px": [
+        1847,
+        2981
+      ],
+      "residual_px": 5.0,
+      "quality": "good"
+    }
+  }
+}

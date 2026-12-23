@@ -1,0 +1,134 @@
+{
+ "id": "mosque-dome-1",
+ "name": "Mosque, middle dome",
+ "generator": "tajm_dome",
+ "params": {
+  "knots": [
+   [
+    7.8,
+    19.6
+   ],
+   [
+    7.8,
+    27.5
+   ],
+   [
+    8.1,
+    28.0
+   ],
+   [
+    8.6,
+    29.0
+   ],
+   [
+    8.5,
+    30.0
+   ],
+   [
+    8.2,
+    31.0
+   ],
+   [
+    7.7,
+    32.0
+   ],
+   [
+    7.1,
+    33.0
+   ],
+   [
+    6.1,
+    34.0
+   ],
+   [
+    5.1,
+    35.0
+   ],
+   [
+    4.2,
+    35.9
+   ],
+   [
+    2.9,
+    36.8
+   ]
+  ],
+  "foot": 28.0,
+  "sides": 32,
+  "scale": 1.4,
+  "steps": 2,
+  "dome_tone": "+#d8ccb4",
+  "bands": [
+   [
+    25.5,
+    26.28,
+    60,
+    "diamond",
+    0.03
+   ],
+   [
+    26.32,
+    27.1,
+    60,
+    "diamond",
+    0.03
+   ],
+   [
+    27.2,
+    27.48,
+    43,
+    "arch",
+    0.03
+   ]
+  ],
+  "lotus": [
+   4.4,
+   36.0,
+   0.9,
+   40.0,
+   20,
+   0.19
+  ],
+  "finial": [
+   39.95,
+   2.5
+  ],
+  "tones": {
+   "band": "#e0d8d2",
+   "ink": "#e0d8d2",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#3a3a38",
+   "ground": "+#e0d8d2",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#e0d8d2",
+   "dark": "#1d1512",
+   "bars": "#966753",
+   "net": "+#a5695a",
+   "rim": "#e0d8d2",
+   "line": "#e0d8d2"
+  }
+ },
+ "position": [
+  -144.0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-mosque",
+  "c-mosque",
+  "c-col-marble-dome",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 90,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

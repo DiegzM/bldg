@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-timber",
+  "attribute": "finish.scaffold",
+  "value": "plain-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "schradler_1870s"
+  ],
+  "locator": "scaffold",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

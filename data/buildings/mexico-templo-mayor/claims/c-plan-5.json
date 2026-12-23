@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-5",
+  "attribute": "stage 5.plan",
+  "value": "platform about 68 by 67.5 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982",
+    "panel_stages"
+  ],
+  "locator": "",
+  "method": "Read on the excavators' plan, whose 2 m grid gives 0.150 m per pixel; the Stage IVb front reads 59.85 m against 59.83 m published. Only parts of the platform survive; the pyramid on it is set back like Stage IV.",
+  "derived_from": [],
+  "note": ""
+}

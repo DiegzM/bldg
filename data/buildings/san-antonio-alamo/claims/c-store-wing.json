@@ -1,0 +1,15 @@
+{
+  "id": "c-store-wing",
+  "attribute": "store.south_wing",
+  "value": "two-storey wing between the barrack and the church",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "photo_store_1878"
+  ],
+  "locator": "picture",
+  "method": "Doors, windows and signs show behind the south gallery; its depth is a guess.",
+  "derived_from": [],
+  "note": ""
+}

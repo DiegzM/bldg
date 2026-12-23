@@ -1,0 +1,16 @@
+{
+  "id": "c-col-gate-stone",
+  "attribute": "color.gatehouse_stone",
+  "value": "#c8c0ae",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "gate_2019",
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "In one 2019 picture the gate turret (#b1ad9d) is warmer than the Square Tower (#97a2a0); lightened by the same step as the walls.",
+  "derived_from": [],
+  "note": ""
+}

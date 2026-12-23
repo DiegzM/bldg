@@ -1,0 +1,69 @@
+{
+  "id": "church-nave-arches",
+  "name": "Arches between the nave domes",
+  "generator": "stone_arches",
+  "params": {
+    "items": [
+      {
+        "p": [
+          0.25,
+          18.8
+        ],
+        "q": [
+          8.65,
+          18.8
+        ],
+        "spring": 7.9,
+        "crown": 11.55,
+        "w": 1.25,
+        "d": 0.75
+      },
+      {
+        "p": [
+          0.25,
+          27.9
+        ],
+        "q": [
+          8.65,
+          27.9
+        ],
+        "spring": 7.9,
+        "crown": 11.55,
+        "w": 1.25,
+        "d": 0.75
+      },
+      {
+        "p": [
+          0.25,
+          17.5
+        ],
+        "q": [
+          8.65,
+          17.5
+        ],
+        "spring": 7.9,
+        "crown": 11.5,
+        "w": 1.7,
+        "d": 0.7
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-church-domes",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

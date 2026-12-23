@@ -26,8 +26,13 @@ function box(b, about, i) {
       el("h2", {}, b.name),
       el("p", { className: "where" }, about.address ?? ""),
       el("p", { className: "summary" }, about.summary ?? about.notes ?? ""),
-      el("p", { className: "facts" }, `${b.from}–${b.to == null ? "today" : `gone by ${b.to}`}`.replace("–gone", ", gone"), el("span", {}, `${b.parts} parts`), el("span", {}, `${b.sources} sources`), el("i", { ariaHidden: "true" }, "→"))));
+      el("p", { className: "facts" }, `${yearText(b.from)}–${b.to == null ? "today" : `gone by ${yearText(b.to)}`}`.replace("–gone", ", gone"), el("span", {}, `${b.parts} parts`), el("span", {}, `${b.sources} sources`), el("i", { ariaHidden: "true" }, "→"))));
   cover.addEventListener("error", () => picture.classList.add("empty")); // no picture yet: the box still works
 
   return link;
+}
+
+// "490 BC", "AD 415", 1776: the same words as in the viewer
+function yearText(year) {
+  return year <= 0 ? `${-year || 1} BC` : year < 1000 ? `AD ${year}` : String(year);
 }

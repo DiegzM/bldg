@@ -1,0 +1,24 @@
+{
+  "id": "ext_core",
+  "url": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_Cath%C3%A9drale_-_Cordoue_(ES61)_-_2023-04-28_-_48.jpg",
+  "title": "Transept from the court, 2023",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Transept end wall, flying arches, balustrade, drum; court front with corbels, tile strip and white wall.",
+  "date": "2023-04-28",
+  "date_basis": "photo data on the file page",
+  "author": "Chabe01",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879687,
+    "lon": -4.779748,
+    "heading_deg": 159.6,
+    "shows": "transept over the court front",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "2b5248f03c209bd98a0f99cf5c25a0ad9204cffa61086b0a52140a62247dceb9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

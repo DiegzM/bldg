@@ -1,0 +1,57 @@
+{
+  "id": "radials-outer",
+  "name": "Radial walls, outer zone",
+  "generator": "colos_radials",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "walls": [
+      {
+        "at": [
+          0,
+          79
+        ],
+        "z0": 0,
+        "t": 1.15,
+        "line": [
+          [
+            15.08,
+            22.4
+          ],
+          [
+            17.5,
+            21.6
+          ],
+          [
+            28.12,
+            13.6
+          ]
+        ],
+        "rag": 2.2,
+        "vary": 0.05
+      }
+    ],
+    "step": 3.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "claims": [
+    "c-radials",
+    "c-plan",
+    "c-fin-tufa",
+    "c-col-tufa"
+  ],
+  "finish": {
+    "claim": "c-fin-tufa"
+  },
+  "color": {
+    "claim": "c-col-tufa"
+  }
+}

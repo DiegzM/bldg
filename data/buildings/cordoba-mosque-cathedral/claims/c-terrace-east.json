@@ -1,0 +1,17 @@
+{
+  "id": "c-terrace-east",
+  "attribute": "street.terrace",
+  "value": "stone terrace along the east wall, about 0.55 m below the door sills, with a few steps at each gate",
+  "valid_from": 1500,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "east_a",
+    "east_b",
+    "east_1892"
+  ],
+  "locator": null,
+  "method": "height from bldg solve east-side, give or take 0.4 m; it stood in 1892, its age is not known and 1500 is a guess",
+  "derived_from": [],
+  "note": ""
+}

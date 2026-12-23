@@ -1,0 +1,16 @@
+{
+  "id": "c-balcony",
+  "attribute": "palas.loggia",
+  "value": "two-storey loggia on the west gable with five arches a floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "johannes_1886",
+    "plan_third"
+  ],
+  "locator": "left of the picture",
+  "method": "Arches counted and heights read off the fitted photograph; depth from the plan of the third floor.",
+  "derived_from": [],
+  "note": ""
+}

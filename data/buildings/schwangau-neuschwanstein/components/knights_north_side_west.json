@@ -1,0 +1,91 @@
+{
+  "id": "knights_north_side_west",
+  "name": "Knights' House: west part of the main block",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        11.7,
+        21.6
+      ],
+      [
+        11.7,
+        20.5
+      ],
+      [
+        7.9,
+        20.5
+      ],
+      [
+        7.9,
+        7.95
+      ]
+    ],
+    "closed": false,
+    "z0": -18,
+    "z1": 13.6,
+    "tops": {
+      "0": [
+        [
+          0,
+          14.6
+        ],
+        [
+          1.1,
+          14.6
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "side": 1,
+        "z": 10.7,
+        "h": 1.7,
+        "w": 0.7,
+        "n": 1,
+        "at": [
+          1.9
+        ]
+      },
+      {
+        "side": 1,
+        "z": 5.6,
+        "h": 1.7,
+        "w": 0.7,
+        "n": 1,
+        "at": [
+          1.9
+        ]
+      },
+      {
+        "side": 1,
+        "z": 0.4,
+        "h": 1.7,
+        "w": 0.7,
+        "n": 1,
+        "at": [
+          1.9
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-windows-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

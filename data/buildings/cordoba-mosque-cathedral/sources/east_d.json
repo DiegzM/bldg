@@ -1,0 +1,24 @@
+{
+  "id": "east_d",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba_Capital_-_257_(30593185912).jpg",
+  "title": "Gate of San Juan, 2015",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Door ring, diaper frame, pairs of small horseshoe arches, steps.",
+  "date": "2015-11-03",
+  "date_basis": "photo data on the file page",
+  "author": "Luis Rogelio HM",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879415,
+    "lon": -4.778835,
+    "heading_deg": 240.6,
+    "shows": "San Juan gate",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "3c3680804d4792a1559ad31c79b5e1499e410b5d3af9b7864f74dcba65dbb822",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

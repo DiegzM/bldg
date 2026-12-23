@@ -1,0 +1,43 @@
+{
+  "id": "church-wallplates-1850",
+  "name": "Wall plates",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.97,
+        4.42,
+        7.12,
+        17.3,
+        4.9,
+        7.361999999999999
+      ],
+      [
+        0.97,
+        13.98,
+        7.12,
+        17.3,
+        14.46,
+        7.361999999999999
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": 1921,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-wood"
+  },
+  "claims": [
+    "c-church-roof-1850",
+    "finish-wood",
+    "color-wood"
+  ]
+}

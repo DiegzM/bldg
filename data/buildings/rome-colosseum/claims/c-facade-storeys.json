@@ -1,0 +1,17 @@
+{
+  "id": "c-facade-storeys",
+  "attribute": "front.levels",
+  "value": "floors at 0, 12.75 and 24.3 m; cornice tops at 10.6, 22.65, 34.3 and 48.5 m; wall top 49.1 m",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "section_plain",
+    "tcn_general",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "Read off the section, scaled so that the top cornice is at the 48.5 m given by the texts.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-front-1889",
+  "attribute": "ground.front_today",
+  "value": "0.10 m below the door sill at the south-west corner, 0.06 m above it at the north-west corner",
+  "valid_from": 1889,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_03",
+    "lidar_3dep"
+  ],
+  "locator": "spot heights, west elevation",
+  "method": null,
+  "derived_from": [],
+  "note": "The land model, rounded off over 10 m, is 0.1 to 0.2 m too high at the front; these heights set it right."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-lamps",
+  "attribute": "lamps",
+  "value": "iron ring lamps hung low over the nave",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "sebah_462",
+    "sebah_nave",
+    "fossati_1852_navewest"
+  ],
+  "locator": null,
+  "method": "rings as in the lithographs of 1852 and photos",
+  "derived_from": [],
+  "note": ""
+}

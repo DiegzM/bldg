@@ -1,0 +1,58 @@
+{
+  "id": "senate-west-pilasters",
+  "name": "Pilasters on the west front of the Senate extension",
+  "generator": "uscap_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          -21.75
+        ],
+        "b": [
+          0,
+          21.75
+        ],
+        "at": [
+          0.55,
+          1.75,
+          5.0,
+          6.35,
+          9.75,
+          13.15,
+          16.6,
+          20.05,
+          23.45,
+          26.9,
+          30.35,
+          33.75,
+          37.15,
+          38.5,
+          41.75,
+          42.95
+        ]
+      }
+    ],
+    "z0": 7.550000000000001,
+    "z1": 17.02,
+    "width": 0.85,
+    "out": 0.22,
+    "foot": 1.15,
+    "fine": false
+  },
+  "position": [
+    -36.2,
+    88.7,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1859,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

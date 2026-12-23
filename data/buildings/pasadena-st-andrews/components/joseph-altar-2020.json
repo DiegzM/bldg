@@ -1,0 +1,32 @@
+{
+  "id": "joseph-altar-2020",
+  "name": "Altar of St. Joseph after the tabernacle left",
+  "generator": "aisle_altar",
+  "params": {
+    "x": 0.69,
+    "y": 17.5,
+    "z": 1.4,
+    "width": 3.4,
+    "statue": "child"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2020,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "replaces": "joseph-altar-tabernacle",
+  "claims": [
+    "c-side-altars",
+    "c-tabernacle-back",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

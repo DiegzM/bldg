@@ -1,0 +1,25 @@
+{
+  "id": "church-doorway-east",
+  "name": "Carved doorway, east side of the sanctuary",
+  "generator": "carved_doorway",
+  "params": {},
+  "position": [
+    8.78,
+    48.8,
+    0.5
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "rotation_deg": -90,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-sanctuary-doorways",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "cross-2000",
+  "name": "Metal cross on the podium",
+  "generator": "colos_cross",
+  "params": {
+    "x": 1.1,
+    "y": 29.3,
+    "z": 0,
+    "height": 4.5,
+    "arm": 2.2,
+    "size": 0.16,
+    "steps": 1,
+    "step": 1.0,
+    "base": 1.0,
+    "axis": "x"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2000,
+  "claims": [
+    "c-cross-metal",
+    "c-fin-plaster",
+    "c-col-metal"
+  ],
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-metal"
+  }
+}

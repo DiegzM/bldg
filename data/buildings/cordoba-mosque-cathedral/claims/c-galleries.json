@@ -1,0 +1,17 @@
+{
+  "id": "c-galleries",
+  "attribute": "court.galleries",
+  "value": "groups of three horseshoe arches on reused columns between buttress piers, rebuilt 1510 to 1516 by Hernán Ruiz I",
+  "valid_from": 1510,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_court",
+    "wikipedia_es",
+    "mae_section_1873"
+  ],
+  "locator": "court pages; upper drawing",
+  "method": null,
+  "derived_from": [],
+  "note": "Bays 3.05 m, pier to pier 12.3 m, arch crown 5.5 m, cornice 7.8 m, ridge 10 m on the drawing. The north gallery was walled up with windows in 1898 and is open again today."
+}

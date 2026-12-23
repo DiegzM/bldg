@@ -1,0 +1,13 @@
+{
+  "id": "c-offices",
+  "attribute": "offices",
+  "value": "floors and partitions inside the outer ranges",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Rule: office floors at the window heads, plain partitions; only the outline is on the plan",
+  "derived_from": [],
+  "note": ""
+}

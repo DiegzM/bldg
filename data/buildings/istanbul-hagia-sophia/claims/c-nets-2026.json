@@ -1,0 +1,15 @@
+{
+  "id": "c-nets-2026",
+  "attribute": "works.nets",
+  "value": "green nets on scaffolds over the south towers and drum",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "commons_sw_2026"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

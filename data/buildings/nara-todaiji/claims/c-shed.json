@@ -1,0 +1,16 @@
+{
+  "id": "c-shed",
+  "attribute": "makeshift_hall",
+  "value": "a makeshift hall stood over the Buddha until a storm threw it down in 1610",
+  "valid_from": 1568,
+  "valid_to": 1610,
+  "level": "documented",
+  "sources": [
+    "wiki_hall",
+    "wiki_buddha"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,85 @@
+{
+  "id": "chapel-n1",
+  "name": "Room on the north side",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          15.4,
+          24.6
+        ],
+        "b": [
+          9.9,
+          24.6
+        ],
+        "t": 0.45,
+        "top": 7.9,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.75,
+            "w": 0.9,
+            "sill": 3.4,
+            "head": 5.0,
+            "grid": [
+              3,
+              4
+            ],
+            "set": 0.15
+          }
+        ]
+      },
+      {
+        "a": [
+          15.4,
+          20.21
+        ],
+        "b": [
+          15.4,
+          24.59
+        ],
+        "t": 0.45,
+        "top": 7.9,
+        "z0": 0,
+        "openings": []
+      },
+      {
+        "a": [
+          9.9,
+          24.59
+        ],
+        "b": [
+          9.9,
+          20.21
+        ],
+        "t": 0.45,
+        "top": 7.9,
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-chapel-places",
+    "c-chapel-size",
+    "c-round-windows",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

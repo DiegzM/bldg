@@ -1,0 +1,44 @@
+{
+  "id": "church-chimney",
+  "name": "Chimney",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        7.6,
+        5.62,
+        0,
+        8.15,
+        6.12,
+        9.3
+      ],
+      [
+        7.54,
+        5.56,
+        9.12,
+        8.21,
+        6.18,
+        9.22
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-roof-1850",
+    "finish-walls",
+    "color-walls"
+  ],
+  "note": "Its top shows beside the gable in a photograph of the 1860s; the rest is a guess."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-screen",
+  "attribute": "screen.size",
+  "value": "octagon 8.9 m across, 2.1 m high, gate frame 3.1 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "va_plan",
+    "va_section"
+  ],
+  "locator": null,
+  "method": "scaled off the plan and section; heights of its parts from photographs",
+  "derived_from": [],
+  "note": ""
+}

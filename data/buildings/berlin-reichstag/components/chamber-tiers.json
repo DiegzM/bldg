@@ -1,0 +1,123 @@
+{
+ "id": "chamber-tiers",
+ "name": "Raked floor of the chamber",
+ "generator": "brt_tiers",
+ "params": {
+  "rows": [
+   {
+    "a": 6.2,
+    "b": 6.2,
+    "ia": 5.0,
+    "ib": 5.0,
+    "z": 6.55,
+    "from": 192.0,
+    "to": 348.0,
+    "back": false
+   },
+   {
+    "a": 7.4,
+    "b": 7.4,
+    "ia": 6.2,
+    "ib": 6.2,
+    "z": 6.68,
+    "from": 192.0,
+    "to": 348.0,
+    "back": false
+   },
+   {
+    "a": 8.6,
+    "b": 8.6,
+    "ia": 7.4,
+    "ib": 7.4,
+    "z": 6.81,
+    "from": 192.0,
+    "to": 348.0,
+    "back": false
+   },
+   {
+    "a": 9.8,
+    "b": 9.8,
+    "ia": 8.6,
+    "ib": 8.6,
+    "z": 6.94,
+    "from": 192.0,
+    "to": 348.0,
+    "back": false
+   },
+   {
+    "a": 11.0,
+    "b": 11.0,
+    "ia": 9.8,
+    "ib": 9.8,
+    "z": 7.07,
+    "from": 192.0,
+    "to": 348.0,
+    "back": false
+   },
+   {
+    "a": 12.2,
+    "b": 12.2,
+    "ia": 11.0,
+    "ib": 11.0,
+    "z": 7.2,
+    "from": 192.0,
+    "to": 348.0,
+    "back": false
+   },
+   {
+    "a": 13.4,
+    "b": 13.4,
+    "ia": 12.2,
+    "ib": 12.2,
+    "z": 7.33,
+    "from": 192.0,
+    "to": 348.0,
+    "back": false
+   },
+   {
+    "a": 14.6,
+    "b": 14.6,
+    "ia": 13.4,
+    "ib": 13.4,
+    "z": 7.46,
+    "from": 197.814,
+    "to": 342.186,
+    "back": false
+   },
+   {
+    "a": 15.8,
+    "b": 15.8,
+    "ia": 14.6,
+    "ib": 14.6,
+    "z": 7.59,
+    "from": 208.3882,
+    "to": 331.6118,
+    "back": true
+   }
+  ],
+  "z0": 6.401
+ },
+ "position": [
+  0.0,
+  14.6,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1933,
+ "claims": [
+  "c-chamber-seats",
+  "c-opened-1894",
+  "c-fire-1933",
+  "c-finish-floor",
+  "c-color-floor"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-floor"
+ },
+ "color": {
+  "claim": "c-color-floor"
+ },
+ "note": ""
+}

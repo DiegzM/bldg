@@ -1,0 +1,15 @@
+{
+  "id": "c-color-table-green",
+  "attribute": "color.table_cloth",
+  "value": "#24382a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nps_furnishings"
+  ],
+  "locator": null,
+  "method": "cloths read #1d291e in the Park Service photo",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,54 @@
+{
+  "id": "loft-wall",
+  "name": "Wall under the choir loft",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          44.02,
+          14.79
+        ],
+        "b": [
+          44.02,
+          0.71
+        ],
+        "t": 0.58,
+        "top": 9.08,
+        "z0": 1.36,
+        "openings": [
+          {
+            "at": 7.04,
+            "w": 1.95,
+            "sill": 1.37,
+            "head": 4.3,
+            "top": "flat",
+            "fill": "door",
+            "set": 0.2
+          }
+        ]
+      }
+    ],
+    "lining": "+#b39c7a"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-yellow"
+  },
+  "claims": [
+    "c-built",
+    "c-loft",
+    "c-hall-size",
+    "c-finish-marble",
+    "c-color-yellow"
+  ]
+}

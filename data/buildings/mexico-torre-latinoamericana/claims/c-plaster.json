@@ -1,0 +1,15 @@
+{
+  "id": "c-plaster",
+  "attribute": "inside.finish",
+  "value": "plaster",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_museum_2008"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

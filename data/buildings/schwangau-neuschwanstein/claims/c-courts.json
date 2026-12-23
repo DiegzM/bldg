@@ -1,0 +1,17 @@
+{
+  "id": "c-courts",
+  "attribute": "courts",
+  "value": "two courts one storey apart with a retaining wall in the shape of the planned apse",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dop20",
+    "dgm1_2025",
+    "plan_gesamt"
+  ],
+  "locator": "middle of the plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

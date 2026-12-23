@@ -1,0 +1,17 @@
+{
+  "id": "c-apse",
+  "attribute": "apse.size",
+  "value": "half-round apse 9.3 wide, back wall at 26.0 from the center, open to a half dome; arch crown 17.9 above the floor; a free column stands forward at each side",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "fpir_plan",
+    "fpir_cross"
+  ],
+  "locator": "radius 4.67 m; arch read off plate XI",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

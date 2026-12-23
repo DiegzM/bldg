@@ -1,0 +1,40 @@
+{
+  "id": "east_wall_old",
+  "name": "Blind brick wall toward the neighbor",
+  "generator": "party_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          33.55,
+          0.13
+        ],
+        [
+          33.55,
+          7.45
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 26.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": 2003,
+  "finish": {
+    "claim": "c-east-brick"
+  },
+  "color": {
+    "claim": "c-east-brick-color"
+  },
+  "claims": [
+    "c-east-old",
+    "c-east-year",
+    "c-east-brick",
+    "c-east-brick-color"
+  ]
+}

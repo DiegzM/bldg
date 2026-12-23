@@ -1,0 +1,15 @@
+{
+  "id": "c-pediment-figures",
+  "attribute": "pediments.figures",
+  "value": "about fifty figures in the round, somewhat more in the west; drawn as plain stand-ins sized to the triangle",
+  "level": "documented",
+  "valid_from": -432,
+  "valid_to": null,
+  "sources": [
+    "wp_pediments"
+  ],
+  "locator": "intro and composition",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

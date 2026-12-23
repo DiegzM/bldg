@@ -1,0 +1,24 @@
+{
+  "id": "barch_ruin_1951",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P054499,_Berlin,_Reichstag,_Ruine.jpg",
+  "title": "Berlin, Reichstag, ruin, 1951",
+  "kind": "photo",
+  "status": "ok",
+  "note": "The dome's bare ribs still stand.",
+  "date": "1951",
+  "date_basis": "archive caption",
+  "author": "Carl Weinrother",
+  "publisher": "Bundesarchiv",
+  "view": {
+    "lat": 52.5183,
+    "lon": 13.3735,
+    "heading_deg": 85,
+    "shows": "west front as a ruin",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "1eab377fe7fe0d61627710bfb0d380fba812c3a6ac3f167a17bf9273fd0a0607",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

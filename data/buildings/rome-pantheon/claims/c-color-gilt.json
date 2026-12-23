@@ -1,0 +1,16 @@
+{
+  "id": "c-color-gilt",
+  "attribute": "color.dome_ancient",
+  "value": "#c9a24a",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": "gilded bronze dulled by weather; no sample survives in color photos seen",
+  "derived_from": [],
+  "note": ""
+}

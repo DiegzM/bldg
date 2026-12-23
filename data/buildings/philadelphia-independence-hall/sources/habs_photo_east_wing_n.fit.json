@@ -1,0 +1,252 @@
+{
+  "source": "habs_photo_east_wing_n",
+  "size_px": [
+    1024,
+    753
+  ],
+  "points": [
+    {
+      "px": [
+        188.5,
+        414
+      ],
+      "at": [
+        55.63,
+        14.52,
+        3.8
+      ],
+      "what": "upper window 1 sill"
+    },
+    {
+      "px": [
+        188.5,
+        324
+      ],
+      "at": [
+        55.63,
+        14.52,
+        5.46
+      ],
+      "what": "upper window 1 head"
+    },
+    {
+      "px": [
+        322.5,
+        414
+      ],
+      "at": [
+        53.35,
+        14.52,
+        3.8
+      ],
+      "what": "upper window 2 sill"
+    },
+    {
+      "px": [
+        322.5,
+        324
+      ],
+      "at": [
+        53.35,
+        14.52,
+        5.46
+      ],
+      "what": "upper window 2 head"
+    },
+    {
+      "px": [
+        452.0,
+        414
+      ],
+      "at": [
+        51.16,
+        14.52,
+        3.8
+      ],
+      "what": "upper window 3 sill"
+    },
+    {
+      "px": [
+        452.0,
+        324
+      ],
+      "at": [
+        51.16,
+        14.52,
+        5.46
+      ],
+      "what": "upper window 3 head"
+    },
+    {
+      "px": [
+        581.0,
+        414
+      ],
+      "at": [
+        49.0,
+        14.52,
+        3.8
+      ],
+      "what": "upper window 4 sill"
+    },
+    {
+      "px": [
+        581.0,
+        324
+      ],
+      "at": [
+        49.0,
+        14.52,
+        5.46
+      ],
+      "what": "upper window 4 head"
+    },
+    {
+      "px": [
+        709.5,
+        414
+      ],
+      "at": [
+        46.81,
+        14.52,
+        3.8
+      ],
+      "what": "upper window 5 sill"
+    },
+    {
+      "px": [
+        709.5,
+        324
+      ],
+      "at": [
+        46.81,
+        14.52,
+        5.46
+      ],
+      "what": "upper window 5 head"
+    },
+    {
+      "px": [
+        843.0,
+        414
+      ],
+      "at": [
+        44.55,
+        14.52,
+        3.8
+      ],
+      "what": "upper window 6 sill"
+    },
+    {
+      "px": [
+        843.0,
+        324
+      ],
+      "at": [
+        44.55,
+        14.52,
+        5.46
+      ],
+      "what": "upper window 6 head"
+    },
+    {
+      "px": [
+        321.0,
+        588
+      ],
+      "at": [
+        53.35,
+        14.52,
+        0.95
+      ],
+      "what": "lower window 2 sill"
+    },
+    {
+      "px": [
+        451.5,
+        588
+      ],
+      "at": [
+        51.16,
+        14.52,
+        0.95
+      ],
+      "what": "lower window 3 sill"
+    },
+    {
+      "px": [
+        581.0,
+        588
+      ],
+      "at": [
+        49.0,
+        14.52,
+        0.95
+      ],
+      "what": "lower window 4 sill"
+    },
+    {
+      "px": [
+        710.5,
+        588
+      ],
+      "at": [
+        46.81,
+        14.52,
+        0.95
+      ],
+      "what": "lower window 5 sill"
+    },
+    {
+      "px": [
+        54,
+        256
+      ],
+      "at": [
+        57.58,
+        15.02,
+        6.62
+      ],
+      "what": "eave ne"
+    },
+    {
+      "px": [
+        975,
+        258
+      ],
+      "at": [
+        42.54,
+        15.02,
+        6.62
+      ],
+      "what": "eave nw"
+    },
+    {
+      "px": [
+        99,
+        646
+      ],
+      "at": [
+        57.08,
+        14.52,
+        0.15
+      ],
+      "what": "wing ne foot"
+    },
+    {
+      "px": [
+        933,
+        644
+      ],
+      "at": [
+        43.04,
+        14.52,
+        0.15
+      ],
+      "what": "wing nw foot"
+    }
+  ],
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0900/pa0939/photos/139607pv.jpg",
+  "level": true,
+  "note": "Straight-on view with little depth: eye held at 1.6 m and the lens to 50-58 degrees upright, so the distance is loose by a few meters."
+}

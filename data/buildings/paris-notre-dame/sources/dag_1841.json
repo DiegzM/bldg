@@ -1,0 +1,25 @@
+{
+  "id": "dag_1841",
+  "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_de_Paris,_par_Girault_de_Prangey.jpg",
+  "title": "Daguerreotype 1841: west front before the restoration",
+  "kind": "photo",
+  "note": "Kings' gallery empty; no beasts on the balcony; no statues before the rose; Soufflot's pointed door arch cut into the carving over the middle door; closely set belfry slats.",
+  "archive_url": null,
+  "sha256": "8394085febc17bc2f30a80d0068f928cb4032e4237c5ca95876dd7cb1c0c87a5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1841",
+  "date_basis": "catalog date on the page",
+  "author": "J.-P. Girault de Prangey",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 48.8537,
+    "lon": 2.348,
+    "heading_deg": 115,
+    "shows": "west front",
+    "approximate": true
+  }
+}

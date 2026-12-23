@@ -1,0 +1,72 @@
+{
+  "id": "arcade-end-wall",
+  "name": "Wall between vestibule and arcade",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      20.16,
+      0
+    ],
+    "z0": -0.9,
+    "z1": 17.5,
+    "t": 0.7,
+    "openings": [
+      {
+        "at": 4.88,
+        "w": 3.0,
+        "sill": -0.9,
+        "head": 6.2,
+        "top": "flat"
+      },
+      {
+        "at": 10.08,
+        "w": 5.6,
+        "sill": -0.9,
+        "head": 9.7,
+        "top": "round"
+      },
+      {
+        "at": 15.28,
+        "w": 3.0,
+        "sill": -0.9,
+        "head": 6.2,
+        "top": "flat"
+      },
+      {
+        "at": 10.08,
+        "w": 8.0,
+        "sill": 11.2,
+        "head": 15.2,
+        "top": "half",
+        "n": 14
+      }
+    ]
+  },
+  "position": [
+    218.4,
+    53.72,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-arcade",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

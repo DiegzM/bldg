@@ -1,0 +1,35 @@
+{
+  "id": "floor-1-old",
+  "name": "Floor of the first mosque, brick and beaten earth",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        -36.8,
+        -41.0,
+        36.8,
+        -0.01
+      ]
+    ],
+    "rim": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 786,
+  "valid_to": 1900,
+  "claims": [
+    "c-floor",
+    "c-years-1",
+    "c-finish-floor",
+    "c-color-floor-old"
+  ],
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor-old"
+  }
+}

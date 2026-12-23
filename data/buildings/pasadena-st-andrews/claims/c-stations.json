@@ -2,13 +2,13 @@
   "id": "c-stations",
   "attribute": "stations.completed",
   "value": 1935,
+  "level": "documented",
   "valid_from": 1935,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "wikipedia"
   ],
-  "locator": "section on the interior",
+  "locator": null,
   "method": null,
   "derived_from": [],
   "note": "Ordered from Carlo Wostry in 1932"

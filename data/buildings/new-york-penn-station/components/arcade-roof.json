@@ -1,0 +1,46 @@
+{
+  "id": "arcade-roof",
+  "name": "Arcade roof",
+  "generator": "pnyc_roof",
+  "params": {
+    "rings": [
+      [
+        149.15,
+        55.8,
+        217.8,
+        71.8,
+        15.5
+      ],
+      [
+        149.15,
+        63.8,
+        217.8,
+        63.8,
+        20.0
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "note": ""
+}

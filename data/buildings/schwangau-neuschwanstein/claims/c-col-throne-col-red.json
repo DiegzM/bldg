@@ -1,0 +1,15 @@
+{
+  "id": "c-col-throne-col-red",
+  "attribute": "color.throne_hall_lower_columns",
+  "value": "#5e3a3c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "throne_loc"
+  ],
+  "locator": null,
+  "method": "Read off the hand-colored print; the tones are those of the printer. The lower columns imitate porphyry.",
+  "derived_from": [],
+  "note": ""
+}

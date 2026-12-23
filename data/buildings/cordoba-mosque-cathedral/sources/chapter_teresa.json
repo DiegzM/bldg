@@ -1,0 +1,13 @@
+{
+  "id": "chapter_teresa",
+  "url": "https://mezquita-catedraldecordoba.es/en/descubre-el-monumento/capillas/capilla-de-santa-teresa/",
+  "title": "Chapel of Saint Teresa (Cardinal Salazar), on the site of the cathedral chapter",
+  "kind": "text",
+  "status": "ok",
+  "note": "Eight-sided domed room by Francisco Hurtado Izquierdo, windows in the drum.",
+  "fail_count": 0,
+  "sha256": "d4a8686d7c9375f7f2fab27100bdafe2c823b03b5c5ba68062fb580ceb9cbbdb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

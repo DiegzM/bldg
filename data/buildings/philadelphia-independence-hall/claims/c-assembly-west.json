@@ -1,0 +1,15 @@
+{
+  "id": "c-assembly-west",
+  "attribute": "room.assembly_west_wall",
+  "value": "panels with scooped corners each side of a pedimented double door",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_30"
+  ],
+  "locator": "west wall",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

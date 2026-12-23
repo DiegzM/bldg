@@ -1,0 +1,51 @@
+{
+  "id": "church-floor-army",
+  "name": "Upper floor of the Army store",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.95,
+        5.58,
+        3.5,
+        30.98,
+        13.42,
+        3.75
+      ],
+      [
+        18.42,
+        1.95,
+        3.5,
+        26.25,
+        5.57,
+        3.75
+      ],
+      [
+        18.42,
+        13.43,
+        3.5,
+        26.25,
+        16.88,
+        3.75
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-wood"
+  },
+  "claims": [
+    "c-army-floor",
+    "finish-wood",
+    "color-wood"
+  ]
+}

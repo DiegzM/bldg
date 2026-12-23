@@ -1,0 +1,17 @@
+{
+  "id": "c-west-wing-1909",
+  "attribute": "west_wing.second",
+  "value": "grown to the south to 31.4 x 29.4 m, first Oval Office in the middle of the south front",
+  "valid_from": 1909,
+  "valid_to": 1934,
+  "level": "documented",
+  "sources": [
+    "west_wing_1910s",
+    "whha_1900s",
+    "wiki_west_wing"
+  ],
+  "locator": "photo of the 1910s; text",
+  "method": null,
+  "derived_from": [],
+  "note": "The depth is that of the outline surveyed later. Burned 24 December 1929 and repaired in 1930 with the same outside."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-towers",
+  "attribute": "stair_towers.size",
+  "value": "north tower: galleries 41.3 and 51.7 m, cone tip 65.1 m; south tower: crown 38.8, tip 48.5 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lod2_2026",
+    "aerial_nw",
+    "johannes_1886",
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "Roof edges and corners taken from the laser roofs of the survey model; heights it leaves out solved from four photographs together (solves/outside.json).",
+  "derived_from": [],
+  "note": "The usual figure of 65 m for the north tower agrees with its tip above the upper court."
+}

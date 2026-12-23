@@ -1,0 +1,44 @@
+{
+  "id": "floor_squares_choir",
+  "name": "Dark floor squares of the choir",
+  "generator": "ndame_inlay",
+  "params": {
+    "areas": [
+      [
+        80,
+        -5.0,
+        111.5,
+        5.0,
+        0.6
+      ],
+      [
+        79,
+        -17,
+        108,
+        -9,
+        0
+      ],
+      [
+        79,
+        9,
+        108,
+        17,
+        0
+      ]
+    ],
+    "size": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1714,
+  "color": {
+    "claim": "c-color-floor-dark"
+  },
+  "claims": [
+    "c-finish-floor",
+    "c-color-floor-dark"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-galleries-first",
+  "attribute": "court.first_galleries",
+  "value": "covered galleries on three sides of the caliph’s court, in the rhythm of today’s",
+  "valid_from": 951,
+  "valid_to": 1510,
+  "level": "guessed",
+  "sources": [
+    "chapter_court"
+  ],
+  "locator": null,
+  "method": "usual in great mosques of the time; the sources disagree on whether they stood here",
+  "derived_from": [],
+  "note": ""
+}

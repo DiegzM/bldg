@@ -1,0 +1,17 @@
+{
+  "id": "c-sewer-1900",
+  "attribute": "sewer",
+  "value": "a brick duct about 2 m wide cut east to west through the south half in 1900",
+  "valid_from": 1900,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "sewer_panel_2012",
+    "inah_map"
+  ],
+  "locator": "site panel",
+  "method": null,
+  "derived_from": [],
+  "note": "Depth is guessed from photos."
+}

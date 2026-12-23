@@ -1,0 +1,44 @@
+{
+  "id": "rotunda-pilasters",
+  "name": "Twelve pilasters of the Rotunda",
+  "generator": "uscap_ringpilasters",
+  "params": {
+    "n": 12,
+    "r": 14.63,
+    "z0": 6.4,
+    "z1": 17.45,
+    "width": 1.25,
+    "out": 0.3,
+    "fine": true,
+    "order": "doric",
+    "inward": true,
+    "degs": [
+      13.0,
+      45.0,
+      77.0,
+      103.0,
+      135.0,
+      167.0,
+      193.0,
+      225.0,
+      257.0,
+      283.0,
+      315.0,
+      347.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-rotunda-wall",
+    "c-rotunda",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

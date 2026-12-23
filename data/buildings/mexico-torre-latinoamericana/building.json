@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "id": "mexico-torre-latinoamericana",
+  "name": "Torre Latinoamericana",
+  "address": "Eje Central Lázaro Cárdenas 2, Centro Histórico, Mexico City",
+  "type": "commercial",
+  "place": {
+    "city": "Mexico City",
+    "region": "CDMX",
+    "country": "MX"
+  },
+  "summary": "A 44-storey glass and aluminum office tower of 1956 on the corner of Madero and Eje Central, floated on a concrete box over 361 piles in soft lake clay. It rode out the earthquakes of 1957, 1985 and 2017.",
+  "tags": [
+    "modernist",
+    "international style",
+    "skyscraper",
+    "office tower",
+    "steel frame"
+  ],
+  "also_called": [
+    "La Latino",
+    "Latin American Tower",
+    "Latino Americana Tower"
+  ],
+  "status_today": "stands",
+  "location": {
+    "lat": 19.4337582,
+    "lon": -99.1407887,
+    "bearing_deg": 8.15,
+    "accuracy_m": 2,
+    "origin": "south-west corner of the lower floors, at the sidewalk of Eje Central: model (0, 0, 0)",
+    "basis": "The measured plan laid on the OpenStreetMap outline of the building. North, west and east sides agree within 0.1 m and the turn is 8.15 degrees; on the south the outline includes the low extension and ends 0.7 m beyond the solved size. The accuracy is that of the map itself, not surveyed. Compared with satellite imagery, where the tower leans too much for a closer check than 2 to 3 m.",
+    "sources": [
+      "osm_tower",
+      "esri_air",
+      "inegi_lidar"
+    ],
+    "elevation": {
+      "height_m": 2229.2,
+      "datum": "Mexican orthometric heights (INEGI)",
+      "accuracy_m": 0.5,
+      "level": "documented",
+      "basis": "INEGI lidar bare earth reads 2229.23 m on the sidewalk of Eje Central and 2229.0 to 2229.2 m on the other sides. The city sinks by centimeters each year, so the height fits the year of that flight; the terrain round it comes from the same data. Only this one height source was found.",
+      "sources": [
+        "inegi_lidar"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Edificio El Rule",
+      "address": "Eje Central Lázaro Cárdenas 6, Mexico City",
+      "why": "the older stone building that touches it on the south, now a cultural center"
+    },
+    {
+      "name": "Edificio Guardiola",
+      "address": "Avenida 5 de Mayo, Mexico City",
+      "why": "the bank building across Madero; the Hotel Guardiola that stood on the east side is gone"
+    },
+    {
+      "name": "Torre Mayor",
+      "address": "Paseo de la Reforma 505, Mexico City",
+      "why": "the later tower built with the same care for earthquakes"
+    }
+  ],
+  "orientation": "the long avenue front (Eje Central) faces west and the Madero front north; the courtyard is on the east and El Rule on the south. Model axes: +Y along the avenue toward Bellas Artes (8.15 degrees east of north), +X toward the courtyard; z 0 is the sidewalk. The corner of Madero and the avenue is (0, 33.5)",
+  "notes": "Built by the insurance company La Latinoamericana, on the plot of its own earlier offices. Augusto H. Álvarez was the architect, Adolfo Zeevaert the engineer in charge, Leonardo Zeevaert designed the foundation and frame with Nathan M. Newmark as consultant. Work ran from 1948 to March 1956. The sizes come from the designers' paper of 1956 together with five photos whose cameras were solved. Three things changed the outside: the east side was opened in the 2000s, the top floors were closed in with leaning glass in 2006, and the clocks and signs at the top have been swapped several times.",
+  "history": [
+    {
+      "year": 1930,
+      "text": "The insurer La Latino Americana buys the building on the corner.",
+      "sources": [
+        "scielo_2011",
+        "zeevaert_1986"
+      ]
+    },
+    {
+      "year": 1937,
+      "text": "Its offices there are rebuilt.",
+      "sources": [
+        "zeevaert_1986"
+      ]
+    },
+    {
+      "year": 1948,
+      "text": "The old offices are cleared for the tower.",
+      "sources": [
+        "zeevaert_1986",
+        "chilango_facts"
+      ]
+    },
+    {
+      "year": 1949,
+      "text": "Piles and the concrete foundation box.",
+      "sources": [
+        "zeevaert_1986"
+      ]
+    },
+    {
+      "year": 1950,
+      "text": "The steel frame begins to rise.",
+      "sources": [
+        "zeevaert_1986"
+      ]
+    },
+    {
+      "year": 1956,
+      "text": "The tower opens on 30 April.",
+      "sources": [
+        "wikipedia_en",
+        "chilango_70"
+      ]
+    },
+    {
+      "year": 1957,
+      "text": "The July earthquake leaves the frame unharmed. The American Institute of Steel Construction gives it an award.",
+      "sources": [
+        "zeevaert_1986",
+        "commons_plaque_2006"
+      ]
+    },
+    {
+      "year": 1968,
+      "text": "An electronic clock is lit at the top for the Olympics.",
+      "sources": [
+        "nmas_clock_2026",
+        "chilango_clocks"
+      ]
+    },
+    {
+      "year": 1985,
+      "text": "It rides out the great September earthquake without serious damage.",
+      "sources": [
+        "zeevaert_1986",
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 2002,
+      "text": "Carlos Slim's companies buy the lowest floors. Windows are planned for the blind east wall.",
+      "sources": [
+        "universal_2002",
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 2006,
+      "text": "The top floors are redone for the 50th birthday: new lookout, museum in place of the aquarium, spiral stair.",
+      "sources": [
+        "scielo_2011",
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 2017,
+      "text": "An LED clock lights up in February.",
+      "sources": [
+        "nmas_clock_2026",
+        "chilango_clocks"
+      ]
+    },
+    {
+      "year": 2026,
+      "text": "The clock is dark, and its panels are being taken down for repair.",
+      "sources": [
+        "nmas_clock_2026"
+      ]
+    }
+  ],
+  "interior": {
+    "eye": [
+      29.4,
+      16.7,
+      1.6
+    ],
+    "target": [
+      8,
+      16.6,
+      1.7
+    ],
+    "walk": [
+      [
+        4.6,
+        14.9
+      ],
+      [
+        30.2,
+        18.4
+      ]
+    ],
+    "ceiling": 3.8,
+    "roofless": [
+      {
+        "valid_from": 1937,
+        "valid_to": 1948,
+        "claim": "c-old-offices"
+      },
+      {
+        "valid_from": 1950,
+        "valid_to": 1953,
+        "claim": "c-slab-year"
+      },
+      {
+        "valid_from": 1953,
+        "valid_to": 1956,
+        "claim": "c-front-year"
+      }
+    ]
+  },
+  "seen_from": "north-west",
+  "open_questions": [
+    "How high is the terrace on floor 9? The paper of 1956 prints 26.00 m; every fitted photo puts it at 27.0 to 27.3 m, and eight equal storeys also give 27. Drawn at 27.0. One measurement on site would settle it.",
+    "How tall is the mast? The paper and most lists say 181.33 m; the photos give 179.9 m, give or take 0.7. Drawn at 181.33. Lists of 188 and 204 m were not traced.",
+    "In which year was the east side opened? The wall was to come down after December 2002 and glass is in place by October 2010. Drawn at 2003.",
+    "When was the low extension at the south-east built, how far west does it run, and what was on its south side at first? Drawn from 1955 with blind walls (guessed).",
+    "Where was the first clock of 1968, and when was the second, higher one put up? Only the second is drawn, from a guessed 1975.",
+    "When did the two signs go up? No photo from between 1956 and the 1970s was found; drawn from 1968 (guessed).",
+    "What did the top look like in 1956: the first paving, railings and cage of the lookout? Drawn as seen later.",
+    "How far back did the wall of floor 42 stand before 2006? Drawn 6.4 m in (guessed).",
+    "Room layouts on the office floors, the inside of the core and the exact places of the elevators and the spiral stair: the plans in the paper show only the frame and openings.",
+    "What lies behind the blank lower south wall, 1.6 m from El Rule? No photo looks into the gap.",
+    "Where exactly do the 361 piles stand? Drawn as an even grid of 19 by 19.",
+    "The offices of 1937 are drawn from one old photo; their back and inside are unknown."
+  ],
+  "searched": [
+    {
+      "where": "Wikimedia Commons",
+      "query": "Torre Latinoamericana and its subcategories",
+      "result": "210 files listed, about 100 opened: 1951, 1986, 2001-2026",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "NICEE, World Conferences on Earthquake Engineering",
+      "query": "Latino Americana Tower",
+      "result": "the 1956 paper with plans and frame elevation; index pages of the 2nd and 8th conferences came through empty",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "Internet Archive",
+      "query": "Zeevaert, Torre Latinoamericana",
+      "result": "the engineer's lecture of 1986 with photos",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "UNAM theses and repositories",
+      "query": "tesis Torre Latinoamericana planos",
+      "result": "the sites timed out; plans may be there",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "Texas Tech University Libraries",
+      "query": "Torre Latinoamericana",
+      "result": "six slides, undated",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "MIT Dome, NISEE",
+      "query": "Torre Latinoamericana",
+      "result": "not reachable (404 and 503)",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "Structurae, ICE Virtual Library, La Jornada, National Academies Press",
+      "query": "Torre Latinoamericana",
+      "result": "refused automated access (403); not opened",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "Flickr, web",
+      "query": "Torre Latinoamericana 1960s",
+      "result": "no dated photo between 1956 and the 1970s found",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "El Universal and other papers",
+      "query": "muro oriente, Hotel Guardiola, ventanas",
+      "result": "the 2002 article on the east wall; nothing on when the work was done",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "Web",
+      "query": "plantas, cortes, planos Torre Latinoamericana Álvarez",
+      "result": "no architect's drawings online",
+      "date": "2026-12-21"
+    }
+  ],
+  "ground": [
+    {
+      "outline": "footprint",
+      "z": 0,
+      "claim": "c-ground-level"
+    }
+  ],
+  "landscape": {
+    "dry": 0.4
+  }
+}

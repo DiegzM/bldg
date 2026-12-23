@@ -1,0 +1,14 @@
+{
+  "id": "osm_taj",
+  "url": "https://www.openstreetmap.org/way/375257537",
+  "title": "OpenStreetMap: outlines of the complex",
+  "kind": "map",
+  "note": "Way 375257537 (tomb and plinth) and neighbors: mosque, Jawab, gate, towers, pools; traced from leaning imagery",
+  "publisher": "OpenStreetMap contributors",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "8de2b0df91fbd60172f593cc6e6c38a03edd61859a67a8bc187acc6e67c8665a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

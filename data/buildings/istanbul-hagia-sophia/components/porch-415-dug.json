@@ -1,0 +1,47 @@
+{
+  "id": "porch-415-dug",
+  "name": "Dug-out porch of 415",
+  "generator": "hsoph_portico",
+  "params": {
+    "large": [
+      -6.7,
+      -3.1,
+      3.1,
+      6.7
+    ],
+    "small": [
+      -20.9,
+      -17.3,
+      -13.7,
+      -10.2,
+      10.2,
+      13.7,
+      17.3,
+      20.9
+    ],
+    "axis_x": -70.1,
+    "half": 23.8,
+    "ruin": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1935,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-second-church",
+    "c-dig-1935",
+    "c-second-porch",
+    "c-fin-marble",
+    "c-col-marble"
+  ],
+  "note": "Its real level is about 2 m below the court."
+}

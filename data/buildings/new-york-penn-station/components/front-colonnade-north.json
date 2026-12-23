@@ -1,0 +1,71 @@
+{
+  "id": "front-colonnade-north",
+  "name": "Front colonnade, north",
+  "generator": "pnyc_columns",
+  "params": {
+    "at": [
+      [
+        0,
+        -12.4495
+      ],
+      [
+        0,
+        -8.8925
+      ],
+      [
+        0,
+        -5.3355
+      ],
+      [
+        0,
+        -1.7785
+      ],
+      [
+        0,
+        1.7785
+      ],
+      [
+        0,
+        5.3355
+      ],
+      [
+        0,
+        8.8925
+      ],
+      [
+        0,
+        12.4495
+      ]
+    ],
+    "z0": -3.5,
+    "z1": 11.55,
+    "radius": 0.685,
+    "top": 0.876,
+    "block": 4.45,
+    "sides": 16
+  },
+  "position": [
+    233.9,
+    94.25,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-order",
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

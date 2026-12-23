@@ -1,0 +1,40 @@
+{
+ "id": "hall-east-doorcase",
+ "name": "Frame of the Assembly Room door",
+ "generator": "ihall_doorcase",
+ "params": {
+  "a": [
+   19.2,
+   12.94
+  ],
+  "b": [
+   19.2,
+   0.62
+  ],
+  "at": 6.15,
+  "w": 1.5,
+  "z0": 0.786,
+  "h": 2.98,
+  "out": 0.2,
+  "pilaster": 0.16,
+  "entab": 0.38,
+  "pediment": 1.38,
+  "broken": 0.38,
+  "swan": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ },
+ "note": "The carving is drawn as plain leaves."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "barrack-deck-mid",
+  "name": "Upper floor, middle",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.93,
+        31.36,
+        3.02,
+        5.23,
+        36.42,
+        3.2
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1744,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-earth"
+  },
+  "color": {
+    "claim": "color-adobe"
+  },
+  "claims": [
+    "c-convento-two-storey",
+    "finish-earth",
+    "color-adobe"
+  ]
+}

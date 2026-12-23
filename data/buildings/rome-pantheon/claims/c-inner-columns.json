@@ -1,0 +1,17 @@
+{
+  "id": "c-inner-columns",
+  "attribute": "rotunda.columns",
+  "value": "fluted Corinthian columns 1.10 thick and 10.6 high, flat fluted pilasters at the edges of every recess",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_plan",
+    "fpir_cross",
+    "fpir_order"
+  ],
+  "locator": "sizes written on plates II and XI",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

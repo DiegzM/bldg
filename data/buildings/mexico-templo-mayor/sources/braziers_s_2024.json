@@ -1,0 +1,25 @@
+{
+  "id": "braziers_s_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Huitzilopochtli_s_Braziers_-_Templo_Mayor_-_Mexico_2024.jpg",
+  "title": "South braziers in 2024: with the serpent head between",
+  "kind": "photo",
+  "note": "Hourglass braziers with a knot, about 1.5 m, and the open-mouthed head on a low ledge.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a2c15b355fe6ab1beb321e58b7743165576a6651fa241e965b317823ff8ff6f8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43462,
+    "lon": -99.13137,
+    "heading_deg": 340,
+    "shows": "south braziers",
+    "approximate": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-demolished",
+  "attribute": "demolished",
+  "value": "from 28 October 1963 to 1966",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_station"
+  ],
+  "locator": "demolition",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

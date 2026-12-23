@@ -1,0 +1,17 @@
+{
+  "id": "c-vestibule",
+  "attribute": "porch.vestibule",
+  "value": "entrance bay between the niches 11.8 wide from y = 28.8 to 34.7 with fluted pilasters and carved panels; coffered barrel vault from 16.1 to 21.2 above the floor",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "fpir_plan",
+    "fpir_long"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

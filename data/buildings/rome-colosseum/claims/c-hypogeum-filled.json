@@ -1,0 +1,17 @@
+{
+  "id": "c-hypogeum-filled",
+  "attribute": "underground.filled",
+  "value": "filled with earth when the shows ended, the last one in 523",
+  "level": "inferred",
+  "valid_from": 523,
+  "valid_to": 1874,
+  "sources": [
+    "tcn_underground",
+    "tcn_chronology",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "The filling is dated to the 5th and 6th century; drawn from 523.",
+  "derived_from": [],
+  "note": ""
+}

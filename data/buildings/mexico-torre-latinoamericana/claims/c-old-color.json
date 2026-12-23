@@ -1,0 +1,15 @@
+{
+  "id": "c-old-color",
+  "attribute": "old_offices.color",
+  "value": "#b9ad9b",
+  "level": "guessed",
+  "valid_from": 1937,
+  "valid_to": 1948,
+  "sources": [
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": "a common gray-tan building stone of the city; the photo is black and white",
+  "derived_from": [],
+  "note": ""
+}

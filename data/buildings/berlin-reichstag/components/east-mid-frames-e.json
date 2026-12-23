@@ -1,0 +1,97 @@
+{
+ "id": "east-mid-frames-e",
+ "name": "East middle window frames, side bays",
+ "generator": "brt_sashes",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.4,
+     -43.2
+    ],
+    "b": [
+     19.4,
+     -43.2
+    ],
+    "openings": [
+     {
+      "at": 2.3,
+      "w": 1.5,
+      "sill": 8.43,
+      "head": 12.63,
+      "top": "flat",
+      "case": 0.25,
+      "ledge": 0.15,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 2.3,
+      "w": 1.5,
+      "sill": 18.195,
+      "head": 21.66,
+      "top": "flat",
+      "case": 0.25,
+      "ledge": 0.15,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 36.5,
+      "w": 1.5,
+      "sill": 8.43,
+      "head": 12.63,
+      "top": "flat",
+      "case": 0.25,
+      "ledge": 0.15,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 36.5,
+      "w": 1.5,
+      "sill": 18.195,
+      "head": 21.66,
+      "top": "flat",
+      "case": 0.25,
+      "ledge": 0.15,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     }
+    ]
+   }
+  ],
+  "out": 0.38,
+  "proud": 0.1
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-col-travertine-old",
+  "attribute": "color.travertine_old",
+  "value": "#b5a48f",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_south",
+    "drone_east_2021"
+  ],
+  "locator": null,
+  "method": "Sunlit old travertine of the inner wall, slightly darkened for the soot before the cleaning.",
+  "derived_from": [],
+  "note": ""
+}

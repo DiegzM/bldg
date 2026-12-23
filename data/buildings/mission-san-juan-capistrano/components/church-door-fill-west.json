@@ -1,0 +1,38 @@
+{
+  "id": "church-door-fill-west",
+  "name": "Walled-up door, west side of the sanctuary",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -0.62,
+          47.9,
+          0.5,
+          0.1,
+          49.7,
+          3.6
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1862,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-adobe"
+  },
+  "color": {
+    "claim": "c-color-adobe"
+  },
+  "replaces": "church-door-west",
+  "claims": [
+    "c-sanctuary-doorways",
+    "c-finish-adobe",
+    "c-color-adobe"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-col-forest",
+  "attribute": "color.singers_hall_stage",
+  "value": "#4d6a48",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "singers_loc"
+  ],
+  "locator": null,
+  "method": "Read off the hand-colored print; the tones are those of the printer.",
+  "derived_from": [],
+  "note": ""
+}

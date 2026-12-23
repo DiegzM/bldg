@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-iron",
+  "attribute": "finish.iron",
+  "value": "painted-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dome_section_1859"
+  ],
+  "locator": null,
+  "method": "Smooth painted cast iron; the smoothest painted surface is used.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c-panels",
+  "attribute": "round panels",
+  "value": "eight round painted panels with holy names, 7.5 m across, hung 1849 between the two cornices",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "sebah_nave",
+    "sebah_462",
+    "fossati_1852_navewest",
+    "in_2026_leg"
+  ],
+  "locator": "Renovation of 1847-1849",
+  "method": null,
+  "derived_from": [],
+  "note": "Lettering is not copied; gold strokes stand in for it."
+}

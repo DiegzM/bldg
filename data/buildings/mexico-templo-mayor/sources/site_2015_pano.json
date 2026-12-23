@@ -1,0 +1,24 @@
+{
+  "id": "site_2015_pano",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_-_Panorama.jpg",
+  "title": "The site in 2015: panorama from the north",
+  "kind": "photo",
+  "note": "The whole pit with the green roofs, walkways and the cathedral behind.",
+  "date": "2015-12-27",
+  "date_basis": "EXIF on the page",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3540b9b0d686a3e5a714ab56ef96d1999c0c0be23400c6d04758cf44f982eec6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4355,
+    "lon": -99.1314,
+    "heading_deg": 190,
+    "shows": "the whole site, stitched",
+    "approximate": true
+  }
+}

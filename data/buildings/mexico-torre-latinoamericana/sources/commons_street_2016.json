@@ -1,0 +1,25 @@
+{
+  "id": "commons_street_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Colonia_Centro,_Centro,_Mexico_City,_Mexico_-_panoramio_(6).jpg",
+  "title": "Commons: Centro, June 2016",
+  "kind": "photo",
+  "note": "Lower floors from the street.",
+  "date": "2016-06-28",
+  "date_basis": "date taken, on the file page",
+  "author": "ANDY ALVARADO",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8c67419aea30089c9a3e3226b0410f60036f98c02563a10d904f0fbdcf1e3266",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434442,
+    "lon": -99.141118,
+    "heading_deg": 139,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

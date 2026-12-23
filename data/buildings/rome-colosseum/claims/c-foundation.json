@@ -1,0 +1,16 @@
+{
+  "id": "c-foundation",
+  "attribute": "foundation",
+  "value": "a ring of Roman concrete about 13 m deep under the seats and walls; only its upper 6 m are drawn",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "park_press_2026"
+  ],
+  "locator": null,
+  "method": "Depth from the text; its outer edge is drawn at the edge of the paved strip (guessed).",
+  "derived_from": [],
+  "note": ""
+}

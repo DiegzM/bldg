@@ -1,0 +1,44 @@
+{
+  "id": "photochrom_sw",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia,_Constantinople,_Turkey,_ca._1897.jpg",
+  "title": "Color print of the south-west side, about 1897",
+  "kind": "photo",
+  "note": "Thin red bands on the four towers and the dome block, spokes round the big arch, plain gallery walls, red-brown wall under the arch.",
+  "date": "1890/1905",
+  "date_basis": "range in the Library of Congress record",
+  "author": "Photochrom Zürich",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a0cdbefee6cd661f8465c213150cd6c8db016bcb08b8b2a7fca32d8d45b03f2d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0068,
+    "lon": 28.9789,
+    "heading_deg": 20,
+    "shows": "south-west side from the square",
+    "approximate": true,
+    "model": {
+      "at": [
+        -97.4,
+        -167.376,
+        1.958
+      ],
+      "look": [
+        -9.575,
+        -9.855,
+        28.999
+      ],
+      "fov": 29.849,
+      "size_px": [
+        1280,
+        932
+      ],
+      "residual_px": 7.6,
+      "quality": "rough"
+    }
+  }
+}

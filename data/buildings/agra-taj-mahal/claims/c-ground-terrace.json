@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-terrace",
+  "attribute": "ground.terrace",
+  "value": "level paving at z = 0 from 1632",
+  "valid_from": 1632,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hodgson_1843",
+    "va_section"
+  ],
+  "locator": null,
+  "method": "the drawings show it level; the walls hold it",
+  "derived_from": [],
+  "note": ""
+}

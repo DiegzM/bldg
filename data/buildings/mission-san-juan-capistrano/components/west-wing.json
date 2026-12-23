@@ -1,0 +1,270 @@
+{
+  "id": "west-wing",
+  "name": "West wing workshops",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 61.2,
+    "depth": 6.4,
+    "height": 4.3,
+    "walls": [
+      0.85,
+      0.85,
+      0.85,
+      0.85
+    ],
+    "S": [
+      {
+        "at": 4.036,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.1,
+        "lintel": true,
+        "fill": "planks"
+      },
+      {
+        "at": 8.107,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 12.179,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.1,
+        "lintel": true,
+        "fill": "planks"
+      },
+      {
+        "at": 16.25,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 20.321,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.1,
+        "lintel": true,
+        "fill": "planks"
+      },
+      {
+        "at": 24.393,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 28.464,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.1,
+        "lintel": true,
+        "fill": "planks"
+      },
+      {
+        "at": 32.536,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 36.607,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.1,
+        "lintel": true,
+        "fill": "planks"
+      },
+      {
+        "at": 40.679,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 44.75,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.1,
+        "lintel": true,
+        "fill": "planks"
+      },
+      {
+        "at": 48.821,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 52.893,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.1,
+        "lintel": true,
+        "fill": "planks"
+      },
+      {
+        "at": 56.964,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      }
+    ],
+    "N": [
+      {
+        "at": 5.167,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 11.5,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 17.833,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 24.167,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 30.5,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 36.833,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 43.167,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 49.5,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 55.833,
+        "w": 0.9,
+        "sill": 1.1,
+        "head": 2.2,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      }
+    ],
+    "cross": [
+      {
+        "x": 7.5,
+        "t": 0.7
+      },
+      {
+        "x": 15,
+        "t": 0.7
+      },
+      {
+        "x": 22.5,
+        "t": 0.7
+      },
+      {
+        "x": 31,
+        "t": 0.7
+      },
+      {
+        "x": 39.5,
+        "t": 0.7
+      },
+      {
+        "x": 46.8,
+        "t": 0.7
+      },
+      {
+        "x": 54,
+        "t": 0.7
+      }
+    ],
+    "floor": 0.05
+  },
+  "position": [
+    -91.2,
+    60.6,
+    0
+  ],
+  "valid_from": 1797,
+  "valid_to": 1860,
+  "rotation_deg": 90.94,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-west-wing",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

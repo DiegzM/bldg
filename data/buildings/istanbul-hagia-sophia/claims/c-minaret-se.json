@@ -1,0 +1,16 @@
+{
+  "id": "c-minaret-se",
+  "attribute": "minaret.south-east",
+  "value": "brick, before or soon after 1481; tip 68 m above the nave floor",
+  "valid_from": 1481,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "duppel_2009"
+  ],
+  "locator": "Minarets; fig 1.5",
+  "method": "height read off the survey section; the year is the end of Mehmed II's reign, to which Wikipedia gives it, or to his successor",
+  "derived_from": [],
+  "note": ""
+}

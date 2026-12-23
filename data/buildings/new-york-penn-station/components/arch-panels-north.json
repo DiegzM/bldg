@@ -1,0 +1,94 @@
+{
+  "id": "arch-panels-north",
+  "name": "Panels over the small arches, north",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      54.98,
+      0
+    ],
+    "z0": 7.1,
+    "z1": 13.42,
+    "t": 0.16,
+    "openings": [
+      {
+        "at": 4.15,
+        "w": 7.9,
+        "sill": 7.1,
+        "head": 11.42,
+        "top": "half",
+        "n": 16,
+        "fill": false
+      },
+      {
+        "at": 12.5,
+        "w": 8.0,
+        "sill": 7.1,
+        "head": 11.42,
+        "top": "half",
+        "n": 16,
+        "fill": false
+      },
+      {
+        "at": 20.9,
+        "w": 8.0,
+        "sill": 7.1,
+        "head": 11.42,
+        "top": "half",
+        "n": 16,
+        "fill": false
+      },
+      {
+        "at": 31.75,
+        "w": 12.9,
+        "sill": 7.1,
+        "head": 11.42,
+        "top": "half",
+        "n": 16,
+        "fill": false
+      },
+      {
+        "at": 42.55,
+        "w": 7.9,
+        "sill": 7.1,
+        "head": 11.42,
+        "top": "half",
+        "n": 16,
+        "fill": false
+      },
+      {
+        "at": 50.825,
+        "w": 7.85,
+        "sill": 7.1,
+        "head": 11.42,
+        "top": "half",
+        "n": 16,
+        "fill": false
+      }
+    ]
+  },
+  "position": [
+    24.4,
+    104.18,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-steel",
+    "c-concourse-heights",
+    "c-opened-1910",
+    "c-gone-west",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

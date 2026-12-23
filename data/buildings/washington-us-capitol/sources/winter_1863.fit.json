@@ -1,0 +1,214 @@
+{
+  "source": "winter_1863",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Capitol%2C_Statue_of_Freedom%2C_and_Senate_Construction_Winter_1863-1864_%288270072934%29.jpg",
+  "size_px": [
+    1200,
+    957
+  ],
+  "points": [
+    {
+      "px": [
+        442.0,
+        11.3
+      ],
+      "at": [
+        0,
+        0,
+        87.8
+      ],
+      "what": "top of the statue"
+    },
+    {
+      "px": [
+        564.7,
+        454.7
+      ],
+      "at": [
+        39.85,
+        109.25,
+        16.9
+      ],
+      "what": "cap of the north corner column"
+    },
+    {
+      "px": [
+        564.7,
+        574.7
+      ],
+      "at": [
+        39.85,
+        109.25,
+        7.45
+      ],
+      "what": "foot of the north corner column"
+    },
+    {
+      "px": [
+        430.0,
+        404.7
+      ],
+      "at": [
+        44.15,
+        88.95,
+        22.8
+      ],
+      "what": "apex of the pediment"
+    },
+    {
+      "px": [
+        490.0,
+        426.7
+      ],
+      "at": [
+        44.15,
+        101.25,
+        19.25
+      ],
+      "what": "north tip of the pediment"
+    },
+    {
+      "px": [
+        611.3,
+        434.7
+      ],
+      "at": [
+        37.75,
+        111.65,
+        19.25
+      ],
+      "what": "north-east corner of the cornice"
+    },
+    {
+      "px": [
+        605.3,
+        673.3
+      ],
+      "at": [
+        36.85,
+        110.7,
+        0.1
+      ],
+      "what": "north-east foot of the wing"
+    },
+    {
+      "px": [
+        698.0,
+        558.7
+      ],
+      "at": [
+        28.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 28"
+    },
+    {
+      "px": [
+        738.7,
+        560.0
+      ],
+      "at": [
+        24.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 24"
+    },
+    {
+      "px": [
+        780.0,
+        561.3
+      ],
+      "at": [
+        20.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 20"
+    },
+    {
+      "px": [
+        820.0,
+        562.0
+      ],
+      "at": [
+        16.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 16"
+    },
+    {
+      "px": [
+        859.3,
+        563.3
+      ],
+      "at": [
+        12.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 12"
+    },
+    {
+      "px": [
+        896.7,
+        564.7
+      ],
+      "at": [
+        8.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 8"
+    },
+    {
+      "px": [
+        933.3,
+        566.0
+      ],
+      "at": [
+        4.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 4"
+    },
+    {
+      "px": [
+        968.0,
+        566.7
+      ],
+      "at": [
+        0.25,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X 0"
+    },
+    {
+      "px": [
+        1001.3,
+        567.3
+      ],
+      "at": [
+        -3.75,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X -4"
+    },
+    {
+      "px": [
+        1036.7,
+        568.7
+      ],
+      "at": [
+        -7.75,
+        110.65,
+        9.2
+      ],
+      "what": "middle of a north window at X -8"
+    }
+  ]
+}

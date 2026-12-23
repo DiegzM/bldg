@@ -1,0 +1,45 @@
+{
+ "id": "north-fanlight-1817",
+ "name": "Fanlight, north door",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   51.24,
+   26.05
+  ],
+  "b": [
+   0,
+   26.05
+  ],
+  "openings": [
+   {
+    "at": 25.62,
+    "w": 1.84,
+    "sill": 7.64,
+    "head": 8.57,
+    "top": "round",
+    "panes": [
+     1,
+     1
+    ],
+    "fan": 8
+   }
+  ],
+  "deep": 0.24,
+  "frame": 0.06
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-north-door",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

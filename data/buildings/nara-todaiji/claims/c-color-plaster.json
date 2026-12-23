@@ -1,0 +1,16 @@
+{
+  "id": "c-color-plaster",
+  "attribute": "color.panels",
+  "value": "#c9c8c0",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "samples #bcbcb3 (rain) and #999c99 (shade), lifted to a sunlit tone",
+  "derived_from": [],
+  "note": ""
+}

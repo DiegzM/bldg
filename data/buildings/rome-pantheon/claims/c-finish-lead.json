@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-lead",
+  "attribute": "finish.roof",
+  "value": "standing-seam-metal",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "alt_1836"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "lead sheets"
+}

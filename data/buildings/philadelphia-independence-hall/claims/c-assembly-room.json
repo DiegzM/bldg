@@ -1,0 +1,17 @@
+{
+  "id": "c-assembly-room",
+  "attribute": "room.assembly",
+  "value": "11.73 by 12.29 m, coved ceiling 5.99 m high, restored to its 18th century look by 1964",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09",
+    "habs_29",
+    "habs_01"
+  ],
+  "locator": "written 40'-4\" x 38'-6\"; heights from sheet 29 at 3/8 inch to the foot",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,43 @@
+{
+  "id": "choir-gable-e",
+  "name": "Choir, stone gable over the crossing side",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      23.66,
+      -56.8
+    ],
+    "b": [
+      23.66,
+      -41.2
+    ],
+    "z0": 26.95,
+    "z1": 27.0,
+    "t": 0.06,
+    "peak": [
+      7.8,
+      33.1
+    ],
+    "back": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

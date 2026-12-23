@@ -1,0 +1,15 @@
+{
+  "id": "c-balcony-1948",
+  "attribute": "balcony.built",
+  "value": "1948",
+  "valid_from": 1948,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "whha_changing"
+  ],
+  "locator": "caption: added to the South Portico in 1948",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

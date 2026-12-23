@@ -1,0 +1,26 @@
+{
+  "id": "spiral",
+  "name": "Spiral stair from floor 37 to floor 42",
+  "generator": "ring_room",
+  "params": {
+    "items": [
+      [
+        "spiral",
+        11.31,
+        11.23,
+        116.612,
+        132.33
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2006,
+  "valid_to": null,
+  "claims": [
+    "c-spiral"
+  ]
+}

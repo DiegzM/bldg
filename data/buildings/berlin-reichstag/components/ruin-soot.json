@@ -1,0 +1,110 @@
+{
+ "id": "ruin-soot",
+ "name": "Smoke marks over the windows",
+ "generator": "brt_soot",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -48.2,
+     -42.1
+    ],
+    "b": [
+     -19.4,
+     -42.1
+    ],
+    "openings": [
+     {
+      "at": 3.2,
+      "w": 1.8,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat"
+     },
+     {
+      "at": 15.1,
+      "w": 1.8,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat"
+     },
+     {
+      "at": 27.0,
+      "w": 1.8,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat"
+     }
+    ]
+   },
+   {
+    "a": [
+     19.4,
+     -42.1
+    ],
+    "b": [
+     48.2,
+     -42.1
+    ],
+    "openings": [
+     {
+      "at": 19.6,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat"
+     },
+     {
+      "at": 7.8,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat"
+     }
+    ]
+   },
+   {
+    "a": [
+     48.2,
+     42.1
+    ],
+    "b": [
+     19.4,
+     42.1
+    ],
+    "openings": [
+     {
+      "at": 9.2,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat"
+     },
+     {
+      "at": 21.0,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat"
+     }
+    ]
+   }
+  ],
+  "tall": 1.5
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1945,
+ "valid_to": 1957,
+ "claims": [
+  "c-damage-1945",
+  "c-battle-1945",
+  "c-ornament-removed"
+ ],
+ "replaces": null,
+ "note": ""
+}

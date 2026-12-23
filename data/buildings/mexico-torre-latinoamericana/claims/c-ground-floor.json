@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-floor",
+  "attribute": "ground_floor.level_m",
+  "value": 0.0,
+  "level": "inferred",
+  "valid_from": 1950,
+  "valid_to": null,
+  "sources": [
+    "commons_entrance_2015"
+  ],
+  "locator": null,
+  "method": "the entrance is level with the sidewalk",
+  "derived_from": [],
+  "note": ""
+}

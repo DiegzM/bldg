@@ -1,0 +1,17 @@
+{
+  "id": "c-platforms",
+  "attribute": "platforms",
+  "value": "eleven platforms and 21 tracks in fact; here simplified and cut at the outer walls",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "prr_booklet",
+    "mono_section",
+    "dpc_tracks"
+  ],
+  "locator": "plate 302",
+  "method": "Widths and track centers from the section at the waiting room, carried straight. The real ones ran on under the streets and are still in use, rebuilt; the model stops with the building",
+  "derived_from": [],
+  "note": ""
+}

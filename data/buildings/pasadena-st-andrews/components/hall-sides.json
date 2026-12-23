@@ -1,0 +1,74 @@
+{
+  "id": "hall-sides",
+  "name": "Walls at the ends of the entrance hall",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          44.6,
+          0
+        ],
+        "b": [
+          50.29,
+          0
+        ],
+        "t": 0.7,
+        "top": 7.49,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.9,
+            "w": 1.9,
+            "sill": 1.38,
+            "head": 4.3,
+            "fill": "door",
+            "rows": 3
+          }
+        ]
+      },
+      {
+        "a": [
+          50.29,
+          15.5
+        ],
+        "b": [
+          44.6,
+          15.5
+        ],
+        "t": 0.7,
+        "top": 7.49,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.8,
+            "w": 1.9,
+            "sill": 1.38,
+            "head": 4.3,
+            "fill": "open"
+          }
+        ]
+      }
+    ],
+    "lining": "+#b39c7a"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-hall-size",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

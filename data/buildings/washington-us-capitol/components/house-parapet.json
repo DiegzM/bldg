@@ -1,0 +1,47 @@
+{
+  "id": "house-parapet",
+  "name": "The House extension, parapet with balustrade",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        -36.2,
+        -21.75
+      ],
+      [
+        36.6,
+        -21.75
+      ],
+      [
+        36.6,
+        21.75
+      ],
+      [
+        -36.2,
+        21.75
+      ]
+    ],
+    "closed": true,
+    "posts": 3.2,
+    "step": 0.6,
+    "thick": 0.36,
+    "solid": []
+  },
+  "position": [
+    0,
+    -88.7,
+    0
+  ],
+  "valid_from": 1857,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

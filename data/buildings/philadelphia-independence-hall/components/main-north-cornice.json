@@ -1,0 +1,44 @@
+{
+ "id": "main-north-cornice",
+ "name": "North cornice",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    32.576,
+    13.214
+   ],
+   [
+    32.576,
+    13.564
+   ],
+   [
+    0,
+    13.564
+   ],
+   [
+    0,
+    13.214
+   ]
+  ],
+  "z": 11.9,
+  "height": 0.8,
+  "depth": 0.6,
+  "blocks": 0.68,
+  "teeth": 0.17
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-front-trim",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

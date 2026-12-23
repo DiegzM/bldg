@@ -1,0 +1,16 @@
+{
+  "id": "facade_2013",
+  "url": "https://www.ingenieur.de/technik/fachbereiche/architektur/aufwaendige-fassadensanierung-schloss-neuschwanstein-abgeschlossen/",
+  "title": "Facade repairs finished, 2013",
+  "kind": "text",
+  "note": "Five phases of facade repair over 13 years.",
+  "date": "2013-08-02",
+  "date_basis": "article date",
+  "publisher": "ingenieur.de",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "a024f7b7664dba8423a7a39d086043bc72d29694bc18aaab253688d14c179658",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

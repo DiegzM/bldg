@@ -1,0 +1,15 @@
+{
+  "id": "c-color-room",
+  "attribute": "color.assembly_walls",
+  "value": "#b1aeb3",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nps_furnishings"
+  ],
+  "locator": null,
+  "method": "panels of the east wall read #b0afb8 and #bcb4ae in the Park Service photo",
+  "derived_from": [],
+  "note": "The restored room's blue-grey paint."
+}

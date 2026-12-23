@@ -1,0 +1,23 @@
+{
+  "id": "northeast_2026",
+  "url": "https://commons.wikimedia.org/wiki/File:Berlin_-_Reichstag_from_the_Spree_01.jpg",
+  "title": "Reichstag from the Spree, 15 September 2026",
+  "kind": "photo",
+  "status": "ok",
+  "note": "North-east tower; the building's present state.",
+  "date": "2026-09-15",
+  "date_basis": "uploader, own photograph",
+  "author": "Joe Mabel",
+  "view": {
+    "lat": 52.5198,
+    "lon": 13.378,
+    "heading_deg": 215,
+    "shows": "north-east tower",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "adc30f78ad367cce5f433df0f7d622e6c632a68f05d5e1ab76dd289f0fd43911",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "corridors-lost",
+  "name": "Corridor vaults, lost parts",
+  "generator": "colos_corridor",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "vaults": [
+      {
+        "bays": [
+          37,
+          83
+        ],
+        "d0": 2.66,
+        "d1": 7.09,
+        "spring": 9.7,
+        "rise": 2.200000000000001,
+        "top": 12.7
+      },
+      {
+        "bays": [
+          37,
+          83
+        ],
+        "d0": 2.66,
+        "d1": 7.09,
+        "spring": 21.2,
+        "rise": 2.1999999999999993,
+        "top": 24.28
+      },
+      {
+        "bays": [
+          37,
+          80
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 9.7,
+        "rise": 2.200000000000001,
+        "top": 12.7
+      },
+      {
+        "bays": [
+          37,
+          80
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 22.1,
+        "rise": 1.8999999999999986,
+        "top": 24.28
+      },
+      {
+        "bays": [
+          37,
+          80
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 17.0,
+        "rise": 2.2,
+        "top": 20.0
+      },
+      {
+        "bays": [
+          25,
+          96
+        ],
+        "d0": 2.66,
+        "d1": 7.09,
+        "spring": 29.4,
+        "rise": 2.200000000000003,
+        "top": 34.0
+      },
+      {
+        "bays": [
+          28,
+          93
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 29.4,
+        "rise": 2.200000000000003,
+        "top": 34.0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "valid_to": 1349,
+  "claims": [
+    "c-corridors",
+    "c-fall-south",
+    "c-fin-concrete",
+    "c-col-concrete"
+  ],
+  "finish": {
+    "claim": "c-fin-concrete"
+  },
+  "color": {
+    "claim": "c-col-concrete"
+  }
+}

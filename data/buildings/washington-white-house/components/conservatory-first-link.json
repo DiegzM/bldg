@@ -1,0 +1,30 @@
+{
+ "id": "conservatory-first-link",
+ "name": "Glazed link to the conservatory",
+ "generator": "wh_glasshouse",
+ "params": {
+  "x0": -6.95,
+  "y0": 5.6,
+  "x1": -0.1,
+  "y1": 10.6,
+  "z0": 3.96,
+  "foot": 0.45,
+  "eave": 6.0,
+  "ridge": 6.35,
+  "step": 1.1
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1857,
+ "valid_to": 1867,
+ "claims": [
+  "c-conservatory-1857",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

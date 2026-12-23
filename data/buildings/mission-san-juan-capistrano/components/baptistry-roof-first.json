@@ -1,0 +1,35 @@
+{
+  "id": "baptistry-roof-first",
+  "name": "Baptistry roof",
+  "generator": "tile_roof",
+  "params": {
+    "length": 5.1,
+    "span": 4.191,
+    "rise": 0.72,
+    "eave": 0.5,
+    "rake": [
+      0.45,
+      0
+    ],
+    "rafters": 0.8
+  },
+  "position": [
+    -9.723,
+    77.636,
+    3.24
+  ],
+  "valid_from": 1782,
+  "valid_to": 1890,
+  "rotation_deg": 177.6,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-baptistry",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

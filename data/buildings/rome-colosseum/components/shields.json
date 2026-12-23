@@ -1,0 +1,38 @@
+{
+  "id": "shields",
+  "name": "Bronze shields, plain stand-ins",
+  "generator": "colos_shields",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bays": [
+      0,
+      79
+    ],
+    "z": 40.6,
+    "radius": 1.0,
+    "first": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 90,
+  "valid_to": 523,
+  "claims": [
+    "c-attic",
+    "c-shields",
+    "c-fin-plaster",
+    "c-col-bronze"
+  ],
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-bronze"
+  }
+}

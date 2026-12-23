@@ -1,0 +1,25 @@
+{
+  "id": "sebah_496",
+  "url": "https://commons.wikimedia.org/wiki/File:Ste._Sophie_-_S%C3%A9bah_%26_Joaillier._LCCN2003680777.jpg",
+  "title": "Muezzin platform and sultan's loge (Sébah & Joaillier 496)",
+  "kind": "photo",
+  "note": "Platform on slender columns with round arches; loge on columns with a gilt grille and a low roof.",
+  "date": "1888",
+  "date_basis": "date in the Library of Congress record",
+  "author": "Sébah & Joaillier",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c7013926d7bdd1e7507f8991a1a0a589284034624dcbd400f4c65900d48bc17c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 100,
+    "shows": "north-east pier and the sultan's loge",
+    "approximate": true
+  }
+}

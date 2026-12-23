@@ -1,0 +1,18 @@
+{
+  "id": "c-attic-restored",
+  "attribute": "attic.restored",
+  "value": "the Roman design was put back over one stretch right of the apse as you face it (south-west) in the 1930s: the windows at 225 and 247.5 degrees with everything between about 219 and 253 degrees (its exact ends fall in the gaps beside the panels of the 1750s); the window at 202.5 keeps the design of the 1750s",
+  "level": "documented",
+  "valid_from": 1930,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_fr",
+    "inside_south_2008",
+    "inside_north_2013"
+  ],
+  "locator": "L'interno della rotonda; La rotonde",
+  "method": null,
+  "derived_from": [],
+  "note": "The texts give the side; the two photos show which windows have the grated Roman form"
+}

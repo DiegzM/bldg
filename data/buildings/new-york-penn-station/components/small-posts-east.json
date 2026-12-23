@@ -1,0 +1,47 @@
+{
+  "id": "small-posts-east",
+  "name": "Small lattice columns, east",
+  "generator": "pnyc_posts",
+  "params": {
+    "at": [
+      [
+        78.98,
+        49.1
+      ],
+      [
+        78.98,
+        78.5
+      ]
+    ],
+    "z0": -5.03,
+    "z1": 7.3,
+    "size": [
+      0.45,
+      0.45
+    ],
+    "panel": 0.8,
+    "bar": 0.06,
+    "foot": 0.9,
+    "head": 0.4
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1966,
+  "claims": [
+    "c-concourse-steel",
+    "c-concourse-heights",
+    "c-steel-date",
+    "c-roofless-1965",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

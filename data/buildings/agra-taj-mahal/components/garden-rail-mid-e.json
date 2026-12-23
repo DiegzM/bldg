@@ -1,0 +1,29 @@
+{
+ "id": "garden-rail-mid-e",
+ "name": "Red railing before the plinth, east",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 14.0,
+  "h": 1.0,
+  "posts": 2.5
+ },
+ "position": [
+  3.0,
+  -59,
+  0.02
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

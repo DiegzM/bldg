@@ -1,0 +1,204 @@
+{
+  "source": "west_2016",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%27Area_Closed%27_--_West_Front_of_the_U.S._Capitol_Washington_%28DC%29_October_2016_%2829766575073%29.jpg/1280px-%27Area_Closed%27_--_West_Front_of_the_U.S._Capitol_Washington_%28DC%29_October_2016_%2829766575073%29.jpg",
+  "size_px": [
+    1280,
+    747
+  ],
+  "points": [
+    {
+      "px": [
+        594.7,
+        6.0
+      ],
+      "at": [
+        0,
+        0,
+        87.8
+      ],
+      "what": "top of the statue"
+    },
+    {
+      "px": [
+        458.0,
+        280.0
+      ],
+      "at": [
+        -41.45,
+        26.15,
+        21.25
+      ],
+      "what": "west projection, north top corner"
+    },
+    {
+      "px": [
+        748.0,
+        285.3
+      ],
+      "at": [
+        -41.45,
+        -26.15,
+        21.25
+      ],
+      "what": "west projection, south top corner"
+    },
+    {
+      "px": [
+        320.0,
+        298.7
+      ],
+      "at": [
+        -18.95,
+        53.8,
+        21.25
+      ],
+      "what": "old north wing, outer top corner"
+    },
+    {
+      "px": [
+        872.0,
+        304.7
+      ],
+      "at": [
+        -18.95,
+        -53.8,
+        21.25
+      ],
+      "what": "old south wing, outer top corner"
+    },
+    {
+      "px": [
+        1201.3,
+        293.3
+      ],
+      "at": [
+        -40.45,
+        -110.7,
+        21.25
+      ],
+      "what": "House wing, south-west top corner"
+    },
+    {
+      "px": [
+        524.7,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        14.6,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        533.3,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        12.7,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        558.7,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        8.4,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        568.0,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        6.7,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        592.0,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        2.3,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        618.7,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        -2.3,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        643.3,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        -6.5,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        652.0,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        -8.4,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        677.3,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        -12.6,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        686.7,
+        305.3
+      ],
+      "at": [
+        -45.35,
+        -14.4,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    }
+  ],
+  "min_z": -26,
+  "eye": -22.0
+}

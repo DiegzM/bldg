@@ -1,0 +1,16 @@
+{
+  "id": "c-years-1",
+  "attribute": "years.first_hall",
+  "value": "ready for the Buddha's consecration in 752, finished 758, burned on 15 January 1181",
+  "valid_from": 752,
+  "valid_to": 1181,
+  "level": "bracketed",
+  "sources": [
+    "temple_history",
+    "wiki_hall"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

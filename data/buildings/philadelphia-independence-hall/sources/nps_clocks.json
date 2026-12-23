@@ -1,0 +1,15 @@
+{
+  "id": "nps_clocks",
+  "url": "https://www.nps.gov/articles/000/bells-and-clocks.htm",
+  "title": "Park Service article: bells and clocks",
+  "kind": "text",
+  "note": "clock dials at both ends from 1753, the stone case on the west, the clock bell on the roof 1754 to 1829, dial sizes",
+  "publisher": "National Park Service",
+  "archive_url": null,
+  "sha256": "7066c8ad8d71154bf98fe83c3c881bca2669505b8151b81f50b6540e6ccbc087",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

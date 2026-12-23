@@ -1,0 +1,20 @@
+{
+  "id": "pieta",
+  "name": "Old high altar with the Pieta",
+  "generator": "ndame_high_altar",
+  "params": {},
+  "position": [
+    111.6,
+    0,
+    0.6
+  ],
+  "valid_from": 1723,
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pieta",
+    "c-color-marble"
+  ],
+  "note": "Plain stand-ins."
+}

@@ -1,0 +1,66 @@
+{
+  "id": "nave_wall_high_west_south",
+  "name": "Nave upper windows, south",
+  "generator": "ndame_bays",
+  "params": {
+    "path": [
+      [
+        16.2,
+        -7.5
+      ],
+      [
+        22.3,
+        -7.5
+      ],
+      [
+        28.1,
+        -7.5
+      ]
+    ],
+    "only": [
+      0,
+      1
+    ],
+    "t": 1.2,
+    "z0": 20.4,
+    "z1": 34.0,
+    "openings": [
+      {
+        "w": 3.7,
+        "sill": 21.0,
+        "spring": 27.6,
+        "head": 31.0,
+        "fill": "tracery",
+        "lancets": 2,
+        "foil": 0,
+        "drop": 1.9,
+        "set": 0.5,
+        "frame": [
+          0.28,
+          0.1
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "replaces": "nave_wall_high_first_west_south",
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-west-built",
+    "c-windows-enlarged",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

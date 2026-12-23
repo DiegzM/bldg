@@ -1,0 +1,24 @@
+{
+  "id": "throne_loc",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_throne_room_00180u.jpg",
+  "title": "Photochrom: Throne Hall from the apse",
+  "kind": "photo",
+  "note": "Arcades in two storeys, star dome, mosaic floor; no chandelier yet.",
+  "date": "1886/1900",
+  "date_basis": "photograph of 1886 by Josef Albert, print of the 1890s (file page)",
+  "author": "Josef Albert",
+  "publisher": "Library of Congress, via Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.55735,
+    "lon": 10.7488,
+    "heading_deg": 170,
+    "shows": "Throne Hall looking south",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "da27cbd43280d27a71930f3036d2e34c78317da286efc634f2327836c9655e29",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

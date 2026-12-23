@@ -1,0 +1,17 @@
+{
+  "id": "c-finish-roof",
+  "attribute": "finish.roof",
+  "value": "standing-seam-metal",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_elev",
+    "aerial_1910s",
+    "wiki_station"
+  ],
+  "locator": "plate 301 shows seams; text: Monel metal",
+  "method": "Ribs on the drawing and in the photograph",
+  "derived_from": [],
+  "note": ""
+}

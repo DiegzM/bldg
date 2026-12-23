@@ -1,0 +1,41 @@
+{
+  "id": "store-tower-north",
+  "name": "Store: north tower",
+  "generator": "ala_turret",
+  "params": {
+    "width": 4.0,
+    "z0": 6.35,
+    "height": 3.5,
+    "sides": 8,
+    "ww": 0.5,
+    "sill": 2.1,
+    "head": 2.65,
+    "merlons": 3,
+    "crown": 0.75,
+    "notch": 0.4,
+    "windows": 1,
+    "arched": false,
+    "guns": true
+  },
+  "position": [
+    5.751,
+    37.792,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-grenet-store",
+    "c-store-size",
+    "c-store-gone",
+    "finish-wood",
+    "color-store"
+  ]
+}

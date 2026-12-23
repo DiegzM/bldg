@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-steel",
+  "attribute": "finish.steel and roofs",
+  "value": "standing-seam-metal",
+  "valid_from": 1982,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "stage2_2015",
+    "site_2012_ne"
+  ],
+  "locator": "",
+  "method": "Sheet roofs on slim steel posts in the photos.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,78 @@
+{
+ "id": "sash-ground-east",
+ "name": "Ground floor windows, east",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   51.64,
+   -0.4
+  ],
+  "b": [
+   51.64,
+   26.45
+  ],
+  "openings": [
+   {
+    "at": 3.33,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 7.78,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 19.01,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 23.35,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   }
+  ],
+  "deep": 0.24,
+  "inside": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-windows",
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

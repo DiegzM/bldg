@@ -1,0 +1,53 @@
+{
+  "id": "palas_east_front_shell",
+  "name": "Palas, court front: wall going up, third storey",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        0,
+        -8.35
+      ],
+      [
+        0,
+        7.1
+      ]
+    ],
+    "closed": false,
+    "z0": 14.3,
+    "z1": 17.0,
+    "back": 0.8,
+    "tops": {
+      "0": [
+        [
+          0,
+          17.3
+        ],
+        [
+          15.45,
+          17.3
+        ]
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "valid_to": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas-shell",
+    "c-cellar-1872",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

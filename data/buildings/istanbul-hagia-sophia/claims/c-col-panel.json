@@ -1,0 +1,15 @@
+{
+  "id": "c-col-panel",
+  "attribute": "color.round panels, ground",
+  "value": "#1f3d2f",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": "dark green ground with gold letters in photos",
+  "derived_from": [],
+  "note": ""
+}

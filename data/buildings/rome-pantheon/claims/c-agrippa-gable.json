@@ -1,0 +1,15 @@
+{
+  "id": "c-agrippa-gable",
+  "attribute": "agrippa.gable",
+  "value": "gable rise about 8.6 over a front 43 wide",
+  "level": "guessed",
+  "valid_from": -25,
+  "valid_to": 110,
+  "sources": [
+    "heene_2004"
+  ],
+  "locator": null,
+  "method": "slope of 22 degrees, close to the 23 degrees of the present porch",
+  "derived_from": [],
+  "note": ""
+}

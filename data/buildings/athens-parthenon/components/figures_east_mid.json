@@ -1,0 +1,96 @@
+{
+  "id": "figures_east_mid",
+  "name": "East pediment, middle figures",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      69.407,
+      0.133
+    ],
+    "b": [
+      69.407,
+      30.757
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0,
+    "sima": 0,
+    "spans": [],
+    "figures": [
+      [
+        21.512,
+        "seat",
+        2.1,
+        -1
+      ],
+      [
+        20.112,
+        "stand",
+        2.35,
+        -1
+      ],
+      [
+        11.812,
+        "robe",
+        2.6,
+        1
+      ],
+      [
+        18.812,
+        "robe",
+        2.6,
+        -1
+      ],
+      [
+        13.112,
+        "stand",
+        2.8,
+        1
+      ],
+      [
+        17.512,
+        "stand",
+        2.8,
+        -1
+      ],
+      [
+        14.412,
+        "stand",
+        3.1,
+        1
+      ],
+      [
+        16.212,
+        "stand",
+        3.1,
+        -1
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -432,
+  "valid_to": 590,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment-figures",
+    "c-pediment",
+    "c-built",
+    "c-church",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-chairs-2024",
+  "attribute": "nave.chairs",
+  "value": "rows of light oak chairs on both sides of a middle path",
+  "level": "documented",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [
+    "fl_crossing_2025",
+    "fl_nave_2025"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

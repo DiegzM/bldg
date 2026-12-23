@@ -1,0 +1,15 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.wood",
+  "value": "#5c4332",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "old dark timber; the choir stalls sample #4a2d2b in shade",
+  "derived_from": [],
+  "note": ""
+}

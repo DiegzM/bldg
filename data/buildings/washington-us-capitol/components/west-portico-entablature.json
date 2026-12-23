@@ -1,0 +1,45 @@
+{
+  "id": "west-portico-entablature",
+  "name": "Entablature over the west columns",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 17.0,
+    "height": 2.15,
+    "depth": 0.9,
+    "path": [
+      [
+        -40.900000000000006,
+        15.1
+      ],
+      [
+        -45.22,
+        15.1
+      ],
+      [
+        -45.22,
+        -15.1
+      ],
+      [
+        -40.900000000000006,
+        -15.1
+      ]
+    ],
+    "back": 0.85,
+    "blocks": 1.05,
+    "face": 0.02
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

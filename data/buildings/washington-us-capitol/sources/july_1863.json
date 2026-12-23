@@ -1,0 +1,25 @@
+{
+  "id": "july_1863",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol,_Washington,_D.C.,_east_front._Statue_of_Washington_in_foreground,_July_11,_1863_LCCN2004680120.jpg",
+  "title": "July 11, 1863: shell nearly closed",
+  "kind": "photo",
+  "note": "East front with the shell covered but no lantern",
+  "date": "1863-07-11",
+  "date_basis": "title on the mount",
+  "author": "Andrew J. Russell",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "fd0c813115d68277ddbba1e425185302523352bc8cb970a56627105e43e22fa3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889677,
+    "lon": -77.006638,
+    "heading_deg": 275,
+    "shows": "east portico and dome",
+    "approximate": true
+  }
+}

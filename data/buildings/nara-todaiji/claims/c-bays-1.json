@@ -1,0 +1,20 @@
+{
+  "id": "c-bays-1",
+  "attribute": "bays",
+  "value": "across: 23, 23, 26, 29, 29, 30, 29, 29, 26, 23, 23 old feet; deep: 23, 23, 26, 26, 26, 23, 23",
+  "valid_from": 752,
+  "valid_to": 1567,
+  "level": "inferred",
+  "sources": [
+    "sakurai_2004",
+    "model_hall1",
+    "model_hall1_se"
+  ],
+  "locator": null,
+  "method": "column places in both 1:50 models solved from photos; the third column from the middle falls at 29.46 m, and with the five middle bays of today's hall these whole feet add up to the 290 of the old plan",
+  "derived_from": [
+    "c-plan-1",
+    "c-bays-3"
+  ],
+  "note": ""
+}

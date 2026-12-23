@@ -1,0 +1,101 @@
+{
+  "id": "south_tower_gallery",
+  "name": "South stair tower: arcaded stage and crown",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -30.4,
+    "y": -10.5,
+    "sides": 24,
+    "profile": [
+      [
+        3.2,
+        29.2
+      ],
+      [
+        3.35,
+        30.0
+      ],
+      [
+        3.35,
+        30.9
+      ],
+      [
+        2.75,
+        30.9
+      ],
+      [
+        2.75,
+        36.6
+      ]
+    ],
+    "friezes": [
+      [
+        36.4,
+        1.1,
+        16,
+        0.35,
+        2.75
+      ]
+    ],
+    "crowns": [
+      [
+        3.55,
+        30.0,
+        1.0,
+        0,
+        24,
+        0.22
+      ],
+      [
+        3.18,
+        37.72,
+        0.55,
+        0.5,
+        16,
+        0.25
+      ]
+    ],
+    "floors": [
+      [
+        3.5,
+        30.05
+      ],
+      [
+        3.1,
+        37.73
+      ]
+    ],
+    "windows": [
+      {
+        "z": 32.0,
+        "h": 2.5,
+        "w": 0.9,
+        "count": 8,
+        "first": -90,
+        "r": 2.76,
+        "frame": [
+          0.2,
+          0.12
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

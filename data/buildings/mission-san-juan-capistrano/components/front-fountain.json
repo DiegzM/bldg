@@ -1,0 +1,28 @@
+{
+  "id": "front-fountain",
+  "name": "Front fountain",
+  "generator": "lobed_fountain",
+  "params": {
+    "radius": 3.7,
+    "height": 0.72
+  },
+  "position": [
+    -33.0,
+    13.5,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-stone-pale"
+  },
+  "feature": "garden",
+  "claims": [
+    "c-front-fountain",
+    "c-finish-plaster",
+    "c-color-stone-pale"
+  ]
+}

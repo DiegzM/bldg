@@ -1,0 +1,27 @@
+{
+  "id": "altar-canopy",
+  "name": "Medieval canopy over the altar",
+  "generator": "panth_canopy",
+  "params": {
+    "y": -21.3,
+    "z": 0.29,
+    "size": 3.0,
+    "height": 6.0,
+    "shaft": "#6a2e2e"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1270,
+  "valid_to": 1711,
+  "claims": [
+    "c-altar-medieval",
+    "c-color-white-marble",
+    "c-color-porphyry"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

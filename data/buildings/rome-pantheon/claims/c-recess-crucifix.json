@@ -1,0 +1,16 @@
+{
+  "id": "c-recess-crucifix",
+  "attribute": "recess.bare_brick",
+  "value": "the straight-backed recess at 135 degrees has lost its marble: bare brick back wall with three tall niches, a wooden crucifix over a marble altar in the middle one",
+  "level": "documented",
+  "valid_from": 1700,
+  "valid_to": null,
+  "sources": [
+    "crucifix_2010",
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": "the text puts the chapel between the tomb of Raphael and the last niche on the left",
+  "derived_from": [],
+  "note": "the year the marble went is not known"
+}

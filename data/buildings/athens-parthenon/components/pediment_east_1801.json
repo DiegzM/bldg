@@ -1,0 +1,55 @@
+{
+  "id": "pediment_east_1801",
+  "name": "East pediment corners",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      69.407,
+      0.133
+    ],
+    "b": [
+      69.407,
+      30.757
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0.36,
+    "sima": 0.44,
+    "spans": [
+      [
+        -0.7,
+        7.37
+      ],
+      [
+        25.37,
+        31.32
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1801,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment",
+    "c-explosion",
+    "c-pediment-lost",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "pediment_east_church"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "buddha_front_2023",
+  "url": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Daibutsuden_Interior_Daibutsu_01.jpg",
+  "title": "Buddha and ceiling from the front, 2023",
+  "kind": "photo",
+  "note": "Dark bronze figure, gold halo with small seated Buddhas and rays, red hooped columns and beams, lattice ceiling with white fields.",
+  "date": "2023-10-17",
+  "date_basis": "EXIF",
+  "author": "Zairon",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "353dc635cc65f226cf8f560998a0b4075579eb23601d89c1aaaa42a572df34a7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.68878,
+    "lon": 135.83986,
+    "heading_deg": 0,
+    "shows": "Buddha from the front door",
+    "approximate": true
+  }
+}

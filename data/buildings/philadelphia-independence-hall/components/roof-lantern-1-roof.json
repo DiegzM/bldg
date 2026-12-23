@@ -1,0 +1,42 @@
+{
+ "id": "roof-lantern-1-roof",
+ "name": "Roof of the glazed lantern, 1",
+ "generator": "ihall_hip",
+ "params": {
+  "ring": [
+   23.6,
+   5.2,
+   28.4,
+   8.4
+  ],
+  "eave": 17.62,
+  "top": 18.1,
+  "inner": [
+   25.15,
+   6.75,
+   26.85,
+   6.85
+  ],
+  "over": 0.3,
+  "low": 17.62,
+  "thick": 0.05
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": 1860,
+ "claims": [
+  "c-roof-lanterns",
+  "finish-roof",
+  "c-color-shingle"
+ ],
+ "finish": {
+  "claim": "finish-roof"
+ },
+ "color": {
+  "claim": "c-color-shingle"
+ }
+}

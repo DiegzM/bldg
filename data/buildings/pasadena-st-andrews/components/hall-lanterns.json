@@ -1,0 +1,55 @@
+{
+  "id": "hall-lanterns",
+  "name": "Hanging lanterns of the entrance hall",
+  "generator": "chandelier",
+  "params": {
+    "at": [
+      [
+        47.1,
+        2.134,
+        7.0
+      ],
+      [
+        47.1,
+        4.942,
+        7.0
+      ],
+      [
+        47.1,
+        7.75,
+        7.0
+      ],
+      [
+        47.1,
+        10.558,
+        7.0
+      ],
+      [
+        47.1,
+        13.366,
+        7.0
+      ]
+    ],
+    "drop": 1.9,
+    "radius": 0.3,
+    "arms": 0,
+    "tiers": 1,
+    "lantern": 0.3,
+    "lantern_height": 0.7,
+    "globe": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "color": {
+    "claim": "c-color-iron"
+  },
+  "claims": [
+    "c-hall-lamps",
+    "c-color-iron"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-grenet-store",
+  "attribute": "store.gallery",
+  "value": "wooden two-storey galleries, battlements and three eight-sided towers with dummy guns",
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "level": "documented",
+  "sources": [
+    "habs_record"
+  ],
+  "locator": "page 11",
+  "method": null,
+  "derived_from": [],
+  "note": "Honore Grenet bought it in late 1877; Hugo & Schmeltzer ran it from 1884."
+}

@@ -1,0 +1,39 @@
+{
+ "id": "east-block-1999",
+ "name": "New storey over the east hall",
+ "generator": "brt_shed",
+ "params": {
+  "w": 24.7,
+  "d": 16.0,
+  "foot": 26.0,
+  "low": 35.9,
+  "high": 36.1,
+  "nx": 14,
+  "glass": "#3d4a50",
+  "metal": "#6f7578",
+  "front": "#4a5a62",
+  "ny": 8
+ },
+ "position": [
+  12.35,
+  39.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-roof-terrace-1999",
+  "c-reopened-1999",
+  "c-finish-flat",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-flat"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

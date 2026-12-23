@@ -1,0 +1,36 @@
+{
+  "id": "restaurant-ceiling-south",
+  "name": "Dining room: ceiling",
+  "generator": "pnyc_beams",
+  "params": {
+    "x0": -6.1,
+    "y0": -15.9,
+    "x1": 6.1,
+    "y1": 15.9,
+    "z": 9.75,
+    "nx": 4,
+    "ny": 10,
+    "wide": 0.7,
+    "drop": 0.6,
+    "lid": "#b98a5e"
+  },
+  "position": [
+    140.2,
+    33.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-dining",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-dining"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-dining"
+  },
+  "note": ""
+}

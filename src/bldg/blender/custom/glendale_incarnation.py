@@ -10,7 +10,7 @@ import math
 from ..generators import arc, generator
 
 B = "glendale-incarnation"
-BASE = -0.05  # where the walls start, just under the Brand sidewalk (z 0)
+BASE = -1.4  # where the walls start: below the yard, which falls about 1.05 m behind the Brand sidewalk (z 0)
 YARD = -1.2  # where the back rooms' walls start: the yard behind lies about a meter lower
 P = 0.012  # how far trim stands proud of the face under it
 SALMON, DEEP, GREEN, IRON, GOLD = "#c08670", "#a8705c", "#5f8c7c", "#2e2a26", "#b08a3c"

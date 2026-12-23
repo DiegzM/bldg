@@ -1,0 +1,16 @@
+{
+  "id": "c-awning",
+  "attribute": "awning",
+  "value": "masts stood on 240 brackets and carried a cloth awning",
+  "level": "inferred",
+  "valid_from": 90,
+  "valid_to": null,
+  "sources": [
+    "tcn_description",
+    "tcn_general"
+  ],
+  "locator": null,
+  "method": "The sockets survive; the cloth and its ropes are not known. Drawn as masts only, or as a narrow ring of cloth.",
+  "derived_from": [],
+  "note": ""
+}

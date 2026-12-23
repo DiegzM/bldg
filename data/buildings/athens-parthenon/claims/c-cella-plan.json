@@ -1,0 +1,16 @@
+{
+  "id": "c-cella-plan",
+  "attribute": "cella.plan_m",
+  "value": "walls 21.54 wide outside, long walls 1.17 thick, end walls 2.06, cross wall 0.92; east room 29.91 x 19.20, west room 13.35 x 19.20",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl4"
+  ],
+  "locator": "p. 11-13: 98.145, 43.803, 63.01, 3.83, 6.76 and 3.025 ft",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

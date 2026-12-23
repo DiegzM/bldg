@@ -1,0 +1,17 @@
+{
+  "id": "noaa_battery",
+  "url": "https://tidesandcurrents.noaa.gov/datums.html?id=8518750",
+  "title": "NOAA tide station The Battery: datums",
+  "kind": "record",
+  "note": "Mean high water against NAVD88",
+  "date": "1983/2001",
+  "date_basis": "tidal epoch named on the page",
+  "publisher": "NOAA",
+  "archive_url": null,
+  "sha256": "82e4fee3faa332725e65b29927f4ae538e4fa53b4d74d350b965b793d54f0e7d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

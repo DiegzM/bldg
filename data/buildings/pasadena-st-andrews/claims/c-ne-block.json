@@ -1,16 +1,17 @@
 {
   "id": "c-ne-block",
-  "attribute": "north-east block.outline",
-  "value": "8.4 m by 9.9 m, walls 11.3 m",
+  "attribute": "ne_block.size_m",
+  "value": "7.7 by 8.4, gable to the north at 14.0, tall lattice windows on three sides",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "lidar_2016",
-    "la_county"
+    "maitai_piazza_2016",
+    "socal_ne_2024",
+    "lidar_2016"
   ],
   "locator": null,
-  "method": "measured from the 2016 laser scan; straight edges repeat within about 3 cm, walls under an eave within about 30 cm",
+  "method": "solved from four 2024 photos together with the 2016 laser scan (solves/outside.json); two older photos held back agree within a median 0.3 m",
   "derived_from": [],
   "note": ""
 }

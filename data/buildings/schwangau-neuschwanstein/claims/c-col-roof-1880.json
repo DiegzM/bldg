@@ -1,0 +1,16 @@
+{
+  "id": "c-col-roof-1880",
+  "attribute": "color.roof_first",
+  "value": "#7b7d80",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "johannes_1886",
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "The new roof looks light grey in the black and white photograph; a mid grey like that of the photochrom (#7d7f8a) is taken.",
+  "derived_from": [],
+  "note": ""
+}

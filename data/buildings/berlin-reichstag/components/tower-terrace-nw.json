@@ -1,0 +1,98 @@
+{
+ "id": "tower-terrace-nw",
+ "name": "Ledge at the tower's foot, north-west",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      -9.2,
+      -9.2
+     ],
+     [
+      -5.9,
+      -9.2
+     ],
+     [
+      -5.9,
+      -11.4
+     ],
+     [
+      5.9,
+      -11.4
+     ],
+     [
+      5.9,
+      -9.2
+     ],
+     [
+      9.2,
+      -9.2
+     ],
+     [
+      9.2,
+      -5.9
+     ],
+     [
+      11.4,
+      -5.9
+     ],
+     [
+      11.4,
+      5.9
+     ],
+     [
+      9.2,
+      5.9
+     ],
+     [
+      9.2,
+      8.8
+     ],
+     [
+      7.85,
+      8.8
+     ],
+     [
+      7.85,
+      -7.85
+     ],
+     [
+      -8.8,
+      -7.85
+     ],
+     [
+      -8.8,
+      -9.2
+     ]
+    ],
+    5.4,
+    5.7
+   ]
+  ]
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,121 @@
+{
+  "id": "museum_36",
+  "name": "History museum, floor 36",
+  "generator": "ring_room",
+  "params": {
+    "items": [
+      [
+        "panel",
+        9,
+        16,
+        9.12,
+        26,
+        113.388
+      ],
+      [
+        "panel",
+        25,
+        16,
+        25.12,
+        26,
+        113.388
+      ],
+      [
+        "panel",
+        12,
+        21,
+        22,
+        21.12,
+        113.388
+      ],
+      [
+        "case",
+        11,
+        18.5,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        11,
+        24,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        14,
+        18.5,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        14,
+        24,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        17,
+        18.5,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        17,
+        24,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        20,
+        18.5,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        20,
+        24,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        23,
+        18.5,
+        113.388,
+        false
+      ],
+      [
+        "case",
+        23,
+        24,
+        113.388,
+        false
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2010,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "claims": [
+    "c-museum-36",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

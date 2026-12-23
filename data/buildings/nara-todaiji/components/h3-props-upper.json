@@ -1,0 +1,52 @@
+{
+  "id": "h3-props-upper",
+  "name": "Props under the upper eaves",
+  "generator": "ndj_props",
+  "params": {
+    "posts": [
+      [
+        -27.1,
+        -23.8,
+        18.0,
+        30.2
+      ],
+      [
+        -27.1,
+        23.8,
+        18.0,
+        30.2
+      ],
+      [
+        27.1,
+        -23.8,
+        18.0,
+        30.2
+      ],
+      [
+        27.1,
+        23.8,
+        18.0,
+        30.2
+      ]
+    ],
+    "r": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": 1913,
+  "claims": [
+    "c-props",
+    "c-finish-wood",
+    "c-color-wood-out"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood-out"
+  }
+}

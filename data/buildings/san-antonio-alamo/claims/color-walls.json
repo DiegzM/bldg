@@ -1,0 +1,15 @@
+{
+  "id": "color-walls",
+  "attribute": "color.walls",
+  "value": "#d9cab2",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "photo_front_2009"
+  ],
+  "locator": null,
+  "method": "Sampled from the photo: sunlit rubble of the church front, a little darker than the sampled #e2d5c2 because the photo is in full sun.",
+  "derived_from": [],
+  "note": ""
+}

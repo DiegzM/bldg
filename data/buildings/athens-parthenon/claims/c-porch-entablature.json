@@ -1,0 +1,15 @@
+{
+  "id": "c-porch-entablature",
+  "attribute": "porches.entablature_m",
+  "value": "architrave and carved frieze together 2.057 high",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888"
+  ],
+  "locator": "6.748 ft",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-round-windows",
+  "attribute": "chapels.windows",
+  "value": "one round window in each end wall",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_street_sw_2024",
+    "fl_chestnut_2007"
+  ],
+  "locator": null,
+  "method": "the All Saints Chapel has them in its side walls",
+  "derived_from": [],
+  "note": ""
+}

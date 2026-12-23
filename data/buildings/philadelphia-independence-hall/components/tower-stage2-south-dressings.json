@@ -1,0 +1,96 @@
+{
+ "id": "tower-stage2-south-dressings",
+ "name": "Second stage, south pilasters",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   11.38,
+   -9.07
+  ],
+  "b": [
+   21.18,
+   -9.07
+  ],
+  "pilasters": [
+   [
+    0.28,
+    0.42,
+    12.9,
+    16.0,
+    0.1,
+    "doric",
+    "brick"
+   ],
+   [
+    2.42,
+    0.42,
+    12.9,
+    16.0,
+    0.1,
+    "doric",
+    "brick"
+   ],
+   [
+    7.38,
+    0.42,
+    12.9,
+    16.0,
+    0.1,
+    "doric",
+    "brick"
+   ],
+   [
+    9.52,
+    0.42,
+    12.9,
+    16.0,
+    0.1,
+    "doric",
+    "brick"
+   ]
+  ],
+  "heads": [
+   {
+    "at": 4.9,
+    "w": 1.8,
+    "sill": 13.85,
+    "head": 15.65,
+    "top": "full",
+    "arch": 0.2,
+    "ring": true,
+    "keys": 4,
+    "key_w": 0.26
+   }
+  ],
+  "gables": [
+   [
+    1.85,
+    7.95,
+    16.38,
+    1.3,
+    0.5
+   ]
+  ],
+  "stone": "#e9e6dc"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-tower-south",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

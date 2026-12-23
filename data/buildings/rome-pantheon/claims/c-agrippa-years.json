@@ -1,0 +1,16 @@
+{
+  "id": "c-agrippa-years",
+  "attribute": "agrippa.years",
+  "value": "built by Agrippa in 27 to 25 BC, damaged in 80, repaired by Domitian, burned in 110",
+  "level": "documented",
+  "valid_from": -25,
+  "valid_to": 110,
+  "sources": [
+    "wiki_fr",
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,52 @@
+{
+ "id": "dome-1999-floor",
+ "name": "Floor inside the glass dome",
+ "generator": "brt_rings",
+ "params": {
+  "items": [
+   {
+    "line": [
+     [
+      19.28,
+      29.85
+     ],
+     [
+      19.28,
+      30.46
+     ],
+     [
+      9.0,
+      30.46
+     ],
+     [
+      9.0,
+      29.85
+     ]
+    ],
+    "closed": true
+   }
+  ],
+  "n": 72
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1998,
+ "valid_to": null,
+ "claims": [
+  "c-dome-1999",
+  "c-finish-floor",
+  "c-color-terrace"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-floor"
+ },
+ "color": {
+  "claim": "c-color-terrace"
+ },
+ "note": ""
+}

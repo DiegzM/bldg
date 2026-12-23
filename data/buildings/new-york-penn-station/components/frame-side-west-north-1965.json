@@ -1,0 +1,53 @@
+{
+  "id": "frame-side-west-north-1965",
+  "name": "Bare steel frame, north side",
+  "generator": "pnyc_frame",
+  "params": {
+    "xs": [
+      2.0,
+      10.2,
+      18.4,
+      26.6,
+      34.8,
+      43.0,
+      51.2,
+      59.4,
+      67.6,
+      75.8,
+      84.0,
+      92.2
+    ],
+    "ys": [
+      2.0,
+      8.6,
+      15.4
+    ],
+    "zs": [
+      -14.4,
+      -5.2,
+      3,
+      8.5,
+      14
+    ],
+    "size": 0.5
+  },
+  "position": [
+    0.0,
+    110.2,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1965,
+  "valid_to": 1966,
+  "claims": [
+    "c-steel-date",
+    "c-gone-middle",
+    "c-gone-west",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

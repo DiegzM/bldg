@@ -1,0 +1,65 @@
+{
+  "id": "porch_columns_east",
+  "name": "East porch columns",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          63.446,
+          9.1585
+        ]
+      },
+      {
+        "at": [
+          63.446,
+          13.3495
+        ]
+      },
+      {
+        "at": [
+          63.446,
+          17.5395
+        ]
+      },
+      {
+        "at": [
+          63.446,
+          21.7305
+        ]
+      },
+      {
+        "at": [
+          63.446,
+          25.3995
+        ]
+      }
+    ],
+    "lower": 1.647,
+    "upper": 1.29,
+    "height": 10.08,
+    "echinus": 0.45,
+    "abacus": 0.32,
+    "abacus_width": 1.86,
+    "base": 2.583
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-porch-columns",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

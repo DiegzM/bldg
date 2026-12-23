@@ -1,0 +1,15 @@
+{
+  "id": "c-front-1758",
+  "attribute": "front.date",
+  "value": "1758",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_05"
+  ],
+  "locator": "date on the keystone as drawn",
+  "method": null,
+  "derived_from": [],
+  "note": "The date is carved in the keystone; the stone is worn."
+}

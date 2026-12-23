@@ -1,0 +1,83 @@
+{
+  "source": "commons_w_2011",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Side_view_of_Hagia_Sophia.JPG/1280px-Side_view_of_Hagia_Sophia.JPG",
+  "size_px": [
+    1280,
+    1829
+  ],
+  "points": [
+    {
+      "px": [
+        575.0,
+        420.0
+      ],
+      "at": [
+        -0.432,
+        0.083,
+        62.721
+      ],
+      "what": "finial tip"
+    },
+    {
+      "px": [
+        466.0,
+        612.0
+      ],
+      "at": [
+        -37.841,
+        10.24,
+        34.359
+      ],
+      "what": "stair turret N"
+    },
+    {
+      "px": [
+        818.0,
+        750.0
+      ],
+      "at": [
+        -39.751,
+        0.152,
+        30.248
+      ],
+      "what": "west window crown"
+    },
+    {
+      "px": [
+        197.0,
+        633.0
+      ],
+      "at": [
+        -20.163,
+        21.375,
+        41.414
+      ],
+      "what": "dome block NW corner"
+    },
+    {
+      "px": [
+        545.0,
+        903.0
+      ],
+      "at": [
+        -61.582,
+        12.383,
+        19.196
+      ],
+      "what": "pier N2 north-top"
+    },
+    {
+      "px": [
+        675.0,
+        908.0
+      ],
+      "at": [
+        -61.574,
+        9.823,
+        19.198
+      ],
+      "what": "pier N2 south-top"
+    }
+  ],
+  "note": "Points on the axis of a minaret or turret are moved to its near side along the line of sight."
+}

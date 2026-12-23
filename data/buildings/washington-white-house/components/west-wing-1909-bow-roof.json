@@ -1,0 +1,44 @@
+{
+ "id": "west-wing-1909-bow-roof",
+ "name": "Roof of the first Oval Office",
+ "generator": "wh_shell",
+ "params": {
+  "center": [
+   -69.25,
+   -21.82
+  ],
+  "rx": 4.42,
+  "ry": 4.42,
+  "rings": [
+   [
+    1,
+    7.41
+   ],
+   [
+    1,
+    7.47
+   ],
+   [
+    0.02,
+    7.9
+   ]
+  ],
+  "turn0": 212,
+  "turn1": 328,
+  "sides": 10
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1909,
+ "valid_to": 1934,
+ "claims": [
+  "c-west-wing-1909",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

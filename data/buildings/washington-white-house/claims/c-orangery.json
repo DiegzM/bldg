@@ -1,0 +1,15 @@
+{
+  "id": "c-orangery",
+  "attribute": "orangery",
+  "value": "plant house of 1835, enlarged 1853, removed 1857 for a Treasury wing; it stood east of the area this model covers",
+  "valid_from": 1835,
+  "valid_to": 1857,
+  "level": "documented",
+  "sources": [
+    "whha_landscapes"
+  ],
+  "locator": "entries for 1835, 1853 and 1857",
+  "method": null,
+  "derived_from": [],
+  "note": "Not to be drawn: its place and shape are not known."
+}

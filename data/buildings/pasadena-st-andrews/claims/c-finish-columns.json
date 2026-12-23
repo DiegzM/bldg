@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-columns",
+  "attribute": "columns.finish",
+  "value": "faux-marble",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "parish_restoration",
+    "socal_nave_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

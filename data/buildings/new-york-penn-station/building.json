@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "id": "new-york-penn-station",
+  "name": "Pennsylvania Station (1910)",
+  "address": "Seventh to Eighth Avenue, West 31st to 33rd Street, New York, NY",
+  "type": "station",
+  "place": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "tags": [
+    "railroad",
+    "beaux-arts",
+    "roman",
+    "mckim mead and white",
+    "demolished"
+  ],
+  "also_called": [
+    "Penn Station",
+    "Pennsylvania Terminal"
+  ],
+  "summary": "The Pennsylvania Railroad's great station of 1910, by McKim, Mead & White: a granite block over two city blocks, with a waiting room like a Roman bath and a concourse of steel and glass above the tracks. It was torn down between 1963 and 1966; the protest helped bring New York's landmarks law.",
+  "status_today": "gone",
+  "ended": "Demolition began on 28 October 1963. The waiting room and the west half went in 1965 and early 1966, the Seventh Avenue front last, by late November 1966. Madison Square Garden, an office tower and the present underground station stand on the site.",
+  "location": {
+    "lat": 40.750327886,
+    "lon": -73.994584166,
+    "bearing_deg": 29.0,
+    "accuracy_m": 1.0,
+    "origin": "the south-west corner of the granite walls at Eighth Avenue and 31st Street: model (0, 0, 0)",
+    "basis": "The house lines of the block were taken from older buildings that still keep them in OpenStreetMap (both sides of 31st, 33rd, Seventh and Eighth; the streets come out 60 and 100 ft wide and the block 800 by 456 ft, as built). The engineers' paper sets the building 7 ft inside the Eighth Avenue line, 13 ft inside the 31st and 33rd Street lines and 19 ft inside the Seventh Avenue line. Laid out from Eighth Avenue, the front meets its 19 ft within 0.3 m. The bearing is the direction shared by twelve buildings and four streets, within 0.1 degree. Nothing of the building stands to check against.",
+    "sources": [
+      "osm",
+      "asce_steel",
+      "mono_plan"
+    ],
+    "elevation": {
+      "height_m": 11.7,
+      "datum": "NAVD88",
+      "accuracy_m": 0.3,
+      "level": "inferred",
+      "basis": "Lidar gives 11.61 m on the sidewalk before the middle entrance on Seventh Avenue, the level of the arcade floor. The drawings put that floor at railroad level 337.7 ft, which is 37.7 ft (11.49 m) above mean high water; high water at the Battery is 0.60 m above NAVD88 today and was about 0.27 m lower in 1905, so 11.8 m. The two differ by 0.2 m.",
+      "sources": [
+        "usgs_epqs",
+        "mono_section",
+        "asce_steel",
+        "noaa_battery"
+      ]
+    }
+  },
+  "ground": [
+    {
+      "outline": [
+        [
+          -14,
+          -14
+        ],
+        [
+          251,
+          -14
+        ],
+        [
+          251,
+          142
+        ],
+        [
+          -14,
+          142
+        ]
+      ],
+      "points": [
+        [
+          -9,
+          -9,
+          -2.4
+        ],
+        [
+          40,
+          -9,
+          -2.1
+        ],
+        [
+          80,
+          -9,
+          -1.85
+        ],
+        [
+          115,
+          -9,
+          -1.55
+        ],
+        [
+          160,
+          -9,
+          -1.2
+        ],
+        [
+          200,
+          -9,
+          -0.9
+        ],
+        [
+          246,
+          -9,
+          -0.6
+        ],
+        [
+          -9,
+          63.8,
+          -2.0
+        ],
+        [
+          246,
+          63.8,
+          -0.05
+        ],
+        [
+          -9,
+          137,
+          -1.45
+        ],
+        [
+          40,
+          137,
+          -1.2
+        ],
+        [
+          80,
+          137,
+          -1.0
+        ],
+        [
+          115,
+          137,
+          -0.8
+        ],
+        [
+          160,
+          137,
+          -0.45
+        ],
+        [
+          200,
+          137,
+          -0.1
+        ],
+        [
+          246,
+          137,
+          0.15
+        ]
+      ],
+      "blend_m": 15,
+      "claim": "c-ground-street"
+    }
+  ],
+  "not_confused_with": [
+    {
+      "name": "Pennsylvania Station (today)",
+      "address": "same site, below Madison Square Garden",
+      "why": "the underground station rebuilt from 1966; only the tracks and platforms go back to 1910"
+    },
+    {
+      "name": "Moynihan Train Hall / James A. Farley Building",
+      "address": "421 Eighth Avenue",
+      "why": "the old General Post Office across Eighth Avenue, by the same architects, still standing"
+    },
+    {
+      "name": "Pennsylvania Station",
+      "address": "Newark, New Jersey; Baltimore, Maryland",
+      "why": "other stations of the same railroad with the same name"
+    },
+    {
+      "name": "Grand Central Terminal",
+      "address": "89 East 42nd Street",
+      "why": "the rival railroad's station of 1913, still standing"
+    }
+  ],
+  "orientation": "front faces east-southeast, to Seventh Avenue",
+  "seen_from": "north-east",
+  "interior": {
+    "eye": [
+      115.2,
+      30,
+      -3.4
+    ],
+    "target": [
+      115.2,
+      75,
+      12
+    ],
+    "walk": [
+      [
+        104.5,
+        33
+      ],
+      [
+        126,
+        95
+      ]
+    ],
+    "ceiling": 34,
+    "roofless": [
+      {
+        "valid_from": 1965,
+        "valid_to": 1967,
+        "claim": "c-roofless-1965"
+      }
+    ]
+  },
+  "history": [
+    {
+      "year": 1904,
+      "text": "Digging for the terminal begins after some 500 houses are cleared.",
+      "sources": [
+        "prr_booklet",
+        "hatos"
+      ]
+    },
+    {
+      "year": 1907,
+      "text": "The first steel goes up in May.",
+      "sources": [
+        "asce_steel"
+      ]
+    },
+    {
+      "year": 1909,
+      "text": "Granite walls stand by May and the steel frame is finished in September.",
+      "sources": [
+        "bain_1909",
+        "asce_steel"
+      ]
+    },
+    {
+      "year": 1910,
+      "text": "Long Island trains start on 8 September, the whole station opens on 27 November.",
+      "sources": [
+        "wiki_station"
+      ]
+    },
+    {
+      "year": 1942,
+      "text": "War-time crowds; escalators already run in the great stair.",
+      "sources": [
+        "fsa_escalator"
+      ]
+    },
+    {
+      "year": 1956,
+      "text": "A folded steel and aluminum canopy goes up over a new ticket counter in the waiting room.",
+      "sources": [
+        "wiki_tichy",
+        "habs_05"
+      ]
+    },
+    {
+      "year": 1962,
+      "text": "The Historic American Buildings Survey photographs the station.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1963,
+      "text": "Demolition begins on 28 October while trains keep running below.",
+      "sources": [
+        "wiki_station",
+        "hatos"
+      ]
+    },
+    {
+      "year": 1965,
+      "text": "The waiting room is stripped to its steel, which is cut up from December.",
+      "sources": [
+        "hatos"
+      ]
+    },
+    {
+      "year": 1966,
+      "text": "The last statues leave the Seventh Avenue front in July; the last stones go by late November.",
+      "sources": [
+        "hatos"
+      ]
+    },
+    {
+      "year": 1966,
+      "text": "Eagles, a clock group and columns were given away: eagles to Philadelphia's Market Street Bridge, Long Island and elsewhere, the clock figures to a fountain in Kansas City and to the Brooklyn Museum.",
+      "sources": [
+        "wiki_station"
+      ]
+    }
+  ],
+  "notes": "Scope below ground: the model draws the rail bed, platforms, stairs and exit concourse only under the building's own walls and ends them with it in 1967. In fact tracks and platforms ran on under the streets and are still in use, much rebuilt, together with a few stairs and fragments. Today's station and Madison Square Garden are not modeled. The sculpture is drawn as plain stand-ins and the wall maps as plain fields.",
+  "open_questions": [
+    "Which month did the concourse roof come down? The finding aid and McGrath's pictures give 1965 only as the likeliest year.",
+    "When exactly were the escalators put in (between 1914 and 1942) ? The ticket canopy is dated 1956 from a later article only.",
+    "How high were the concourse vaults? No section of the concourse was found; the height here comes from photographs.",
+    "Was the concourse glass painted for the war-time blackout, and for how long? A later text says the skylights were tarred over; the pictures of August 1942 and of 1962 show clear glass. Not drawn.",
+    "How high did the edges of the ticket canopy hang? Its outline here is good to about 2 m."
+  ],
+  "searched": [
+    {
+      "where": "web search",
+      "query": "blackout paint on the concourse glass; date of the escalators; clamshell canopy",
+      "result": "one later text on tarred skylights, the canopy dated 1956; no date for the escalators",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Columbia University digital collections (dlc.library.columbia.edu)",
+      "query": "McKim, Mead & White drawings and photographs of the station",
+      "result": "the site refused automated access; not used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Library of Congress web pages",
+      "query": "HABS NY-5471",
+      "result": "item page refused one reader; the library's public data link worked",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Internet Archive",
+      "query": "Monograph of McKim, Mead & White; New York tunnel extension",
+      "result": "plates 300-310 and ASCE Transactions vol. 69 found",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Internet Archive and the Monograph",
+      "query": "section or elevation of the concourse",
+      "result": "none found; plate 302 cuts the waiting room only",
+      "date": "2026-12-22"
+    }
+  ]
+}

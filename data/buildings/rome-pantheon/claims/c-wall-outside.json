@@ -1,0 +1,16 @@
+{
+  "id": "c-wall-outside",
+  "attribute": "rotunda.outer_radius_m",
+  "value": 28.06,
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "desgodetz_front"
+  ],
+  "locator": "diameter 56.12 m at the ground, 55.77 m at the top",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-col-sandstone",
+  "attribute": "color.sandstone",
+  "value": "#966753",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "gate_south_2014"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: lit wall of the gate, set by comparing the model with the photo in the viewer",
+  "derived_from": [],
+  "note": ""
+}

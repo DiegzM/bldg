@@ -1,0 +1,16 @@
+{
+  "id": "c-scaffold",
+  "attribute": "scaffold",
+  "value": "timber scaffolds of posts, rails and diagonal braces round walls under construction",
+  "valid_from": 1873,
+  "valid_to": 1892,
+  "level": "documented",
+  "sources": [
+    "schradler_1870s",
+    "johannes_1886"
+  ],
+  "locator": "whole picture",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

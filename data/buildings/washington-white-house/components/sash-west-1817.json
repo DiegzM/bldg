@@ -1,0 +1,121 @@
+{
+ "id": "sash-west-1817",
+ "name": "Sash windows, west",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   0,
+   26.05
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "openings": [
+   {
+    "at": 23.12,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 18.67,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 7.44,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 3.1,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 23.12,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 18.67,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 7.44,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 3.1,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   }
+  ],
+  "deep": 0.24
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "ring1-south",
+  "name": "Outer wall, fallen part",
+  "generator": "colos_facade",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "storeys": [
+      {
+        "z0": 0,
+        "z1": 10.6,
+        "r": 2.1,
+        "spring": 4.95,
+        "order": "tuscan",
+        "radius": 0.475,
+        "ent": 1.8,
+        "out": 0.75,
+        "bays": [
+          37,
+          83
+        ]
+      },
+      {
+        "z0": 10.6,
+        "z1": 22.65,
+        "foot": 2.15,
+        "r": 2.1,
+        "spring": 17.1,
+        "order": "ionic",
+        "radius": 0.475,
+        "ent": 1.95,
+        "out": 0.8,
+        "bays": [
+          37,
+          83
+        ]
+      },
+      {
+        "z0": 22.65,
+        "z1": 34.3,
+        "foot": 1.65,
+        "r": 2.1,
+        "spring": 28.65,
+        "order": "corinthian",
+        "radius": 0.475,
+        "ent": 1.9,
+        "out": 0.85,
+        "bays": [
+          37,
+          83
+        ]
+      }
+    ],
+    "depth": 2.65,
+    "own": [
+      false,
+      false
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "valid_to": 1349,
+  "claims": [
+    "c-facade-storeys",
+    "c-orders",
+    "c-plan",
+    "c-fall-south",
+    "c-fin-travertine",
+    "c-col-travertine-new"
+  ],
+  "finish": {
+    "claim": "c-fin-travertine"
+  },
+  "color": {
+    "claim": "c-col-travertine-new"
+  }
+}

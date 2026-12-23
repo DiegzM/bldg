@@ -1,0 +1,104 @@
+{
+  "id": "apse-vault",
+  "name": "Half dome of the apse",
+  "generator": "hsoph_apse",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "outside": [
+      [
+        39.1,
+        -7.55
+      ],
+      [
+        39.4,
+        -7.5
+      ],
+      [
+        44.7,
+        -2.7
+      ],
+      [
+        44.7,
+        2.7
+      ],
+      [
+        39.4,
+        7.5
+      ],
+      [
+        39.1,
+        7.55
+      ]
+    ],
+    "tiers": [
+      [
+        7.2,
+        13.6,
+        2.9,
+        [
+          -48,
+          0,
+          48
+        ]
+      ],
+      [
+        15.3,
+        20.8,
+        2.9,
+        [
+          -48,
+          0,
+          48
+        ]
+      ]
+    ],
+    "dome_windows": [
+      26.3,
+      27.8,
+      1.6,
+      [
+        -60,
+        -30,
+        0,
+        30,
+        60
+      ]
+    ],
+    "part": "vault"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-mosaic"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-apse",
+    "c-fin-mosaic",
+    "c-col-gold"
+  ]
+}

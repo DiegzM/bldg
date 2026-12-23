@@ -1,0 +1,26 @@
+{
+  "id": "dome-statue",
+  "name": "Statue of Freedom, simplified",
+  "generator": "uscap_freedom",
+  "params": {
+    "x": 0,
+    "y": 0,
+    "z": 81.7,
+    "h": 6.0,
+    "turn": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-iron-built",
+    "c-color-statue"
+  ],
+  "color": {
+    "claim": "c-color-statue"
+  }
+}

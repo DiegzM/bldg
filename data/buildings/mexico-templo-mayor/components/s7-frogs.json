@@ -1,0 +1,46 @@
+{
+  "id": "s7-frogs",
+  "name": "Stage VII, frogs (stand-ins)",
+  "generator": "tmay_figures",
+  "params": {
+    "items": [
+      {
+        "kind": "frog",
+        "at": [
+          -53.2,
+          8.85,
+          2.4
+        ],
+        "size": 0.9,
+        "turn": 180,
+        "color": "#2f7fae",
+        "tone": "#ece7da"
+      },
+      {
+        "kind": "frog",
+        "at": [
+          -53.2,
+          12.25,
+          2.4
+        ],
+        "size": 0.9,
+        "turn": 180,
+        "color": "#2f7fae",
+        "tone": "#ece7da"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1502,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage7-date",
+    "c-plan-7",
+    "c-recon-vi-vii",
+    "c-color-north"
+  ]
+}

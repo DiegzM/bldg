@@ -1,0 +1,17 @@
+{
+  "id": "c-waiting-ends",
+  "attribute": "waiting_room.ends",
+  "value": "screens of six Ionic columns 9.14 m high with stairs down",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_room_detail",
+    "mono_plan",
+    "asce_gibbs"
+  ],
+  "locator": "plate 310 (30 ft); plate 300; ASCE p. 250",
+  "method": "Height written; places read off the plan",
+  "derived_from": [],
+  "note": ""
+}

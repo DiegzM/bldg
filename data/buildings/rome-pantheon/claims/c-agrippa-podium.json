@@ -1,0 +1,16 @@
+{
+  "id": "c-agrippa-podium",
+  "attribute": "agrippa.podium",
+  "value": "podium 43.2 wide and 2.25 high facing north, two stairs of 11 steps 7.4 wide and 3.9 deep at the ends of the front",
+  "level": "documented",
+  "valid_from": -25,
+  "valid_to": 110,
+  "sources": [
+    "podium_1997",
+    "wiki_fr"
+  ],
+  "locator": "plan with scale; Construction",
+  "method": null,
+  "derived_from": [],
+  "note": "its top lay about 2.15 m below the present porch floor; the model stands it on its own ground at height 0"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-standing-ranges",
+  "attribute": "outer_wall.standing",
+  "value": "ancient arches XXIII to LIV of the outer wall stand on the north side (bays 4 to 36 of the model, among them the two walled up by Stern, with the unnumbered north entrance)",
+  "level": "documented",
+  "valid_from": 1349,
+  "valid_to": null,
+  "sources": [
+    "tcn_description",
+    "boeri_sheet",
+    "drone_above_2021",
+    "drone_north_2021"
+  ],
+  "locator": "surviving arches",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

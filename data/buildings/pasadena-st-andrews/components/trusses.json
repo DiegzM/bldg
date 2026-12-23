@@ -1,20 +1,36 @@
 {
   "id": "trusses",
-  "name": "Roof trusses and ceiling",
-  "generator": "trusses",
+  "name": "Open roof beams of the nave",
+  "generator": "nave_trusses",
   "params": {
-    "span": 14.3,
-    "height": 3.6,
-    "count": 14,
-    "spacing": 3.46,
-    "boards": true
+    "xs": [
+      2.625,
+      5.8,
+      8.975,
+      12.15,
+      15.325,
+      18.5,
+      21.675,
+      24.85,
+      28.025,
+      31.2,
+      34.375,
+      37.55,
+      40.725,
+      43.9,
+      47.075
+    ],
+    "y0": 0.7,
+    "y1": 14.8,
+    "beam": 18.4,
+    "wall_top": 19.64,
+    "ridge": 22.52
   },
   "position": [
-    1.9,
-    0.6,
-    18.0
+    0,
+    0,
+    0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
@@ -24,12 +40,8 @@
     "claim": "c-color-wood"
   },
   "claims": [
-    "c-built",
     "c-trusses",
-    "c-nave-pitch",
     "c-finish-wood",
     "c-color-wood"
-  ],
-  "replaces": null,
-  "note": ""
+  ]
 }

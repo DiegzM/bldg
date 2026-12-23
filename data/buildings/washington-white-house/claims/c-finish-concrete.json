@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-concrete",
+  "attribute": "finish.concrete",
+  "value": "concrete",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ballroom_2026_10"
+  ],
+  "locator": null,
+  "method": "raw concrete seen in the 2026 photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,56 @@
+{
+  "id": "roof_transept",
+  "name": "Lead roof of the transept",
+  "generator": "ndame_lead_roofs",
+  "params": {
+    "items": [
+      {
+        "from": [
+          71.1,
+          -24.8
+        ],
+        "to": [
+          71.1,
+          24.8
+        ],
+        "half": 8.6,
+        "z": 34.12,
+        "ridge": 44.0
+      },
+      {
+        "from": [
+          63.4,
+          0
+        ],
+        "to": [
+          78.5,
+          0
+        ],
+        "half": 8.15,
+        "z": 34.12,
+        "ridge": 44.0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "valid_to": 2019,
+  "replaces": "roof_transept_first",
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "claims": [
+    "c-roof-size",
+    "c-transept-fronts",
+    "c-fire-2019",
+    "c-finish-roof",
+    "c-color-roof"
+  ]
+}

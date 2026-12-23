@@ -1,0 +1,15 @@
+{
+  "id": "c-doors-narthex",
+  "attribute": "doors.narthex",
+  "value": "five doors from outer to inner narthex",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_plan_140"
+  ],
+  "locator": null,
+  "method": "centers and frame widths measured on the plan, about 0.2 m",
+  "derived_from": [],
+  "note": ""
+}

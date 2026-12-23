@@ -1,0 +1,335 @@
+{
+  "source": "alinari_5817",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Colis%C3%A9e_ou_Amphith%C3%A9%C3%A2tre_Flavien_-_%28It.I.A.a.97%29_-_%28It.I.A.a.97%29.jpg/1280px-Colis%C3%A9e_ou_Amphith%C3%A9%C3%A2tre_Flavien_-_%28It.I.A.a.97%29_-_%28It.I.A.a.97%29.jpg",
+  "size_px": [
+    1280,
+    1003
+  ],
+  "points": [
+    {
+      "px": [
+        392.5,
+        426.9
+      ],
+      "at": [
+        -80.22,
+        -5.35,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 41"
+    },
+    {
+      "px": [
+        436.2,
+        425.6
+      ],
+      "at": [
+        -79.38,
+        -10.65,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 42"
+    },
+    {
+      "px": [
+        480.0,
+        427.5
+      ],
+      "at": [
+        -78.0,
+        -15.86,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 43"
+    },
+    {
+      "px": [
+        526.2,
+        424.4
+      ],
+      "at": [
+        -76.09,
+        -20.94,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 44"
+    },
+    {
+      "px": [
+        611.2,
+        425.6
+      ],
+      "at": [
+        -70.78,
+        -30.57,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 46"
+    },
+    {
+      "px": [
+        661.2,
+        427.5
+      ],
+      "at": [
+        -67.45,
+        -35.05,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 47"
+    },
+    {
+      "px": [
+        705.0,
+        423.1
+      ],
+      "at": [
+        -63.71,
+        -39.26,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 48"
+    },
+    {
+      "px": [
+        746.2,
+        421.2
+      ],
+      "at": [
+        -59.61,
+        -43.19,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 49"
+    },
+    {
+      "px": [
+        786.2,
+        421.2
+      ],
+      "at": [
+        -55.17,
+        -46.81,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 50"
+    },
+    {
+      "px": [
+        824.4,
+        422.5
+      ],
+      "at": [
+        -50.44,
+        -50.12,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 51"
+    },
+    {
+      "px": [
+        860.6,
+        420.6
+      ],
+      "at": [
+        -45.45,
+        -53.09,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 52"
+    },
+    {
+      "px": [
+        918.8,
+        418.1
+      ],
+      "at": [
+        -34.83,
+        -58.02,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 54"
+    },
+    {
+      "px": [
+        964.4,
+        413.8
+      ],
+      "at": [
+        -23.56,
+        -61.56,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 56"
+    },
+    {
+      "px": [
+        995.0,
+        410.0
+      ],
+      "at": [
+        -11.88,
+        -63.69,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 58"
+    },
+    {
+      "px": [
+        438.1,
+        526.9
+      ],
+      "at": [
+        -79.38,
+        -10.65,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 42"
+    },
+    {
+      "px": [
+        481.9,
+        524.4
+      ],
+      "at": [
+        -78.0,
+        -15.86,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 43"
+    },
+    {
+      "px": [
+        526.2,
+        525.6
+      ],
+      "at": [
+        -76.09,
+        -20.94,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 44"
+    },
+    {
+      "px": [
+        661.2,
+        523.8
+      ],
+      "at": [
+        -67.45,
+        -35.05,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 47"
+    },
+    {
+      "px": [
+        705.0,
+        522.5
+      ],
+      "at": [
+        -63.71,
+        -39.26,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 48"
+    },
+    {
+      "px": [
+        745.0,
+        520.0
+      ],
+      "at": [
+        -59.61,
+        -43.19,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 49"
+    },
+    {
+      "px": [
+        785.0,
+        517.5
+      ],
+      "at": [
+        -55.17,
+        -46.81,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 50"
+    },
+    {
+      "px": [
+        824.4,
+        515.0
+      ],
+      "at": [
+        -50.44,
+        -50.12,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 51"
+    },
+    {
+      "px": [
+        859.4,
+        511.9
+      ],
+      "at": [
+        -45.45,
+        -53.09,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 52"
+    },
+    {
+      "px": [
+        918.8,
+        505.6
+      ],
+      "at": [
+        -34.83,
+        -58.02,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 54"
+    },
+    {
+      "px": [
+        964.4,
+        499.4
+      ],
+      "at": [
+        -23.56,
+        -61.56,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 56"
+    },
+    {
+      "px": [
+        689.4,
+        282
+      ],
+      "at": [
+        87.31,
+        23.66,
+        48.6
+      ],
+      "what": "east end of the top storey, seen from inside"
+    },
+    {
+      "px": [
+        150,
+        183.7
+      ],
+      "at": [
+        -89.72,
+        22.08,
+        48.8
+      ],
+      "what": "west end of the top storey"
+    }
+  ],
+  "year": 1880
+}

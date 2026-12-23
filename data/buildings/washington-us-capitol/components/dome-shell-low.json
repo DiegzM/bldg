@@ -1,0 +1,47 @@
+{
+  "id": "dome-shell-low",
+  "name": "Lower part of the shell, first year",
+  "generator": "uscap_shell",
+  "params": {
+    "line": [
+      [
+        13.8,
+        52.5
+      ],
+      [
+        13.65,
+        53.8
+      ],
+      [
+        13.3,
+        55.1
+      ],
+      [
+        13.0,
+        56.2
+      ],
+      [
+        12.6,
+        57.2
+      ]
+    ],
+    "n": 72,
+    "tile": 1,
+    "open": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1862,
+  "valid_to": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-spire-1859-form",
+  "attribute": "spire.form",
+  "value": "octagon with two open storeys, gables and a needle, and 16 copper statues stepping up the four roof valleys",
+  "level": "documented",
+  "valid_from": 1859,
+  "valid_to": null,
+  "sources": [
+    "fr_fleche",
+    "vld_fleche",
+    "loc_apse"
+  ],
+  "locator": "section on the new spire",
+  "method": null,
+  "derived_from": [],
+  "note": "Built from February to August 1859."
+}

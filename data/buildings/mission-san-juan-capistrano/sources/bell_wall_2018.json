@@ -1,0 +1,25 @@
+{
+  "id": "bell_wall_2018",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_Bell_Wall_and_The_Great_Stone_Church.jpg",
+  "title": "Bell wall and stone church photo: 2018",
+  "kind": "photo",
+  "note": "",
+  "date": "2018-09-11",
+  "date_basis": "date in the photo file",
+  "author": "Buaberry",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d9ca58ee0c01de94bd9e17665dadaa7bc22e5393f0ecf1812f7cc9e0d6d8ffaa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 346,
+    "shows": "bell wall, west nave bay, worn adobe on the east wall",
+    "approximate": true
+  }
+}

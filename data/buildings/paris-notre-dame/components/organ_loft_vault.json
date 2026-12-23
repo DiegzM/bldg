@@ -1,0 +1,56 @@
+{
+  "id": "organ_loft_vault",
+  "name": "Vault under the organ loft",
+  "generator": "ndame_vaults",
+  "params": {
+    "cells": [
+      {
+        "pts": [
+          [
+            6.0,
+            -6.4
+          ],
+          [
+            15.3,
+            -6.4
+          ],
+          [
+            15.3,
+            6.4
+          ],
+          [
+            6.0,
+            6.4
+          ]
+        ],
+        "edge": [
+          13.2,
+          15.6,
+          13.2,
+          15.6
+        ]
+      }
+    ],
+    "spring": 8.2,
+    "crown": 15.9,
+    "n": 5,
+    "rib": [
+      0.34,
+      0.34
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-west-gallery",
+    "c-plan-west",
+    "c-color-stone"
+  ]
+}

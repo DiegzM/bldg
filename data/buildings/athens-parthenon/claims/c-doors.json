@@ -1,0 +1,16 @@
+{
+  "id": "c-doors",
+  "attribute": "doors.size_m",
+  "value": "4.92 wide and about 10 high, in both end walls",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "dooge_1909",
+    "penrose_1888"
+  ],
+  "locator": "D'Ooge p. 133; Penrose p. 10 note",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

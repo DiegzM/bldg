@@ -1,0 +1,19 @@
+{
+  "id": "c-canopy-1956",
+  "attribute": "ticket_canopy",
+  "value": "low folded canopy of steel and aluminum over a zigzag ticket counter, hung by cables from the tall columns; main shell about 16 x 28 m on the west half of the room",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wiki_tichy",
+    "habs_05",
+    "habs_record",
+    "wiki_station",
+    "mcgrath"
+  ],
+  "locator": "HABS photo 5",
+  "method": "Year 1956 from the article on its designer, which cites a magazine of October 1956. Place read from HABS photo 5 with its fitted camera (5 px); heights of the edges are assumed, so the plan is good to about 2 m",
+  "derived_from": [],
+  "note": ""
+}

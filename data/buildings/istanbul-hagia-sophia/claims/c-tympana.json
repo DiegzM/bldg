@@ -1,0 +1,15 @@
+{
+  "id": "c-tympana",
+  "attribute": "side walls.windows",
+  "value": "rows of 7 recesses, 7 windows and 5 windows under the north and south arches",
+  "valid_from": 870,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009"
+  ],
+  "locator": "fig 1.5",
+  "method": "read off the printed survey section by the meter marks on its own frame, good to about 0.15 m",
+  "derived_from": [],
+  "note": "Wikipedia dates a repair of these walls to Basil I after the earthquake of 869; the year of this window pattern is not certain."
+}

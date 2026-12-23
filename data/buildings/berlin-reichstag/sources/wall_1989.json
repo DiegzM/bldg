@@ -1,0 +1,23 @@
+{
+  "id": "wall_1989",
+  "url": "https://commons.wikimedia.org/wiki/File:Mauer_hinter_Reichstag.jpg",
+  "title": "The Berlin Wall behind the Reichstag, 28 December 1989",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South-east tower and east front.",
+  "date": "1989-12-28",
+  "date_basis": "uploader, own photograph",
+  "author": "Alexander Mayer",
+  "view": {
+    "lat": 52.5177,
+    "lon": 13.3771,
+    "heading_deg": 10,
+    "shows": "south-east tower and east front",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "68a8dc1d71dea532f8facd26b706ae8e3aa90cba2573776052a348ad4ed19352",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

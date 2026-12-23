@@ -1,0 +1,15 @@
+{
+  "id": "c-opened-1886",
+  "attribute": "opened_to_visitors",
+  "value": "about six weeks after the death of the king on 13 June 1886",
+  "valid_from": 1886,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dewiki"
+  ],
+  "locator": "timeline",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

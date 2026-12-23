@@ -1,0 +1,52 @@
+{
+  "id": "great_gallery_ledge",
+  "name": "Cornice below the great gallery",
+  "generator": "ndame_moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            19.4,
+            22.3
+          ],
+          [
+            3.3,
+            22.3
+          ],
+          [
+            3.3,
+            -22.0
+          ],
+          [
+            19.4,
+            -22.0
+          ]
+        ],
+        "z": 34.125,
+        "out": 1.8,
+        "h": 1.657,
+        "off": -0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

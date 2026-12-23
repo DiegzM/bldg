@@ -1,0 +1,18 @@
+{
+  "id": "c-pulpit",
+  "attribute": "pulpit",
+  "value": "Eight-sided carved pulpit with a stair and canopy on the west wall by the steps.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_14",
+    "habs_sheet_17",
+    "habs_1b_9",
+    "serra_nave_2014"
+  ],
+  "locator": "sheet 17, pulpit details",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

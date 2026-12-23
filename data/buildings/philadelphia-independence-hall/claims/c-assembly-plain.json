@@ -1,0 +1,16 @@
+{
+  "id": "c-assembly-plain",
+  "attribute": "room.assembly_plain",
+  "value": "paneling and columns removed, plain plaster, about 1816 to 1831",
+  "valid_from": 1816,
+  "valid_to": 1831,
+  "level": "inferred",
+  "sources": [
+    "nps_handbook",
+    "nps_architecture"
+  ],
+  "locator": null,
+  "method": "The texts say the paneling was taken out and replaced by plaster and paint early in the 19th century; no picture was found, so the walls are drawn plain. The year 1816 is not certain.",
+  "derived_from": [],
+  "note": "For the visit of 1824 the walls and ceiling were painted a stone color, with red and blue window drapery (not drawn)."
+}

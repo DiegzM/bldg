@@ -1,0 +1,88 @@
+{
+  "id": "house-corridor-new-base-windows",
+  "name": "New east basement windows of the corridor to the House extension",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          8.6,
+          -6.68
+        ],
+        "b": [
+          8.6,
+          6.68
+        ],
+        "openings": [
+          {
+            "at": 1.68,
+            "w": 1.5,
+            "sill": 1.9,
+            "head": 4.6,
+            "case": 0.22,
+            "clear": 0.3,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 4.98,
+            "w": 1.5,
+            "sill": 1.9,
+            "head": 4.6,
+            "case": 0.22,
+            "clear": 0.3,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 8.38,
+            "w": 1.5,
+            "sill": 1.9,
+            "head": 4.6,
+            "case": 0.22,
+            "clear": 0.3,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 11.68,
+            "w": 1.5,
+            "sill": 1.9,
+            "head": 4.6,
+            "case": 0.22,
+            "clear": 0.3,
+            "ledge": 0.18,
+            "panes": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    14.2,
+    -60.25,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-corridor-east-1960",
+    "c-corridors",
+    "c-color-marble"
+  ],
+  "replaces": "house-corridor-east-base-windows",
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

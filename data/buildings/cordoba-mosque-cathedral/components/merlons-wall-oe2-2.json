@@ -1,0 +1,31 @@
+{
+  "id": "merlons-wall-oe2-2",
+  "name": "Battlements, east wall of 833",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 1.0
+  },
+  "position": [
+    37.9,
+    -46.725,
+    10.6
+  ],
+  "rotation_deg": 90,
+  "valid_from": 833,
+  "valid_to": 987,
+  "claims": [
+    "c-years-2",
+    "c-east-wall-old",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

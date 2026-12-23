@@ -1,0 +1,30 @@
+{
+  "id": "merlons-wall-cw2-2",
+  "name": "Battlements, west wall of the courtyard, 951",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 2,
+    "h": 1.0
+  },
+  "position": [
+    -38.2,
+    39.6,
+    10.6
+  ],
+  "rotation_deg": 270,
+  "valid_from": 951,
+  "valid_to": null,
+  "claims": [
+    "c-court-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

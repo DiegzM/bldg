@@ -1,0 +1,17 @@
+{
+  "id": "c-windows-palas",
+  "attribute": "palas.windows",
+  "value": "five rows of round-arched lights in groups of one to four",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "johannes_1886",
+    "aerial_nw",
+    "court_east_gable"
+  ],
+  "locator": null,
+  "method": "Places and heights read off the fitted photographs, good to about 0.4 m.",
+  "derived_from": [],
+  "note": ""
+}

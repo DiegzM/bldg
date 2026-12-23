@@ -1,0 +1,24 @@
+{
+  "id": "tower_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Bell_tower_-_La_Mezquita_-_C%C3%B3rdoba.JPG",
+  "title": "Top of the bell tower, 2013",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Bells storey, clock storey with obelisks, round lantern, statue.",
+  "date": "2013-02-04",
+  "date_basis": "photo data on the file page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879159,
+    "lon": -4.780351,
+    "heading_deg": 3.7,
+    "shows": "tower storeys from the court",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "039cbf4f1b9c349a67d1fb708a8b60409747bce625271148085ea10f31b29531",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

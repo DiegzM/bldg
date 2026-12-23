@@ -1,0 +1,61 @@
+{
+  "id": "annex_old",
+  "name": "Low extension at the south-east, blind walls",
+  "generator": "solid_walls",
+  "params": {
+    "runs": [
+      [
+        [
+          14.0,
+          -4.0
+        ],
+        [
+          33.55,
+          -4.0
+        ]
+      ],
+      [
+        [
+          33.55,
+          -3.99
+        ],
+        [
+          33.55,
+          -0.01
+        ]
+      ],
+      [
+        [
+          13.985,
+          -0.01
+        ],
+        [
+          13.985,
+          -3.94
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 14.38
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": 2003,
+  "finish": {
+    "claim": "c-render"
+  },
+  "color": {
+    "claim": "c-render-color"
+  },
+  "claims": [
+    "c-annex",
+    "c-annex-old",
+    "c-east-year",
+    "c-render",
+    "c-render-color"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bdom_2026",
+  "url": "https://gdi.berlin.de/data/bdom/atom/388_5818.zip",
+  "title": "Surface model from air photographs (bDOM), sheet 388/5818",
+  "kind": "record",
+  "status": "ok",
+  "note": "Made from overlapping photographs, independent of the laser survey: ground at the walls 34.80 to 35.00 m.",
+  "date": "2026",
+  "date_basis": "year in the file name",
+  "publisher": "Geoportal Berlin",
+  "fail_count": 0,
+  "sha256": "8ce190c9a5c859eb3573993e096fa9513de3a97157caf67db731f704222a6331",
+  "content_type": "application/zip",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

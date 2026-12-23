@@ -1,0 +1,15 @@
+{
+  "id": "c-color-chamber",
+  "attribute": "color.chamber",
+  "value": "#9b9d9e",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "chamber_2018"
+  ],
+  "locator": null,
+  "method": "Grey panels.",
+  "derived_from": [],
+  "note": ""
+}

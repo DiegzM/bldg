@@ -1,0 +1,57 @@
+{
+  "id": "arch-painting",
+  "name": "Painted wall round the apse arch",
+  "generator": "painted_wall",
+  "params": {
+    "x": 0.705,
+    "y0": 0.72,
+    "y1": 14.78,
+    "z0": 11.7,
+    "center": 7.75,
+    "arch": [
+      5.5,
+      11.7,
+      5.5
+    ],
+    "rows": [
+      13.6,
+      15.1,
+      16.6,
+      18.1,
+      19.55
+    ],
+    "top": [
+      [
+        0.72,
+        19.6
+      ],
+      [
+        7.75,
+        22.35
+      ],
+      [
+        14.78,
+        19.6
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stencil"
+  },
+  "color": {
+    "claim": "c-color-mural"
+  },
+  "claims": [
+    "c-dome-1930",
+    "c-dome-look",
+    "c-finish-stencil",
+    "c-color-mural"
+  ]
+}

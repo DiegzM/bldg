@@ -1,0 +1,43 @@
+{
+  "id": "north_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Agra_03-2016_04_Taj_Mahal_from_Mehtab_Bagh.jpg",
+  "title": "North front from Mehtab Bagh, March 2016",
+  "kind": "photo",
+  "note": "Whole river front straight on with a long lens; three of the four minarets in scaffolding, the north-east one clear",
+  "date": "2016-03-19",
+  "date_basis": "camera date",
+  "author": "A.Savin",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 27.178389,
+    "lon": 78.042083,
+    "heading_deg": 180,
+    "shows": "north face, minarets, plinth, top of the river wall",
+    "approximate": true,
+    "model": {
+      "at": [
+        2.234,
+        424.723,
+        0.3
+      ],
+      "look": [
+        -0.108,
+        10.878,
+        36.507
+      ],
+      "fov": 10.634,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 5.0,
+      "quality": "good"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "5362d0bdb50239752f0ff50ab44692acb94d5739058966d78a7507c68b4ac06a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

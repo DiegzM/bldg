@@ -1,0 +1,16 @@
+{
+  "id": "c-color-red-inside",
+  "attribute": "color.columns_inside",
+  "value": "#8a4a3c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "buddha_front_2023",
+    "hall_panel"
+  ],
+  "locator": null,
+  "method": "set by comparing pictures of the model with the photos; the paint is faded and dusty",
+  "derived_from": [],
+  "note": ""
+}

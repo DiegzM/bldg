@@ -1,37 +1,47 @@
 {
   "id": "piazza",
-  "name": "North piazza",
+  "name": "Paved piazza",
   "generator": "garden",
   "params": {
     "items": [
       {
         "box": [
-          7.0,
-          25.4,
-          0,
-          50.4,
-          34.0,
-          0.1
+          8.2,
+          25.45,
+          -2.1,
+          50.35,
+          36.2,
+          0
         ]
       },
       {
         "box": [
-          15.9,
-          20.0,
-          0,
-          19.6,
+          15.45,
+          20.25,
+          -2.1,
+          19.75,
           25.4,
-          0.1
+          0
         ]
       },
       {
         "box": [
-          12.0,
-          34.0,
+          25.95,
+          20.25,
+          -2.1,
+          37.45,
+          25.4,
+          0
+        ]
+      },
+      {
+        "box": [
+          12,
+          34,
           0,
-          50.4,
+          50.3,
           35.1,
-          0.1
+          0.02
         ],
         "mat": "paving"
       }
@@ -40,25 +50,21 @@
   "position": [
     0,
     0,
-    0
+    2.1
   ],
-  "rotation_deg": 0,
   "valid_from": 2011,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-piazza"
+    "claim": "c-finish-brick"
   },
   "color": {
     "claim": "c-color-paving"
   },
   "feature": "terrace",
+  "replaces": "north-garden",
   "claims": [
     "c-piazza",
-    "c-piazza-layout",
-    "c-piazza-size",
-    "c-finish-piazza",
+    "c-finish-brick",
     "c-color-paving"
-  ],
-  "replaces": "north-garden",
-  "note": "Brick paving between the north chapels and the rectory, with a pale stone walk on the far side. Called Piazza San Andrea by the parish."
+  ]
 }

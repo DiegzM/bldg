@@ -1,0 +1,49 @@
+{
+  "id": "bower_gable_sides",
+  "name": "Bower: sides of the gabled bay",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        16,
+        -10.7
+      ],
+      [
+        16,
+        -9.95
+      ],
+      [
+        10.3,
+        -9.95
+      ],
+      [
+        10.3,
+        -10.7
+      ]
+    ],
+    "closed": false,
+    "skip": [
+      1
+    ],
+    "z0": -3,
+    "z1": 13.1
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

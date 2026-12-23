@@ -1,0 +1,15 @@
+{
+  "id": "wp_parthenon",
+  "url": "https://en.wikipedia.org/wiki/Parthenon",
+  "title": "Wikipedia: Parthenon",
+  "kind": "text",
+  "note": "Overview with dates and references; quotes Chatziaslani on what fell in 1687.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "c0f9117333f504fbf8439abb6cd94afb3b9a80fe7c4b36a73c084ebabbd5ad35",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

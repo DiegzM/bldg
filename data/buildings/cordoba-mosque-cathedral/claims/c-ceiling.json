@@ -1,0 +1,17 @@
+{
+  "id": "c-ceiling",
+  "attribute": "ceiling.wood",
+  "value": "flat ceiling of painted boards on beams 21 by 27 cm set 90 cm apart; replaced by vaults in the early 1700s; built again in al-Hakam’s hall by Velázquez Bosco and later in the first two halls",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "cabanero_2001",
+    "arq256_cathedral",
+    "chapter_history"
+  ],
+  "locator": null,
+  "method": "the article measured old beams of al-Hakam’s hall; the same form is taken for the other halls; the years 1910 and 1975 for the new ceilings are the middle of what the texts allow",
+  "derived_from": [],
+  "note": ""
+}

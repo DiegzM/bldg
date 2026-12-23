@@ -1,0 +1,16 @@
+{
+  "id": "c-stairs",
+  "attribute": "stairs.layout",
+  "value": "two flights side by side, a balustrade at each side and a pair in the middle",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982",
+    "museum_model"
+  ],
+  "locator": "",
+  "method": "Read on the excavators' plan, whose 2 m grid gives 0.150 m per pixel; the Stage IVb front reads 59.85 m against 59.83 m published. The surviving flights of Stages II, III and IV all show it. Slope about 52 degrees, risers about 0.26 m.",
+  "derived_from": [],
+  "note": ""
+}

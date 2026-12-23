@@ -1,0 +1,17 @@
+{
+  "id": "c-ornament-removed",
+  "attribute": "dates.ornament_removed",
+  "value": "1956-1964: tower parapets, figures and much carved ornament taken off",
+  "valid_from": 1961,
+  "valid_to": null,
+  "level": "bracketed",
+  "sources": [
+    "bt_baumgarten",
+    "ruin_no_dome",
+    "nodome_1964"
+  ],
+  "locator": null,
+  "method": "Tower parapets still stand in the pictures of the 1950s and are gone in May 1964.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,35 @@
+{
+ "id": "side-mid-shield-n",
+ "name": "Side pavilion coat of arms, north",
+ "generator": "brt_shields",
+ "params": {
+  "items": [
+   [
+    26.6,
+    -0.75,
+    16.25,
+    1.3,
+    1.6,
+    0
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "A plain boss in place of the carved arms."
+}

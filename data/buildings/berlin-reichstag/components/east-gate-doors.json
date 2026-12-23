@@ -1,0 +1,79 @@
+{
+ "id": "east-gate-doors",
+ "name": "Arched doors under the portico",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -14.9,
+     -43.2
+    ],
+    "b": [
+     14.9,
+     -43.2
+    ],
+    "openings": [
+     {
+      "at": 6.78,
+      "w": 2.7,
+      "sill": 0.95,
+      "head": 8.2,
+      "top": "round",
+      "panes": [
+       2,
+       4
+      ]
+     },
+     {
+      "at": 14.9,
+      "w": 2.7,
+      "sill": 0.95,
+      "head": 8.2,
+      "top": "round",
+      "panes": [
+       2,
+       4
+      ]
+     },
+     {
+      "at": 23.02,
+      "w": 2.7,
+      "sill": 0.95,
+      "head": 8.2,
+      "top": "round",
+      "panes": [
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": -0.15,
+  "tone": "trim",
+  "glass": "#1f1c1a"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-opened-1894",
+  "c-finish-wood",
+  "c-color-wood"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-wood"
+ },
+ "color": {
+  "claim": "c-color-wood"
+ },
+ "note": ""
+}

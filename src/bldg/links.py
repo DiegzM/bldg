@@ -5,10 +5,11 @@ import http.client
 import ipaddress
 import re
 import socket
+import ssl
 import time
 import urllib.error
 import urllib.request
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse, urlunparse
 
 AGENT = "bldg-check-links/1.0"
 MAGIC = ((b"%PDF", "application/pdf"), (b"\xff\xd8\xff", "image/jpeg"), (b"\x89PNG", "image/png"),
@@ -18,6 +19,8 @@ NEEDS_JS = re.compile(r"not a bot|checking your browser|(enable|requires?|activa
 LOGIN = re.compile(r"^\s*(sign|log)[ -]?in\b|login required", re.I)
 # "404 West Alamo St" is an address, not an error
 MISSING = re.compile(r"\b404\b(?! +([NSEW]\b|north|south|east|west|\w+ (st|street|ave|avenue|rd|road)\b))|(page|item|file|record) (was |is |could )?(not|cannot|can't) (be )?found|^\s*not found", re.I)
+
+INCOMPLETE_CHAIN = (20, 21)  # OpenSSL: the issuer's certificate is not here. An expired or wrong certificate stays an error
 
 
 def sniff(body):
@@ -48,6 +51,8 @@ def classify(code, body):
         return "blocked", "captcha or bot wall"
     if code >= 400:
         return "suspect", f"HTTP {code}"
+    if code == 202 and not body:  # how a web firewall answers a script it wants to test
+        return "blocked", "bot check (HTTP 202 with no page)"
     if not body:
         return "suspect", "empty response"
     if html and LOGIN.search(title):
@@ -57,6 +62,14 @@ def classify(code, body):
     if html and len(text) < 40:
         return "needs_browser", "page is empty without JavaScript"
     return "ok", f"loads (HTTP {code})"
+
+
+def ascii_url(url):
+    """The address as a browser sends it: accented letters in the path as %XX and in the host as xn--. %XX already there stays."""
+    parts = urlparse(url)
+    host = parts.netloc if parts.netloc.isascii() else parts.netloc.encode("idna").decode()
+    keep = "%/:=&?~#+!$,;'@()*[]"
+    return urlunparse(parts._replace(netloc=host, path=quote(parts.path, keep), params=quote(parts.params, keep), query=quote(parts.query, keep), fragment=""))
 
 
 def public_host(url):
@@ -86,6 +99,7 @@ OPENER = urllib.request.build_opener(_PublicRedirects)
 
 def fetch(url, tries=2):
     """Return (http code, body), following redirects. Raises OSError if nothing answers or the address is not public."""
+    url = ascii_url(url)
     public_host(url)
     request = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "*/*"})
     for attempt in range(tries):
@@ -110,6 +124,9 @@ def check(source, today=None, fetcher=fetch):
         status, reason = classify(code, body)
     except (OSError, ValueError, http.client.HTTPException) as e:
         body, status, reason = b"", "suspect", f"could not connect: {e}"
+        cause = getattr(e, "reason", e)
+        if isinstance(cause, ssl.SSLCertVerificationError) and cause.verify_code in INCOMPLETE_CHAIN:
+            status, reason = "needs_browser", "the server leaves out part of its certificate, which browsers fill in: open it in a real browser"
     if status == "suspect":
         counted_today = source.get("fail_count") and str(source.get("last_checked") or "").startswith(today)
         source["fail_count"] = (source.get("fail_count") or 0) + (0 if counted_today else 1)

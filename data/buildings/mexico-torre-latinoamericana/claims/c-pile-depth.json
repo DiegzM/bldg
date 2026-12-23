@@ -1,0 +1,17 @@
+{
+  "id": "c-pile-depth",
+  "attribute": "piles.depth_m",
+  "value": "33 to 34 below the street, in the first firm sand",
+  "level": "documented",
+  "valid_from": 1949,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986",
+    "chilango_70",
+    "paper_1956"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

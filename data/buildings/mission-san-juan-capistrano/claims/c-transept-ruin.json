@@ -1,0 +1,18 @@
+{
+  "id": "c-transept-ruin",
+  "attribute": "transept.ruin",
+  "value": "The transept domes had fallen by the 1880s; walls stand 7.7 to 13 m high, stepping up to the sanctuary.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "savage_1880s",
+    "chs_717",
+    "chs_715",
+    "habs_1a_8"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Two accounts put the fall in the 1860s, during a failed repair; 1862 is a chosen middle year."
+}

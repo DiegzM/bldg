@@ -1,0 +1,16 @@
+{
+  "id": "c-dining",
+  "attribute": "dining_rooms.size",
+  "value": "two rooms, 33 x 13 m, 9.75 m high",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "asce_gibbs"
+  ],
+  "locator": "ASCE p. 252 (32 ft high)",
+  "method": "Height written, plan scaled",
+  "derived_from": [],
+  "note": ""
+}

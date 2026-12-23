@@ -1,0 +1,20 @@
+{
+  "id": "c-apse-cross",
+  "attribute": "roof.apse_cross",
+  "value": "a tall cross at the east end of the choir roof, tip about 50 m",
+  "level": "inferred",
+  "valid_from": 1650,
+  "valid_to": null,
+  "sources": [
+    "silvestre_1650",
+    "quinet_1855",
+    "loc_south",
+    "loc_southwest",
+    "fl_apse_2013",
+    "aerial_1955_se"
+  ],
+  "locator": null,
+  "method": "on a print of about 1650, on a photo of about 1855 and on every later view of that side; height scaled on the postcard of the south side",
+  "derived_from": [],
+  "note": "It may be much older. The plate of 1853 leaves it out. Lost in 2019, put back in 2024."
+}

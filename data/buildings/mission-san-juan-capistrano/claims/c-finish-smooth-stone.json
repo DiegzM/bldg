@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-smooth-stone",
+  "attribute": "finish.font",
+  "value": "plaster",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_19"
+  ],
+  "locator": null,
+  "method": "The font is drawn as smooth stone.",
+  "derived_from": [],
+  "note": ""
+}

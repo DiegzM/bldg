@@ -1,0 +1,33 @@
+{
+  "id": "hall",
+  "name": "Entrance hall from the avenue to the courtyard",
+  "generator": "entrance_hall",
+  "params": {
+    "x0": 3.96,
+    "y0": 14.25,
+    "x1": 30.68,
+    "y1": 19.1,
+    "ceiling": 3.75
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "claims": [
+    "c-hall",
+    "c-hall-finish",
+    "c-hall-ceiling",
+    "c-elevators",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

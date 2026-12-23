@@ -1,0 +1,35 @@
+{
+  "id": "chapel-roof-1896",
+  "name": "Serra chapel, roof of 1896",
+  "generator": "tile_roof",
+  "params": {
+    "gable_color": "#c2ab88",
+    "length": 49.65,
+    "span": 8.18,
+    "rise": 1.415,
+    "eave": 0.6,
+    "rake": [
+      0.2,
+      0.25
+    ]
+  },
+  "position": [
+    -15.482,
+    64.41,
+    5.85
+  ],
+  "valid_from": 1896,
+  "valid_to": 1922,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

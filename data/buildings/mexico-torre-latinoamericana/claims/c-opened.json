@@ -1,0 +1,17 @@
+{
+  "id": "c-opened",
+  "attribute": "opened",
+  "value": "30 April 1956",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es",
+    "chilango_70"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

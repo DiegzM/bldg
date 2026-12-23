@@ -1,0 +1,46 @@
+{
+ "id": "fan-east-1817",
+ "name": "Fan window, east",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   51.24,
+   0
+  ],
+  "b": [
+   51.24,
+   26.05
+  ],
+  "openings": [
+   {
+    "at": 13.03,
+    "w": 3.9,
+    "sill": 10.5,
+    "head": 13.3,
+    "top": "round",
+    "panes": [
+     5,
+     2
+    ],
+    "fan": 14,
+    "meet": 9
+   }
+  ],
+  "deep": 0.24,
+  "frame": 0.11
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

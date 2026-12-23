@@ -1,0 +1,46 @@
+{
+  "id": "house-entablature",
+  "name": "The House extension, entablature",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 17.0,
+    "height": 2.15,
+    "depth": 0.9,
+    "path": [
+      [
+        -36.2,
+        -21.75
+      ],
+      [
+        36.6,
+        -21.75
+      ],
+      [
+        36.6,
+        21.75
+      ],
+      [
+        -36.2,
+        21.75
+      ]
+    ],
+    "closed": true,
+    "face": 0.26,
+    "back": 0.02,
+    "blocks": 1.05
+  },
+  "position": [
+    0,
+    -88.7,
+    0
+  ],
+  "valid_from": 1857,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

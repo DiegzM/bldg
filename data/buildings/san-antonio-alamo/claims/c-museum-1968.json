@@ -1,0 +1,15 @@
+{
+  "id": "c-museum-1968",
+  "attribute": "barrack.roof_1968",
+  "value": "flat roof put on for the museum in 1968; open to the sky before that",
+  "valid_from": 1968,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "current_2019"
+  ],
+  "locator": "text on the ruin and its roof",
+  "method": "one careful but private history blog says so; the photos of 1936 agree that it was roofless",
+  "derived_from": [],
+  "note": ""
+}

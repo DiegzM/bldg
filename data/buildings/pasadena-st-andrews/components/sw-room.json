@@ -1,20 +1,86 @@
 {
   "id": "sw-room",
-  "name": "South-west room",
-  "generator": "volume",
+  "name": "Small room at the south-west corner",
+  "generator": "masonry",
   "params": {
-    "width": 8.7,
-    "depth": 3.5,
-    "height": 4.5,
-    "rise": 0.5,
-    "high": "N"
+    "runs": [
+      {
+        "a": [
+          -10.7,
+          -3.4
+        ],
+        "b": [
+          -6.31,
+          -3.4
+        ],
+        "t": 0.3,
+        "top": [
+          [
+            0,
+            4.2
+          ],
+          [
+            4.39,
+            4.89
+          ]
+        ],
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.2,
+            "w": 0.9,
+            "sill": 2.0,
+            "head": 3.3,
+            "top": "flat",
+            "fill": "glass"
+          }
+        ]
+      },
+      {
+        "a": [
+          -6.31,
+          0
+        ],
+        "b": [
+          -10.7,
+          0
+        ],
+        "t": 0.3,
+        "top": [
+          [
+            0,
+            4.89
+          ],
+          [
+            4.39,
+            4.2
+          ]
+        ],
+        "z0": 0,
+        "openings": []
+      },
+      {
+        "a": [
+          -10.7,
+          -0.01
+        ],
+        "b": [
+          -10.7,
+          -3.39
+        ],
+        "t": 0.3,
+        "top": 4.2,
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
   },
   "position": [
-    1.7,
-    -8,
+    0,
+    0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
@@ -25,10 +91,8 @@
   },
   "claims": [
     "c-built",
-    "c-sw",
+    "c-apse-rooms",
     "c-finish-walls",
     "c-color-walls"
-  ],
-  "replaces": null,
-  "note": ""
+  ]
 }

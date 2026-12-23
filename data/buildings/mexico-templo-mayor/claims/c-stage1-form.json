@@ -1,0 +1,15 @@
+{
+  "id": "c-stage1-form",
+  "attribute": "stage 1.form",
+  "value": "small stone and earth platform with one shrine",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "Pits and tunnels inside Stage II met only a shrine floor and an image like a chacmool. Size, walls and roof are filler.",
+  "derived_from": [],
+  "note": ""
+}

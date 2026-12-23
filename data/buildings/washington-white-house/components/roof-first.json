@@ -1,0 +1,49 @@
+{
+ "id": "roof-first",
+ "name": "Hipped slate roof",
+ "generator": "wh_roof",
+ "params": {
+  "rings": [
+   [
+    1.4,
+    1.45,
+    49.85,
+    24.8,
+    16.58
+   ],
+   [
+    1.4,
+    1.45,
+    49.85,
+    24.8,
+    16.9
+   ],
+   [
+    10.1,
+    10.1,
+    41.0,
+    16.3,
+    20.3
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-roof-old",
+  "c-main-size",
+  "c-finish-roof-old",
+  "c-color-roof"
+ ],
+ "finish": {
+  "claim": "c-finish-roof-old"
+ },
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

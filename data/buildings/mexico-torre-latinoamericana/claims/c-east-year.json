@@ -1,0 +1,16 @@
+{
+  "id": "c-east-year",
+  "attribute": "east_side.opened",
+  "value": "after December 2002, by October 2010",
+  "level": "bracketed",
+  "valid_from": 2002,
+  "valid_to": 2010,
+  "sources": [
+    "universal_2002",
+    "commons_courtyard_2010"
+  ],
+  "locator": "2002 article: the wall will come down; 2010 photo: glazing in place",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn at 2003, the year the article gives for the works"
+}

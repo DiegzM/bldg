@@ -1,0 +1,13 @@
+{
+  "id": "c-fin-earth",
+  "attribute": "finish.earth",
+  "value": "stucco",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Trodden earth; the plainest fine texture in the list.",
+  "derived_from": [],
+  "note": ""
+}

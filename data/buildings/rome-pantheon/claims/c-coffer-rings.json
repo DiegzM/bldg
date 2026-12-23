@@ -1,0 +1,16 @@
+{
+  "id": "c-coffer-rings",
+  "attribute": "dome.coffer_rings",
+  "value": "rings seen from the center of the sphere: 3.3 to 13.2, 15.6 to 25.3, 27.8 to 36.9, 39.1 to 47.6 and 49.7 to 56.6 degrees above level; ribs about 1 m wide at the bottom",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_cross",
+    "coffers_2017"
+  ],
+  "locator": null,
+  "method": "heights read off plate XI at its own scale and turned into angles; the last ring ends where the scan has the plain zone begin",
+  "derived_from": [],
+  "note": ""
+}

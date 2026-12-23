@@ -1,0 +1,71 @@
+{
+  "source": "fl_apse_2013",
+  "image": "https://live.staticflickr.com/65535/28988329494_23067c097f_b.jpg",
+  "size_px": [
+    1024,
+    769
+  ],
+  "points": [
+    {
+      "px": [
+        545.0,
+        268.0
+      ],
+      "at": [
+        111.0,
+        0.0,
+        44.6
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        296.0,
+        334.0
+      ],
+      "at": [
+        16.9,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SE"
+    },
+    {
+      "px": [
+        422.0,
+        334.0
+      ],
+      "at": [
+        16.9,
+        -7.2,
+        67.3
+      ],
+      "what": "S tower NE"
+    },
+    {
+      "px": [
+        694.0,
+        330.0
+      ],
+      "at": [
+        16.9,
+        20.9,
+        67.3
+      ],
+      "what": "N tower NE"
+    },
+    {
+      "px": [
+        189.0,
+        310.0
+      ],
+      "at": [
+        79.2,
+        -25.0,
+        51.6
+      ],
+      "what": "SE pinnacle"
+    }
+  ],
+  "note": "Pairs at the sizes the model uses; the free answer is in solves/."
+}

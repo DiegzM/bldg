@@ -1,0 +1,35 @@
+{
+  "id": "roof-gal-w",
+  "name": "Roof of the west gallery",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "rise": 2.1,
+    "eave": 0.0,
+    "z": 7.95,
+    "width": 5.55,
+    "length": 59.0,
+    "ends": [
+      true,
+      false
+    ]
+  },
+  "position": [
+    -36.75,
+    0.05,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": null,
+  "claims": [
+    "c-galleries",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

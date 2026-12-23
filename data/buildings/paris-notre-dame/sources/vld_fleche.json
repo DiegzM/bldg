@@ -1,0 +1,18 @@
+{
+  "id": "vld_fleche",
+  "url": "https://fr.wikisource.org/wiki/Dictionnaire_raisonn%C3%A9_de_l%E2%80%99architecture_fran%C3%A7aise_du_XIe_au_XVIe_si%C3%A8cle/Fl%C3%A8che",
+  "title": "Viollet-le-Duc, Dictionnaire: Flèche",
+  "kind": "text",
+  "note": "The old timber spire and the new one: octagons standing on the four crossing piers, top 96 m over the nave floor, 16 copper statues.",
+  "archive_url": null,
+  "sha256": "e21a26f0f4b3329b8d79a8a129834db00d36c8eb4159e3ce84c4111b1d0b4231",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1861",
+  "date_basis": "volume 5 of the work; it mentions a storm of February 1860",
+  "author": "E. Viollet-le-Duc",
+  "publisher": "Wikisource"
+}

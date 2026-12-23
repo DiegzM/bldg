@@ -1,0 +1,83 @@
+{
+  "id": "h3-lower-eaves-new-n",
+  "name": "Eaves of the lower roof, back",
+  "generator": "ndj_eaves",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        37.31,
+        34.04
+      ],
+      "top": [
+        21.85,
+        18.58
+      ],
+      "z": [
+        15.8,
+        22.8
+      ],
+      "sag": 0.25,
+      "corner": [
+        1.3,
+        13,
+        2.2
+      ],
+      "out": 0.6,
+      "gap": [
+        -5.0,
+        5.0
+      ],
+      "kara": {
+        "at": 0,
+        "w": 17.5,
+        "z": 19.5,
+        "rise": 3.8,
+        "flat": 0.8,
+        "full": 1.3
+      }
+    },
+    "wall": [
+      28.51,
+      25.24
+    ],
+    "to": [
+      21.9,
+      18.65
+    ],
+    "rows": 8,
+    "sides": "N",
+    "rafter": [
+      0.19,
+      0.24
+    ],
+    "spacing": 0.62,
+    "fan": 5,
+    "cols": 28,
+    "thick": 0.2,
+    "board": 0.3,
+    "edge": "#d9b45a"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1913,
+  "valid_to": null,
+  "claims": [
+    "c-roof-3",
+    "c-eaves-3",
+    "c-levels-3",
+    "c-eave-gold",
+    "c-color-gold",
+    "c-color-wood-out"
+  ],
+  "replaces": "h3-lower-eaves-old-n",
+  "color": {
+    "claim": "c-color-wood-out"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-passage-1807",
+  "attribute": "built.passage",
+  "value": "Passage of rough boards between the wings; raised to two storeys in 1810; burned 1814",
+  "valid_from": 1807,
+  "valid_to": 1814,
+  "level": "documented",
+  "sources": [
+    "allen_02",
+    "brown_latrobe"
+  ],
+  "locator": "chapter 2; plate 56 and its note",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

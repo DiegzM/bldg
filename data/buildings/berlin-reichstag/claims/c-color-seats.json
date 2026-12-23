@@ -1,0 +1,15 @@
+{
+  "id": "c-color-seats",
+  "attribute": "color.seats",
+  "value": "#3b3fa0",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "chamber_2018"
+  ],
+  "locator": null,
+  "method": "Purple-blue chairs.",
+  "derived_from": [],
+  "note": ""
+}

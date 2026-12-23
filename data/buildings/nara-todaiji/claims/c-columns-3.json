@@ -1,0 +1,19 @@
+{
+  "id": "c-columns-3",
+  "attribute": "columns.today",
+  "value": "60 round columns about 1.45 m thick, each a core with planks bound round it by iron hoops; four are left out where the Buddha sits",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bunka_156975",
+    "wiki_hall",
+    "wiki_beams"
+  ],
+  "locator": null,
+  "method": "thickness 1.4 m or more is stated; the count is the 8 by 8 grid less the four middle crossings, which the two long beams bridge",
+  "derived_from": [
+    "c-bays-3"
+  ],
+  "note": ""
+}

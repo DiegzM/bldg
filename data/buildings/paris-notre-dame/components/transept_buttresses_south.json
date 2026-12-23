@@ -1,0 +1,72 @@
+{
+  "id": "transept_buttresses_south",
+  "name": "South front buttresses",
+  "generator": "ndame_buttresses",
+  "params": {
+    "items": [
+      [
+        63.2,
+        -25.4,
+        -90
+      ],
+      [
+        79.4,
+        -25.4,
+        -90
+      ]
+    ],
+    "t": 1.9,
+    "pier": [
+      [
+        0,
+        0
+      ],
+      [
+        1.5,
+        0
+      ],
+      [
+        1.5,
+        12.6
+      ],
+      [
+        1.2,
+        13.4
+      ],
+      [
+        1.2,
+        27.0
+      ],
+      [
+        0.95,
+        28.0
+      ],
+      [
+        0.95,
+        33.6
+      ],
+      [
+        0,
+        34.5
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

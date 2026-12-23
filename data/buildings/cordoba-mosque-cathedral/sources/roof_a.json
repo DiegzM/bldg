@@ -1,0 +1,44 @@
+{
+  "id": "roof_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Erst_von_oben_er%C3%B6ffnet_sich_das_wahre_Ausma%C3%9F_der_Mezquita._-_panoramio.jpg",
+  "title": "Roofs from the bell tower, 2015: hall, choir and crossing",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Aisle gables, court front with the Palmas block, choir roof and crossing from the north.",
+  "date": "2015-06-13",
+  "date_basis": "file page",
+  "author": "Martin Furtschegger",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879542,
+    "lon": -4.78032,
+    "heading_deg": 135.7,
+    "shows": "roofs, choir and crossing from the north",
+    "approximate": true,
+    "model": {
+      "at": [
+        -4.055,
+        52.203,
+        42.0
+      ],
+      "look": [
+        11.706,
+        -13.748,
+        16.085
+      ],
+      "fov": 43.0,
+      "roll_deg": -7.233,
+      "size_px": [
+        1280,
+        719
+      ],
+      "residual_px": 4.9,
+      "quality": "good"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "27442e42c3e4dd99b8d0069b0884b605861eea93b2de3a8660a59097163b687d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

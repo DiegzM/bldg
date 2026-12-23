@@ -1,0 +1,17 @@
+{
+  "id": "c-terrace",
+  "attribute": "street.terrace",
+  "value": "raised stone terrace with steps along the west gates of al-Hakam’s hall",
+  "valid_from": 1500,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_b",
+    "west_c",
+    "west_old"
+  ],
+  "locator": null,
+  "method": "seen on photos since about 1900; the year 1500 is a guess, its age is not known",
+  "derived_from": [],
+  "note": ""
+}

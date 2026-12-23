@@ -1,0 +1,16 @@
+{
+  "id": "c-color-rotunda-dome",
+  "attribute": "color.inner_dome",
+  "value": "#e6d8b4",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "rotunda_up_2024",
+    "rotunda_2024"
+  ],
+  "locator": null,
+  "method": "Cream paint, warm in the lamp light.",
+  "derived_from": [],
+  "note": ""
+}

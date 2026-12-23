@@ -1,0 +1,58 @@
+{
+  "id": "arcade-nave-s",
+  "name": "Great columns, south side",
+  "generator": "hsoph_arcade",
+  "params": {
+    "runs": [
+      [
+        [
+          10.9,
+          -16.5
+        ],
+        [
+          -10.9,
+          -16.5
+        ]
+      ]
+    ],
+    "z0": 0,
+    "height": 10.7,
+    "top": 13.66,
+    "bays": 5,
+    "radius": 0.525,
+    "thickness": 1.4,
+    "stops": [
+      0.0,
+      3.8,
+      8.5,
+      13.2,
+      17.9,
+      21.8
+    ],
+    "rise": 1.5,
+    "shafts": [
+      "#4a5d4c"
+    ],
+    "inlay": "+#6e3f3b"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-arcades",
+    "c-col-verde",
+    "c-levels",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

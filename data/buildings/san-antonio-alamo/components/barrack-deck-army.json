@@ -1,0 +1,44 @@
+{
+  "id": "barrack-deck-army",
+  "name": "Upper floor of the Army store",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.93,
+        1.09,
+        3.02,
+        5.23,
+        36.42,
+        3.2
+      ],
+      [
+        0.93,
+        37.33,
+        3.02,
+        5.23,
+        57.41,
+        3.2
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1913,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-wood"
+  },
+  "claims": [
+    "c-convento-army",
+    "finish-wood",
+    "color-wood"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-blackout",
+  "attribute": "concourse.glass_blackout",
+  "value": "glass painted or tarred dark in the war, from about 1942",
+  "valid_from": 1942,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "untapped_blackout",
+    "habs_08",
+    "mcgrath"
+  ],
+  "locator": "gallery page 5",
+  "method": "Only a later text says so. The photographs of 1962 show the concourse glass clear and bright, so it was not left dark everywhere; not drawn, only told in the history",
+  "derived_from": [],
+  "note": ""
+}

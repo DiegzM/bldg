@@ -1,0 +1,16 @@
+{
+  "id": "c-floor-height",
+  "attribute": "tower.storey_height_m",
+  "value": 3.204,
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "commons_south_drone_2024"
+  ],
+  "locator": null,
+  "method": "24 storeys counted between two solved levels",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,59 @@
+{
+  "id": "palas_stair_bay_roof_first",
+  "name": "North stair bay: tall hipped roof, first sheets",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        -9.7,
+        4.2
+      ],
+      [
+        -9.7,
+        14.1
+      ],
+      [
+        -16.4,
+        14.1
+      ],
+      [
+        -16.4,
+        4.2
+      ]
+    ],
+    "ridge": [
+      [
+        -13.05,
+        4.2
+      ],
+      [
+        -13.05,
+        10.9
+      ]
+    ],
+    "z": 25.3,
+    "top": 32.7,
+    "over": 0.35,
+    "flare": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof-1880"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof-1880"
+  ],
+  "valid_to": 1950
+}

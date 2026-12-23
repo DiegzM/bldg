@@ -1,0 +1,16 @@
+{
+  "id": "c-convento-two-storey",
+  "attribute": "convento.two_storeys",
+  "value": "two storeys with arched galleries on the court",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record",
+    "northwall_report"
+  ],
+  "locator": "Morfi's visit of 1777; history of the north wall report",
+  "method": null,
+  "derived_from": [],
+  "note": "Built up between about 1744 and 1777."
+}

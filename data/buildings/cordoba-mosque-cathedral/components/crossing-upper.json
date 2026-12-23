@@ -1,0 +1,44 @@
+{
+  "id": "crossing-upper",
+  "name": "Crossing, upper storey of the drum and roof",
+  "generator": "mqc_drum",
+  "params": {
+    "half": 7.4,
+    "z0": 31.0,
+    "z1": 34.5,
+    "rise": 5.3,
+    "over": 0.45,
+    "trim": "#9a4a38",
+    "windows": {
+      "n": 2,
+      "w": 0.45,
+      "sill": 32.0,
+      "head": 33.7,
+      "shape": "flat",
+      "plain": 1
+    },
+    "band": 0.3,
+    "neck": {
+      "h": 2.5,
+      "ball": 0.62,
+      "cross": 1.5
+    },
+    "roof": "#4c4a48"
+  },
+  "position": [
+    31.25,
+    -49.0,
+    0
+  ],
+  "valid_from": 1598,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-color-yellow"
+  ],
+  "color": {
+    "claim": "c-color-yellow"
+  }
+}

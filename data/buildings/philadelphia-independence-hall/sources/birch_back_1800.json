@@ -1,0 +1,25 @@
+{
+  "id": "birch_back_1800",
+  "url": "https://www.loc.gov/pictures/item/2010646072/",
+  "title": "Birch engraving: Back of the State House",
+  "kind": "drawing",
+  "note": "west clock case, tower with low hip roof and thin spire, bell turret",
+  "date": "1800",
+  "date_basis": "date on the print; this copy is an 1840 restrike",
+  "author": "William Birch & Son",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9482,
+    "lon": -75.1508,
+    "heading_deg": 50,
+    "shows": "south and west sides from the garden",
+    "approximate": true
+  }
+}

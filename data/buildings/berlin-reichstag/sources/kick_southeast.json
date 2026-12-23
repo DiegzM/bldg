@@ -1,0 +1,47 @@
+{
+  "id": "kick_southeast",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_Berlin_Architekt_Wallot_Dresden,_Tafel_41,_Kick_Jahrgang_II.jpg",
+  "title": "Reichstagsgebäude in Berlin, plate 41 of Moderne Neubauten, year II",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South-east corner tower with the south and east fronts.",
+  "date": "1895",
+  "date_basis": "mark of 1895 in the picture corner",
+  "publisher": "Wilhelm Kick, Stuttgart",
+  "view": {
+    "lat": 52.517591,
+    "lon": 13.377303,
+    "heading_deg": 319.7,
+    "shows": "south and east fronts, dome",
+    "approximate": false,
+    "model": {
+      "at": [
+        111.781,
+        81.435,
+        1.8
+      ],
+      "look": [
+        57.751,
+        35.566,
+        1.8
+      ],
+      "fov": 58.037,
+      "shift": [
+        0.0,
+        0.2551
+      ],
+      "roll_deg": 0.683,
+      "size_px": [
+        2671,
+        2073
+      ],
+      "residual_px": 6.4,
+      "quality": "good"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "be91aa21b4233985d3069d68b51913973fc8f8288dc0f88296d6d0057fc72e8e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

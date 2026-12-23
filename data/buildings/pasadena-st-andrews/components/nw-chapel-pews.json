@@ -1,148 +1,45 @@
 {
   "id": "nw-chapel-pews",
-  "name": "North-west chapel pews",
-  "generator": "fittings",
+  "name": "Pews of the chapel in the north-west wing",
+  "generator": "nave_pews",
   "params": {
-    "items": [
-      {
-        "box": [
-          -5.1,
-          23.0,
-          0.2,
-          -0.7,
-          23.45,
-          0.62
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      },
-      {
-        "box": [
-          -5.1,
-          23.4,
-          0.62,
-          -0.7,
-          23.5,
-          1.05
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      },
-      {
-        "box": [
-          -5.1,
-          23.0,
-          0.2,
-          -5.02,
-          23.5,
-          1.0
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      },
-      {
-        "box": [
-          -0.7799999999999999,
-          23.0,
-          0.2,
-          -0.7,
-          23.5,
-          1.0
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      },
-      {
-        "box": [
-          1.1,
-          23.0,
-          0.2,
-          5.5,
-          23.45,
-          0.62
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      },
-      {
-        "box": [
-          1.1,
-          23.4,
-          0.62,
-          5.5,
-          23.5,
-          1.05
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      },
-      {
-        "box": [
-          1.1,
-          23.0,
-          0.2,
-          1.1800000000000002,
-          23.5,
-          1.0
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      },
-      {
-        "box": [
-          5.42,
-          23.0,
-          0.2,
-          5.5,
-          23.5,
-          1.0
-        ],
-        "repeat": [
-          12,
-          0,
-          1.05
-        ]
-      }
-    ]
+    "xs": [
+      -1.2,
+      -0.24,
+      0.72,
+      1.68,
+      2.64,
+      3.6,
+      4.56
+    ],
+    "blocks": [
+      [
+        21.9,
+        25.9
+      ],
+      [
+        27.5,
+        31.5
+      ]
+    ],
+    "z": 1.407
   },
   "position": [
     0,
     0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
-  "replaces": null,
-  "note": "",
-  "claims": [
-    "c-built",
-    "c-color-nw-wood",
-    "c-nw-chapel",
-    "c-nw-chapel-look"
-  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
   "color": {
-    "claim": "c-color-nw-wood"
-  }
+    "claim": "c-color-pews"
+  },
+  "claims": [
+    "c-nw-inside",
+    "c-finish-wood",
+    "c-color-pews"
+  ]
 }

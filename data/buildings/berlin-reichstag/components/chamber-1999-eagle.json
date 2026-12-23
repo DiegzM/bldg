@@ -1,0 +1,30 @@
+{
+ "id": "chamber-1999-eagle",
+ "name": "Federal eagle",
+ "generator": "brt_spread",
+ "params": {
+  "w": 8.5,
+  "h": 6.8,
+  "x": 0,
+  "y": 12.1,
+  "z": 14.0
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-chamber-1999",
+  "c-reopened-1999",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": "A flat stand-in in outline, in the size of the real one, hung a little lower so that the first view shows it."
+}

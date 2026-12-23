@@ -1,0 +1,16 @@
+{
+  "id": "c-dormers",
+  "attribute": "palas.dormers",
+  "value": "small gabled dormers in two rows",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "aerial_nw",
+    "johannes_1886"
+  ],
+  "locator": "roof",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

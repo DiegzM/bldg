@@ -1,0 +1,24 @@
+{
+  "id": "hall_old",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba._La_Mezquita_LCCN2017660381.jpg",
+  "title": "Inside the hall, about 1890",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Aisles with plaster vaults and white cross arches still in place; stone slab floor.",
+  "date": "1890",
+  "date_basis": "library record",
+  "author": "Photoglob Co.",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878916,
+    "lon": -4.779969,
+    "heading_deg": 150.6,
+    "shows": "column forest",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "944fe1d146cd423ecf281ebfe5e1f16d0bdfc6fc6f41f8f5219bc5e0a45ee779",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

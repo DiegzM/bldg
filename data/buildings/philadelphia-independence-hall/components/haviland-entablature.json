@@ -1,0 +1,45 @@
+{
+ "id": "haviland-entablature",
+ "name": "Heavy Doric frieze of 1831",
+ "generator": "ihall_entablature",
+ "params": {
+  "path": [
+   [
+    19.8,
+    0.7
+   ],
+   [
+    19.8,
+    12.86
+   ],
+   [
+    31.39,
+    12.86
+   ],
+   [
+    31.39,
+    0.7
+   ]
+  ],
+  "z": 5.66,
+  "height": 1.1,
+  "depth": 0.5,
+  "triglyphs": 0.95,
+  "closed": true,
+  "back": 0.06
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1831,
+ "valid_to": 1964,
+ "claims": [
+  "c-assembly-haviland",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

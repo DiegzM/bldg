@@ -1,0 +1,15 @@
+{
+  "id": "c-sign-year",
+  "attribute": "sign.first_year",
+  "value": 1968,
+  "level": "guessed",
+  "valid_from": 1968,
+  "valid_to": null,
+  "sources": [
+    "ttu_general_view"
+  ],
+  "locator": null,
+  "method": "no photo between 1956 and the 1970s was found; set with the first clock",
+  "derived_from": [],
+  "note": ""
+}

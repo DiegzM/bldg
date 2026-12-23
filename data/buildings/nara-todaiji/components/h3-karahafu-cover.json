@@ -1,0 +1,29 @@
+{
+  "id": "h3-karahafu-cover",
+  "name": "Pointed roof over the curved gable",
+  "generator": "ndj_cover",
+  "params": {
+    "x": 0,
+    "w": 9.0,
+    "y0": -32.6,
+    "y1": -21.0,
+    "z": 19.6,
+    "rise": 5.5,
+    "t": 0.18
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1903,
+  "valid_to": 1911,
+  "claims": [
+    "c-karahafu",
+    "c-karahafu-cover",
+    "c-color-doors"
+  ],
+  "color": {
+    "claim": "c-color-doors"
+  }
+}

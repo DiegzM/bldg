@@ -1,0 +1,142 @@
+{
+ "id": "east-portico-new-e",
+ "name": "Carriage portico windows, upper windows",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -14.9,
+     -48.1
+    ],
+    "b": [
+     14.9,
+     -48.1
+    ],
+    "openings": [
+     {
+      "at": 5.03,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 6.78,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 8.53,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 13.15,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 14.9,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 16.65,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 21.27,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 23.02,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 24.77,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim",
+  "bar": 0.07,
+  "glass": "#39464a"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-rebuilt-1960s",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

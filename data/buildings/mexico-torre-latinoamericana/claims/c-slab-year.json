@@ -1,0 +1,15 @@
+{
+  "id": "c-slab-year",
+  "attribute": "floors.built",
+  "value": "1953",
+  "level": "inferred",
+  "valid_from": 1953,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": "after the steel of 1952 and before the windows",
+  "derived_from": [],
+  "note": ""
+}

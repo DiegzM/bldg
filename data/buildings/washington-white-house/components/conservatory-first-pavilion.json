@@ -1,0 +1,32 @@
+{
+ "id": "conservatory-first-pavilion",
+ "name": "Wooden conservatory, west pavilion",
+ "generator": "wh_glasshouse",
+ "params": {
+  "x0": -57.8,
+  "y0": 4.75,
+  "x1": -49.2,
+  "y1": 14.2,
+  "z0": 3.96,
+  "foot": 0.55,
+  "eave": 6.6,
+  "ridge": 10.4,
+  "step": 1.4,
+  "rows": 2,
+  "axis": "y"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1857,
+ "valid_to": 1867,
+ "claims": [
+  "c-conservatory-1857",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

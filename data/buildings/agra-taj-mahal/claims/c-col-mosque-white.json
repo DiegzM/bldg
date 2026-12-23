@@ -1,0 +1,15 @@
+{
+  "id": "c-col-mosque-white",
+  "attribute": "color.mosque_white",
+  "value": "#e0d8d2",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mosque_1976"
+  ],
+  "locator": null,
+  "method": "sampled: white marble bands and domes of the mosque",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crane",
+  "name": "Restoration crane",
+  "generator": "parth_crane",
+  "params": {
+    "x": 40,
+    "y": 15.4445,
+    "z0": 2.583,
+    "mast": 11,
+    "jib": 25,
+    "heading": 172,
+    "tail": 3.5,
+    "luff": 62,
+    "width": 1.1
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1984,
+  "valid_to": null,
+  "claims": [
+    "c-restoration-works"
+  ]
+}

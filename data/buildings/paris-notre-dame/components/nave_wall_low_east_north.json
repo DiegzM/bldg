@@ -1,0 +1,81 @@
+{
+  "id": "nave_wall_low_east_north",
+  "name": "Nave arcade and gallery, north",
+  "generator": "ndame_bays",
+  "params": {
+    "path": [
+      [
+        63.3,
+        7.5
+      ],
+      [
+        56.9,
+        7.5
+      ],
+      [
+        51.2,
+        7.5
+      ],
+      [
+        45.6,
+        7.5
+      ],
+      [
+        39.9,
+        7.5
+      ],
+      [
+        34.2,
+        7.5
+      ],
+      [
+        28.1,
+        7.5
+      ]
+    ],
+    "t": 1.2,
+    "z0": 7.0,
+    "z1": 20.4,
+    "openings": [
+      {
+        "f": 0.68,
+        "sill": 7.0,
+        "spring": 7.0,
+        "head": 10.4
+      },
+      {
+        "f": 0.7,
+        "sill": 12.2,
+        "spring": 15.9,
+        "head": 18.8,
+        "set": 0.3,
+        "sub": {
+          "n": 3,
+          "spring": 15.4,
+          "rise": 0.9,
+          "bar": 0.2
+        }
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-nave-built",
+    "c-glass-tones",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

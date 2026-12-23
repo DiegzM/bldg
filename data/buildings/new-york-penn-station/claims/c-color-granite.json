@@ -1,0 +1,17 @@
+{
+  "id": "c-color-granite",
+  "attribute": "color.walls",
+  "value": "#cbbfb3",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs",
+    "demolition_1966",
+    "mcgrath"
+  ],
+  "locator": "pink Milford granite",
+  "method": "A pale pinkish grey between the new white-looking stone of 1910 and the soot-dark stone of 1966",
+  "derived_from": [],
+  "note": ""
+}

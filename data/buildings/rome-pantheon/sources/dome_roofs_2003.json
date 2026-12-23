@@ -1,0 +1,25 @@
+{
+  "id": "dome_roofs_2003",
+  "url": "https://commons.wikimedia.org/wiki/File:Rooftops_Rome_-_290769816.jpg",
+  "title": "Dome over the roofs, 2003",
+  "kind": "photo",
+  "note": "Lead dome from outside: step rings below, smooth cap with raised seams, the stair up the side.",
+  "date": "2003-07-10",
+  "date_basis": "date on the page",
+  "author": "cogito ergo imago",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c44335daa6fdf133ee4a9e603b2359de8f4b76645874982fe787810a06eeb8d0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8995,
+    "lon": 12.4775,
+    "heading_deg": 215,
+    "shows": "dome from a roof terrace",
+    "approximate": true
+  }
+}

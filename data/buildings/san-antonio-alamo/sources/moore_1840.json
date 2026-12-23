@@ -1,0 +1,25 @@
+{
+  "id": "moore_1840",
+  "url": "https://commons.wikimedia.org/wiki/File:Alamo_drawing_by_Francis_Moore_Jr_in_1840_001.jpg",
+  "title": "Moore: the ruins",
+  "kind": "drawing",
+  "note": "two-storey end of the barrack beside the church; likely follows Maverick",
+  "date": "1840",
+  "date_basis": "Commons page",
+  "author": "Francis Moore, Jr.",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "11a0bfa617e67a46524dc1ef4415eb40b4cc2706ffef36e058776c25e960f25f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4255,
+    "lon": -98.4866,
+    "heading_deg": 40,
+    "shows": "church front and barrack",
+    "approximate": true
+  }
+}

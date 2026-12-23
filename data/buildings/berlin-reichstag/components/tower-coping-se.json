@@ -1,0 +1,54 @@
+{
+ "id": "tower-coping-se",
+ "name": "Tower parapet coping, south-east",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    -7.0,
+    -7.0
+   ],
+   [
+    7.0,
+    -7.0
+   ],
+   [
+    7.0,
+    7.0
+   ],
+   [
+    -7.0,
+    7.0
+   ]
+  ],
+  "closed": true,
+  "z": 42.85,
+  "height": 0.35,
+  "depth": 0.35,
+  "back": 0.8,
+  "parts": "coping"
+ },
+ "position": [
+  57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1892,
+ "valid_to": 1961,
+ "claims": [
+  "c-towers",
+  "c-built",
+  "c-rebuilt-1960s",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,38 @@
+{
+  "id": "west_bridge",
+  "name": "Timber bridge at the west foot, for the building works",
+  "generator": "nsw_trestle",
+  "params": {
+    "plan": [
+      -72,
+      0.8,
+      -57.5,
+      3.3
+    ],
+    "z": -3.5,
+    "feet": [
+      -24,
+      -10
+    ],
+    "bay": 3.0,
+    "rail": 0.95
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "valid_to": 1886,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-trestles",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ]
+}

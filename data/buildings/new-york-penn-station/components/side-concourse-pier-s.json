@@ -1,0 +1,42 @@
+{
+  "id": "side-concourse-pier-s",
+  "name": "Wall beside the concourse entrance, south",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      1.8,
+      0
+    ],
+    "openings": [],
+    "z0": -3.55,
+    "z1": 11.545,
+    "t": 1.3
+  },
+  "position": [
+    48.1,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sides",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

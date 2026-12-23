@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-tiles",
+  "attribute": "finish.roof",
+  "value": "clay-tile",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "read from the photos; the nearest surface in the list",
+  "derived_from": [],
+  "note": ""
+}

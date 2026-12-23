@@ -1,0 +1,49 @@
+{
+ "id": "assembly-shades-north",
+ "name": "Window shades, north",
+ "generator": "ihall_shades",
+ "params": {
+  "a": [
+   19.75,
+   12.9
+  ],
+  "b": [
+   31.43,
+   12.9
+  ],
+  "openings": [
+   {
+    "at": 3.21,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 6.72,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 10.23,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1965,
+ "valid_to": null,
+ "claims": [
+  "c-window-shades",
+  "c-color-shade"
+ ],
+ "color": {
+  "claim": "c-color-shade"
+ }
+}

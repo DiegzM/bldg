@@ -1,0 +1,16 @@
+{
+  "id": "c-attendants",
+  "attribute": "attendants",
+  "value": "two seated gilded attendants beside the Buddha, 18th century",
+  "valid_from": 1751,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "inside_2025",
+    "shimizu_kokuzo"
+  ],
+  "locator": "the study's opening pages",
+  "method": "the study says 18th century; about 7 m high, scaled on the columns in the photo; the year 1751 comes from a search result about finds inside the heads, its page could not be opened",
+  "derived_from": [],
+  "note": "Plain stand-ins. The first hall had attendants too; they are not drawn."
+}

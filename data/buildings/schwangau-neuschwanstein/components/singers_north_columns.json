@@ -1,0 +1,73 @@
+{
+  "id": "singers_north_columns",
+  "name": "Singers' Hall: columns to the corridor",
+  "generator": "nsw_columns",
+  "params": {
+    "at": [
+      [
+        -23.7,
+        2.95
+      ],
+      [
+        -21.7,
+        2.95
+      ],
+      [
+        -19.7,
+        2.95
+      ],
+      [
+        -17.7,
+        2.95
+      ],
+      [
+        -15.7,
+        2.95
+      ],
+      [
+        -13.7,
+        2.95
+      ],
+      [
+        -11.7,
+        2.95
+      ],
+      [
+        -9.7,
+        2.95
+      ],
+      [
+        -7.7,
+        2.95
+      ],
+      [
+        -5.7,
+        2.95
+      ]
+    ],
+    "z": 19.61,
+    "h": 2.39,
+    "r": 0.15,
+    "plinth": 0.3,
+    "cap": "#d8d0be"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-throne-col-red"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-marble",
+    "c-col-throne-col-red"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-inlay-plain",
+  "attribute": "inlay.drawn_as",
+  "value": "flowers and script are drawn as plain color bands and repeated shapes",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wp_koch_table"
+  ],
+  "locator": null,
+  "method": "a drawing rule: no text or flower is copied",
+  "derived_from": [],
+  "note": ""
+}

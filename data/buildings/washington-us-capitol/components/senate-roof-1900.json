@@ -1,0 +1,43 @@
+{
+  "id": "senate-roof-1900",
+  "name": "Metal roof of the Senate extension",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -35.900000000000006,
+        -21.45,
+        36.300000000000004,
+        21.45,
+        19.099999999999998
+      ],
+      [
+        -14,
+        -12.8,
+        14,
+        12.8,
+        20.549999999999997
+      ]
+    ]
+  },
+  "position": [
+    0,
+    88.7,
+    0
+  ],
+  "valid_from": 1900,
+  "valid_to": 1950,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": "senate-roof",
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  }
+}

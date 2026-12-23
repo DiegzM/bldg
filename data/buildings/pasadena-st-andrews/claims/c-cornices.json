@@ -1,0 +1,17 @@
+{
+  "id": "c-cornices",
+  "attribute": "cornices.form",
+  "value": "molded and stepped, with rows of small blocks",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "fl_detail_2009",
+    "commons_tower_2008",
+    "socal_front_high_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

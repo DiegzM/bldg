@@ -1,0 +1,94 @@
+{
+  "id": "east-arches-m",
+  "name": "Arches in the old east wall, middle",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      38.2,
+      -67.0
+    ],
+    "b": [
+      38.2,
+      -29.3
+    ],
+    "z0": -0.03,
+    "z1": 10.3,
+    "t": 1.6,
+    "openings": [
+      {
+        "at": 33.95,
+        "w": 3.928,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 29.15,
+        "w": 3.746,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 22.05,
+        "w": 4.294,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 16.45,
+        "w": 4.477,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 10.6,
+        "w": 4.568,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 4.5,
+        "w": 4.933,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      }
+    ],
+    "ends": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": 1523,
+  "claims": [
+    "c-years-4",
+    "c-east-wall-old",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

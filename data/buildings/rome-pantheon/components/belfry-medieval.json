@@ -1,0 +1,43 @@
+{
+  "id": "belfry-medieval",
+  "name": "Medieval bell tower",
+  "generator": "panth_belfry",
+  "params": {
+    "width": 5.8,
+    "depth": 5.8,
+    "height": 16.7,
+    "base": 8.9,
+    "storeys": 2,
+    "arches": 3,
+    "arch_w": 1.0,
+    "arch_h": 2.3,
+    "sill": 0.45,
+    "cornice": 0.45,
+    "reach": 0.4,
+    "cap": "pyramid",
+    "cap_height": 1.6,
+    "cross": 1.0,
+    "strips": 0.45,
+    "trim": "#8f7260",
+    "roof": "#8a7460"
+  },
+  "position": [
+    0,
+    33.6,
+    24.6
+  ],
+  "valid_from": 1270,
+  "valid_to": 1626,
+  "claims": [
+    "c-belfry",
+    "c-belfry-size",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

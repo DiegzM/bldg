@@ -1,0 +1,25 @@
+{
+  "id": "raphael_2006",
+  "url": "https://commons.wikimedia.org/wiki/File:Raphael's_grave-Rome.JPG",
+  "title": "Bust of Raphael beside the third shrine, 2006",
+  "kind": "photo",
+  "note": "Close view of the wall marbles at 112.5 degrees: veined pilaster, green strips, oval niche with a bust, smooth porphyry shrine column at the right edge.",
+  "date": "2006",
+  "date_basis": "date on the page",
+  "author": "Pe-Jo",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "43b702c418fe6edd4939221bc2bb2b345ca8bbc57067ce95ff2727dd5538d224",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89848,
+    "lon": 12.47695,
+    "heading_deg": 116,
+    "shows": "inside: wall beside the tomb of Raphael",
+    "approximate": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-walls",
+  "attribute": "finish.walls",
+  "value": "stone",
+  "level": "documented",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "columbia_descr",
+    "fr_wikipedia"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Paris limestone"
+}

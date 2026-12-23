@@ -1,0 +1,15 @@
+{
+  "id": "aoc_dome_numbers",
+  "url": "https://www.aoc.gov/dome/by-the-numbers",
+  "title": "Architect of the Capitol: the dome in numbers",
+  "kind": "text",
+  "note": "Heights above the plaza, the river and sea level; counts of columns and windows",
+  "publisher": "Architect of the Capitol",
+  "archive_url": null,
+  "sha256": "2d9bf322a8478b1752593719bc50f157cc9b4d1220f5bde594d85cf461666be3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

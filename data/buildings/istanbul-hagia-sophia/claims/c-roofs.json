@@ -1,0 +1,16 @@
+{
+  "id": "c-roofs",
+  "attribute": "roofs.shape",
+  "value": "lead laid straight on the vaults; lean-to over the galleries",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009",
+    "esri_2025"
+  ],
+  "locator": "figs 1.5 and 8.8",
+  "method": "read off the printed survey section by the meter marks on its own frame, good to about 0.15 m",
+  "derived_from": [],
+  "note": ""
+}

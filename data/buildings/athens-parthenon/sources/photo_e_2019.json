@@ -1,0 +1,25 @@
+{
+  "id": "photo_e_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:The_East_Facade_of_the_Parthenon_on_August_6,_2019.jpg",
+  "title": "Photo 2019: south-east corner, wide",
+  "kind": "photo",
+  "note": "Whole east front and south side; inner porch under scaffold; south pediment corner.",
+  "date": "2019-08-06",
+  "date_basis": "photo data",
+  "author": "George E. Koronaios",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f15dedb988acca60b56e5505ae98ec1fe340a8490bff8d9146265814f5b21fde",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9711,
+    "lon": 23.7275,
+    "heading_deg": 300,
+    "shows": "east front and south side",
+    "approximate": true
+  }
+}

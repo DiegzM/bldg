@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-rock",
+  "attribute": "ground.rock",
+  "value": "rock falls from the walls on every side: to -25 to -36 m 20 m south of the Palas, about -14 m along the north foot",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dgm1_2025",
+    "aerial_nw"
+  ],
+  "locator": null,
+  "method": "Read from the 1 m laser terrain in model axes, 1.6 to 38 m outside the walls. The survey terrain is smooth: overhangs and ledges are not in it.",
+  "derived_from": [],
+  "note": ""
+}

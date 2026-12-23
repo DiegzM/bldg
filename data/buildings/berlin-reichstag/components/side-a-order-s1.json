@@ -1,0 +1,52 @@
+{
+ "id": "side-a-order-s1",
+ "name": "Giant pilasters, south, west half",
+ "generator": "brt_pilasters",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0,
+     0.9
+    ],
+    "b": [
+     17.6,
+     0.9
+    ],
+    "at": [
+     6.6,
+     12.6
+    ]
+   }
+  ],
+  "z0": 7.8,
+  "z1": 22.9,
+  "width": 1.62,
+  "out": 0.75,
+  "order": "corinthian",
+  "fine": true
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-order",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

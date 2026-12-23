@@ -1,0 +1,16 @@
+{
+  "id": "c-front-steps",
+  "attribute": "front.steps",
+  "value": "four soapstone steps to the north door",
+  "valid_from": 1967,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09",
+    "habs_16"
+  ],
+  "locator": "plan and elevation",
+  "method": null,
+  "derived_from": [],
+  "note": "The 1966 restoration laid the entrance platforms."
+}

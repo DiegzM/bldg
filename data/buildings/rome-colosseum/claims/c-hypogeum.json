@@ -1,0 +1,18 @@
+{
+  "id": "c-hypogeum",
+  "attribute": "underground.walls",
+  "value": "walls in parallel and curved rows under the arena, floor about 5.5 m below it",
+  "level": "inferred",
+  "valid_from": 90,
+  "valid_to": null,
+  "sources": [
+    "osm_colosseum",
+    "plan_four_levels",
+    "alinari_5821",
+    "tcn_restoration"
+  ],
+  "locator": null,
+  "method": "Walls as polygons from the map; a passage there is given as six meters deep.",
+  "derived_from": [],
+  "note": ""
+}

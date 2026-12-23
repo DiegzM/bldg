@@ -1,0 +1,16 @@
+{
+  "id": "osm_acropolis",
+  "url": "https://api.openstreetmap.org/api/0.6/map?bbox=23.7232,37.9702,23.7298,37.9728",
+  "title": "OpenStreetMap: walls, cliffs and ruins of the Acropolis",
+  "kind": "map",
+  "note": "The edge of the plateau is mapped as short cliff lines all round.",
+  "date": null,
+  "date_basis": null,
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

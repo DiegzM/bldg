@@ -1,0 +1,15 @@
+{
+  "id": "c-color-soot",
+  "attribute": "color.soot",
+  "value": "#4b4540",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "munger_1814"
+  ],
+  "locator": null,
+  "method": "Black smoke marks above the windows.",
+  "derived_from": [],
+  "note": ""
+}

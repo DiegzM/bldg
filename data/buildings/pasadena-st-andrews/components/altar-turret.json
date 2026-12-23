@@ -1,0 +1,40 @@
+{
+  "id": "altar-turret",
+  "name": "Half-round turret behind the south altar",
+  "generator": "round_wall",
+  "params": {
+    "center": [
+      0,
+      -2.6
+    ],
+    "outer": [
+      2.0,
+      2.0
+    ],
+    "inner": [
+      1.6,
+      1.6
+    ],
+    "z0": 0,
+    "z1": 9.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-turret",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

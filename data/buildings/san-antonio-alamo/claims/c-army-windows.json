@@ -1,0 +1,16 @@
+{
+  "id": "c-army-windows",
+  "attribute": "church.windows",
+  "value": "square windows and the north door cut by the U.S. Army",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_03",
+    "habs_04"
+  ],
+  "locator": "notes on the sheets",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

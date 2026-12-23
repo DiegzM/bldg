@@ -1,0 +1,54 @@
+{
+ "id": "east-porch-rail",
+ "name": "East porch railing",
+ "generator": "wh_rail",
+ "params": {
+  "path": [
+   [
+    51.74,
+    3.5
+   ],
+   [
+    54.5,
+    3.5
+   ],
+   [
+    54.5,
+    9.1
+   ],
+   [
+    55.5,
+    9.1
+   ],
+   [
+    55.5,
+    16.9
+   ],
+   [
+    54.5,
+    16.9
+   ],
+   [
+    54.5,
+    22.5
+   ],
+   [
+    51.74,
+    22.5
+   ]
+  ],
+  "z": 3.86,
+  "height": 0.8,
+  "cross": 1.6
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1866,
+ "valid_to": 1902,
+ "claims": [
+  "c-east-porch-1866"
+ ]
+}

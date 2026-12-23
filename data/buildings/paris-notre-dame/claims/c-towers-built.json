@@ -1,0 +1,15 @@
+{
+  "id": "c-towers-built",
+  "attribute": "towers.built",
+  "value": "north tower 1240, south tower 1250",
+  "level": "documented",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": "Both are shown from the stage year 1245, the middle of the two."
+}

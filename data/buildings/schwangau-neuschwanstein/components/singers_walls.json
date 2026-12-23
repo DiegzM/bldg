@@ -1,0 +1,145 @@
+{
+  "id": "singers_walls",
+  "name": "Singers' Hall: walls",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -28.2,
+        -7.3
+      ],
+      [
+        -28.2,
+        2.7
+      ],
+      [
+        -1.2,
+        2.7
+      ],
+      [
+        -1.2,
+        -7.3
+      ]
+    ],
+    "skip": [
+      1
+    ],
+    "z0": 19.5,
+    "z1": 24.7,
+    "tops": {
+      "0": [
+        [
+          0,
+          24.7
+        ],
+        [
+          3.25,
+          27.9
+        ],
+        [
+          6.75,
+          27.9
+        ],
+        [
+          10,
+          24.7
+        ]
+      ],
+      "2": [
+        [
+          0,
+          24.7
+        ],
+        [
+          3.25,
+          27.9
+        ],
+        [
+          6.75,
+          27.9
+        ],
+        [
+          10,
+          24.7
+        ]
+      ]
+    },
+    "reveal": 0.35,
+    "rows": [
+      {
+        "side": 3,
+        "z": 20.9,
+        "h": 2.2,
+        "w": 0.65,
+        "n": 3,
+        "gap": 0.2,
+        "at": [
+          21.0,
+          9.7,
+          4.4
+        ],
+        "glass": "~#dfe9f2"
+      },
+      {
+        "side": 3,
+        "z": 20.9,
+        "h": 2.2,
+        "w": 0.65,
+        "n": 4,
+        "gap": 0.2,
+        "at": [
+          15.0
+        ],
+        "glass": "~#dfe9f2"
+      },
+      {
+        "side": 2,
+        "z": 21.0,
+        "h": 2.3,
+        "w": 0.85,
+        "n": 3,
+        "gap": 0.2,
+        "at": [
+          2.45
+        ],
+        "glass": "~#dfe9f2"
+      },
+      {
+        "side": 2,
+        "z": 19.62,
+        "h": 2.4,
+        "w": 1.1,
+        "n": 1,
+        "at": [
+          7.6
+        ],
+        "fill": "door",
+        "deep": 0.2,
+        "frame": [
+          0.18,
+          0.06
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-singers-wall"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-singers-paint",
+    "c-fin-plaster",
+    "c-col-singers-wall"
+  ]
+}

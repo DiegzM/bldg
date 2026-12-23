@@ -1,0 +1,45 @@
+{
+  "id": "ppmsca_1857_west",
+  "url": "https://www.loc.gov/item/2011660265/",
+  "title": "South front with the first conservatory",
+  "kind": "photo",
+  "note": "house from the south-west lawn with the wooden conservatory on the west terrace",
+  "date": "1857",
+  "date_basis": "library date",
+  "author": "Lewis E. Walker (attributed)",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8965,
+    "lon": -77.0369,
+    "heading_deg": 10,
+    "shows": "south front, west part, and the conservatory",
+    "approximate": true,
+    "model": {
+      "at": [
+        50.462,
+        -121.572,
+        0.3
+      ],
+      "look": [
+        -6.117,
+        -10.624,
+        12.194
+      ],
+      "fov": 25.925,
+      "roll_deg": 1.043,
+      "size_px": [
+        1024,
+        621
+      ],
+      "residual_px": 2.2,
+      "quality": "rough"
+    }
+  }
+}

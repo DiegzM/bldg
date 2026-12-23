@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-6",
+  "attribute": "stage 6.platform",
+  "value": "84.5 by 77.2 m, 2.3 m high, front stair of 9 steps",
+  "valid_from": 1486,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "plan_matos_1982"
+  ],
+  "locator": "figs. 48 and 79; nine steps found in 1900",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,234 @@
+{
+  "id": "nave-south",
+  "name": "Nave, south wall over the arches",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          2.61,
+          0
+        ],
+        "b": [
+          50.3,
+          0
+        ],
+        "t": 0.7,
+        "top": 19.46,
+        "z0": 7.5,
+        "openings": [
+          {
+            "at": 1.603,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 4.777,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 7.953,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 11.127,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 14.303,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 17.477,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 20.652,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 23.828,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 27.002,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 30.178,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 33.352,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 36.527,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 39.702,
+            "w": 2.38,
+            "sill": 0,
+            "head": 9.04,
+            "fill": "open"
+          },
+          {
+            "at": 3.34,
+            "w": 1.62,
+            "sill": 13.85,
+            "head": 17.62,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 9.89,
+            "w": 1.62,
+            "sill": 13.85,
+            "head": 17.62,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 16.39,
+            "w": 1.62,
+            "sill": 13.85,
+            "head": 17.62,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 22.94,
+            "w": 1.62,
+            "sill": 13.85,
+            "head": 17.62,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 29.49,
+            "w": 1.62,
+            "sill": 13.85,
+            "head": 17.62,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 35.99,
+            "w": 1.62,
+            "sill": 13.85,
+            "head": 17.62,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          }
+        ]
+      }
+    ],
+    "lining": "+#e0d3c6",
+    "reveal": "+#d4b883"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-nave-size",
+    "c-high-windows",
+    "c-columns-place",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

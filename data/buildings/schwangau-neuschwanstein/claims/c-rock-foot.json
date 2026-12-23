@@ -1,0 +1,15 @@
+{
+  "id": "c-rock-foot",
+  "attribute": "walls.foot",
+  "value": "the walls stand on rock between 0 and -27 m, lowest under the south bay of the Bower",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dgm1_2025"
+  ],
+  "locator": "cells next to the outline",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

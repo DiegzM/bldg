@@ -1,0 +1,41 @@
+{
+ "id": "steeple-vane",
+ "name": "Ball and weather vane",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "ball",
+    "r": 0.31,
+    "z0": 47.64,
+    "z1": 48.26
+   },
+   {
+    "kind": "ball",
+    "r": 0.2,
+    "z0": 50.0,
+    "z1": 50.4
+   },
+   {
+    "kind": "vane",
+    "z0": 46.9,
+    "z1": 51.39,
+    "size": 1.0,
+    "at": 0.523
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes"
+ ]
+}

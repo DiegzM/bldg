@@ -1,0 +1,17 @@
+{
+  "id": "c-mills-offices",
+  "attribute": "wings.mills",
+  "value": "fireproof office rows by Robert Mills on both sides, permitted 1812, built 1813-15, removed 1896",
+  "valid_from": 1813,
+  "valid_to": 1896,
+  "level": "documented",
+  "sources": [
+    "habs_01",
+    "nps_change",
+    "sah_archipedia"
+  ],
+  "locator": "paragraph 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

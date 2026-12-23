@@ -1,0 +1,87 @@
+{
+  "id": "palas_east_front_start",
+  "name": "Palas, court front: wall going up",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        0,
+        -8.35
+      ],
+      [
+        0,
+        7.1
+      ]
+    ],
+    "closed": false,
+    "z0": 0,
+    "z1": 8.7,
+    "back": 0.8,
+    "rows": [
+      {
+        "side": 0,
+        "z": 4.6,
+        "h": 1.8,
+        "w": 0.9,
+        "n": 1,
+        "at": [
+          4.05,
+          5.85
+        ]
+      },
+      {
+        "side": 0,
+        "z": 4.6,
+        "h": 1.8,
+        "w": 0.65,
+        "n": 2,
+        "at": [
+          8.45
+        ],
+        "gap": 0.2
+      },
+      {
+        "z": 4.0,
+        "h": 3.0,
+        "w": 1.5,
+        "n": 1,
+        "at": [
+          13.75
+        ],
+        "fill": "door"
+      },
+      {
+        "side": 0,
+        "z": 0.125,
+        "h": 1.95,
+        "w": 0.65,
+        "n": 2,
+        "at": [
+          4.75,
+          10.45
+        ],
+        "gap": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1876,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas-shell",
+    "c-cellar-1872",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

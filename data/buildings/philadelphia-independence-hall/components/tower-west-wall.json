@@ -1,0 +1,52 @@
+{
+ "id": "tower-west-wall",
+ "name": "Tower, west wall",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   11.07,
+   0.03
+  ],
+  "b": [
+   11.07,
+   -9.45
+  ],
+  "z0": 0,
+  "z1": 12.5,
+  "t": 1.05,
+  "openings": [
+   {
+    "at": 4.73,
+    "w": 1.84,
+    "sill": 1.95,
+    "head": 5.05
+   },
+   {
+    "at": 4.73,
+    "w": 1.84,
+    "sill": 8.1,
+    "head": 11.25
+   }
+  ],
+  "inside": "#e6e1d3"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

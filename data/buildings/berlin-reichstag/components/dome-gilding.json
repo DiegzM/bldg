@@ -1,0 +1,74 @@
+{
+ "id": "dome-gilding",
+ "name": "Ornamented bands on the dome's ridges",
+ "generator": "brt_hips",
+ "params": {
+  "line": [
+   [
+    17.2,
+    15.428,
+    38.5
+   ],
+   [
+    15.6,
+    13.993,
+    42.2
+   ],
+   [
+    13.0,
+    11.661,
+    47.0
+   ],
+   [
+    11.2,
+    10.046,
+    49.6
+   ],
+   [
+    9.4,
+    8.432,
+    51.6
+   ],
+   [
+    7.3,
+    6.548,
+    53.5
+   ],
+   [
+    5.4,
+    4.844,
+    55.0
+   ],
+   [
+    3.7,
+    3.319,
+    57.2
+   ],
+   [
+    2.7,
+    2.422,
+    58.3
+   ]
+  ],
+  "wide": 1.0
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-dome-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

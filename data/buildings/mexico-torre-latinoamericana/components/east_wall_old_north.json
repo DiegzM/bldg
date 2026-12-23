@@ -1,0 +1,40 @@
+{
+  "id": "east_wall_old_north",
+  "name": "Blind brick wall north of the recess",
+  "generator": "party_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          33.55,
+          19.11
+        ],
+        [
+          33.55,
+          33.37
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 17.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": 2003,
+  "finish": {
+    "claim": "c-east-brick"
+  },
+  "color": {
+    "claim": "c-east-brick-color"
+  },
+  "claims": [
+    "c-east-old",
+    "c-east-year",
+    "c-east-brick",
+    "c-east-brick-color"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "commons_east_aerial_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4533_(40341343932_cropped).jpg",
+  "title": "Commons: city aerial from the east, December 2016",
+  "kind": "photo",
+  "note": "East side with the new windows, the recess, the low extension and the terraces.",
+  "date": "2016-12-02",
+  "date_basis": "date taken, on the file page",
+  "author": "Gobierno CDMX",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "fbab216e1b22ef4bbe40090f18415c897cde189c157221f41c9faee263bda195",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433282,
+    "lon": -99.135674,
+    "heading_deg": 277,
+    "shows": "east side, terraces",
+    "approximate": true,
+    "model": {
+      "at": [
+        538.568,
+        24.878,
+        87.312
+      ],
+      "look": [
+        27.73,
+        35.533,
+        86.003
+      ],
+      "fov": 21.296,
+      "size_px": [
+        3840,
+        2003
+      ],
+      "residual_px": 3.8,
+      "quality": "rough"
+    }
+  }
+}

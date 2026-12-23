@@ -1,0 +1,57 @@
+{
+  "id": "h1-balcony-rail",
+  "name": "Balcony rail",
+  "generator": "ndj_railing",
+  "params": {
+    "path": [
+      [
+        -37.88,
+        -20.08
+      ],
+      [
+        37.88,
+        -20.08
+      ],
+      [
+        37.88,
+        20.08
+      ],
+      [
+        -37.88,
+        20.08
+      ]
+    ],
+    "closed": true,
+    "z": 24.78,
+    "h": 1.8,
+    "bay": 2.3,
+    "post": 0.18,
+    "bar": 0.14,
+    "panel": "#4f7a66",
+    "past": 0.35,
+    "rails": [
+      0.1,
+      0.6,
+      1.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-color-green",
+    "c-finish-wood",
+    "c-color-vermilion"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

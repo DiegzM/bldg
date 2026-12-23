@@ -1,0 +1,41 @@
+{
+  "id": "loggia-beam",
+  "name": "Loggia: beam over the columns",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 9.6,
+    "height": 1.5,
+    "depth": 0.45,
+    "path": [
+      [
+        148.5,
+        57.02
+      ],
+      [
+        148.5,
+        70.58
+      ]
+    ],
+    "back": 1.0,
+    "teeth": 0.4
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

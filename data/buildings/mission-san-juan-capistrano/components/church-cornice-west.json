@@ -1,0 +1,38 @@
+{
+  "id": "church-cornice-west",
+  "name": "Nave cornice, west side",
+  "generator": "inner_cornice",
+  "params": {
+    "top": 7.88,
+    "runs": [
+      [
+        [
+          0.27,
+          36.1
+        ],
+        [
+          0.27,
+          19.7
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-church-pilasters",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

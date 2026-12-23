@@ -1,0 +1,32 @@
+{
+  "id": "waiting-end-arch-north",
+  "name": "Waiting room end arch, north",
+  "generator": "pnyc_archring",
+  "params": {
+    "r0": 11.34,
+    "r1": 16.9,
+    "spring": 25.46,
+    "out": 0.12,
+    "n": 24
+  },
+  "position": [
+    115.25,
+    104.34,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-vault",
+    "c-waiting-room",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-vault"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-vault"
+  },
+  "note": ""
+}

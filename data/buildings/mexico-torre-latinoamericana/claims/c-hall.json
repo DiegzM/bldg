@@ -1,0 +1,17 @@
+{
+  "id": "c-hall",
+  "attribute": "hall.form",
+  "value": "one passage from the avenue through to the courtyard, elevators along its south side",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "commons_entrance_2015",
+    "commons_courtyard_2010"
+  ],
+  "locator": null,
+  "method": "the two entrances face each other across the plan",
+  "derived_from": [],
+  "note": ""
+}

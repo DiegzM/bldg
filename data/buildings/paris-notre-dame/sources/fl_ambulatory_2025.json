@@ -1,0 +1,24 @@
+{
+  "id": "fl_ambulatory_2025",
+  "url": "https://www.flickr.com/photos/charles79/54736087693/",
+  "title": "Photo 2025: walk round the choir",
+  "kind": "photo",
+  "note": "Round columns with leaf capitals, gilt grilles, black and white floor.",
+  "archive_url": null,
+  "sha256": "fbf4ece1a5eaf2822ea78411bec353c715a1b2df6c9c614df88a37d7092c937e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.85262,
+    "lon": 2.3506,
+    "heading_deg": 290,
+    "shows": "choir from behind the apse",
+    "approximate": true
+  },
+  "date": "2025-07-31",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "garden-fountain",
+  "name": "Sacred Garden fountain",
+  "generator": "octagon_fountain",
+  "params": {
+    "radius": 1.45,
+    "wall": 0.28,
+    "height": 0.5
+  },
+  "position": [
+    -12.296,
+    46.812,
+    0
+  ],
+  "valid_from": 1920,
+  "valid_to": null,
+  "rotation_deg": -2.4,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "feature": "garden",
+  "claims": [
+    "c-sacred-garden",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

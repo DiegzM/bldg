@@ -1,0 +1,35 @@
+{
+ "id": "lantern-crown",
+ "name": "Imperial crown on the dome",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    0,
+    0,
+    69.98,
+    4.18
+   ]
+  ],
+  "kind": "tip"
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-lantern-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-gilt"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-gilt"
+ },
+ "note": ""
+}

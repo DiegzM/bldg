@@ -1,0 +1,15 @@
+{
+  "id": "bsv_throne",
+  "url": "https://neuschwanstein.de/englisch/palace/thron.htm",
+  "title": "Bavarian Palace Administration: Throne Hall",
+  "kind": "text",
+  "note": "Third and fourth floors of the west section; chandelier four meters high; painting subjects.",
+  "author": "Bayerische Schlösserverwaltung",
+  "publisher": "neuschwanstein.de",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "a7a60e6e6ac63e1672884f2e20e0ef8771b3726124bc9be939fd30ceaa3bc874",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sebah_west",
+  "url": "https://commons.wikimedia.org/wiki/File:Mosque_de_Ste._Sophie,_Ste._Irene_(...)_-_S%C3%A9bah_%26_Joaillier._LCCN2003680780.jpg",
+  "title": "From the west over the roofs, with Hagia Irene",
+  "kind": "photo",
+  "note": "West half dome, great west window, gallery wall and flying buttresses, bands on towers and half dome.",
+  "date": "1888",
+  "date_basis": "date in the Library of Congress record",
+  "author": "Sébah & Joaillier",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "bc893ff5431871b5e4a6677ac8e1f272a9d2af601c73c8f28287bf237378969e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0092,
+    "lon": 28.9765,
+    "heading_deg": 95,
+    "shows": "west side from high up, 300 m away",
+    "approximate": true,
+    "model": {
+      "at": [
+        -381.206,
+        65.145,
+        3.728
+      ],
+      "look": [
+        -25.422,
+        55.165,
+        7.078
+      ],
+      "fov": 32.289,
+      "size_px": [
+        1024,
+        807
+      ],
+      "residual_px": 4.1,
+      "quality": "rough"
+    }
+  }
+}

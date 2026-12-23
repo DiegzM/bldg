@@ -1,0 +1,57 @@
+{
+  "id": "senate-east-soffit",
+  "name": "Ceiling of the east portico of the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -0.2,
+        -20.6
+      ],
+      [
+        2.799999999999996,
+        -20.6
+      ],
+      [
+        2.799999999999996,
+        -11.2
+      ],
+      [
+        6.499999999999998,
+        -11.2
+      ],
+      [
+        6.499999999999998,
+        11.2
+      ],
+      [
+        2.799999999999996,
+        11.2
+      ],
+      [
+        2.799999999999996,
+        20.6
+      ],
+      [
+        -0.2,
+        20.6
+      ]
+    ],
+    "z0": 17.28,
+    "z1": 17.34
+  },
+  "position": [
+    36.6,
+    88.7,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

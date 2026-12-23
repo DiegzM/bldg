@@ -1,0 +1,24 @@
+{
+  "id": "hall_arches",
+  "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Taj_Mahal_05.jpg",
+  "title": "Hall: arches and the screen",
+  "kind": "photo",
+  "note": "Two storeys of arches, script band, gate frame of the screen, lamp chain",
+  "date": "before 2026",
+  "date_basis": "no date read; modern visitors in it",
+  "author": "Antoine Taveneaux",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.175,
+    "lon": 78.04212,
+    "heading_deg": 180,
+    "shows": "inside the hall",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "eded965af5bcc9087082ccf72d2f04c6c5e6a269bb871a5987b517ca9cfeeb8b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

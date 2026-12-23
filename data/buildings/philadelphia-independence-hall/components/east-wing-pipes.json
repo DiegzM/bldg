@@ -1,0 +1,38 @@
+{
+ "id": "east-wing-pipes",
+ "name": "East wing, rain pipes",
+ "generator": "ihall_pipes",
+ "params": {
+  "a": [
+   56.629999999999995,
+   14.52
+  ],
+  "b": [
+   43.49,
+   14.52
+  ],
+  "at": [
+   -0.21,
+   13.35
+  ],
+  "z0": 0.1,
+  "z1": 5.75,
+  "radius": 0.055
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

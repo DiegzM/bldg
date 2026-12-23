@@ -1,0 +1,19 @@
+{
+  "id": "c-small-domes-1901",
+  "attribute": "domes.small_1901",
+  "value": "New steel and copper roofs over the old wings; the two low domes about 1.5 m lower, without the half-round window",
+  "valid_from": 1901,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_10",
+    "plumbe_1846",
+    "air_2007_nw",
+    "cvc_plaza_2008",
+    "west_2016"
+  ],
+  "locator": "chapter 10, roof replacement 1901",
+  "method": "Lantern feet and tops measured with four fitted cameras: 25.4 to 29.6 m in 1846, 23.5 to 28.2 m today.",
+  "derived_from": [],
+  "note": ""
+}

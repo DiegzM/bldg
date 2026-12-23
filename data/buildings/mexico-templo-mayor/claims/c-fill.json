@@ -1,0 +1,16 @@
+{
+  "id": "c-fill",
+  "attribute": "leveling fill",
+  "value": "rubble over the stump up to the street of the time",
+  "valid_from": 1522,
+  "valid_to": 1978,
+  "level": "inferred",
+  "sources": [
+    "mazari_1989",
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "The Spaniards reused the stone and built houses over the rest. The houses are not drawn: the fill stands for what lay between. Its top is set just above the highest surviving wall.",
+  "derived_from": [],
+  "note": ""
+}

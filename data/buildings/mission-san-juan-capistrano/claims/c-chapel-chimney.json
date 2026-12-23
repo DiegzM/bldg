@@ -1,0 +1,16 @@
+{
+  "id": "c-chapel-chimney",
+  "attribute": "roof.chimney",
+  "value": "A chimney with a cap of crossed tiles stands at the north end of the raised roof.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_13",
+    "habs_1a_3"
+  ],
+  "locator": "sheet 13, chimney details",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

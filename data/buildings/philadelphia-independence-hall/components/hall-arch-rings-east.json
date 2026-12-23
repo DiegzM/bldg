@@ -1,0 +1,62 @@
+{
+ "id": "hall-arch-rings-east",
+ "name": "Blind arches of the hall",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   19.2,
+   12.94
+  ],
+  "b": [
+   19.2,
+   0.62
+  ],
+  "heads": [
+   {
+    "at": 9.15,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round",
+    "arch": 0.24,
+    "ring": true,
+    "key_w": 0.26
+   },
+   {
+    "at": 6.12,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round",
+    "arch": 0.24,
+    "ring": true,
+    "key_w": 0.26
+   },
+   {
+    "at": 3.08,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round",
+    "arch": 0.24,
+    "ring": true,
+    "key_w": 0.26
+   }
+  ],
+  "stone": "#e9e6dc"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

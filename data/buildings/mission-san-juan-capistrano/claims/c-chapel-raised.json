@@ -1,0 +1,18 @@
+{
+  "id": "c-chapel-raised",
+  "attribute": "sanctuary.raised",
+  "value": "In 1922-25 the north end was raised, with a strip of windows that lights the altar from above the nave roof.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "osullivan_wiki",
+    "habs_1b_3",
+    "habs_sheet_13",
+    "habs_sheet_14"
+  ],
+  "locator": "sheet 13, sections",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

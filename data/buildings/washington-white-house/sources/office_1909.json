@@ -1,0 +1,44 @@
+{
+  "id": "office_1909",
+  "url": "https://commons.wikimedia.org/wiki/File:White_House_Office_Building,_and_tennis_court_c.1909.jpg",
+  "title": "Office building and tennis court",
+  "kind": "photo",
+  "note": "the first West Wing from the south-west before it was enlarged",
+  "date": "1903/1909",
+  "date_basis": "caption and the building before the 1909 enlargement",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d03c4c034e6087c364a94c38caa6607d914e7854855740030801bd659b8e1168",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8971,
+    "lon": -77.0386,
+    "heading_deg": 60,
+    "shows": "first West Wing from the south-west",
+    "approximate": true,
+    "model": {
+      "at": [
+        -123.616,
+        -34.786,
+        12.975
+      ],
+      "look": [
+        -21.071,
+        18.716,
+        2.591
+      ],
+      "fov": 29.387,
+      "roll_deg": -0.623,
+      "size_px": [
+        1280,
+        854
+      ],
+      "residual_px": 2.8,
+      "quality": "good"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-flue-cap",
+  "attribute": "flue.cap",
+  "value": "2017-2024",
+  "level": "bracketed",
+  "valid_from": 2020,
+  "valid_to": null,
+  "sources": [
+    "fl_nw_2017",
+    "socal_sw_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "No cap in 2017, a dark metal one in 2024; drawn from 2020"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "frame-side-east-north-1907",
+  "name": "Steel frame going up, north side",
+  "generator": "pnyc_frame",
+  "params": {
+    "xs": [
+      151.0,
+      159.2,
+      167.4,
+      175.6,
+      183.8,
+      192.0,
+      200.2,
+      208.4,
+      216.6
+    ],
+    "ys": [
+      2.0,
+      8.6,
+      15.4
+    ],
+    "zs": [
+      -14.4,
+      -5.2,
+      0,
+      14
+    ],
+    "size": 0.5
+  },
+  "position": [
+    0.0,
+    110.2,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1907,
+  "valid_to": 1909,
+  "claims": [
+    "c-steel-date",
+    "c-stone-date",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

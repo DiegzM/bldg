@@ -1,0 +1,76 @@
+{
+ "id": "hall-columns",
+ "name": "Doric columns of the hall",
+ "generator": "ihall_columns",
+ "params": {
+  "at": [
+   [
+    13.62,
+    0.98
+   ],
+   [
+    13.62,
+    2.29
+   ],
+   [
+    13.62,
+    5.31
+   ],
+   [
+    13.62,
+    8.35
+   ],
+   [
+    13.62,
+    11.36
+   ],
+   [
+    13.62,
+    12.58
+   ],
+   [
+    18.88,
+    0.98
+   ],
+   [
+    18.88,
+    2.29
+   ],
+   [
+    18.88,
+    5.31
+   ],
+   [
+    18.88,
+    8.35
+   ],
+   [
+    18.88,
+    11.36
+   ],
+   [
+    18.88,
+    12.58
+   ]
+  ],
+  "z0": 0.765,
+  "z1": 5.87,
+  "radius": 0.27,
+  "plinth": 1.16,
+  "flutes": 12
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

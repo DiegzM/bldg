@@ -1,0 +1,33 @@
+{
+  "id": "salazar-dome",
+  "name": "Chapel of Cardinal Salazar, dome inside",
+  "generator": "mqc_oval_dome",
+  "params": {
+    "a": 6.2,
+    "b": 6.2,
+    "ring": 13.4,
+    "rise": 5.6,
+    "z_arch": 8.6,
+    "ribs": 8,
+    "rings": 2
+  },
+  "position": [
+    18.25,
+    -108.0,
+    0
+  ],
+  "valid_from": 1697,
+  "valid_to": null,
+  "claims": [
+    "c-salazar",
+    "c-finish-plaster",
+    "c-color-white",
+    "c-color-gold"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

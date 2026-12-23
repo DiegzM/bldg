@@ -1,0 +1,19 @@
+{
+  "id": "c-stair-groups",
+  "attribute": "stair.groups",
+  "value": "Two marble groups on the stair blocks: Discovery of America (south) 1844, Rescue (north) 1853, both taken away 1958; plain stand-ins",
+  "valid_from": 1844,
+  "valid_to": 1958,
+  "level": "documented",
+  "sources": [
+    "allen_04",
+    "allen_12",
+    "brown_sculpture",
+    "plumbe_1846",
+    "dec_1857"
+  ],
+  "locator": "chapter 4, East Portico caption; plates 280 and 281",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

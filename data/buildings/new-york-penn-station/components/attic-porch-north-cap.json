@@ -1,0 +1,54 @@
+{
+  "id": "attic-porch-north-cap",
+  "name": "Attic over the side entrance, north: blocking course",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 19.4,
+    "height": 0.75,
+    "depth": 0.02,
+    "path": [
+      [
+        100.15,
+        113.75
+      ],
+      [
+        130.85,
+        113.75
+      ],
+      [
+        130.85,
+        126.45
+      ],
+      [
+        100.15,
+        126.45
+      ]
+    ],
+    "closed": true,
+    "parts": "band",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

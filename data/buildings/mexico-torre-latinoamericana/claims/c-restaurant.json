@@ -1,0 +1,17 @@
+{
+  "id": "c-restaurant",
+  "attribute": "floor_41.use",
+  "value": "restaurant",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "chilango_facts",
+    "sopitas_2024",
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The upper floors were planned for a restaurant in 1950; tables are typical"
+}

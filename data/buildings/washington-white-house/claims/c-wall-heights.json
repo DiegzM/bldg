@@ -1,0 +1,16 @@
+{
+  "id": "c-wall-heights",
+  "attribute": "walls.heights",
+  "value": "band 3.59-3.88 m, capitals end at 14.50, cornice at 16.35, balustrade at 18.33 above the south ground",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_orders",
+    "habs_north"
+  ],
+  "locator": "written heights 12 ft 8 1/2 in, 34 ft 10 1/4 in and 12 ft 7 in",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

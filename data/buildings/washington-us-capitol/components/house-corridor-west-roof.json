@@ -1,0 +1,47 @@
+{
+  "id": "house-corridor-west-roof",
+  "name": "West half of the roof of the corridor to the House extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -0.013,
+        -6.63
+      ],
+      [
+        8.1,
+        -6.63
+      ],
+      [
+        8.1,
+        6.63
+      ],
+      [
+        -0.013,
+        6.63
+      ]
+    ],
+    "z0": 17.35,
+    "z1": 19.25
+  },
+  "position": [
+    0,
+    -60.25,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1857,
+  "valid_to": 1900,
+  "claims": [
+    "c-corridors",
+    "c-house-ext",
+    "c-finish-roof",
+    "c-color-roof-dark"
+  ],
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof-dark"
+  }
+}

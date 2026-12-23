@@ -1,0 +1,78 @@
+{
+ "id": "east-wing-link-frames",
+ "name": "East Wing link, window frames",
+ "generator": "wh_heads",
+ "params": {
+  "path": [
+   [
+    85.32,
+    -2.1
+   ],
+   [
+    93.0,
+    -2.1
+   ],
+   [
+    93.0,
+    3.85
+   ],
+   [
+    85.32,
+    3.85
+   ],
+   [
+    85.32,
+    -2.1
+   ]
+  ],
+  "openings": [
+   {
+    "at": 1.28,
+    "w": 1.1,
+    "sill": 0.7,
+    "head": 2.8
+   },
+   {
+    "at": 3.84,
+    "w": 1.1,
+    "sill": 0.7,
+    "head": 2.8
+   },
+   {
+    "at": 6.4,
+    "w": 1.1,
+    "sill": 0.7,
+    "head": 2.8
+   },
+   {
+    "at": 22.798,
+    "w": 1.1,
+    "sill": 0.7,
+    "head": 2.8
+   },
+   {
+    "at": 25.773,
+    "w": 1.1,
+    "sill": 0.7,
+    "head": 2.8
+   }
+  ],
+  "frame": 0.16,
+  "proud": 0.04,
+  "ledge": 0.12
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-wing-1942",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

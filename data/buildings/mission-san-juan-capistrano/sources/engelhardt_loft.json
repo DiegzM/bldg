@@ -1,0 +1,25 @@
+{
+  "id": "engelhardt_loft",
+  "url": "https://commons.wikimedia.org/wiki/File:Confessional_choir_loft_San_Juan_Capistrano.jpg",
+  "title": "Engelhardt picture: choir loft and confessional",
+  "kind": "photo",
+  "note": "",
+  "date": "before 1922",
+  "date_basis": "printed in a book of 1922",
+  "author": "Zephyrin Engelhardt, San Juan Capistrano Mission",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "82e56c40422efd0d52977a4300166a0ef87c5eff2ac072adf454dd5797f62381",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 184,
+    "shows": "Serra chapel before repair: loft, small rooms below",
+    "approximate": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "color-door",
+  "attribute": "color.door",
+  "value": "#3c332b",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "photo_front_2009"
+  ],
+  "locator": null,
+  "method": "Sampled from the main door.",
+  "derived_from": [],
+  "note": ""
+}

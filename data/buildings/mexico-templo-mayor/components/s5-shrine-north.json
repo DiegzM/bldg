@@ -1,0 +1,107 @@
+{
+  "id": "s5-shrine-north",
+  "name": "Stage V, shrine of Tlaloc",
+  "generator": "tmay_shrine",
+  "params": {
+    "rect": [
+      2.465,
+      0.967,
+      13.175,
+      14.228
+    ],
+    "z": 23.9,
+    "wall": 4.165,
+    "thickness": 0.68,
+    "door": [
+      5.048,
+      10.148,
+      2.832
+    ],
+    "batter": {
+      "out": 0.425,
+      "height": 1.445
+    },
+    "bench": {
+      "depth": 1.4,
+      "height": 0.45
+    },
+    "roof": {
+      "height": 4.928,
+      "lean": [
+        2.167,
+        1.827,
+        2.167,
+        1.827
+      ],
+      "over": 0.12,
+      "moldings": [
+        [
+          0.0,
+          0.14,
+          0.3
+        ],
+        [
+          0.93,
+          0.12,
+          0.3
+        ]
+      ],
+      "patches": [
+        {
+          "from": 0.1,
+          "to": 0.9,
+          "spans": [
+            [
+              0.068,
+              0.182
+            ],
+            [
+              0.318,
+              0.432
+            ],
+            [
+              0.568,
+              0.682
+            ],
+            [
+              0.818,
+              0.932
+            ]
+          ],
+          "color": "#2f7fae"
+        }
+      ],
+      "crest": {
+        "kind": "shell",
+        "w": 1.062,
+        "h": 1.785,
+        "count": 7,
+        "side_count": 5,
+        "color": "#2f7fae"
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1481,
+  "valid_to": 1486,
+  "claims": [
+    "c-stage5-date",
+    "c-plan-5",
+    "c-heights",
+    "c-shrines-mid",
+    "c-shrines-replaced",
+    "c-color-north",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

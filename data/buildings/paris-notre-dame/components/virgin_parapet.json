@@ -1,0 +1,41 @@
+{
+  "id": "virgin_parapet",
+  "name": "Parapet below the rose",
+  "generator": "ndame_balustrades",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            0.35,
+            22.3
+          ],
+          [
+            0.35,
+            -21.0
+          ]
+        ],
+        "z": 20.729,
+        "h": 1.414,
+        "pitch": 0.95,
+        "t": 0.25,
+        "fine": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ]
+}

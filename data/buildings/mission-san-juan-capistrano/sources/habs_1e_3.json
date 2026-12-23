@@ -1,0 +1,25 @@
+{
+  "id": "habs_1e_3",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_WEST_END_OF_SOUTH_CLOISTER_TO_LIVING_QUARTERS_-_Mission_San_Juan_Capistrano,_Living_Quarters,_Olive_HABS_CAL,30-SAJUC,1E-3.tif",
+  "title": "HABS photo 1E-3: west end of the south cloister",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f6d5eca39c6ff30bb87824b93557c9472a13acdc019e1abb5e3f79f1213a1664",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 82,
+    "shows": "arcade beyond the wing, wall with a doorway",
+    "approximate": true
+  }
+}

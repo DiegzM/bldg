@@ -1,0 +1,24 @@
+{
+  "id": "fl_west_oct_2025",
+  "url": "https://www.flickr.com/photos/kewing/55115013750/",
+  "title": "Photo 2025: west front from the square",
+  "kind": "photo",
+  "note": "Whole front from the north side of the square.",
+  "archive_url": null,
+  "sha256": "cb26b6e23580653ba35d0c4562e03913df55b0ce68479ae0f0f1cdd98b09e16b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8537,
+    "lon": 2.3484,
+    "heading_deg": 118,
+    "shows": "west front",
+    "approximate": true
+  },
+  "date": "2025-10-28",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

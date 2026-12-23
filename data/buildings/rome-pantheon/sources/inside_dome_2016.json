@@ -1,0 +1,25 @@
+{
+  "id": "inside_dome_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_dome_2016.jpg",
+  "title": "Dome from below, 2016",
+  "kind": "photo",
+  "note": "Dome and oculus.",
+  "date": "2016-06-18",
+  "date_basis": "date on the page",
+  "author": "Góngora",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "80edf6e280f6ed067961e3fb80bfba37ace7cc8a353489d80f510820dddba99f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89852,
+    "lon": 12.47683,
+    "heading_deg": 0,
+    "shows": "inside: dome",
+    "approximate": true
+  }
+}

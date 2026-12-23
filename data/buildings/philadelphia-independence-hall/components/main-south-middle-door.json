@@ -1,0 +1,43 @@
+{
+ "id": "main-south-middle-door",
+ "name": "Rear door, before the tower",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   11.6,
+   0
+  ],
+  "b": [
+   20.96,
+   0
+  ],
+  "at": 4.68,
+  "w": 1.8,
+  "sill": 0.78,
+  "head": 4.6,
+  "deep": 0.12,
+  "frame": 0.14,
+  "transom": 0.7,
+  "panels": [
+   0.27,
+   0.13,
+   0.33,
+   0.27
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": 1753,
+ "claims": [
+  "c-rear-before-tower",
+  "c-main-built",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

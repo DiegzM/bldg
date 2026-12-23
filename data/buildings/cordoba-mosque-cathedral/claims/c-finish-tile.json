@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-tile",
+  "attribute": "finish.roof",
+  "value": "clay-tile",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "roof_d",
+    "roof_b"
+  ],
+  "locator": null,
+  "method": "curved clay tiles on roof photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ring3-sw-broken",
+  "name": "Third ring, broken stretch",
+  "generator": "colos_ring",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 13.5,
+    "depth": 1.6,
+    "pilaster": [
+      1.0,
+      0.18
+    ],
+    "storeys": [
+      {
+        "bays": [
+          53,
+          59
+        ],
+        "z0": 0,
+        "z1": 10.4,
+        "r": 1.95,
+        "spring": 4.95,
+        "impost": true,
+        "rag": 2.2,
+        "flat": true
+      }
+    ],
+    "own": [
+      false,
+      false
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1349,
+  "valid_to": 1845,
+  "claims": [
+    "c-rings",
+    "c-plan",
+    "c-ring3-rebuilt",
+    "c-fin-travertine",
+    "c-col-travertine-old"
+  ],
+  "replaces": "ring3-sw",
+  "finish": {
+    "claim": "c-fin-travertine"
+  },
+  "color": {
+    "claim": "c-col-travertine-old"
+  }
+}

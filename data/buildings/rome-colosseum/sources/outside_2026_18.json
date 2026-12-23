@@ -1,0 +1,44 @@
+{
+  "id": "outside_2026_18",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_18.jpg",
+  "title": "Colosseum in September 2026: west end from the north-west",
+  "kind": "photo",
+  "note": "Valadier end: brick arches 3, 2 and 1 on the three storeys, raking buttresses.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7aa80ae046631c73fa9b9d9d05b7b663802940a4282a790319d95425885b63c2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8912,
+    "lon": 12.4902,
+    "heading_deg": 130,
+    "shows": "west end from the north-west",
+    "approximate": true,
+    "model": {
+      "at": [
+        -150.666,
+        22.06,
+        0.3
+      ],
+      "look": [
+        -88.228,
+        13.759,
+        21.688
+      ],
+      "fov": 44.491,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 5.3,
+      "quality": "rough"
+    }
+  }
+}

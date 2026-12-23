@@ -1,0 +1,59 @@
+{
+ "id": "partition-east-1817",
+ "name": "Wall, East Room to halls",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   37.75,
+   25.17
+  ],
+  "b": [
+   37.75,
+   0.93
+  ],
+  "z0": 3.843,
+  "z1": 9.94,
+  "t": 1.14,
+  "openings": [
+   {
+    "at": 1.47,
+    "w": 1.25,
+    "sill": 3.86,
+    "head": 6.85
+   },
+   {
+    "at": 12.14,
+    "w": 2.0,
+    "sill": 3.86,
+    "head": 7.2
+   },
+   {
+    "at": 16.82,
+    "w": 1.25,
+    "sill": 3.86,
+    "head": 6.85
+   },
+   {
+    "at": 22.83,
+    "w": 1.25,
+    "sill": 3.86,
+    "head": 6.85
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": 1950,
+ "claims": [
+  "c-state-floor-plan",
+  "c-levels",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "industrial-ruins",
+  "name": "Tallow vats and work yards",
+  "generator": "ruin_cross",
+  "params": {
+    "items": [
+      [
+        1,
+        0.5,
+        0,
+        6,
+        0.5
+      ],
+      [
+        8.5,
+        0.5,
+        0,
+        6,
+        0.7
+      ],
+      [
+        1.5,
+        7,
+        0,
+        0.5,
+        0.45
+      ],
+      [
+        1.5,
+        7,
+        5.5,
+        0.5,
+        0.6
+      ],
+      [
+        15,
+        0.5,
+        0,
+        6,
+        0.55
+      ],
+      [
+        9,
+        6,
+        0,
+        0.5,
+        0.5
+      ],
+      [
+        9,
+        6,
+        3,
+        0.4,
+        0.4
+      ],
+      [
+        9,
+        6,
+        5.5,
+        0.5,
+        0.45
+      ]
+    ],
+    "vats": [
+      [
+        4,
+        3,
+        0.7
+      ],
+      [
+        11.5,
+        1.6,
+        0.55
+      ],
+      [
+        11.5,
+        4.3,
+        0.8
+      ],
+      [
+        13.6,
+        4.4,
+        0.5
+      ]
+    ]
+  },
+  "position": [
+    -99.537,
+    105.469,
+    0
+  ],
+  "valid_from": 1800,
+  "valid_to": null,
+  "rotation_deg": 90.94,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-rubble"
+  },
+  "claims": [
+    "c-industrial",
+    "c-finish-stone",
+    "c-color-rubble"
+  ]
+}

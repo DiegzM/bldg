@@ -1,0 +1,49 @@
+{
+ "id": "steeple-attic",
+ "name": "Square attic",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 4,
+    "r": 2.47,
+    "z0": 29.05,
+    "z1": 31.85,
+    "rustic": 0.27,
+    "cornice": [
+     0.25,
+     0.26
+    ]
+   },
+   {
+    "kind": "urns",
+    "n": 4,
+    "r": 2.32,
+    "z0": 32.0,
+    "z1": 33.2,
+    "plinth": [
+     0.36,
+     0.12
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

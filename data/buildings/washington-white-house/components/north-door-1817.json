@@ -1,0 +1,35 @@
+{
+ "id": "north-door-1817",
+ "name": "North door",
+ "generator": "wh_door",
+ "params": {
+  "a": [
+   51.24,
+   26.05
+  ],
+  "b": [
+   0,
+   26.05
+  ],
+  "at": 25.62,
+  "w": 1.47,
+  "sill": 3.88,
+  "head": 6.84,
+  "deep": 0.3,
+  "frame": 0.07
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-north-door",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

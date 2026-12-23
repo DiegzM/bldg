@@ -1,0 +1,35 @@
+{
+  "id": "palmas-arch",
+  "name": "Gate of the Palms, arch stones",
+  "generator": "mqc_gate_ring",
+  "params": {
+    "r": 2.52,
+    "ring": 0.62,
+    "head": 5.0,
+    "n": 31,
+    "d": 0.05,
+    "red": "#b9795f",
+    "cream": "#e3d5b6"
+  },
+  "position": [
+    0,
+    0.32,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1533,
+  "valid_to": null,
+  "claims": [
+    "c-gates",
+    "c-palmas",
+    "c-finish-stone",
+    "c-color-cream",
+    "c-color-red"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-cream"
+  }
+}

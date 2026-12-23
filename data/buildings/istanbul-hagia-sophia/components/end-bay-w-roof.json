@@ -1,0 +1,53 @@
+{
+  "id": "end-bay-w-roof",
+  "name": "West end bay, lead roof",
+  "generator": "hsoph_end_block",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "half": 12.0,
+    "face": 39.3,
+    "z0": 22.0,
+    "top": 29.4,
+    "notch": 7.2,
+    "end": "W",
+    "crest": [
+      9.15
+    ],
+    "part": "lead"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

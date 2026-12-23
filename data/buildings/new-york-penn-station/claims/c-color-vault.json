@@ -1,0 +1,15 @@
+{
+  "id": "c-color-vault",
+  "attribute": "color.vault",
+  "value": "#dccbaa",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs"
+  ],
+  "locator": "ASCE p. 255 (tinted to match the walls)",
+  "method": "A step lighter than the walls",
+  "derived_from": [],
+  "note": ""
+}

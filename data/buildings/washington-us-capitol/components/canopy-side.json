@@ -1,0 +1,43 @@
+{
+  "id": "canopy-side",
+  "name": "Light well between the inner dome and the canopy",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            10.1,
+            51.7
+          ],
+          [
+            11.9,
+            53.0
+          ],
+          [
+            11.6,
+            55.5
+          ],
+          [
+            10.3,
+            56.0
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1864,
+  "claims": [
+    "c-inner-dome",
+    "c-iron-dome",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "nave-ruin-east",
+  "name": "Last nave bay, east side",
+  "generator": "stone_walls",
+  "params": {
+    "rough": 0.42,
+    "lining": "#d0bb92",
+    "runs": [
+      {
+        "a": [
+          10.29,
+          26.35
+        ],
+        "b": [
+          10.29,
+          35.97
+        ],
+        "t": 0.79,
+        "top": [
+          [
+            0,
+            3.2
+          ],
+          [
+            0.5,
+            6.6
+          ],
+          [
+            0.9,
+            8.5
+          ],
+          [
+            2.2,
+            8.9
+          ],
+          [
+            3.8,
+            8.55
+          ],
+          [
+            5.4,
+            9.0
+          ],
+          [
+            7.6,
+            8.6
+          ],
+          [
+            9.62,
+            8.2
+          ]
+        ],
+        "openings": [
+          {
+            "at": 6.1,
+            "w": 0.99,
+            "sill": 2.1,
+            "head": 4.05,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.4
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1812,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "replaces": "church-nave",
+  "claims": [
+    "c-nave-ruin",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

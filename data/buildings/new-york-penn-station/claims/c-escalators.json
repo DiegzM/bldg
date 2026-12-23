@@ -1,0 +1,17 @@
+{
+  "id": "c-escalators",
+  "attribute": "escalators",
+  "value": "two escalators in the middle of the great stair",
+  "valid_from": 1914,
+  "valid_to": 1942,
+  "level": "bracketed",
+  "sources": [
+    "mono_waiting",
+    "fsa_escalator",
+    "habs_record"
+  ],
+  "locator": "plate 306 without, 1942 and 1962 with them",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

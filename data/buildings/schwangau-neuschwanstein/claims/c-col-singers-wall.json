@@ -1,0 +1,15 @@
+{
+  "id": "c-col-singers-wall",
+  "attribute": "color.singers_hall_walls",
+  "value": "#9c6a4a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "singers_loc"
+  ],
+  "locator": null,
+  "method": "Read off the hand-colored print; the tones are those of the printer. A mean of the painted ornament.",
+  "derived_from": [],
+  "note": ""
+}

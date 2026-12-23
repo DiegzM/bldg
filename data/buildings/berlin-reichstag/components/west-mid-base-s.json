@@ -1,0 +1,48 @@
+{
+ "id": "west-mid-base-s",
+ "name": "West middle basement, south",
+ "generator": "brt_basement",
+ "params": {
+  "path": [
+   [
+    15.9,
+    -45.6
+   ],
+   [
+    19.43,
+    -45.6
+   ],
+   [
+    19.43,
+    -42.6
+   ]
+  ],
+  "z0": -1.6,
+  "z1": 5.7,
+  "openings": {},
+  "foot": 1.0,
+  "granite": "+#8f8a82"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1885,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

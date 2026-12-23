@@ -1,0 +1,14 @@
+{
+  "id": "waymark",
+  "url": "https://www.waymarking.com/waymarks/WM4446",
+  "title": "Waymarking: the great stone church",
+  "kind": "text",
+  "note": "Copies the site sign: size of the church, seven domes, tall bell tower.",
+  "archive_url": null,
+  "sha256": "5406bf573a8dcdb4e1291154946bf953cc0ab1ea9d5be79da0f25d90ef6b75e7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

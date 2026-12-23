@@ -1,0 +1,43 @@
+{
+ "id": "first-steeple-inner-skirt",
+ "name": "Roof inside the parapet, first steeple",
+ "generator": "ihall_hip",
+ "params": {
+  "ring": [
+   11.68,
+   -8.77,
+   20.88,
+   0.43
+  ],
+  "eave": 21.88,
+  "top": 22.1,
+  "inner": [
+   12.98,
+   -7.47,
+   19.58,
+   -0.87
+  ],
+  "over": 0,
+  "low": 21.88,
+  "thick": 0.02
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": 1781,
+ "claims": [
+  "c-steeple-first",
+  "c-steeple-first-height",
+  "finish-roof",
+  "c-color-shingle"
+ ],
+ "finish": {
+  "claim": "finish-roof"
+ },
+ "color": {
+  "claim": "c-color-shingle"
+ }
+}

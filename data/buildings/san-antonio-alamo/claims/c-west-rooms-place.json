@@ -1,0 +1,16 @@
+{
+  "id": "c-west-rooms-place",
+  "attribute": "compound.room_places",
+  "value": "places of the room blocks along the west wall",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "everett_plan_1846",
+    "ivey_corners"
+  ],
+  "locator": "plan",
+  "method": "Three blocks still stood in 1846 and are on Everett's plan; Ivey draws both corner blocks; the second adobe block from the south is placed between.",
+  "derived_from": [],
+  "note": ""
+}

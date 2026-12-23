@@ -1,0 +1,28 @@
+{
+  "id": "inscription",
+  "name": "Agrippa's inscription",
+  "generator": "panth_letters",
+  "params": {
+    "text": "M·AGRIPPA·L·F·COS·TERTIVM·FECIT",
+    "x": 0,
+    "y": 47.982,
+    "z": 15.24,
+    "height": 0.7,
+    "width": 22.5,
+    "color": "#4a4a3c"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-inscription",
+    "c-color-bronze"
+  ],
+  "color": {
+    "claim": "c-color-bronze"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-cath-years",
+  "attribute": "cathedral.built",
+  "value": "cross-shaped church begun in 1523 by Hernán Ruiz I, carried on by Hernán Ruiz II after 1547, crossing dome and choir vault by Juan de Ochoa 1599 to 1607",
+  "valid_from": 1523,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_crossing",
+    "chapter_history",
+    "wikipedia_es"
+  ],
+  "locator": "cathedral parts",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

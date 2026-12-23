@@ -1,0 +1,17 @@
+{
+  "id": "c-ring2-west",
+  "attribute": "ring_2.west_end",
+  "value": "west end of the second ring closed with brick arches and a raking buttress, done by 1846; plaque of Pius IX from 1852",
+  "level": "inferred",
+  "valid_from": 1845,
+  "valid_to": null,
+  "sources": [
+    "jones_1846",
+    "outside_2026_17",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "The 1846 photo shows the brick end but no plaque. Drawn from 1845. Last arches: bay 41 on the ground, bay 40 above, read with the fitted camera of alinari_5819.",
+  "derived_from": [],
+  "note": ""
+}

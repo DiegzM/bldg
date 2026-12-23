@@ -1,0 +1,123 @@
+{
+  "id": "church-arms-top-1772",
+  "name": "Top of the transept walls",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          17.24,
+          4.39
+        ],
+        "b": [
+          17.24,
+          0.82
+        ],
+        "t": 1.2,
+        "z0": {
+          "z": 8.0,
+          "rough": 0.12,
+          "seed": 250
+        },
+        "top": {
+          "z": 8.6,
+          "rough": 0.1,
+          "seed": 280
+        },
+        "openings": []
+      },
+      {
+        "a": [
+          17.24,
+          18.0
+        ],
+        "b": [
+          17.24,
+          14.49
+        ],
+        "t": 1.2,
+        "z0": {
+          "z": 8.0,
+          "rough": 0.12,
+          "seed": 245
+        },
+        "top": {
+          "z": 8.6,
+          "rough": 0.1,
+          "seed": 275
+        },
+        "openings": [
+          {
+            "at": 2.375,
+            "w": 1.35,
+            "sill": -0.3,
+            "head": 2.3
+          }
+        ]
+      },
+      {
+        "a": [
+          18.43,
+          0.82
+        ],
+        "b": [
+          27.43,
+          0.82
+        ],
+        "t": 1.15,
+        "z0": {
+          "z": 8.0,
+          "rough": 0.12,
+          "seed": 249
+        },
+        "top": {
+          "z": 8.6,
+          "rough": 0.1,
+          "seed": 279
+        },
+        "openings": []
+      },
+      {
+        "a": [
+          27.43,
+          18.0
+        ],
+        "b": [
+          18.43,
+          18.0
+        ],
+        "t": 1.15,
+        "z0": {
+          "z": 8.0,
+          "rough": 0.12,
+          "seed": 244
+        },
+        "top": {
+          "z": 8.6,
+          "rough": 0.1,
+          "seed": 274
+        },
+        "openings": []
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1772,
+  "valid_to": 1835,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-high-end",
+    "c-church-1772",
+    "finish-walls",
+    "color-walls"
+  ]
+}

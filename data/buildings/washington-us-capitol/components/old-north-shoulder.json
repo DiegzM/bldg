@@ -1,0 +1,50 @@
+{
+  "id": "old-north-shoulder",
+  "name": "Side of the main block of the north (old Senate) wing beside the recessed bay",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      15.9,
+      24.45
+    ],
+    "b": [
+      18.3,
+      24.45
+    ],
+    "z0": 0,
+    "z1": 19.13,
+    "t": 0.6,
+    "openings": [],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      6.0,
+      0.4,
+      0.12
+    ],
+    "back": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1800,
+  "valid_to": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-finish-stone",
+    "c-color-sandstone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-sandstone"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "academy_tower_1895",
+  "url": "https://commons.wikimedia.org/wiki/File:Academy_Architecture_1895_Deutsches_Reichstagsgeb%C3%A4ude_Berlin_Geheimrath_Prof_Paul_Wallot_Architect_Dresden.jpg",
+  "title": "Academy Architecture 1895: a corner tower close up, dome behind",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Best view of the tower storeys, parapet panels, crowned figure groups and column statues.",
+  "date": "1895",
+  "date_basis": "year of publication",
+  "publisher": "Academy Architecture and Annual Architectural Review 1895",
+  "view": {
+    "lat": 52.5179,
+    "lon": 13.375,
+    "heading_deg": 45,
+    "shows": "corner tower and dome",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "4066e6a4f54edd20b87c8ffc15bf7377880d5da5f614d3e6f12fc04816eae88e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

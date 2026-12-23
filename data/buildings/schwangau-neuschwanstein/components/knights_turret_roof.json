@@ -1,0 +1,40 @@
+{
+  "id": "knights_turret_roof",
+  "name": "Knights' House: turret roof",
+  "generator": "nsw_cones",
+  "params": {
+    "at": [
+      [
+        26.3,
+        18.2,
+        2.35,
+        23.0,
+        26.4
+      ]
+    ],
+    "sides": 16,
+    "finial": [
+      1.2,
+      0.15
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-roof",
+    "c-col-roof",
+    "c-col-iron"
+  ]
+}

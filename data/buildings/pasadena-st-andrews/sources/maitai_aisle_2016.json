@@ -1,0 +1,25 @@
+{
+  "id": "maitai_aisle_2016",
+  "url": "https://travelswithmaitaitom.com/wp-content/uploads/2016/07/P1070944-e1468525219308.jpg",
+  "title": "MaiTai Tom 2016: an aisle with confessional doors",
+  "kind": "photo",
+  "note": "Stone wainscot, three dark doors under a small panel, capitals, small window. From the MaiTai Tom page of July 2016.",
+  "date": "2016-07",
+  "date_basis": "stated on the page",
+  "author": "MaiTai Tom",
+  "publisher": "Travels With MaiTai Tom",
+  "archive_url": null,
+  "sha256": "f297ba1a7d17097e04f95c92b5ea1ce07b9de161004ce092c925f11e6ad4fc84",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150746,
+    "lon": -118.149182,
+    "heading_deg": 270,
+    "shows": "inside, an aisle",
+    "approximate": true
+  }
+}

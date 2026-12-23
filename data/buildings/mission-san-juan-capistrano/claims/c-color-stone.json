@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone",
+  "attribute": "color.stone",
+  "value": "#b7a27c",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "stone_church_2019_1"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The sheet notes yellow sandstone in small and large pieces laid in lime mortar."
+}

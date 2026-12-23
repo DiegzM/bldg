@@ -1,0 +1,43 @@
+{
+  "id": "west-portico-parapet",
+  "name": "Parapet over the west portico",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        -40.900000000000006,
+        15.1
+      ],
+      [
+        -45.099999999999994,
+        15.1
+      ],
+      [
+        -45.099999999999994,
+        -15.1
+      ],
+      [
+        -40.900000000000006,
+        -15.1
+      ]
+    ],
+    "posts": 3.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

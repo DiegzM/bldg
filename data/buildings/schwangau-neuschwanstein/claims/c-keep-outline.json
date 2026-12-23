@@ -1,0 +1,17 @@
+{
+  "id": "c-keep-outline",
+  "attribute": "keep.outline_in_paving",
+  "value": "the outline of the chapel is marked in the paving",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "board_plan",
+    "dop20",
+    "plan_parterre"
+  ],
+  "locator": "text on the board and yellow outline",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

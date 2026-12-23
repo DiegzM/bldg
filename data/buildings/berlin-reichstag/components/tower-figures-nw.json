@@ -1,0 +1,59 @@
+{
+ "id": "tower-figures-nw",
+ "name": "Figures over the columns, north-west",
+ "generator": "brt_figures",
+ "params": {
+  "items": [
+   [
+    -4.95,
+    -9.9,
+    27.745,
+    3.2,
+    0
+   ],
+   [
+    4.95,
+    -9.9,
+    27.745,
+    3.2,
+    0
+   ],
+   [
+    9.9,
+    -4.95,
+    27.745,
+    3.2,
+    90
+   ],
+   [
+    9.9,
+    4.95,
+    27.745,
+    3.2,
+    90
+   ]
+  ]
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-figures-today",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-soot"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-soot"
+ },
+ "note": "Figures are plain stand-ins: size and place are right, likeness is not claimed."
+}

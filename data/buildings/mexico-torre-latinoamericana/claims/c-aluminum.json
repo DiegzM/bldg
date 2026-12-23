@@ -1,0 +1,16 @@
+{
+  "id": "c-aluminum",
+  "attribute": "aluminum.finish",
+  "value": "corrugated-metal",
+  "level": "documented",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_detail_1_2013",
+    "wikipedia_es"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

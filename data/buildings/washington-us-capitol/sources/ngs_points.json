@@ -1,0 +1,16 @@
+{
+  "id": "ngs_points",
+  "url": "https://geodesy.noaa.gov/api/nde/radial?lat=38.88981&lon=-77.00906&radius=0.4",
+  "title": "National Geodetic Survey: control points at the Capitol",
+  "kind": "record",
+  "note": "Published positions of the center of the crypt and of the statue, and bench marks nearby",
+  "author": "National Geodetic Survey",
+  "publisher": "NOAA",
+  "archive_url": null,
+  "sha256": "a9d0fffb84085b31e1b0a2b7de2437e6291fe86fb9563bc5d288340e0fc6f355",
+  "content_type": "application/json",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

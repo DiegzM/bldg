@@ -1,0 +1,16 @@
+{
+  "id": "c-chamber-1999",
+  "attribute": "chamber.1999",
+  "value": "about 1200 square meters under the dome, seats facing east, six tribunes, slim concrete columns, aluminium eagle on the east glass wall",
+  "valid_from": 1999,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chamber_2018",
+    "wiki_de"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

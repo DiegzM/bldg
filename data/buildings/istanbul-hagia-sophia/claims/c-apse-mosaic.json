@@ -1,0 +1,15 @@
+{
+  "id": "c-apse-mosaic",
+  "attribute": "apse.mosaic",
+  "value": "Virgin and Child enthroned, unveiled 867",
+  "valid_from": 867,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": "Mosaics: apse",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as a plain colored shape. Covered from the 18th century, seen again 1847-49 and from the 1930s, veiled at prayer since 2020."
+}

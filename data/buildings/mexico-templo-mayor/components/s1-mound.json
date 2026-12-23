@@ -1,0 +1,37 @@
+{
+  "id": "s1-mound",
+  "name": "Stage I, the first mound",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        3,
+        -5,
+        11,
+        5
+      ],
+      "z0": -8.5,
+      "foot": 1.0,
+      "tiers": [
+        {
+          "h": 1.2,
+          "lean": 0.8
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1325,
+  "claims": [
+    "c-stage1-date",
+    "c-stage1-form",
+    "c-color-ruin"
+  ],
+  "color": {
+    "claim": "c-color-ruin"
+  }
+}

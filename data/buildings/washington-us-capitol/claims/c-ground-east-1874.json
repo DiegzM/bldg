@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-east-1874",
+  "attribute": "ground.east_side",
+  "value": "Ground east of the building rose to 8 ft above the foot of the steps at First Street until it was cut down",
+  "valid_from": 1800,
+  "valid_to": 1874,
+  "level": "documented",
+  "sources": [
+    "allen_10"
+  ],
+  "locator": "chapter 10, enlarging the grounds",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -5,10 +5,10 @@
   "kind": "photo",
   "note": "Front from Raymond Avenue.",
   "archive_url": null,
-  "sha256": "0a939dd8de69c625ade238d444572cd394a05ad27b25393af344be713378230f",
+  "sha256": "c05e3de8551014eb3eea8f9e3b81c87e08a27a3440051e20998c0c486de61dce",
   "content_type": "text/html",
-  "retrieved_at": "2026-12-16",
-  "last_checked": "2026-12-16",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
   "status": "ok",
   "fail_count": 0,
   "view": {
@@ -19,21 +19,22 @@
     "approximate": true,
     "model": {
       "at": [
-        108.859,
-        -27.126,
+        93.524,
+        -21.98,
         1.6
       ],
       "look": [
-        50.552,
-        0.143,
-        20.188
+        51.367,
+        -0.145,
+        20.962
       ],
-      "fov": 38.949,
+      "fov": 48.216,
+      "roll_deg": -2.954,
       "size_px": [
         1920,
         2446
       ],
-      "residual_px": 20.3,
+      "residual_px": 15.3,
       "quality": "rough"
     }
   }

@@ -1,0 +1,15 @@
+{
+  "id": "c-tympana-first",
+  "attribute": "side walls.first windows",
+  "value": "one great window of many lights over a row of seven",
+  "valid_from": 537,
+  "valid_to": 870,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009"
+  ],
+  "locator": "fig 8.8, after Mainstone",
+  "method": "the reconstruction drawn in the cited section",
+  "derived_from": [],
+  "note": ""
+}

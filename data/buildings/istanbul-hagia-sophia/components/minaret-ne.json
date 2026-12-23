@@ -1,0 +1,42 @@
+{
+  "id": "minaret-ne",
+  "name": "North-east minaret",
+  "generator": "hsoph_minaret",
+  "params": {
+    "base": 7.5,
+    "base_height": 21,
+    "neck": 10.0,
+    "shaft": 2.0,
+    "sides": 12,
+    "ribs": true,
+    "taper": 0.96,
+    "balcony": 51.2,
+    "balcony_out": 0.7,
+    "upper": 0.8,
+    "upper_top": 57.7,
+    "cone": 10.6,
+    "finial": 3.0,
+    "rings": [
+      33.0
+    ],
+    "band": "+#4f8f92"
+  },
+  "position": [
+    53.1,
+    37.9,
+    0
+  ],
+  "valid_from": 1500,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-stone"
+  },
+  "color": {
+    "claim": "c-col-stone-minaret"
+  },
+  "claims": [
+    "c-minaret-ne",
+    "c-fin-stone",
+    "c-col-stone-minaret"
+  ]
+}

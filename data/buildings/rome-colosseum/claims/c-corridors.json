@@ -1,0 +1,17 @@
+{
+  "id": "c-corridors",
+  "attribute": "corridors",
+  "value": "barrel vaults over two rings of corridors; low mezzanine in the second corridor on the second storey",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "section_plain",
+    "section_rosengarten",
+    "plan_four_levels"
+  ],
+  "locator": null,
+  "method": "Two sections agree on the shape of the vaults; heights scaled from the plain section.",
+  "derived_from": [],
+  "note": ""
+}

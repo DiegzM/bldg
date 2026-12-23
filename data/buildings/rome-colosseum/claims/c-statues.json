@@ -1,0 +1,13 @@
+{
+  "id": "c-statues",
+  "attribute": "statues",
+  "value": "statues stood in the arches of the second and third storeys; drawn as plain figures",
+  "level": "guessed",
+  "valid_from": 80,
+  "valid_to": 523,
+  "sources": [],
+  "locator": null,
+  "method": "Known from ancient coins only in outline. Repeated plain stand-ins, no named figures.",
+  "derived_from": [],
+  "note": ""
+}

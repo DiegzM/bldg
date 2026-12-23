@@ -1,0 +1,15 @@
+{
+  "id": "finish-roof-1850",
+  "attribute": "finish.roof_1850",
+  "value": "wood-shingle",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_record_convent"
+  ],
+  "locator": null,
+  "method": "Shingles were the Army's usual roof in San Antonio; to be checked on photos.",
+  "derived_from": [],
+  "note": ""
+}

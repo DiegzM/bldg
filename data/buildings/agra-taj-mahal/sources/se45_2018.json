@@ -1,0 +1,24 @@
+{
+  "id": "se45_2018",
+  "url": "https://commons.wikimedia.org/wiki/File:Agra-Taj_Mahal-45-Suedostseite-2018-gje.jpg",
+  "title": "South-east side 2018: terrace wall",
+  "kind": "photo",
+  "note": "Garden wall of the terrace, plinth, mosque behind",
+  "date": "2018-11-22",
+  "date_basis": "date on the file page",
+  "author": "Gerd Eichmann",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1744,
+    "lon": 78.043,
+    "heading_deg": 300,
+    "shows": "east and south sides",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "49637b7b9944867a6e38aac7f2ca735c8c99ac7a0cfb05b6073ccd3ef5cfdd0a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

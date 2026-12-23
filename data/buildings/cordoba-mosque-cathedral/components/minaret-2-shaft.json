@@ -1,0 +1,332 @@
+{
+  "id": "minaret-2-shaft",
+  "name": "Great minaret, shaft",
+  "generator": "mqc_tower",
+  "params": {
+    "tiers": [
+      {
+        "half": 4.23,
+        "z0": -2.5,
+        "z1": 27.5,
+        "openings": [
+          {
+            "at": -1.4,
+            "w": 0.95,
+            "sill": 13.5,
+            "head": 16.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "EW"
+          },
+          {
+            "at": 0,
+            "w": 0.95,
+            "sill": 13.5,
+            "head": 16.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "EW"
+          },
+          {
+            "at": 1.4,
+            "w": 0.95,
+            "sill": 13.5,
+            "head": 16.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "EW"
+          },
+          {
+            "at": -2.35,
+            "w": 0.95,
+            "sill": 13.5,
+            "head": 16.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": -0.95,
+            "w": 0.95,
+            "sill": 13.5,
+            "head": 16.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": 0.95,
+            "w": 0.95,
+            "sill": 13.5,
+            "head": 16.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": 2.35,
+            "w": 0.95,
+            "sill": 13.5,
+            "head": 16.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": -1.4,
+            "w": 0.95,
+            "sill": 19.5,
+            "head": 22.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "EW"
+          },
+          {
+            "at": 0,
+            "w": 0.95,
+            "sill": 19.5,
+            "head": 22.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "EW"
+          },
+          {
+            "at": 1.4,
+            "w": 0.95,
+            "sill": 19.5,
+            "head": 22.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "EW"
+          },
+          {
+            "at": -2.35,
+            "w": 0.95,
+            "sill": 19.5,
+            "head": 22.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": -0.95,
+            "w": 0.95,
+            "sill": 19.5,
+            "head": 22.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": 0.95,
+            "w": 0.95,
+            "sill": 19.5,
+            "head": 22.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": 2.35,
+            "w": 0.95,
+            "sill": 19.5,
+            "head": 22.1,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.16,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ],
+            "on": "SN"
+          },
+          {
+            "at": -2.7,
+            "w": 0.7,
+            "sill": 24.4,
+            "head": 26.0,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          },
+          {
+            "at": -1.35,
+            "w": 0.7,
+            "sill": 24.4,
+            "head": 26.0,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          },
+          {
+            "at": 0,
+            "w": 0.7,
+            "sill": 24.4,
+            "head": 26.0,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          },
+          {
+            "at": 1.35,
+            "w": 0.7,
+            "sill": 24.4,
+            "head": 26.0,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          },
+          {
+            "at": 2.7,
+            "w": 0.7,
+            "sill": 24.4,
+            "head": 26.0,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          }
+        ],
+        "band": [
+          [
+            17.6,
+            0.25,
+            0.1
+          ],
+          [
+            23.5,
+            0.25,
+            0.12
+          ]
+        ],
+        "merlons": {
+          "w": 0.95,
+          "h": 1.1
+        }
+      }
+    ]
+  },
+  "position": [
+    -6.7,
+    55.7,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": 1593,
+  "claims": [
+    "c-minaret-2",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-red",
+    "c-color-cream"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

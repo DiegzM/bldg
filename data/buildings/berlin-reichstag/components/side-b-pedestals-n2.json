@@ -1,0 +1,49 @@
+{
+ "id": "side-b-pedestals-n2",
+ "name": "Pedestals of the order, north, west half",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    3.95,
+    -0.36,
+    5.705,
+    6.05,
+    0.91,
+    7.79
+   ],
+   [
+    9.95,
+    -0.36,
+    5.705,
+    12.05,
+    0.91,
+    7.79
+   ]
+  ],
+  "under": false
+ },
+ "position": [
+  -64.9,
+  -9.0,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-order",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

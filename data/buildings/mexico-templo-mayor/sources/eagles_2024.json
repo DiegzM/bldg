@@ -1,0 +1,25 @@
+{
+  "id": "eagles_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Casa_de_las_%C3%81guilas_-_Templo_Mayor_Archeological_Zone_-_Mexico_2024_(2).jpg",
+  "title": "House of the Eagles in 2024: under the new roof",
+  "kind": "photo",
+  "note": "Rubble walls to about 2 m, floor, benches, and the new steel lattice roof.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d2d4c41e53888c6012f6d736cb8b67cb8141813729d4729cddec235618ffc5c7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43549,
+    "lon": -99.13145,
+    "heading_deg": 60,
+    "shows": "inside of the House of the Eagles",
+    "approximate": true
+  }
+}

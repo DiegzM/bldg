@@ -1,0 +1,42 @@
+{
+  "id": "travel_guide",
+  "url": "https://thecatholictravelguide.com/destinations/u-s-a/pasadena-california-saint-andrew-church/",
+  "title": "Catholic Travel Guide: church page with photos",
+  "kind": "photo",
+  "note": "View from the choir loft over the whole nave and one above the altar.",
+  "publisher": "The Catholic Travel Guide",
+  "archive_url": null,
+  "sha256": "820acfe8e58679b73fd74b6028548ea73d0366b2813b74925c3da9189f6162d2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149096,
+    "heading_deg": 270,
+    "shows": "inside, from the choir loft",
+    "approximate": true,
+    "model": {
+      "at": [
+        44.049,
+        4.878,
+        10.435
+      ],
+      "look": [
+        18.151,
+        14.051,
+        4.978
+      ],
+      "fov": 47.994,
+      "roll_deg": 1.572,
+      "size_px": [
+        750,
+        500
+      ],
+      "residual_px": 2.3,
+      "quality": "good"
+    }
+  }
+}

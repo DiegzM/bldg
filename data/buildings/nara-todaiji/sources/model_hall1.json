@@ -1,0 +1,44 @@
+{
+  "id": "model_hall1",
+  "url": "https://commons.wikimedia.org/wiki/File:200604_Model_of_Todaiji_Kondo_of_its_foundation.jpg",
+  "title": "Model of the first hall, 1:50, designed by Amanuma Shun'ichi",
+  "kind": "photo",
+  "note": "The scholarly model in the present hall: lean-to roof with a raised middle, balcony, hipped upper roof, red timber.",
+  "date": "2020-06-04",
+  "date_basis": "page",
+  "author": "名古屋太郎",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "fa961ea60368ba9d8b3e6e7914101db6ac81abba5299eac15126c0123017a59a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.68895,
+    "lon": 135.83985,
+    "heading_deg": 30,
+    "shows": "model of hall 1 from its south-east",
+    "approximate": true,
+    "model": {
+      "at": [
+        211.805,
+        -310.089,
+        18.456
+      ],
+      "look": [
+        7.407,
+        -10.849,
+        28.033
+      ],
+      "fov": 11.738,
+      "size_px": [
+        1280,
+        720
+      ],
+      "residual_px": 2.4,
+      "quality": "good"
+    }
+  }
+}

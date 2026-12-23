@@ -1,0 +1,86 @@
+{
+  "id": "south-tier-2",
+  "name": "South wall, arched recesses, middle tier",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -38.15,
+      -115.35
+    ],
+    "b": [
+      -2.52,
+      -115.35
+    ],
+    "z0": -0.98,
+    "z1": 5.2,
+    "t": 1.54,
+    "openings": [
+      {
+        "at": 3.25,
+        "w": 5.1,
+        "sill": -0.97,
+        "head": 4.5,
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 9.95,
+        "w": 5.1,
+        "sill": -0.97,
+        "head": 4.5,
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 16.95,
+        "w": 5.1,
+        "sill": -0.97,
+        "head": 4.5,
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 23.95,
+        "w": 5.1,
+        "sill": -0.97,
+        "head": 4.5,
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 31.55,
+        "w": 5.1,
+        "sill": -0.97,
+        "head": 4.5,
+        "kind": "open",
+        "n": 12
+      }
+    ],
+    "bands": [
+      {
+        "z": 4.9,
+        "h": 0.28,
+        "out": 0.18
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1750,
+  "valid_to": null,
+  "claims": [
+    "c-walls",
+    "c-south-arches",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

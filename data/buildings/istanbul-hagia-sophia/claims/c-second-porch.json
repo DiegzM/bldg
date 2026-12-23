@@ -1,0 +1,15 @@
+{
+  "id": "c-second-porch",
+  "attribute": "porch of 415",
+  "value": "twelve columns on six steps, 3.6 m apart; the middle four larger, under a gable with an arch",
+  "valid_from": 415,
+  "valid_to": 532,
+  "level": "inferred",
+  "sources": [
+    "sahin_2024"
+  ],
+  "locator": "figures 20, 22 and 23",
+  "method": "six column places on the northern half read off the plan of 1935 (y 2.9 to 20.9, x -70.1), mirrored to the south; heights measured on Schneider's reconstruction drawing by the same 3.6 m spacing",
+  "derived_from": [],
+  "note": "The northern half was dug out; the southern half and all heights are a reconstruction. It really lies about 2 m below today's floor."
+}

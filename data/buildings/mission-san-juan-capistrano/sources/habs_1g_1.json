@@ -1,0 +1,25 @@
+{
+  "id": "habs_1g_1",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_May_1937_SHOP_RUINS_(FROM_S._W._CORNER)_-_Mission_San_Juan_Capistrano,_Industrial_Shops,_Olive_Street,_between_HABS_CAL,30-SAJUC,1G-2.tif",
+  "title": "HABS photo 1G-1: shop ruins from the front",
+  "kind": "photo",
+  "note": "",
+  "date": "1937-05",
+  "date_basis": "printed on the file: photographed May 1937",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "fc7046984fdd27665b9175af116bf4c1e8bae0c7085dbe0450acd0a633f7601d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 328,
+    "shows": "low adobe walls and brick pier stubs",
+    "approximate": true
+  }
+}

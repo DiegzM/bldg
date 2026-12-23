@@ -1,0 +1,17 @@
+{
+  "id": "engelhardt_1922",
+  "url": "https://archive.org/details/sanjuancapistran00engeuoft",
+  "title": "Engelhardt: San Juan Capistrano Mission",
+  "kind": "text",
+  "note": "Quotes the yearly mission reports: what was built each year.",
+  "date": "1922",
+  "date_basis": "title page",
+  "author": "Zephyrin Engelhardt",
+  "archive_url": null,
+  "sha256": "f1660784a71331f7022cd774efa08be4786845cfecaab1d7135db946a600a8b3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

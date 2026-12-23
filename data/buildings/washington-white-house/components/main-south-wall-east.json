@@ -1,0 +1,103 @@
+{
+ "id": "main-south-wall-east",
+ "name": "South wall, east part",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   30.174,
+   0
+  ],
+  "b": [
+   51.24,
+   0
+  ],
+  "z0": 3.86,
+  "z1": 16.3,
+  "t": 0.94,
+  "openings": [
+   {
+    "at": 2.046,
+    "w": 1.46,
+    "sill": 3.95,
+    "head": 8.32
+   },
+   {
+    "at": 6.116,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 10.246,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 14.416,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 18.396,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 2.046,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 6.116,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 10.246,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 14.416,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 18.396,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   }
+  ],
+  "inside": "#e6e2d6",
+  "reveal": "#e6e2d6"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-main-size",
+  "c-wall-heights",
+  "c-south-bays",
+  "c-windows",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

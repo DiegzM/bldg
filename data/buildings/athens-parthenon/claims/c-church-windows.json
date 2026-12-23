@@ -1,0 +1,15 @@
+{
+  "id": "c-church-windows",
+  "attribute": "church.windows",
+  "value": "windows cut high in the long walls, through the carved frieze",
+  "level": "documented",
+  "valid_from": 590,
+  "valid_to": 1687,
+  "sources": [
+    "wp_church"
+  ],
+  "locator": "clerestory; the number is not given",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

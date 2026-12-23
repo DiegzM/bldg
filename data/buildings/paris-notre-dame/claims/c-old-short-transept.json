@@ -1,0 +1,16 @@
+{
+  "id": "c-old-short-transept",
+  "attribute": "transept.first_ends",
+  "value": "end walls just past the outer aisles",
+  "level": "inferred",
+  "valid_from": 1200,
+  "valid_to": 1270,
+  "sources": [
+    "vld_cathedrale",
+    "vld_description"
+  ],
+  "locator": null,
+  "method": "each arm had two bays at first and was made longer by one short bay after 1250",
+  "derived_from": [],
+  "note": ""
+}

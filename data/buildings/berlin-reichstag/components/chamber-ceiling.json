@@ -1,0 +1,39 @@
+{
+ "id": "chamber-ceiling",
+ "name": "Glass ceiling of the chamber",
+ "generator": "brt_lightceiling",
+ "params": {
+  "x0": -14.6,
+  "x1": 14.6,
+  "y0": -3.0,
+  "y1": 17.8,
+  "z": 22.4,
+  "border": 3.0,
+  "nx": 9,
+  "ny": 6,
+  "cove": 1.6
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1933,
+ "claims": [
+  "c-chamber-ceiling",
+  "c-opened-1894",
+  "c-fire-1933",
+  "c-finish-plaster",
+  "c-color-plaster"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "note": ""
+}

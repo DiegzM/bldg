@@ -1,0 +1,38 @@
+{
+  "id": "s4b-frog-altar",
+  "name": "Altar of the frogs",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -38.6,
+          7.6,
+          -36.43,
+          10.9
+        ],
+        "z0": -4.6,
+        "z1": -2.46
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "claims": [
+    "c-frogs",
+    "c-stage4b-date",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "valid_to": 1522
+}

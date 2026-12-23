@@ -1,0 +1,15 @@
+{
+  "id": "c-stage6-date",
+  "attribute": "stage 6.built",
+  "value": "about 1486",
+  "valid_from": 1486,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mxdesc_etapas"
+  ],
+  "locator": "paragraph on this stage",
+  "method": null,
+  "derived_from": [],
+  "note": "Chronology of Eduardo Matos Moctezuma, from reign of Ahuitzotl, 1486 to 1502. Other scholars shift some stages to other rulers."
+}

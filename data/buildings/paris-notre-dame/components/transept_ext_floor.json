@@ -1,0 +1,77 @@
+{
+  "id": "transept_ext_floor",
+  "name": "Floor by the great roses",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            63.0,
+            19.6,
+            0
+          ],
+          [
+            79.0,
+            19.6,
+            0
+          ],
+          [
+            79.0,
+            25.9,
+            0
+          ],
+          [
+            63.0,
+            25.9,
+            0
+          ]
+        ],
+        "t": 0.2
+      },
+      {
+        "pts": [
+          [
+            63.0,
+            -25.9,
+            0
+          ],
+          [
+            79.0,
+            -25.9,
+            0
+          ],
+          [
+            79.0,
+            -19.6,
+            0
+          ],
+          [
+            63.0,
+            -19.6,
+            0
+          ]
+        ],
+        "t": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-finish-floor",
+    "c-color-floor"
+  ]
+}

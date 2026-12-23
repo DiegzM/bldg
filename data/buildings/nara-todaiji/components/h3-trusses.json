@@ -1,0 +1,31 @@
+{
+  "id": "h3-trusses",
+  "name": "Steel girders above the ceiling",
+  "generator": "ndj_truss",
+  "params": {
+    "xs": [
+      -6.2,
+      6.2
+    ],
+    "y0": -14,
+    "y1": 14,
+    "z": 30.6,
+    "h": 3.6,
+    "n": 8,
+    "w": 0.32
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1913,
+  "valid_to": null,
+  "claims": [
+    "c-truss",
+    "c-color-iron"
+  ],
+  "color": {
+    "claim": "c-color-iron"
+  }
+}

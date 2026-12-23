@@ -1,0 +1,52 @@
+{
+  "id": "arcade-pilasters-south",
+  "name": "Arcade pilasters, south",
+  "generator": "pnyc_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          68.55,
+          0
+        ],
+        "at": [
+          0.7,
+          9.657,
+          19.214,
+          28.771,
+          38.328,
+          47.885,
+          57.442,
+          66.999
+        ]
+      }
+    ],
+    "z0": 0,
+    "z1": 10.1,
+    "width": 0.95,
+    "out": 0.18
+  },
+  "position": [
+    217.6,
+    57.0,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1910,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-arcade",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

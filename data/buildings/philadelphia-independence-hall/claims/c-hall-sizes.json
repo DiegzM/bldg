@@ -1,0 +1,16 @@
+{
+  "id": "c-hall-sizes",
+  "attribute": "room.central_hall_order",
+  "value": "four engaged Doric columns a side, arches 5.5 m high between them",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_22",
+    "habs_09"
+  ],
+  "locator": "scaled from the section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

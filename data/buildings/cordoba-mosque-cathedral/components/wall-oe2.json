@@ -1,0 +1,60 @@
+{
+  "id": "wall-oe2",
+  "name": "East wall of 833",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      37.9,
+      -67.6
+    ],
+    "b": [
+      37.9,
+      -41.6
+    ],
+    "z0": -6,
+    "z1": 10.6,
+    "t": 1.2,
+    "buttress": [
+      {
+        "at": 12.0,
+        "w": 2.1,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 1.7,
+        "w": 3.2,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 10.31,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 833,
+  "valid_to": 987,
+  "claims": [
+    "c-years-2",
+    "c-east-wall-old",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

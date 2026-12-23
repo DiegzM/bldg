@@ -1,0 +1,78 @@
+{
+  "id": "drive-south",
+  "name": "Carriage drive, south",
+  "generator": "pnyc_slope",
+  "params": {
+    "items": [
+      [
+        [
+          155.0,
+          1.32,
+          -5.03
+        ],
+        [
+          217.98,
+          1.32,
+          -1.25
+        ],
+        [
+          217.98,
+          15.0,
+          -1.25
+        ],
+        [
+          155.0,
+          15.0,
+          -5.03
+        ]
+      ],
+      [
+        [
+          149.0,
+          1.32,
+          -5.03
+        ],
+        [
+          154.99,
+          1.32,
+          -5.03
+        ],
+        [
+          154.99,
+          15.0,
+          -5.03
+        ],
+        [
+          149.0,
+          15.0,
+          -5.03
+        ]
+      ]
+    ],
+    "thick": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-drives",
+    "c-levels",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

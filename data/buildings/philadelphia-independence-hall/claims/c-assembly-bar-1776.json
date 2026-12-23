@@ -1,0 +1,13 @@
+{
+  "id": "c-assembly-bar-1776",
+  "attribute": "room.assembly_bar_1776",
+  "value": "a bar across the room as in the restored one",
+  "level": "inferred",
+  "valid_from": 1748,
+  "valid_to": 1816,
+  "sources": [
+    "habs_09",
+    "nps_court"
+  ],
+  "method": "The restoration is of the 18th century room; the court room across the hall is known to have had a bar, so the same place and form are used here."
+}

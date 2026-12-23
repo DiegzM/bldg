@@ -1,0 +1,36 @@
+{
+  "id": "gothic-roof",
+  "name": "Gothic nave, tile roof",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "width": 14.3,
+    "length": 35.7,
+    "rise": 3.4,
+    "eave": 0,
+    "z": 14.03,
+    "ends": [
+      false,
+      false
+    ]
+  },
+  "position": [
+    -31.6,
+    -66.65,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1489,
+  "valid_to": null,
+  "claims": [
+    "c-gothic-nave",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

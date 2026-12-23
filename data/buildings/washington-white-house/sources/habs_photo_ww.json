@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_ww",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026321pv.jpg",
+  "title": "HABS photo DC-37-170: West Wing north front",
+  "kind": "photo",
+  "note": "north front and porch",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "aef6d314eacb2a77b147863f3a4d57b8fd8ee6b3f838324513c053416b7735d9",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8982,
+    "lon": -77.0374,
+    "heading_deg": 185,
+    "shows": "West Wing north front",
+    "approximate": true
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "wall-hall-west",
+ "name": "Arches to the Court Room",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   13.3,
+   0.62
+  ],
+  "b": [
+   13.3,
+   12.94
+  ],
+  "z0": 0.78,
+  "z1": 6.84,
+  "t": 0.3,
+  "openings": [
+   {
+    "at": 3.17,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round"
+   },
+   {
+    "at": 6.2,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round"
+   },
+   {
+    "at": 9.24,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round"
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-court-room",
+  "finish-interior"
+ ],
+ "finish": {
+  "claim": "finish-interior"
+ }
+}

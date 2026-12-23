@@ -1,0 +1,49 @@
+{
+ "id": "east-portico-upper-floor",
+ "name": "Room over the carriage drive",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    -14.6,
+    -46.7
+   ],
+   [
+    14.6,
+    -46.7
+   ],
+   [
+    14.6,
+    -43.1
+   ],
+   [
+    -14.6,
+    -43.1
+   ]
+  ],
+  "z": 17.4,
+  "thick": 0.4
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-finish-plaster",
+  "c-color-plaster"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "id": "wiki_station",
+  "url": "https://en.wikipedia.org/wiki/Pennsylvania_Station_(1910%E2%80%931963)",
+  "title": "Wikipedia: Pennsylvania Station (1910-1963)",
+  "kind": "text",
+  "note": "Overview with dates of construction, changes, demolition and where the fragments went",
+  "archive_url": null,
+  "sha256": "83f0294526da734553370f7e3ef8758c31a168388e2da3d1ff0178913b746e03",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

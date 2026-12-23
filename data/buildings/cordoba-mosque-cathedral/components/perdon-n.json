@@ -1,0 +1,86 @@
+{
+  "id": "perdon-n",
+  "name": "Gate of Forgiveness, street front",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      6.95,
+      61.5
+    ],
+    "b": [
+      -0.95,
+      61.5
+    ],
+    "z0": -2,
+    "z1": 13.0,
+    "t": 1.6,
+    "openings": [
+      {
+        "at": 3.95,
+        "w": 3.7,
+        "sill": 1.4,
+        "head": 9.0,
+        "shape": "horseshoe",
+        "kind": "door",
+        "n": 14,
+        "leaf": 5.8,
+        "tone": "#8a6a3a",
+        "stud": "#a5834a"
+      },
+      {
+        "at": 1.7,
+        "w": 1.5,
+        "sill": 9.4,
+        "head": 11.6,
+        "kind": "blind",
+        "n": 8
+      },
+      {
+        "at": 3.95,
+        "w": 1.5,
+        "sill": 9.4,
+        "head": 11.6,
+        "kind": "blind",
+        "n": 8
+      },
+      {
+        "at": 6.2,
+        "w": 1.5,
+        "sill": 9.4,
+        "head": 11.6,
+        "kind": "blind",
+        "n": 8
+      }
+    ],
+    "bands": [
+      {
+        "z": 8.7,
+        "h": 0.25,
+        "out": 0.15
+      },
+      {
+        "z": 12.4,
+        "h": 0.35,
+        "out": 0.3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1377,
+  "valid_to": null,
+  "claims": [
+    "c-perdon",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

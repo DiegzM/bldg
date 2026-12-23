@@ -1,0 +1,67 @@
+{
+ "id": "court-west",
+ "name": "Court Room, west wall",
+ "generator": "ihall_paneling",
+ "params": {
+  "a": [
+   1.045,
+   0.62
+  ],
+  "b": [
+   1.045,
+   12.94
+  ],
+  "openings": [
+   {
+    "at": 4.32,
+    "w": 1.66,
+    "sill": 3.17,
+    "head": 5.8
+   },
+   {
+    "at": 7.96,
+    "w": 1.66,
+    "sill": 3.17,
+    "head": 5.8
+   },
+   {
+    "at": 1.73,
+    "w": 1.2,
+    "sill": 1.7,
+    "head": 4.1
+   }
+  ],
+  "bays": [
+   2.83,
+   9.33,
+   11.78
+  ],
+  "pilaster": [
+   0.36,
+   0.08
+  ],
+  "z0": 0.772,
+  "z1": 6.83,
+  "dado": 1.13,
+  "entab": 0.5,
+  "rail": 9,
+  "teeth": 0,
+  "crown": 0.3,
+  "thick": 0.045,
+  "casing": 0.16
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1968,
+ "valid_to": null,
+ "claims": [
+  "c-court-furniture",
+  "c-color-court"
+ ],
+ "color": {
+  "claim": "c-color-court"
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "aisle-boards-south",
+  "name": "Boards under the south aisle roof",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 44.7,
+    "depth": 4.75,
+    "pitch_deg": 22,
+    "high": "N",
+    "overhang": 0,
+    "filled": false,
+    "thickness": 0.03
+  },
+  "position": [
+    0.72,
+    -4.78,
+    10.42
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-built",
+    "c-trusses",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

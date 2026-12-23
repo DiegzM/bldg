@@ -1,0 +1,42 @@
+{
+ "id": "north-portico-parapet-east",
+ "name": "Portico balustrade, east",
+ "generator": "wh_balustrade",
+ "params": {
+  "path": [
+   [
+    33.02,
+    25.65
+   ],
+   [
+    33.02,
+    37.3
+   ]
+  ],
+  "z": 17.31,
+  "height": 0.94,
+  "posts": [
+   5.21,
+   8.13,
+   11.25
+  ],
+  "post": 1.0,
+  "thick": 0.36,
+  "step": 0.38,
+  "radius": 0.085
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

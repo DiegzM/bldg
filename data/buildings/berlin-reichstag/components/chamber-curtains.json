@@ -1,0 +1,51 @@
+{
+ "id": "chamber-curtains",
+ "name": "Curtains in the arches behind the president",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    -4.84,
+    18.1,
+    7.81,
+    -2.36,
+    18.2,
+    12.59,
+    "#6d5a48"
+   ],
+   [
+    -1.24,
+    18.1,
+    7.81,
+    1.24,
+    18.2,
+    12.59,
+    "#6d5a48"
+   ],
+   [
+    2.36,
+    18.1,
+    7.81,
+    4.84,
+    18.2,
+    12.59,
+    "#6d5a48"
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1933,
+ "claims": [
+  "c-chamber-1894",
+  "c-opened-1894",
+  "c-fire-1933"
+ ],
+ "replaces": null,
+ "note": "The photograph shows drawn curtains; their color is not known."
+}

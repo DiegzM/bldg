@@ -1,0 +1,34 @@
+{
+  "id": "roof-1982",
+  "name": "Protective roof over Stage II",
+  "generator": "tmay_lean_roof",
+  "params": {
+    "rect": [
+      -9,
+      -18,
+      17,
+      17
+    ],
+    "z_west": 4.6,
+    "z_east": 1.9,
+    "down": -4.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1982,
+  "valid_to": 2024,
+  "claims": [
+    "c-roofs",
+    "c-finish-steel",
+    "c-color-roof-green"
+  ],
+  "finish": {
+    "claim": "c-finish-steel"
+  },
+  "color": {
+    "claim": "c-color-roof-green"
+  }
+}

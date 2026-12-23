@@ -1,0 +1,62 @@
+{
+ "id": "hall-arch-rings",
+ "name": "Arch moldings of the hall",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   13.3,
+   0.62
+  ],
+  "b": [
+   13.3,
+   12.94
+  ],
+  "heads": [
+   {
+    "at": 3.17,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round",
+    "arch": 0.24,
+    "ring": true,
+    "key_w": 0.26
+   },
+   {
+    "at": 6.2,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round",
+    "arch": 0.24,
+    "ring": true,
+    "key_w": 0.26
+   },
+   {
+    "at": 9.24,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round",
+    "arch": 0.24,
+    "ring": true,
+    "key_w": 0.26
+   }
+  ],
+  "stone": "#e9e6dc"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

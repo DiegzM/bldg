@@ -1,0 +1,15 @@
+{
+  "id": "aoc_rotunda",
+  "url": "https://www.aoc.gov/explore-capitol-campus/buildings-grounds/capitol-building/rotunda",
+  "title": "Architect of the Capitol: the Rotunda",
+  "kind": "text",
+  "note": "Size, paintings, frieze, reliefs and floor of the Rotunda",
+  "publisher": "Architect of the Capitol",
+  "archive_url": null,
+  "sha256": "12b4a434fe911bdb6cf4c0e7dfa9869d37e7fec6861bb94e40e635bc521284c4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

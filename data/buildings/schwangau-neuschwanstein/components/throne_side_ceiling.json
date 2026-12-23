@@ -1,0 +1,97 @@
+{
+  "id": "throne_side_ceiling",
+  "name": "Throne Hall: ceiling of the side aisles",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          1.55,
+          1.55,
+          24.95
+        ],
+        [
+          2.95,
+          1.55,
+          24.95
+        ],
+        [
+          2.95,
+          15.55,
+          24.95
+        ],
+        [
+          1.55,
+          15.55,
+          24.95
+        ]
+      ],
+      [
+        [
+          12.25,
+          1.55,
+          24.95
+        ],
+        [
+          13.65,
+          1.55,
+          24.95
+        ],
+        [
+          13.65,
+          15.55,
+          24.95
+        ],
+        [
+          12.25,
+          15.55,
+          24.95
+        ]
+      ],
+      [
+        [
+          2.95,
+          1.55,
+          24.95
+        ],
+        [
+          12.25,
+          1.55,
+          24.95
+        ],
+        [
+          12.25,
+          2.95,
+          24.95
+        ],
+        [
+          2.95,
+          2.95,
+          24.95
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.15
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-throne-wall"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-fin-plaster",
+    "c-col-throne-wall"
+  ],
+  "rotation_deg": 11.38
+}

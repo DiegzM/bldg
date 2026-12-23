@@ -1,0 +1,23 @@
+{
+  "id": "altar",
+  "name": "Altar and its canopy",
+  "generator": "hsoph_altar_canopy",
+  "params": {
+    "x": 34.5
+  },
+  "position": [
+    0,
+    0,
+    0.9
+  ],
+  "valid_from": 562,
+  "valid_to": 1453,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "claims": [
+    "c-church-fittings",
+    "c-screen",
+    "c-fin-marble"
+  ]
+}

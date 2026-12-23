@@ -1,0 +1,15 @@
+{
+  "id": "c-early-nave-walls",
+  "attribute": "nave.first_outer_walls",
+  "value": "plain outer walls with single pointed windows and flat buttresses, no chapels",
+  "level": "inferred",
+  "valid_from": 1200,
+  "valid_to": 1245,
+  "sources": [
+    "vld_cathedrale"
+  ],
+  "locator": null,
+  "method": "as at the choir",
+  "derived_from": [],
+  "note": ""
+}

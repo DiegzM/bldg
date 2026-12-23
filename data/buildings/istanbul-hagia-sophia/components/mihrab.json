@@ -1,0 +1,28 @@
+{
+  "id": "mihrab",
+  "name": "Prayer niche",
+  "generator": "hsoph_mihrab",
+  "params": {
+    "width": 4.0,
+    "height": 5.9
+  },
+  "position": [
+    41.4,
+    -1.5,
+    0.9
+  ],
+  "rotation_deg": -27,
+  "valid_from": 1453,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-mihrab",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

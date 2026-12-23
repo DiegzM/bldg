@@ -1,0 +1,51 @@
+{
+ "id": "roof-north",
+ "name": "Roof, north",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    -62.9,
+    -14.85
+   ],
+   [
+    -42.2,
+    -14.85
+   ],
+   [
+    -42.2,
+    15.25
+   ],
+   [
+    -62.9,
+    15.25
+   ]
+  ],
+  "z": 26.3,
+  "thick": 0.5,
+  "under": "+#d8d0bf"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1892,
+ "valid_to": 1945,
+ "claims": [
+  "c-roofs-1894",
+  "c-built",
+  "c-battle-1945",
+  "c-finish-roof",
+  "c-color-roof"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-roof"
+ },
+ "color": {
+  "claim": "c-color-roof"
+ },
+ "note": ""
+}

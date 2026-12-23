@@ -1,0 +1,17 @@
+{
+  "id": "c-sign-name",
+  "attribute": "sign.name",
+  "value": "LATINOAMERICANA in dark letters on a pale board at the top of the shaft",
+  "level": "documented",
+  "valid_from": 1968,
+  "valid_to": null,
+  "sources": [
+    "ttu_general_view",
+    "commons_alameda_1986",
+    "commons_orbit_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

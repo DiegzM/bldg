@@ -1,0 +1,32 @@
+{
+ "id": "conservatory",
+ "name": "Iron conservatory",
+ "generator": "wh_glasshouse",
+ "params": {
+  "x0": -57.5,
+  "y0": 5.0,
+  "x1": -7.95,
+  "y1": 14.1,
+  "z0": 3.96,
+  "foot": 0.6,
+  "eave": 6.6,
+  "ridge": 8.9,
+  "step": 1.2,
+  "rows": 2,
+  "lantern": 0.25
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1868,
+ "valid_to": 1902,
+ "claims": [
+  "c-conservatory-1868",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

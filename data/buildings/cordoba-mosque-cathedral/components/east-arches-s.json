@@ -1,0 +1,76 @@
+{
+  "id": "east-arches-s",
+  "name": "Arches in the old east wall, south",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      38.2,
+      -111.4
+    ],
+    "b": [
+      38.2,
+      -67.0
+    ],
+    "z0": -0.03,
+    "z1": 10.3,
+    "t": 1.6,
+    "openings": [
+      {
+        "at": 40.0,
+        "w": 5.116,
+        "sill": -0.01,
+        "head": 7.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 29.4,
+        "w": 5.847,
+        "sill": -0.01,
+        "head": 7.9,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 18.5,
+        "w": 5.664,
+        "sill": -0.01,
+        "head": 7.9,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 7.95,
+        "w": 5.025,
+        "sill": -0.01,
+        "head": 7.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      }
+    ],
+    "ends": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-east-wall-old",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

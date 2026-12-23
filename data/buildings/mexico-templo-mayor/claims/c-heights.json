@@ -1,0 +1,16 @@
+{
+  "id": "c-heights",
+  "attribute": "heights.stages 2 to 5",
+  "value": "summits 3.89, 15.04, 23.83 and 29.06 m above the excavated foot",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mazari_1989",
+    "inegi_lidar"
+  ],
+  "locator": "fig. 1",
+  "method": "From fig. 1: angles of the surviving feet carried up. The excavated foot is set 5.2 m below the last plaza; the lidar of the ruin agrees within about a meter. Only the summit of Stage II is really there.",
+  "derived_from": [],
+  "note": ""
+}

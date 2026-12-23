@@ -1,0 +1,16 @@
+{
+  "id": "c-dome-foot-ring",
+  "attribute": "dome.foot_ring",
+  "value": "the lowest upright ring of the dome, from 31.1 to 33.0 above the floor, is bare brick, not lead; the lead starts on the step above it",
+  "level": "documented",
+  "valid_from": 735,
+  "valid_to": null,
+  "sources": [
+    "dome_east_2026",
+    "gianicolo_2012"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

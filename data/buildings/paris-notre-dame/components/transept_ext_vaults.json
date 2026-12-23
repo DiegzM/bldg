@@ -1,0 +1,100 @@
+{
+  "id": "transept_ext_vaults",
+  "name": "Vaults by the great roses",
+  "generator": "ndame_vaults",
+  "params": {
+    "spring": 25.6,
+    "crown": 33.4,
+    "n": 5,
+    "rib": [
+      0.36,
+      0.36
+    ],
+    "cells": [
+      {
+        "pts": [
+          [
+            64.0,
+            19.0
+          ],
+          [
+            78.2,
+            19.0
+          ],
+          [
+            78.2,
+            24.7
+          ],
+          [
+            64.0,
+            24.7
+          ]
+        ],
+        "edge": [
+          33.1,
+          32.2,
+          33.1,
+          32.2
+        ],
+        "stilt": [
+          0,
+          2.2,
+          0,
+          2.2
+        ],
+        "plain": [
+          0
+        ]
+      },
+      {
+        "pts": [
+          [
+            64.0,
+            -19.0
+          ],
+          [
+            78.2,
+            -19.0
+          ],
+          [
+            78.2,
+            -24.7
+          ],
+          [
+            64.0,
+            -24.7
+          ]
+        ],
+        "edge": [
+          33.1,
+          32.2,
+          33.1,
+          32.2
+        ],
+        "stilt": [
+          0,
+          2.2,
+          0,
+          2.2
+        ],
+        "plain": [
+          0
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-dome-sphere",
+  "attribute": "dome.radius_m",
+  "value": 22.0,
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aliberti_2015",
+    "fletcher_2019"
+  ],
+  "locator": "sphere of 43.98 to 44.06 m across",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

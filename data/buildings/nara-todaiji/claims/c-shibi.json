@@ -1,0 +1,18 @@
+{
+  "id": "c-shibi",
+  "attribute": "ridge_ends",
+  "value": "two gilded curled ridge ends, about 3.2 m high",
+  "valid_from": 1913,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007",
+    "front_kitlv",
+    "front_props"
+  ],
+  "locator": null,
+  "method": "missing in every photo before the repair, present in all later ones; height from bldg solve outside",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "quinet_1855",
+  "url": "https://www.flickr.com/photos/anaglyphepeppin/49352149412/",
+  "title": "Stereo card, about 1855: no spire yet",
+  "kind": "photo",
+  "note": "From the southeast quay between the two spires: bare ridge, cross at the east end of the choir roof, new sacristy finished with a hipped roof.",
+  "archive_url": null,
+  "sha256": "3facda829ca3eb81e9d528cace81a4920943ceb56d5e27d7d80b8fcfb2b0bca3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1850/1859",
+  "date_basis": "caption says about 1855; the sacristy stands and the spire of 1859 does not",
+  "author": "Achille Quinet",
+  "publisher": "Flickr, anaglyphepeppin",
+  "view": {
+    "lat": 48.8513,
+    "lon": 2.3527,
+    "heading_deg": 305,
+    "shows": "from the southeast",
+    "approximate": true
+  }
+}

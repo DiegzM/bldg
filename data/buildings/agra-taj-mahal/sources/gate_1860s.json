@@ -1,0 +1,24 @@
+{
+  "id": "gate_1860s",
+  "url": "https://commons.wikimedia.org/wiki/File:KITLV_91971_-_Unknown_-_Gateway_at_the_Taj_Mahal_at_Agra_in_India_-_Around_1860.tif",
+  "title": "Great gate, 1860s",
+  "kind": "photo",
+  "note": "A front of the great gate behind trees",
+  "date": "1860/1870",
+  "date_basis": "catalog gives \"around 1860\"",
+  "author": "Unknown authorUnknown author",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1722,
+    "lon": 78.0418,
+    "heading_deg": 170,
+    "shows": "great gate",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "15d692237664bb4b7c5690abedf3aebaf41357da4ca1de80b5f07913cfd2d964",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

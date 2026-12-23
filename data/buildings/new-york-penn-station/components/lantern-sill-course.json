@@ -1,0 +1,54 @@
+{
+  "id": "lantern-sill-course",
+  "name": "Waiting room: sill course",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 24.7,
+    "height": 0.55,
+    "depth": 0.3,
+    "path": [
+      [
+        97.0,
+        14.3
+      ],
+      [
+        133.4,
+        14.3
+      ],
+      [
+        133.4,
+        113.3
+      ],
+      [
+        97.0,
+        113.3
+      ]
+    ],
+    "closed": true,
+    "parts": "band",
+    "back": 0.05
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-lantern",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

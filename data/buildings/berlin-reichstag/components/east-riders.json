@@ -1,0 +1,44 @@
+{
+ "id": "east-riders",
+ "name": "Riders on the east corner blocks",
+ "generator": "brt_riders",
+ "params": {
+  "items": [
+   [
+    -16.4,
+    -38.0,
+    38.88,
+    4.8,
+    0,
+    0
+   ],
+   [
+    16.4,
+    -38.0,
+    38.88,
+    4.8,
+    0,
+    0
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-riders",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-bronze"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-bronze"
+ },
+ "note": "Figures are plain stand-ins: size and place are right, likeness is not claimed."
+}

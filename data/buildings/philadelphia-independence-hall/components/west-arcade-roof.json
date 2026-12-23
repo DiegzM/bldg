@@ -1,0 +1,41 @@
+{
+ "id": "west-arcade-roof",
+ "name": "West arcade, roof",
+ "generator": "ihall_roof",
+ "params": {
+  "x0": -10.98,
+  "x1": 0.0,
+  "y0": 8.93,
+  "y1": 13.03,
+  "eave": 6.33,
+  "deck": 7.27,
+  "y2": 10.98,
+  "y3": 10.98,
+  "over": 0,
+  "thick": 0.1,
+  "ends": [
+   -3.4,
+   0
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-roof",
+  "c-color-shingle"
+ ],
+ "finish": {
+  "claim": "finish-roof"
+ },
+ "color": {
+  "claim": "c-color-shingle"
+ }
+}

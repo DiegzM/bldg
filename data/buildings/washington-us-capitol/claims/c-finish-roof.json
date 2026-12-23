@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-roof",
+  "attribute": "finish.roofs",
+  "value": "standing-seam-metal",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_07",
+    "cvc_plaza_2008"
+  ],
+  "locator": null,
+  "method": "Copper sheet roofs.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,65 @@
+{
+  "id": "palas_east_walls_foot",
+  "name": "Palas, east part: foot of the walls",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -32.2,
+        -8.35
+      ],
+      [
+        0,
+        -8.35
+      ],
+      [
+        0,
+        7.1
+      ],
+      [
+        -9.7,
+        7.1
+      ],
+      [
+        -9.7,
+        8.35
+      ],
+      [
+        -32.2,
+        8.35
+      ]
+    ],
+    "closed": true,
+    "skip": [
+      1,
+      5
+    ],
+    "z0": -14,
+    "z1": 0,
+    "rows": [],
+    "feet": {
+      "2": -18,
+      "3": -18,
+      "4": -14
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas",
+    "c-cellar-1872",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

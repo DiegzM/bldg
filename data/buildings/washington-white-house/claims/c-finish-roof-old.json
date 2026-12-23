@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-roof-old",
+  "attribute": "finish.roof_old",
+  "value": "slate",
+  "valid_from": 1800,
+  "valid_to": 1927,
+  "level": "inferred",
+  "sources": [
+    "restoration_1903"
+  ],
+  "locator": "old prints and photos show a dark roof; the 1902 plan names tin only for the repairs at the gutters",
+  "method": "dark smooth roof in prints and photos, usual material of the date",
+  "derived_from": [],
+  "note": ""
+}

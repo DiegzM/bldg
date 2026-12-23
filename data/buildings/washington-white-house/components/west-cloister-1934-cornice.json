@@ -1,0 +1,39 @@
+{
+ "id": "west-cloister-1934-cornice",
+ "name": "West colonnade, cornice",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -41.88,
+    -14.05
+   ],
+   [
+    -38.75,
+    -14.05
+   ],
+   [
+    -38.75,
+    4.0
+   ]
+  ],
+  "z": 3.09,
+  "height": 0.82,
+  "depth": 0.34
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ },
+ "replaces": "west-cloister-cornice"
+}

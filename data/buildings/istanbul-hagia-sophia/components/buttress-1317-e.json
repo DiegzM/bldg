@@ -1,0 +1,65 @@
+{
+  "id": "buttress-1317-e",
+  "name": "Grey stone buttresses, east",
+  "generator": "hsoph_buttress",
+  "params": {
+    "items": [
+      {
+        "at": [
+          50,
+          14.5
+        ],
+        "to": 180,
+        "width": 12.799999999999999,
+        "pier": 10.780000000000001,
+        "height": 22,
+        "slope": 0.6,
+        "batter": 2.0
+      },
+      {
+        "at": [
+          49,
+          -9.45
+        ],
+        "to": 180,
+        "width": 4.9,
+        "pier": 9.780000000000001,
+        "height": 20.9,
+        "slope": 1.6,
+        "batter": 2.0
+      },
+      {
+        "at": [
+          49,
+          -18.78
+        ],
+        "to": 180,
+        "width": 4.359999999999999,
+        "pier": 9.780000000000001,
+        "height": 20.9,
+        "slope": 1.6,
+        "batter": 2.0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1317,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-stone"
+  },
+  "color": {
+    "claim": "c-col-stone-minaret"
+  },
+  "claims": [
+    "c-buttress-1317",
+    "c-buttress-east",
+    "c-buttress-places",
+    "c-fin-stone",
+    "c-col-stone-minaret"
+  ]
+}

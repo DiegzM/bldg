@@ -1,0 +1,16 @@
+{
+  "id": "c-apse-lining",
+  "attribute": "apse.wall_lining",
+  "value": "apse wall in broad plain slabs of rose-yellow marble, no framed panels; two flat veined pilasters 1.15 wide with white capitals, middles 2.1 to each side of the axis, each with a dark green strip along both edges; a dark green band at about 9.4 above the floor and another under the entablature, plain rose-yellow slabs between them without dark squares",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "altar_2013",
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "read off the 2013 photo laid beside the model from the same camera; an earlier date is assumed because no other lining is recorded",
+  "derived_from": [],
+  "note": ""
+}

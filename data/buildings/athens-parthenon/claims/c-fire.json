@@ -1,0 +1,17 @@
+{
+  "id": "c-fire",
+  "attribute": "fire.ancient",
+  "value": "a great fire destroyed roof and ceilings; roof rebuilt over the inner building only",
+  "level": "inferred",
+  "valid_from": 267,
+  "valid_to": null,
+  "sources": [
+    "wp_parthenon",
+    "dooge_1909",
+    "penrose_1888"
+  ],
+  "locator": null,
+  "method": "date argued over (middle of the 3rd or the 4th century); the drain cut round the colonnade and the worn paving show it stood open to the sky before 1687",
+  "derived_from": [],
+  "note": ""
+}

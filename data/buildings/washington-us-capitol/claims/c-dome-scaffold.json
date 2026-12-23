@@ -1,0 +1,19 @@
+{
+  "id": "c-dome-scaffold",
+  "attribute": "dome.scaffold",
+  "value": "Timber tower through the middle of the Rotunda with mast and boom, growing with the dome",
+  "valid_from": 1856,
+  "valid_to": 1864,
+  "level": "documented",
+  "sources": [
+    "dome_scaffold",
+    "allen_07",
+    "jan_1856",
+    "attic_1861",
+    "winter_1863"
+  ],
+  "locator": "section; chapter 7, scaffold",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

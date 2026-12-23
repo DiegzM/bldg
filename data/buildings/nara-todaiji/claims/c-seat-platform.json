@@ -1,0 +1,16 @@
+{
+  "id": "c-seat-platform",
+  "attribute": "buddha.platform",
+  "value": "raised platform round the seat, about 2.3 m high and 22 m square, white panels with green cusped fields and a red rail",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "buddha_front_2023",
+    "inside_2025"
+  ],
+  "locator": null,
+  "method": "scaled on the columns in the photos",
+  "derived_from": [],
+  "note": "Its date is not known; drawn from 1709."
+}

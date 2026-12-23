@@ -1,0 +1,16 @@
+{
+  "id": "c-panes",
+  "attribute": "fronts.panes",
+  "value": "16 a side on the tower, 1.31 wide",
+  "level": "documented",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_south_drone_2024",
+    "commons_orbit_2024"
+  ],
+  "locator": null,
+  "method": "counted; width is the side divided by the count",
+  "derived_from": [],
+  "note": ""
+}

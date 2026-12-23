@@ -1,0 +1,24 @@
+{
+  "id": "cenotaphs_photo",
+  "url": "https://commons.wikimedia.org/wiki/File:TajCenotaphs3.jpg",
+  "title": "The two cenotaphs inside the screen",
+  "kind": "photo",
+  "note": "Both cenotaphs, the lamp, star paving",
+  "date": "before 2026",
+  "date_basis": "no date on the file page",
+  "author": "Nemonoman",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.17502,
+    "lon": 78.04213,
+    "heading_deg": 200,
+    "shows": "cenotaphs",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "f59457343a7ebed49e6249b19b61226433bfe1698250236047a4f937f9aec0c5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

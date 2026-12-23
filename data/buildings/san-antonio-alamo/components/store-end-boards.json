@@ -1,0 +1,36 @@
+{
+  "id": "store-end-boards",
+  "name": "Store: boards over the lean-to",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        6.09,
+        0.009,
+        3.3,
+        10.64,
+        0.1,
+        6.32
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-grenet-store",
+    "finish-wood",
+    "color-store"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "campanario-bare",
+  "name": "Campanario (bell wall)",
+  "generator": "bell_wall",
+  "params": {
+    "length": 8.0,
+    "thickness": 1.8,
+    "top": 6.3,
+    "bells": [
+      {
+        "at": 1.461,
+        "w": 1.45,
+        "sill": 3.05,
+        "head": 5.42,
+        "bell": 0.95
+      },
+      {
+        "at": 3.546,
+        "w": 1.4,
+        "sill": 3.05,
+        "head": 5.42,
+        "bell": 0.9
+      },
+      {
+        "at": 5.418,
+        "w": 0.965,
+        "sill": 3.05,
+        "head": 5.46,
+        "bell": 0.55
+      },
+      {
+        "at": 7.061,
+        "w": 0.94,
+        "sill": 3.05,
+        "head": 5.46,
+        "bell": 0.5
+      }
+    ]
+  },
+  "position": [
+    -16.776,
+    35.8,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "rotation_deg": -0.6,
+  "finish": {
+    "claim": "c-finish-bare-brick"
+  },
+  "color": {
+    "claim": "c-color-bare-brick"
+  },
+  "replaces": "campanario",
+  "claims": [
+    "c-bare-brick",
+    "c-campanario",
+    "c-finish-bare-brick",
+    "c-color-bare-brick"
+  ]
+}

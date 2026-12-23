@@ -1,0 +1,16 @@
+{
+  "id": "c-color-plaster",
+  "attribute": "color.inner_walls",
+  "value": "#e6dccb",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_a",
+    "ext_core"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: white plaster in shade and sun",
+  "derived_from": [],
+  "note": ""
+}

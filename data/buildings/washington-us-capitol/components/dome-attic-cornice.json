@@ -1,0 +1,79 @@
+{
+  "id": "dome-attic-cornice",
+  "name": "Cornice above the upper drum",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            16.7,
+            39.6
+          ],
+          [
+            16.7,
+            40.4
+          ],
+          [
+            16.15,
+            40.42
+          ]
+        ]
+      },
+      {
+        "line": [
+          [
+            15.9,
+            46.9
+          ],
+          [
+            16.4,
+            46.9
+          ],
+          [
+            16.4,
+            47.5
+          ],
+          [
+            16.5,
+            47.55
+          ],
+          [
+            16.6,
+            47.8
+          ],
+          [
+            16.8,
+            47.95
+          ],
+          [
+            16.8,
+            48.15
+          ],
+          [
+            16.9,
+            48.3
+          ],
+          [
+            15.3,
+            48.32
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1861,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

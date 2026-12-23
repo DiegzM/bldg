@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-iron",
+  "attribute": "finish.iron",
+  "value": "painted-wood",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "serra_altar_2019"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

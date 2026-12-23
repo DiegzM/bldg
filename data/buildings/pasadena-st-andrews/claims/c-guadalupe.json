@@ -1,0 +1,15 @@
+{
+  "id": "c-guadalupe",
+  "attribute": "chapels.guadalupe",
+  "value": "plain cream walls, a framed picture and candles",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "When it was given this use is not known"
+}

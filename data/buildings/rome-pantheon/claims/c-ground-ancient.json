@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-ancient",
+  "attribute": "ground.level_ancient",
+  "value": "the square and the ground round the temple lay level with the ancient paving, z 0",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": 950,
+  "sources": [
+    "turismo_paving_2020",
+    "saccone_2017"
+  ],
+  "locator": "",
+  "method": "the paving found under today's square, taken as level all round; under Agrippa it lay 1.5 to 2 m lower, but his temple is drawn on the later level too",
+  "derived_from": [],
+  "note": ""
+}

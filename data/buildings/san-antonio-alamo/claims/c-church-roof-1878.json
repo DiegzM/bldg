@@ -1,0 +1,16 @@
+{
+  "id": "c-church-roof-1878",
+  "attribute": "church.roof_1878",
+  "value": "new tin roof, one long ridge hipped at the altar end, eaves straight over the south transept",
+  "valid_from": 1878,
+  "valid_to": 1921,
+  "level": "documented",
+  "sources": [
+    "habs_record",
+    "photo_plaza_1878"
+  ],
+  "locator": "PDF page 12, tin roof of January 1878; picture",
+  "method": null,
+  "derived_from": [],
+  "note": "The text gives the tin and the month, the picture the shape. Ridge height scaled in the picture."
+}

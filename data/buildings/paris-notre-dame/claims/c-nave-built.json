@@ -1,0 +1,15 @@
+{
+  "id": "c-nave-built",
+  "attribute": "nave.built",
+  "value": "the four eastern bays about 1182 to 1190",
+  "level": "documented",
+  "valid_from": 1200,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": "Shown from the stage year 1200."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dop20",
+  "url": "https://download1.bayernwolke.de/a/dop20/data/32631_5268.tif",
+  "title": "Orthophoto, 20 cm: the castle from above",
+  "kind": "photo",
+  "note": "Roofs, paving of the courts, stairs and retaining walls.",
+  "author": "Bayerische Vermessungsverwaltung",
+  "publisher": "geodaten.bayern.de",
+  "status": "ok",
+  "view": {
+    "lat": 47.5575,
+    "lon": 10.7494,
+    "heading_deg": 0,
+    "shows": "the whole castle from above",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "3de86706b59cda3fca8ef7fb935a877e3a25353341e7a33a29ae2513eaa61748",
+  "content_type": "image/tiff",
+  "retrieved_at": "2026-12-22"
+}

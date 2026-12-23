@@ -1,0 +1,39 @@
+{
+  "id": "s7-frog-altar",
+  "name": "Stage VII, altar of the frogs",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -53.8,
+          8.3,
+          -51.3,
+          12.8
+        ],
+        "z0": -1.2,
+        "z1": 2.4
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1502,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage7-date",
+    "c-plan-7",
+    "c-recon-vi-vii",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

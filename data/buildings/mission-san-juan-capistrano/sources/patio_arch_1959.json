@@ -1,0 +1,24 @@
+{
+  "id": "patio_arch_1959",
+  "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Mission_San_Juan_Capistrano,_broken_arch_of_the_south_corridor_of_the_inner_patio_(NBY_6137).jpg",
+  "title": "Broken arch of the south corridor photo: 1959",
+  "kind": "photo",
+  "note": "",
+  "date": "1959",
+  "date_basis": "catalog date",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "50684667f5be584ef5ace2aad2f61ee7c6d85cd3295d00f78db0d2dbbfb21954",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 110,
+    "shows": "west end of the patio arcade",
+    "approximate": true
+  }
+}

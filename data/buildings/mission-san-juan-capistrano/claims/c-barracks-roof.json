@@ -1,0 +1,18 @@
+{
+  "id": "c-barracks-roof",
+  "attribute": "barracks.roof",
+  "value": "The Landmarks Club roofed the building again with split shakes in about 1907; a veranda on square brick piers runs along it.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "habs_1f_1",
+    "habs_1f_2",
+    "habs_1f_4"
+  ],
+  "locator": "Landmarks Club report: southwesterly building, 112 feet long",
+  "method": null,
+  "derived_from": [],
+  "note": "No recent photo of this roof was found; it may be different today."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-naos-upper",
+  "attribute": "naos.columns_upper",
+  "value": "a second, smaller row of columns on an architrave, no gallery floor",
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": null,
+  "sources": [
+    "dooge_1909",
+    "penrose_1888"
+  ],
+  "locator": "D'Ooge p. 135-136; Penrose p. 10 quotes Wheler",
+  "method": "the lower columns are too slender to reach the ceiling, and Wheler saw two tiers in 1676; heights of the tiers are proportioned, not measured",
+  "derived_from": [],
+  "note": ""
+}

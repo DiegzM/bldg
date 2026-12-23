@@ -1,0 +1,51 @@
+{
+  "id": "palas_east_roof_north",
+  "name": "Palas: roof over the north corridor",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -9.75,
+          7.2,
+          28.0
+        ],
+        [
+          -9.75,
+          8.75,
+          25.75
+        ],
+        [
+          -32.2,
+          8.75,
+          25.75
+        ],
+        [
+          -32.2,
+          7.2,
+          28.0
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1950,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof"
+  ],
+  "replaces": "palas_east_roof_north_first"
+}

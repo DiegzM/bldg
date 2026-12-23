@@ -1,0 +1,58 @@
+{
+ "id": "west-wing-roof",
+ "name": "West Wing, flat roof",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    -83.87,
+    -23.97
+   ],
+   [
+    -52.53,
+    -23.97
+   ],
+   [
+    -52.53,
+    5.37
+   ],
+   [
+    -83.87,
+    5.37
+   ],
+   [
+    -83.87,
+    -10.43
+   ],
+   [
+    -84.02,
+    -10.43
+   ],
+   [
+    -84.02,
+    -15.17
+   ],
+   [
+    -83.87,
+    -15.17
+   ]
+  ],
+  "z0": 7.1,
+  "z1": 7.43
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ },
+ "replaces": "west-wing-1909-roof"
+}

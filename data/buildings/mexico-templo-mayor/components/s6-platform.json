@@ -1,0 +1,68 @@
+{
+  "id": "s6-platform",
+  "name": "Stage VI, the low platform",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "outline": [
+          [
+            -53.28,
+            -39.78
+          ],
+          [
+            31.18,
+            -39.78
+          ],
+          [
+            31.18,
+            37.38
+          ],
+          [
+            -53.28,
+            37.38
+          ],
+          [
+            -53.28,
+            21.7
+          ],
+          [
+            -50.58,
+            21.7
+          ],
+          [
+            -50.58,
+            -23.1
+          ],
+          [
+            -53.28,
+            -23.1
+          ]
+        ],
+        "z0": -2.2,
+        "z1": 1.3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1486,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage6-date",
+    "c-plan-6",
+    "c-recon-vi-vii",
+    "c-height-6",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

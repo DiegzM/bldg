@@ -1,0 +1,17 @@
+{
+  "id": "c-attic",
+  "attribute": "top_storey.windows",
+  "value": "a large window in every second bay, small low windows in the others, three brackets in each bay for the masts of the awning, 240 in all; bronze shields between the windows are gone",
+  "level": "inferred",
+  "valid_from": 90,
+  "valid_to": null,
+  "sources": [
+    "tcn_description",
+    "outside_2026_18",
+    "drone_north_2021"
+  ],
+  "locator": null,
+  "method": "Windows and brackets as the photos show them; heights from the section.",
+  "derived_from": [],
+  "note": ""
+}

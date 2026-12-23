@@ -1,0 +1,16 @@
+{
+  "id": "c-color-marble",
+  "attribute": "color.extension_walls",
+  "value": "#e2e0da",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "east_2018_ne",
+    "west_2016"
+  ],
+  "locator": null,
+  "method": "Sunlit marble of the Senate wing, sampled by eye.",
+  "derived_from": [],
+  "note": ""
+}

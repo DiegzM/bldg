@@ -1,0 +1,48 @@
+{
+  "id": "throne_floor",
+  "name": "Throne Hall: mosaic floor",
+  "generator": "nsw_deck",
+  "params": {
+    "plan": [
+      [
+        1.56,
+        1.56
+      ],
+      [
+        13.64,
+        1.56
+      ],
+      [
+        13.64,
+        15.56
+      ],
+      [
+        1.56,
+        15.56
+      ]
+    ],
+    "z": 14.12,
+    "thick": 0.12
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-throne-floor"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-throne-floor",
+    "c-fin-marble",
+    "c-col-throne-floor"
+  ],
+  "rotation_deg": 11.38
+}

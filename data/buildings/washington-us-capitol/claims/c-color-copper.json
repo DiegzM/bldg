@@ -1,0 +1,15 @@
+{
+  "id": "c-color-copper",
+  "attribute": "color.old_dome",
+  "value": "#4a4e46",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plumbe_1846"
+  ],
+  "locator": null,
+  "method": "Much darker than the walls in the 1846 photograph; dull brown-green copper is the likely tone, set so that it draws as dark as in the photograph.",
+  "derived_from": [],
+  "note": ""
+}

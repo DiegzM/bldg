@@ -1,0 +1,39 @@
+{
+  "id": "drive-ceiling-middle-north",
+  "name": "Drive ceiling, north",
+  "generator": "pnyc_beams",
+  "params": {
+    "x0": 97.05,
+    "y0": 112.57,
+    "x1": 148.95,
+    "y1": 126.28,
+    "z": 12.9,
+    "nx": 11,
+    "ny": 3,
+    "wide": 1.0,
+    "drop": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-drives",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

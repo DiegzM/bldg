@@ -6,8 +6,9 @@ from collections import Counter
 
 from .data import REPO
 from .blender.generators import GENERATORS
-from .data import (BUILDING_FIELDS, BUILDING_STATUSES, BUILDING_TYPES, CLAIM_FIELDS, COMPONENT_FIELDS, LEVELS, LOCATION_FIELDS, RECORD_ID, SCHEMA_VERSION,
+from .data import (BUILDING_FIELDS, BUILDING_STATUSES, BUILDING_TYPES, CLAIM_FIELDS, COMPONENT_FIELDS, ELEVATION_FIELDS, GROUND_FIELDS, LANDSCAPE_FIELDS, LEVELS, LOCATION_FIELDS, RECORD_ID, SCHEMA_VERSION,
                    SOURCE_FIELDS, SOURCE_KINDS, SOURCE_STATUSES, linked_claims)
+from .landscape import PROVIDERS
 from .surfaces import SURFACES
 
 BANNED = ("ground", "terrain", "lawn", "road", "tree", "fence", "vehicle", "person", "sky")
@@ -65,6 +66,85 @@ def _fitted(model):
     if ("shift" in model or "roll_deg" in model) and "size_px" not in model:
         found.append("a shift or roll needs size_px, the photo's size it was fitted on")
     return found
+
+
+def _ground(data, err, warn):
+    """How high the building stands and how the ground lies: optional, but wrong ones would put it in the air or in the earth."""
+    b, known, claims = data["building"], [s.get("id") for s in data["sources"]], [c.get("id") for c in data["claims"]]
+    where, help_ = "building.json", "see docs/data-model.md, The ground around it"
+    loc = b.get("location")
+    up = loc.get("elevation") if isinstance(loc, dict) else None
+    if isinstance(loc, dict) and up is None:
+        warn("ground", where, "location.elevation is missing: the viewer shows no landscape", f"find the height above sea level of the model's z = 0; {help_}")
+    elif up is not None and not isinstance(up, dict):
+        err("building", where, "location.elevation must be an object", help_)
+    elif up is not None:
+        _fields(err, "building.json:location.elevation", up, ELEVATION_FIELDS)
+        for key in ("height_m", "accuracy_m"):
+            if key in up and not _number(up[key]):
+                err("building", where, f"location.elevation.{key} must be a number", "write meters, not text")
+        if _number(up.get("height_m")) and not -450 <= up["height_m"] <= 6000:
+            err("building", where, "location.elevation.height_m is no height on Earth", "give meters above sea level")
+        if _number(up.get("accuracy_m")) and up["accuracy_m"] <= 0:
+            err("building", where, "location.elevation.accuracy_m must be above 0", "give your honest error margin in meters")
+        if "level" in up and up["level"] not in LEVELS:
+            err("building", where, f"location.elevation.level '{up['level']}' is not valid", f"use one of: {', '.join(LEVELS)}")
+        for key in ("datum", "basis"):
+            if key in up and not (isinstance(up[key], str) and up[key].strip()):
+                err("building", where, f"location.elevation.{key} must say something", help_)
+        ids = up.get("sources")
+        if ids is not None and not (isinstance(ids, list) and ids and all(isinstance(i, str) for i in ids)):
+            err("building", where, "location.elevation.sources must list at least one source id", "list the survey, plan or height data it comes from")
+        for sid in ids if isinstance(ids, list) else []:
+            if sid not in known:
+                err("refs", where, f"location.elevation.sources points to '{sid}', which does not exist", "add that source or remove the reference")
+
+    def points(v, size, least):
+        return isinstance(v, list) and len(v) >= least and all(isinstance(p, list) and len(p) == size and all(_number(n) for n in p) for p in v)
+    records = b.get("ground")
+    if records is not None and not isinstance(records, list):
+        err("building", where, "ground must be a list", help_)
+    for n, r in enumerate(records if isinstance(records, list) else []):
+        at = f"building.json:ground[{n}]"
+        if not isinstance(r, dict):
+            err("building", at, "must be an object", help_)
+            continue
+        _fields(err, at, r, GROUND_FIELDS)
+        if "outline" in r and r["outline"] != "footprint" and not points(r["outline"], 2, 3):
+            err("building", at, "outline must be \"footprint\" or at least 3 points [x, y]", "give model meters")
+        if ("z" in r) == ("points" in r):
+            err("building", at, "give either z or points", "z for level ground, points [[x, y, z], ...] for ground that slopes")
+        if "z" in r and not _number(r["z"]) or "points" in r and not points(r["points"], 3, 1):
+            err("building", at, "z must be a number and points a list of [x, y, z]", "give model meters")
+        if "keep_relief" in r and not isinstance(r["keep_relief"], bool) or r.get("keep_relief") and "points" not in r:
+            err("building", at, "keep_relief is true or false and needs points", help_)
+        if r.get("blend_m") is not None and not (_number(r["blend_m"]) and r["blend_m"] > 0):
+            err("building", at, "blend_m must be above 0", "give meters, or leave it out")
+        if any(r.get(k) is not None and not _year(r[k]) for k in ("valid_from", "valid_to")) or (_year(r.get("valid_from")) and _year(r.get("valid_to")) and r["valid_from"] >= r["valid_to"]):
+            err("dates", at, "valid_from and valid_to must be years, in order", "leave them out when it never changed")
+        if isinstance(r.get("claim"), str) and r["claim"] not in claims:
+            err("refs", at, f"claim points to '{r['claim']}', which does not exist", "add a claim that says how the ground lay here")
+    land = b.get("landscape")
+    if land is not None and not isinstance(land, dict):
+        err("building", where, "landscape must be an object", help_)
+    elif land is not None:
+        _fields(err, "building.json:landscape", land, LANDSCAPE_FIELDS)
+        names = land.get("height_data", [])
+        if not isinstance(names, list) or any(n not in PROVIDERS for n in names):
+            err("building", where, f"landscape.height_data has a name this code does not know: {names}", f"use: {', '.join(PROVIDERS)}")
+        if "dry" in land and not (_number(land["dry"]) and 0 <= land["dry"] <= 1):
+            err("building", where, "landscape.dry must be from 0 (green) to 1 (dry)", help_)
+        works = land.get("earthworks", [])
+        for i, w in enumerate(works if isinstance(works, list) else [None]):
+            here = f"{where}:landscape.earthworks[{i}]"
+            spots = [*w.get("along", []), w.get("outline")] if isinstance(w, dict) and isinstance(w.get("along", []), list) else []
+            spots = [p for p in spots if p is not None]
+            if not isinstance(w, dict) or set(w) - {"what", "along", "width_m", "outline", "sources"} or not w.get("what") or not spots or ("along" in w and not _number(w.get("width_m"))):
+                err("building", here, "an earthwork needs what it is, and either `along` (lists of [lat, lon]) with `width_m` or an `outline` of [lat, lon]", help_)
+            elif any(not points(line, 2, 2) or any(abs(q[0]) > 90 or abs(q[1]) > 180 for q in line) for line in spots):
+                err("building", here, "points must be [lat, lon]", help_)
+            elif not w.get("sources") or any(s not in known for s in w["sources"]):
+                err("refs", here, "an earthwork needs a source that shows where it lies", "add the map it was read from to sources/")
 
 
 def validate(data):
@@ -125,6 +205,8 @@ def validate(data):
             if sid not in known:
                 err("refs", "building.json", f"location.sources points to '{sid}', which does not exist", "add that source or remove the reference")
 
+    _ground(data, err, warn)
+
     # what search and the catalog use to describe the building
     if b.get("type") not in BUILDING_TYPES:
         warn("catalog", "building.json", "type is missing" if not b.get("type") else f"type '{b.get('type')}' is not in the list",
@@ -183,6 +265,15 @@ def validate(data):
             err("dates", where, "valid_to must be an integer year or null", "use null if it still exists")
         if _year(a) and _year(b) and a > b:
             err("dates", where, f"valid_from {a} is after valid_to {b}", "swap or correct the years")
+
+    # years the inside really stood open to the sky (a ruin): each needs both years and a claim that shows it
+    for r in (b.get("interior") or {}).get("roofless") or []:
+        ok = isinstance(r, dict) and set(r) == {"valid_from", "valid_to", "claim"} and _year(r["valid_from"]) and _year(r["valid_to"]) and r["valid_from"] < r["valid_to"]
+        claim = claims.get(r["claim"]) if ok else None
+        if not ok:
+            err("building", "building.json", "interior.roofless entries need valid_from, valid_to (years, in order) and claim", "see docs/data-model.md, interior")
+        elif not claim or claim.get("level") == "guessed":
+            err("refs", "building.json", f"interior.roofless needs a claim that shows it, not '{r['claim']}'", "add a claim, with its source, that the main room had no roof, or close the roof")
 
     # 7. sources
     for s in data["sources"]:

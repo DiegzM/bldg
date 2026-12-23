@@ -1,0 +1,15 @@
+{
+  "id": "c-court-floor",
+  "attribute": "court.old_floor",
+  "value": "court floor of Almanzor’s time 0.35 m lower than today",
+  "valid_from": 987,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "zenodo_patio_2012"
+  ],
+  "locator": "gate threshold under Santa Catalina",
+  "method": null,
+  "derived_from": [],
+  "note": "Not drawn: one level is used for all years."
+}

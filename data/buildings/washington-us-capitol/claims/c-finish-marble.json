@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-marble",
+  "attribute": "finish.extension_walls",
+  "value": "weathered-marble",
+  "valid_from": 1857,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "brown_extension",
+    "allen_12"
+  ],
+  "locator": null,
+  "method": "White Lee and Georgia marble outdoors.",
+  "derived_from": [],
+  "note": ""
+}

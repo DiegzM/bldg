@@ -1,0 +1,16 @@
+{
+  "id": "c-library",
+  "attribute": "library",
+  "value": "library of Mahmud I in the south aisle, 1739",
+  "valid_from": 1739,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "commons_museum_sign"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

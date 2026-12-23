@@ -1,0 +1,25 @@
+{
+  "id": "north_patio_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:House_of_Eagles_&_Temple_A_-_Templo_Mayor_Archeological_Zone_-_Mexico_2024.jpg",
+  "title": "North patio in 2024: Structure A, House of the Eagles and walkway",
+  "kind": "photo",
+  "note": "Sunk paving, Structure A, the low roof of the House of the Eagles, and the walkway with rails.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c5d6b63bac84a779f224882cb80084accf41a5dec31fd73522ca2da84cc894f7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43525,
+    "lon": -99.13176,
+    "heading_deg": 70,
+    "shows": "north patio",
+    "approximate": true
+  }
+}

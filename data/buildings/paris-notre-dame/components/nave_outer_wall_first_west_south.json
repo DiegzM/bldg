@@ -1,0 +1,57 @@
+{
+  "id": "nave_outer_wall_first_west_south",
+  "name": "First outer wall of the nave, south",
+  "generator": "ndame_bays",
+  "params": {
+    "path": [
+      [
+        16.2,
+        -18.1
+      ],
+      [
+        22.3,
+        -18.1
+      ],
+      [
+        28.1,
+        -18.1
+      ]
+    ],
+    "t": 0.9,
+    "z0": 0,
+    "z1": 11.6,
+    "openings": [
+      {
+        "w": 2.2,
+        "sill": 3.0,
+        "spring": 8.4,
+        "head": 10.3,
+        "fill": "glass",
+        "set": 0.4,
+        "frame": [
+          0.2,
+          0.08
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "valid_to": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-early-nave-walls",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

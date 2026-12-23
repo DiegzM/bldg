@@ -1,0 +1,74 @@
+{
+  "id": "columns-yellow",
+  "name": "Yellow marble columns",
+  "generator": "panth_columns",
+  "params": {
+    "height": 10.6,
+    "radius": 0.55,
+    "ring": [
+      [
+        40.234868246318584,
+        22.27,
+        0
+      ],
+      [
+        49.765131753681416,
+        22.27,
+        0
+      ],
+      [
+        130.2348682463186,
+        22.27,
+        0
+      ],
+      [
+        139.7651317536814,
+        22.27,
+        0
+      ],
+      [
+        220.2348682463186,
+        22.27,
+        0
+      ],
+      [
+        229.7651317536814,
+        22.27,
+        0
+      ],
+      [
+        310.23486824631857,
+        22.27,
+        0
+      ],
+      [
+        319.76513175368143,
+        22.27,
+        0
+      ]
+    ],
+    "flutes": 16,
+    "trim": "#ddd8cc"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-inner-columns",
+    "c-inner-column-marbles",
+    "c-recesses",
+    "c-finish-faux-marble",
+    "c-color-yellow"
+  ],
+  "finish": {
+    "claim": "c-finish-faux-marble"
+  },
+  "color": {
+    "claim": "c-color-yellow"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-steel",
+  "attribute": "color.steel",
+  "value": "#31373a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dpc_concourse",
+    "mcgrath"
+  ],
+  "locator": "dark paint in every photograph",
+  "method": "Black and white shows it nearly black; a cold dark tone is assumed",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-stalls",
+  "attribute": "color.stalls",
+  "value": "#4a3023",
+  "level": "inferred",
+  "valid_from": 1714,
+  "valid_to": null,
+  "sources": [
+    "fl_altar_2025"
+  ],
+  "locator": null,
+  "method": "sampled from the 2025 photo, slightly lighter",
+  "derived_from": [],
+  "note": ""
+}

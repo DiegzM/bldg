@@ -1,0 +1,15 @@
+{
+  "id": "lod2_2026",
+  "url": "https://download1.bayernwolke.de/a/lod2/citygml/630_5268.gml",
+  "title": "LoD2 building model: roofs and outline of the castle in 3D",
+  "kind": "map",
+  "note": "Tile 630_5268, object DEBY_LOD2_107562277: 217 roof faces and the outline on the ground, heights above NHN.",
+  "author": "Bayerische Vermessungsverwaltung",
+  "publisher": "geodaten.bayern.de",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "477014f9a523e1bb1ce4938d7594fc2d0316909ad54e0a10776cd0c4634fab04",
+  "content_type": "other",
+  "retrieved_at": "2026-12-22"
+}

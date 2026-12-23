@@ -1,0 +1,36 @@
+{
+  "id": "barracks-roof",
+  "name": "Barracks roof",
+  "generator": "tile_roof",
+  "params": {
+    "gable_color": "#c2ab88",
+    "tiles": false,
+    "length": 33.0,
+    "span": 7.5,
+    "rise": 1.9,
+    "eave": 0.5,
+    "rake": [
+      0.45,
+      0.3
+    ]
+  },
+  "position": [
+    -66.35,
+    14.95,
+    4.09
+  ],
+  "valid_from": 1907,
+  "valid_to": null,
+  "rotation_deg": 96.7,
+  "finish": {
+    "claim": "c-finish-shake"
+  },
+  "color": {
+    "claim": "c-color-shake"
+  },
+  "claims": [
+    "c-barracks-roof",
+    "c-finish-shake",
+    "c-color-shake"
+  ]
+}

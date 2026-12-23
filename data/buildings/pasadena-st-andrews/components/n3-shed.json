@@ -1,0 +1,108 @@
+{
+  "id": "n3-shed",
+  "name": "Low rooms on the north side",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          44.5,
+          24.6
+        ],
+        "b": [
+          37.5,
+          24.6
+        ],
+        "t": 0.3,
+        "top": 4.14,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 1.6,
+            "w": 0.95,
+            "sill": 2.1,
+            "head": 4.0,
+            "top": "flat",
+            "fill": "door",
+            "door": true
+          },
+          {
+            "at": 5.2,
+            "w": 0.95,
+            "sill": 2.1,
+            "head": 4.0,
+            "top": "flat",
+            "fill": "door",
+            "door": true
+          }
+        ]
+      },
+      {
+        "a": [
+          37.5,
+          24.59
+        ],
+        "b": [
+          37.5,
+          20.21
+        ],
+        "t": 0.3,
+        "top": [
+          [
+            0,
+            4.13
+          ],
+          [
+            4.38,
+            4.92
+          ]
+        ],
+        "z0": 0,
+        "openings": []
+      },
+      {
+        "a": [
+          44.5,
+          20.21
+        ],
+        "b": [
+          44.5,
+          24.59
+        ],
+        "t": 0.09,
+        "top": [
+          [
+            0,
+            4.92
+          ],
+          [
+            4.38,
+            4.13
+          ]
+        ],
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-north-shed",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

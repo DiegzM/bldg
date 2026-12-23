@@ -1,0 +1,15 @@
+{
+  "id": "wp_elgin",
+  "url": "https://en.wikipedia.org/wiki/Elgin_Marbles",
+  "title": "Wikipedia: Elgin Marbles",
+  "kind": "text",
+  "note": "What was taken 1801-12: 21 pediment figures, 15 metopes, 75 m of frieze.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "4b35af29b4371889d843e6100e533e744346d7e596574674437ab97afa4e64d9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

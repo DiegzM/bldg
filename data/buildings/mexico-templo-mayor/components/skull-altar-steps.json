@@ -1,0 +1,50 @@
+{
+  "id": "skull-altar-steps",
+  "name": "Structure B, steps",
+  "generator": "tmay_stairs",
+  "params": {
+    "body": {
+      "base": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z0": 0,
+      "tiers": [],
+      "stairs": {
+        "x0": -9.5,
+        "x1": -8.0,
+        "z0": -1.0,
+        "z1": 0.8,
+        "n": 7,
+        "foot": 3.0,
+        "flights": [
+          [
+            41.9,
+            44.8
+          ]
+        ]
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1486,
+  "valid_to": 1522,
+  "claims": [
+    "c-skull-altar",
+    "c-stage6-date",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

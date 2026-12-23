@@ -1,0 +1,61 @@
+{
+  "id": "church-nave-terrace",
+  "name": "Roof around the nave domes",
+  "generator": "roof_terrace",
+  "params": {
+    "ring": [
+      [
+        -1.44,
+        7.2
+      ],
+      [
+        10.34,
+        7.2
+      ],
+      [
+        10.34,
+        37.2
+      ],
+      [
+        -1.44,
+        37.2
+      ]
+    ],
+    "holes": [
+      [
+        4.45,
+        11.82,
+        2.9
+      ],
+      [
+        4.45,
+        23.35,
+        4.28
+      ],
+      [
+        4.45,
+        32.45,
+        4.28
+      ]
+    ],
+    "z": 12.67
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-domes",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

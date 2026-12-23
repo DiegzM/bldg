@@ -1,0 +1,56 @@
+{
+  "id": "ne-block-gable",
+  "name": "South gable of the north-east block",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          44.61,
+          17.0
+        ],
+        "b": [
+          52.28,
+          17.0
+        ],
+        "t": 0.38,
+        "top": [
+          [
+            0,
+            12.3
+          ],
+          [
+            3.84,
+            13.75
+          ],
+          [
+            7.67,
+            12.3
+          ]
+        ],
+        "z0": 12.46,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-ne-block",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

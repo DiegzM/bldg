@@ -1,0 +1,40 @@
+{
+  "id": "blind-order-base-west-1",
+  "name": "Small wall order: base, west 1",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 0.2,
+    "height": 0.7,
+    "depth": 0.38,
+    "path": [
+      [
+        -11.4,
+        0
+      ],
+      [
+        11.4,
+        0
+      ]
+    ],
+    "parts": "coping"
+  },
+  "position": [
+    99.1,
+    36.8,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-room",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

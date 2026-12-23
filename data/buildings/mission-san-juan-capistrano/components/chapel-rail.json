@@ -1,0 +1,27 @@
+{
+  "id": "chapel-rail",
+  "name": "Altar rail",
+  "generator": "altar_rail",
+  "params": {
+    "length": 5.3
+  },
+  "position": [
+    -20.819,
+    100.656,
+    0.54
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": -2.4,
+  "finish": {
+    "claim": "c-finish-iron"
+  },
+  "color": {
+    "claim": "c-color-iron"
+  },
+  "claims": [
+    "c-chapel-rail",
+    "c-finish-iron",
+    "c-color-iron"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-podium-depth",
+  "attribute": "podium.depth_m",
+  "value": "the limestone courses go down to the living rock, which lies at z -10 at the south-east corner and near z -2 at the west; drawn down to z -6 on the south and -3 on the north",
+  "level": "documented",
+  "valid_from": -490,
+  "valid_to": null,
+  "sources": [
+    "kawerau_plan"
+  ],
+  "locator": "heights 145.10 and 144.90 along the south side, 153.34 at the north-west corner",
+  "method": "",
+  "derived_from": [],
+  "note": "What lies under the ground is hidden."
+}

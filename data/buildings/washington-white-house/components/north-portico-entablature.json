@@ -1,0 +1,46 @@
+{
+ "id": "north-portico-entablature",
+ "name": "North portico entablature",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    33.27,
+    25.85
+   ],
+   [
+    33.27,
+    38.7
+   ],
+   [
+    18.3,
+    38.7
+   ],
+   [
+    18.3,
+    25.85
+   ]
+  ],
+  "back": 0.85,
+  "z": 14.5,
+  "height": 1.85,
+  "depth": 0.86,
+  "teeth": 0.29,
+  "blocks": 0.72
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-entablature",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

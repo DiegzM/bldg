@@ -1,0 +1,76 @@
+{
+ "id": "mills-west-inner-rear",
+ "name": "Mills row west, inner part, rear",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   -9.5,
+   0
+  ],
+  "b": [
+   -0.03,
+   0
+  ],
+  "z0": 0,
+  "z1": 9.010000000000002,
+  "t": 0.4,
+  "openings": [
+   {
+    "at": 1.578,
+    "w": 1.15,
+    "sill": 1.3,
+    "head": 3.3
+   },
+   {
+    "at": 1.578,
+    "w": 1.15,
+    "sill": 5.8,
+    "head": 7.6
+   },
+   {
+    "at": 4.735,
+    "w": 1.15,
+    "sill": 1.3,
+    "head": 3.3
+   },
+   {
+    "at": 4.735,
+    "w": 1.15,
+    "sill": 5.8,
+    "head": 7.6
+   },
+   {
+    "at": 7.892,
+    "w": 1.15,
+    "sill": 1.3,
+    "head": 3.3
+   },
+   {
+    "at": 7.892,
+    "w": 1.15,
+    "sill": 5.8,
+    "head": 7.6
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

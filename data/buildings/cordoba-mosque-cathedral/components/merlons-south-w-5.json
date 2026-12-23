@@ -1,0 +1,29 @@
+{
+  "id": "merlons-south-w-5",
+  "name": "Battlements over the arched recesses",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 2,
+    "h": 1.0
+  },
+  "position": [
+    -4.6,
+    -115.35,
+    11.2
+  ],
+  "valid_from": 1750,
+  "valid_to": null,
+  "claims": [
+    "c-walls",
+    "c-south-arches",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

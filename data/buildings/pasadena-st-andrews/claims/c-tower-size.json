@@ -1,0 +1,17 @@
+{
+  "id": "c-tower-size",
+  "attribute": "tower.size_m",
+  "value": "7.0 square, roof foot 45.3, tip 48.0, cross 51.0",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "lidar_2016",
+    "socal_se_2024",
+    "post_1927"
+  ],
+  "locator": null,
+  "method": "solved from four 2024 photos together with the 2016 laser scan (solves/outside.json); two older photos held back agree within a median 0.3 m",
+  "derived_from": [],
+  "note": "48.0 m is 157 ft above the street at the tower. The 1927 article says 150 ft, later pages say 140 ft; the ground rises to the north and the measure may start higher"
+}

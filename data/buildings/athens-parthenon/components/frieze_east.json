@@ -1,0 +1,71 @@
+{
+  "id": "frieze_east",
+  "name": "Triglyphs and panels, east",
+  "generator": "parth_entablature",
+  "params": {
+    "a": [
+      69.407,
+      0.133
+    ],
+    "b": [
+      69.407,
+      30.757
+    ],
+    "z0": 12.325,
+    "stretch": [
+      0,
+      30.624
+    ],
+    "thickness": 1.78,
+    "architrave": 1.349,
+    "frieze": 1.346,
+    "geison": 0.595,
+    "projection": 0.7,
+    "triglyphs": [
+      0.4215,
+      2.4987,
+      4.576,
+      6.7231,
+      8.8702,
+      11.0173,
+      13.1644,
+      15.3115,
+      17.4586,
+      19.6057,
+      21.7528,
+      23.8999,
+      26.047,
+      28.1247,
+      30.2025
+    ],
+    "triglyph_width": 0.843,
+    "corners": [
+      1,
+      1
+    ],
+    "layers": [
+      "frieze"
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 267,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-entablature",
+    "c-colonnade",
+    "c-metopes",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "painted_east"
+}

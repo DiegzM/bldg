@@ -1,0 +1,16 @@
+{
+  "id": "c-repair-years",
+  "attribute": "repair.years",
+  "value": "repair begun 1906, dedicated 1915; second repair 1973 to 1980 with lighter tiles",
+  "valid_from": 1906,
+  "valid_to": 1980,
+  "level": "documented",
+  "sources": [
+    "library_leaflet",
+    "wiki_hall"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The temple's English page gives 1904 to 1913. The model changes in 1913."
+}

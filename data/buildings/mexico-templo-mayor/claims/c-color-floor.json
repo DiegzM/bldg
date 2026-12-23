@@ -1,0 +1,16 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.paving",
+  "value": "#8f867b",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "site_2024_nw",
+    "site_2024_se"
+  ],
+  "locator": "",
+  "method": "Gray slabs of the plaza floors in the photos.",
+  "derived_from": [],
+  "note": ""
+}

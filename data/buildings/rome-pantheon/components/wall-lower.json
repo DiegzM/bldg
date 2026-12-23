@@ -1,0 +1,106 @@
+{
+  "id": "wall-lower",
+  "name": "Round wall, lower zone",
+  "generator": "panth_drum",
+  "params": {
+    "inner": 21.9,
+    "outer": 28.06,
+    "low": -1.3,
+    "height": 11.9,
+    "recesses": [
+      {
+        "at": 45,
+        "w": 8.74,
+        "back": 26.02,
+        "head": 18.32,
+        "plan": "square"
+      },
+      {
+        "at": 135,
+        "w": 8.74,
+        "back": 26.02,
+        "head": 18.32,
+        "plan": "square"
+      },
+      {
+        "at": 225,
+        "w": 8.74,
+        "back": 26.02,
+        "head": 18.32,
+        "plan": "square"
+      },
+      {
+        "at": 315,
+        "w": 8.74,
+        "back": 26.02,
+        "head": 18.32,
+        "plan": "square"
+      },
+      {
+        "at": 90,
+        "w": 8.74,
+        "back": 25.78,
+        "head": 18.32,
+        "plan": "round"
+      },
+      {
+        "at": 270,
+        "w": 8.74,
+        "back": 25.78,
+        "head": 18.32,
+        "plan": "round"
+      },
+      {
+        "at": 180,
+        "w": 9.58,
+        "back": 26.12,
+        "head": 18.02,
+        "plan": "round",
+        "arch": true
+      },
+      {
+        "at": 0,
+        "w": 8.1,
+        "back": 26.72,
+        "head": 18.02,
+        "plan": "square",
+        "arch": true
+      }
+    ],
+    "cuts": [
+      [
+        -3.012,
+        25.5,
+        -2,
+        3.012,
+        29.5,
+        11.815
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-wall-outside",
+    "c-room-radius",
+    "c-recesses",
+    "c-apse",
+    "c-entrance",
+    "c-drum-levels",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "build_note": "cut heights above 11.9 continue in wall-middle"
+}

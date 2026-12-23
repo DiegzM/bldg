@@ -1,0 +1,26 @@
+{
+  "id": "rotunda-wreaths",
+  "name": "Carved wreaths in the frieze of the Rotunda",
+  "generator": "uscap_wreaths",
+  "params": {
+    "n": 24,
+    "r": 14.33,
+    "z": 18.6,
+    "size": 0.3,
+    "first": 7.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-rotunda-wall",
+    "c-rotunda",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

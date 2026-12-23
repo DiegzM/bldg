@@ -1,0 +1,15 @@
+{
+  "id": "c-hall-finish",
+  "attribute": "hall.finishes",
+  "value": "Norwegian granite floor, black Mexican marble elevator fronts, aluminum on the columns",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

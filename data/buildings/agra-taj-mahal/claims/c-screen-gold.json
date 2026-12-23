@@ -1,0 +1,16 @@
+{
+  "id": "c-screen-gold",
+  "attribute": "screen.first",
+  "value": "a railing of gold round the grave, seen by Peter Mundy",
+  "valid_from": 1633,
+  "valid_to": 1643,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table",
+    "wp_taj"
+  ],
+  "locator": "construction section",
+  "method": null,
+  "derived_from": [],
+  "note": "Its form is not recorded; drawn, if at all, as a plain stand-in"
+}

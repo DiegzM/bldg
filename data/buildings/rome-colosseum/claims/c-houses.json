@@ -1,0 +1,15 @@
+{
+  "id": "c-houses",
+  "attribute": "houses",
+  "value": "one and two storey houses with tiled roofs stood in the arches and along the north side, most of them about 1200",
+  "level": "inferred",
+  "valid_from": 900,
+  "valid_to": 1349,
+  "sources": [
+    "tcn_middle"
+  ],
+  "locator": null,
+  "method": "Documents of sales and rents tell of them; no picture is known.",
+  "derived_from": [],
+  "note": ""
+}

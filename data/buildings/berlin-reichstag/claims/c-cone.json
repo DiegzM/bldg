@@ -1,0 +1,16 @@
+{
+  "id": "c-cone",
+  "attribute": "dome.cone",
+  "value": "cone with 360 mirrors hanging in the middle of the dome, narrow end down into the chamber",
+  "valid_from": 1999,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_de",
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

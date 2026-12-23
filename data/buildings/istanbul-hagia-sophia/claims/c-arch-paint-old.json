@@ -1,0 +1,15 @@
+{
+  "id": "c-arch-paint-old",
+  "attribute": "paint on the great arches before 1849",
+  "value": "wedges in turn pale and red",
+  "valid_from": 1700,
+  "valid_to": 1849,
+  "level": "inferred",
+  "sources": [
+    "fossati_1852_before_in"
+  ],
+  "locator": null,
+  "method": "seen on a drawing from before 1847; the start year is a guess",
+  "derived_from": [],
+  "note": ""
+}

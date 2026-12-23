@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-south",
+  "attribute": "tower.south_front",
+  "value": "Doric frontispiece door with a Palladian window over it, then a round window and a pediment",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_18",
+    "habs_01"
+  ],
+  "locator": "elevation and text",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

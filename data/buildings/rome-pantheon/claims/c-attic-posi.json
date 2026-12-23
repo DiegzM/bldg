@@ -1,0 +1,20 @@
+{
+  "id": "c-attic-posi",
+  "attribute": "attic.posi",
+  "value": "the attic was stripped and redone by Paolo Posi: the same fourteen openings made taller and wider with triangular gables on brackets, between them large panels: an outer frame about 4.0 wide and 3.4 high with a dark green line, in it a plain rose panel 2.7 wide and 2.6 high, and above it a flat oblong slab 4.0 wide and 0.7 high",
+  "level": "documented",
+  "valid_from": 1753,
+  "valid_to": null,
+  "sources": [
+    "wiki_en",
+    "wiki_it",
+    "wiki_fr",
+    "fpir_view",
+    "inside_north_2013",
+    "altar_2013"
+  ],
+  "locator": null,
+  "method": "panel sizes scaled off the bay at 326 degrees in the 2013 photo between two windows 22.5 degrees apart",
+  "derived_from": [],
+  "note": "Italian Wikipedia dates the work to 1747 and names Posi, French Wikipedia names Luigi Vanvitelli in 1747, English Wikipedia says Posi by 1753; 1753 is used as the year it was finished. The windows are blind: filled with pale panels, only a few with dark glass"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "c-cath-heights",
+  "attribute": "cathedral.heights",
+  "value": "choir eave 26.5 m, ridge 33.5 m, inner vault 29.7 m; crossing eave 34.5 m, roof point 39.8 m, ball 42.3 m; transept and main chapel walls 26.5 m; stair turret 34 m",
+  "valid_from": 1523,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "roof_e",
+    "roof_a",
+    "roof_c",
+    "river_a",
+    "river_b",
+    "river_c",
+    "mae_section_1873",
+    "villanueva_1776"
+  ],
+  "locator": null,
+  "method": "points read in seven photos solved together with bldg solve outside; two held-back photos agree within 0.1 and 0.4 m (median)",
+  "derived_from": [],
+  "note": "About 1 m either way. The section of 1873 has the choir ridge at 31.6 m, that of 1776 the crossing roof at 37 m; the map says 34 and 40 m."
+}

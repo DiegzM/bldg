@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone-pale",
+  "attribute": "color.stone_pale",
+  "value": "#cfc3a6",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "stone_church_2019_3",
+    "plaza_1989"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

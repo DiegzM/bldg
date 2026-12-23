@@ -1,0 +1,36 @@
+{
+  "id": "salazar-foot",
+  "name": "Chapel of Cardinal Salazar, the wall filled out below it",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        10.3,
+        -115.55,
+        25.95,
+        -113.7
+      ]
+    ],
+    "z0": -11.8,
+    "z1": 11.18
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1697,
+  "valid_to": null,
+  "claims": [
+    "c-salazar",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

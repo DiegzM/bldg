@@ -1,0 +1,16 @@
+{
+  "id": "c-color-steel",
+  "attribute": "color.steel",
+  "value": "#a9b0b2",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "chamber_2018",
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": "Light grey steel.",
+  "derived_from": [],
+  "note": ""
+}

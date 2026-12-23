@@ -1,0 +1,17 @@
+{
+  "id": "c-west-slope",
+  "attribute": "ground.west_slope",
+  "value": "The hill falls away west of the building; from the 1820s an earth terrace hid the lowest storey of the west center until the marble terraces replaced it",
+  "valid_from": 1800,
+  "valid_to": 1892,
+  "level": "inferred",
+  "sources": [
+    "allen_04",
+    "west_1848",
+    "west_1870"
+  ],
+  "locator": "chapter 4",
+  "method": "The top is set just below the east ground and the foot at the measured height of the later court (z -10); how the ground was shaped before the 1820s is worked out from the same hill.",
+  "derived_from": [],
+  "note": ""
+}

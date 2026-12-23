@@ -1,0 +1,16 @@
+{
+  "id": "c-years-2",
+  "attribute": "years.second_hall",
+  "value": "dedicated 1195, burned in November 1567",
+  "valid_from": 1195,
+  "valid_to": 1567,
+  "level": "documented",
+  "sources": [
+    "temple_history",
+    "wiki_hall"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

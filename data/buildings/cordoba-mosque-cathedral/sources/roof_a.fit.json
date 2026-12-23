@@ -1,0 +1,221 @@
+{
+  "source": "roof_a",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Erst_von_oben_er%C3%B6ffnet_sich_das_wahre_Ausma%C3%9F_der_Mezquita._-_panoramio.jpg/1280px-Erst_von_oben_er%C3%B6ffnet_sich_das_wahre_Ausma%C3%9F_der_Mezquita._-_panoramio.jpg",
+  "size_px": [
+    1280,
+    719
+  ],
+  "points": [
+    {
+      "px": [
+        502.0,
+        48.0
+      ],
+      "at": [
+        31.2,
+        -48.0,
+        39.85
+      ],
+      "what": "crossing apex"
+    },
+    {
+      "px": [
+        497.0,
+        22.0
+      ],
+      "at": [
+        31.2,
+        -48.0,
+        42.3
+      ],
+      "what": "crossing ball"
+    },
+    {
+      "px": [
+        838.0,
+        75.0
+      ],
+      "at": [
+        -4.45,
+        -49.0,
+        33.6
+      ],
+      "what": "choir ridge west"
+    },
+    {
+      "px": [
+        578.0,
+        97.0
+      ],
+      "at": [
+        23.2,
+        -49.0,
+        33.6
+      ],
+      "what": "choir ridge east"
+    },
+    {
+      "px": [
+        840.0,
+        155.0
+      ],
+      "at": [
+        -4.4,
+        -40.1,
+        26.55
+      ],
+      "what": "choir eave northwest"
+    },
+    {
+      "px": [
+        722.0,
+        470.0
+      ],
+      "at": [
+        4.4,
+        0.3,
+        13.4
+      ],
+      "what": "palmas east"
+    },
+    {
+      "px": [
+        848.0,
+        470.0
+      ],
+      "at": [
+        -4.4,
+        0.3,
+        13.4
+      ],
+      "what": "palmas west"
+    },
+    {
+      "px": [
+        318.0,
+        487.0
+      ],
+      "at": [
+        34.0,
+        -1.7,
+        12.25
+      ],
+      "what": "gable g34"
+    },
+    {
+      "px": [
+        395.0,
+        480.0
+      ],
+      "at": [
+        27.9,
+        -1.7,
+        12.25
+      ],
+      "what": "gable g28"
+    },
+    {
+      "px": [
+        484.0,
+        477.0
+      ],
+      "at": [
+        21.1,
+        -1.7,
+        12.25
+      ],
+      "what": "gable g21"
+    },
+    {
+      "px": [
+        579.0,
+        475.0
+      ],
+      "at": [
+        14.2,
+        -1.7,
+        12.25
+      ],
+      "what": "gable g14"
+    },
+    {
+      "px": [
+        675.0,
+        470.0
+      ],
+      "at": [
+        7.36,
+        -1.7,
+        12.25
+      ],
+      "what": "gable g7"
+    },
+    {
+      "px": [
+        795.0,
+        652.0
+      ],
+      "at": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "what": "palmas foot"
+    },
+    {
+      "px": [
+        685.0,
+        583.0
+      ],
+      "at": [
+        7.36,
+        0.0,
+        4.763
+      ],
+      "what": "front arch 7"
+    },
+    {
+      "px": [
+        588.0,
+        580.0
+      ],
+      "at": [
+        14.2,
+        0.0,
+        4.763
+      ],
+      "what": "front arch 14"
+    },
+    {
+      "px": [
+        902.0,
+        585.0
+      ],
+      "at": [
+        -7.36,
+        0.0,
+        4.763
+      ],
+      "what": "front arch -7"
+    },
+    {
+      "px": [
+        1018.0,
+        581.0
+      ],
+      "at": [
+        -14.2,
+        0.0,
+        4.763
+      ],
+      "what": "front arch -14"
+    }
+  ],
+  "roll": true,
+  "fov": [
+    43,
+    55
+  ],
+  "eye": 42,
+  "note": "Eye 1.7 m over the balcony of the clock storey; the solve has 41."
+}

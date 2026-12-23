@@ -1,0 +1,16 @@
+{
+  "id": "c-cafe",
+  "attribute": "floor_37.use",
+  "value": "café and shop",
+  "level": "documented",
+  "valid_from": 2006,
+  "valid_to": null,
+  "sources": [
+    "scielo_2011",
+    "chilango_facts"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The furniture is typical"
+}

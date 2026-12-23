@@ -1,0 +1,25 @@
+{
+  "id": "chapel-doorcase",
+  "name": "Painted doorcase of the south door",
+  "generator": "painted_doorcase",
+  "params": {},
+  "position": [
+    -19.399,
+    69.565,
+    0.03
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": -2.4,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-doorcase",
+    "c-finish-plaster",
+    "c-color-inside"
+  ]
+}

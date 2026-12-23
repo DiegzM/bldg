@@ -1,0 +1,248 @@
+{
+  "id": "attic-side-west-south-wall-s",
+  "name": "West range attic, south: wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      16.9,
+      2.4
+    ],
+    "b": [
+      96.8,
+      2.4
+    ],
+    "z0": 14.1,
+    "z1": 18.58,
+    "t": 0.5,
+    "openings": [
+      {
+        "at": 3.6,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 7.96,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 12.32,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 16.68,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 21.04,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 25.4,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 29.76,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 34.12,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 38.48,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 42.84,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 47.2,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 51.56,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 55.92,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 60.28,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 64.64,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 69.0,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 73.36,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      }
+    ],
+    "back": false
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

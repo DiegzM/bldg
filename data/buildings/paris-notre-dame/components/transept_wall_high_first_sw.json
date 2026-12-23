@@ -1,0 +1,62 @@
+{
+  "id": "transept_wall_high_first_sw",
+  "name": "Transept upper walls, first design",
+  "generator": "ndame_bays",
+  "params": {
+    "t": 1.6,
+    "z0": 20.4,
+    "z1": 34.0,
+    "openings": [
+      {
+        "w": 1.9,
+        "sill": 25.5,
+        "spring": 29.0,
+        "head": 31.0,
+        "fill": "glass",
+        "set": 0.5
+      },
+      {
+        "top": "circle",
+        "cz": 22.4,
+        "r": 1.2,
+        "fill": "eye",
+        "set": 0.5
+      }
+    ],
+    "path": [
+      [
+        63.3,
+        -7.05
+      ],
+      [
+        63.3,
+        -13.1
+      ],
+      [
+        63.3,
+        -18.5
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "valid_to": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-transept",
+    "c-heights",
+    "c-nave-built",
+    "c-first-design",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

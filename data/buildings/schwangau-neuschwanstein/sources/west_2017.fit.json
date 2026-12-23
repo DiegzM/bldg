@@ -1,0 +1,86 @@
+{
+  "source": "west_2017",
+  "size_px": [
+    1280,
+    1920
+  ],
+  "fov": [
+    27,
+    34
+  ],
+  "points": [
+    {
+      "px": [
+        520,
+        411
+      ],
+      "at": [
+        -56.0,
+        -5.4,
+        40.4
+      ],
+      "what": "west gable top"
+    },
+    {
+      "px": [
+        446,
+        106
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        65.07
+      ],
+      "what": "north tower cone tip"
+    },
+    {
+      "px": [
+        787,
+        347
+      ],
+      "at": [
+        -30.4,
+        -10.5,
+        48.56
+      ],
+      "what": "south tower cone tip"
+    },
+    {
+      "px": [
+        426,
+        475
+      ],
+      "at": [
+        -41.0,
+        10.4,
+        41.33
+      ],
+      "what": "north tower gallery 1"
+    },
+    {
+      "px": [
+        446,
+        323
+      ],
+      "at": [
+        -40.5,
+        10.4,
+        51.69
+      ],
+      "what": "north tower crown"
+    },
+    {
+      "px": [
+        789,
+        487
+      ],
+      "at": [
+        -33.3,
+        -11.6,
+        38.78
+      ],
+      "what": "south tower crown"
+    }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/West_facade_of_Neueschwanstein_Castle_-_Germany_2017.jpg/1280px-West_facade_of_Neueschwanstein_Castle_-_Germany_2017.jpg"
+}

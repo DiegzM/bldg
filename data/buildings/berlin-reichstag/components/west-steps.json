@@ -1,0 +1,38 @@
+{
+ "id": "west-steps",
+ "name": "Great west steps",
+ "generator": "brt_flight",
+ "params": {
+  "a": [
+   -13.45,
+   -52.01
+  ],
+  "b": [
+   13.45,
+   -52.01
+  ],
+  "z1": 6.4,
+  "z0": 2.6,
+  "n": 24,
+  "go": 0.27,
+  "foot": -1.6
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-steps",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,35 @@
+{
+  "id": "west-wing-roof-now",
+  "name": "West wing roof, rebuilt",
+  "generator": "tile_roof",
+  "params": {
+    "length": 61.2,
+    "span": 6.4,
+    "rise": 1.05,
+    "eave": 0.5,
+    "rake": [
+      0.3,
+      0.3
+    ]
+  },
+  "position": [
+    -91.2,
+    60.6,
+    4.09
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "rotation_deg": 90.94,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-west-now",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

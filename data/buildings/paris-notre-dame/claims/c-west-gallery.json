@@ -1,0 +1,17 @@
+{
+  "id": "c-west-gallery",
+  "attribute": "organ.loft",
+  "value": "vaulted loft between the towers, floor about 16.4 m over the nave",
+  "level": "inferred",
+  "valid_from": 1220,
+  "valid_to": null,
+  "sources": [
+    "mono_long",
+    "mono_nave_section",
+    "vld_description"
+  ],
+  "locator": null,
+  "method": "scaled from the two sections",
+  "derived_from": [],
+  "note": ""
+}

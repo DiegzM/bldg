@@ -1,0 +1,52 @@
+{
+  "id": "frame-west-1965",
+  "name": "Bare steel frame, Eighth Avenue",
+  "generator": "pnyc_frame",
+  "params": {
+    "xs": [
+      2,
+      9.5,
+      16.8
+    ],
+    "ys": [
+      23.4,
+      31.48,
+      39.56,
+      47.64,
+      55.72,
+      63.8,
+      71.88,
+      79.96,
+      88.04,
+      96.12,
+      104.2
+    ],
+    "zs": [
+      -14.4,
+      -5.2,
+      3,
+      8.5,
+      14
+    ],
+    "size": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1965,
+  "valid_to": 1966,
+  "claims": [
+    "c-steel-date",
+    "c-gone-middle",
+    "c-gone-west",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

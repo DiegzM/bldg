@@ -1,0 +1,48 @@
+{
+  "id": "habs_photo_east_wing_n",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0900/pa0939/photos/139607pv.jpg",
+  "title": "HABS photo: east wing from the north",
+  "kind": "photo",
+  "note": "The arcade lies on the right (west), so this is the east wing although the survey caption says west. Shows a large brick chimney that the 1986 roof plan no longer has.",
+  "date": "1959-06",
+  "date_basis": "survey caption",
+  "author": "Cervin Robinson",
+  "publisher": "Historic American Buildings Survey, Library of Congress",
+  "archive_url": null,
+  "sha256": "bfc16b14871c5a59bc9150ced202b96031689218dc436e38ac95ee2f214d0b5f",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9492,
+    "lon": -75.1493,
+    "heading_deg": 190,
+    "shows": "east wing, north front",
+    "approximate": true,
+    "model": {
+      "at": [
+        50.252,
+        28.192,
+        1.6
+      ],
+      "look": [
+        50.154,
+        14.569,
+        1.6
+      ],
+      "fov": 50.0,
+      "shift": [
+        0.0,
+        0.2319
+      ],
+      "size_px": [
+        1024,
+        753
+      ],
+      "residual_px": 6.6,
+      "quality": "rough"
+    }
+  }
+}

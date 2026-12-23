@@ -1,0 +1,67 @@
+{
+ "id": "tower-south-wall",
+ "name": "Tower, south wall",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   12.120000000000001,
+   -9.45
+  ],
+  "b": [
+   20.439999999999998,
+   -9.45
+  ],
+  "z0": 0,
+  "z1": 12.5,
+  "t": 1.05,
+  "openings": [
+   {
+    "at": 4.16,
+    "w": 1.8,
+    "sill": 5.32,
+    "head": 9.67,
+    "top": "round"
+   },
+   {
+    "at": 2.35,
+    "w": 0.86,
+    "sill": 5.32,
+    "head": 7.905
+   },
+   {
+    "at": 5.97,
+    "w": 0.86,
+    "sill": 5.32,
+    "head": 7.905
+   },
+   {
+    "at": 4.16,
+    "w": 1.57,
+    "sill": 0.53,
+    "head": 3.72,
+    "floor": true
+   }
+  ],
+  "inside": "#e6e1d3"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-tower-south",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

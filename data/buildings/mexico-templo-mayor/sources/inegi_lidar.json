@@ -1,0 +1,18 @@
+{
+  "id": "inegi_lidar",
+  "url": "https://www.inegi.org.mx/app/geo2/elevacionesmex/",
+  "title": "INEGI: lidar surface and terrain 1.5 m, sheet E14A39B4",
+  "kind": "record",
+  "note": "Surface and bare earth. The surface shows the ruin, the pits and the roofs; the bare earth has the pits smoothed out.",
+  "date": "2018-01-11/2019-07-03",
+  "date_basis": "dates of the input data in the file",
+  "author": "INEGI",
+  "publisher": "INEGI",
+  "archive_url": null,
+  "sha256": "8470b822106af942b5d7a812200df89595a94522e0825ab073329aaab0ee057f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

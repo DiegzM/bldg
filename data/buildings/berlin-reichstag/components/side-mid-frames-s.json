@@ -1,0 +1,51 @@
+{
+ "id": "side-mid-frames-s",
+ "name": "Side pavilion window frames, south",
+ "generator": "brt_sashes",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     17.62,
+     -0.7
+    ],
+    "b": [
+     35.58,
+     -0.7
+    ],
+    "openings": [
+     {
+      "at": 8.98,
+      "w": 3.2,
+      "sill": 5.75,
+      "head": 15.36,
+      "top": "round",
+      "case": 0.4,
+      "foot": true,
+      "fill": false
+     }
+    ]
+   }
+  ],
+  "out": 0.38,
+  "proud": 0.1
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

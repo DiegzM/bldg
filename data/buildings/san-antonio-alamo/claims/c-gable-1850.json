@@ -1,0 +1,16 @@
+{
+  "id": "c-gable-1850",
+  "attribute": "front.gable",
+  "value": "1850",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_roof",
+    "habs_record"
+  ],
+  "locator": "caption of figure 1; page 9",
+  "method": null,
+  "derived_from": [],
+  "note": "HABS says 1849 in the text and 1847-48 on the drawing; the Army lease began on 1 January 1850."
+}

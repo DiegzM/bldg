@@ -1,0 +1,17 @@
+{
+  "id": "c-open-air",
+  "attribute": "inside.open_to_sky",
+  "value": "the seats and the arena were always open to the sky; only the corridors and the top gallery had roofs",
+  "level": "documented",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "section_plain",
+    "drone_above_2021",
+    "tcn_description"
+  ],
+  "locator": "section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

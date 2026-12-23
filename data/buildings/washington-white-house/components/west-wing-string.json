@@ -1,0 +1,60 @@
+{
+ "id": "west-wing-string",
+ "name": "West Wing, string course",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -83.9,
+    -24.0
+   ],
+   [
+    -52.5,
+    -24.0
+   ],
+   [
+    -52.5,
+    5.4
+   ],
+   [
+    -83.9,
+    5.4
+   ],
+   [
+    -83.9,
+    -10.4
+   ],
+   [
+    -84.05,
+    -10.4
+   ],
+   [
+    -84.05,
+    -15.2
+   ],
+   [
+    -83.9,
+    -15.2
+   ]
+  ],
+  "closed": true,
+  "z": 4.47,
+  "height": 0.07,
+  "depth": 0.05,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

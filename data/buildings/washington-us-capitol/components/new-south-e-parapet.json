@@ -1,0 +1,43 @@
+{
+  "id": "new-south-e-parapet",
+  "name": "New east side of the south (old House) wing, parapet with balustrade",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        17.93,
+        -53.562
+      ],
+      [
+        28.6,
+        -53.562
+      ],
+      [
+        28.6,
+        -24.475
+      ]
+    ],
+    "closed": false,
+    "posts": 3.2,
+    "step": 0.6,
+    "thick": 0.36,
+    "solid": []
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-eastfront-1962",
+    "c-color-marble"
+  ],
+  "replaces": "old-south-e-parapet-1819",
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

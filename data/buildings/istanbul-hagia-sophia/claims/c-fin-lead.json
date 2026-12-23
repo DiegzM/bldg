@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-lead",
+  "attribute": "finish.roofs",
+  "value": "standing-seam-metal",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009",
+    "ntv_2026"
+  ],
+  "locator": "sections 4.2 and works",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

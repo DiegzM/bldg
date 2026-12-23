@@ -1,0 +1,56 @@
+{
+  "id": "portico-return-n-1961",
+  "name": "Side of the portico basement",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      23.35,
+      25.0
+    ],
+    "b": [
+      18.35,
+      25.0
+    ],
+    "z0": 0,
+    "z1": 6.04,
+    "t": 1.0,
+    "openings": [
+      {
+        "at": 2.5,
+        "w": 1.6,
+        "sill": 0.02,
+        "head": 4.5,
+        "top": "round"
+      }
+    ],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      5.65,
+      0.38,
+      0.12
+    ],
+    "back": true
+  },
+  "position": [
+    9.9,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-eastfront-1962",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "portico-return-n",
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

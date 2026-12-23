@@ -1,12 +1,13 @@
 {
   "id": "c-finish-walls",
-  "attribute": "finish.walls",
+  "attribute": "walls.finish",
   "value": "stucco",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "post_1927",
+    "fl_detail_2009",
+    "katney_1928",
     "curator_2011"
   ],
   "locator": null,

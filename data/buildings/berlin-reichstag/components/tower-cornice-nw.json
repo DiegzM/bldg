@@ -1,0 +1,56 @@
+{
+ "id": "tower-cornice-nw",
+ "name": "Tower top cornice, north-west",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    -7.5,
+    -7.5
+   ],
+   [
+    7.5,
+    -7.5
+   ],
+   [
+    7.5,
+    7.5
+   ],
+   [
+    -7.5,
+    7.5
+   ]
+  ],
+  "closed": true,
+  "z": 38.4,
+  "height": 1.55,
+  "depth": 1.05,
+  "back": 0.3,
+  "parts": "cornice",
+  "blocks": 0.95,
+  "teeth": 0.0
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1892,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

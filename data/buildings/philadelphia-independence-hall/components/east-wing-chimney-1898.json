@@ -1,0 +1,35 @@
+{
+ "id": "east-wing-chimney-1898",
+ "name": "East wing, chimney of 1898",
+ "generator": "ihall_chimneys",
+ "params": {
+  "stacks": [
+   [
+    50.4,
+    9.6,
+    51.6,
+    10.4
+   ]
+  ],
+  "z0": 5.92,
+  "z1": 10.8
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": 1930,
+ "claims": [
+  "c-east-wing-chimney-1898",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

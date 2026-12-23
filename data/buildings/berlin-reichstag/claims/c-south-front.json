@@ -1,0 +1,17 @@
+{
+  "id": "c-south-front",
+  "attribute": "front.north_and_south",
+  "value": "middle pavilion with pediment and arched window over the door, three bays each side; on each side of the south pediment a pillar with an eagle",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "kick_southeast",
+    "kick_plan_main",
+    "academy_nw_1895"
+  ],
+  "locator": null,
+  "method": "The south side is seen well; the north side shows the same parts in shade and in the plan.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,47 @@
+{
+ "id": "haviland-east",
+ "name": "Assembly Room of 1831, east wall",
+ "generator": "ihall_paneling",
+ "params": {
+  "a": [
+   31.43,
+   12.95
+  ],
+  "b": [
+   31.43,
+   0.66
+  ],
+  "bays": [
+   1.84,
+   4.78,
+   7.45,
+   10.37
+  ],
+  "z0": 0.772,
+  "z1": 5.68,
+  "dado": 0,
+  "entab": 0,
+  "pilaster": [
+   0.62,
+   0.13
+  ],
+  "flutes": 6,
+  "panels": [],
+  "casing": 0.2,
+  "thick": 0.05
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1831,
+ "valid_to": 1964,
+ "claims": [
+  "c-assembly-haviland",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

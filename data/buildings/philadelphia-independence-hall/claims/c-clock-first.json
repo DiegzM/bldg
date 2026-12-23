@@ -1,0 +1,18 @@
+{
+  "id": "c-clock-first",
+  "attribute": "clock.first_dials",
+  "value": "dials in both gable ends, the west one with a stone case below, 1753 to about 1828",
+  "valid_from": 1753,
+  "valid_to": 1828,
+  "level": "documented",
+  "sources": [
+    "nps_clocks",
+    "nps_handbook",
+    "columbian_1787",
+    "birch_back_1800"
+  ],
+  "locator": "section on the Thomas Stretch clock",
+  "method": null,
+  "derived_from": [],
+  "note": "The works were sold after the new steeple clock of 1828. No picture of the east dial was found; its frame copies the west hood."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "bower_court_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Schuedfluegel_Neuschwanstein.JPG",
+  "title": "The Bower from the court stair, 2015",
+  "kind": "photo",
+  "note": "Court front in three storeys with the balcony.",
+  "date": "2015-08-18",
+  "date_basis": "EXIF",
+  "author": "Zeitblick",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.55755,
+    "lon": 10.7495,
+    "heading_deg": 160,
+    "shows": "north front of the Bower",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "3871824ea99fabf5c6732f4180d6eb91eefadaca9649748a687f1b019480786f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

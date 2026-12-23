@@ -1,0 +1,189 @@
+{
+  "id": "aisle-south",
+  "name": "South aisle wall",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          -5.5
+        ],
+        "b": [
+          45.49,
+          -5.5
+        ],
+        "t": 0.7,
+        "top": 10.2,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 13.05,
+            "w": 1.9,
+            "sill": 1.38,
+            "head": 4.6,
+            "fill": "door",
+            "rows": 3
+          },
+          {
+            "at": 23.15,
+            "w": 4.9,
+            "sill": 1.38,
+            "head": 9.25,
+            "fill": "open"
+          },
+          {
+            "at": 33.2,
+            "w": 3.0,
+            "sill": 1.38,
+            "head": 6.9,
+            "fill": "open"
+          },
+          {
+            "at": 37.5,
+            "w": 1.5,
+            "sill": 1.38,
+            "head": 4.5,
+            "fill": "door",
+            "rows": 4,
+            "frame": [
+              0.18,
+              0.06
+            ],
+            "door": true
+          },
+          {
+            "at": 40.7,
+            "w": 1.5,
+            "sill": 1.38,
+            "head": 4.5,
+            "fill": "door",
+            "rows": 4,
+            "frame": [
+              0.18,
+              0.06
+            ],
+            "door": true
+          },
+          {
+            "at": 43.9,
+            "w": 1.5,
+            "sill": 1.38,
+            "head": 4.5,
+            "fill": "door",
+            "rows": 4,
+            "frame": [
+              0.18,
+              0.06
+            ],
+            "door": true
+          },
+          {
+            "at": 1.9,
+            "w": 0.85,
+            "sill": 8.6,
+            "head": 9.45,
+            "top": "flat",
+            "grid": [
+              3,
+              2
+            ],
+            "set": 0.2,
+            "frame": [
+              0.18,
+              0.05
+            ]
+          },
+          {
+            "at": 8.6,
+            "w": 0.85,
+            "sill": 8.6,
+            "head": 9.45,
+            "top": "flat",
+            "grid": [
+              3,
+              2
+            ],
+            "set": 0.2,
+            "frame": [
+              0.18,
+              0.05
+            ]
+          },
+          {
+            "at": 15.1,
+            "w": 0.85,
+            "sill": 8.6,
+            "head": 9.45,
+            "top": "flat",
+            "grid": [
+              3,
+              2
+            ],
+            "set": 0.2,
+            "frame": [
+              0.18,
+              0.05
+            ]
+          },
+          {
+            "at": 28.6,
+            "w": 0.85,
+            "sill": 8.6,
+            "head": 9.45,
+            "top": "flat",
+            "grid": [
+              3,
+              2
+            ],
+            "set": 0.2,
+            "frame": [
+              0.18,
+              0.05
+            ]
+          },
+          {
+            "at": 41.1,
+            "w": 0.85,
+            "sill": 8.6,
+            "head": 9.45,
+            "top": "flat",
+            "grid": [
+              3,
+              2
+            ],
+            "set": 0.2,
+            "frame": [
+              0.18,
+              0.05
+            ]
+          }
+        ]
+      }
+    ],
+    "lining": "+#e0d3c6",
+    "reveal": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-aisle-size",
+    "c-aisle-windows",
+    "c-chapel-places",
+    "c-side-porch",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

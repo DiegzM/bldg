@@ -1,0 +1,14 @@
+{
+  "id": "osm_church",
+  "url": "https://www.openstreetmap.org/way/758872476",
+  "title": "OpenStreetMap outline: stone church ruin",
+  "kind": "map",
+  "note": "Traced from aerials.",
+  "archive_url": null,
+  "sha256": "fb1b7a5508f045aac537c70fd993e5dcf5fa528a9b3557ac55c25b2cbf447dd6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

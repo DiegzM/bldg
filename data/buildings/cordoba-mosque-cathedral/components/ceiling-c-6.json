@@ -1,0 +1,33 @@
+{
+  "id": "ceiling-c-6",
+  "name": "Painted ceiling, middle aisle, part 6",
+  "generator": "mqc_ceiling",
+  "params": {
+    "width": 6.8,
+    "length": 20.45,
+    "z": 9.6,
+    "xs": [
+      0
+    ],
+    "spacing": 0.9,
+    "beam": [
+      0.21,
+      0.27
+    ]
+  },
+  "position": [
+    -3.4,
+    -99.95,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": 1713,
+  "claims": [
+    "c-years-3",
+    "c-ceiling",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

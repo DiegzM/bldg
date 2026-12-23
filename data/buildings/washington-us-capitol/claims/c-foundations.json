@@ -1,0 +1,13 @@
+{
+  "id": "c-foundations",
+  "attribute": "foundations.depth",
+  "value": "Walls carried down past the falling ground",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Depth chosen about 1 m below the lowest ground beside each wall so that no wall ends in the air.",
+  "derived_from": [],
+  "note": ""
+}

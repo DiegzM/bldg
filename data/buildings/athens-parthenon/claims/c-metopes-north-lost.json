@@ -1,0 +1,15 @@
+{
+  "id": "c-metopes-north-lost",
+  "attribute": "metopes.north_lost",
+  "value": "nineteen of the 32 north panels gone since 1687; those left are 1-3 and 23-32 without 26, counted from the east",
+  "level": "documented",
+  "valid_from": 1687,
+  "valid_to": null,
+  "sources": [
+    "wp_metopes"
+  ],
+  "locator": "North metopes, note",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

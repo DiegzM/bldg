@@ -1,0 +1,16 @@
+{
+  "id": "c-steel-color",
+  "attribute": "steel.color",
+  "value": "#7f858a",
+  "level": "inferred",
+  "valid_from": 1950,
+  "valid_to": null,
+  "sources": [
+    "commons_south_drone_2024",
+    "commons_mast_2015"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

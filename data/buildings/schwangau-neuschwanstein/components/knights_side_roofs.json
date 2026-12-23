@@ -1,0 +1,71 @@
+{
+  "id": "knights_side_roofs",
+  "name": "Knights' House: lower roofs beside the main one",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          11.7,
+          7.98,
+          14.3
+        ],
+        [
+          11.7,
+          20.4,
+          14.3
+        ],
+        [
+          7.98,
+          20.4,
+          13.5
+        ],
+        [
+          7.98,
+          7.98,
+          13.5
+        ]
+      ],
+      [
+        [
+          25.92,
+          7.98,
+          13.6
+        ],
+        [
+          25.92,
+          16.9,
+          13.6
+        ],
+        [
+          24.1,
+          16.9,
+          14.3
+        ],
+        [
+          24.1,
+          7.98,
+          14.3
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-copper"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-roof",
+    "c-col-copper"
+  ]
+}

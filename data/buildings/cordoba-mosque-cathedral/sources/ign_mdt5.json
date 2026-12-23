@@ -1,0 +1,14 @@
+{
+  "id": "ign_mdt5",
+  "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCapabilities",
+  "title": "Terrain model of Spain, 5 m grid (MDT05)",
+  "kind": "map",
+  "status": "ok",
+  "note": "Bare earth in whole meters: 105 m in the court, 106 m on the north street, 98 to 100 m on the south street.",
+  "publisher": "Instituto Geográfico Nacional",
+  "fail_count": 0,
+  "sha256": "30c95575991611cd15924369d2a3ad5066aa9a81ff68f8e549c71bdc6c638d3f",
+  "content_type": "other",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

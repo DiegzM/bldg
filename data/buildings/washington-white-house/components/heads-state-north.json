@@ -1,0 +1,110 @@
+{
+ "id": "heads-state-north",
+ "name": "State floor hoods, north",
+ "generator": "wh_heads",
+ "params": {
+  "a": [
+   51.24,
+   26.05
+  ],
+  "b": [
+   0,
+   26.05
+  ],
+  "openings": [
+   {
+    "at": 30.32,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 20.92,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 36.27,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 14.97,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 40.32,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 10.92,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 44.42,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 6.82,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 48.52,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 2.72,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   }
+  ],
+  "frame": 0.3,
+  "proud": 0.07,
+  "frieze": 0.28,
+  "shelf": 0.17,
+  "out": 0.4,
+  "rise": 0.55,
+  "consoles": 1.05,
+  "ledge": 0.2
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-north-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

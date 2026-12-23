@@ -1,0 +1,17 @@
+{
+  "id": "c-towers-size",
+  "attribute": "towers.size",
+  "value": "each tower 6.2 wide (x 8.4 to 14.6 on both sides) and about 4.6 deep with its front at y = 33.0, on the block top; one open story with a round arch on each side between flat pilasters, cornice top 38.6 above the floor, small ribbed lead dome with a ball to 43.2 and a cross; stone balustrade about 1.2 high at the foot",
+  "level": "inferred",
+  "valid_from": 1626,
+  "valid_to": 1883,
+  "sources": [
+    "zeno_1853",
+    "macpherson",
+    "alt_1836"
+  ],
+  "locator": null,
+  "method": "solved from the 1853 and MacPherson photos together (solves/towers.json); a third photo held back agrees on the porch and block within a median 0.09 m; the depth is read from one narrow side face and may be off by 1 m",
+  "derived_from": [],
+  "note": ""
+}

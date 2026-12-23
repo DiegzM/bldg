@@ -1,0 +1,17 @@
+{
+  "id": "c-aisles",
+  "attribute": "aisles and galleries.sizes",
+  "value": "outer walls 36 m from the axis, three vaulted bays on two floors",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_plan_mw",
+    "commons_plan_140",
+    "duppel_2009"
+  ],
+  "locator": "fig 8.8",
+  "method": "measured on the plans and on the cross-section after Mainstone, about 0.3 m",
+  "derived_from": [],
+  "note": ""
+}

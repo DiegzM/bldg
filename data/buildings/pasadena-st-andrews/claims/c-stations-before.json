@@ -1,0 +1,13 @@
+{
+  "id": "c-stations-before",
+  "attribute": "stations.before",
+  "value": "plain band",
+  "level": "guessed",
+  "valid_from": 1928,
+  "valid_to": 1935,
+  "sources": [],
+  "locator": null,
+  "method": "the paintings were ordered in 1932; no photo of the band before them was found",
+  "derived_from": [],
+  "note": ""
+}

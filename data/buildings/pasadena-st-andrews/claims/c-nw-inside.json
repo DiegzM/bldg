@@ -1,0 +1,13 @@
+{
+  "id": "c-nw-inside",
+  "attribute": "nw_wing.inside",
+  "value": "a plain chapel with a beamed ceiling, pews and a small altar; a plain room at the north end",
+  "level": "guessed",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "the maintainer says the wing holds a chapel; no photo or page of the inside was found, so its fittings are the plainest that fit such a room",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-red-temple-s",
+  "attribute": "south red temple.plan and height",
+  "value": "about 11 by 5 m with its porch, under 2 m high",
+  "valid_from": 1486,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982",
+    "inah_map",
+    "inegi_lidar"
+  ],
+  "locator": "",
+  "method": "Read on the excavators' plan, 0.150 m per pixel. The height is guessed. Dated with Stage VI, whose floor they stand on.",
+  "derived_from": [],
+  "note": ""
+}

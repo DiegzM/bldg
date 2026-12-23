@@ -1,0 +1,79 @@
+{
+ "id": "mills-west-door-steps",
+ "name": "Mills row west, door steps",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     -3.25,
+     13.544,
+     0,
+     -1.95,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     -7.65,
+     13.544,
+     0,
+     -6.35,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     -12.65,
+     13.544,
+     0,
+     -11.35,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     -17.85,
+     13.544,
+     0,
+     -16.55,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     -23.05,
+     13.544,
+     0,
+     -21.75,
+     14.114,
+     0.3
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "finish-quoins",
+  "c-color-quoins"
+ ],
+ "finish": {
+  "claim": "finish-quoins"
+ },
+ "color": {
+  "claim": "c-color-quoins"
+ }
+}

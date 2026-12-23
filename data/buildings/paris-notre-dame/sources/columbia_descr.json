@@ -1,0 +1,15 @@
+{
+  "id": "columbia_descr",
+  "url": "https://projects.mcah.columbia.edu/medieval-architecture/htm/ms/ma_ms_nd_discuss_descr.htm",
+  "title": "Columbia University: the building described",
+  "kind": "text",
+  "note": "Double aisles, double walk round the choir, three levels, six-part vaults; the chapels are later than the first building.",
+  "archive_url": null,
+  "sha256": "e9aa311172c84c96f315774bbadb7c320896c1a5a945bff3f21c216e3f56f920",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "publisher": "Columbia University, Media Center for Art History"
+}

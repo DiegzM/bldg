@@ -1,0 +1,88 @@
+{
+  "id": "east_front_new",
+  "name": "East front, floors 4 to 7",
+  "generator": "curtain_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          33.55,
+          0
+        ],
+        [
+          33.55,
+          14.8
+        ]
+      ],
+      [
+        [
+          33.55,
+          14.8
+        ],
+        [
+          31.0,
+          14.8
+        ]
+      ],
+      [
+        [
+          31.0,
+          14.8
+        ],
+        [
+          31.0,
+          19.1
+        ]
+      ],
+      [
+        [
+          31.0,
+          19.1
+        ],
+        [
+          33.55,
+          19.1
+        ]
+      ],
+      [
+        [
+          33.55,
+          19.1
+        ],
+        [
+          33.55,
+          33.5
+        ]
+      ]
+    ],
+    "floors": [
+      11.3,
+      14.44,
+      17.58,
+      20.72
+    ],
+    "height": 3.14,
+    "pane": 1.312
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "replaces": "east_wall_old_north",
+  "claims": [
+    "c-east-new",
+    "c-east-year",
+    "c-front-bands",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

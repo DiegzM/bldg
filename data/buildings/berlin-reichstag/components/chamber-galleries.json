@@ -1,0 +1,70 @@
+{
+ "id": "chamber-galleries",
+ "name": "Gallery floors",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    -18.3,
+    -13.9
+   ],
+   [
+    18.3,
+    -13.9
+   ],
+   [
+    18.3,
+    18.5
+   ],
+   [
+    -18.3,
+    18.5
+   ]
+  ],
+  "z": 13.2,
+  "thick": 0.4,
+  "holes": [
+   [
+    [
+     -14.52,
+     -2.92
+    ],
+    [
+     14.52,
+     -2.92
+    ],
+    [
+     14.52,
+     17.72
+    ],
+    [
+     -14.52,
+     17.72
+    ]
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": 1933,
+ "claims": [
+  "c-chamber-1894",
+  "c-built",
+  "c-fire-1933",
+  "c-finish-floor",
+  "c-color-floor"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-floor"
+ },
+ "color": {
+  "claim": "c-color-floor"
+ },
+ "note": ""
+}

@@ -1,0 +1,30 @@
+{
+  "id": "merlons-wall-oc1-3",
+  "name": "Battlements, east wall of the first courtyard",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 1.0
+  },
+  "position": [
+    37.9,
+    26.625,
+    10.6
+  ],
+  "rotation_deg": 90,
+  "valid_from": 786,
+  "valid_to": 987,
+  "claims": [
+    "c-court-1",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-eave-gold",
+  "attribute": "eaves.gold",
+  "value": "gilded or yellow ends of the rafters make a bright line along both eaves",
+  "valid_from": 1913,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2007",
+    "front_2011",
+    "front_props"
+  ],
+  "locator": null,
+  "method": "bright in every later color photo, dark in the photo before the repair",
+  "derived_from": [],
+  "note": ""
+}

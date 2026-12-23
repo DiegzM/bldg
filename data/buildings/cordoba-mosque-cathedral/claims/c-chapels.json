@@ -1,0 +1,17 @@
+{
+  "id": "c-chapels",
+  "attribute": "chapels.edges",
+  "value": "rows of small chapels along the west, east, south and north walls, set up between 1258 and the 1700s",
+  "valid_from": 1258,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es",
+    "mae_plan_1868"
+  ],
+  "locator": "chapel lists",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as one change; each chapel has its own date in the lists."
+}

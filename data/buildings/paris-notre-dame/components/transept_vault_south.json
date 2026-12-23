@@ -1,0 +1,78 @@
+{
+  "id": "transept_vault_south",
+  "name": "Vault of the south transept",
+  "generator": "ndame_vaults",
+  "params": {
+    "spring": 25.6,
+    "crown": 33.4,
+    "n": 5,
+    "rib": [
+      0.36,
+      0.36
+    ],
+    "cells": [
+      {
+        "pts": [
+          [
+            64.0,
+            -6.9
+          ],
+          [
+            78.2,
+            -6.9
+          ],
+          [
+            78.2,
+            -13.1
+          ],
+          [
+            78.2,
+            -19.0
+          ],
+          [
+            64.0,
+            -19.0
+          ],
+          [
+            64.0,
+            -13.1
+          ]
+        ],
+        "edge": [
+          33.1,
+          32.2,
+          32.2,
+          33.1,
+          32.2,
+          32.2
+        ],
+        "stilt": [
+          0,
+          2.2,
+          2.2,
+          0,
+          2.2,
+          2.2
+        ],
+        "plain": [
+          0
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-transept",
+    "c-heights",
+    "c-nave-built",
+    "c-color-stone"
+  ]
+}

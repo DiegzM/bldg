@@ -1,0 +1,87 @@
+{
+  "id": "chapel-s3",
+  "name": "Our Lady of Guadalupe Chapel, outside",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          30.5,
+          -8.8
+        ],
+        "b": [
+          35.9,
+          -8.8
+        ],
+        "t": 0.45,
+        "top": 8.1,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.7,
+            "w": 0.9,
+            "sill": 6.25,
+            "head": 7.15,
+            "top": "full",
+            "fill": "glass",
+            "glow": "~#4a62b8",
+            "frame": [
+              0.16,
+              0.06
+            ]
+          }
+        ]
+      },
+      {
+        "a": [
+          35.9,
+          -8.79
+        ],
+        "b": [
+          35.9,
+          -5.51
+        ],
+        "t": 0.45,
+        "top": 8.1,
+        "z0": 0,
+        "openings": []
+      },
+      {
+        "a": [
+          30.5,
+          -5.51
+        ],
+        "b": [
+          30.5,
+          -8.79
+        ],
+        "t": 0.45,
+        "top": 8.1,
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-chapel-places",
+    "c-chapel-size",
+    "c-round-windows",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

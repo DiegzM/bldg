@@ -1,0 +1,24 @@
+{
+  "id": "maq_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba_Cathedral_2024_-_Maqsura.jpg",
+  "title": "Mihrab front and its dome, 2024",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Mosaic front with script bands, seven-arch row, ribbed dome with eight windows, lobed arches at the sides.",
+  "date": "2024-04-13",
+  "date_basis": "photo data on the file page",
+  "author": "Fernando",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878397,
+    "lon": -4.779416,
+    "heading_deg": 150.6,
+    "shows": "mihrab from the north",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "3f0ebc5dcb1a336b188cea766a8b19f2bf08d09d1e8fa1ccac7e6ec71ec9771d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

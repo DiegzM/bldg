@@ -1,0 +1,50 @@
+{
+ "id": "east-mid-entablature-n",
+ "name": "East middle cornice, north",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    16.1,
+    -43.8
+   ],
+   [
+    19.6,
+    -43.8
+   ],
+   [
+    19.6,
+    -41.9
+   ]
+  ],
+  "z": 22.906,
+  "height": 3.738,
+  "depth": 1.1,
+  "back": 0.8,
+  "teeth": 0.42,
+  "blocks": 1.0
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-bronze",
+  "attribute": "color.altar",
+  "value": "#4a3d2e",
+  "level": "inferred",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [
+    "fl_altar_2025"
+  ],
+  "locator": null,
+  "method": "read by eye from the photo",
+  "derived_from": [],
+  "note": ""
+}

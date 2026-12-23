@@ -1,0 +1,66 @@
+{
+  "id": "rotunda-doors",
+  "name": "Door frames of the Rotunda with reliefs above",
+  "generator": "uscap_doorcases",
+  "params": {
+    "r": 14.63,
+    "items": [
+      {
+        "panel": [
+          13.45,
+          15.85
+        ],
+        "deg": 0,
+        "w": 2.4,
+        "sill": 6.4,
+        "head": 10.8
+      },
+      {
+        "panel": [
+          13.45,
+          15.85
+        ],
+        "deg": 90,
+        "w": 2.4,
+        "sill": 6.4,
+        "head": 10.8
+      },
+      {
+        "panel": [
+          13.45,
+          15.85
+        ],
+        "deg": 180,
+        "w": 2.4,
+        "sill": 6.4,
+        "head": 10.8
+      },
+      {
+        "panel": [
+          13.45,
+          15.85
+        ],
+        "deg": 270,
+        "w": 2.4,
+        "sill": 6.4,
+        "head": 10.8
+      }
+    ],
+    "frame": 0.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-rotunda-wall",
+    "c-rotunda",
+    "c-rotunda-reliefs",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

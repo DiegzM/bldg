@@ -1,0 +1,44 @@
+{
+  "id": "pediment_east_plain",
+  "name": "East pediment, unpainted",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      69.407,
+      0.133
+    ],
+    "b": [
+      69.407,
+      30.757
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0.36,
+    "sima": 0.44
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 267,
+  "valid_to": 590,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment",
+    "c-church",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "pediment_east"
+}

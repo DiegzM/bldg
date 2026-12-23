@@ -1,0 +1,142 @@
+{
+ "source": "altar_2013",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Pantheon%2C_Rome%2C_main_altar%2C_2013-03-07.jpg/1280px-Pantheon%2C_Rome%2C_main_altar%2C_2013-03-07.jpg",
+ "size_px": [
+  1280,
+  2218
+ ],
+ "points": [
+  {
+   "px": [
+    300,
+    1064
+   ],
+   "at": [
+    5.2,
+    -19.7,
+    11.9
+   ],
+   "what": "east free column of the apse, top"
+  },
+  {
+   "px": [
+    980,
+    1050
+   ],
+   "at": [
+    -5.2,
+    -19.7,
+    11.9
+   ],
+   "what": "west free column of the apse, top"
+  },
+  {
+   "px": [
+    72,
+    1226
+   ],
+   "at": [
+    7.83,
+    -18.89,
+    9.7
+   ],
+   "what": "shrine gable at 157.5 degrees, peak"
+  },
+  {
+   "px": [
+    1211,
+    1213
+   ],
+   "at": [
+    -7.83,
+    -18.89,
+    9.7
+   ],
+   "what": "shrine gable at 202.5 degrees, peak"
+  },
+  {
+   "px": [
+    628,
+    706
+   ],
+   "at": [
+    0,
+    -21.4,
+    19.2
+   ],
+   "what": "crown of the apse arch"
+  },
+  {
+   "px": [
+    620,
+    258
+   ],
+   "at": [
+    0,
+    -21.35,
+    28.36
+   ],
+   "what": "top edge of the lowest coffer on the axis"
+  },
+  {
+   "px": [
+    628,
+    489
+   ],
+   "at": [
+    0,
+    -21.1,
+    23.42
+   ],
+   "what": "top edge of the attic cornice on the axis"
+  },
+  {
+   "px": [
+    300,
+    2144
+   ],
+   "at": [
+    1.475,
+    -2.495,
+    1.31
+   ],
+   "what": "floor square south of the middle, north-east corner"
+  },
+  {
+   "px": [
+    1042,
+    2144
+   ],
+   "at": [
+    -1.475,
+    -2.495,
+    1.31
+   ],
+   "what": "same square, north-west corner"
+  },
+  {
+   "px": [
+    400,
+    2013
+   ],
+   "at": [
+    1.475,
+    -5.445,
+    1.31
+   ],
+   "what": "same square, south-east corner"
+  },
+  {
+   "px": [
+    936,
+    2013
+   ],
+   "at": [
+    -1.475,
+    -5.445,
+    1.31
+   ],
+   "what": "same square, south-west corner"
+  }
+ ]
+}

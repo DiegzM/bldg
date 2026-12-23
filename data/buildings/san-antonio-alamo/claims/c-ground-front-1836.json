@@ -1,0 +1,18 @@
+{
+  "id": "c-ground-front-1836",
+  "attribute": "ground.front_old",
+  "value": "about 0.25 m lower than the paving of today in front of the church",
+  "valid_from": null,
+  "valid_to": 1889,
+  "level": "inferred",
+  "sources": [
+    "eaton_dig_levels",
+    "eaton_dig_layers",
+    "fox_barrack_trench",
+    "photo_cdv_1860s"
+  ],
+  "locator": "pages 22 and 25; page 19; foot of the tower and the step at the door",
+  "method": "The wall base lies 24 cm below the paving, and the palisade trench of 1836 was cut from the packed earth at that level. In the photograph of the 1860s the wall foot measures about 0.2 m below the door sill and there is a step at the door. The same amount is used along the Long Barrack, where the ground at the restoration lay about 0.5 m below the street of 1977.",
+  "derived_from": [],
+  "note": "The year of the first flagstones is 1889 on one page of the report and 1880 on another. The ground of the first mission years lay about 0.4 to 0.6 m deeper still; it is not drawn, because no source says when it was filled."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "loft-lamps-2024",
+  "name": "New light pillars of the choir loft",
+  "generator": "loft_lamps",
+  "params": {
+    "x": 44.08,
+    "ys": [
+      1.3,
+      5.73,
+      9.77,
+      14.2
+    ],
+    "z": 9.29
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2024,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-yellow"
+  },
+  "claims": [
+    "c-loft-lamps-back",
+    "c-finish-marble",
+    "c-color-yellow"
+  ]
+}

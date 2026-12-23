@@ -1,0 +1,48 @@
+{
+  "id": "s4b-disc-steps",
+  "name": "Low double step beside the disc",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -31.6,
+          -15,
+          -31.32,
+          -5
+        ],
+        "z0": -2.6,
+        "z1": -2.35
+      },
+      {
+        "rect": [
+          -31.31,
+          -15,
+          -31.02,
+          -5
+        ],
+        "z0": -2.6,
+        "z1": -2.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "claims": [
+    "c-coyolxauhqui",
+    "c-stage4b-date",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "valid_to": 1522
+}

@@ -1,0 +1,40 @@
+{
+  "id": "west-vault-a-2-glass",
+  "name": "Concourse west vault 2, outer: glass",
+  "generator": "pnyc_glassbay",
+  "params": {
+    "spring": 9.6,
+    "rise": 15.7,
+    "part": "glass",
+    "rows": 20,
+    "shut": 4,
+    "purlin": 1,
+    "skip": 2,
+    "edges": "",
+    "width": 29.4,
+    "bay": 8.29,
+    "kind": "barrel",
+    "panes": 6,
+    "rib": 0.6,
+    "rib_deep": 0.9
+  },
+  "position": [
+    28.55,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-glass",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

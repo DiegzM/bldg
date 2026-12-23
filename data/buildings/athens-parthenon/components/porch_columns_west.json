@@ -1,0 +1,70 @@
+{
+  "id": "porch_columns_west",
+  "name": "West porch columns",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          6.163,
+          5.4895
+        ]
+      },
+      {
+        "at": [
+          6.163,
+          9.1585
+        ]
+      },
+      {
+        "at": [
+          6.163,
+          13.3495
+        ]
+      },
+      {
+        "at": [
+          6.163,
+          17.5395
+        ]
+      },
+      {
+        "at": [
+          6.163,
+          21.7305
+        ]
+      },
+      {
+        "at": [
+          6.163,
+          25.3995
+        ]
+      }
+    ],
+    "lower": 1.717,
+    "upper": 1.34,
+    "height": 10.08,
+    "echinus": 0.45,
+    "abacus": 0.32,
+    "abacus_width": 1.86,
+    "base": 2.583
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-porch-columns",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

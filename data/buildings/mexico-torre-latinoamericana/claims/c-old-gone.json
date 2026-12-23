@@ -1,0 +1,16 @@
+{
+  "id": "c-old-gone",
+  "attribute": "old_offices.demolished",
+  "value": "by February 1948",
+  "level": "documented",
+  "valid_from": 1948,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986",
+    "scielo_2011"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

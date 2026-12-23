@@ -1,0 +1,47 @@
+{
+  "id": "loc_color_1950",
+  "url": "https://www.loc.gov/item/2025708572/",
+  "title": "Color postcard: south side",
+  "kind": "photo",
+  "note": "Color view from the south bank.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8511,
+    "lon": 2.3513,
+    "heading_deg": 335,
+    "shows": "south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        133.162,
+        -115.067,
+        0.3
+      ],
+      "look": [
+        54.403,
+        -9.757,
+        0.3
+      ],
+      "fov": 66.735,
+      "shift": [
+        0.0,
+        0.1025
+      ],
+      "size_px": [
+        1024,
+        717
+      ],
+      "residual_px": 6.0,
+      "quality": "rough"
+    }
+  },
+  "date": "1945/1960",
+  "date_basis": "date given by the library",
+  "publisher": "Library of Congress"
+}

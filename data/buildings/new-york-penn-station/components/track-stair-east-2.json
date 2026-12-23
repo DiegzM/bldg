@@ -1,0 +1,39 @@
+{
+  "id": "track-stair-east-2",
+  "name": "Stair to platform 3, east",
+  "generator": "pnyc_steps",
+  "params": {
+    "width": 1.9,
+    "z0": -12.4,
+    "z1": -5.03,
+    "n": 44,
+    "go": 0.36,
+    "solid": false,
+    "soffit": 0.5,
+    "rail": 1.0,
+    "cheek": 0.0
+  },
+  "position": [
+    70.13,
+    37.4,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1910,
+  "valid_to": 1967,
+  "claims": [
+    "c-concourse-floor",
+    "c-opened-1910",
+    "c-demolished",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

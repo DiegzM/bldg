@@ -1,0 +1,75 @@
+{
+  "id": "bower_strip",
+  "name": "Bower: low strip at the east end",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        24.32,
+        -20.7
+      ],
+      [
+        25.5,
+        -20.7
+      ],
+      [
+        25.5,
+        -14.3
+      ],
+      [
+        24.32,
+        -14.3
+      ]
+    ],
+    "closed": false,
+    "z0": -8,
+    "z1": 7.6,
+    "rows": [
+      {
+        "side": 1,
+        "z": 4.9,
+        "h": 2.0,
+        "w": 0.65,
+        "n": 2,
+        "gap": 0.22,
+        "at": [
+          3.2
+        ],
+        "hood": [
+          0.2,
+          0.07
+        ]
+      },
+      {
+        "side": 1,
+        "z": 1.3499999999999999,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "gap": 0.22,
+        "at": [
+          3.2
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-windows-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

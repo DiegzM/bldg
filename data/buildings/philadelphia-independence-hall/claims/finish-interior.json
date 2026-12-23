@@ -1,0 +1,15 @@
+{
+  "id": "finish-interior",
+  "attribute": "finish.interior",
+  "value": "plaster",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_29"
+  ],
+  "locator": "materials list: plaster ceiling, cove and walls; painted wood panels",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-dig-1938",
+  "attribute": "digging.1938",
+  "value": "the whole underground was dug out in 1938 to 1940",
+  "level": "documented",
+  "valid_from": 1938,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "tcn_modern"
+  ],
+  "locator": "20th century",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

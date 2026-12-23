@@ -1,0 +1,53 @@
+{
+ "id": "side-mid-ledge-n",
+ "name": "Ledge over the side entrance, north",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      17.64,
+      -1.59
+     ],
+     [
+      35.56,
+      -1.59
+     ],
+     [
+      35.56,
+      0.2
+     ],
+     [
+      17.64,
+      0.2
+     ]
+    ],
+    5.45,
+    5.7
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "site_2024_se",
+  "url": "https://commons.wikimedia.org/wiki/File:Main_Pyramid_-_Templo_Mayor_-_Mexico_2024_(2).jpg",
+  "title": "The site in 2024: from the museum terrace",
+  "kind": "photo",
+  "note": "South-east corner; the roof of Stage II is being rebuilt under white covers.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3a5d8427503bdfd42612564e50f26bfec30be08987b6187a4558eda6fb39c4c4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434523,
+    "lon": -99.131097,
+    "heading_deg": 310,
+    "shows": "south-east corner of the pyramid",
+    "approximate": false
+  }
+}

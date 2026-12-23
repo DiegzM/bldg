@@ -1,0 +1,17 @@
+{
+  "id": "c-dowel-holes",
+  "attribute": "porch.gable_holes",
+  "value": "the face of the gable is bare stone with scattered rows of small holes for lost bronze figures",
+  "level": "documented",
+  "valid_from": 663,
+  "valid_to": null,
+  "sources": [
+    "front_2010",
+    "northeast_2005",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "663 stands for the first known stripping of metal; the true year is unknown"
+}

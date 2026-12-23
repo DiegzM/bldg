@@ -1,0 +1,16 @@
+{
+  "id": "c-waiting-arches",
+  "attribute": "waiting_room.arches",
+  "value": "round arches of 6.05 m radius to the arcade and the concourse",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mono_room_detail",
+    "mono_section"
+  ],
+  "locator": "19 ft 10 in radius, spring line about El. 373.6",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

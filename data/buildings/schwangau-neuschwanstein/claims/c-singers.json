@@ -1,0 +1,15 @@
+{
+  "id": "c-singers",
+  "attribute": "singers_hall.size",
+  "value": "27 by 10 m on the fourth floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dewiki"
+  ],
+  "locator": "Sängersaal",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

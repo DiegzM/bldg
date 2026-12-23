@@ -1,0 +1,15 @@
+{
+  "id": "c-wings-rebuilt",
+  "attribute": "wings.rebuilt",
+  "value": "the present arcades and wing buildings, rebuilt after the 1896 demolition",
+  "valid_from": 1898,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_01"
+  ],
+  "locator": "paragraph 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c-roof-lanterns",
+  "attribute": "roof.lanterns",
+  "value": "three low glazed lanterns with hipped roofs on the main roof deck",
+  "level": "bracketed",
+  "valid_from": 1828,
+  "valid_to": 1860,
+  "sources": [
+    "daguerreotype_1847",
+    "stereo_1896",
+    "litho_1876"
+  ],
+  "method": "All three stand behind the balustrade in the 1847 view and are gone in the 1896 one. First and last years are guesses between those views: from the new steeple to about the time the Mills rows got their own round skylights. Places by laying the fitted 1847 camera on the middle of the deck. The middle one is kept clear of the south balustrade, which its rough camera place would touch."
+}

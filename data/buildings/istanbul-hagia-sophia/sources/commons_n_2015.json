@@ -1,0 +1,25 @@
+{
+  "id": "commons_n_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Irene_with_Hagia_Sophia_at_the_back,_%C4%B0stanbul.JPG",
+  "title": "Hagia Irene with Hagia Sophia behind, 2015",
+  "kind": "photo",
+  "note": "North-east side from the first palace court: north tympanum plain red, tower and dome block pale and bare in patches.",
+  "date": "2015-02-07",
+  "date_basis": "camera date",
+  "author": "Berkay0652",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0b16b6855fc0e1e1962fdc6bd873edae73263fc0a06ea2454cbde09c24c41c13",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.009574,
+    "lon": 28.981162,
+    "heading_deg": 220,
+    "shows": "north-east side, far off",
+    "approximate": true
+  }
+}

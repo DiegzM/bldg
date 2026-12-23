@@ -1,0 +1,17 @@
+{
+  "id": "c-columns",
+  "attribute": "columns.kinds",
+  "value": "first hall: reused Roman and Visigothic shafts and capitals of many colors, some with bases; second hall without bases; al-Hakam: pink shafts and dark ones by turns",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "chapter_abd1",
+    "chapter_abd2"
+  ],
+  "locator": null,
+  "method": "the texts describe the reuse and the variety; the exact stone of each shaft is not drawn",
+  "derived_from": [],
+  "note": ""
+}

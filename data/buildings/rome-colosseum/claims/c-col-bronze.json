@@ -1,0 +1,13 @@
+{
+  "id": "c-col-bronze",
+  "attribute": "color.bronze",
+  "value": "#8c6a3a",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Weathered bronze.",
+  "derived_from": [],
+  "note": ""
+}

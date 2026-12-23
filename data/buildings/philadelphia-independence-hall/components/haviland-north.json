@@ -1,0 +1,67 @@
+{
+ "id": "haviland-north",
+ "name": "Assembly Room of 1831, north wall",
+ "generator": "ihall_paneling",
+ "params": {
+  "a": [
+   19.75,
+   12.9
+  ],
+  "b": [
+   31.43,
+   12.9
+  ],
+  "openings": [
+   {
+    "at": 3.21,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 6.72,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 10.23,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   }
+  ],
+  "bays": [
+   1.25,
+   4.97,
+   8.47,
+   11.35
+  ],
+  "z0": 0.772,
+  "z1": 5.68,
+  "dado": 0.95,
+  "entab": 0,
+  "pilaster": [
+   0.62,
+   0.13
+  ],
+  "flutes": 6,
+  "panels": [],
+  "casing": 0.2,
+  "thick": 0.05
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1831,
+ "valid_to": 1964,
+ "claims": [
+  "c-assembly-haviland",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

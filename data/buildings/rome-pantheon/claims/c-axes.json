@@ -1,0 +1,17 @@
+{
+  "id": "c-axes",
+  "attribute": "model.axes",
+  "value": "origin at the center of the round room; +Y points out through the porch (north), +X east; height 0 is the paving in front of the porch about AD 125; the floor inside and in the porch is at 1.30",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_fr",
+    "aung_bork_2025"
+  ],
+  "locator": null,
+  "method": "a frame chosen for the model; the floor height follows the podium of 1.30 to 1.32 m that both articles give",
+  "derived_from": [],
+  "note": ""
+}

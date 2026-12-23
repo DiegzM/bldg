@@ -1,0 +1,24 @@
+{
+  "id": "entrance_1921",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano_circa_1921.jpg",
+  "title": "Entrance photo: about 1921",
+  "kind": "photo",
+  "note": "",
+  "date": "1921",
+  "date_basis": "given in the file name as about 1921",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0d8ddb11736caf9f9f62cb28f9d86f83cda6d174a4b5735ca4ab697ebea8b13b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 16,
+    "shows": "street wall, gate with cross and lantern, flat-roofed gatehouse",
+    "approximate": true
+  }
+}

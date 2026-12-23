@@ -1,0 +1,105 @@
+{
+  "id": "apse-piers",
+  "name": "Marble piers beside the apse arch",
+  "generator": "slabs",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -0.03,
+          0.72,
+          0.8,
+          2.29
+        ],
+        "z": [
+          1.95,
+          3.2
+        ],
+        "color": "+#8f6250"
+      },
+      {
+        "box": [
+          0.012,
+          0.73,
+          0.77,
+          2.28
+        ],
+        "z": [
+          3.19,
+          11.1
+        ],
+        "color": "+#c08a6c"
+      },
+      {
+        "box": [
+          -0.012,
+          0.72,
+          0.86,
+          2.32
+        ],
+        "z": [
+          11.09,
+          11.45
+        ],
+        "color": "+#c08a6c"
+      },
+      {
+        "box": [
+          -0.03,
+          13.21,
+          0.8,
+          14.78
+        ],
+        "z": [
+          1.95,
+          3.2
+        ],
+        "color": "+#8f6250"
+      },
+      {
+        "box": [
+          0.012,
+          13.22,
+          0.77,
+          14.77
+        ],
+        "z": [
+          3.19,
+          11.1
+        ],
+        "color": "+#c08a6c"
+      },
+      {
+        "box": [
+          -0.012,
+          13.2,
+          0.86,
+          14.78
+        ],
+        "z": [
+          11.09,
+          11.45
+        ],
+        "color": "+#c08a6c"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-apse-inside",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

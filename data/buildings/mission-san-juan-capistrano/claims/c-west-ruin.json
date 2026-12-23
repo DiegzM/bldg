@@ -1,0 +1,18 @@
+{
+  "id": "c-west-ruin",
+  "attribute": "west_wing.ruin",
+  "value": "By 1900 the west wing was a line of broken adobe walls with vats inside.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1g_1",
+    "habs_1g_2",
+    "habs_1g_3",
+    "newcomb_1916"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "When the roof went is a guess (1860)."
+}

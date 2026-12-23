@@ -1,0 +1,111 @@
+{
+  "id": "court_balcony_brackets",
+  "name": "Balcony on the court gable: brackets",
+  "generator": "nsw_buttresses",
+  "params": {
+    "at": [
+      {
+        "x": 0,
+        "y": -2.3,
+        "dir": 0,
+        "w": 0.35,
+        "inset": 0.1,
+        "out": [
+          [
+            0.05,
+            19.2
+          ],
+          [
+            0.7,
+            19.7
+          ],
+          [
+            1.1,
+            20.29
+          ]
+        ]
+      },
+      {
+        "x": 0,
+        "y": -0.7,
+        "dir": 0,
+        "w": 0.35,
+        "inset": 0.1,
+        "out": [
+          [
+            0.05,
+            19.2
+          ],
+          [
+            0.7,
+            19.7
+          ],
+          [
+            1.1,
+            20.29
+          ]
+        ]
+      },
+      {
+        "x": 0,
+        "y": 1.2,
+        "dir": 0,
+        "w": 0.35,
+        "inset": 0.1,
+        "out": [
+          [
+            0.05,
+            19.2
+          ],
+          [
+            0.7,
+            19.7
+          ],
+          [
+            1.1,
+            20.29
+          ]
+        ]
+      },
+      {
+        "x": 0,
+        "y": 2.8,
+        "dir": 0,
+        "w": 0.35,
+        "inset": 0.1,
+        "out": [
+          [
+            0.05,
+            19.2
+          ],
+          [
+            0.7,
+            19.7
+          ],
+          [
+            1.1,
+            20.29
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-east-balcony",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

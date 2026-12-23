@@ -1,0 +1,19 @@
+{
+  "id": "c-altar",
+  "attribute": "altar.high",
+  "value": "high altar of 1711 in front of the apse: marble table 4.0 wide, 1.05 high and 1.1 deep on three broad steps (0.45 in all), its middle at y = -21.3; behind it a raised step carries six gilded candlesticks, feet 2.3 and candle tops 4.4 above the floor, spread over 4.2, and between them a cross with its top at 5.2; on the back wall a small gilded picture in a gold field 1.1 wide and 1.5 high with a gray veined marble frame 1.75 wide, from 5.9 to 8.05 above the floor. Until about 1930 a fringed canopy hung from the entablature between the two free columns",
+  "level": "inferred",
+  "valid_from": 1711,
+  "valid_to": null,
+  "sources": [
+    "altar_2013",
+    "inside_south_2008",
+    "wiki_en",
+    "fpir_view",
+    "corpus_cosmatorum"
+  ],
+  "locator": null,
+  "method": "heights read through the fitted camera of the 2013 photo (rough, about 0.2 m either way); widths off the 2008 photo against the 10.4 between the free columns of the apse",
+  "derived_from": [],
+  "note": ""
+}

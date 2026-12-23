@@ -1,0 +1,29 @@
+{
+  "id": "crown_41",
+  "name": "Fronts of floor 41",
+  "generator": "crown_storey",
+  "params": {
+    "d": 2.4,
+    "z0": 129.4,
+    "z1": 132.6,
+    "sill": 0.55,
+    "head": 2.45,
+    "ledge": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-crown",
+    "c-crown-size",
+    "c-front-year",
+    "c-aluminum-color"
+  ]
+}

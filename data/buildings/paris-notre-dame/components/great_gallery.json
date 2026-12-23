@@ -1,0 +1,141 @@
+{
+  "id": "great_gallery",
+  "name": "The great open gallery",
+  "generator": "ndame_galleries",
+  "params": {
+    "items": [
+      {
+        "z": 35.802,
+        "spring": 40.56,
+        "head": 42.413,
+        "top": 43.631,
+        "pitch": 1.5,
+        "t": 0.4,
+        "column": 0.13,
+        "n": 3,
+        "eyes": null,
+        "path": [
+          [
+            19.2,
+            23.6
+          ],
+          [
+            2.1,
+            23.6
+          ]
+        ]
+      },
+      {
+        "z": 35.802,
+        "spring": 40.56,
+        "head": 42.413,
+        "top": 43.631,
+        "pitch": 1.5,
+        "t": 0.4,
+        "column": 0.13,
+        "n": 3,
+        "eyes": [
+          42.656,
+          0.42
+        ],
+        "path": [
+          [
+            2.1,
+            23.6
+          ],
+          [
+            2.1,
+            -22.9
+          ]
+        ],
+        "clusters": [
+          2.6,
+          16.2,
+          31.0,
+          43.4
+        ],
+        "cluster_w": 2.1
+      },
+      {
+        "z": 35.802,
+        "spring": 40.56,
+        "head": 42.413,
+        "top": 43.631,
+        "pitch": 1.5,
+        "t": 0.4,
+        "column": 0.13,
+        "n": 3,
+        "eyes": null,
+        "path": [
+          [
+            2.1,
+            -22.9
+          ],
+          [
+            19.2,
+            -22.9
+          ]
+        ]
+      },
+      {
+        "z": 35.802,
+        "spring": 40.56,
+        "head": 42.413,
+        "top": 43.631,
+        "pitch": 1.5,
+        "t": 0.4,
+        "column": 0.13,
+        "n": 3,
+        "eyes": null,
+        "path": [
+          [
+            19.2,
+            -22.9
+          ],
+          [
+            19.2,
+            -5.4
+          ]
+        ]
+      },
+      {
+        "z": 35.802,
+        "spring": 40.56,
+        "head": 42.413,
+        "top": 43.631,
+        "pitch": 1.5,
+        "t": 0.4,
+        "column": 0.13,
+        "n": 3,
+        "eyes": null,
+        "path": [
+          [
+            19.2,
+            4.9
+          ],
+          [
+            19.2,
+            23.6
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-towers-form",
+    "c-towers-size",
+    "c-towers-built",
+    "c-plan-west",
+    "c-west-front",
+    "c-color-stone"
+  ]
+}

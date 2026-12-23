@@ -1,0 +1,16 @@
+{
+  "id": "c-inner-levels",
+  "attribute": "rotunda.inner_levels",
+  "value": "above the floor: lower order 10.6, top of its cornice 13.1, attic plinth to 15.1, attic pilasters to 20.2, top of the attic cornice 22.1, foot of the oculus ring 43.6, top of the ring 45.45",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_cross",
+    "fpir_long"
+  ],
+  "locator": "sizes written on the plates, 1 Roman palmo = 0.2234 m",
+  "method": null,
+  "derived_from": [],
+  "note": "read from plates X and XI; the scan gives a dome sphere of 22.0 m radius, which puts the oculus at the same height"
+}

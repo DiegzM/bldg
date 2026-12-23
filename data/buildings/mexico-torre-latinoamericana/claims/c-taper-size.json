@@ -1,0 +1,17 @@
+{
+  "id": "c-taper-size",
+  "attribute": "top.size_m",
+  "value": "12.0 square at 132.6, 10.4 at 138.5, parapet 140.0",
+  "level": "inferred",
+  "valid_from": 1952,
+  "valid_to": null,
+  "sources": [
+    "commons_south_drone_2024",
+    "commons_east_aerial_2016",
+    "commons_northwest_2011"
+  ],
+  "locator": null,
+  "method": "solved from three photos of 2011, 2016 and 2024 together (solves/outside.json), starting from the 1956 plans; two photos held back agree within a median 0.22 m",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-steel",
+  "attribute": "color.steel",
+  "value": "#6f7a78",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "stage2_2015"
+  ],
+  "locator": "",
+  "method": "Gray green paint of posts and rails.",
+  "derived_from": [],
+  "note": ""
+}

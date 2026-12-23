@@ -1,0 +1,53 @@
+{
+  "id": "wall-w3c",
+  "name": "West wall of 962, higher corner block",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -38.2,
+      -111.0
+    ],
+    "b": [
+      -38.2,
+      -113.8
+    ],
+    "z0": -11,
+    "z1": 11.2,
+    "t": 1.5,
+    "buttress": [
+      {
+        "at": 1.4,
+        "w": 2.78,
+        "d": 1.5,
+        "top": 11.2
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 10.91,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-years-3",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "schwartz_west_1895",
+  "url": "https://commons.wikimedia.org/wiki/File:Die_Hauptfront_des_Reichstagsgeb%C3%A4udes,_c._1895.jpg",
+  "title": "The main front of the Reichstag building, about 1895",
+  "kind": "photo",
+  "status": "ok",
+  "note": "West front with ramp, stairs, towers and dome; before the inscription.",
+  "date": "1895",
+  "date_basis": "year of the magazine",
+  "author": "A. Schwarz (as printed)",
+  "publisher": "Moderne Kunst, volume 9",
+  "view": {
+    "lat": 52.51835,
+    "lon": 13.3736,
+    "heading_deg": 82,
+    "shows": "west front",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "622c20ef1de8b68afc2a1ba41797fe3f76b84f11b3e5f389e1311471ecede76b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

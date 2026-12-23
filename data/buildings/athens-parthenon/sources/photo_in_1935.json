@@ -1,0 +1,25 @@
+{
+  "id": "photo_in_1935",
+  "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Athen,_Parthenon-Int%C3%A9rieur,_von_Osten-Dia_247-08752.tif",
+  "title": "Photo 1935: inside from the east",
+  "kind": "photo",
+  "note": "West door wall with the lined doorway, stepped end of the north wall, north colonnade back up.",
+  "date": "1935",
+  "date_basis": "written on the slide",
+  "author": "Leo Wehrli",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d1c95acd203847b32fb0f2f1d551ff96cb2c2ce5ec55af0441985033d6809fb9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9715,
+    "lon": 23.7269,
+    "heading_deg": 270,
+    "shows": "inside, looking west",
+    "approximate": true
+  }
+}

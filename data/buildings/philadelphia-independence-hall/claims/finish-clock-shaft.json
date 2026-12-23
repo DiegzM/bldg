@@ -1,0 +1,15 @@
+{
+  "id": "finish-clock-shaft",
+  "attribute": "finish.clock_shaft",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_19"
+  ],
+  "locator": "rusticated stone courses on the west elevation",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

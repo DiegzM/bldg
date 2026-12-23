@@ -1,0 +1,16 @@
+{
+  "id": "c-terrace",
+  "attribute": "terrace.size",
+  "value": "300 x 111.9 m, 8.7 m above the river bank",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table",
+    "hodgson_1843"
+  ],
+  "locator": "table; statement A: 367 ft 1 in broad",
+  "method": "edges placed on the aerial and the V&A plan",
+  "derived_from": [],
+  "note": ""
+}

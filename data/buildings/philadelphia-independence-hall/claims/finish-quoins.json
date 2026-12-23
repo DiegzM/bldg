@@ -1,0 +1,15 @@
+{
+  "id": "finish-quoins",
+  "attribute": "finish.quoins",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16"
+  ],
+  "locator": "materials list: soapstone water table, quoins and steps",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

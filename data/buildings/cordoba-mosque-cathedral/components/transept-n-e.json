@@ -1,0 +1,101 @@
+{
+  "id": "transept-n-e",
+  "name": "Transept, north arm, east wall",
+  "generator": "mqc_wall",
+  "params": {
+    "inner": "#e9e2d2",
+    "a": [
+      39.0,
+      -40.38
+    ],
+    "b": [
+      39.0,
+      -29.5
+    ],
+    "z0": -0.5,
+    "z1": 26.4,
+    "t": 1.7,
+    "openings": [
+      {
+        "at": 4.04,
+        "w": 1.5,
+        "sill": 15.6,
+        "head": 19.2,
+        "shape": "flat",
+        "kind": "window",
+        "bars": 2
+      },
+      {
+        "at": 6.84,
+        "w": 1.5,
+        "sill": 15.6,
+        "head": 19.2,
+        "shape": "flat",
+        "kind": "window",
+        "bars": 2
+      },
+      {
+        "at": 4.04,
+        "w": 1.4,
+        "sill": 21.3,
+        "head": 22.7,
+        "shape": "oval",
+        "kind": "window",
+        "bars": 1
+      },
+      {
+        "at": 6.84,
+        "w": 1.4,
+        "sill": 21.3,
+        "head": 22.7,
+        "shape": "oval",
+        "kind": "window",
+        "bars": 1
+      },
+      {
+        "at": 4.69,
+        "w": 8.7,
+        "sill": -0.4,
+        "head": 10.2,
+        "shape": "round",
+        "kind": "open",
+        "n": 14
+      }
+    ],
+    "bands": [
+      {
+        "z": 25.8,
+        "h": 0.58,
+        "out": 0.5
+      },
+      {
+        "z": 14.7,
+        "h": 0.35,
+        "out": 0.2
+      }
+    ],
+    "end_in": [
+      0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

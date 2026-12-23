@@ -1,0 +1,207 @@
+{
+ "id": "river-wall-7",
+ "name": "River front of the terrace, part 7",
+ "generator": "tajm_front",
+ "params": {
+  "strips": [
+   {
+    "y": -0.5,
+    "u0": 0,
+    "u1": 27.6,
+    "z0": -10.5,
+    "z1": 0,
+    "top": 1.0,
+    "frame_tone": "+#d8cdbb",
+    "arches": [
+     {
+      "at": 2.3,
+      "w": 3.0,
+      "sill": -5.6,
+      "spring": -2.3,
+      "apex": -0.8,
+      "depth": 0.3,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "band": 0.12,
+      "band_tone": "+#d8cdbb",
+      "tone": "+#83584a",
+      "vault": "+#83584a"
+     },
+     {
+      "at": 6.9,
+      "w": 3.0,
+      "sill": -5.6,
+      "spring": -2.3,
+      "apex": -0.8,
+      "depth": 0.3,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "band": 0.12,
+      "band_tone": "+#d8cdbb",
+      "tone": "+#83584a",
+      "vault": "+#83584a"
+     },
+     {
+      "at": 11.5,
+      "w": 3.0,
+      "sill": -5.6,
+      "spring": -2.3,
+      "apex": -0.8,
+      "depth": 0.3,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "band": 0.12,
+      "band_tone": "+#d8cdbb",
+      "tone": "+#83584a",
+      "vault": "+#83584a"
+     },
+     {
+      "at": 16.1,
+      "w": 3.0,
+      "sill": -5.6,
+      "spring": -2.3,
+      "apex": -0.8,
+      "depth": 0.3,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "band": 0.12,
+      "band_tone": "+#d8cdbb",
+      "tone": "+#83584a",
+      "vault": "+#83584a"
+     },
+     {
+      "at": 20.7,
+      "w": 3.0,
+      "sill": -5.6,
+      "spring": -2.3,
+      "apex": -0.8,
+      "depth": 0.3,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "band": 0.12,
+      "band_tone": "+#d8cdbb",
+      "tone": "+#83584a",
+      "vault": "+#83584a"
+     },
+     {
+      "at": 25.3,
+      "w": 3.0,
+      "sill": -5.6,
+      "spring": -2.3,
+      "apex": -0.8,
+      "depth": 0.3,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "band": 0.12,
+      "band_tone": "+#d8cdbb",
+      "tone": "+#83584a",
+      "vault": "+#83584a"
+     }
+    ],
+    "frames": [
+     [
+      4.18,
+      -5.4,
+      5.02,
+      -0.95,
+      0.09,
+      0.04,
+      1
+     ],
+     [
+      8.78,
+      -5.4,
+      9.62,
+      -0.95,
+      0.09,
+      0.04,
+      1
+     ],
+     [
+      13.38,
+      -5.4,
+      14.22,
+      -0.95,
+      0.09,
+      0.04,
+      1
+     ],
+     [
+      17.98,
+      -5.4,
+      18.82,
+      -0.95,
+      0.09,
+      0.04,
+      1
+     ],
+     [
+      22.58,
+      -5.4,
+      23.42,
+      -0.95,
+      0.09,
+      0.04,
+      1
+     ]
+    ],
+    "crests": [
+     [
+      0.05,
+      27.55,
+      -0.55,
+      -0.08,
+      0.55,
+      "crest"
+     ]
+    ],
+    "moldings": [
+     [
+      -5.95,
+      -5.65,
+      0.15
+     ]
+    ]
+   }
+  ],
+  "tones": {
+   "band": "+#d8cdbb",
+   "ink": "#3a3a38",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  }
+ },
+ "position": [
+  -27.6,
+  56.6,
+  0
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-arch-shape",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 180,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

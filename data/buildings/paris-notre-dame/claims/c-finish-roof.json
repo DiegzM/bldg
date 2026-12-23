@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-roof",
+  "attribute": "finish.roof",
+  "value": "standing-seam-metal",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "fr_fleche",
+    "fl_apse_2013"
+  ],
+  "locator": null,
+  "method": "the roofs are of lead sheets with upright joints; this is the nearest surface",
+  "derived_from": [],
+  "note": ""
+}

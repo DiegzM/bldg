@@ -1,0 +1,41 @@
+{
+  "id": "antae_west",
+  "name": "Wall ends, west",
+  "generator": "parth_antae",
+  "params": {
+    "items": [
+      [
+        8.99,
+        4.645,
+        10.53,
+        6.2
+      ],
+      [
+        8.99,
+        24.69,
+        10.53,
+        26.244
+      ]
+    ],
+    "z0": 2.583,
+    "z1": 12.663
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-cella-plan",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

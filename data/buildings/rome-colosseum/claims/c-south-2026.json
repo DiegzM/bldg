@@ -1,0 +1,16 @@
+{
+  "id": "c-south-2026",
+  "attribute": "south_side.steps_and_blocks",
+  "value": "two steps and travertine paving with 44 low blocks on the south side since 2026; foundation open between arches LXIV and LXXI",
+  "level": "documented",
+  "valid_from": 2026,
+  "valid_to": null,
+  "sources": [
+    "boeri_sheet",
+    "park_press_2026"
+  ],
+  "locator": "whole sheet",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

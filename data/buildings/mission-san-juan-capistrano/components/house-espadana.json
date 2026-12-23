@@ -1,0 +1,32 @@
+{
+  "id": "house-espadana",
+  "name": "False front of the house",
+  "generator": "espadana",
+  "params": {
+    "length": 7.42,
+    "thickness": 0.62,
+    "shoulder": 5.9,
+    "radius": 1.84,
+    "center": 3.66,
+    "z0": 5.19
+  },
+  "position": [
+    -24.147,
+    36.058,
+    0
+  ],
+  "valid_from": 1891,
+  "valid_to": 1930,
+  "rotation_deg": -2.4,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-espadana",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

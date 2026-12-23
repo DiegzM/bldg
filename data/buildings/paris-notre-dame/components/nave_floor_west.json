@@ -1,0 +1,53 @@
+{
+  "id": "nave_floor_west",
+  "name": "Floor of the nave",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            16.2,
+            -18.4,
+            0
+          ],
+          [
+            28.1,
+            -18.4,
+            0
+          ],
+          [
+            28.1,
+            18.4,
+            0
+          ],
+          [
+            16.2,
+            18.4,
+            0
+          ]
+        ],
+        "t": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-west-built",
+    "c-finish-floor",
+    "c-color-floor"
+  ]
+}

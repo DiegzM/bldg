@@ -1,0 +1,17 @@
+{
+  "id": "c-scaffold",
+  "attribute": "fire.scaffolding",
+  "value": "scaffolding and a temporary cover over the roofless church",
+  "level": "documented",
+  "valid_from": 2019,
+  "valid_to": 2024,
+  "sources": [
+    "fl_scaffold_2023",
+    "fl_crane_2020",
+    "fl_apse_2023"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

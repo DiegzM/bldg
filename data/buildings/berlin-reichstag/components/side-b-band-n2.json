@@ -1,0 +1,55 @@
+{
+ "id": "side-b-band-n2",
+ "name": "String course, north, west half",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    0.01,
+    0.58,
+    17.355,
+    4.13,
+    0.91,
+    17.675
+   ],
+   [
+    5.87,
+    0.58,
+    17.355,
+    10.13,
+    0.91,
+    17.675
+   ],
+   [
+    11.87,
+    0.58,
+    17.355,
+    17.59,
+    0.91,
+    17.675
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  -9.0,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

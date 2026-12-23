@@ -1,0 +1,68 @@
+{
+  "id": "west-columns",
+  "name": "Ten columns of the west portico",
+  "generator": "uscap_columns",
+  "params": {
+    "at": [
+      [
+        -44.8,
+        -14.6
+      ],
+      [
+        -44.8,
+        -12.7
+      ],
+      [
+        -44.8,
+        -8.4
+      ],
+      [
+        -44.8,
+        -6.7
+      ],
+      [
+        -44.8,
+        -2.3
+      ],
+      [
+        -44.8,
+        2.3
+      ],
+      [
+        -44.8,
+        6.7
+      ],
+      [
+        -44.8,
+        8.4
+      ],
+      [
+        -44.8,
+        12.7
+      ],
+      [
+        -44.8,
+        14.6
+      ]
+    ],
+    "z0": 6.4,
+    "z1": 17.03,
+    "radius": 0.455,
+    "block": 1.15,
+    "sides": 12
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

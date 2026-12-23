@@ -1,0 +1,16 @@
+{
+  "id": "c-columns",
+  "attribute": "columns.size_m",
+  "value": "10.44 high; 1.905 thick at the foot, 1.487 at the neck, corner columns 1.944; 20 flutes; capital 0.863 high with a 2.06 wide slab",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "dooge_1909"
+  ],
+  "locator": "lower diameter 6.25 ft, half-diminution .685 ft = 1/50 of the height; D'Ooge p. 114",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

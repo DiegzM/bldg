@@ -1,0 +1,15 @@
+{
+  "id": "c-color-outer-coat",
+  "attribute": "color.outer_coating",
+  "value": "#d9cfbd",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "off-white Roman lime plaster; no sample seen",
+  "derived_from": [],
+  "note": ""
+}

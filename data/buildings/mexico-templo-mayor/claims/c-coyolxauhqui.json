@@ -1,0 +1,15 @@
+{
+  "id": "c-coyolxauhqui",
+  "attribute": "stage 4b.Coyolxauhqui stone",
+  "value": "carved disk on the platform, south half",
+  "valid_from": 1469,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mxdesc_etapas"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as a plain disk stand-in without the carving."
+}

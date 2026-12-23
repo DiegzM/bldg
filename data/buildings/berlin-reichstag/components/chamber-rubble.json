@@ -1,0 +1,69 @@
+{
+ "id": "chamber-rubble",
+ "name": "Rubble in the burnt chamber",
+ "generator": "brt_heaps",
+ "params": {
+  "items": [
+   [
+    -8,
+    4,
+    4,
+    3.5,
+    1.3,
+    6.405
+   ],
+   [
+    6,
+    1,
+    5,
+    2.4,
+    1.0,
+    6.405
+   ],
+   [
+    3,
+    11,
+    4.6,
+    3,
+    1.6,
+    6.405
+   ],
+   [
+    -9,
+    13,
+    3,
+    2.5,
+    0.9,
+    6.405
+   ],
+   [
+    11,
+    8,
+    2.2,
+    4,
+    0.8,
+    6.405
+   ]
+  ],
+  "seed": 3
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1933,
+ "valid_to": 1957,
+ "claims": [
+  "c-damage-1933",
+  "c-fire-1933",
+  "c-ornament-removed",
+  "c-color-soot"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-soot"
+ },
+ "note": ""
+}

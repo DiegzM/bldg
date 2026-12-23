@@ -1,0 +1,76 @@
+{
+  "id": "palas_south_bay_high",
+  "name": "South bay: upper walls",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -15.7,
+        -8.35
+      ],
+      [
+        -15.7,
+        -11.9
+      ],
+      [
+        -3.7,
+        -11.9
+      ],
+      [
+        -3.7,
+        -8.35
+      ]
+    ],
+    "closed": false,
+    "skip": [],
+    "z0": 14.3,
+    "z1": 20.9,
+    "rows": [
+      {
+        "side": 1,
+        "z": 14.9,
+        "h": 2.6,
+        "w": 1.5,
+        "n": 1,
+        "at": [
+          3.6,
+          10.6
+        ],
+        "frame": [
+          0.2,
+          0.08
+        ]
+      },
+      {
+        "side": 0,
+        "z": 15.05,
+        "h": 2.3,
+        "w": 0.9,
+        "n": 1,
+        "at": [
+          1.8
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "palas_south_bay_shell"
+}

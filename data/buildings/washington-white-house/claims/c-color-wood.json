@@ -1,0 +1,13 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.wood",
+  "value": "#8a7458",
+  "valid_from": null,
+  "valid_to": 1814,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "weathered softwood of a temporary bridge and balcony, usual tone",
+  "derived_from": [],
+  "note": ""
+}

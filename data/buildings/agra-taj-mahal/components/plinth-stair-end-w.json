@@ -1,0 +1,87 @@
+{
+ "id": "plinth-stair-end-w",
+ "name": "Stair block, west end with its doorway",
+ "generator": "tajm_front",
+ "params": {
+  "strips": [
+   {
+    "x": 0,
+    "y": 0,
+    "u0": -1.5,
+    "u1": 1.5,
+    "z0": -1,
+    "z1": 5.58,
+    "arches": [
+     {
+      "at": 0,
+      "w": 1.7,
+      "sill": 0.02,
+      "spring": 2.0,
+      "apex": 2.75,
+      "open": 0.4,
+      "band": 0.12
+     }
+    ],
+    "moldings": [
+     [
+      5.05,
+      5.5,
+      0.2
+     ]
+    ],
+    "frames": [
+     [
+      -1.35,
+      0.004,
+      1.35,
+      3.65,
+      0.1,
+      0.05,
+      0
+     ],
+     [
+      -1.35,
+      3.85,
+      1.35,
+      4.85,
+      0.1,
+      0.05,
+      1
+     ]
+    ]
+   }
+  ],
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  }
+ },
+ "position": [
+  -9.1,
+  -49.44,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "rotation_deg": -90,
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

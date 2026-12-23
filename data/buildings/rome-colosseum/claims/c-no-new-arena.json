@@ -1,0 +1,17 @@
+{
+  "id": "c-no-new-arena",
+  "attribute": "arena.new_floor",
+  "value": "the full arena floor announced in 2021 has not been built by December 2026",
+  "level": "inferred",
+  "valid_from": 2021,
+  "valid_to": null,
+  "sources": [
+    "tcn_restoration",
+    "esri_aerial",
+    "drone_above_2021"
+  ],
+  "locator": null,
+  "method": "Searches of December 2026 find only the plan; pictures of 2025 to 2026 show the old platform.",
+  "derived_from": [],
+  "note": ""
+}

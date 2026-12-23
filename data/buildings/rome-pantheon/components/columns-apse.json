@@ -1,0 +1,44 @@
+{
+  "id": "columns-apse",
+  "name": "Columns of the apse",
+  "generator": "panth_columns",
+  "params": {
+    "height": 10.62,
+    "radius": 0.575,
+    "at": [
+      [
+        -5.2,
+        -20.24,
+        0
+      ],
+      [
+        5.2,
+        -20.24,
+        0
+      ]
+    ],
+    "flutes": 20,
+    "trim": "#ddd8cc"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-inner-columns",
+    "c-inner-column-marbles",
+    "c-apse",
+    "c-finish-faux-marble",
+    "c-color-purple-white"
+  ],
+  "finish": {
+    "claim": "c-finish-faux-marble"
+  },
+  "color": {
+    "claim": "c-color-purple-white"
+  }
+}

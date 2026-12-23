@@ -1,0 +1,53 @@
+{
+ "id": "bell-turret",
+ "name": "Turret of the clock bell",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 14.6,
+  "y": 2.6,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 4,
+    "r": 0.86,
+    "z0": 13.4,
+    "z1": 15.8,
+    "cornice": [
+     0.12,
+     0.08
+    ]
+   },
+   {
+    "kind": "drum",
+    "n": 4,
+    "r": 0.8,
+    "z0": 15.8,
+    "z1": 18.3,
+    "t": 0.14,
+    "arch": [
+     0.95,
+     15.98,
+     17.8
+    ],
+    "cornice": [
+     0.2,
+     0.16
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1754,
+ "valid_to": 1828,
+ "claims": [
+  "c-bell-turret",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

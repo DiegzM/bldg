@@ -1,0 +1,38 @@
+{
+  "id": "church-cornice-east",
+  "name": "Nave cornice, east side",
+  "generator": "inner_cornice",
+  "params": {
+    "top": 7.88,
+    "runs": [
+      [
+        [
+          8.63,
+          19.7
+        ],
+        [
+          8.63,
+          36.1
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-church-pilasters",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

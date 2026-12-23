@@ -1,0 +1,78 @@
+{
+  "id": "kings_shelf",
+  "name": "Floors of the kings' gallery",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            0.3,
+            -21.1,
+            15.931
+          ],
+          [
+            3.5,
+            -21.1,
+            15.931
+          ],
+          [
+            3.5,
+            22.4,
+            15.931
+          ],
+          [
+            0.3,
+            22.4,
+            15.931
+          ]
+        ],
+        "t": 0.5
+      },
+      {
+        "pts": [
+          [
+            0.3,
+            -21.1,
+            20.719
+          ],
+          [
+            3.5,
+            -21.1,
+            20.719
+          ],
+          [
+            3.5,
+            22.4,
+            20.719
+          ],
+          [
+            0.3,
+            22.4,
+            20.719
+          ]
+        ],
+        "t": 0.45
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-sanctuary-doorways",
+  "attribute": "sanctuary.doors",
+  "value": "Carved stone doorways face each other across the sanctuary, about 1.5 m wide and 2.9 m high; both were walled up later.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "habs_1a_16",
+    "habs_1a_20",
+    "engelhardt_door"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The year they were closed is unknown; drawn closed from 1862, after the last repair try."
+}

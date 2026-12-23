@@ -1,0 +1,46 @@
+{
+ "id": "tower-stage2-west",
+ "name": "Second stage, west wall",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   11.38,
+   0.73
+  ],
+  "b": [
+   11.38,
+   -9.07
+  ],
+  "z0": 12.45,
+  "z1": 16.45,
+  "t": 0.9,
+  "openings": [
+   {
+    "at": 4.9,
+    "w": 1.8,
+    "sill": 13.85,
+    "head": 15.65,
+    "top": "full"
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

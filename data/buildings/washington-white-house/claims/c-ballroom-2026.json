@@ -1,0 +1,18 @@
+{
+  "id": "c-ballroom-2026",
+  "attribute": "ballroom.works",
+  "value": "new building of about 43 x 106 m under construction: concrete towers and north block, steel frame, two-storey link to the house",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ncpc_staff",
+    "ballroom_2026_10",
+    "ballroom_2026_11",
+    "fox5_2026_12"
+  ],
+  "locator": "approved plan and elevations for the outline and levels; photos of October and November 2026 for what stands",
+  "method": null,
+  "derived_from": [],
+  "note": "Only the raw structure seen in photos is drawn, not the finished design. Rooms below ground are left out."
+}

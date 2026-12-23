@@ -1,0 +1,15 @@
+{
+  "id": "zenodo_patio_2012",
+  "url": "https://zenodo.org/records/19019824",
+  "title": "Excavation in the Patio de los Naranjos, 2012 to 2013 (report)",
+  "kind": "record",
+  "status": "ok",
+  "note": "Surveyed heights above the sea: black marble floor of the east gallery 104.57 to 104.62 m, its column bases 104.68 and 104.72 m; caliph’s floor 104.23 m, 0.35 m under today’s; Almanzor’s foundation 2.4 m deep and 2 m wide.",
+  "date": "2012-08/2013-01",
+  "date_basis": "dates of the work in the text",
+  "fail_count": 0,
+  "sha256": "8a43e1f6a1064df7672d5ee10c826122c08f96d4599ba2f623ee97dd93887f95",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

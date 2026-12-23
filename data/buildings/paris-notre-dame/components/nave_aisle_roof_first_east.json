@@ -1,0 +1,79 @@
+{
+  "id": "nave_aisle_roof_first_east",
+  "name": "First roof over the outer aisles",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            28.07,
+            -13.8,
+            13.4
+          ],
+          [
+            62.4,
+            -13.8,
+            13.4
+          ],
+          [
+            62.4,
+            -18.8,
+            11.8
+          ],
+          [
+            28.07,
+            -18.8,
+            11.8
+          ]
+        ],
+        "t": 0.2
+      },
+      {
+        "pts": [
+          [
+            28.07,
+            18.8,
+            11.8
+          ],
+          [
+            62.4,
+            18.8,
+            11.8
+          ],
+          [
+            62.4,
+            13.8,
+            13.4
+          ],
+          [
+            28.07,
+            13.8,
+            13.4
+          ]
+        ],
+        "t": 0.2
+      }
+    ],
+    "mat": "roof"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "valid_to": 1245,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "claims": [
+    "c-early-nave-walls",
+    "c-nave-built",
+    "c-finish-roof",
+    "c-color-roof"
+  ]
+}

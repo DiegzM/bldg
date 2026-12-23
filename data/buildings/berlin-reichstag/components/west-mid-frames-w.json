@@ -1,0 +1,69 @@
+{
+ "id": "west-mid-frames-w",
+ "name": "West middle window frames, upper",
+ "generator": "brt_sashes",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.2,
+     -44.4
+    ],
+    "b": [
+     19.2,
+     -44.4
+    ],
+    "openings": [
+     {
+      "at": 7.7,
+      "w": 2.0,
+      "sill": 16.8,
+      "head": 20.1,
+      "top": "flat",
+      "case": 0.28,
+      "ledge": 0.2,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 30.7,
+      "w": 2.0,
+      "sill": 16.8,
+      "head": 20.1,
+      "top": "flat",
+      "case": 0.28,
+      "ledge": 0.2,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     }
+    ]
+   }
+  ],
+  "out": 0.38,
+  "proud": 0.1
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

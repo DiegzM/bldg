@@ -1,0 +1,81 @@
+{
+  "id": "square_tower_turret",
+  "name": "Square Tower: round top turret",
+  "generator": "nsw_tower",
+  "params": {
+    "x": 48.2,
+    "y": 12.05,
+    "sides": 24,
+    "profile": [
+      [
+        3.75,
+        27.4
+      ],
+      [
+        3.65,
+        34.4
+      ],
+      [
+        3.65,
+        36.9
+      ]
+    ],
+    "friezes": [
+      [
+        34.0,
+        1.9,
+        20,
+        0.72,
+        3.65
+      ]
+    ],
+    "crowns": [
+      [
+        4.4,
+        36.1,
+        0.35,
+        0.95,
+        20,
+        0.3
+      ]
+    ],
+    "windows": [
+      {
+        "z": 28.6,
+        "h": 1.5,
+        "w": 0.6,
+        "count": 8,
+        "first": 0,
+        "r": 3.7
+      },
+      {
+        "z": 31.6,
+        "h": 0.8,
+        "w": 0.8,
+        "top": "flat",
+        "count": 8,
+        "first": 22.5,
+        "r": 3.7
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1889,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-square-tower",
+    "c-years-square-tower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "square_tower_turret_start"
+}

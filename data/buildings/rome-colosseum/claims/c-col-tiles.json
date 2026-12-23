@@ -1,0 +1,13 @@
+{
+  "id": "c-col-tiles",
+  "attribute": "color.tiles",
+  "value": "#a5623f",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Roman clay tiles.",
+  "derived_from": [],
+  "note": ""
+}

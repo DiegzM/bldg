@@ -1,0 +1,37 @@
+{
+  "id": "floor-4",
+  "name": "Marble floor, Almanzor's part",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        36.8,
+        -111.5,
+        86.7,
+        -0.01
+      ]
+    ],
+    "rim": false,
+    "tone": "+#c4b8a8"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1900,
+  "valid_to": null,
+  "claims": [
+    "c-floor",
+    "c-years-4",
+    "c-finish-floor",
+    "c-color-floor"
+  ],
+  "replaces": "floor-4-old",
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  }
+}

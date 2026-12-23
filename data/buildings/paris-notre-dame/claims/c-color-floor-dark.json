@@ -1,0 +1,16 @@
+{
+  "id": "c-color-floor-dark",
+  "attribute": "color.floor_dark",
+  "value": "#3a3a38",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "fl_nave_2025",
+    "fl_ambulatory_2025"
+  ],
+  "locator": null,
+  "method": "read by eye from the photos",
+  "derived_from": [],
+  "note": ""
+}

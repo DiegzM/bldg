@@ -1,0 +1,42 @@
+{
+  "id": "old-north-roof-1",
+  "name": "First roof of the north (old Senate) wing, low and hidden behind the parapet",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -18.25,
+        24.55,
+        17.85,
+        53.0,
+        19.049999999999997
+      ],
+      [
+        -9.25,
+        33.45,
+        8.850000000000001,
+        44.0,
+        21.5
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1800,
+  "valid_to": 1814,
+  "claims": [
+    "c-roofs-1800",
+    "c-north-wing-1800",
+    "c-finish-shingle",
+    "c-color-shingle"
+  ],
+  "finish": {
+    "claim": "c-finish-shingle"
+  },
+  "color": {
+    "claim": "c-color-shingle"
+  }
+}

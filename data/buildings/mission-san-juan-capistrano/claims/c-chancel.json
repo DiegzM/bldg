@@ -1,0 +1,17 @@
+{
+  "id": "c-chancel",
+  "attribute": "chancel",
+  "value": "Three steps, plaster piers and a cross beam part the nave from the sanctuary.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_14",
+    "habs_1b_7",
+    "serra_altar_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

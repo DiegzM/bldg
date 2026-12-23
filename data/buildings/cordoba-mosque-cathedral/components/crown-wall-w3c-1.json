@@ -1,0 +1,31 @@
+{
+  "id": "crown-wall-w3c-1",
+  "name": "Battlements on a buttress, west wall of 962, higher corner block",
+  "generator": "mqc_crown",
+  "params": {
+    "w": 2.6,
+    "d": 1.5,
+    "n": 2,
+    "h": 0.95
+  },
+  "position": [
+    -38.2,
+    -112.4,
+    11.2
+  ],
+  "rotation_deg": 270,
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-years-3",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

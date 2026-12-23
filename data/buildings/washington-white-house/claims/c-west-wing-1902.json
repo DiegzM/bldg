@@ -1,0 +1,17 @@
+{
+  "id": "c-west-wing-1902",
+  "attribute": "west_wing.first",
+  "value": "one-storey temporary office building, 31.4 x 16.3 m, with a small bow on the south",
+  "valid_from": 1902,
+  "valid_to": 1909,
+  "level": "documented",
+  "sources": [
+    "restoration_1903",
+    "office_1909",
+    "whha_1900s"
+  ],
+  "locator": "plates 14 and 15, scaled; photos",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

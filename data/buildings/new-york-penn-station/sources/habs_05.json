@@ -1,0 +1,48 @@
+{
+  "id": "habs_05",
+  "url": "https://www.loc.gov/resource/hhh.ny0411.photos/?sp=5",
+  "title": "HABS photo 5: waiting room with the curved canopy",
+  "kind": "photo",
+  "note": "Waiting room looking to the end wall, canopy and stair",
+  "date": "1962",
+  "date_basis": "survey photographs of the station of 1962",
+  "author": "Historic American Buildings Survey, Cervin Robinson",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 40.7505,
+    "lon": -73.993,
+    "heading_deg": 30,
+    "shows": "waiting room",
+    "approximate": true,
+    "model": {
+      "at": [
+        105.256,
+        18.887,
+        2.049
+      ],
+      "look": [
+        125.639,
+        75.598,
+        2.049
+      ],
+      "fov": 54.655,
+      "shift": [
+        0.0,
+        0.0641
+      ],
+      "size_px": [
+        1024,
+        741
+      ],
+      "residual_px": 3.8,
+      "quality": "good"
+    }
+  }
+}

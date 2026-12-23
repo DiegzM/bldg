@@ -1,0 +1,16 @@
+{
+  "id": "c-corridor-east-1960",
+  "attribute": "corridors.east_side",
+  "value": "East side of both corridors filled with rooms and the colonnade set again farther east; eight old marble columns were used again",
+  "valid_from": 1960,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "plan_1997",
+    "allen_12"
+  ],
+  "locator": "plan rooms H-207 and S-207; chapter 12, last column hoisted",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-temporary-roof",
+  "attribute": "dome.temporary_roof",
+  "value": "Cone-shaped temporary roof on the upper cornice of the Rotunda with a hole for the tower",
+  "valid_from": 1855,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_07",
+    "dome_scaffold"
+  ],
+  "locator": "chapter 7; section",
+  "method": "The end of its use, about 1864, is worked out from when the inner dome closed the room.",
+  "derived_from": [],
+  "note": ""
+}

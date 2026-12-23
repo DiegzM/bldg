@@ -1,0 +1,51 @@
+{
+  "id": "dome-drum-2",
+  "name": "Drum behind the columns with tall round-headed windows, part 2 of 4",
+  "generator": "uscap_drum",
+  "params": {
+    "n": 36,
+    "r": 16.6,
+    "z0": 28.45,
+    "z1": 37.0,
+    "t": 0.5,
+    "opening": {
+      "w": 1.4,
+      "sill": 30.3,
+      "head": 35.6,
+      "top": "round"
+    },
+    "back": false,
+    "lit": false,
+    "case": 0.2,
+    "panes": [
+      2,
+      5
+    ],
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1860,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

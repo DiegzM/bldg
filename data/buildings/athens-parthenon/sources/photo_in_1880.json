@@ -1,0 +1,25 @@
+{
+  "id": "photo_in_1880",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non._Int%C3%A9rieur,_vu_de_l%27ouest._-_(Gl.I.A.b.56).jpg",
+  "title": "Photo 1872-85: inside looking east",
+  "kind": "photo",
+  "note": "East colonnade from behind, loose blocks, no east wall.",
+  "date": "1872/1885",
+  "date_basis": "Strasbourg University estimate",
+  "author": "William James Stillman",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2245daf997b18e0dac7dea288750ce50204bd9ec0e3311b041c82db0c668e3f1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9714,
+    "lon": 23.7265,
+    "heading_deg": 77,
+    "shows": "inside, looking east",
+    "approximate": true
+  }
+}

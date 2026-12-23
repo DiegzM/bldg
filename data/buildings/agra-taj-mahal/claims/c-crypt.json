@@ -1,0 +1,16 @@
+{
+  "id": "c-crypt",
+  "attribute": "crypt",
+  "value": "plain vaulted room under the hall, floor 0.6 m above the terrace, reached by a stair from the south room",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "va_section",
+    "va_plan"
+  ],
+  "locator": null,
+  "method": "scaled off the section",
+  "derived_from": [],
+  "note": ""
+}

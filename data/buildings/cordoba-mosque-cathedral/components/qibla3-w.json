@@ -1,0 +1,37 @@
+{
+  "id": "qibla3-w",
+  "name": "South wall inside, west",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -10.75,
+      -106.28
+    ],
+    "b": [
+      -36.75,
+      -106.28
+    ],
+    "z0": -0.4,
+    "z1": 11.6,
+    "t": 1.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-qibla-3",
+    "c-years-3",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

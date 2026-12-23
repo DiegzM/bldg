@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-vault",
+  "attribute": "finish.vault",
+  "value": "plaster",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_gibbs"
+  ],
+  "locator": "ASCE p. 255",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

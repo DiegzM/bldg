@@ -1,0 +1,16 @@
+{
+  "id": "c-col-outer-early",
+  "attribute": "color.outer walls before 1849",
+  "value": "#cfc3ae",
+  "valid_from": 537,
+  "valid_to": 1849,
+  "level": "inferred",
+  "sources": [
+    "caa_nelson_1999",
+    "byzantine_legacy"
+  ],
+  "locator": null,
+  "method": "plain one-color plaster on brick; the tone is a guess",
+  "derived_from": [],
+  "note": "The west front was faced with white Proconnesian marble at first."
+}

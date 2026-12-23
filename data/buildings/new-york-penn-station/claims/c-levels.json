@@ -1,0 +1,18 @@
+{
+  "id": "c-levels",
+  "attribute": "levels",
+  "value": "street 0, waiting room -5.03, exit concourse -8.4, platforms -12.4, rail -13.8 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_section",
+    "mono_room_detail",
+    "asce_steel",
+    "asce_gibbs"
+  ],
+  "locator": "plate 302; ASCE pp. 165, 194; p. 268 lifts",
+  "method": "Scaled between written levels (El. 421.25 and 374.5); the stair of 16.5 ft is measured on plate 310; rail under Eighth Avenue 39-41 ft below the street agrees within 0.2 m. The exit concourse is set by the train clearance of 16 ft 2 in",
+  "derived_from": [],
+  "note": ""
+}

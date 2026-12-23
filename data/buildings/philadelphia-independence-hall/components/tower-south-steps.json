@@ -1,0 +1,57 @@
+{
+ "id": "tower-south-steps",
+ "name": "South steps",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     14.83,
+     -10.75,
+     0,
+     17.73,
+     -9.43,
+     0.55
+    ]
+   },
+   {
+    "box": [
+     14.53,
+     -11.35,
+     0,
+     18.03,
+     -9.43,
+     0.46
+    ]
+   },
+   {
+    "box": [
+     14.23,
+     -11.95,
+     0,
+     18.33,
+     -9.43,
+     0.37
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-south",
+  "finish-quoins",
+  "c-color-quoins"
+ ],
+ "finish": {
+  "claim": "finish-quoins"
+ },
+ "color": {
+  "claim": "c-color-quoins"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "front_postcard",
+  "url": "https://commons.wikimedia.org/wiki/File:Daibutsuden_te_Nara_in_Japan,_KITLV_151044.tiff",
+  "title": "Front after the repair: postcard",
+  "kind": "photo",
+  "note": "Gold ridge ends, wall of the front with three doors, copper or tile ribs on the curved gable, lantern.",
+  "date": "1913/1940",
+  "date_basis": "postcard; gold ridge ends on, props gone",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "858179d40bdf5268e912f6b09cda2b133c83cbe1d396abc3ef1aaada1c4f53a0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.688,
+    "lon": 135.8398,
+    "heading_deg": 0,
+    "shows": "south front",
+    "approximate": true
+  }
+}

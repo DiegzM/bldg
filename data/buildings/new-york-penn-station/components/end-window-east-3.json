@@ -1,0 +1,34 @@
+{
+  "id": "end-window-east-3",
+  "name": "Concourse end window, east 3",
+  "generator": "pnyc_fanlight",
+  "params": {
+    "cut": 13.95,
+    "w": 25.5,
+    "spring": 9.6,
+    "rise": 15.7,
+    "bars": [
+      16,
+      5
+    ]
+  },
+  "position": [
+    79.55,
+    91.3,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-glass",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

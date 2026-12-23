@@ -1,0 +1,28 @@
+{
+  "id": "dome-platform-rail",
+  "name": "Balustrade of the top platform",
+  "generator": "uscap_ringrail",
+  "params": {
+    "r": 5.5,
+    "z": 65.52,
+    "height": 1.25,
+    "n": 12,
+    "each": 6,
+    "post": 0.4,
+    "thick": 0.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

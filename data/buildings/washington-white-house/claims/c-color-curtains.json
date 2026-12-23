@@ -1,0 +1,15 @@
+{
+  "id": "c-color-curtains",
+  "attribute": "color.curtains",
+  "value": "#c2a054",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wiki_east_room"
+  ],
+  "locator": "section on 1902",
+  "method": "the text says heavy gold velvet; the shade is chosen by eye",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "door_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon,_entrance,_2013-03-07.jpg",
+  "title": "Bronze door from the porch, 2013",
+  "kind": "photo",
+  "note": "Open leaf with panels and studs, fluted bronze pilasters, grille above, white marble frame; gray granite disc on the porch floor and a porphyry one on yellow behind the door.",
+  "date": "2013-03-07",
+  "date_basis": "date in the title",
+  "author": "Szilas",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c74d3a0c5e4d8ba9300c93d858e1141eda4bfdbe0a25018a6bd2fd93451ae006",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89885,
+    "lon": 12.47681,
+    "heading_deg": 176,
+    "shows": "door from the porch",
+    "approximate": true
+  }
+}

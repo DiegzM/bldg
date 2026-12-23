@@ -1,0 +1,24 @@
+{
+  "id": "roof_d",
+  "url": "https://commons.wikimedia.org/wiki/File:Mezquita-Cordoba-Tejado.jpg",
+  "title": "On the roofs beside the choir, 2019",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Four square roof lanterns with tile caps, a dormer, a flying arch of the transept and the Salazar chapel behind.",
+  "date": "2019-03-27",
+  "date_basis": "photo data on the file page",
+  "author": "FDV",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879362,
+    "lon": -4.779319,
+    "heading_deg": 172.9,
+    "shows": "roofs, lanterns and flying buttress from the north-east",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "5c3e5fb9eede88c2a829b61456b76a99496ab1aa1162304436ddb11314f06f51",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

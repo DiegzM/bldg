@@ -1,0 +1,82 @@
+{
+ "id": "pool",
+ "name": "Marble platform and basin in the middle of the garden",
+ "generator": "tajm_pool",
+ "params": {
+  "outline": [
+   [
+    -6.6,
+    -6.6
+   ],
+   [
+    6.6,
+    -6.6
+   ],
+   [
+    6.6,
+    6.6
+   ],
+   [
+    -6.6,
+    6.6
+   ]
+  ],
+  "rim": 4.75,
+  "z_rim": 0.4,
+  "z_water": 0.15,
+  "z_bed": -2.6,
+  "jets": [
+   [
+    -4.2,
+    -4.2
+   ],
+   [
+    -4.2,
+    0.0
+   ],
+   [
+    -4.2,
+    4.2
+   ],
+   [
+    0.0,
+    -4.2
+   ],
+   [
+    0.0,
+    4.2
+   ],
+   [
+    4.2,
+    -4.2
+   ],
+   [
+    4.2,
+    0.0
+   ],
+   [
+    4.2,
+    4.2
+   ]
+  ]
+ },
+ "position": [
+  0,
+  -203.5,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-garden",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "gate_channel_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_gateway,_India,_2013-03_(11551667026).jpg",
+  "title": "Channel and gate 2013",
+  "kind": "photo",
+  "note": "Channel with its row of fountains, gate behind",
+  "date": "2013-03",
+  "date_basis": "date in the file name",
+  "author": "Edmund Gall",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1728,
+    "lon": 78.0421,
+    "heading_deg": 180,
+    "shows": "channel and north front of the gate",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "2b1cbb1ebebbfc1d4e6e529afa902cbf3b0b66be8a84def6b95ad3c3952be9fe",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

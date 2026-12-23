@@ -1,0 +1,45 @@
+{
+  "id": "dec_1857",
+  "url": "https://commons.wikimedia.org/wiki/File:Columns_In_Place_1857_(9271964580).jpg",
+  "title": "December 31, 1857: iron columns up",
+  "kind": "photo",
+  "note": "All columns of the peristyle standing free on the iron base; derrick tower",
+  "date": "1857-12-31",
+  "date_basis": "written on the photograph",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "54d8f1d3f01d1f5d4468fcf71cd0d6f40d83f007e8d5142f4675dabe461a36fa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889812,
+    "lon": -77.007561,
+    "heading_deg": 270,
+    "shows": "east front and dome base",
+    "approximate": true,
+    "model": {
+      "at": [
+        135.096,
+        -0.155,
+        21.687
+      ],
+      "look": [
+        17.628,
+        -0.232,
+        19.064
+      ],
+      "fov": 44.807,
+      "roll_deg": -1.164,
+      "size_px": [
+        1280,
+        954
+      ],
+      "residual_px": 4.3,
+      "quality": "rough"
+    }
+  }
+}

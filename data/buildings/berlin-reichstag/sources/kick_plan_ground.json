@@ -1,0 +1,16 @@
+{
+  "id": "kick_plan_ground",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_Berlin_Architekt_Wallot_Dresden,_Grundriss_Erdgeschoss,_Tafel_41,_Kick_Jahrgang_II.jpg",
+  "title": "Ground floor plan as built, plate 41 of Moderne Neubauten",
+  "kind": "drawing",
+  "status": "ok",
+  "note": "Carriage passage through the middle, piers of the porticos, service rooms.",
+  "date": "1898",
+  "date_basis": "year of publication",
+  "publisher": "Wilhelm Kick, Stuttgart",
+  "fail_count": 0,
+  "sha256": "d6d0910917e5c53239ba18fcd53b5e6e4801666a191da255784e1539decc7e54",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

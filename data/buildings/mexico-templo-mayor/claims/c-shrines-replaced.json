@@ -1,0 +1,16 @@
+{
+  "id": "c-shrines-replaced",
+  "attribute": "shrines.taken down at each enlargement",
+  "value": "yes, except the walls of Stage II",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mazari_1989",
+    "plan_matos_1982"
+  ],
+  "locator": "",
+  "method": "Older shrines would stick out through the next summit in this reconstruction. The walls of Stage II were found inside.",
+  "derived_from": [],
+  "note": ""
+}

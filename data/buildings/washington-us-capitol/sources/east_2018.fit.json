@@ -1,0 +1,250 @@
+{
+  "source": "east_2018",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/2018-03-26_%E2%80%93_United_States_Capitol_East_Front%2C_viewed_from_the_east_%E2%80%93_Washington%2C_D.C.%2C_United_States.jpg/1280px-2018-03-26_%E2%80%93_United_States_Capitol_East_Front%2C_viewed_from_the_east_%E2%80%93_Washington%2C_D.C.%2C_United_States.jpg",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        635.3,
+        100.0
+      ],
+      "at": [
+        0,
+        0,
+        87.8
+      ],
+      "what": "top of the statue"
+    },
+    {
+      "px": [
+        625.3,
+        421.3
+      ],
+      "at": [
+        36.85,
+        0.0,
+        24.1
+      ],
+      "what": "apex of the middle pediment"
+    },
+    {
+      "px": [
+        199.3,
+        455.3
+      ],
+      "at": [
+        28.85,
+        -53.8,
+        21.25
+      ],
+      "what": "old south wing, outer top corner"
+    },
+    {
+      "px": [
+        1064.0,
+        458.7
+      ],
+      "at": [
+        28.85,
+        53.8,
+        21.25
+      ],
+      "what": "old north wing, outer top corner"
+    },
+    {
+      "px": [
+        180.0,
+        628.7
+      ],
+      "at": [
+        28.85,
+        -53.8,
+        0.1
+      ],
+      "what": "old south wing, outer foot"
+    },
+    {
+      "px": [
+        526.7,
+        484.7
+      ],
+      "at": [
+        36.35,
+        -11.4,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        554.0,
+        484.7
+      ],
+      "at": [
+        36.35,
+        -8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        583.3,
+        484.7
+      ],
+      "at": [
+        36.35,
+        -5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        610.7,
+        484.7
+      ],
+      "at": [
+        36.35,
+        -1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        640.0,
+        484.7
+      ],
+      "at": [
+        36.35,
+        1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        668.7,
+        484.7
+      ],
+      "at": [
+        36.35,
+        5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        696.7,
+        484.7
+      ],
+      "at": [
+        36.35,
+        8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        725.3,
+        484.7
+      ],
+      "at": [
+        36.35,
+        11.4,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        447.3,
+        488.7
+      ],
+      "at": [
+        33.05,
+        -20.9,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        475.3,
+        488.7
+      ],
+      "at": [
+        33.05,
+        -17.7,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        501.3,
+        488.7
+      ],
+      "at": [
+        33.05,
+        -14.4,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        751.3,
+        488.7
+      ],
+      "at": [
+        33.05,
+        14.4,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        777.3,
+        488.7
+      ],
+      "at": [
+        33.05,
+        17.7,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        805.3,
+        488.7
+      ],
+      "at": [
+        33.05,
+        20.9,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        832.7,
+        488.7
+      ],
+      "at": [
+        33.05,
+        24.2,
+        16.9
+      ],
+      "what": "cap of a side column"
+    }
+  ]
+}

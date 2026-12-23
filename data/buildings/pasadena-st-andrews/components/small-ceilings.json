@@ -1,0 +1,88 @@
+{
+  "id": "small-ceilings",
+  "name": "Ceilings of the small rooms",
+  "generator": "slabs",
+  "params": {
+    "items": [
+      {
+        "box": [
+          10.86,
+          -8.44,
+          15.24,
+          -5.51
+        ],
+        "z": [
+          7.7,
+          7.8
+        ]
+      },
+      {
+        "box": [
+          30.96,
+          -8.34,
+          35.44,
+          -5.51
+        ],
+        "z": [
+          7.75,
+          7.85
+        ]
+      },
+      {
+        "box": [
+          10.36,
+          20.21,
+          14.94,
+          24.14
+        ],
+        "z": [
+          6.6,
+          6.7
+        ]
+      },
+      {
+        "box": [
+          44.62,
+          15.51,
+          50.27,
+          19.3
+        ],
+        "z": [
+          9.435,
+          9.55
+        ]
+      },
+      {
+        "box": [
+          44.63,
+          0.72,
+          49.58,
+          14.78
+        ],
+        "z": [
+          7.42,
+          7.6
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-hall-size",
+    "c-chapel-inside",
+    "c-finish-inside",
+    "c-color-inside"
+  ]
+}

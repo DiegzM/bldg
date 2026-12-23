@@ -1,0 +1,135 @@
+{
+  "source": "east_b",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Puerta_San_Nicol%C3%A1s%2C_Cathedral_Mosque%2C_Cordoba%2C_21_July_2016_%282%29.JPG/1280px-Puerta_San_Nicol%C3%A1s%2C_Cathedral_Mosque%2C_Cordoba%2C_21_July_2016_%282%29.JPG",
+  "size_px": [
+    1280,
+    960
+  ],
+  "points": [
+    {
+      "px": [
+        562.0,
+        150.0
+      ],
+      "at": [
+        89.8,
+        -52.3,
+        11.754
+      ],
+      "what": "buttress 53 north ledge"
+    },
+    {
+      "px": [
+        512.0,
+        182.0
+      ],
+      "at": [
+        89.8,
+        -54.7,
+        11.754
+      ],
+      "what": "buttress 53 south ledge"
+    },
+    {
+      "px": [
+        553.0,
+        752.0
+      ],
+      "at": [
+        89.8,
+        -52.3,
+        -0.548
+      ],
+      "what": "buttress 53 north foot"
+    },
+    {
+      "px": [
+        337.0,
+        330.0
+      ],
+      "at": [
+        89.8,
+        -65.5,
+        11.754
+      ],
+      "what": "buttress 66 north ledge"
+    },
+    {
+      "px": [
+        312.0,
+        724.0
+      ],
+      "at": [
+        89.8,
+        -65.5,
+        -0.548
+      ],
+      "what": "buttress 66 north foot"
+    },
+    {
+      "px": [
+        229.0,
+        426.0
+      ],
+      "at": [
+        89.8,
+        -78.8,
+        11.754
+      ],
+      "what": "buttress 80 north ledge"
+    },
+    {
+      "px": [
+        852.0,
+        727.0
+      ],
+      "at": [
+        88.2,
+        -46.8,
+        0.0
+      ],
+      "what": "Nicolas sill"
+    },
+    {
+      "px": [
+        845.0,
+        478.0
+      ],
+      "at": [
+        88.2,
+        -46.8,
+        3.697
+      ],
+      "what": "Nicolas lintel"
+    },
+    {
+      "px": [
+        440.0,
+        710.0
+      ],
+      "at": [
+        88.2,
+        -60.2,
+        0.0
+      ],
+      "what": "Concepcion sill"
+    },
+    {
+      "px": [
+        440.0,
+        568.0
+      ],
+      "at": [
+        88.2,
+        -60.2,
+        3.697
+      ],
+      "what": "Concepcion lintel"
+    }
+  ],
+  "fov": [
+    55,
+    59
+  ],
+  "min_z": -6
+}

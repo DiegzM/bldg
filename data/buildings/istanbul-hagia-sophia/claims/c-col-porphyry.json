@@ -1,0 +1,15 @@
+{
+  "id": "c-col-porphyry",
+  "attribute": "color.porphyry columns",
+  "value": "#6b3a3c",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": "usual tone of red porphyry",
+  "derived_from": [],
+  "note": ""
+}

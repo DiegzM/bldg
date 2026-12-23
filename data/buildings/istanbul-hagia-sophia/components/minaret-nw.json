@@ -1,0 +1,43 @@
+{
+  "id": "minaret-nw",
+  "name": "North-west minaret",
+  "generator": "hsoph_minaret",
+  "params": {
+    "base": 7.5,
+    "base_height": 20.6,
+    "neck": 10.0,
+    "shaft": 2.55,
+    "sides": 12,
+    "ribs": true,
+    "taper": 0.96,
+    "balcony": 51.0,
+    "balcony_out": 0.75,
+    "upper": 0.84,
+    "upper_top": 59.9,
+    "cone": 9.2,
+    "finial": 2.4,
+    "rings": [
+      33.0,
+      40.5
+    ],
+    "band": "+#4f8f92"
+  },
+  "position": [
+    -52.8,
+    35.5,
+    0
+  ],
+  "valid_from": 1577,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-stone"
+  },
+  "color": {
+    "claim": "c-col-stone-minaret"
+  },
+  "claims": [
+    "c-minaret-west",
+    "c-fin-stone",
+    "c-col-stone-minaret"
+  ]
+}

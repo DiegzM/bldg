@@ -1,0 +1,80 @@
+{
+  "id": "side-blind-west-panels-n",
+  "name": "Blind wall: panels, north",
+  "generator": "pnyc_panels",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          19.4,
+          0
+        ],
+        "items": [
+          [
+            12.3,
+            16.6,
+            1.8,
+            7.0
+          ],
+          [
+            12.3,
+            16.6,
+            7.9,
+            10.7
+          ],
+          [
+            6.7,
+            11.0,
+            1.8,
+            7.0
+          ],
+          [
+            6.7,
+            11.0,
+            7.9,
+            10.7
+          ],
+          [
+            1.1,
+            5.4,
+            1.8,
+            7.0
+          ],
+          [
+            1.1,
+            5.4,
+            7.9,
+            10.7
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    81.6,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sides",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

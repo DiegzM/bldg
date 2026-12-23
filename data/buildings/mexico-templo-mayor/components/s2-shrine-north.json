@@ -1,0 +1,99 @@
+{
+  "id": "s2-shrine-north",
+  "name": "Stage II, shrine of Tlaloc, walls",
+  "generator": "tmay_shrine",
+  "params": {
+    "rect": [
+      5.45,
+      0.25,
+      12.25,
+      14.7
+    ],
+    "z": -1.3,
+    "wall": 3.2,
+    "thickness": 0.5,
+    "door": [
+      3.125,
+      12.175,
+      2.6
+    ],
+    "posts": {
+      "at": [
+        3.85,
+        11.45
+      ],
+      "size": [
+        1.07,
+        1.43
+      ],
+      "back": 0.3,
+      "color": "#2f7fae",
+      "bands": [
+        [
+          0.84,
+          "#ece7da"
+        ],
+        [
+          1.0,
+          "#a5342b"
+        ],
+        [
+          1.3,
+          "#2f7fae"
+        ],
+        [
+          1.6,
+          "#2b2724"
+        ],
+        [
+          1.75,
+          "#ece7da"
+        ]
+      ],
+      "bars": {
+        "to": 0.84,
+        "color": "#2b2724",
+        "n": [
+          5,
+          4
+        ]
+      }
+    },
+    "bench": {
+      "depth": 1.71,
+      "height": 0.41,
+      "span": [
+        3.375,
+        11.625
+      ]
+    },
+    "batter": {
+      "out": 0.2,
+      "height": 1.65
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1390,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage2-date",
+    "c-plan-2",
+    "c-heights",
+    "c-shrines-2",
+    "c-shrines-2-top",
+    "c-color-north",
+    "c-color-south",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "front-wall-now",
+  "name": "Front garden wall, today",
+  "generator": "garden_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          -23.9,
+          -4.0
+        ],
+        [
+          -6,
+          -5.6
+        ]
+      ],
+      [
+        [
+          -6,
+          -5.6
+        ],
+        [
+          24,
+          -7.4
+        ]
+      ],
+      [
+        [
+          -74,
+          2.0
+        ],
+        [
+          -57.95,
+          -2.2
+        ]
+      ]
+    ],
+    "height": 2.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2012,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "replaces": "front-wall-1955",
+  "claims": [
+    "c-front-wall",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

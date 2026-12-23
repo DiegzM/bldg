@@ -1,0 +1,215 @@
+{
+  "source": "sebah_301",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ste._Sophie_C%C3%B4t%C3%A8_%28...%29_-_S%C3%A9bah_%26_Joaillier._LCCN2003680782.jpg",
+  "size_px": [
+    1024,
+    808
+  ],
+  "points": [
+    {
+      "px": [
+        538,
+        242
+      ],
+      "at": [
+        -0.21,
+        -0.56,
+        62.8
+      ],
+      "what": "finial tip"
+    },
+    {
+      "px": [
+        332,
+        48
+      ],
+      "at": [
+        -52.63,
+        -34.0,
+        71.25
+      ],
+      "what": "SW tip"
+    },
+    {
+      "px": [
+        334,
+        146
+      ],
+      "at": [
+        -52.84,
+        -36.29,
+        58.78
+      ],
+      "what": "SW cone foot"
+    },
+    {
+      "px": [
+        334,
+        201
+      ],
+      "at": [
+        -52.93,
+        -37.29,
+        50.66
+      ],
+      "what": "SW balcony"
+    },
+    {
+      "px": [
+        337,
+        348
+      ],
+      "at": [
+        -52.87,
+        -36.69,
+        30.93
+      ],
+      "what": "SW ring"
+    },
+    {
+      "px": [
+        213,
+        206
+      ],
+      "at": [
+        -52.82,
+        35.2,
+        71.3
+      ],
+      "what": "NW tip"
+    },
+    {
+      "px": [
+        214,
+        273
+      ],
+      "at": [
+        -52.95,
+        32.9,
+        59.16
+      ],
+      "what": "NW cone foot"
+    },
+    {
+      "px": [
+        215,
+        313
+      ],
+      "at": [
+        -53.01,
+        31.91,
+        51.11
+      ],
+      "what": "NW balcony"
+    },
+    {
+      "px": [
+        650,
+        291
+      ],
+      "at": [
+        52.95,
+        37.64,
+        71.21
+      ],
+      "what": "NE tip"
+    },
+    {
+      "px": [
+        853,
+        206
+      ],
+      "at": [
+        45.01,
+        -34.03,
+        68.08
+      ],
+      "what": "SE tip"
+    },
+    {
+      "px": [
+        854,
+        268
+      ],
+      "at": [
+        43.56,
+        -35.82,
+        54.2
+      ],
+      "what": "SE cone foot"
+    },
+    {
+      "px": [
+        855,
+        304
+      ],
+      "at": [
+        42.94,
+        -36.6,
+        47.62
+      ],
+      "what": "SE balcony"
+    },
+    {
+      "px": [
+        577,
+        308
+      ],
+      "at": [
+        -15.06,
+        -36.56,
+        41.03
+      ],
+      "what": "tower SW crown"
+    },
+    {
+      "px": [
+        733,
+        329
+      ],
+      "at": [
+        14.54,
+        -36.52,
+        41.05
+      ],
+      "what": "tower SE crown"
+    },
+    {
+      "px": [
+        561,
+        338
+      ],
+      "at": [
+        -18.6,
+        -36.57,
+        36.05
+      ],
+      "what": "tower SW west shoulder"
+    },
+    {
+      "px": [
+        749,
+        358
+      ],
+      "at": [
+        18.08,
+        -36.51,
+        36.07
+      ],
+      "what": "tower SE east shoulder"
+    },
+    {
+      "px": [
+        383,
+        364
+      ],
+      "at": [
+        -36.34,
+        -11.87,
+        34.7
+      ],
+      "what": "stair turret S"
+    }
+  ],
+  "note": "Points on the axis of a minaret or turret, or in a window, are moved toward the camera along the line of sight."
+}

@@ -1,0 +1,101 @@
+{
+ "id": "pavilion-w-kiosk",
+ "name": "Garden pavilion in the middle of the west wall, kiosk on the roof",
+ "generator": "tajm_kiosk",
+ "params": {
+  "tones": {
+   "band": "#e0d8d2",
+   "ink": "#e0d8d2",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#3a3a38",
+   "ground": "+#e0d8d2",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#e0d8d2",
+   "dark": "#1d1512",
+   "bars": "#966753",
+   "net": "+#a5695a",
+   "rim": "#e0d8d2",
+   "line": "#e0d8d2"
+  },
+  "r": 2.9,
+  "h": 4.2,
+  "spring": 2.52,
+  "apex": 3.36,
+  "w": 1.856,
+  "t": 0.261,
+  "lobes": 5,
+  "n": 6,
+  "eave": {
+   "out": 1.2,
+   "drop": 0.36,
+   "t": 0.08
+  },
+  "drum": [
+   2.65,
+   0.583
+  ],
+  "dome": [
+   [
+    2.5175,
+    0.0
+   ],
+   [
+    2.65,
+    0.354
+   ],
+   [
+    2.544,
+    0.944
+   ],
+   [
+    2.1995,
+    1.593
+   ],
+   [
+    1.643,
+    2.183
+   ],
+   [
+    1.06,
+    2.714
+   ],
+   [
+    0.6625,
+    2.95
+   ]
+  ],
+  "lotus": [
+   1.219,
+   2.419,
+   0.08,
+   3.304,
+   12
+  ],
+  "finial": 1.0,
+  "dome_sides": 16,
+  "scale": 1.0,
+  "dome_tone": "+#d8ccb4"
+ },
+ "position": [
+  -148.5,
+  -203.5,
+  11.96
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-walls",
+  "c-col-marble-dome",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "top-roof",
+  "name": "Timber roof of the colonnade",
+  "generator": "colos_band",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bands": [
+      {
+        "bays": [
+          0,
+          79
+        ],
+        "line": [
+          [
+            9.9,
+            48.52
+          ],
+          [
+            2.02,
+            48.52
+          ],
+          [
+            2.02,
+            48.85
+          ],
+          [
+            9.9,
+            48.85
+          ]
+        ],
+        "closed": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 90,
+  "valid_to": 217,
+  "claims": [
+    "c-summa",
+    "c-fin-wood",
+    "c-col-wood"
+  ],
+  "finish": {
+    "claim": "c-fin-wood"
+  },
+  "color": {
+    "claim": "c-col-wood"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-chapel-windows",
+  "attribute": "chapels.windows",
+  "value": "wide windows of four lights under tracery",
+  "level": "inferred",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "mono_north"
+  ],
+  "locator": null,
+  "method": "scaled from the plate of the north side",
+  "derived_from": [],
+  "note": ""
+}

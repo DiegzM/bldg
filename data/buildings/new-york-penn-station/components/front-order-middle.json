@@ -1,0 +1,70 @@
+{
+  "id": "front-order-middle",
+  "name": "Front, middle: entablature",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 11.55,
+    "height": 2.65,
+    "depth": 1.0,
+    "path": [
+      [
+        234.5,
+        48.3
+      ],
+      [
+        236.0,
+        48.3
+      ],
+      [
+        236.0,
+        52.2
+      ],
+      [
+        238.25,
+        52.2
+      ],
+      [
+        238.25,
+        75.4
+      ],
+      [
+        236.0,
+        75.4
+      ],
+      [
+        236.0,
+        79.3
+      ],
+      [
+        234.5,
+        79.3
+      ]
+    ],
+    "teeth": 0.62,
+    "back": 1.15
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-order",
+    "c-front",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

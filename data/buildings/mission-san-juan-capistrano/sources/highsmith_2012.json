@@ -1,0 +1,25 @@
+{
+  "id": "highsmith_2012",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano_in_southern_California_LCCN2013630616.tif",
+  "title": "South corridor photo: 2012",
+  "kind": "photo",
+  "note": "",
+  "date": "2012-05-21",
+  "date_basis": "date in the photo file",
+  "author": "Carol M. Highsmith",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2b6cdb288104101bdac62a3a42918746c1c6ea523584146a4b4f7672799f3322",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 87,
+    "shows": "corridor beams, ochre and white plaster, stone door frame, tile floor",
+    "approximate": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-radials",
+  "attribute": "radial_walls",
+  "value": "80 bays of radial walls about 1.0 to 1.3 m thick carry stairs and sloping vaults",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "plan_four_levels",
+    "drone_above_2021"
+  ],
+  "locator": null,
+  "method": "Plan and drone view agree on one wall per bay line.",
+  "derived_from": [],
+  "note": ""
+}

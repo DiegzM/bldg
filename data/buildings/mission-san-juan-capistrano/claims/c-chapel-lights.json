@@ -1,0 +1,16 @@
+{
+  "id": "c-chapel-lights",
+  "attribute": "interior.lights",
+  "value": "Chandeliers with bent arms and candles hang along the nave.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1b_6",
+    "serra_nave_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Turned wood in 1936; brass in 2014. The 1936 ones are drawn."
+}

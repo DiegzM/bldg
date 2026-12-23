@@ -1,0 +1,63 @@
+{
+ "id": "tower-spandrels-ne",
+ "name": "Panels between the tower windows, north-east",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    -2.62,
+    -7.75,
+    14.6,
+    2.62,
+    -7.02,
+    16.6
+   ],
+   [
+    7.02,
+    -2.62,
+    14.6,
+    7.75,
+    2.62,
+    16.6
+   ],
+   [
+    -2.62,
+    -7.95,
+    16.605,
+    2.62,
+    -7.02,
+    16.95
+   ],
+   [
+    7.02,
+    -2.62,
+    16.605,
+    7.95,
+    2.62,
+    16.95
+   ]
+  ]
+ },
+ "position": [
+  -57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

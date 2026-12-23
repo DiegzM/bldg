@@ -1,0 +1,48 @@
+{
+  "id": "loc_baldus_apse",
+  "url": "https://www.loc.gov/item/94504045/",
+  "title": "Baldus: the church from the south-east",
+  "kind": "photo",
+  "note": "Apse, choir flying buttresses, sacristy side and the new spire.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8511,
+    "lon": 2.353,
+    "heading_deg": 305,
+    "shows": "from across the river",
+    "approximate": true,
+    "model": {
+      "at": [
+        388.018,
+        -138.845,
+        0.3
+      ],
+      "look": [
+        57.333,
+        -0.352,
+        0.3
+      ],
+      "fov": 22.659,
+      "shift": [
+        0.0,
+        0.2132
+      ],
+      "size_px": [
+        640,
+        556
+      ],
+      "residual_px": 2.3,
+      "quality": "rough"
+    }
+  },
+  "date": "1859/1870",
+  "date_basis": "listed under 1851, but the spire of 1859 stands, so it is later",
+  "publisher": "Library of Congress",
+  "author": "Édouard Baldus"
+}

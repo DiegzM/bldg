@@ -1,0 +1,16 @@
+{
+  "id": "c-inside-1",
+  "attribute": "inside.older_halls",
+  "value": "red columns; a coffered ceiling in the first hall, open roof timbers in the second",
+  "valid_from": 752,
+  "valid_to": 1567,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "the usual inside of an 8th-century hall and of the Great Buddha style, as in the South Gate",
+  "derived_from": [
+    "c-look-1",
+    "c-look-2"
+  ],
+  "note": ""
+}

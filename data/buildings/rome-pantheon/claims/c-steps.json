@@ -1,0 +1,16 @@
+{
+  "id": "c-steps",
+  "attribute": "steps.ancient",
+  "value": "five marble steps across the front of the porch, 1.30 high in all",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_fr"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "the English article says seven; the model uses five"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "roof_choir",
+  "name": "Lead roof of the choir",
+  "generator": "ndame_lead_roofs",
+  "params": {
+    "items": [
+      {
+        "from": [
+          77.2,
+          0
+        ],
+        "to": [
+          111.0,
+          0
+        ],
+        "half": 8.15,
+        "z": 34.12,
+        "ridge": 44.0,
+        "hip": [
+          [
+            111.604,
+            -8.322
+          ],
+          [
+            114.166,
+            -6.988
+          ],
+          [
+            115.979,
+            -5.143
+          ],
+          [
+            117.222,
+            -2.704
+          ],
+          [
+            117.65,
+            0.0
+          ],
+          [
+            117.222,
+            2.704
+          ],
+          [
+            115.979,
+            5.143
+          ],
+          [
+            114.166,
+            6.988
+          ],
+          [
+            111.604,
+            8.322
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1182,
+  "valid_to": 2019,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "claims": [
+    "c-roof-size",
+    "c-choir-built",
+    "c-fire-2019",
+    "c-finish-roof",
+    "c-color-roof"
+  ]
+}

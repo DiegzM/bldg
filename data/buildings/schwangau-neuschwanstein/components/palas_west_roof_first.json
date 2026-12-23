@@ -1,0 +1,59 @@
+{
+  "id": "palas_west_roof_first",
+  "name": "Palas, west wing: roof, first sheets",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        -52.765,
+        -16.452
+      ],
+      [
+        -32.2,
+        -12.3
+      ],
+      [
+        -32.2,
+        11.55
+      ],
+      [
+        -57.365,
+        5.998
+      ]
+    ],
+    "ridge": [
+      [
+        -55.065,
+        -5.252
+      ],
+      [
+        -32.2,
+        -0.6
+      ]
+    ],
+    "z": 25.0,
+    "top": 40.1,
+    "over": 0.45,
+    "soffit": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof-1880"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof-1880"
+  ],
+  "valid_to": 1950
+}

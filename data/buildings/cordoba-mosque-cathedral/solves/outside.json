@@ -1,0 +1,744 @@
+{
+  "unknowns": {
+    "cp": {
+      "start": 3.05,
+      "min": 2,
+      "max": 4
+    },
+    "ci": {
+      "start": 3.75,
+      "min": 2.5,
+      "max": 5
+    },
+    "yc": {
+      "start": 46,
+      "min": 25,
+      "max": 53
+    },
+    "ge": {
+      "start": 8,
+      "near": [
+        7.8,
+        0.4
+      ],
+      "what": "drawing of 1873"
+    },
+    "t1": {
+      "start": 28,
+      "min": 15,
+      "max": 45
+    },
+    "t2": {
+      "start": 34,
+      "min": 20,
+      "max": 50
+    },
+    "t3": {
+      "start": 41,
+      "min": 25,
+      "max": 55
+    },
+    "t4": {
+      "start": 46,
+      "min": 30,
+      "max": 60
+    },
+    "t5": {
+      "start": 50,
+      "min": 30,
+      "max": 62
+    },
+    "swall": {
+      "start": 11,
+      "min": 5,
+      "max": 16
+    },
+    "fa": {
+      "start": 6,
+      "min": 4,
+      "max": 9
+    },
+    "apex": {
+      "start": 38,
+      "min": 30,
+      "max": 45
+    },
+    "ball": {
+      "start": 41,
+      "min": 32,
+      "max": 50
+    },
+    "ridge": {
+      "start": 32,
+      "min": 25,
+      "max": 38,
+      "near": [
+        31.6,
+        1.5
+      ],
+      "what": "section of 1873"
+    },
+    "re": {
+      "start": 23.5,
+      "min": 20,
+      "max": 27
+    },
+    "eave": {
+      "start": 27.3,
+      "min": 20,
+      "max": 32
+    },
+    "palmas": {
+      "start": 13,
+      "min": 8,
+      "max": 20
+    },
+    "pier": {
+      "start": 24,
+      "min": 12,
+      "max": 30
+    },
+    "sal": {
+      "start": 24,
+      "min": 15,
+      "max": 35
+    },
+    "saint": {
+      "start": 54,
+      "min": 45,
+      "max": 65,
+      "near": [
+        54,
+        1.5
+      ],
+      "what": "the chapter gives the tower 54 m"
+    },
+    "gable": {
+      "start": 13.3,
+      "min": 10,
+      "max": 17,
+      "near": [
+        13.3,
+        0.6
+      ],
+      "what": "section of 1873"
+    }
+  },
+  "points": {
+    "crossing apex": [
+      31.2,
+      -49,
+      "apex"
+    ],
+    "crossing ball": [
+      31.2,
+      -49,
+      "ball"
+    ],
+    "choir ridge west": [
+      -4.3,
+      -49,
+      "ridge"
+    ],
+    "choir ridge east": [
+      "re",
+      -49,
+      "ridge"
+    ],
+    "choir eave northwest": [
+      -4.4,
+      -40.1,
+      "eave"
+    ],
+    "palmas west": [
+      -4.4,
+      0.3,
+      "palmas"
+    ],
+    "palmas east": [
+      4.4,
+      0.3,
+      "palmas"
+    ],
+    "pier -3.7": [
+      -3.7,
+      -28.5,
+      "pier"
+    ],
+    "pier 4.2": [
+      4.2,
+      -28.5,
+      "pier"
+    ],
+    "pier 11.2": [
+      11.2,
+      -28.5,
+      "pier"
+    ],
+    "pier 17.9": [
+      17.9,
+      -28.5,
+      "pier"
+    ],
+    "salazar apex": [
+      18.25,
+      -108.1,
+      "sal"
+    ],
+    "saint top": [
+      -6.8,
+      56.35,
+      "saint"
+    ],
+    "gable g34": [
+      34.0,
+      -1.7,
+      "gable"
+    ],
+    "gable g28": [
+      27.9,
+      -1.7,
+      "gable"
+    ],
+    "gable g21": [
+      21.1,
+      -1.7,
+      "gable"
+    ],
+    "gable g14": [
+      14.2,
+      -1.7,
+      "gable"
+    ],
+    "gable g7": [
+      7.36,
+      -1.7,
+      "gable"
+    ],
+    "gable gm7": [
+      -7.36,
+      -1.7,
+      "gable"
+    ],
+    "palmas foot": [
+      0,
+      0.3,
+      0
+    ],
+    "front arch 7": [
+      7.36,
+      0,
+      "fa"
+    ],
+    "front arch 14": [
+      14.2,
+      0,
+      "fa"
+    ],
+    "front arch 21": [
+      21.1,
+      0,
+      "fa"
+    ],
+    "front arch -7": [
+      -7.36,
+      0,
+      "fa"
+    ],
+    "front arch -14": [
+      -14.2,
+      0,
+      "fa"
+    ],
+    "south wall west end": [
+      -38.2,
+      -113.8,
+      "swall"
+    ],
+    "south wall east end": [
+      88.2,
+      -113.8,
+      "swall"
+    ],
+    "gallery column a": [
+      80,
+      "yc",
+      0
+    ],
+    "gallery column b": [
+      80,
+      "yc + cp",
+      0
+    ],
+    "gallery impost a": [
+      80,
+      "yc",
+      "ci"
+    ],
+    "gallery impost b": [
+      80,
+      "yc + cp",
+      "ci"
+    ],
+    "tower south-east edge": [
+      -1,
+      49.8,
+      null
+    ],
+    "north gallery eave": [
+      null,
+      53,
+      "ge"
+    ],
+    "north gallery foot": [
+      null,
+      53,
+      0
+    ],
+    "west gallery eave": [
+      -31.5,
+      null,
+      "ge"
+    ],
+    "tower main cornice": [
+      -1,
+      55.7,
+      "t1"
+    ],
+    "tower bell balcony": [
+      -2.2,
+      56.35,
+      "t2"
+    ],
+    "tower clock balcony": [
+      -2.2,
+      56.35,
+      "t3"
+    ],
+    "tower clock cornice": [
+      -3.4,
+      56.35,
+      "t4"
+    ],
+    "tower lantern cornice": [
+      -4.3,
+      56.35,
+      "t5"
+    ]
+  },
+  "photos": {
+    "roof_e": {
+      "size_px": [
+        1280,
+        960
+      ],
+      "px": {
+        "crossing apex": [
+          411,
+          160
+        ],
+        "crossing ball": [
+          411,
+          123
+        ],
+        "choir ridge west": [
+          921,
+          239
+        ],
+        "choir ridge east": [
+          521,
+          245
+        ],
+        "choir eave northwest": [
+          933,
+          332
+        ],
+        "gable g34": [
+          30,
+          600
+        ],
+        "gable g28": [
+          188,
+          600
+        ],
+        "gable g21": [
+          360,
+          603
+        ],
+        "gable g14": [
+          538,
+          605
+        ],
+        "gable g7": [
+          718,
+          606
+        ],
+        "gable gm7": [
+          1118,
+          605
+        ],
+        "palmas east": [
+          808,
+          576
+        ],
+        "palmas west": [
+          1040,
+          576
+        ],
+        "pier -3.7": [
+          941,
+          440
+        ],
+        "pier 4.2": [
+          803,
+          442
+        ],
+        "pier 11.2": [
+          679,
+          442
+        ],
+        "pier 17.9": [
+          552,
+          432
+        ],
+        "palmas foot": [
+          923,
+          950
+        ],
+        "front arch 14": [
+          525,
+          808
+        ],
+        "front arch 21": [
+          343,
+          805
+        ],
+        "front arch -7": [
+          1137,
+          818
+        ]
+      }
+    },
+    "roof_c": {
+      "size_px": [
+        1280,
+        933
+      ],
+      "px": {
+        "crossing apex": [
+          530,
+          243
+        ],
+        "crossing ball": [
+          530,
+          200
+        ],
+        "choir ridge west": [
+          1084,
+          339
+        ],
+        "choir ridge east": [
+          639,
+          338
+        ],
+        "choir eave northwest": [
+          1082,
+          480
+        ],
+        "pier 17.9": [
+          632,
+          630
+        ],
+        "pier 11.2": [
+          772,
+          640
+        ],
+        "pier 4.2": [
+          902,
+          645
+        ],
+        "pier -3.7": [
+          1052,
+          655
+        ]
+      },
+      "roll": true
+    },
+    "roof_a": {
+      "size_px": [
+        1280,
+        719
+      ],
+      "px": {
+        "crossing apex": [
+          502,
+          48
+        ],
+        "crossing ball": [
+          497,
+          22
+        ],
+        "choir ridge west": [
+          838,
+          75
+        ],
+        "choir ridge east": [
+          578,
+          97
+        ],
+        "choir eave northwest": [
+          840,
+          155
+        ],
+        "palmas east": [
+          722,
+          470
+        ],
+        "palmas west": [
+          848,
+          470
+        ],
+        "gable g34": [
+          318,
+          487
+        ],
+        "gable g28": [
+          395,
+          480
+        ],
+        "gable g21": [
+          484,
+          477
+        ],
+        "gable g14": [
+          579,
+          475
+        ],
+        "gable g7": [
+          675,
+          470
+        ],
+        "palmas foot": [
+          795,
+          652
+        ],
+        "front arch 7": [
+          685,
+          583
+        ],
+        "front arch 14": [
+          588,
+          580
+        ],
+        "front arch -7": [
+          902,
+          585
+        ],
+        "front arch -14": [
+          1018,
+          581
+        ]
+      },
+      "roll": true,
+      "fov": [
+        43,
+        55
+      ],
+      "eye": 41.05
+    },
+    "river_c": {
+      "size_px": [
+        1280,
+        853
+      ],
+      "px": {
+        "crossing apex": [
+          674,
+          158
+        ],
+        "crossing ball": [
+          674,
+          136
+        ],
+        "choir ridge west": [
+          410,
+          203
+        ],
+        "choir ridge east": [
+          615,
+          205
+        ],
+        "salazar apex": [
+          713,
+          262
+        ],
+        "saint top": [
+          229,
+          72
+        ]
+      },
+      "min_z": -15
+    },
+    "river_a": {
+      "size_px": [
+        1280,
+        850
+      ],
+      "px": {
+        "crossing apex": [
+          890,
+          133
+        ],
+        "crossing ball": [
+          889,
+          107
+        ],
+        "choir ridge west": [
+          554,
+          190
+        ],
+        "salazar apex": [
+          853,
+          155
+        ],
+        "saint top": [
+          534,
+          158
+        ],
+        "south wall west end": [
+          50,
+          320
+        ]
+      },
+      "min_z": -15,
+      "eye": -5
+    },
+    "river_b": {
+      "size_px": [
+        1280,
+        753
+      ],
+      "px": {
+        "crossing apex": [
+          762,
+          157
+        ],
+        "crossing ball": [
+          762,
+          137
+        ],
+        "choir ridge west": [
+          549,
+          190
+        ],
+        "choir ridge east": [
+          715,
+          192
+        ],
+        "salazar apex": [
+          634,
+          233
+        ],
+        "saint top": [
+          621,
+          103
+        ],
+        "south wall west end": [
+          228,
+          317
+        ],
+        "south wall east end": [
+          1141,
+          328
+        ]
+      },
+      "min_z": -15
+    },
+    "tower_b": {
+      "size_px": [
+        1280,
+        1600
+      ],
+      "px": {
+        "gallery column a": [
+          283,
+          1303
+        ],
+        "gallery column b": [
+          985,
+          1303
+        ],
+        "gallery impost a": [
+          288,
+          545
+        ],
+        "gallery impost b": [
+          1002,
+          550
+        ],
+        "tower south-east edge": [
+          680,
+          800
+        ],
+        "north gallery eave": [
+          [
+            1200,
+            300
+          ],
+          [
+            900,
+            635
+          ],
+          [
+            800,
+            742
+          ]
+        ],
+        "north gallery foot": [
+          [
+            1097,
+            1020
+          ],
+          [
+            1262,
+            1052
+          ]
+        ],
+        "west gallery eave": [
+          640,
+          840
+        ],
+        "saint top": [
+          730,
+          362
+        ],
+        "tower main cornice": [
+          735,
+          700
+        ],
+        "tower bell balcony": [
+          735,
+          588
+        ],
+        "tower clock balcony": [
+          735,
+          512
+        ],
+        "tower clock cornice": [
+          735,
+          458
+        ],
+        "tower lantern cornice": [
+          732,
+          398
+        ]
+      },
+      "level": true
+    }
+  },
+  "check": [
+    "roof_c",
+    "river_b"
+  ],
+  "note": "Plan positions from the map and the orthophoto set the scale. The eye of river_a is set from the ground model at the bridge (96 to 97 m less 105, plus 1.7). roof_c and river_b are held back."
+}

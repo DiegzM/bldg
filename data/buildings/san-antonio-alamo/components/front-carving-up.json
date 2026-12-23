@@ -1,0 +1,107 @@
+{
+  "id": "front-carving-up",
+  "name": "Carved front, upper niches",
+  "generator": "ala_retable",
+  "params": {
+    "a": [
+      0,
+      19.19
+    ],
+    "b": [
+      0,
+      0
+    ],
+    "at": 9.495,
+    "pedestals": [
+      1.905,
+      3.505
+    ],
+    "pedestal": {
+      "w": 0.711,
+      "h": 1.353,
+      "out": 0.52
+    },
+    "column": [
+      0.305,
+      0.819,
+      0.121,
+      0.749,
+      0.111,
+      0.32
+    ],
+    "column_r": 0.2,
+    "column_out": 0.3,
+    "block": 0.219,
+    "frieze_low": 0.143,
+    "frieze": 0.279,
+    "shelf": 0.241,
+    "door": {
+      "w": 2.02,
+      "spring": 2.2,
+      "ring": 0.38,
+      "out": 0.1,
+      "key": 0.62
+    },
+    "jamb": {
+      "x1": 1.42,
+      "out": 0.1
+    },
+    "spandrel": {
+      "x": 1.4,
+      "top": 3.98,
+      "out": 0.05,
+      "strip": 0.36
+    },
+    "niches": [
+      {
+        "x": 2.7,
+        "w": 0.7,
+        "sill": 1.77,
+        "spring": 3.17,
+        "depth": 0.5,
+        "side": 0.2,
+        "hood": 0.21,
+        "pendant": 0.4
+      }
+    ],
+    "upper_niches": [
+      {
+        "x": 2.7,
+        "w": 0.7,
+        "sill": 4.914,
+        "spring": 6.235,
+        "depth": 0.5,
+        "side": 0.2,
+        "hood": 0.21,
+        "pendant": 0.24
+      }
+    ],
+    "window": {
+      "w": 1.02,
+      "sill": 4.98,
+      "head": 6.5,
+      "frame": 0.33,
+      "out": 0.04
+    },
+    "part": "up"
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1772,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-carving"
+  },
+  "color": {
+    "claim": "color-carving"
+  },
+  "claims": [
+    "c-carved-front",
+    "c-church-1772",
+    "finish-carving",
+    "color-carving"
+  ]
+}

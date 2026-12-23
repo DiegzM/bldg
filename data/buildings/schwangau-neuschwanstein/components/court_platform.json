@@ -1,0 +1,38 @@
+{
+  "id": "court_platform",
+  "name": "Timber platform over the place of the chapel",
+  "generator": "nsw_trestle",
+  "params": {
+    "plan": [
+      28,
+      -7,
+      47.6,
+      5
+    ],
+    "z": 0.8,
+    "feet": [
+      -1,
+      -1.5
+    ],
+    "bay": 4.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "valid_to": 1889,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-trestles",
+    "c-keep-foundation",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-porch-bronze",
+  "attribute": "porch.roof_frame",
+  "value": "the porch roof was carried by trusses of bronze plates until Urban VIII melted them in 1625; wooden trusses since",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_en",
+    "desgodetz_long"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

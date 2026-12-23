@@ -1,0 +1,39 @@
+{
+ "id": "east-wing-west-end",
+ "name": "East wing, west end",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   43.04,
+   14.52
+  ],
+  "b": [
+   43.04,
+   5.53
+  ],
+  "z0": 0,
+  "z1": 5.95,
+  "t": 0.45,
+  "inside": "#e6e1d3"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

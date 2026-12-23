@@ -1,0 +1,46 @@
+{
+  "id": "gate-sabat",
+  "name": "Gate of the Sabat",
+  "generator": "mqc_gate",
+  "params": {
+    "w": 4.2,
+    "door": {
+      "w": 1.5,
+      "h": 2.7
+    },
+    "z0": 0.0,
+    "arch": {
+      "spring": 2.8,
+      "r": 0.8,
+      "ring": 0.6,
+      "n": 15,
+      "drop": 22
+    },
+    "alfiz": 0.3,
+    "red": "#8c5142",
+    "cream": "#bfa580",
+    "panel": "+#96604a",
+    "carve": "+#a8895f"
+  },
+  "position": [
+    -38.2,
+    -110.0,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-years-3",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-red"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

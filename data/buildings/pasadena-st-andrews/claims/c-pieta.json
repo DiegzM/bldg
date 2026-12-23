@@ -1,0 +1,15 @@
+{
+  "id": "c-pieta",
+  "attribute": "aisles.pieta",
+  "value": "Mary with the dead Christ in a stone frame, north aisle",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "place from the order of the visitor photos",
+  "derived_from": [],
+  "note": ""
+}

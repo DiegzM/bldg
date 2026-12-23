@@ -1,0 +1,17 @@
+{
+  "id": "c-color-porphyry",
+  "attribute": "color.porphyry",
+  "value": "#6a2e2e",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "floor_2013",
+    "tomb_umberto_2010",
+    "inside_north_2013"
+  ],
+  "locator": null,
+  "method": "clean floor border and the royal tomb in light, both a brown red",
+  "derived_from": [],
+  "note": ""
+}

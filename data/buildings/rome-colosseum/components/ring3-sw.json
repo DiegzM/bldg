@@ -1,0 +1,100 @@
+{
+  "id": "ring3-sw",
+  "name": "Third ring, part that fell",
+  "generator": "colos_ring",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 13.5,
+    "depth": 1.6,
+    "pilaster": [
+      1.0,
+      0.18
+    ],
+    "storeys": [
+      {
+        "bays": [
+          53,
+          59
+        ],
+        "z0": 0,
+        "z1": 12.6,
+        "r": 1.95,
+        "spring": 4.95,
+        "impost": true
+      },
+      {
+        "bays": [
+          53,
+          59
+        ],
+        "z0": 12.6,
+        "z1": 20.0,
+        "r": 1.95,
+        "spring": 17.1,
+        "impost": true,
+        "flat": true
+      },
+      {
+        "bays": [
+          53,
+          59
+        ],
+        "z0": 20.0,
+        "z1": 24.38,
+        "r": 1.3,
+        "spring": 21.7,
+        "only": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          43,
+          47,
+          51,
+          55,
+          59,
+          63,
+          69,
+          72,
+          76
+        ],
+        "top": true
+      }
+    ],
+    "own": [
+      false,
+      false
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "valid_to": 1349,
+  "claims": [
+    "c-rings",
+    "c-plan",
+    "c-ring3-old-window",
+    "c-fin-travertine",
+    "c-col-travertine-old"
+  ],
+  "finish": {
+    "claim": "c-fin-travertine"
+  },
+  "color": {
+    "claim": "c-col-travertine-old"
+  }
+}

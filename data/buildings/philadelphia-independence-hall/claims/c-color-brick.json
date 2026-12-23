@@ -1,0 +1,16 @@
+{
+  "id": "c-color-brick",
+  "attribute": "color.walls",
+  "value": "#7d4f44",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "highsmith_north",
+    "highsmith_2013_south"
+  ],
+  "locator": null,
+  "method": "median of brick areas in two color photos: sunlit #7f615a, shaded #57322d; a value between them",
+  "derived_from": [],
+  "note": ""
+}

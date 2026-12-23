@@ -1,0 +1,159 @@
+{
+  "id": "side-offices-basement-s",
+  "name": "Office wing wall: basement windows, south",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          -0.72
+        ],
+        "b": [
+          48.1,
+          -0.72
+        ],
+        "openings": [
+          {
+            "at": 2.25,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 6.61,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 10.97,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 15.33,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 19.69,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 24.05,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 28.41,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 32.77,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 37.13,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 41.49,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          },
+          {
+            "at": 45.85,
+            "w": 1.7,
+            "sill": -1.7,
+            "head": -0.4,
+            "top": "flat",
+            "panes": [
+              4,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.35,
+    "tone": "#4a4a45"
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sides",
+    "c-stone-date",
+    "c-gone-west"
+  ],
+  "replaces": null,
+  "note": ""
+}

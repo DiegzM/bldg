@@ -1,0 +1,54 @@
+{
+  "id": "attic-front-middle-cap",
+  "name": "Middle attic: blocking course",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 20.0,
+    "height": 1.0,
+    "depth": 0.02,
+    "path": [
+      [
+        222.15,
+        48.45
+      ],
+      [
+        235.45,
+        48.45
+      ],
+      [
+        235.45,
+        79.15
+      ],
+      [
+        222.15,
+        79.15
+      ]
+    ],
+    "closed": true,
+    "parts": "band",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

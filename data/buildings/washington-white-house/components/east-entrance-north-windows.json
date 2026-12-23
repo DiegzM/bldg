@@ -1,0 +1,90 @@
+{
+ "id": "east-entrance-north-windows",
+ "name": "East entrance, north room, windows",
+ "generator": "wh_sashes",
+ "params": {
+  "path": [
+   [
+    93.02,
+    8.1
+   ],
+   [
+    103.1,
+    8.1
+   ],
+   [
+    103.1,
+    14.5
+   ],
+   [
+    93.02,
+    14.5
+   ],
+   [
+    93.02,
+    8.1
+   ]
+  ],
+  "openings": [
+   {
+    "at": 13.28,
+    "w": 1.6,
+    "sill": 0.3,
+    "head": 3.2,
+    "panes": [
+     1,
+     1
+    ],
+    "top": "round",
+    "fan": 5
+   },
+   {
+    "at": 18.16,
+    "w": 1.2,
+    "sill": 0.9,
+    "head": 3.3,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 21.52,
+    "w": 1.2,
+    "sill": 0.9,
+    "head": 3.3,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 24.88,
+    "w": 1.2,
+    "sill": 0.9,
+    "head": 3.3,
+    "panes": [
+     3,
+     4
+    ]
+   }
+  ],
+  "deep": 0.1,
+  "frame": 0.07,
+  "inside": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1942,
+ "claims": [
+  "c-east-entrance-1902",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

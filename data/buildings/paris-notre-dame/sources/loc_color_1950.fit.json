@@ -1,0 +1,156 @@
+{
+  "source": "loc_color_1950",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b05000/1b05600/1b05639v.jpg",
+  "size_px": [
+    1024,
+    717
+  ],
+  "points": [
+    {
+      "px": [
+        594.0,
+        57.0
+      ],
+      "at": [
+        71.1,
+        0.0,
+        89.4
+      ],
+      "what": "spire ball"
+    },
+    {
+      "px": [
+        380.0,
+        187.0
+      ],
+      "at": [
+        16.9,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SE"
+    },
+    {
+      "px": [
+        345.0,
+        199.0
+      ],
+      "at": [
+        4.5,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SW"
+    },
+    {
+      "px": [
+        408.0,
+        198.0
+      ],
+      "at": [
+        16.9,
+        -7.2,
+        67.3
+      ],
+      "what": "S tower NE"
+    },
+    {
+      "px": [
+        444.0,
+        211.0
+      ],
+      "at": [
+        16.9,
+        6.7,
+        67.3
+      ],
+      "what": "N tower SE"
+    },
+    {
+      "px": [
+        471.0,
+        222.0
+      ],
+      "at": [
+        16.9,
+        20.9,
+        67.3
+      ],
+      "what": "N tower NE"
+    },
+    {
+      "px": [
+        504.0,
+        195.0
+      ],
+      "at": [
+        63.4,
+        -25.0,
+        51.6
+      ],
+      "what": "SW pinnacle"
+    },
+    {
+      "px": [
+        567.0,
+        171.0
+      ],
+      "at": [
+        79.2,
+        -25.0,
+        51.6
+      ],
+      "what": "SE pinnacle"
+    },
+    {
+      "px": [
+        531.0,
+        202.0
+      ],
+      "at": [
+        71.3,
+        -25.6,
+        46.0
+      ],
+      "what": "south gable apex"
+    },
+    {
+      "px": [
+        530.0,
+        296.0
+      ],
+      "at": [
+        71.3,
+        -26.3,
+        25.9
+      ],
+      "what": "south rose"
+    },
+    {
+      "px": [
+        533.0,
+        238.0
+      ],
+      "at": [
+        71.3,
+        -26.1,
+        38.7
+      ],
+      "what": "south gable rose"
+    },
+    {
+      "px": [
+        780.0,
+        195.0
+      ],
+      "at": [
+        111.0,
+        0.0,
+        44.6
+      ],
+      "what": "ridge east end"
+    }
+  ],
+  "note": "Pairs at the sizes the model uses; the free answer is in solves/.",
+  "level": true
+}

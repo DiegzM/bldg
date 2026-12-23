@@ -1,0 +1,15 @@
+{
+  "id": "c-east-entrance",
+  "attribute": "east_entrance.form",
+  "value": "lookout entrance in the recess",
+  "level": "documented",
+  "valid_from": 2003,
+  "valid_to": null,
+  "sources": [
+    "commons_courtyard_2010"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "stereo_1896",
+  "url": "https://www.loc.gov/pictures/item/2018650735/",
+  "title": "Stereograph: Independence Hall and the Mills row",
+  "kind": "photo",
+  "note": "east Mills row close up: triple windows, doors, stone bands, domed skylights",
+  "date": "1896",
+  "date_basis": "library date",
+  "author": "A. S. Campbell",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9493,
+    "lon": -75.1491,
+    "heading_deg": 225,
+    "shows": "east row and north front from an upper window",
+    "approximate": true,
+    "model": {
+      "at": [
+        72.248,
+        43.865,
+        9.707
+      ],
+      "look": [
+        32.777,
+        9.439,
+        15.512
+      ],
+      "fov": 39.304,
+      "size_px": [
+        437,
+        426
+      ],
+      "residual_px": 1.4,
+      "quality": "good"
+    }
+  }
+}

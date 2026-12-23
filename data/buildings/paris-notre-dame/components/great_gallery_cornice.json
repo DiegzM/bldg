@@ -1,0 +1,61 @@
+{
+  "id": "great_gallery_cornice",
+  "name": "Cornice of the great gallery",
+  "generator": "ndame_moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            19.2,
+            4.9
+          ],
+          [
+            19.2,
+            23.6
+          ],
+          [
+            2.1,
+            23.6
+          ],
+          [
+            2.1,
+            -22.9
+          ],
+          [
+            19.2,
+            -22.9
+          ],
+          [
+            19.2,
+            -5.4
+          ]
+        ],
+        "z": 43.636,
+        "out": 0.8,
+        "h": 1.365,
+        "off": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-towers-form",
+    "c-towers-size",
+    "c-towers-built",
+    "c-plan-west",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

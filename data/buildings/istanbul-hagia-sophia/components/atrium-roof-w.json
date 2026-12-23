@@ -1,0 +1,46 @@
+{
+  "id": "atrium-roof-w",
+  "name": "Atrium, portico roof",
+  "generator": "hsoph_tower",
+  "params": {
+    "x0": -24.75,
+    "x1": 24.75,
+    "profile": [
+      [
+        90.2,
+        7.95
+      ],
+      [
+        97.1,
+        9.3
+      ]
+    ],
+    "mirror": [
+      -1,
+      1
+    ],
+    "axis": "y",
+    "part": "lead",
+    "over": 0.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": 1873,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-atrium",
+    "c-atrium-gone",
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

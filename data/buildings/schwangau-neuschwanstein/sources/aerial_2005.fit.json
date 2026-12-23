@@ -1,0 +1,254 @@
+{
+  "source": "aerial_2005",
+  "size_px": [
+    1280,
+    960
+  ],
+  "points": [
+    {
+      "px": [
+        211.0,
+        360.0
+      ],
+      "at": [
+        53.9,
+        17.5,
+        28.396
+      ],
+      "what": "tower F north-east corner"
+    },
+    {
+      "px": [
+        303.0,
+        370.0
+      ],
+      "at": [
+        42.4,
+        17.4,
+        28.396
+      ],
+      "what": "tower F north-west corner"
+    },
+    {
+      "px": [
+        352.0,
+        335.0
+      ],
+      "at": [
+        42.4,
+        6.6,
+        28.396
+      ],
+      "what": "tower F south-west corner"
+    },
+    {
+      "px": [
+        277.0,
+        218.0
+      ],
+      "at": [
+        48.2,
+        11.9,
+        41.7
+      ],
+      "what": "tower F roof tip"
+    },
+    {
+      "px": [
+        530.0,
+        513.0
+      ],
+      "at": [
+        17.9,
+        21.6,
+        20.022
+      ],
+      "what": "knights ridge north"
+    },
+    {
+      "px": [
+        591.0,
+        461.0
+      ],
+      "at": [
+        17.9,
+        7.4,
+        20.022
+      ],
+      "what": "knights ridge south"
+    },
+    {
+      "px": [
+        487.0,
+        428.0
+      ],
+      "at": [
+        26.3,
+        18.2,
+        26.02
+      ],
+      "what": "knights turret tip"
+    },
+    {
+      "px": [
+        25.0,
+        465.0
+      ],
+      "at": [
+        75.8,
+        15.8,
+        13.483
+      ],
+      "what": "gate turret NE tip"
+    },
+    {
+      "px": [
+        194.0,
+        332.0
+      ],
+      "at": [
+        76.1,
+        -18.3,
+        13.784
+      ],
+      "what": "gate turret SE tip"
+    },
+    {
+      "px": [
+        803.0,
+        285.0
+      ],
+      "at": [
+        0.0,
+        0.0,
+        39.0
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        1111.0,
+        361.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        41.325
+      ],
+      "what": "stair tower gallery 1"
+    },
+    {
+      "px": [
+        1111.0,
+        480.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        31.038
+      ],
+      "what": "stair tower string"
+    },
+    {
+      "px": [
+        1113.0,
+        252.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        51.678
+      ],
+      "what": "stair tower gallery 2"
+    },
+    {
+      "px": [
+        1113.0,
+        240.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        53.78
+      ],
+      "what": "stair tower cone foot"
+    },
+    {
+      "px": [
+        1110.0,
+        119.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        65.057
+      ],
+      "what": "stair tower cone tip"
+    },
+    {
+      "px": [
+        872.0,
+        397.0
+      ],
+      "at": [
+        -13.0,
+        10.9,
+        32.6
+      ],
+      "what": "bay A2 roof top"
+    },
+    {
+      "px": [
+        907.0,
+        483.0
+      ],
+      "at": [
+        -16.6,
+        14.3,
+        25.3
+      ],
+      "what": "bay A2 NW eave"
+    },
+    {
+      "px": [
+        837.0,
+        487.0
+      ],
+      "at": [
+        -9.5,
+        14.3,
+        25.3
+      ],
+      "what": "bay A2 NE eave"
+    },
+    {
+      "px": [
+        770.0,
+        361.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        34.2
+      ],
+      "what": "palas turret NE tip"
+    },
+    {
+      "px": [
+        763.0,
+        447.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        26.485
+      ],
+      "what": "palas turret NE crown"
+    }
+  ],
+  "fov": [
+    6.9,
+    7.3
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Aerials_Bavaria_20.09.2005_13-43-12.jpg/1280px-Aerials_Bavaria_20.09.2005_13-43-12.jpg"
+}

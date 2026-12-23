@@ -1,0 +1,36 @@
+{
+ "id": "mills-east-outer-rear-eaves",
+ "name": "Mills row east, outer part, rear eaves",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    42.076,
+    0
+   ],
+   [
+    57.576,
+    0
+   ]
+  ],
+  "z": 9.13,
+  "height": 0.26,
+  "depth": 0.3
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

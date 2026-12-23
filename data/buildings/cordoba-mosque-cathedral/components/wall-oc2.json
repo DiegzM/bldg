@@ -1,0 +1,59 @@
+{
+  "id": "wall-oc2",
+  "name": "East wall of the courtyard, 951",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      37.9,
+      37.5
+    ],
+    "b": [
+      37.9,
+      60.6
+    ],
+    "z0": -3,
+    "z1": 10.6,
+    "t": 1.5,
+    "buttress": [
+      {
+        "at": 21.9,
+        "w": 2.2,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 8.5,
+        "w": 2.0,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 10.31,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": 987,
+  "claims": [
+    "c-court-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

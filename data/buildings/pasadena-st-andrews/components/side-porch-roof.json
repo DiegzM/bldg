@@ -1,0 +1,33 @@
+{
+  "id": "side-porch-roof",
+  "name": "Roof of the south side porch",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 9.27,
+    "depth": 1.88,
+    "pitch_deg": 23,
+    "high": "N",
+    "overhang": 0,
+    "filled": false
+  },
+  "position": [
+    36.2,
+    -7.4,
+    7.2
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-side-porch",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

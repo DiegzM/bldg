@@ -1,0 +1,64 @@
+{
+  "id": "chancel-rooms",
+  "name": "Rooms behind the main chapel",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      55.6,
+      -57.0
+    ],
+    "b": [
+      55.6,
+      -41.0
+    ],
+    "z0": -0.5,
+    "z1": 13.6,
+    "t": 0.9,
+    "openings": [
+      {
+        "at": 3,
+        "w": 1.2,
+        "sill": 11.2,
+        "head": 12.9,
+        "kind": "window",
+        "shape": "flat"
+      },
+      {
+        "at": 8,
+        "w": 1.2,
+        "sill": 11.2,
+        "head": 12.9,
+        "kind": "window",
+        "shape": "flat"
+      },
+      {
+        "at": 13,
+        "w": 1.2,
+        "sill": 11.2,
+        "head": 12.9,
+        "kind": "window",
+        "shape": "flat"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

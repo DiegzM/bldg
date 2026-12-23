@@ -1,0 +1,17 @@
+{
+  "id": "c-old-portico",
+  "attribute": "portico.east_old",
+  "value": "East portico of 24 sandstone columns with single-block shafts: eight in front under the pediment, colonnades to both wings, a broad stair between stepped cheek blocks",
+  "valid_from": 1826,
+  "valid_to": 1958,
+  "level": "documented",
+  "sources": [
+    "allen_04",
+    "brown_extension",
+    "brown_old_complete"
+  ],
+  "locator": "chapter 4, The East Portico; plate 167; plate 90",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

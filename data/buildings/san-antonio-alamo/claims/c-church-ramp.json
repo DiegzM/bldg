@@ -1,0 +1,16 @@
+{
+  "id": "c-church-ramp",
+  "attribute": "church.ramp",
+  "value": "a ramp of rubble, earth and wood from the door to a gun platform at the altar end",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record",
+    "ivey_roof"
+  ],
+  "locator": "page 7",
+  "method": null,
+  "derived_from": [],
+  "note": "An eyewitness saw the platform burn in May 1836. Its height is worked out from the walls."
+}

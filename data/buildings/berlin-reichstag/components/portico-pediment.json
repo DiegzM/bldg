@@ -1,0 +1,48 @@
+{
+ "id": "portico-pediment",
+ "name": "West pediment",
+ "generator": "brt_pediment",
+ "params": {
+  "a": [
+   -15.35,
+   -50.9
+  ],
+  "b": [
+   15.35,
+   -50.9
+  ],
+  "z": 27.4,
+  "depth": 9.4,
+  "rise": 6.1,
+  "cornice": 0.75,
+  "out": 1.1,
+  "sunk": 0.8,
+  "blocks": 1.0,
+  "figures": 16,
+  "seed": 2,
+  "roof": "#7b8a80"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "Figures are plain stand-ins: size and place are right, likeness is not claimed."
+}

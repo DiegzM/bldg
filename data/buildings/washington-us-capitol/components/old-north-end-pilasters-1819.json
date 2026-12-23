@@ -1,0 +1,52 @@
+{
+  "id": "old-north-end-pilasters-1819",
+  "name": "Pilasters on the outer end of the north (old Senate) wing",
+  "generator": "uscap_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -18.5,
+          0
+        ],
+        "b": [
+          18.5,
+          0
+        ],
+        "at": [
+          0.9,
+          2.3,
+          7.0,
+          14.3,
+          22.7,
+          30.0,
+          34.7,
+          36.1
+        ]
+      }
+    ],
+    "z0": 7.550000000000001,
+    "z1": 17.02,
+    "width": 0.85,
+    "out": 0.22,
+    "foot": 1.15,
+    "fine": true
+  },
+  "position": [
+    -0.2,
+    53.55,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-color-white"
+  ],
+  "replaces": "old-north-end-pilasters",
+  "color": {
+    "claim": "c-color-white"
+  }
+}

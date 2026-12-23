@@ -1,0 +1,42 @@
+{
+  "id": "barch_north_1991",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F088836-0027,_Berlin,_Reichstag,_Ansicht_vom_Spreebogen.jpg",
+  "title": "Berlin, Reichstag from the Spree bend, 27 July 1991",
+  "kind": "photo",
+  "status": "ok",
+  "note": "North front nearly straight on.",
+  "date": "1991-07-27",
+  "date_basis": "archive caption",
+  "author": "Joachim F. Thurn",
+  "view": {
+    "lat": 52.521342,
+    "lon": 13.376241,
+    "heading_deg": 182.6,
+    "shows": "north front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -305.608,
+        9.528,
+        -4.0
+      ],
+      "look": [
+        -63.105,
+        -1.488,
+        16.505
+      ],
+      "fov": 14.171,
+      "size_px": [
+        800,
+        504
+      ],
+      "residual_px": 5.6,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "6661358ae1bfbad7580850a993c32eeedc37ca29c93de19160fd9481d7726f7d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dome-north-6",
+  "name": "Tile dome north-6",
+  "generator": "pnyc_dome",
+  "params": {
+    "w": 8.28,
+    "d": 7.41,
+    "hole": [
+      1.5,
+      1.0
+    ],
+    "z": 7.1,
+    "rise": 4.25,
+    "roof": 1.9
+  },
+  "position": [
+    66.95,
+    107.815,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-tile-domes",
+    "c-concourse-heights",
+    "c-opened-1910",
+    "c-gone-west",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "note": ""
+}

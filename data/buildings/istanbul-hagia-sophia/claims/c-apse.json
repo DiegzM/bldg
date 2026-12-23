@@ -1,0 +1,17 @@
+{
+  "id": "c-apse",
+  "attribute": "apse.sizes",
+  "value": "6.2 m half width inside, conch crown 29.3 m; three-sided outside",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009",
+    "commons_plan_140",
+    "commons_plan_mw"
+  ],
+  "locator": "fig 1.5",
+  "method": "read off the printed survey section by the meter marks on its own frame, good to about 0.15 m; outside shape from the plans",
+  "derived_from": [],
+  "note": ""
+}

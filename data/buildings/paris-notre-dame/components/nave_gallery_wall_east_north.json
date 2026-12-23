@@ -1,0 +1,70 @@
+{
+  "id": "nave_gallery_wall_east_north",
+  "name": "Outer wall of the nave gallery, north",
+  "generator": "ndame_bays",
+  "params": {
+    "path": [
+      [
+        63.3,
+        13.6
+      ],
+      [
+        56.9,
+        13.6
+      ],
+      [
+        51.2,
+        13.6
+      ],
+      [
+        45.6,
+        13.6
+      ],
+      [
+        39.9,
+        13.6
+      ],
+      [
+        34.2,
+        13.6
+      ],
+      [
+        28.1,
+        13.6
+      ]
+    ],
+    "t": 0.8,
+    "z0": 10.9,
+    "z1": 20.0,
+    "openings": [
+      {
+        "w": 2.4,
+        "sill": 14.8,
+        "spring": 16.7,
+        "head": 18.6,
+        "fill": "glass",
+        "set": 0.35
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-nave-built",
+    "c-glass-tones",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "frame_top",
+  "name": "Leaning steel posts of the top floors",
+  "generator": "steel_square",
+  "params": {
+    "d0": 4.85,
+    "d1": 5.62,
+    "z0": 132.4,
+    "z1": 138.7,
+    "levels": [
+      135.45,
+      138.6
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1952,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-taper-size",
+    "c-frame-1952",
+    "c-steel-color"
+  ]
+}

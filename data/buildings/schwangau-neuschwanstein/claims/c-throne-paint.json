@@ -1,0 +1,15 @@
+{
+  "id": "c-throne-paint",
+  "attribute": "throne_hall.paintings",
+  "value": "Christ, the twelve apostles and six holy kings in the apse",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_throne"
+  ],
+  "locator": "Throne Hall",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as plain fields of color, not as pictures."
+}

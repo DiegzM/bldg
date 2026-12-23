@@ -1,0 +1,44 @@
+{
+  "id": "photo_plaza_1878",
+  "url": "https://commons.wikimedia.org/wiki/File:Alamo_Plaza,_by_Doerr_%26_Jacobson.jpg",
+  "title": "Alamo Plaza from above",
+  "kind": "photo",
+  "note": "the new store with towers, the church roof and a wooden porch on its south side",
+  "date": "1878/1879",
+  "date_basis": "the store was built after November 1877; Commons gives 1876-1879",
+  "author": "Doerr & Jacobson",
+  "publisher": "New York Public Library; Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "fe2cd53582c1e672fa392f5355df33c4b44226721e9de93ddf27c44e1c79fb8c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4249,
+    "lon": -98.4867,
+    "heading_deg": 20,
+    "shows": "store, church and its south side from a roof",
+    "approximate": true,
+    "model": {
+      "at": [
+        -66.745,
+        -269.445,
+        15.716
+      ],
+      "look": [
+        74.726,
+        -52.448,
+        12.487
+      ],
+      "fov": 31.773,
+      "size_px": [
+        1280,
+        670
+      ],
+      "residual_px": 2.0,
+      "quality": "rough"
+    }
+  }
+}

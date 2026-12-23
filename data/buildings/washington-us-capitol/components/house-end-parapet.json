@@ -1,0 +1,43 @@
+{
+  "id": "house-end-parapet",
+  "name": "Parapet over the end portico of the House extension",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        -18.38,
+        -0.3
+      ],
+      [
+        -18.38,
+        -3.7299999999999973
+      ],
+      [
+        18.38,
+        -3.7299999999999973
+      ],
+      [
+        18.38,
+        -0.3
+      ]
+    ],
+    "posts": 3.98
+  },
+  "position": [
+    0,
+    -110.45,
+    0
+  ],
+  "valid_from": 1867,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

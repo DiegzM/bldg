@@ -1,0 +1,43 @@
+{
+  "id": "choir-ledge-low",
+  "name": "Choir, west wall, lower ledge",
+  "generator": "mqc_ledges",
+  "params": {
+    "runs": [
+      [
+        [
+          -3.0,
+          -55.5
+        ],
+        [
+          -3.0,
+          -42.0
+        ]
+      ]
+    ],
+    "z": 8.4,
+    "h": 1.6,
+    "out": 0.5,
+    "blocks": 0.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1607,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "side-mid-entablature-s",
+ "name": "Side pavilion cornice, south",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    17.59,
+    0.6
+   ],
+   [
+    17.59,
+    -1.3
+   ],
+   [
+    35.61,
+    -1.3
+   ],
+   [
+    35.61,
+    0.6
+   ]
+  ],
+  "z": 22.906,
+  "height": 3.74,
+  "depth": 1.15,
+  "back": 0.7,
+  "teeth": 0.42,
+  "blocks": 1.0
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

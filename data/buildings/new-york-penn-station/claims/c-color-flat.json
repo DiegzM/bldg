@@ -1,0 +1,13 @@
+{
+  "id": "c-color-flat",
+  "attribute": "color.flat_roofs",
+  "value": "#b7b2a8",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Rule: weathered gravel or concrete, as pale as in the bird's-eye view",
+  "derived_from": [],
+  "note": ""
+}

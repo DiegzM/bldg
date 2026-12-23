@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-marble",
+  "attribute": "finish.marble",
+  "value": "weathered-marble",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_above_2021",
+    "tcn_description"
+  ],
+  "locator": null,
+  "method": "White marble seats in the texts and in the rebuilt patch.",
+  "derived_from": [],
+  "note": ""
+}

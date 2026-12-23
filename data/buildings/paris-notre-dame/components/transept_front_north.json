@@ -1,0 +1,263 @@
+{
+  "id": "transept_front_north",
+  "name": "North front of the transept",
+  "generator": "ndame_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          80.4,
+          26.0
+        ],
+        "b": [
+          62.3,
+          26.0
+        ],
+        "t": 2.8,
+        "off": 0,
+        "z0": 0,
+        "top": 13.2,
+        "openings": [
+          {
+            "at": 9.3,
+            "w": 8.6,
+            "sill": 0,
+            "spring": 5.2,
+            "head": 10.2
+          }
+        ]
+      },
+      {
+        "a": [
+          80.4,
+          26.0
+        ],
+        "b": [
+          62.3,
+          26.0
+        ],
+        "t": 1.6,
+        "off": -0.3,
+        "z0": 13.2,
+        "top": 34.6,
+        "openings": [
+          {
+            "fill": "rose",
+            "at": 9.3,
+            "cz": 25.9,
+            "r": 6.5,
+            "rings": [
+              [
+                16,
+                1.2,
+                3.4
+              ],
+              [
+                32,
+                3.65,
+                6.3
+              ]
+            ],
+            "bar": 0.17,
+            "plate": 0.35,
+            "set": 0.45,
+            "frame": [
+              0.35,
+              0.15
+            ]
+          },
+          {
+            "top": "circle",
+            "at": 3.75,
+            "cz": 20.35,
+            "r": 0.95,
+            "fill": "glass",
+            "set": 0.45
+          },
+          {
+            "top": "circle",
+            "at": 3.75,
+            "cz": 31.45,
+            "r": 0.95,
+            "fill": "glass",
+            "set": 0.45
+          },
+          {
+            "top": "circle",
+            "at": 14.85,
+            "cz": 20.35,
+            "r": 0.95,
+            "fill": "glass",
+            "set": 0.45
+          },
+          {
+            "top": "circle",
+            "at": 14.85,
+            "cz": 31.45,
+            "r": 0.95,
+            "fill": "glass",
+            "set": 0.45
+          },
+          {
+            "at": 3.62,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 5.04,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 6.46,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 7.88,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 9.3,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 10.72,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 12.14,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 13.56,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          },
+          {
+            "at": 14.98,
+            "w": 1.18,
+            "sill": 14.3,
+            "spring": 17.7,
+            "head": 18.8,
+            "fill": "glass",
+            "set": 0.45,
+            "n": 3
+          }
+        ]
+      },
+      {
+        "a": [
+          78.4,
+          25.1
+        ],
+        "b": [
+          63.8,
+          25.1
+        ],
+        "t": 0.8,
+        "z0": 34.6,
+        "top": [
+          [
+            0,
+            35.0
+          ],
+          [
+            7.3,
+            45.7
+          ],
+          [
+            14.6,
+            35.0
+          ]
+        ],
+        "openings": [
+          {
+            "fill": "rose",
+            "at": 7.3,
+            "cz": 38.8,
+            "r": 2.7,
+            "rings": [
+              [
+                8,
+                0.7,
+                2.45
+              ]
+            ],
+            "bar": 0.18,
+            "plate": 0.25,
+            "set": 0.3,
+            "frame": [
+              0.25,
+              0.12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "replaces": "transept_end_first_north",
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-glass-tones",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

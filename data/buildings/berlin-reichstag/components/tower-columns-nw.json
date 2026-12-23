@@ -1,0 +1,50 @@
+{
+ "id": "tower-columns-nw",
+ "name": "Tower giant columns, north-west",
+ "generator": "brt_columns",
+ "params": {
+  "at": [
+   [
+    -4.95,
+    -9.75
+   ],
+   [
+    4.95,
+    -9.75
+   ],
+   [
+    9.75,
+    -4.95
+   ],
+   [
+    9.75,
+    4.95
+   ]
+  ],
+  "z0": 7.8,
+  "z1": 22.9,
+  "radius": 0.8,
+  "order": "corinthian",
+  "sides": 16,
+  "top": 0.86
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-order",
+  "c-built",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

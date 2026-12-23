@@ -1,0 +1,17 @@
+{
+  "id": "c-tomb-east",
+  "attribute": "tomb.umberto",
+  "value": "royal tomb in the round recess at 90 degrees: honey-colored alabaster slab about 4.5 wide from 3.2 to 5.0 above the floor between bronze moldings, dark bronze garland frieze over it to 6.2; before it, between the columns, a porphyry altar 1.4 wide and 2.0 high on two porphyry steps 2.3 wide, with a crown on a dark cushion",
+  "level": "inferred",
+  "valid_from": 1910,
+  "valid_to": null,
+  "sources": [
+    "tomb_umberto_2010",
+    "wiki_en",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "materials from the texts; sizes by the opposite tomb",
+  "derived_from": [],
+  "note": "the year is a guess: the king died in 1900 and Sacconi, its designer, in 1905"
+}

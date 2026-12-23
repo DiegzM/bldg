@@ -1,0 +1,25 @@
+{
+  "id": "guardian_2023",
+  "url": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Daibutsuden_Interior_Statue_of_Komokuten_1.jpg",
+  "title": "Komokuten, guardian king in the hall, 2023",
+  "kind": "photo",
+  "note": "Standing guardian of brown unpainted wood on rocks, in the back west corner; about 6 m high against the columns.",
+  "date": "2023-10-17",
+  "date_basis": "EXIF",
+  "author": "Zairon",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "42c7b0d491a161f61fb4fcafae7e4f5d22e4353ed3e2d5bc271ae27442189e2f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.6891,
+    "lon": 135.8398,
+    "heading_deg": 330,
+    "shows": "guardian king in the back west corner",
+    "approximate": true
+  }
+}

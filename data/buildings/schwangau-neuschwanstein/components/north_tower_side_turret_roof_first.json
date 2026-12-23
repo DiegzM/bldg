@@ -1,0 +1,41 @@
+{
+  "id": "north_tower_side_turret_roof_first",
+  "name": "North stair tower: roof of the side turret, first sheets",
+  "generator": "nsw_cones",
+  "params": {
+    "at": [
+      [
+        -39.14,
+        9.21,
+        1.55,
+        56.0,
+        60.8
+      ]
+    ],
+    "sides": 14,
+    "finial": [
+      1.1,
+      0.14
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1881,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof-1880"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof-1880",
+    "c-col-iron"
+  ],
+  "valid_to": 1950
+}

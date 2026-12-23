@@ -1,0 +1,38 @@
+{
+  "id": "wall-foot",
+  "name": "Foot of the round wall",
+  "generator": "panth_rings",
+  "params": {
+    "items": [
+      {
+        "r": 28.06,
+        "z": -1.3,
+        "h": 1.9,
+        "d": 0.34,
+        "kind": "band",
+        "from": 35.4,
+        "to": 324.6,
+        "segments": 96
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-wall-outside",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

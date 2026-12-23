@@ -1,0 +1,17 @@
+{
+  "id": "c-block-gable",
+  "attribute": "block.gable",
+  "value": "a second, higher brick gable on the front of the block: its foot on the middle cornice at 22.1, its peak at 29.3 above the floor",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_front",
+    "desgodetz_front",
+    "wiki_it"
+  ],
+  "locator": "plate V",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

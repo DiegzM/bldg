@@ -1,0 +1,106 @@
+{
+  "id": "wing-army-fill",
+  "name": "Old windows walled up",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          10.57,
+          0
+        ],
+        "b": [
+          32.0,
+          0
+        ],
+        "t": 1.11,
+        "z0": 3.2,
+        "top": {
+          "z": [
+            [
+              0,
+              4.6
+            ],
+            [
+              4,
+              4.2
+            ],
+            [
+              7.6,
+              3.7
+            ],
+            [
+              11.3,
+              3.9
+            ],
+            [
+              21.4,
+              4.55
+            ]
+          ],
+          "rough": 0.12,
+          "seed": 241
+        },
+        "openings": [
+          {
+            "at": 2.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 5.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 10.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 13.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 16.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 19.4,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          }
+        ]
+      }
+    ],
+    "plugs": true
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-court-wall-1850",
+    "c-convento-army",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

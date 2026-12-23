@@ -1,0 +1,29 @@
+{
+ "id": "garden-tower-sw-rail-3",
+ "name": "Corner tower of the garden, south-west, railing 3",
+ "generator": "tajm_railring",
+ "params": {
+  "ap": 4.15,
+  "h": 0.7,
+  "posts": 2
+ },
+ "position": [
+  -148,
+  -357,
+  11.61
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-towers",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

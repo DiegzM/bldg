@@ -1,38 +1,58 @@
 {
   "id": "north-garden",
-  "name": "North garden",
+  "name": "Garden on the north side",
   "generator": "garden",
   "params": {
     "items": [
       {
         "box": [
-          7.0,
-          25.5,
-          0,
-          50.4,
-          36.0,
-          0.08
+          8.2,
+          25.45,
+          -2.1,
+          50.35,
+          36.2,
+          0
         ],
         "mat": "plant"
       },
       {
         "box": [
+          15.45,
+          20.25,
+          -2.1,
+          19.75,
+          25.4,
+          0
+        ]
+      },
+      {
+        "box": [
+          25.95,
+          20.25,
+          -2.1,
+          37.45,
+          25.4,
+          0
+        ]
+      },
+      {
+        "box": [
           9.0,
           30.0,
-          0.08,
-          50.4,
+          0,
+          50.3,
           31.3,
-          0.11
+          0.03
         ]
       },
       {
         "box": [
           38.2,
           25.5,
-          0.08,
+          0,
           39.4,
-          30.0,
-          0.11
+          29.99,
+          0.03
         ]
       },
       {
@@ -53,7 +73,7 @@
       },
       {
         "tree": [
-          28.0,
+          28,
           33.4,
           9,
           "round"
@@ -62,14 +82,14 @@
       {
         "tree": [
           33.5,
-          28.0,
+          28,
           9,
           "round"
         ]
       },
       {
         "tree": [
-          41.0,
+          41,
           33.6,
           9,
           "round"
@@ -85,7 +105,7 @@
       },
       {
         "tree": [
-          9.6,
+          11.6,
           28.4,
           13,
           "palm"
@@ -94,7 +114,7 @@
       {
         "tree": [
           47.5,
-          34.0,
+          34,
           10,
           "palm"
         ]
@@ -104,21 +124,16 @@
   "position": [
     0,
     0,
-    0
+    2.1
   ],
-  "rotation_deg": 0,
   "valid_from": 1938,
   "valid_to": 2011,
   "finish": {
-    "claim": "c-finish-garden"
+    "claim": "c-finish-found"
   },
   "feature": "garden",
   "claims": [
     "c-garden",
-    "c-garden-look",
-    "c-garden-trees",
-    "c-finish-garden"
-  ],
-  "replaces": null,
-  "note": "The garden between the church and its neighbours, known only from above. First seen in 1938; it may be as old as the church. The trees are filler."
+    "c-finish-found"
+  ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "c-posts",
+  "attribute": "boundary_stones",
+  "value": "leaning travertine posts stood in a ring round the paved strip outside; a few are left",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": 523,
+  "sources": [
+    "tcn_description"
+  ],
+  "locator": null,
+  "method": "The text describes them; number (80, one for each pier) and distance (about 17.5 m from the wall) are inferred from the regular plan.",
+  "derived_from": [],
+  "note": ""
+}

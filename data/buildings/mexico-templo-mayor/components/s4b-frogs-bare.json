@@ -1,0 +1,48 @@
+{
+  "id": "s4b-frogs-bare",
+  "name": "Two frogs (stand-ins), bare stone",
+  "generator": "tmay_figures",
+  "params": {
+    "items": [
+      {
+        "kind": "frog",
+        "at": [
+          -38.25,
+          7.9,
+          -2.46
+        ],
+        "size": 0.5,
+        "turn": 180
+      },
+      {
+        "kind": "frog",
+        "at": [
+          -38.25,
+          10.6,
+          -2.46
+        ],
+        "size": 0.5,
+        "turn": 180
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-frogs",
+    "c-stage4b-date",
+    "c-finish-ruin",
+    "c-color-carved"
+  ],
+  "replaces": "s4b-frogs",
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-carved"
+  }
+}

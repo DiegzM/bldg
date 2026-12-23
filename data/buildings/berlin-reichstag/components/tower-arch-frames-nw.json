@@ -1,0 +1,73 @@
+{
+ "id": "tower-arch-frames-nw",
+ "name": "Tower arch moldings, north-west",
+ "generator": "brt_sashes",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -5.6,
+     -8.0
+    ],
+    "b": [
+     5.6,
+     -8.0
+    ],
+    "openings": [
+     {
+      "at": 5.6,
+      "w": 5.2,
+      "sill": 8.1,
+      "head": 20.8,
+      "top": "round",
+      "case": 0.55,
+      "foot": true,
+      "fill": false
+     }
+    ]
+   },
+   {
+    "a": [
+     8.0,
+     -5.6
+    ],
+    "b": [
+     8.0,
+     5.6
+    ],
+    "openings": [
+     {
+      "at": 5.6,
+      "w": 5.2,
+      "sill": 8.1,
+      "head": 20.8,
+      "top": "round",
+      "case": 0.55,
+      "foot": true,
+      "fill": false
+     }
+    ]
+   }
+  ],
+  "proud": 0.18
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-order",
+  "c-built",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

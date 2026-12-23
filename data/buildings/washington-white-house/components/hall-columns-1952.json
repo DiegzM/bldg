@@ -1,0 +1,53 @@
+{
+ "id": "hall-columns-1952",
+ "name": "Columns of the Entrance Hall",
+ "generator": "wh_columns",
+ "params": {
+  "at": [
+   [
+    19.8,
+    16.0
+   ],
+   [
+    22.9,
+    16.0
+   ],
+   [
+    24.0,
+    16.0
+   ],
+   [
+    27.35,
+    16.0
+   ],
+   [
+    28.45,
+    16.0
+   ],
+   [
+    32.1,
+    16.0
+   ]
+  ],
+  "z0": 3.862,
+  "z1": 8.45,
+  "radius": 0.21,
+  "order": "tuscan",
+  "sides": 14
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1952,
+ "valid_to": null,
+ "claims": [
+  "c-state-floor-plan",
+  "c-levels",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

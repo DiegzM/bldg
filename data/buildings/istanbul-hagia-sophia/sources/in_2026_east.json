@@ -1,0 +1,25 @@
+{
+  "id": "in_2026_east",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2026-10-15_Seitenkuppel_Stahlger%C3%BCste.jpg",
+  "title": "Inside in October 2026, looking east from the gallery",
+  "kind": "photo",
+  "note": "All four legs, their trusses, the printed screen in the east arch.",
+  "date": "2026-10-15",
+  "date_basis": "date on the file page",
+  "author": "Josef Moser",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "48ad5e7585e42a038a4c915555bfcbdacfe2df98e816dcb8fb8642f452640ee4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 124,
+    "shows": "nave and east half dome from the west gallery",
+    "approximate": true
+  }
+}

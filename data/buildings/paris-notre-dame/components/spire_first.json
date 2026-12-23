@@ -1,0 +1,61 @@
+{
+  "id": "spire_first",
+  "name": "First spire over the crossing",
+  "generator": "ndame_spire",
+  "params": {
+    "stages": [
+      {
+        "kind": "skirt",
+        "z0": 41.5,
+        "z1": 46.847,
+        "r0": 3.5,
+        "r1": 3.1
+      },
+      {
+        "kind": "open",
+        "z0": 46.847,
+        "z1": 54.439,
+        "r0": 3.0,
+        "r1": 2.7,
+        "post": 0.24,
+        "arch": [
+          52.161,
+          53.49
+        ],
+        "rail": 1.0,
+        "lancets": 2,
+        "gable": 1.6,
+        "pins": 5.6
+      },
+      {
+        "kind": "needle",
+        "z0": 54.439,
+        "z1": 77.215,
+        "r0": 2.5,
+        "crockets": 9
+      },
+      {
+        "kind": "cross",
+        "z": 77.405,
+        "h": 3.4,
+        "bird": true
+      }
+    ]
+  },
+  "position": [
+    71.1,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "valid_to": 1793,
+  "color": {
+    "claim": "c-color-spire"
+  },
+  "claims": [
+    "c-spire-first",
+    "c-spire-gone",
+    "c-plan-transept",
+    "c-color-spire"
+  ]
+}

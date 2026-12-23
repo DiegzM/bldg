@@ -1,0 +1,15 @@
+{
+  "id": "c-barracks-ruin",
+  "attribute": "barracks.ruin",
+  "value": "The roof was gone and only broken piers stood in front.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_barracks"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The end, 1907, is the Landmarks Club repair; the start, 1885, is a guess from undated pictures."
+}

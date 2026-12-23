@@ -1,0 +1,15 @@
+{
+  "id": "osm_outline",
+  "url": "https://www.openstreetmap.org/way/201611261",
+  "title": "OpenStreetMap: outline of the cathedral",
+  "kind": "map",
+  "note": "315 corners traced from the French land register, with 80 more parts for towers, buttresses, pinnacles and roofs.",
+  "archive_url": null,
+  "sha256": "c76e12b8e00360d1d1a59f80846c3f45dc1f4cec7f3c42d67aa282f39d2e163d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "publisher": "OpenStreetMap contributors"
+}

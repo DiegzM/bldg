@@ -1,0 +1,35 @@
+{
+  "id": "flue-capped",
+  "name": "Boiler flue with a metal cap",
+  "generator": "flue",
+  "params": {
+    "at": [
+      -0.75,
+      14.7
+    ],
+    "r": 0.45,
+    "z0": 5,
+    "z1": 21.4,
+    "cap": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2020,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-porch"
+  },
+  "replaces": "flue",
+  "claims": [
+    "c-flue-cap",
+    "c-flue",
+    "c-finish-walls",
+    "c-color-porch"
+  ]
+}

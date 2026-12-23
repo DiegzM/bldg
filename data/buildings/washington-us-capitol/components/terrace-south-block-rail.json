@@ -1,0 +1,43 @@
+{
+  "id": "terrace-south-block-rail",
+  "name": "Balustrade of the terrace, south block beside the stair",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": -1.5,
+    "height": 1.0,
+    "path": [
+      [
+        -76.0,
+        -35.59
+      ],
+      [
+        -70.79,
+        -35.59
+      ],
+      [
+        -70.79,
+        -59.19
+      ],
+      [
+        -55.9,
+        -59.19
+      ]
+    ],
+    "posts": 4.6,
+    "step": 0.72
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "claims": [
+    "c-terraces",
+    "c-terrace-levels",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

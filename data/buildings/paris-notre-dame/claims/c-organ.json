@@ -1,0 +1,15 @@
+{
+  "id": "c-organ",
+  "attribute": "organ.place",
+  "value": "great organ on the loft over the first bay",
+  "level": "documented",
+  "valid_from": 1733,
+  "valid_to": null,
+  "sources": [
+    "vld_description"
+  ],
+  "locator": "section on the nave",
+  "method": null,
+  "derived_from": [],
+  "note": "The present case front dates from 1733."
+}

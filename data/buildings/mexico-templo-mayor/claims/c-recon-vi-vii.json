@@ -1,0 +1,15 @@
+{
+  "id": "c-recon-vi-vii",
+  "attribute": "stages 6 and 7.reconstruction followed",
+  "value": "López Austin and López Luján 2009, figs. 77 and 79",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado"
+  ],
+  "locator": "figs. 77, 79, 131, 132",
+  "method": "Their scaled front and plan are followed for the platform, four tiers, double stair, shrines and corner rooms. Based by them on Stage VI, codices and the surviving platform. The Mazari heights stay for Stages III to V.",
+  "derived_from": [],
+  "note": "The text gives 84.47 by 77.24 m as north-south by east-west; the drawing and the excavators' plan have the longer side east-west, and so does the model."
+}

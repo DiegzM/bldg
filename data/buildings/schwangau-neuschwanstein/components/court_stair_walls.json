@@ -1,0 +1,50 @@
+{
+  "id": "court_stair_walls",
+  "name": "Stair between the courts: outer walls",
+  "generator": "nsw_parapet",
+  "params": {
+    "path": [
+      [
+        43.0,
+        -11.95
+      ],
+      [
+        43.0,
+        -25.2
+      ],
+      [
+        48.0,
+        -25.25
+      ],
+      [
+        57.5,
+        -25.3
+      ]
+    ],
+    "closed": false,
+    "z": -14,
+    "wall_h": 12.1,
+    "merlon_h": 0,
+    "thick": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-foot"
+  },
+  "claims": [
+    "c-courts",
+    "c-levels",
+    "c-courts-year",
+    "c-stairs",
+    "c-fin-limestone",
+    "c-col-foot"
+  ]
+}

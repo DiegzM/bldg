@@ -1,0 +1,17 @@
+{
+  "id": "c-walkways",
+  "attribute": "site today.walkways",
+  "value": "raised path round the pit and across the ruin",
+  "valid_from": 1982,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "inah_map",
+    "site_2012_ne",
+    "stage2_2015"
+  ],
+  "locator": "",
+  "method": "Route from the visitor map. Deck height and rails are estimated from photos.",
+  "derived_from": [],
+  "note": ""
+}

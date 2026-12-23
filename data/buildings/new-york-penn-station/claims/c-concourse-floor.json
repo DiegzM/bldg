@@ -1,0 +1,16 @@
+{
+  "id": "c-concourse-floor",
+  "attribute": "concourse.size",
+  "value": "glass-roofed court 103.6 x 64 m, floor at -5.03 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_gibbs",
+    "prr_booklet"
+  ],
+  "locator": "ASCE p. 252 (340 by 210 ft)",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

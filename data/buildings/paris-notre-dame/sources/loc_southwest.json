@@ -1,0 +1,47 @@
+{
+  "id": "loc_southwest",
+  "url": "https://www.loc.gov/item/2025708560/",
+  "title": "Postcard 1906: south-west view",
+  "kind": "photo",
+  "note": "South tower with stair turret, nave side, presbytery, transept and spire.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8522,
+    "lon": 2.3483,
+    "heading_deg": 50,
+    "shows": "south-west",
+    "approximate": true,
+    "model": {
+      "at": [
+        -15.134,
+        -139.286,
+        6.426
+      ],
+      "look": [
+        42.835,
+        -11.071,
+        6.426
+      ],
+      "fov": 38.253,
+      "shift": [
+        0.0,
+        0.3224
+      ],
+      "size_px": [
+        1024,
+        675
+      ],
+      "residual_px": 5.5,
+      "quality": "rough"
+    }
+  },
+  "date": "before 1906",
+  "date_basis": "dated by the library, with a postmark",
+  "publisher": "Library of Congress"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-visitors-2026",
+  "attribute": "surroundings.visitor_entrance",
+  "value": "a provisional entrance building for visitors opened on 30 November 2026 on Paul-Löbe-Allee; the older containers on Scheidemannstraße are being removed",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bt_aktuelles"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Apart from the building; not drawn."
+}

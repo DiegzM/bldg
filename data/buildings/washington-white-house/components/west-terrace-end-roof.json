@@ -1,0 +1,41 @@
+{
+ "id": "west-terrace-end-roof",
+ "name": "Old west end of the terrace, flat roof",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    -59.68,
+    4.4
+   ],
+   [
+    -41.94,
+    4.4
+   ],
+   [
+    -41.94,
+    14.388
+   ],
+   [
+    -59.68,
+    14.388
+   ]
+  ],
+  "z0": 3.1,
+  "z1": 3.95
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1902,
+ "claims": [
+  "c-west-terrace",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "engelhardt_door",
+  "url": "https://commons.wikimedia.org/wiki/File:Pillars_and_door_to_right_of_sanctuary_San_Juan_Capistrano.jpg",
+  "title": "Engelhardt picture: door right of the sanctuary",
+  "kind": "photo",
+  "note": "",
+  "date": "before 1922",
+  "date_basis": "printed in a book of 1922",
+  "author": "Zephyrin Engelhardt, San Juan Capistrano Mission",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d70e2210ddb741dae97dd47b4504b1c36ecaca9f43973a6836e34e3795fb4f6f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 46,
+    "shows": "carved doorway, cornice, square window",
+    "approximate": true
+  }
+}

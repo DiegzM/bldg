@@ -1,0 +1,18 @@
+{
+  "id": "c-gable-windows",
+  "attribute": "gable.round_windows",
+  "value": "round window high in each gable, center 13.78 m up",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_17",
+    "daguerreotype_1847",
+    "litho_1849",
+    "detroit_1900"
+  ],
+  "locator": "east elevation; both gables in the old views",
+  "method": null,
+  "derived_from": [],
+  "note": "The west one is hidden by the clock case today."
+}

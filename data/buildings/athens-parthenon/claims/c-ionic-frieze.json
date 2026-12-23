@@ -1,0 +1,16 @@
+{
+  "id": "c-ionic-frieze",
+  "attribute": "frieze.inner",
+  "value": "one carved band about 160 long round the inner building, about 1.0 high in low relief: riders, chariots, walkers; drawn as repeated stand-ins",
+  "level": "documented",
+  "valid_from": -442,
+  "valid_to": null,
+  "sources": [
+    "wp_frieze",
+    "dooge_1909"
+  ],
+  "locator": "intro",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

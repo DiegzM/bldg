@@ -1,0 +1,66 @@
+{
+ "id": "west-arcade-south-heads",
+ "name": "West arcade, south keystones",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   -11.01,
+   9.37
+  ],
+  "b": [
+   0.03,
+   9.37
+  ],
+  "heads": [
+   {
+    "at": 8.82,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round",
+    "arch": 0.33,
+    "key_w": 0.26
+   },
+   {
+    "at": 5.53,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round",
+    "arch": 0.33,
+    "key_w": 0.26
+   },
+   {
+    "at": 2.25,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round",
+    "arch": 0.33,
+    "key_w": 0.26
+   }
+  ],
+  "stone": "#d9d6cb",
+  "proud": 0.02
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

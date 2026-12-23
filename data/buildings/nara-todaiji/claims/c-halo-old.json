@@ -1,0 +1,18 @@
+{
+  "id": "c-halo-old",
+  "attribute": "buddha.halo_old",
+  "value": "double halo, a small ring behind the head and a large one behind the body",
+  "valid_from": 771,
+  "valid_to": 1567,
+  "level": "inferred",
+  "sources": [
+    "scroll_1536",
+    "wiki_buddha"
+  ],
+  "locator": null,
+  "method": "as painted in 1536 while the second hall stood; first halo finished 771 by the text; assumed alike in both halls",
+  "derived_from": [
+    "c-buddha-years"
+  ],
+  "note": ""
+}

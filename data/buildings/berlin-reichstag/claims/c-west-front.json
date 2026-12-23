@@ -1,0 +1,17 @@
+{
+  "id": "c-west-front",
+  "attribute": "front.west",
+  "value": "each wing has five bays about 5.95 m apart: tall round-arched windows below, small pedimented ones above",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "kick_plan_main",
+    "zuo_west_2025",
+    "academy_nw_1895"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

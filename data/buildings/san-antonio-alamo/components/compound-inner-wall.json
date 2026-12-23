@@ -1,0 +1,79 @@
+{
+  "id": "compound-inner-wall",
+  "name": "Low wall south of the barrack",
+  "generator": "ala_curtain",
+  "params": {
+    "path": [
+      [
+        -3.152,
+        -61.781
+      ],
+      [
+        1.694,
+        -61.976
+      ],
+      [
+        3.5,
+        -17.012
+      ]
+    ],
+    "thickness": 0.6,
+    "height": 1.5,
+    "rough": 0.08,
+    "seed": 306,
+    "base": [
+      [
+        0.0,
+        -0.1
+      ],
+      [
+        4.85,
+        -0.15
+      ],
+      [
+        12.35,
+        -0.2
+      ],
+      [
+        19.85,
+        -0.3
+      ],
+      [
+        27.35,
+        -0.35
+      ],
+      [
+        34.85,
+        -0.3
+      ],
+      [
+        42.35,
+        -0.3
+      ],
+      [
+        49.85,
+        -0.1
+      ]
+    ],
+    "z0": -1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1758,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-adobe"
+  },
+  "color": {
+    "claim": "color-adobe"
+  },
+  "claims": [
+    "c-compound-plan",
+    "c-compound-built",
+    "finish-adobe",
+    "color-adobe"
+  ]
+}

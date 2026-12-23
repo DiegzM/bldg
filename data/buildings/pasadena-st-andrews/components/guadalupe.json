@@ -1,0 +1,46 @@
+{
+  "id": "guadalupe",
+  "name": "Picture and altar of the Guadalupe chapel",
+  "generator": "painted_panel",
+  "params": {
+    "items": [
+      {
+        "a": [
+          34.15,
+          -8.33
+        ],
+        "b": [
+          32.25,
+          -8.33
+        ],
+        "z": [
+          2.9,
+          5.9
+        ],
+        "colors": [
+          "#c9b27a"
+        ],
+        "lady": true,
+        "frame": 0.14
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-guadalupe",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

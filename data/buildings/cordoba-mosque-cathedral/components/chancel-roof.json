@@ -1,0 +1,34 @@
+{
+  "id": "chancel-roof",
+  "name": "Main chapel, roof",
+  "generator": "mqc_hip_roof",
+  "params": {
+    "x0": 39.6,
+    "y0": -56.2,
+    "x1": 50.2,
+    "y1": -41.8,
+    "z": 26.65,
+    "rise": 1.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

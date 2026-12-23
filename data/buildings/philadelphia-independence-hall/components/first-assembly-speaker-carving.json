@@ -1,0 +1,111 @@
+{
+ "id": "first-assembly-speaker-carving",
+ "name": "Carving over the speaker's frame, 1748",
+ "generator": "ihall_carving",
+ "params": {
+  "a": [
+   31.43,
+   12.95
+  ],
+  "b": [
+   31.43,
+   0.66
+  ],
+  "fans": [
+   {
+    "at": 6.11,
+    "z": 4.165,
+    "y": -0.09,
+    "r": 0.13,
+    "n": 7,
+    "spread": 170
+   },
+   {
+    "at": 5.91,
+    "z": 4.21,
+    "y": -0.09,
+    "r": 0.15,
+    "n": 3,
+    "turn": -90,
+    "spread": 70
+   },
+   {
+    "at": 6.31,
+    "z": 4.21,
+    "y": -0.09,
+    "r": 0.15,
+    "n": 3,
+    "turn": 90,
+    "spread": 70
+   },
+   {
+    "at": 5.69,
+    "z": 4.21,
+    "y": -0.09,
+    "r": 0.15,
+    "n": 3,
+    "turn": -90,
+    "spread": 70
+   },
+   {
+    "at": 6.53,
+    "z": 4.21,
+    "y": -0.09,
+    "r": 0.15,
+    "n": 3,
+    "turn": 90,
+    "spread": 70
+   },
+   {
+    "at": 5.47,
+    "z": 4.21,
+    "y": -0.09,
+    "r": 0.15,
+    "n": 3,
+    "turn": -90,
+    "spread": 70
+   },
+   {
+    "at": 6.75,
+    "z": 4.21,
+    "y": -0.09,
+    "r": 0.15,
+    "n": 3,
+    "turn": 90,
+    "spread": 70
+   },
+   {
+    "at": 6.11,
+    "z": 4.56,
+    "y": -0.055,
+    "r": 0.27,
+    "n": 7,
+    "spread": 200
+   },
+   {
+    "at": 6.11,
+    "z": 4.56,
+    "y": -0.055,
+    "r": 0.13,
+    "n": 3,
+    "turn": 180,
+    "spread": 100
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1748,
+ "valid_to": 1816,
+ "claims": [
+  "c-assembly-east",
+  "c-color-room"
+ ],
+ "color": {
+  "claim": "c-color-room"
+ },
+ "note": "A plain stand-in for the carved shell, leaves and crest."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "c-towers-size",
+  "attribute": "towers.height_m",
+  "value": 67.3,
+  "level": "inferred",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "friends_layout",
+    "fr_wikipedia",
+    "mono_long",
+    "mono_west",
+    "loc_south",
+    "loc_southwest",
+    "loc_baldus_west",
+    "fl_west_2025"
+  ],
+  "locator": "lists of sizes; plates 2 and 56-57",
+  "method": "The published 69 m counts from the old square: plate 2 shows the ground 2 m under the door sills, at the foot of about 10 steps. Over the nave floor the towers reach 67.7 m on the long section (scale bar in meters), 67.1 m on plate 2 (69 m less the steps), and 66 m, give or take 0.5, in the photos solved together.",
+  "derived_from": [],
+  "note": "Published height: 69 m. The model has the square level with the nave floor, as it nearly is today, so its towers are 67.3 m."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "terrace-south-platform-wall",
+  "name": "Front of the lower platform, south",
+  "generator": "uscap_terrace_face",
+  "params": {
+    "path": [
+      [
+        -91,
+        -11.0
+      ],
+      [
+        -91,
+        -20.97
+      ]
+    ],
+    "foot": [
+      -15.8,
+      -15.8
+    ],
+    "z1": -7.760000000000001,
+    "step": 3.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "claims": [
+    "c-terraces",
+    "c-terrace-levels",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

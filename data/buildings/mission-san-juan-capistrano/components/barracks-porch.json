@@ -1,0 +1,31 @@
+{
+  "id": "barracks-porch",
+  "name": "Barracks veranda",
+  "generator": "post_porch",
+  "params": {
+    "length": 33.0,
+    "depth": 2.6,
+    "height": 2.9,
+    "rise": 0.95,
+    "posts": 0
+  },
+  "position": [
+    -63.748,
+    15.256,
+    0
+  ],
+  "valid_from": 1907,
+  "valid_to": null,
+  "rotation_deg": 96.7,
+  "finish": {
+    "claim": "c-finish-shake"
+  },
+  "color": {
+    "claim": "c-color-shake"
+  },
+  "claims": [
+    "c-barracks-roof",
+    "c-finish-shake",
+    "c-color-shake"
+  ]
+}

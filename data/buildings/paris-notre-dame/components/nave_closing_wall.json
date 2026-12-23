@@ -1,0 +1,96 @@
+{
+  "id": "nave_closing_wall",
+  "name": "Closing wall of the first nave",
+  "generator": "ndame_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          27.55,
+          18.6
+        ],
+        "b": [
+          27.55,
+          -18.6
+        ],
+        "t": 1.7,
+        "z0": 0,
+        "top": [
+          [
+            0,
+            12.3
+          ],
+          [
+            4.9,
+            13.3
+          ],
+          [
+            4.91,
+            20.2
+          ],
+          [
+            10.7,
+            24.6
+          ],
+          [
+            10.71,
+            35.0
+          ],
+          [
+            18.6,
+            44.1
+          ],
+          [
+            26.49,
+            35.0
+          ],
+          [
+            26.5,
+            24.6
+          ],
+          [
+            32.29,
+            20.2
+          ],
+          [
+            32.3,
+            13.3
+          ],
+          [
+            37.2,
+            12.3
+          ]
+        ],
+        "openings": [
+          {
+            "at": 18.6,
+            "w": 3,
+            "sill": 0,
+            "spring": 3.4,
+            "head": 5.4,
+            "fill": "door"
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "valid_to": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-closing-walls",
+    "c-plan-nave",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

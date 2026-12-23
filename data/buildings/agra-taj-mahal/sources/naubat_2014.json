@@ -1,0 +1,24 @@
+{
+  "id": "naubat_2014",
+  "url": "https://commons.wikimedia.org/wiki/File:Eastern_Naubat_Khana_-_Western_Facade_-_Taj_Mahal_Complex_-_Agra_2014-05-14_3785.JPG",
+  "title": "Eastern pavilion 2014: west front",
+  "kind": "photo",
+  "note": "Mid-wall pavilion: three arches, kiosk, wall with battlements, channel",
+  "date": "2014-05-14",
+  "date_basis": "date in the file name",
+  "author": "Biswarup Ganguly",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1732,
+    "lon": 78.0429,
+    "heading_deg": 90,
+    "shows": "eastern mid-wall pavilion",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "7ae1b1bec1475324531aed9d0c2d7f52d1f78f78a7979f01d28ca2afeeb3cb91",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-platform-2000",
+  "attribute": "arena.platform",
+  "value": "a flat modern floor covers the east end of the arena since 2000, from x 21.3 to the arena wall",
+  "level": "inferred",
+  "valid_from": 2000,
+  "valid_to": null,
+  "sources": [
+    "tcn_modern",
+    "osm_colosseum",
+    "drone_above_2021"
+  ],
+  "locator": null,
+  "method": "Year from the text; edge line from the map.",
+  "derived_from": [],
+  "note": ""
+}

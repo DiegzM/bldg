@@ -1,0 +1,15 @@
+{
+  "id": "c-first-church",
+  "attribute": "first_church",
+  "value": "a first stone church, begun 1744, fell and had to be built again",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record"
+  ],
+  "locator": "pages 1 and 5",
+  "method": null,
+  "derived_from": [],
+  "note": "The corner stone was blessed on 8 May 1744. A report of 1761 says it had fallen from poor work."
+}

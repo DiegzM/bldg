@@ -1,0 +1,60 @@
+{
+  "id": "slabs_tower",
+  "name": "Concrete floors 14 to 37",
+  "generator": "floor_slabs",
+  "params": {
+    "plates": [
+      [
+        6.79,
+        6.65,
+        27.49,
+        27.35,
+        [
+          42.94,
+          46.104,
+          49.308,
+          52.512,
+          55.716,
+          58.92,
+          62.124,
+          65.328,
+          68.532,
+          71.736,
+          74.94,
+          78.144,
+          81.348,
+          84.552,
+          87.756,
+          90.96,
+          94.164,
+          97.368,
+          100.572,
+          103.776,
+          106.98,
+          110.184,
+          113.388,
+          116.592
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-slabs",
+    "c-slab-year",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

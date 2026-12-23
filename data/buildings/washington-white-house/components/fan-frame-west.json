@@ -1,0 +1,35 @@
+{
+ "id": "fan-frame-west",
+ "name": "Fan window frame, west",
+ "generator": "wh_fanframe",
+ "params": {
+  "a": [
+   0,
+   26.05
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "at": 13.02,
+  "w": 3.9,
+  "sill": 10.5,
+  "head": 13.3,
+  "frame": 0.45,
+  "key_top": 14.48
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "chapel-pews",
+  "name": "Pews",
+  "generator": "pews",
+  "params": {
+    "rows": 17,
+    "start": 6.6,
+    "pitch": 0.95,
+    "y0": 1.45,
+    "y1": 6.94
+  },
+  "position": [
+    -15.273,
+    69.396,
+    0
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-pews",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

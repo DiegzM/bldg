@@ -1,0 +1,13 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.ceiling",
+  "value": "#6e4a2e",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "first value by eye from photos of wood ceiling; to be sampled",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,91 @@
+{
+  "id": "canina-seats",
+  "name": "Seats rebuilt at the top",
+  "generator": "colos_band",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bands": [
+      {
+        "bays": [
+          17,
+          24
+        ],
+        "line": [
+          [
+            6.0,
+            34.02
+          ],
+          [
+            6.0,
+            34.72
+          ],
+          [
+            5.4,
+            34.72
+          ],
+          [
+            5.4,
+            35.42
+          ],
+          [
+            4.8,
+            35.42
+          ],
+          [
+            4.8,
+            36.12
+          ],
+          [
+            4.2,
+            36.12
+          ],
+          [
+            4.2,
+            36.82
+          ],
+          [
+            3.6,
+            36.82
+          ],
+          [
+            3.6,
+            37.52
+          ],
+          [
+            3.0,
+            37.52
+          ],
+          [
+            2.7,
+            37.52
+          ],
+          [
+            2.7,
+            34.02
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1852,
+  "claims": [
+    "c-canina-seats",
+    "c-fin-concrete",
+    "c-col-concrete"
+  ],
+  "finish": {
+    "claim": "c-fin-concrete"
+  },
+  "color": {
+    "claim": "c-col-concrete"
+  }
+}

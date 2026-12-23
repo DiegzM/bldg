@@ -1,0 +1,30 @@
+{
+  "id": "merlons-wall-w1-4",
+  "name": "Battlements, west wall of 786",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 1.0
+  },
+  "position": [
+    -38.2,
+    -31.825,
+    10.6
+  ],
+  "rotation_deg": 270,
+  "valid_from": 786,
+  "valid_to": null,
+  "claims": [
+    "c-years-1",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

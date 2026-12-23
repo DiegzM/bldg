@@ -1,0 +1,57 @@
+{
+  "id": "h1-lower-rows-n",
+  "name": "Rows of round tiles, lower roof",
+  "generator": "ndj_tilerows",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        51.96,
+        34.14
+      ],
+      "top": [
+        36.4,
+        18.58
+      ],
+      "z": [
+        17.1,
+        23.6
+      ],
+      "sag": 0.22,
+      "corner": [
+        1.4,
+        11,
+        2.2
+      ],
+      "out": 0.6,
+      "gap": [
+        -29.9,
+        29.9
+      ]
+    },
+    "spacing": 0.58,
+    "sides": "N",
+    "rows": 3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-levels-1",
+    "c-eaves-1",
+    "c-years-1",
+    "c-tile-rows",
+    "c-color-tiles"
+  ],
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "east_front_new_8",
+  "name": "East front, eighth floor",
+  "generator": "curtain_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          33.55,
+          0
+        ],
+        [
+          33.55,
+          33.5
+        ]
+      ]
+    ],
+    "floors": [
+      23.86
+    ],
+    "height": 3.14,
+    "pane": 1.312
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "replaces": "east_windows_old",
+  "claims": [
+    "c-east-new",
+    "c-east-year",
+    "c-front-bands",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

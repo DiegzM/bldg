@@ -1,0 +1,17 @@
+{
+  "id": "c-wings-first-look",
+  "attribute": "wings.first_look",
+  "value": "six bays with a door at each end, hip roof about 9 m high, two chimneys, three arches each side with an open stair inside",
+  "valid_from": 1736,
+  "valid_to": 1812,
+  "level": "documented",
+  "sources": [
+    "map_1752",
+    "columbian_1787",
+    "nps_handbook"
+  ],
+  "locator": "view of the State House over the map; the stairs show through the arches",
+  "method": null,
+  "derived_from": [],
+  "note": "Scaled against the 32.6 m front, the view gives wings 14.4 m long with a 9.1 m ridge, the size of the present ones. Its arcades are drawn shorter (8.2 m)."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "rotunda-gallery-rail-2",
+  "name": "Balustrade of the gallery, part 2 of 4",
+  "generator": "uscap_ringrail",
+  "params": {
+    "r": 14.3,
+    "z": 28.92,
+    "height": 1.05,
+    "n": 36,
+    "each": 3,
+    "first": 5,
+    "thick": 0.18,
+    "post": 0.35,
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1864,
+  "claims": [
+    "c-inner-dome",
+    "c-iron-dome",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

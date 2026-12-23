@@ -1,0 +1,45 @@
+{
+  "id": "photo_ne_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_-_Ath%C3%A8nes_(GRA1)_-_2022-03-26_-_30.jpg",
+  "title": "Photo 2022: north-east corner, near",
+  "kind": "photo",
+  "note": "North colonnade complete, scaffold at the west end.",
+  "date": "2022-03-26",
+  "date_basis": "photo data",
+  "author": "Chabe01",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7e0f6d12ce34ba28c642ca430d01337bba057f5b6ff0f29fb98b49d4a1d74621",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97182,
+    "lon": 23.72745,
+    "heading_deg": 250,
+    "shows": "east front and north side",
+    "approximate": true,
+    "model": {
+      "at": [
+        87.701,
+        47.031,
+        1.912
+      ],
+      "look": [
+        62.545,
+        26.45,
+        9.543
+      ],
+      "fov": 52.942,
+      "roll_deg": -0.783,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 2.0,
+      "quality": "good"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "main-chimneys-west",
+ "name": "Chimneys, west end",
+ "generator": "ihall_chimneys",
+ "params": {
+  "stacks": [
+   [
+    0.15,
+    3.99,
+    0.95,
+    4.84
+   ],
+   [
+    0.15,
+    5.47,
+    0.95,
+    6.37
+   ],
+   [
+    0.15,
+    7.28,
+    0.95,
+    8.19
+   ],
+   [
+    0.15,
+    8.81,
+    0.95,
+    9.75
+   ]
+  ],
+  "z0": 15.6,
+  "z1": 18.76,
+  "links": [
+   {
+    "w": 0.5,
+    "spring": 17.55,
+    "sill": 15.72,
+    "t": 0.55
+   },
+   {
+    "w": 0.8,
+    "spring": 17.65,
+    "sill": 15.72,
+    "t": 0.55
+   },
+   {
+    "w": 0.5,
+    "spring": 17.55,
+    "sill": 15.72,
+    "t": 0.55
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-chimneys",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

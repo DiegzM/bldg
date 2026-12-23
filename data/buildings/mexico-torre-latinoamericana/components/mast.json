@@ -1,0 +1,29 @@
+{
+  "id": "mast",
+  "name": "Television mast",
+  "generator": "tv_mast",
+  "params": {
+    "z0": 139.02,
+    "z1": 165.97,
+    "neck": 146.2,
+    "top": 165.97,
+    "tip": 181.33
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-mast",
+    "c-mast-levels",
+    "c-mast-shape",
+    "c-front-year",
+    "c-steel-color"
+  ]
+}

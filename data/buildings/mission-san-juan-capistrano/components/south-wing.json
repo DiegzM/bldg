@@ -1,0 +1,365 @@
+{
+  "id": "south-wing",
+  "name": "South wing walls",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 41.95,
+    "depth": 6.35,
+    "height": 4.72,
+    "walls": [
+      0.91,
+      0.91,
+      0.93,
+      0.9
+    ],
+    "S": [
+      {
+        "at": 1.66,
+        "w": 0.4,
+        "sill": 2.28,
+        "head": 2.68,
+        "top": "full",
+        "fill": "glass",
+        "splay": 0.2
+      },
+      {
+        "at": 6.62,
+        "w": 1.04,
+        "sill": 0,
+        "head": 1.88,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 16.97,
+        "w": 1.49,
+        "sill": 0,
+        "head": 2.79,
+        "frame": [
+          0.27,
+          0.06,
+          "#a8654a"
+        ]
+      },
+      {
+        "at": 22.28,
+        "w": 1.05,
+        "sill": 0.71,
+        "head": 2.01,
+        "fill": "glass",
+        "splay": 0.35,
+        "panes": [
+          2,
+          2
+        ],
+        "sillstone": true,
+        "frame": [
+          0.24,
+          0.05,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 24.78,
+        "w": 0.8,
+        "sill": 0,
+        "head": 1.83,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ],
+        "splay": 0.24,
+        "frame": [
+          0.27,
+          0.05,
+          "#efe9dc"
+        ],
+        "hood": [
+          0.6,
+          0.25,
+          "#efe9dc"
+        ]
+      },
+      {
+        "at": 27.9,
+        "w": 1.05,
+        "sill": 0.71,
+        "head": 2.01,
+        "fill": "glass",
+        "splay": 0.35,
+        "panes": [
+          2,
+          2
+        ],
+        "sillstone": true,
+        "frame": [
+          0.24,
+          0.05,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 33.5,
+        "w": 0.74,
+        "sill": 1.6,
+        "head": 2.6,
+        "fill": "glass",
+        "panes": [
+          2,
+          2
+        ],
+        "sillstone": true,
+        "frame": [
+          0.24,
+          0.05,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 36.2,
+        "w": 0.9,
+        "sill": 1.57,
+        "head": 2.8,
+        "fill": "glass",
+        "panes": [
+          2,
+          2
+        ],
+        "sillstone": true,
+        "frame": [
+          0.24,
+          0.05,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 38.3,
+        "w": 1.26,
+        "sill": 0.15,
+        "head": 2.2,
+        "top": "arch",
+        "rise": 0.07,
+        "fill": "door",
+        "panels": [
+          4,
+          6
+        ],
+        "splay": 0.1,
+        "frame": [
+          0.27,
+          0.04,
+          "#a8654a"
+        ],
+        "hood": [
+          0.38,
+          0.25
+        ]
+      }
+    ],
+    "N": [
+      {
+        "at": 38.8,
+        "w": 0.9,
+        "sill": 1.32,
+        "head": 2.54,
+        "fill": "glass",
+        "panes": [
+          2,
+          2
+        ],
+        "frame": [
+          0.24,
+          0.05,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 34.2,
+        "w": 1.07,
+        "sill": 0,
+        "head": 2.05,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 28.8,
+        "w": 0.99,
+        "sill": 0.15,
+        "head": 2.0,
+        "fill": "planks",
+        "frame": [
+          0.25,
+          0.04,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 23.3,
+        "w": 0.9,
+        "sill": 1.32,
+        "head": 2.54,
+        "fill": "glass",
+        "panes": [
+          2,
+          2
+        ],
+        "frame": [
+          0.24,
+          0.05,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 17.7,
+        "w": 1.59,
+        "sill": 0,
+        "head": 3.03,
+        "top": "round"
+      },
+      {
+        "at": 12.9,
+        "w": 1.0,
+        "sill": 0,
+        "head": 2.26,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ],
+        "splay": 0.2
+      },
+      {
+        "at": 12.95,
+        "w": 0.34,
+        "sill": 3.08,
+        "head": 3.42,
+        "top": "full",
+        "fill": "glass",
+        "splay": 0.15
+      },
+      {
+        "at": 7.8,
+        "w": 1.07,
+        "sill": 0,
+        "head": 1.96
+      },
+      {
+        "at": 6.35,
+        "w": 0.61,
+        "sill": 0.81,
+        "head": 1.65
+      },
+      {
+        "at": 9.05,
+        "w": 0.56,
+        "sill": 0.81,
+        "head": 1.65
+      },
+      {
+        "at": 2.8,
+        "w": 0.83,
+        "sill": 0,
+        "head": 1.83,
+        "fill": "planks",
+        "splay": 0.1
+      },
+      {
+        "at": 2.82,
+        "w": 0.34,
+        "sill": 2.62,
+        "head": 2.96,
+        "top": "full",
+        "fill": "glass",
+        "splay": 0.15
+      }
+    ],
+    "W": [
+      {
+        "at": 4.2,
+        "w": 0.65,
+        "sill": 0.9,
+        "head": 1.76,
+        "fill": "bars",
+        "lintel": true,
+        "count": 3
+      }
+    ],
+    "open_sides": "E",
+    "cross": [
+      {
+        "x": 4.03,
+        "t": 0.77,
+        "openings": []
+      },
+      {
+        "x": 10.23,
+        "t": 0.67,
+        "openings": []
+      },
+      {
+        "x": 15.0,
+        "t": 0.67,
+        "openings": []
+      },
+      {
+        "x": 19.4,
+        "t": 0.9,
+        "openings": []
+      },
+      {
+        "x": 25.85,
+        "t": 0.65,
+        "openings": [
+          {
+            "at": 3.0,
+            "w": 1.0,
+            "sill": 0,
+            "head": 2.0
+          }
+        ]
+      },
+      {
+        "x": 30.6,
+        "t": 0.8,
+        "openings": []
+      },
+      {
+        "x": 34.9,
+        "t": 0.7,
+        "openings": [
+          {
+            "at": 3.0,
+            "w": 1.0,
+            "sill": 0,
+            "head": 2.0
+          }
+        ]
+      }
+    ],
+    "floor": 0.05,
+    "ceiling": 3.9,
+    "beams": 1.25,
+    "lining": "#f1ead9"
+  },
+  "position": [
+    -65.89,
+    55.08,
+    0
+  ],
+  "valid_from": 1794,
+  "valid_to": null,
+  "rotation_deg": -1.2,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-swing-built",
+    "c-swing-plan",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

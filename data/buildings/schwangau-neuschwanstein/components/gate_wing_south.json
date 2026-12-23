@@ -1,0 +1,127 @@
+{
+  "id": "gate_wing_south",
+  "name": "Gatehouse: south wing to the road",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        69.3,
+        -18.3
+      ],
+      [
+        76,
+        -18.3
+      ],
+      [
+        76,
+        -8.35
+      ]
+    ],
+    "closed": false,
+    "z0": -17,
+    "z1": 4.4,
+    "rows": [
+      {
+        "z": -4.1,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 2,
+        "gap": 0.26,
+        "at": [
+          3.6,
+          7.2
+        ],
+        "trim": "#cfc4a8",
+        "hood": [
+          0.28,
+          0.09
+        ],
+        "side": 1
+      },
+      {
+        "z": -7.0,
+        "h": 1.3,
+        "w": 0.6,
+        "n": 1,
+        "at": [
+          3.6,
+          7.2
+        ],
+        "trim": "#cfc4a8",
+        "frame": [
+          0.16,
+          0.06
+        ],
+        "side": 1
+      },
+      {
+        "z": 0.8,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 2,
+        "gap": 0.26,
+        "at": [
+          3.6,
+          7.2
+        ],
+        "trim": "#cfc4a8",
+        "hood": [
+          0.28,
+          0.09
+        ],
+        "side": 1
+      },
+      {
+        "z": -4.1,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 2,
+        "gap": 0.26,
+        "at": [
+          3.3
+        ],
+        "trim": "#cfc4a8",
+        "hood": [
+          0.28,
+          0.09
+        ],
+        "side": 0
+      },
+      {
+        "z": 0.8,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 2,
+        "gap": 0.26,
+        "at": [
+          3.3
+        ],
+        "trim": "#cfc4a8",
+        "hood": [
+          0.28,
+          0.09
+        ],
+        "side": 0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-windows-gate",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

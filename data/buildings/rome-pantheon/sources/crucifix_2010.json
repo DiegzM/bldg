@@ -1,0 +1,25 @@
+{
+  "id": "crucifix_2010",
+  "url": "https://commons.wikimedia.org/wiki/File:Rome_-_Pantheon_-_Altar_(5186034854).jpg",
+  "title": "Chapel of the Crucifix, 2010",
+  "kind": "photo",
+  "note": "Bare Roman brick in the back wall of a square recess, three niches, wooden crucifix over a marble altar.",
+  "date": "2010-10-10",
+  "date_basis": "date on the page",
+  "author": "Dennis G. Jarvis",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "948147f8de20d8aa27d02a321e83a5c46aa0ce4517e61842201d9363cad183d6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89852,
+    "lon": 12.4769,
+    "heading_deg": 130,
+    "shows": "inside: south-east recess",
+    "approximate": true
+  }
+}

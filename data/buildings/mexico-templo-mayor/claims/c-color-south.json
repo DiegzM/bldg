@@ -1,0 +1,16 @@
+{
+  "id": "c-color-south",
+  "attribute": "color.south shrine",
+  "value": "#a5342b",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "museum_model",
+    "escultura_color"
+  ],
+  "locator": "",
+  "method": "Red is measured on the knots of the southern braziers; its use on the shrine is reconstruction.",
+  "derived_from": [],
+  "note": ""
+}

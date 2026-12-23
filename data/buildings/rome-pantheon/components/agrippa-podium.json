@@ -1,0 +1,65 @@
+{
+  "id": "agrippa-podium",
+  "name": "Podium of Agrippa's temple",
+  "generator": "panth_blocks",
+  "params": {
+    "items": [
+      [
+        -21.6,
+        27.9,
+        0,
+        21.6,
+        51.800000000000004,
+        2.25,
+        null
+      ],
+      [
+        -11.3,
+        51.79,
+        0,
+        11.3,
+        55.7,
+        2.25,
+        null
+      ],
+      [
+        -21.6,
+        51.79,
+        0,
+        -18.7,
+        55.7,
+        2.25,
+        null
+      ],
+      [
+        18.7,
+        51.79,
+        0,
+        21.6,
+        55.7,
+        2.25,
+        null
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -25,
+  "valid_to": 125,
+  "claims": [
+    "c-agrippa-years",
+    "c-agrippa-podium",
+    "c-finish-ashlar",
+    "c-color-white-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-ashlar"
+  },
+  "color": {
+    "claim": "c-color-white-marble"
+  },
+  "note": "Drawn at its measured height, but on level ground: its real foot lay about 2 m deeper."
+}

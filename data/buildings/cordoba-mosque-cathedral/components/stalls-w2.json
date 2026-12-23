@@ -1,0 +1,21 @@
+{
+  "id": "stalls-w2",
+  "name": "Choir stalls, west, north half",
+  "generator": "mqc_seats",
+  "params": {
+    "length": 3.6,
+    "rows": 2,
+    "back": 5.0
+  },
+  "position": [
+    -2.75,
+    -46.8,
+    0.06
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1757,
+  "valid_to": null,
+  "claims": [
+    "c-cath-fittings"
+  ]
+}

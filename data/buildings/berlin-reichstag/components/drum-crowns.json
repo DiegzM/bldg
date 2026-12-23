@@ -1,0 +1,53 @@
+{
+ "id": "drum-crowns",
+ "name": "Crowned urns at the dome's corners",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    -18.9,
+    -16.9,
+    42.55,
+    3.4
+   ],
+   [
+    18.9,
+    -16.9,
+    42.55,
+    3.4
+   ],
+   [
+    18.9,
+    16.9,
+    42.55,
+    3.4
+   ],
+   [
+    -18.9,
+    16.9,
+    42.55,
+    3.4
+   ]
+  ],
+  "kind": "spire"
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-dome-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

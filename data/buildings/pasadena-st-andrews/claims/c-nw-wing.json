@@ -1,16 +1,18 @@
 {
   "id": "c-nw-wing",
-  "attribute": "north-west wing.outline",
-  "value": "13 m by 23 m, eaves 8.3 m, ridge 10.8 m",
+  "attribute": "nw_wing.size_m",
+  "value": "13.1 by 22.6, ridge 11.9 and a lower north end at 10.6, square chimney",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
     "lidar_2016",
-    "la_county"
+    "socal_sw_2024",
+    "air_1938",
+    "air_1944"
   ],
   "locator": null,
-  "method": "measured from the 2016 laser scan; straight edges repeat within about 3 cm, walls under an eave within about 30 cm",
+  "method": "measured from the laser scan; two amber lattice windows on its east side show in photos, the rest are drawn to match",
   "derived_from": [],
-  "note": ""
+  "note": "It is on the 1938 aerial photo; the year it was built was not found"
 }

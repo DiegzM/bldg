@@ -1,0 +1,24 @@
+{
+  "id": "chs_5865",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_the_quadrangle_of_Mission_San_Juan_Capistrano_from_the_north,_Orange_County,_California,_ca.1900_(CHS-5865).jpg",
+  "title": "CHS photo 5865: patio from the north",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "30728a67e8492adaf3ce969741193ce0c501225c297c9f68e4059f35f7b8c078",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 190,
+    "shows": "north arcade, chapel arcade, south range",
+    "approximate": true
+  }
+}

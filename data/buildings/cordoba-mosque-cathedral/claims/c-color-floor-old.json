@@ -1,0 +1,15 @@
+{
+  "id": "c-color-floor-old",
+  "attribute": "color.floor",
+  "value": "#98856f",
+  "valid_from": 786,
+  "valid_to": 1900,
+  "level": "guessed",
+  "sources": [
+    "hall_old"
+  ],
+  "locator": null,
+  "method": "gray-brown paving on the hand-tinted photo of about 1890; the same tone is used back to 786, where the floor was mortar on beaten earth",
+  "derived_from": [],
+  "note": ""
+}

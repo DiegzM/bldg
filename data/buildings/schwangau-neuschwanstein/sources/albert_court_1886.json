@@ -1,0 +1,24 @@
+{
+  "id": "albert_court_1886",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_-_Blick_in_den_oberen_Schlosshof.jpg",
+  "title": "Josef Albert: the upper courtyard as a building site, 1886",
+  "kind": "photo",
+  "note": "Knights House finished, Square Tower faced up to its corbels, timber trestles over the place of the chapel and the Bower.",
+  "date": "1886",
+  "date_basis": "date on the file page",
+  "author": "Josef Albert",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5577,
+    "lon": 10.75,
+    "heading_deg": 250,
+    "shows": "east gable and Knights House from the east",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "db4df3afe917eadfa3b49849205a931f17fb55a6f1e4a7df0150b88ecc24263c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

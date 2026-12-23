@@ -1,0 +1,202 @@
+{
+  "source": "loc_photochrom",
+  "size_px": [
+    1280,
+    908
+  ],
+  "points": [
+    {
+      "px": [
+        827.0,
+        283.0
+      ],
+      "at": [
+        53.9,
+        6.6,
+        28.396
+      ],
+      "what": "tower F south-east corner"
+    },
+    {
+      "px": [
+        898.0,
+        278.0
+      ],
+      "at": [
+        53.9,
+        17.5,
+        28.396
+      ],
+      "what": "tower F north-east corner"
+    },
+    {
+      "px": [
+        861.0,
+        193.0
+      ],
+      "at": [
+        48.2,
+        11.9,
+        41.7
+      ],
+      "what": "tower F roof tip"
+    },
+    {
+      "px": [
+        760.0,
+        249.0
+      ],
+      "at": [
+        0.0,
+        0.0,
+        39.0
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        798.0,
+        313.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        26.485
+      ],
+      "what": "palas turret NE crown"
+    },
+    {
+      "px": [
+        720.0,
+        313.0
+      ],
+      "at": [
+        0.6,
+        -8.3,
+        26.485
+      ],
+      "what": "palas turret SE crown"
+    },
+    {
+      "px": [
+        697.0,
+        217.0
+      ],
+      "at": [
+        -30.4,
+        -10.5,
+        48.559
+      ],
+      "what": "south tower tip"
+    },
+    {
+      "px": [
+        696.0,
+        266.0
+      ],
+      "at": [
+        -30.4,
+        -10.5,
+        38.778
+      ],
+      "what": "south tower crown"
+    },
+    {
+      "px": [
+        795.0,
+        145.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        65.057
+      ],
+      "what": "stair tower cone tip"
+    },
+    {
+      "px": [
+        796.0,
+        197.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        53.78
+      ],
+      "what": "stair tower cone foot"
+    },
+    {
+      "px": [
+        796.0,
+        207.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        51.678
+      ],
+      "what": "stair tower gallery 2"
+    },
+    {
+      "px": [
+        797.0,
+        256.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        41.325
+      ],
+      "what": "stair tower gallery 1"
+    },
+    {
+      "px": [
+        920.0,
+        367.0
+      ],
+      "at": [
+        75.8,
+        15.8,
+        13.483
+      ],
+      "what": "gate turret NE tip"
+    },
+    {
+      "px": [
+        679.0,
+        365.0
+      ],
+      "at": [
+        76.1,
+        -18.3,
+        13.784
+      ],
+      "what": "gate turret SE tip"
+    },
+    {
+      "px": [
+        801.0,
+        363.0
+      ],
+      "at": [
+        76.4,
+        -1.3,
+        13.991
+      ],
+      "what": "gate gable top"
+    },
+    {
+      "px": [
+        801.0,
+        516.0
+      ],
+      "at": [
+        78.0,
+        -1.3,
+        -8.4
+      ],
+      "what": "gate threshold"
+    }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Neuschwanstein_Castle_LOC_print.jpg/1280px-Neuschwanstein_Castle_LOC_print.jpg"
+}

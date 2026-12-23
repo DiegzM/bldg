@@ -1,0 +1,24 @@
+{
+  "id": "board_plan",
+  "url": "https://commons.wikimedia.org/wiki/File:NeuSchwanstein_3.JPG",
+  "title": "Information board in the courtyard: plan with the keep outline",
+  "kind": "photo",
+  "note": "Text on the parts finished in 1886 and on the outline of the keep in the paving.",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.55765,
+    "lon": 10.7499,
+    "heading_deg": 270,
+    "shows": "board in the upper court",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "880acc553ebe9d59b27c1d494cdbbe2edba5667d9cb6dc928d1dcb86e1689da2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "date": "2005-08-06",
+  "date_basis": "EXIF data of the file",
+  "author": "Böhringer Friedrich"
+}

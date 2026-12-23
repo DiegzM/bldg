@@ -1,0 +1,16 @@
+{
+  "id": "c-built-80",
+  "attribute": "built",
+  "value": "begun about 70 to 72 under Vespasian, opened by Titus in 80",
+  "level": "documented",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "tcn_chronology"
+  ],
+  "locator": "history sections",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

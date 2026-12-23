@@ -1,0 +1,191 @@
+{
+  "source": "sebah_west",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Mosque_de_Ste._Sophie%2C_Ste._Irene_%28...%29_-_S%C3%A9bah_%26_Joaillier._LCCN2003680780.jpg",
+  "size_px": [
+    1024,
+    807
+  ],
+  "points": [
+    {
+      "px": [
+        710,
+        198
+      ],
+      "at": [
+        -0.6,
+        0.04,
+        62.94
+      ],
+      "what": "finial tip"
+    },
+    {
+      "px": [
+        600,
+        127
+      ],
+      "at": [
+        -53.1,
+        35.48,
+        71.36
+      ],
+      "what": "NW tip"
+    },
+    {
+      "px": [
+        600,
+        181
+      ],
+      "at": [
+        -55.4,
+        35.35,
+        59.62
+      ],
+      "what": "NW cone foot"
+    },
+    {
+      "px": [
+        600,
+        217
+      ],
+      "at": [
+        -56.39,
+        35.3,
+        51.71
+      ],
+      "what": "NW balcony"
+    },
+    {
+      "px": [
+        560,
+        204
+      ],
+      "at": [
+        52.8,
+        37.89,
+        71.27
+      ],
+      "what": "NE tip"
+    },
+    {
+      "px": [
+        560,
+        262
+      ],
+      "at": [
+        49.5,
+        37.73,
+        51.79
+      ],
+      "what": "NE balcony"
+    },
+    {
+      "px": [
+        795,
+        208
+      ],
+      "at": [
+        44.9,
+        -33.76,
+        68.17
+      ],
+      "what": "SE tip"
+    },
+    {
+      "px": [
+        889,
+        127
+      ],
+      "at": [
+        -52.89,
+        -33.64,
+        71.36
+      ],
+      "what": "SW tip"
+    },
+    {
+      "px": [
+        889,
+        180
+      ],
+      "at": [
+        -55.15,
+        -33.21,
+        59.62
+      ],
+      "what": "SW cone foot"
+    },
+    {
+      "px": [
+        889,
+        217
+      ],
+      "at": [
+        -56.13,
+        -33.02,
+        51.72
+      ],
+      "what": "SW balcony"
+    },
+    {
+      "px": [
+        889,
+        302
+      ],
+      "at": [
+        -55.55,
+        -33.13,
+        31.58
+      ],
+      "what": "SW ring"
+    },
+    {
+      "px": [
+        600,
+        301
+      ],
+      "at": [
+        -55.8,
+        35.33,
+        31.58
+      ],
+      "what": "NW ring"
+    },
+    {
+      "px": [
+        737,
+        299
+      ],
+      "at": [
+        -39.9,
+        0.04,
+        30.4
+      ],
+      "what": "west window crown"
+    },
+    {
+      "px": [
+        697,
+        287
+      ],
+      "at": [
+        -37.9,
+        10.06,
+        35.07
+      ],
+      "what": "stair turret N"
+    },
+    {
+      "px": [
+        777,
+        290
+      ],
+      "at": [
+        -37.89,
+        -9.81,
+        35.07
+      ],
+      "what": "stair turret S"
+    }
+  ],
+  "note": "Points on the axis of a minaret or turret, or in a window, are moved toward the camera along the line of sight."
+}

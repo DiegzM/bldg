@@ -1,0 +1,37 @@
+{
+  "id": "athena",
+  "name": "Gold and ivory Athena",
+  "generator": "parth_athena",
+  "params": {
+    "x": 37.4,
+    "y": 15.4445,
+    "z": 3.88,
+    "base": [
+      3.2,
+      7.2
+    ],
+    "base_height": 0.06,
+    "height": 9.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -438,
+  "valid_to": 267,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-statue",
+    "c-statue-base",
+    "c-statue-height",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "note": "A plain stand-in: the statue is lost."
+}

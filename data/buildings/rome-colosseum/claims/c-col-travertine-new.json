@@ -1,0 +1,15 @@
+{
+  "id": "c-col-travertine-new",
+  "attribute": "color.travertine_new",
+  "value": "#ddd3c0",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_north2_2021"
+  ],
+  "locator": null,
+  "method": "New travertine is paler than the cleaned wall; lightened from the sunlit wall in the photo.",
+  "derived_from": [],
+  "note": ""
+}

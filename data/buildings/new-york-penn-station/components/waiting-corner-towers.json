@@ -1,0 +1,96 @@
+{
+  "id": "waiting-corner-towers",
+  "name": "Waiting room corner piers",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        99.105,
+        15.705,
+        -5.1,
+        103.9,
+        21.7,
+        22.02
+      ],
+      [
+        99.105,
+        15.705,
+        22.02,
+        103.9,
+        23.2,
+        37.6
+      ],
+      [
+        99.105,
+        105.9,
+        -5.1,
+        103.9,
+        111.895,
+        22.02
+      ],
+      [
+        99.105,
+        104.4,
+        22.02,
+        103.9,
+        111.895,
+        37.6
+      ],
+      [
+        126.6,
+        15.705,
+        -5.1,
+        131.395,
+        21.7,
+        22.02
+      ],
+      [
+        126.6,
+        15.705,
+        22.02,
+        131.395,
+        23.2,
+        37.6
+      ],
+      [
+        126.6,
+        105.9,
+        -5.1,
+        131.395,
+        111.895,
+        22.02
+      ],
+      [
+        126.6,
+        104.4,
+        22.02,
+        131.395,
+        111.895,
+        37.6
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-ends",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

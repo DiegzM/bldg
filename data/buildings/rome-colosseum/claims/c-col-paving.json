@@ -1,0 +1,15 @@
+{
+  "id": "c-col-paving",
+  "attribute": "color.paving",
+  "value": "#b9ae9c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "esri_aerial"
+  ],
+  "locator": null,
+  "method": "Pale travertine in the satellite picture, darkened a little.",
+  "derived_from": [],
+  "note": ""
+}

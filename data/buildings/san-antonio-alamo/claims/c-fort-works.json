@@ -1,0 +1,18 @@
+{
+  "id": "c-fort-works",
+  "attribute": "fort.other_works",
+  "value": "earth facing and guns at the north wall, an earthwork before the gate, a palisade from the church to the Low Barrack",
+  "valid_from": 1835,
+  "valid_to": 1837,
+  "level": "inferred",
+  "sources": [
+    "sanchez_navarro_1836",
+    "labastida_1836",
+    "habs_record",
+    "thc_low_barrack"
+  ],
+  "locator": "plans of 1836",
+  "method": "Places from the two Mexican plans; drawn as plain masses with rounded sizes. Three plans of 1836 differ in the number and places of guns, so no guns are drawn.",
+  "derived_from": [],
+  "note": ""
+}

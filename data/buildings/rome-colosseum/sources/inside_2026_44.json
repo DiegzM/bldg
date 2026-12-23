@@ -1,0 +1,25 @@
+{
+  "id": "inside_2026_44",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Interior_of_the_Colosseum_44.jpg",
+  "title": "Colosseum in September 2026: top storey from inside",
+  "kind": "photo",
+  "note": "Brick inner face of the top storey with square windows.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page of the same set",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "99c7dcc455f2ffd701a974182c900d9cda5d6cbf4fbc06329d595fae3a6dab18",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89,
+    "lon": 12.4925,
+    "heading_deg": 20,
+    "shows": "top storey from inside",
+    "approximate": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "bower_bay",
+  "name": "Bower: many-sided bay over the gorge",
+  "generator": "nsw_tower",
+  "params": {
+    "x": 13.1,
+    "y": -20.6,
+    "sides": 8,
+    "turn": 22.5,
+    "profile": [
+      [
+        3.3,
+        0
+      ],
+      [
+        3.25,
+        13.2
+      ]
+    ],
+    "belts": [
+      [
+        4.6,
+        0.26,
+        0.12,
+        3.25
+      ],
+      [
+        9.0,
+        0.26,
+        0.12,
+        3.25
+      ]
+    ],
+    "windows": [
+      {
+        "z": 10.2,
+        "h": 2.0,
+        "w": 0.6,
+        "n": 2,
+        "gap": 0.2,
+        "angles": [
+          -90,
+          -45,
+          -135
+        ],
+        "r": 3.25,
+        "frame": [
+          0.12,
+          0.05
+        ]
+      },
+      {
+        "z": 5.7,
+        "h": 2.0,
+        "w": 0.6,
+        "n": 2,
+        "gap": 0.2,
+        "angles": [
+          -90,
+          -45,
+          -135
+        ],
+        "r": 3.25,
+        "frame": [
+          0.12,
+          0.05
+        ]
+      },
+      {
+        "z": 1.2999999999999998,
+        "h": 2.0,
+        "w": 0.6,
+        "n": 2,
+        "gap": 0.2,
+        "angles": [
+          -90,
+          -45,
+          -135
+        ],
+        "r": 3.25,
+        "frame": [
+          0.12,
+          0.05
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-windows-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

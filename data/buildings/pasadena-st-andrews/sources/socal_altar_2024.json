@@ -1,0 +1,25 @@
+{
+  "id": "socal_altar_2024",
+  "url": "https://socallandmarks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/StA10.jpg",
+  "title": "SoCal Landmarks 2024: the altar canopy and apse",
+  "kind": "photo",
+  "note": "Canopy, apse wall and paintings close up. From the page socallandmarks.com/index.php/2024/11/10/st-andrew-church/.",
+  "date": "2024",
+  "date_basis": "copyright line on the picture; page posted 10 Nov 2024",
+  "author": "John Bare",
+  "publisher": "SoCal Landmarks",
+  "archive_url": null,
+  "sha256": "0426f195a42cae9cd881c7c9e8dccb27a15be1ad86806db68e60119f471aea41",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149464,
+    "heading_deg": 270,
+    "shows": "inside, sanctuary and apse",
+    "approximate": true
+  }
+}

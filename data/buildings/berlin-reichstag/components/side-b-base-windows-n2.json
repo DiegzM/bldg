@@ -1,0 +1,78 @@
+{
+ "id": "side-b-base-windows-n2",
+ "name": "Wing basement windows, north, west half",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0.0,
+     -0.4
+    ],
+    "b": [
+     17.6,
+     -0.4
+    ],
+    "openings": [
+     {
+      "at": 2.3,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     },
+     {
+      "at": 8.0,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     },
+     {
+      "at": 14.0,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim"
+ },
+ "position": [
+  -64.9,
+  -9.0,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": 1943,
+ "claims": [
+  "c-south-front",
+  "c-built",
+  "c-bricked",
+  "c-color-sash"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-sash"
+ },
+ "note": ""
+}

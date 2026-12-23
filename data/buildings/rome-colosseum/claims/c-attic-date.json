@@ -1,0 +1,17 @@
+{
+  "id": "c-attic-date",
+  "attribute": "built.top_storey",
+  "value": "the windowed top storey, the colonnade and the walls under the arena were added under Domitian, drawn from 90",
+  "level": "inferred",
+  "valid_from": 90,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "tcn_underground",
+    "tcn_chronology"
+  ],
+  "locator": null,
+  "method": "The sources give Domitian (81 to 96), about ten years after the opening. How much of the top storey stood at the opening is disputed: coins of Titus already show it. Drawn from 90.",
+  "derived_from": [],
+  "note": ""
+}

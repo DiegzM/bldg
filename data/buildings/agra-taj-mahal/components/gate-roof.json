@@ -1,0 +1,47 @@
+{
+ "id": "gate-roof",
+ "name": "Great gate, roof",
+ "generator": "tajm_slab",
+ "params": {
+  "outline": [
+   [
+    -18.2,
+    -16.9
+   ],
+   [
+    18.2,
+    -16.9
+   ],
+   [
+    18.2,
+    16.9
+   ],
+   [
+    -18.2,
+    16.9
+   ]
+  ],
+  "z0": 14.95,
+  "z1": 15.25,
+  "sides": false
+ },
+ "position": [
+  0,
+  -368.6,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-gate",
+  "c-gate",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

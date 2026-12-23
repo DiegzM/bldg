@@ -1,0 +1,16 @@
+{
+  "id": "c-built-3",
+  "attribute": "built",
+  "value": "ridge raised 1705, dedicated 1709",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bunka_156975",
+    "temple_history"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

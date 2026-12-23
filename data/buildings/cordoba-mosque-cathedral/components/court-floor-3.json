@@ -1,0 +1,29 @@
+{
+  "id": "court-floor-3",
+  "name": "Paving of the courtyard and its galleries",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        36.46,
+        0.06,
+        86.65,
+        59.15
+      ]
+    ],
+    "z": -0.12,
+    "rim": false,
+    "tone": "#a89c88"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-court-3",
+    "c-court-floor"
+  ]
+}

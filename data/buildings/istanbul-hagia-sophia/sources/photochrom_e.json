@@ -1,0 +1,44 @@
+{
+  "id": "photochrom_e",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_mosque_and_Ahmed_III_fountain,_Constantinople,_Turkey,_ca._1896.jpg",
+  "title": "Color print of the east side with the fountain, about 1896",
+  "kind": "photo",
+  "note": "Bands on the half dome, bema and apse; sloping grey stone buttresses on both sides of the apse, plain brick low down.",
+  "date": "1890/1905",
+  "date_basis": "range in the Library of Congress record",
+  "author": "Photochrom Zürich",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "01db8f94762cfa463259e43fa376c5c3fbf63974dc6acb3984f20ea5d7849122",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0078,
+    "lon": 28.9821,
+    "heading_deg": 310,
+    "shows": "east end and the fountain of Ahmed III",
+    "approximate": true,
+    "model": {
+      "at": [
+        132.287,
+        22.944,
+        10.234
+      ],
+      "look": [
+        12.548,
+        8.731,
+        42.441
+      ],
+      "fov": 40.06,
+      "size_px": [
+        1280,
+        927
+      ],
+      "residual_px": 13.0,
+      "quality": "rough"
+    }
+  }
+}

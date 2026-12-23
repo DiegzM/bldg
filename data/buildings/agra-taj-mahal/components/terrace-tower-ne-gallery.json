@@ -1,0 +1,40 @@
+{
+ "id": "terrace-tower-ne-gallery",
+ "name": "Corner tower of the terrace, ne, colonnade",
+ "generator": "tajm_kiosk",
+ "params": {
+  "r": 7.0355,
+  "h": 4.63,
+  "spring": 2.6,
+  "apex": 3.35,
+  "w": 1.5,
+  "per": 3,
+  "t": 0.3,
+  "lobes": 7,
+  "n": 8,
+  "eave": {
+   "out": 0.55,
+   "drop": -0.2,
+   "t": 0.12
+  }
+ },
+ "position": [
+  147,
+  53,
+  5.32
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-towers",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

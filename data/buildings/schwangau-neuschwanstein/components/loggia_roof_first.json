@@ -1,0 +1,57 @@
+{
+  "id": "loggia_roof_first",
+  "name": "West loggia: roof, first sheets",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        -55.387,
+        0.588
+      ],
+      [
+        -58.815,
+        -0.116
+      ],
+      [
+        -56.503,
+        -11.381
+      ],
+      [
+        -53.074,
+        -10.677
+      ]
+    ],
+    "ridge": [
+      [
+        -56.371,
+        -2.574
+      ],
+      [
+        -55.225,
+        -8.158
+      ]
+    ],
+    "z": 18.95,
+    "top": 20.3,
+    "over": 0.05
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof-1880"
+  },
+  "claims": [
+    "c-balcony",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof-1880"
+  ],
+  "valid_to": 1950
+}

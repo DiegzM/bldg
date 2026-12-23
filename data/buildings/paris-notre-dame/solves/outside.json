@@ -1,0 +1,804 @@
+{
+  "unknowns": {
+    "cock": {
+      "start": 96,
+      "min": 80,
+      "max": 110
+    },
+    "ball": {
+      "start": 92,
+      "min": 75,
+      "max": 105
+    },
+    "tower": {
+      "start": 69,
+      "min": 55,
+      "max": 80
+    },
+    "cap": 70,
+    "inset": {
+      "start": 1,
+      "min": 0,
+      "max": 3
+    },
+    "ridge_end": {
+      "start": 109,
+      "min": 104,
+      "max": 114
+    },
+    "ridge": 44,
+    "apse": {
+      "start": 108.9,
+      "min": 104,
+      "max": 116
+    },
+    "gable": 46,
+    "pinnacle": 51,
+    "rose": {
+      "start": 25.9,
+      "near": [
+        25.9,
+        0.3
+      ],
+      "what": "plate n94 of the 1853 book: sets the height datum, because trees and fences hide the foot of the walls in the side views"
+    },
+    "gable_rose": 38.7,
+    "west_rose": 27.9,
+    "kings_foot": 16,
+    "colonnade": 36.7,
+    "parapet": 35.5,
+    "posts": 34
+  },
+  "points": {
+    "cock tip": [
+      71.1,
+      0,
+      "cock"
+    ],
+    "spire ball": [
+      71.1,
+      0,
+      "ball"
+    ],
+    "S tower SW": [
+      "3.2+inset",
+      "-21.8+inset",
+      "tower"
+    ],
+    "S tower SE": [
+      "18.2-inset",
+      "-21.8+inset",
+      "tower"
+    ],
+    "S tower NE": [
+      "18.2-inset",
+      "-5.9-inset",
+      "tower"
+    ],
+    "S tower NW": [
+      "3.2+inset",
+      "-5.9-inset",
+      "tower"
+    ],
+    "N tower SW": [
+      "3.2+inset",
+      "5.4+inset",
+      "tower"
+    ],
+    "N tower SE": [
+      "18.2-inset",
+      "5.4+inset",
+      "tower"
+    ],
+    "N tower NE": [
+      "18.2-inset",
+      "22.2-inset",
+      "tower"
+    ],
+    "N tower NW": [
+      "3.2+inset",
+      "22.2-inset",
+      "tower"
+    ],
+    "N cap": [
+      5.5,
+      19.2,
+      "cap"
+    ],
+    "S cap": [
+      5.5,
+      -19.1,
+      "cap"
+    ],
+    "ridge east end": [
+      "ridge_end",
+      0,
+      "ridge"
+    ],
+    "main ridge": [
+      null,
+      0,
+      "ridge"
+    ],
+    "south gable apex": [
+      71.3,
+      -25.6,
+      "gable"
+    ],
+    "SW pinnacle": [
+      63.4,
+      -25,
+      "pinnacle"
+    ],
+    "SE pinnacle": [
+      79.2,
+      -25,
+      "pinnacle"
+    ],
+    "NE pinnacle": [
+      79.2,
+      25,
+      "pinnacle"
+    ],
+    "south rose": [
+      71.3,
+      -26,
+      "rose"
+    ],
+    "south gable rose": [
+      71.3,
+      -25.8,
+      "gable_rose"
+    ],
+    "west rose": [
+      2.6,
+      0,
+      "west_rose"
+    ],
+    "kings foot": [
+      1,
+      null,
+      "kings_foot"
+    ],
+    "colonnade foot": [
+      1,
+      null,
+      "colonnade"
+    ],
+    "middle sill": [
+      3,
+      0,
+      0
+    ],
+    "apse edge from SE": [
+      "apse+8.6",
+      2.26,
+      "posts"
+    ],
+    "apse edge from SW": [
+      "apse+6.5",
+      -6,
+      "posts"
+    ],
+    "parapet south": [
+      null,
+      -8.6,
+      "parapet"
+    ],
+    "wall post x 28.1": [
+      28.1,
+      -8.6,
+      "posts"
+    ],
+    "wall post x 34.2": [
+      34.2,
+      -8.6,
+      "posts"
+    ],
+    "wall post x 39.9": [
+      39.9,
+      -8.6,
+      "posts"
+    ],
+    "wall post x 45.6": [
+      45.6,
+      -8.6,
+      "posts"
+    ],
+    "wall post x 51.2": [
+      51.2,
+      -8.6,
+      "posts"
+    ],
+    "wall post x 56.9": [
+      56.9,
+      -8.6,
+      "posts"
+    ],
+    "wall post x 86.7": [
+      86.7,
+      -8.4,
+      "posts"
+    ],
+    "wall post x 92.2": [
+      92.2,
+      -8.4,
+      "posts"
+    ],
+    "wall post x 97.8": [
+      97.8,
+      -8.4,
+      "posts"
+    ],
+    "wall post x 103.3": [
+      103.3,
+      -8.4,
+      "posts"
+    ],
+    "wall post x 108.9": [
+      108.9,
+      -8.4,
+      "posts"
+    ]
+  },
+  "photos": {
+    "loc_south": {
+      "size_px": [
+        1024,
+        666
+      ],
+      "px": {
+        "spire ball": [
+          494,
+          62
+        ],
+        "cock tip": [
+          494,
+          34
+        ],
+        "S tower SW": [
+          105,
+          248
+        ],
+        "S tower SE": [
+          157,
+          235
+        ],
+        "S tower NE": [
+          211,
+          253
+        ],
+        "SW pinnacle": [
+          363,
+          260
+        ],
+        "SE pinnacle": [
+          457,
+          238
+        ],
+        "south rose": [
+          403,
+          427
+        ],
+        "south gable rose": [
+          404,
+          338
+        ],
+        "ridge east end": [
+          753,
+          298
+        ],
+        "main ridge": [
+          [
+            540,
+            331
+          ]
+        ],
+        "apse edge from SE": [
+          814,
+          371
+        ],
+        "wall post x 86.7": [
+          559,
+          395
+        ],
+        "wall post x 92.2": [
+          598,
+          390
+        ],
+        "wall post x 97.8": [
+          639,
+          383.5
+        ],
+        "wall post x 103.3": [
+          681,
+          378
+        ],
+        "wall post x 108.9": [
+          724,
+          372
+        ]
+      },
+      "level": true
+    },
+    "fl_west_2025": {
+      "size_px": [
+        713,
+        1024
+      ],
+      "px": {
+        "cock tip": [
+          357,
+          144
+        ],
+        "N tower NW": [
+          130,
+          68
+        ],
+        "N tower SW": [
+          291,
+          68
+        ],
+        "S tower NW": [
+          438,
+          75
+        ],
+        "S tower SW": [
+          583,
+          75
+        ],
+        "west rose": [
+          362,
+          496
+        ],
+        "kings foot": [
+          [
+            250,
+            617
+          ],
+          [
+            480,
+            617
+          ]
+        ],
+        "middle sill": [
+          361,
+          800
+        ],
+        "N cap": [
+          153,
+          33
+        ],
+        "S cap": [
+          560,
+          38
+        ],
+        "colonnade foot": [
+          [
+            362,
+            405
+          ]
+        ]
+      },
+      "level": true
+    },
+    "loc_baldus_west": {
+      "size_px": [
+        821,
+        1024
+      ],
+      "px": {
+        "spire ball": [
+          452,
+          103
+        ],
+        "N tower NW": [
+          205,
+          113
+        ],
+        "N tower SW": [
+          356,
+          113
+        ],
+        "S tower NW": [
+          492,
+          115
+        ],
+        "S tower SW": [
+          633,
+          115
+        ],
+        "west rose": [
+          422,
+          513
+        ],
+        "kings foot": [
+          [
+            300,
+            636
+          ],
+          [
+            540,
+            636
+          ]
+        ],
+        "middle sill": [
+          420,
+          801
+        ],
+        "N cap": [
+          231,
+          77
+        ],
+        "S cap": [
+          611,
+          77
+        ],
+        "colonnade foot": [
+          [
+            422,
+            434
+          ]
+        ]
+      },
+      "level": true
+    },
+    "fl_apse_2013": {
+      "size_px": [
+        1024,
+        769
+      ],
+      "px": {
+        "ridge east end": [
+          545,
+          268
+        ],
+        "S tower SE": [
+          296,
+          334
+        ],
+        "S tower NE": [
+          422,
+          334
+        ],
+        "N tower NE": [
+          694,
+          330
+        ],
+        "SE pinnacle": [
+          189,
+          310
+        ]
+      }
+    },
+    "loc_baldus_apse": {
+      "size_px": [
+        640,
+        556
+      ],
+      "px": {
+        "spire ball": [
+          343,
+          43
+        ],
+        "cock tip": [
+          343,
+          17
+        ],
+        "S tower SE": [
+          198,
+          157
+        ],
+        "S tower NE": [
+          242,
+          160
+        ],
+        "N tower SE": [
+          288,
+          163
+        ],
+        "ridge east end": [
+          414,
+          196
+        ],
+        "SE pinnacle": [
+          260,
+          182
+        ],
+        "main ridge": [
+          [
+            360,
+            215
+          ]
+        ]
+      },
+      "level": true
+    },
+    "loc_southwest": {
+      "size_px": [
+        1024,
+        675
+      ],
+      "px": {
+        "S tower SW": [
+          258,
+          47
+        ],
+        "S tower SE": [
+          349,
+          65
+        ],
+        "ridge east end": [
+          823,
+          344
+        ],
+        "main ridge": [
+          [
+            400,
+            291
+          ],
+          [
+            550,
+            306
+          ]
+        ],
+        "SW pinnacle": [
+          690,
+          237
+        ],
+        "SE pinnacle": [
+          775,
+          250
+        ],
+        "south gable apex": [
+          738,
+          275
+        ],
+        "south rose": [
+          741,
+          406
+        ],
+        "south gable rose": [
+          738,
+          322
+        ],
+        "parapet south": [
+          [
+            400,
+            351
+          ],
+          [
+            550,
+            364
+          ]
+        ],
+        "apse edge from SW": [
+          865,
+          403
+        ],
+        "wall post x 28.1": [
+          407,
+          361
+        ],
+        "wall post x 34.2": [
+          448,
+          366
+        ],
+        "wall post x 39.9": [
+          485,
+          369.5
+        ],
+        "wall post x 45.6": [
+          521,
+          373
+        ],
+        "wall post x 51.2": [
+          556,
+          376
+        ],
+        "wall post x 56.9": [
+          588,
+          378
+        ]
+      },
+      "level": true
+    },
+    "loc_abside_1900": {
+      "size_px": [
+        1024,
+        669
+      ],
+      "px": {
+        "spire ball": [
+          499,
+          63
+        ],
+        "cock tip": [
+          499,
+          45
+        ],
+        "S tower SE": [
+          178,
+          198
+        ],
+        "S tower NE": [
+          230,
+          220
+        ],
+        "N tower SE": [
+          277,
+          247
+        ],
+        "N tower NE": [
+          322,
+          265
+        ],
+        "SW pinnacle": [
+          393,
+          231
+        ],
+        "SE pinnacle": [
+          485,
+          223
+        ],
+        "south gable apex": [
+          434,
+          252
+        ],
+        "south rose": [
+          438,
+          380
+        ],
+        "south gable rose": [
+          438,
+          297
+        ],
+        "ridge east end": [
+          734,
+          268
+        ],
+        "main ridge": [
+          [
+            540,
+            298
+          ],
+          [
+            630,
+            285
+          ]
+        ]
+      },
+      "level": true
+    },
+    "loc_color_1950": {
+      "size_px": [
+        1024,
+        717
+      ],
+      "px": {
+        "spire ball": [
+          594,
+          57
+        ],
+        "S tower SE": [
+          380,
+          187
+        ],
+        "S tower SW": [
+          345,
+          199
+        ],
+        "S tower NE": [
+          408,
+          198
+        ],
+        "N tower SE": [
+          444,
+          211
+        ],
+        "N tower NE": [
+          471,
+          222
+        ],
+        "SW pinnacle": [
+          504,
+          195
+        ],
+        "SE pinnacle": [
+          567,
+          171
+        ],
+        "south gable apex": [
+          531,
+          202
+        ],
+        "south rose": [
+          530,
+          296
+        ],
+        "south gable rose": [
+          533,
+          238
+        ],
+        "ridge east end": [
+          780,
+          195
+        ]
+      },
+      "level": true
+    },
+    "fl_southwest": {
+      "size_px": [
+        948,
+        635
+      ],
+      "px": {
+        "cock tip": [
+          632,
+          60
+        ],
+        "spire ball": [
+          632,
+          93
+        ],
+        "S cap": [
+          270,
+          44
+        ],
+        "S tower SE": [
+          357,
+          83
+        ],
+        "main ridge": [
+          [
+            400,
+            303
+          ],
+          [
+            550,
+            320
+          ]
+        ],
+        "ridge east end": [
+          829,
+          361
+        ],
+        "SW pinnacle": [
+          690,
+          252
+        ],
+        "SE pinnacle": [
+          776,
+          268
+        ],
+        "south gable apex": [
+          741,
+          290
+        ],
+        "south rose": [
+          748,
+          424
+        ],
+        "south gable rose": [
+          744,
+          333
+        ],
+        "parapet south": [
+          [
+            400,
+            364
+          ],
+          [
+            600,
+            384
+          ]
+        ]
+      }
+    }
+  },
+  "check": [
+    "loc_color_1950",
+    "fl_southwest"
+  ],
+  "note": "Plan places (x, y) come from the 1853 plan checked with the OpenStreetMap outline; every height is left open and found by the photos. Tower 66.0 here against 67.1 and 67.7 m over the floor on two plates: the model uses 67.3 (the published 69 m counts from the old square). Ridge end 111.5 here, 109.6 on the section of 1853: the model uses 111. Holding the ridge end at 109.3 raises the misfit from 479 to 542 and the held-back photo's median error from 0.86 to 1.09 m."
+}

@@ -1,0 +1,61 @@
+{
+  "id": "side-long-pilasters-n",
+  "name": "Long wall over the drive: pilasters, north",
+  "generator": "pnyc_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          69.0,
+          0
+        ],
+        "at": [
+          53.3,
+          48.81,
+          44.32,
+          39.83,
+          35.34,
+          30.85,
+          26.36,
+          21.87,
+          17.38,
+          12.89,
+          8.4,
+          3.91
+        ]
+      }
+    ],
+    "z0": 0.95,
+    "z1": 11.55,
+    "width": 1.45,
+    "out": 0.5
+  },
+  "position": [
+    218.0,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-sides",
+    "c-order",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

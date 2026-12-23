@@ -1,0 +1,31 @@
+{
+  "id": "chapel-chimney",
+  "name": "Chapel chimney",
+  "generator": "lattice_chimney",
+  "params": {
+    "size": [
+      1.05,
+      0.8
+    ],
+    "height": 1.75
+  },
+  "position": [
+    -17.61,
+    111.295,
+    8.55
+  ],
+  "valid_from": 1922,
+  "valid_to": null,
+  "rotation_deg": -2.4,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-chapel-chimney",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

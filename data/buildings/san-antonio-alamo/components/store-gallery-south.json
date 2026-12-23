@@ -1,0 +1,43 @@
+{
+  "id": "store-gallery-south",
+  "name": "Store: south gallery",
+  "generator": "ala_gallery",
+  "params": {
+    "length": 29.13,
+    "depth": 2.5900000000000003,
+    "floors": [
+      0.112,
+      3.392
+    ],
+    "eave": 6.292,
+    "high": 6.322,
+    "posts": 10,
+    "over": 0.03,
+    "ends": [
+      false,
+      true
+    ],
+    "foot": -0.7
+  },
+  "position": [
+    0.508,
+    -19.494,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-grenet-store",
+    "c-store-size",
+    "c-store-gone",
+    "finish-wood",
+    "color-store"
+  ]
+}

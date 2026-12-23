@@ -1,0 +1,15 @@
+{
+  "id": "c-color-statues",
+  "attribute": "color.statues",
+  "value": "#7f9e90",
+  "level": "inferred",
+  "valid_from": 1859,
+  "valid_to": 2019,
+  "sources": [
+    "fl_apse_2013"
+  ],
+  "locator": null,
+  "method": "green weathered copper, as seen on the roof valleys",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,106 @@
+{
+  "id": "north_tower_mid",
+  "name": "North stair tower: shaft up to the first gallery",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -37.3,
+    "y": 11.05,
+    "sides": 8,
+    "turn": 22.5,
+    "profile": [
+      [
+        5.09,
+        14.3
+      ],
+      [
+        5.09,
+        30.8
+      ],
+      [
+        4.55,
+        31.2
+      ],
+      [
+        4.5,
+        38.4
+      ]
+    ],
+    "belts": [
+      [
+        14.4,
+        0.3,
+        0.14,
+        5.0
+      ],
+      [
+        30.7,
+        0.35,
+        0.18,
+        5.0
+      ]
+    ],
+    "windows": [
+      {
+        "z": 16.0,
+        "h": 1.8,
+        "w": 0.7,
+        "angles": [
+          90
+        ],
+        "r": 5.09
+      },
+      {
+        "z": 20.6,
+        "h": 2.0,
+        "w": 0.65,
+        "n": 2,
+        "gap": 0.2,
+        "angles": [
+          45,
+          90,
+          135
+        ],
+        "r": 5.09
+      },
+      {
+        "z": 25.6,
+        "h": 1.8,
+        "w": 0.7,
+        "angles": [
+          90,
+          0
+        ],
+        "r": 5.09
+      },
+      {
+        "z": 33.6,
+        "h": 1.8,
+        "w": 0.7,
+        "angles": [
+          90,
+          180
+        ],
+        "r": 4.52
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "north_tower_shell"
+}

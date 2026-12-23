@@ -1,0 +1,44 @@
+{
+ "id": "main-quoins",
+ "name": "Corner stones",
+ "generator": "ihall_quoins",
+ "params": {
+  "corners": [
+   [
+    0,
+    13.564,
+    1,
+    -1
+   ],
+   [
+    32.576,
+    13.564,
+    -1,
+    -1
+   ]
+  ],
+  "z0": 1.42,
+  "z1": 11.9,
+  "course": 0.34,
+  "long": 0.55,
+  "short": 0.35
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-front-trim",
+  "finish-quoins",
+  "c-color-quoins"
+ ],
+ "finish": {
+  "claim": "finish-quoins"
+ },
+ "color": {
+  "claim": "c-color-quoins"
+ }
+}

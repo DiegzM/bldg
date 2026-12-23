@@ -1,0 +1,29 @@
+{
+  "id": "choir",
+  "name": "Choir stalls",
+  "generator": "panth_stalls",
+  "params": {
+    "r": 21.33,
+    "bend": 4.6,
+    "at": 180,
+    "half": 68,
+    "height": 4.0,
+    "crest": 0.6,
+    "deck": 0.6,
+    "seats": 11
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1840,
+  "valid_to": null,
+  "claims": [
+    "c-choir",
+    "c-color-choir"
+  ],
+  "color": {
+    "claim": "c-color-choir"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-paving-outside",
+  "attribute": "outside.paving",
+  "value": "travertine slabs 0.9 m thick on the ground floor and a paved strip outside as far as the posts",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "park_press_2026",
+    "tcn_description"
+  ],
+  "locator": null,
+  "method": "The press sheet gives the thickness of the slabs of the corridors, the text the strip with its posts.",
+  "derived_from": [],
+  "note": ""
+}

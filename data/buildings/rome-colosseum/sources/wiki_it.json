@@ -1,0 +1,15 @@
+{
+  "id": "wiki_it",
+  "url": "https://it.wikipedia.org/wiki/Colosseo",
+  "title": "Wikipedia (Italian): Colosseo",
+  "kind": "text",
+  "note": "History, fires, repairs, collapse, buttresses, excavations and main sizes.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "a844d2261d09280a5e448a584b81a3232a2f63c4e74b0c6e97ca9da5601d5faa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

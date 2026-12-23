@@ -1,0 +1,17 @@
+{
+  "id": "c-podium",
+  "attribute": "podium.plan_m",
+  "value": "limestone platform of the older temple, sticking out 3.12 south, 5.69 east and 1.67 west of the top step of the present temple",
+  "level": "documented",
+  "valid_from": -490,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl4",
+    "dooge_1909"
+  ],
+  "locator": "plate 4: 10.24, 18.67 and 5.475 ft",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

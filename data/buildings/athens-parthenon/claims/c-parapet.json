@@ -1,0 +1,15 @@
+{
+  "id": "c-parapet",
+  "attribute": "church.parapet",
+  "value": "a wall between the outer columns, with eight openings and rough steps",
+  "level": "documented",
+  "valid_from": 1205,
+  "valid_to": 1750,
+  "sources": [
+    "dooge_1909"
+  ],
+  "locator": "p. 310: built later than the church, still standing in the 18th century",
+  "method": null,
+  "derived_from": [],
+  "note": "its height is not given"
+}

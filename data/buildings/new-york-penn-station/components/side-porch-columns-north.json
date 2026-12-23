@@ -1,0 +1,87 @@
+{
+  "id": "side-porch-columns-north",
+  "name": "Side entrance columns, north",
+  "generator": "pnyc_columns",
+  "params": {
+    "at": [
+      [
+        -11.7,
+        -2.0
+      ],
+      [
+        -7.7,
+        -2.0
+      ],
+      [
+        -3.3,
+        -2.0
+      ],
+      [
+        3.3,
+        -2.0
+      ],
+      [
+        7.7,
+        -2.0
+      ],
+      [
+        11.7,
+        -2.0
+      ],
+      [
+        -11.7,
+        0.95
+      ],
+      [
+        -7.7,
+        0.95
+      ],
+      [
+        -3.3,
+        0.95
+      ],
+      [
+        3.3,
+        0.95
+      ],
+      [
+        7.7,
+        0.95
+      ],
+      [
+        11.7,
+        0.95
+      ]
+    ],
+    "z0": -3.5,
+    "z1": 11.55,
+    "radius": 0.685,
+    "top": 0.876,
+    "block": 4.45,
+    "sides": 16
+  },
+  "position": [
+    115.5,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-order",
+    "c-sides",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

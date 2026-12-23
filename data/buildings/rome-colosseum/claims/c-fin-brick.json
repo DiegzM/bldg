@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-brick",
+  "attribute": "finish.brick",
+  "value": "brick",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "outside_2026_27",
+    "outside_2026_20"
+  ],
+  "locator": null,
+  "method": "Seen in the photos.",
+  "derived_from": [],
+  "note": ""
+}

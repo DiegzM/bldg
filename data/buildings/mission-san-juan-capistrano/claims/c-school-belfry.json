@@ -1,0 +1,16 @@
+{
+  "id": "c-school-belfry",
+  "attribute": "school.bell_tower",
+  "value": "A tapering white tower with one bell in an arch, a small gable and a cross stands at the front of the taller middle part.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1h_1",
+    "school_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Height read from the 2019 photo against the roof beside it."
+}

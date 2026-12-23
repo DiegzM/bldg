@@ -1,0 +1,38 @@
+{
+  "id": "ceil-gal-n",
+  "name": "Ceiling of the north gallery",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        -31.55,
+        53.1,
+        -12.79,
+        59.15
+      ],
+      [
+        7.05,
+        53.1,
+        31.1,
+        59.15
+      ]
+    ],
+    "z": 7.4,
+    "foot": 7.2,
+    "under": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": null,
+  "claims": [
+    "c-galleries",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

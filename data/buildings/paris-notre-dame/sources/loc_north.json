@@ -1,0 +1,25 @@
+{
+  "id": "loc_north",
+  "url": "https://www.loc.gov/item/2025708521/",
+  "title": "Postcard: north side",
+  "kind": "photo",
+  "note": "Transept front, chapels, small red door and nave from the north-east.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8534,
+    "lon": 2.3507,
+    "heading_deg": 240,
+    "shows": "north side",
+    "approximate": true
+  },
+  "date": "1900/1930",
+  "date_basis": "postcard; the library gives a range, and the look of the card is of about 1900 to 1930",
+  "publisher": "Library of Congress",
+  "author": "Neurdein (ND)"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-col-marble",
+  "attribute": "color.marble_steps",
+  "value": "#ded8cc",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "throne_loc",
+    "throne_1900"
+  ],
+  "locator": null,
+  "method": "Read off the hand-colored print; the tones are those of the printer.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-south-balcony-old",
+  "attribute": "balcony.south.old",
+  "value": "many-sided wooden balcony round the south bow with a stair down to the west",
+  "valid_from": 1800,
+  "valid_to": 1814,
+  "level": "documented",
+  "sources": [
+    "latrobe_1803_plan"
+  ],
+  "locator": "plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

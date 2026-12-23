@@ -1,0 +1,16 @@
+{
+  "id": "corpus_cosmatorum",
+  "url": "https://corpuscosmatorum.arc.usi.ch/en/churches/s.-maria-rotonda-(pantheon)",
+  "title": "Corpus Cosmatorum: S. Maria Rotonda (Pantheon)",
+  "kind": "text",
+  "note": "The church in the Middle Ages: bell tower and bells given in 1270 over the ridge of the porch roof, altar canopy, screen with six porphyry columns, altar rebuilt in 1711.",
+  "author": "Peter Cornelius Claussen and others",
+  "publisher": "Università della Svizzera italiana",
+  "archive_url": null,
+  "sha256": "a2271ac587b8d4f1fcb760ee26d188394e427242c26635a56c8bb4214c3746d4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

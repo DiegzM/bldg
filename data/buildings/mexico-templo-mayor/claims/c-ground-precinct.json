@@ -1,0 +1,20 @@
+{
+  "id": "c-ground-precinct",
+  "attribute": "precinct floor.levels",
+  "value": "8.5 m below the last floor at first, 5.84 m in 1454, 0 in 1502",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ptm_1991_2017",
+    "bajorrelieves",
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "The floor was raised with the temple, 5.84 m from Stage IV to VII. Levels before 1454 are guesses. The land around is today's, not the lake island: it meets the old floor by a slope that was not there.",
+  "derived_from": [
+    "c-plaza-rise",
+    "c-plaza-levels"
+  ],
+  "note": ""
+}

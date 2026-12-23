@@ -1,0 +1,17 @@
+{
+  "id": "c-keep-unbuilt",
+  "attribute": "keep.never_built",
+  "value": "a keep of 90 m with a chapel was planned; only foundations were laid",
+  "valid_from": 1869,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dewiki",
+    "board_plan",
+    "plan_parterre"
+  ],
+  "locator": "text on the board",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

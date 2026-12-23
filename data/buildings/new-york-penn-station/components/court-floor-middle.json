@@ -1,0 +1,71 @@
+{
+  "id": "court-floor-middle",
+  "name": "Carriage court floor",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        97.03,
+        1.25
+      ],
+      [
+        148.99,
+        1.25
+      ],
+      [
+        148.99,
+        126.35
+      ],
+      [
+        97.03,
+        126.35
+      ]
+    ],
+    "z": -5.05,
+    "thick": 0.5,
+    "holes": [
+      [
+        [
+          97.6,
+          14.8
+        ],
+        [
+          132.8,
+          14.8
+        ],
+        [
+          132.8,
+          112.8
+        ],
+        [
+          97.6,
+          112.8
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-drives",
+    "c-levels",
+    "c-stone-date",
+    "c-demolished",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

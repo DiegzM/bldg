@@ -1,0 +1,33 @@
+{
+  "id": "n3-roof",
+  "name": "Roof of the low north rooms",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 7.0,
+    "depth": 4.4,
+    "pitch_deg": 10,
+    "high": "S",
+    "overhang": 0.0,
+    "filled": false
+  },
+  "position": [
+    37.5,
+    20.2,
+    4.22
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-north-shed",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

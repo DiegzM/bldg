@@ -1,0 +1,49 @@
+{
+  "id": "roof-frame-wood",
+  "name": "Wooden roof frame",
+  "generator": "panth_trusses",
+  "params": {
+    "at": [
+      36.0,
+      38.6,
+      41.2,
+      43.8,
+      46.2
+    ],
+    "spans": [
+      6.3,
+      16.4
+    ],
+    "eave": 17.4,
+    "ridge": 24.9,
+    "half": 17.75,
+    "under": 0.45,
+    "tie": 20.6,
+    "beam": 0.36,
+    "purlins": 5,
+    "rafters": 0.62,
+    "y0": 32.83,
+    "y1": 46.95
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1625,
+  "valid_to": null,
+  "claims": [
+    "c-porch-bronze",
+    "c-porch-gable",
+    "c-roof-underside",
+    "c-finish-wood",
+    "c-color-wood"
+  ],
+  "replaces": "roof-frame-bronze",
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

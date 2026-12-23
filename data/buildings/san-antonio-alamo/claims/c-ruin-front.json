@@ -1,0 +1,16 @@
+{
+  "id": "c-ruin-front",
+  "attribute": "front.ruin",
+  "value": "ragged top with a dip beside each tower stump",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "everett_1847",
+    "blake_1845"
+  ],
+  "locator": "picture",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

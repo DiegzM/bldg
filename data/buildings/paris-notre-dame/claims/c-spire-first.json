@@ -1,0 +1,17 @@
+{
+  "id": "c-spire-first",
+  "attribute": "spire.first_form",
+  "value": "octagonal timber spire covered in lead, tip about 81 m above the nave floor",
+  "level": "inferred",
+  "valid_from": 1245,
+  "valid_to": 1793,
+  "sources": [
+    "fr_fleche",
+    "vld_fleche",
+    "mono_west"
+  ],
+  "locator": null,
+  "method": "shape and height from the drawing on plate 2 of 1853, scaled with the towers at 67.3 m; the 104 old feet over the roof given by D. Sandron lead to 78 to 81 m",
+  "derived_from": [],
+  "note": "Its date is disputed: early 1200s by the carving, 1290s by tree rings of wood that may come from it."
+}

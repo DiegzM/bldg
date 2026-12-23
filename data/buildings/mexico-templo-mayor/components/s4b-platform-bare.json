@@ -1,0 +1,101 @@
+{
+  "id": "s4b-platform-bare",
+  "name": "Stage IVb, the low platform, bare stone",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "outline": [
+          [
+            -37.65,
+            -31.4
+          ],
+          [
+            -22,
+            -31.4
+          ],
+          [
+            -22,
+            -31.05
+          ],
+          [
+            22.99,
+            -31.05
+          ],
+          [
+            22.99,
+            30.25
+          ],
+          [
+            -22,
+            30.25
+          ],
+          [
+            -22,
+            28.4
+          ],
+          [
+            -37.65,
+            28.4
+          ],
+          [
+            -37.65,
+            15.4
+          ],
+          [
+            -36.45,
+            15.4
+          ],
+          [
+            -36.45,
+            -18.5
+          ],
+          [
+            -37.65,
+            -18.5
+          ]
+        ],
+        "z0": -4.8,
+        "z1": -2.5
+      }
+    ],
+    "inner": [
+      {
+        "base": [
+          -21.2,
+          -28.4,
+          20.2,
+          27.6
+        ],
+        "z0": -5.15,
+        "foot": 0,
+        "tiers": [
+          {
+            "h": 6
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-stage4b-date",
+    "c-plan-4",
+    "c-heights",
+    "c-plan-4b",
+    "c-finish-ruin",
+    "c-color-floor"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  },
+  "replaces": "s4b-platform"
+}

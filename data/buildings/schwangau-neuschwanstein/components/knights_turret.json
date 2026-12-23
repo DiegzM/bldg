@@ -1,0 +1,106 @@
+{
+  "id": "knights_turret",
+  "name": "Knights' House: stair turret",
+  "generator": "nsw_tower",
+  "params": {
+    "x": 26.3,
+    "y": 18.2,
+    "sides": 16,
+    "profile": [
+      [
+        2.35,
+        -18
+      ],
+      [
+        2.2,
+        0
+      ],
+      [
+        2.15,
+        21.2
+      ]
+    ],
+    "friezes": [
+      [
+        20.9,
+        1.5,
+        14,
+        0.42,
+        2.15
+      ]
+    ],
+    "crowns": [
+      [
+        2.66,
+        22.62,
+        0.4,
+        0.65,
+        14,
+        0.25
+      ]
+    ],
+    "floors": [
+      [
+        2.6,
+        22.64
+      ]
+    ],
+    "windows": [
+      {
+        "z": -3.0,
+        "h": 1.5,
+        "w": 0.6,
+        "angles": [
+          60
+        ],
+        "r": 2.2
+      },
+      {
+        "z": 2.0,
+        "h": 1.5,
+        "w": 0.6,
+        "angles": [
+          60
+        ],
+        "r": 2.2
+      },
+      {
+        "z": 7.0,
+        "h": 1.5,
+        "w": 0.6,
+        "angles": [
+          60
+        ],
+        "r": 2.2
+      },
+      {
+        "z": 16.5,
+        "h": 1.5,
+        "w": 0.6,
+        "angles": [
+          60
+        ],
+        "r": 2.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-windows-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

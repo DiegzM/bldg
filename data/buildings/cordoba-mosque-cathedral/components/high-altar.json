@@ -1,0 +1,23 @@
+{
+  "id": "high-altar",
+  "name": "High altar",
+  "generator": "mqc_altarpiece",
+  "params": {
+    "w": 10.2,
+    "h": 18.5,
+    "tiers": 2,
+    "bays": 3
+  },
+  "position": [
+    49.45,
+    -49.0,
+    0.75
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1618,
+  "valid_to": null,
+  "claims": [
+    "c-cath-fittings",
+    "c-color-gold"
+  ]
+}

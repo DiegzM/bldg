@@ -1,0 +1,24 @@
+{
+  "id": "screen_bourne",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Screen_Enclosing_the_Sarcophagi_in_the_Interior_of_the_Taj,_28193801.jpg",
+  "title": "Screen round the cenotaphs, number 1231",
+  "kind": "photo",
+  "note": "Gate frame, pierced panels, cresting, cenotaph behind",
+  "date": "1865/1870",
+  "date_basis": "19th-century print; Bourne-style number, date bracketed by Bourne's Indian years",
+  "author": "Samuel Bourne",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.17498,
+    "lon": 78.04212,
+    "heading_deg": 0,
+    "shows": "the marble screen",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "3098847ad1608a4b7ca9b3899b0b82152788b362140a2da98aed8f751abbbafa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

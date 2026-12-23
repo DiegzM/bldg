@@ -1,0 +1,18 @@
+{
+  "id": "c-dome-1999",
+  "attribute": "dome.1999",
+  "value": "glass dome 38 m wide and 23.5 m high on the roof terrace, 24 ribs, 17 rings 1.65 m apart, open at the top; rim at 54.7 m above the ground",
+  "valid_from": 1999,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_de",
+    "dom_2025",
+    "dop_2024",
+    "zuo_west_2025"
+  ],
+  "locator": "surface model at the dome",
+  "method": "The often quoted 24 m (terrace), 40.7 m (platform) and 47 m (top) count from the main floor, 6.4 m above the ground: the laser survey puts the terrace at 30.45 m.",
+  "derived_from": [],
+  "note": ""
+}

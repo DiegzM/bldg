@@ -1,0 +1,25 @@
+{
+  "id": "photo_ne_2022b",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_-_Ath%C3%A8nes_(GRA1)_-_2022-03-26_-_40.jpg",
+  "title": "Photo 2022: north-east corner, far",
+  "kind": "photo",
+  "note": "The same from the rock to the north-east.",
+  "date": "2022-03-26",
+  "date_basis": "photo data",
+  "author": "Chabe01",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5c3eedf5e86a206a40aa1e55fa115958d21f4fdb56cabea2e96f667dd1601f2b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97205,
+    "lon": 23.7274,
+    "heading_deg": 235,
+    "shows": "north side and east front",
+    "approximate": true
+  }
+}

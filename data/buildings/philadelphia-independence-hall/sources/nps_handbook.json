@@ -1,0 +1,18 @@
+{
+  "id": "nps_handbook",
+  "url": "https://www.gutenberg.org/ebooks/60572",
+  "title": "Park Service handbook 17: Independence National Historical Park",
+  "kind": "text",
+  "note": "history of the building: cupola, committee room of 1752, tower, clocks, Mills offices, Haviland, 1896-98 work",
+  "date": "1954",
+  "date_basis": "edition of the handbook on Project Gutenberg",
+  "author": "Edward M. Riley",
+  "publisher": "National Park Service",
+  "archive_url": null,
+  "sha256": "2c9fd0f3e7ade4abff0eb159aeda8bf2e0bc38b23e16b5299e8725bd0c4447b9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

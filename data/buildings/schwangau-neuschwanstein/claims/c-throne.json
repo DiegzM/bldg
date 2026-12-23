@@ -1,0 +1,15 @@
+{
+  "id": "c-throne",
+  "attribute": "throne_hall.size",
+  "value": "20 by 12 m and 13 m high, on the third and fourth floors",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dewiki"
+  ],
+  "locator": "Thronsaal",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

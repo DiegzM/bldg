@@ -1,0 +1,79 @@
+{
+  "id": "palmas-figures",
+  "name": "Gate of the Palms, plain stand-ins for its two figures and the urns",
+  "generator": "mqc_figures",
+  "params": {
+    "at": [
+      [
+        -2.0,
+        0.05,
+        9.62,
+        1.9
+      ],
+      [
+        2.0,
+        0.05,
+        9.62,
+        1.9
+      ]
+    ],
+    "urns": [
+      [
+        -4.0,
+        0.05,
+        13.3,
+        1.0
+      ],
+      [
+        -2.4,
+        0.05,
+        13.3,
+        1.0
+      ],
+      [
+        -0.8,
+        0.05,
+        13.3,
+        1.0
+      ],
+      [
+        0.8,
+        0.05,
+        13.3,
+        1.0
+      ],
+      [
+        2.4,
+        0.05,
+        13.3,
+        1.0
+      ],
+      [
+        4.0,
+        0.05,
+        13.3,
+        1.0
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1533,
+  "valid_to": null,
+  "claims": [
+    "c-gates",
+    "c-palmas",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,12 +1,13 @@
 {
   "id": "c-finish-wood",
-  "attribute": "finish.wood",
+  "attribute": "beams.finish",
   "value": "plain-wood",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "socal_2024"
+    "socal_nave_2024",
+    "maitai_2016"
   ],
   "locator": null,
   "method": null,

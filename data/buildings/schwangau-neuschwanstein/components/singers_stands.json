@@ -1,0 +1,75 @@
+{
+  "id": "singers_stands",
+  "name": "Singers' Hall: standing candelabra",
+  "generator": "nsw_candle_stands",
+  "params": {
+    "at": [
+      [
+        -23.6,
+        -6.2,
+        19.61
+      ],
+      [
+        -19.2,
+        -6.2,
+        19.61
+      ],
+      [
+        -13.6,
+        -6.2,
+        19.61
+      ],
+      [
+        -7.6,
+        -6.2,
+        19.61
+      ],
+      [
+        -2.6,
+        -6.2,
+        19.61
+      ],
+      [
+        -23.6,
+        1.35,
+        19.61
+      ],
+      [
+        -19.2,
+        1.35,
+        19.61
+      ],
+      [
+        -13.6,
+        1.35,
+        19.61
+      ],
+      [
+        -7.6,
+        1.35,
+        19.61
+      ],
+      [
+        -2.6,
+        1.35,
+        19.61
+      ]
+    ],
+    "h": 2.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-col-gold"
+  ]
+}

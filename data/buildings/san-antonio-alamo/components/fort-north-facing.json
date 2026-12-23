@@ -1,0 +1,80 @@
+{
+  "id": "fort-north-facing",
+  "name": "Timber and earth outside the north wall",
+  "generator": "ala_earth",
+  "params": {
+    "rings": [
+      {
+        "low": [
+          [
+            -55.3,
+            99.067,
+            -1.35
+          ],
+          [
+            12.6,
+            90.655,
+            -1.05
+          ],
+          [
+            12.6,
+            92.705,
+            -1.05
+          ],
+          [
+            -55.3,
+            101.117,
+            -1.35
+          ]
+        ],
+        "top": [
+          [
+            -55.3,
+            99.067,
+            1.45
+          ],
+          [
+            12.6,
+            90.655,
+            1.75
+          ],
+          [
+            12.6,
+            91.025,
+            1.75
+          ],
+          [
+            -55.3,
+            99.437,
+            1.45
+          ]
+        ],
+        "ground": [
+          -0.65,
+          -0.35,
+          -0.35,
+          -0.65
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1835,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-earth"
+  },
+  "color": {
+    "claim": "color-earth"
+  },
+  "claims": [
+    "c-fort-works",
+    "c-fort-gone",
+    "finish-earth",
+    "color-earth"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "west_wing_1984",
+  "url": "https://commons.wikimedia.org/wiki/File:West-wing-1984-overview.jpg",
+  "title": "West Wing from the air",
+  "kind": "photo",
+  "note": "roofs, Oval Office, colonnades",
+  "date": "1984",
+  "date_basis": "caption",
+  "author": "Department of Defense",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0b4c0afeebe827fee29359c6ee1b8de1580f6e428d778fae6d3a9c9af717ce33",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8965,
+    "lon": -77.0375,
+    "heading_deg": 340,
+    "shows": "West Wing from the south, from above",
+    "approximate": true
+  }
+}

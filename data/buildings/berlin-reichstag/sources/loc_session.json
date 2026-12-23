@@ -1,0 +1,17 @@
+{
+  "id": "loc_session",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_in_session_LCCN2014704343.tif",
+  "title": "Reichstag in session",
+  "kind": "photo",
+  "status": "ok",
+  "note": "President's high desk with two curved stairs, oak panelling, three round arches behind.",
+  "date": "before 1916",
+  "date_basis": "catalog: about 1915",
+  "author": "Bain News Service",
+  "publisher": "Library of Congress",
+  "fail_count": 0,
+  "sha256": "387f1076c28dbf03efb1e0e35b00b7cf846ec64b3e3e74495d17f218fdaa59f5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

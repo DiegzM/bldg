@@ -1,0 +1,44 @@
+{
+  "id": "chs_717",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_Mission_San_Juan_Capistrano,_from_the_east,_ca.1900_(CHS-717).jpg",
+  "title": "CHS photo 717: mission from the south-east",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f8d5e63cf46959f03d241ca68ec4208d2b4a1611184c652bd2b0e64fe57278d5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 5,
+    "shows": "stone church ruin, bell wall, front corridor",
+    "approximate": true,
+    "model": {
+      "at": [
+        19.537,
+        -34.456,
+        1.6
+      ],
+      "look": [
+        -13.678,
+        35.376,
+        4.608
+      ],
+      "fov": 43.512,
+      "size_px": [
+        1920,
+        1433
+      ],
+      "residual_px": 2.8,
+      "quality": "good"
+    }
+  }
+}

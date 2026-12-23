@@ -1,0 +1,91 @@
+{
+  "id": "old-north-lantern-top",
+  "name": "Cornice and roof of the lantern on the north (old Senate) wing",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            3.25,
+            28.7
+          ],
+          [
+            3.65,
+            28.8
+          ],
+          [
+            3.7,
+            29.05
+          ],
+          [
+            4.0,
+            29.15
+          ],
+          [
+            4.0,
+            29.35
+          ],
+          [
+            3.25,
+            29.4
+          ]
+        ],
+        "closed": true
+      },
+      {
+        "line": [
+          [
+            3.75,
+            29.38
+          ],
+          [
+            2.4,
+            29.75
+          ],
+          [
+            0.01,
+            29.95
+          ]
+        ],
+        "tone": "#7d7a6c"
+      },
+      {
+        "line": [
+          [
+            3.4,
+            25.4
+          ],
+          [
+            3.75,
+            25.4
+          ],
+          [
+            3.75,
+            25.75
+          ],
+          [
+            3.4,
+            25.95
+          ]
+        ]
+      }
+    ],
+    "n": 24
+  },
+  "position": [
+    0,
+    39.0,
+    0
+  ],
+  "valid_from": 1819,
+  "valid_to": 1901,
+  "claims": [
+    "c-small-domes",
+    "c-rebuilt-1819",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

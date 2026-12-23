@@ -1,0 +1,65 @@
+{
+ "id": "dome-1999-well",
+ "name": "Light well over the chamber",
+ "generator": "brt_rings",
+ "params": {
+  "items": [
+   {
+    "line": [
+     [
+      14.05,
+      25.54
+     ],
+     [
+      9.0,
+      29.83
+     ]
+    ]
+   },
+   {
+    "line": [
+     [
+      8.95,
+      30.15
+     ],
+     [
+      8.95,
+      31.55
+     ],
+     [
+      8.7,
+      31.55
+     ],
+     [
+      8.7,
+      30.15
+     ]
+    ],
+    "closed": true
+   }
+  ],
+  "n": 72
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1998,
+ "valid_to": null,
+ "claims": [
+  "c-chamber-ceiling-1999",
+  "c-dome-1999",
+  "c-finish-plaster",
+  "c-color-plaster"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "note": ""
+}

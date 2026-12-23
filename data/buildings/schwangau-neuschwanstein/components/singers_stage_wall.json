@@ -1,0 +1,64 @@
+{
+  "id": "singers_stage_wall",
+  "name": "Singers' Hall: arches of the stage",
+  "generator": "nsw_hall_arcade",
+  "params": {
+    "a": [
+      -25.5,
+      -7.3
+    ],
+    "b": [
+      -25.5,
+      2.7
+    ],
+    "spring": 22.5,
+    "widths": [
+      1.8,
+      1.9,
+      1.8
+    ],
+    "pier": 0.35,
+    "top": [
+      [
+        0,
+        24.7
+      ],
+      [
+        3.25,
+        27.9
+      ],
+      [
+        6.75,
+        27.9
+      ],
+      [
+        10,
+        24.7
+      ]
+    ],
+    "feet": 19.55,
+    "jamb": 1.42,
+    "ring": "#b08a3c",
+    "ring_w": 0.17
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-singers-wall"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-singers-paint",
+    "c-fin-plaster",
+    "c-col-singers-wall"
+  ]
+}

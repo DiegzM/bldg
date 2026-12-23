@@ -1,0 +1,16 @@
+{
+  "id": "c-windows-tower",
+  "attribute": "square_tower.windows",
+  "value": "narrow pairs and slits, one above the other",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aerial_nw",
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "Read off the fitted photographs.",
+  "derived_from": [],
+  "note": ""
+}

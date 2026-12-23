@@ -1,0 +1,16 @@
+{
+  "id": "c-foundation-levels",
+  "attribute": "basements.count",
+  "value": "3",
+  "level": "documented",
+  "valid_from": 1949,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "wikipedia_es"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Floor depths inside the box are read from the small section in the paper"
+}

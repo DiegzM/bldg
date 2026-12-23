@@ -1,0 +1,56 @@
+{
+  "id": "bower_tower_roof",
+  "name": "Bower: pyramid roof of the small tower",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        -1,
+        -19.8
+      ],
+      [
+        4.2,
+        -21.1
+      ],
+      [
+        5.7,
+        -15.4
+      ],
+      [
+        0.2,
+        -14.1
+      ]
+    ],
+    "ridge": [
+      [
+        2.27,
+        -17.65
+      ],
+      [
+        2.29,
+        -17.6
+      ]
+    ],
+    "z": 16.5,
+    "top": 19.9,
+    "over": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-turret-cone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-roof",
+    "c-col-turret-cone"
+  ]
+}

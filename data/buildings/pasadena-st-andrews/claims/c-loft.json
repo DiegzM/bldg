@@ -1,15 +1,17 @@
 {
   "id": "c-loft",
-  "attribute": "choir loft.front_height_m",
-  "value": 9.5,
+  "attribute": "loft.front",
+  "value": "yellow marble panels with three inlaid signs, white framed door below",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "maitai_2016"
+    "maitai_loft_2016",
+    "dianablog_nave_2015",
+    "fl_door_2019"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "heights scaled from the door",
   "derived_from": [],
-  "note": "Faced in yellow marble, with three doors below"
+  "note": ""
 }

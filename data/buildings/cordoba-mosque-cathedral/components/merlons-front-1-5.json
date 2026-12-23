@@ -1,0 +1,30 @@
+{
+  "id": "merlons-front-1-5",
+  "name": "Battlements over the front, 786",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 0.7
+  },
+  "position": [
+    -31.5,
+    -1.5,
+    10.2
+  ],
+  "rotation_deg": 180,
+  "valid_from": 786,
+  "valid_to": 958,
+  "claims": [
+    "c-years-1",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

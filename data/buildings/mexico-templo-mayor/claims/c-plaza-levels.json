@@ -1,0 +1,18 @@
+{
+  "id": "c-plaza-levels",
+  "attribute": "plaza.levels",
+  "value": "8.5 m below the last floor at first, 5.84 m in 1454, 0 in 1502",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ptm_1991_2017",
+    "bajorrelieves"
+  ],
+  "locator": "",
+  "method": "The 5.84 m rise from Stage IV to VII is measured, and the Stage IVa floor 4.8 m under the street. Levels before Stage IV and between the others are spread evenly: guesses.",
+  "derived_from": [
+    "c-plaza-rise"
+  ],
+  "note": ""
+}

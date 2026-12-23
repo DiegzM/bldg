@@ -1,0 +1,55 @@
+{
+ "id": "east-gate-back",
+ "name": "Wall behind the arched doors",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    -10.12,
+    -43.19,
+    0.88,
+    -6.12,
+    -42.3,
+    5.72
+   ],
+   [
+    -2.0,
+    -43.19,
+    0.88,
+    2.0,
+    -42.3,
+    5.72
+   ],
+   [
+    6.12,
+    -43.19,
+    0.88,
+    10.12,
+    -42.3,
+    5.72
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

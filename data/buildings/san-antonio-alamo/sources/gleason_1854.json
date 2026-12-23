@@ -1,0 +1,24 @@
+{
+  "id": "gleason_1854",
+  "url": "https://commons.wikimedia.org/wiki/File:1854_Alamo.jpg",
+  "title": "Gleason's print of the church",
+  "kind": "drawing",
+  "note": "still shows the ruin without the gable though the repair was done",
+  "date": "1854",
+  "date_basis": "Commons page: first printed 1854",
+  "publisher": "Gleason's Pictorial; Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "48d72af172b702f7bb37c63ae466d1f3dcaef39b0b9abb53f849a61714d39a37",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.42565,
+    "lon": -98.48665,
+    "heading_deg": 99,
+    "shows": "west front",
+    "approximate": true
+  }
+}

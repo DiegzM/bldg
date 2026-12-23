@@ -1,0 +1,33 @@
+{
+ "id": "east-room-chandelier-old-2",
+ "name": "Old East Room chandelier 2",
+ "generator": "wh_lustre",
+ "params": {
+  "x": 44.55,
+  "y": 13.05,
+  "top": 9.93,
+  "drop": 3.2,
+  "tiers": [
+   [
+    8,
+    0.8,
+    0.5
+   ]
+  ],
+  "urn": 0.2,
+  "swags": 2,
+  "tent": 6,
+  "drops": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1829,
+ "valid_to": 1902,
+ "claims": [
+  "c-east-room-old",
+  "c-state-floor-plan"
+ ]
+}

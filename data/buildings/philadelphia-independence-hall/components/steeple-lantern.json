@@ -1,0 +1,82 @@
+{
+ "id": "steeple-lantern",
+ "name": "Lantern",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 8,
+    "r": 0.94,
+    "z0": 39.18,
+    "z1": 39.42,
+    "cornice": [
+     0.08,
+     0.03
+    ]
+   },
+   {
+    "kind": "drum",
+    "n": 8,
+    "r": 0.86,
+    "z0": 39.4,
+    "z1": 41.5,
+    "t": 0.1,
+    "arch": [
+     0.36,
+     39.65,
+     40.75
+    ],
+    "cornice": [
+     0.4,
+     0.28
+    ]
+   },
+   {
+    "kind": "roof",
+    "mat": "trim",
+    "n": 8,
+    "r0": 0.795,
+    "r1": 0.44,
+    "z0": 41.52,
+    "z1": 42.8,
+    "curve": "dome"
+   },
+   {
+    "kind": "roof",
+    "mat": "trim",
+    "n": 8,
+    "r0": 0.5,
+    "r1": 0.44,
+    "z0": 42.78,
+    "z1": 43.22
+   },
+   {
+    "kind": "roof",
+    "mat": "trim",
+    "n": 8,
+    "r0": 0.33,
+    "r1": 0.06,
+    "z0": 46.48,
+    "z1": 46.92
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

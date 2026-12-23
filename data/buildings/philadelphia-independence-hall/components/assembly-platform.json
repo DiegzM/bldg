@@ -1,0 +1,67 @@
+{
+ "id": "assembly-platform",
+ "name": "Speaker's platform",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     29.43,
+     5.3,
+     0.76,
+     31.4,
+     8.38,
+     0.93
+    ]
+   },
+   {
+    "box": [
+     29.15,
+     5.02,
+     0.76,
+     29.44,
+     8.66,
+     0.85
+    ]
+   },
+   {
+    "box": [
+     29.42,
+     5.02,
+     0.76,
+     31.4,
+     5.31,
+     0.85
+    ]
+   },
+   {
+    "box": [
+     29.42,
+     8.37,
+     0.76,
+     31.4,
+     8.66,
+     0.85
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1964,
+ "valid_to": null,
+ "claims": [
+  "c-assembly-east",
+  "finish-floor",
+  "c-color-floor"
+ ],
+ "finish": {
+  "claim": "finish-floor"
+ },
+ "color": {
+  "claim": "c-color-floor"
+ }
+}

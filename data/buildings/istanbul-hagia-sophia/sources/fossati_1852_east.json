@@ -1,0 +1,25 @@
+{
+  "id": "fossati_1852_east",
+  "url": "https://commons.wikimedia.org/wiki/File:Aya_Sofia,_Constantinople_(BM_1889,0603.107).jpg",
+  "title": "From the palace gate, plate 17",
+  "kind": "drawing",
+  "note": "North-east minaret with a tall faceted foot, east gallery window, round treasury, two north towers, walls lined like stone courses.",
+  "date": "1852",
+  "date_basis": "date on the file page",
+  "author": "Gaspare Fossati, lithograph by Louis Haghe",
+  "publisher": "British Museum, 1889,0603.107",
+  "archive_url": null,
+  "sha256": "a309ba86406c3a817f06bf53797ca0c590628562ce2edf3e752f86347fc6ed96",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0086,
+    "lon": 28.9812,
+    "heading_deg": 265,
+    "shows": "north-east corner",
+    "approximate": true
+  }
+}

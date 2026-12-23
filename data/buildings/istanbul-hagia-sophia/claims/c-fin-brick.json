@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-brick",
+  "attribute": "finish.brick",
+  "value": "brick",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009"
+  ],
+  "locator": "section 5.3",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

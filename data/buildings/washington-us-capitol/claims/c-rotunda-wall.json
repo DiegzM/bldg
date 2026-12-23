@@ -1,0 +1,17 @@
+{
+  "id": "c-rotunda-wall",
+  "attribute": "room.wall",
+  "value": "Sandstone wall with twelve fluted Doric pilasters, a frieze with wreaths, four doors and eight panels",
+  "valid_from": 1824,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "aoc_rotunda",
+    "dome_section_1859",
+    "rotunda_2024"
+  ],
+  "locator": "page; section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

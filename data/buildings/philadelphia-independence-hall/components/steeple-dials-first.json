@@ -1,0 +1,38 @@
+{
+ "id": "steeple-dials-first",
+ "name": "Four clock dials",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "dials",
+    "n": 4,
+    "r": 3.38,
+    "z0": 23.8,
+    "z1": 29.05,
+    "clock": 1.475,
+    "clock_z": 26.15,
+    "face": "#4b4540",
+    "ink": "#d8d2c0"
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": 1876,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes",
+  "c-color-dial-first",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

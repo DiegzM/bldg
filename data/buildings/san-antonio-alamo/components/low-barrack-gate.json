@@ -1,0 +1,54 @@
+{
+  "id": "low-barrack-gate",
+  "name": "Gatehouse",
+  "generator": "ala_rooms",
+  "params": {
+    "length": 6.5,
+    "depth": 6.18,
+    "height": 4.27,
+    "t": 0.8,
+    "S": [
+      {
+        "at": 3.25,
+        "w": 3.35,
+        "sill": 0.01,
+        "head": 3.4,
+        "top": "arch",
+        "rise": 0.5
+      }
+    ],
+    "N": [
+      {
+        "at": 3.25,
+        "w": 3.35,
+        "sill": 0.01,
+        "head": 3.4,
+        "top": "arch",
+        "rise": 0.5
+      }
+    ],
+    "parapet": 0.4,
+    "floor": 0.02
+  },
+  "position": [
+    -25.416,
+    -61.688,
+    -0.45
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1803,
+  "valid_to": 1871,
+  "finish": {
+    "claim": "finish-adobe"
+  },
+  "color": {
+    "claim": "color-adobe"
+  },
+  "claims": [
+    "c-low-barrack",
+    "c-low-barrack-size",
+    "c-low-barrack-gone",
+    "finish-adobe",
+    "color-adobe"
+  ]
+}

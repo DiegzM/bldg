@@ -1,0 +1,16 @@
+{
+  "id": "c-high-altar",
+  "attribute": "altar.high",
+  "value": "Carrara marble table with wavy flutes, like a carved Roman tomb",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "parish_restoration",
+    "socal_altar_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

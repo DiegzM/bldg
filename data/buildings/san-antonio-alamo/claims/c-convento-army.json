@@ -1,0 +1,15 @@
+{
+  "id": "c-convento-army",
+  "attribute": "long_barrack.army",
+  "value": "rebuilt in 1850 as a two-storey Army store with a gable roof",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record_convent"
+  ],
+  "locator": "item 4",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

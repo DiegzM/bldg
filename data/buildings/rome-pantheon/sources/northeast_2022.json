@@ -1,0 +1,45 @@
+{
+  "id": "northeast_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
+  "title": "From the north-east, 2022",
+  "kind": "photo",
+  "note": "Front and east side in overcast light: brown brick, light marble, corner column on the east redder than the others.",
+  "date": "2022-03-27",
+  "date_basis": "date on the page",
+  "author": "NikonZ7II",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "26ce216ac625e669788bb118615b0661e73fde7d15d082f9b36193cbae614cf3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89925,
+    "lon": 12.47725,
+    "heading_deg": 215,
+    "shows": "front and east side",
+    "approximate": true,
+    "model": {
+      "at": [
+        30.739,
+        71.944,
+        6.477
+      ],
+      "look": [
+        10.862,
+        41.172,
+        15.09
+      ],
+      "fov": 55.069,
+      "roll_deg": -0.396,
+      "size_px": [
+        1280,
+        1031
+      ],
+      "residual_px": 8.8,
+      "quality": "rough"
+    }
+  }
+}

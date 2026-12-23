@@ -1,0 +1,15 @@
+{
+  "id": "c-stripped",
+  "attribute": "seats.stripped",
+  "value": "marble seats and floors were carried off from the 6th century on; drawn gone from 850",
+  "level": "guessed",
+  "valid_from": 850,
+  "valid_to": null,
+  "sources": [
+    "tcn_middle"
+  ],
+  "locator": null,
+  "method": "No source dates the loss row by row. Stripping began about 500 and the building held houses in the 9th century.",
+  "derived_from": [],
+  "note": ""
+}

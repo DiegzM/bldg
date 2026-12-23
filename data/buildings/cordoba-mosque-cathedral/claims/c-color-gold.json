@@ -1,0 +1,13 @@
+{
+  "id": "c-color-gold",
+  "attribute": "color.gold",
+  "value": "#c69a3f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "first value by eye from photos of gilding; to be sampled",
+  "derived_from": [],
+  "note": ""
+}

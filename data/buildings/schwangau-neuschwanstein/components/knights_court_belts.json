@@ -1,0 +1,48 @@
+{
+  "id": "knights_court_belts",
+  "name": "Knights' House and gallery wing: string courses to the court",
+  "generator": "nsw_belts",
+  "params": {
+    "path": [
+      [
+        0.05,
+        7.4
+      ],
+      [
+        42.6,
+        7.45
+      ]
+    ],
+    "closed": false,
+    "at": [
+      [
+        4.1,
+        0.3,
+        0.16
+      ],
+      [
+        9.3,
+        0.3,
+        0.18
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

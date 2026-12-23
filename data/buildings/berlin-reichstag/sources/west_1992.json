@@ -1,0 +1,42 @@
+{
+  "id": "west_1992",
+  "url": "https://commons.wikimedia.org/wiki/File:Front_View_of_Reichstag_Building_1992.jpg",
+  "title": "Front view of the Reichstag building, 1992",
+  "kind": "photo",
+  "status": "ok",
+  "note": "West front without dome or tower parapets.",
+  "date": "1992",
+  "date_basis": "uploader, own photograph",
+  "author": "Lankyrider",
+  "view": {
+    "lat": 52.518818,
+    "lon": 13.370397,
+    "heading_deg": 93.3,
+    "shows": "west front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -24.741,
+        -386.392,
+        1.7
+      ],
+      "look": [
+        -4.306,
+        -28.924,
+        30.177
+      ],
+      "fov": 34.868,
+      "size_px": [
+        1280,
+        871
+      ],
+      "residual_px": 4.7,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "e6bcf51e52ee333f507b0cc91b4acaf48c8588af9dffdd489f87ebb3ab69fb22",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

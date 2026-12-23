@@ -1,0 +1,40 @@
+{
+  "id": "throne_apse",
+  "name": "Throne Hall: apse, left without its throne",
+  "generator": "nsw_apse",
+  "params": {
+    "x": 7.6,
+    "y": 17.2,
+    "r": 4.2,
+    "y0": 15.5,
+    "z0": 14.1,
+    "spring": 20.4,
+    "dado": 19.0,
+    "half": 4.35,
+    "arch": [
+      23.0,
+      25.2
+    ]
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-throne-paint",
+    "c-fin-plaster",
+    "c-col-gold"
+  ],
+  "rotation_deg": 11.38
+}

@@ -1,0 +1,56 @@
+{
+  "id": "eagles-front",
+  "name": "Stone eagles, front",
+  "generator": "pnyc_eagles",
+  "params": {
+    "items": [
+      [
+        -10.6,
+        0,
+        14.89,
+        2.3,
+        0
+      ],
+      [
+        -6.9,
+        0,
+        14.89,
+        2.3,
+        0
+      ],
+      [
+        6.9,
+        0,
+        14.89,
+        2.3,
+        0
+      ],
+      [
+        10.6,
+        0,
+        14.89,
+        2.3,
+        0
+      ]
+    ]
+  },
+  "position": [
+    237.0,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-sculpture",
+    "c-stone-date",
+    "c-gone-sculpture",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

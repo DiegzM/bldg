@@ -1,0 +1,15 @@
+{
+  "id": "c-col-tarpaulin",
+  "attribute": "color.cover over the dome",
+  "value": "#9a9ea1",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ntv_2026"
+  ],
+  "locator": null,
+  "method": "grey in the news photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-floor-inside",
+  "attribute": "floor",
+  "value": "stone slabs, open to walk all round the Buddha",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_panel"
+  ],
+  "locator": null,
+  "method": "seen in the photo of the inner wall; older halls taken as alike",
+  "derived_from": [],
+  "note": ""
+}

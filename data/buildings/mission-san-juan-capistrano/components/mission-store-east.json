@@ -1,0 +1,106 @@
+{
+  "id": "mission-store-east",
+  "name": "Mission store, east part",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 6.0,
+    "depth": 10.4,
+    "height": 3.9,
+    "walls": [
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "S": [
+      {
+        "at": 3,
+        "w": 2.4,
+        "sill": 0.6,
+        "head": 2.6,
+        "fill": "glass",
+        "panes": [
+          4,
+          3
+        ]
+      }
+    ],
+    "N": [
+      {
+        "at": 3,
+        "w": 1.8,
+        "sill": 0,
+        "head": 2.4,
+        "fill": "door",
+        "panels": [
+          4,
+          4
+        ]
+      }
+    ],
+    "E": [
+      {
+        "at": 2.5,
+        "w": 1.2,
+        "sill": 1,
+        "head": 2.4,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 5.2,
+        "w": 1.2,
+        "sill": 1,
+        "head": 2.4,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 8,
+        "w": 1.2,
+        "sill": 1,
+        "head": 2.4,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "W": [
+      {
+        "at": 4.6,
+        "w": 2.4,
+        "sill": 0,
+        "head": 2.6
+      }
+    ],
+    "floor": 0.055,
+    "ceiling": 3.6,
+    "beams": 0
+  },
+  "position": [
+    -30.0,
+    -4.1,
+    0
+  ],
+  "valid_from": 2012,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-store",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

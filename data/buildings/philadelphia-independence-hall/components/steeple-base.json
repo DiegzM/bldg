@@ -1,0 +1,38 @@
+{
+ "id": "steeple-base",
+ "name": "Boarded base of the steeple",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 4,
+    "r": 3.44,
+    "z0": 21.8,
+    "z1": 23.8,
+    "rustic": 0.27,
+    "cornice": [
+     0.24,
+     0.38
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

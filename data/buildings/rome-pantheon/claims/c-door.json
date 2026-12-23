@@ -1,0 +1,18 @@
+{
+  "id": "c-door",
+  "attribute": "door.size",
+  "value": "bronze double door 4.45 wide and 7.53 high between bronze pilasters in a frame 6.0 wide, a bronze grille above up to about 11.8",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_en",
+    "fpir_long",
+    "fpir_plan"
+  ],
+  "locator": "La porta in bronzo",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

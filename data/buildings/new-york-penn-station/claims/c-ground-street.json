@@ -1,0 +1,17 @@
+{
+  "id": "c-ground-street",
+  "attribute": "ground.street",
+  "value": "sidewalk from -2.4 m at Eighth Avenue and 31st Street to +0.2 m at Seventh Avenue and 33rd Street",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "usgs_epqs",
+    "mono_section",
+    "asce_steel"
+  ],
+  "locator": "plate 302: El. 334.8 at the 33rd Street porch; ASCE pp. 165-166",
+  "method": "Lidar heights on today's sidewalks less 11.7 m; the drawing gives -0.9 m at the 33rd Street porch where lidar gives -0.8, and the rail depths under Eighth Avenue agree within 0.5 m, so the streets have hardly moved",
+  "derived_from": [],
+  "note": ""
+}

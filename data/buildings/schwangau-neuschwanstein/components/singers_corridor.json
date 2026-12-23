@@ -1,0 +1,63 @@
+{
+  "id": "singers_corridor",
+  "name": "Singers' Hall: corridor wall",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -28.2,
+        3.2
+      ],
+      [
+        -28.2,
+        6.6
+      ],
+      [
+        -1.2,
+        6.6
+      ],
+      [
+        -1.2,
+        3.2
+      ]
+    ],
+    "closed": false,
+    "z0": 19.5,
+    "z1": 23.6,
+    "reveal": 0.3,
+    "rows": [
+      {
+        "side": 1,
+        "z": 20.8,
+        "h": 2.2,
+        "w": 0.65,
+        "n": 4,
+        "gap": 0.2,
+        "at": [
+          9.3,
+          2.9
+        ],
+        "glass": "~#dfe9f2"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-singers-wall"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-plaster",
+    "c-col-singers-wall"
+  ]
+}

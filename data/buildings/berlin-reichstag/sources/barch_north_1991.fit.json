@@ -1,0 +1,144 @@
+{
+ "source": "barch_north_1991",
+ "size_px": [
+  800,
+  504
+ ],
+ "points": [
+  {
+   "px": [
+    27,
+    55
+   ],
+   "at": [
+    -65.6,
+    43.6,
+    39.85
+   ],
+   "what": "NE tower cornice corner"
+  },
+  {
+   "px": [
+    159,
+    55
+   ],
+   "at": [
+    -65.6,
+    26.4,
+    39.85
+   ],
+   "what": "NE tower cornice W end"
+  },
+  {
+   "px": [
+    174,
+    78
+   ],
+   "at": [
+    -48.5,
+    26.4,
+    39.85
+   ],
+   "what": "NE tower cornice back"
+  },
+  {
+   "px": [
+    607,
+    65
+   ],
+   "at": [
+    -65.6,
+    -26.4,
+    39.85
+   ],
+   "what": "NW tower cornice near"
+  },
+  {
+   "px": [
+    748,
+    65
+   ],
+   "at": [
+    -65.6,
+    -43.6,
+    39.85
+   ],
+   "what": "NW tower cornice W end"
+  },
+  {
+   "px": [
+    596,
+    83
+   ],
+   "at": [
+    -48.5,
+    -26.4,
+    39.85
+   ],
+   "what": "NW tower cornice back"
+  },
+  {
+   "px": [
+    47,
+    189
+   ],
+   "at": [
+    -68.2,
+    40,
+    22.9
+   ],
+   "what": "NE column cap"
+  },
+  {
+   "px": [
+    130,
+    189
+   ],
+   "at": [
+    -68.2,
+    30.2,
+    22.9
+   ],
+   "what": "NE second column cap"
+  },
+  {
+   "px": [
+    46,
+    317
+   ],
+   "at": [
+    -68.2,
+    40,
+    7.8
+   ],
+   "what": "NE column foot"
+  },
+  {
+   "px": [
+    130,
+    317
+   ],
+   "at": [
+    -68.2,
+    30.2,
+    7.8
+   ],
+   "what": "NE second column foot"
+  },
+  {
+   "px": [
+    647,
+    196
+   ],
+   "at": [
+    -68.2,
+    -30.2,
+    22.9
+   ],
+   "what": "NW column cap"
+  }
+ ],
+ "note": "Column points lie on the front of the shaft or capital.",
+ "min_z": -4,
+ "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bundesarchiv_B_145_Bild-F088836-0027%2C_Berlin%2C_Reichstag%2C_Ansicht_vom_Spreebogen.jpg"
+}

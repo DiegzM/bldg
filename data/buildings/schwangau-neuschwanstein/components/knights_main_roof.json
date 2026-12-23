@@ -1,0 +1,56 @@
+{
+  "id": "knights_main_roof",
+  "name": "Knights' House: main roof",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        24.1,
+        7.98
+      ],
+      [
+        24.1,
+        21.05
+      ],
+      [
+        11.7,
+        21.05
+      ],
+      [
+        11.7,
+        7.98
+      ]
+    ],
+    "ridge": [
+      [
+        17.9,
+        7.98
+      ],
+      [
+        17.9,
+        21.05
+      ]
+    ],
+    "z": 14.45,
+    "top": 19.8,
+    "over": 0.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-copper"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-roof",
+    "c-col-copper"
+  ]
+}

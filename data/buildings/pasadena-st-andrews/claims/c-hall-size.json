@@ -1,0 +1,17 @@
+{
+  "id": "c-hall-size",
+  "attribute": "hall.size_m",
+  "value": "5.0 by 14.1 under the loft",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "yelp_hall",
+    "fl_hall_2013",
+    "lidar_2016"
+  ],
+  "locator": null,
+  "method": "between the front wall and the solved place of the loft wall",
+  "derived_from": [],
+  "note": ""
+}

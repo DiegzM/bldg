@@ -1,0 +1,41 @@
+{
+ "id": "east-entrance-pavement",
+ "name": "East entrance floor",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    93.0,
+    -5.79
+   ],
+   [
+    109.0,
+    -5.79
+   ],
+   [
+    109.0,
+    8.09
+   ],
+   [
+    93.0,
+    8.09
+   ]
+  ],
+  "z0": 0,
+  "z1": 0.12
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1942,
+ "claims": [
+  "c-east-entrance-1902",
+  "c-color-paving"
+ ],
+ "color": {
+  "claim": "c-color-paving"
+ }
+}

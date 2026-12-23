@@ -1,0 +1,17 @@
+{
+  "id": "nps_steeple",
+  "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm",
+  "title": "Park Service page: steeple of Independence Hall",
+  "kind": "text",
+  "note": "first steeple 1750-53, about 120 feet, no clocks; removed 1781; new one of 1828, 168 feet 7 1/4 inches",
+  "date": "2022-08-12",
+  "date_basis": "page footer",
+  "publisher": "National Park Service",
+  "archive_url": null,
+  "sha256": "679f29d14d15f8406f74e3e49302314f3c880497b849d1bdf02cc279604f1d23",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

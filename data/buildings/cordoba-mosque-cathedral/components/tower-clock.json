@@ -1,0 +1,69 @@
+{
+  "id": "tower-clock",
+  "name": "Bell tower, clock storey",
+  "generator": "mqc_tower",
+  "params": {
+    "tiers": [
+      {
+        "half": 2.65,
+        "z0": 39.34,
+        "z1": 46.0,
+        "openings": [
+          {
+            "at": 0,
+            "w": 1.5,
+            "sill": 41.0,
+            "head": 43.6,
+            "kind": "window",
+            "bell": 1.5
+          }
+        ],
+        "pilasters": {
+          "n": 4,
+          "w": 0.45,
+          "d": 0.15
+        },
+        "cornice": {
+          "h": 0.7,
+          "out": 0.42
+        },
+        "hollow": 0.6
+      },
+      {
+        "half": 2.3,
+        "z0": 46.04,
+        "z1": 47.5,
+        "cornice": {
+          "h": 0.3,
+          "out": 0.18
+        }
+      }
+    ],
+    "scrolls": {
+      "r0": 3.6,
+      "r1": 5.2,
+      "w": 0.8,
+      "z0": 39.36,
+      "z1": 43.5
+    }
+  },
+  "position": [
+    -6.8,
+    56.35,
+    0
+  ],
+  "valid_from": 1617,
+  "valid_to": null,
+  "claims": [
+    "c-tower",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-tower-heights"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

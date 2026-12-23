@@ -1,0 +1,16 @@
+{
+  "id": "c-spire-gone",
+  "attribute": "spire.first_removed",
+  "value": "1793",
+  "level": "documented",
+  "valid_from": 1793,
+  "valid_to": null,
+  "sources": [
+    "projet_1843",
+    "fr_fleche"
+  ],
+  "locator": "second part, on the spire",
+  "method": null,
+  "derived_from": [],
+  "note": "Other pages say 1786, or between 1793 and 1797."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-ceiling-cella",
+  "attribute": "ceiling.rooms",
+  "value": "flat timber coffers at about the level of the wall top",
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "dooge_1909",
+    "wp_athena"
+  ],
+  "locator": null,
+  "method": "wood by D'Ooge; Wikipedia says the statue of 11.5 m came within 1.5 m of it, giving about 13 above the floor",
+  "derived_from": [],
+  "note": ""
+}

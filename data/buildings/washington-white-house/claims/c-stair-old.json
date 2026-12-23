@@ -1,0 +1,16 @@
+{
+  "id": "c-stair-old",
+  "attribute": "stair.before_1902",
+  "value": "grand stair west of the Cross Hall, one flight up and two back",
+  "valid_from": 1800,
+  "valid_to": 1902,
+  "level": "inferred",
+  "sources": [
+    "owen_1900_plan",
+    "latrobe_1803_plan"
+  ],
+  "locator": "west stair on both plans",
+  "method": "place and width from the plans; the rise is reasoned from the floor heights",
+  "derived_from": [],
+  "note": ""
+}

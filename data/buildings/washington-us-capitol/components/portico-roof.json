@@ -1,0 +1,61 @@
+{
+  "id": "portico-roof",
+  "name": "Ceiling and roof of the east portico",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        16.0,
+        -24.5
+      ],
+      [
+        22.9,
+        -24.5
+      ],
+      [
+        22.9,
+        -11.7
+      ],
+      [
+        26.0,
+        -11.7
+      ],
+      [
+        26.0,
+        11.7
+      ],
+      [
+        22.9,
+        11.7
+      ],
+      [
+        22.9,
+        24.5
+      ],
+      [
+        16.0,
+        24.5
+      ]
+    ],
+    "z0": 17.35,
+    "z1": 19.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1826,
+  "valid_to": 1900,
+  "claims": [
+    "c-old-portico",
+    "c-finish-roof",
+    "c-color-roof-dark"
+  ],
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof-dark"
+  }
+}

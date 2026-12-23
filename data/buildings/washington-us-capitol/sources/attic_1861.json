@@ -1,0 +1,25 @@
+{
+  "id": "attic_1861",
+  "url": "https://commons.wikimedia.org/wiki/File:Attic_Story_Level_of_Dome_Construction_(9269181793).jpg",
+  "title": "1861: attic storey up",
+  "kind": "photo",
+  "note": "Attic storey of the dome open at the top; the Senate wing without portico columns",
+  "date": "1861",
+  "date_basis": "page description",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e4f347a69d90b6534cb59832ddf83d9b18a61e1f82e397e71101f138d72eb0ed",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.890983,
+    "lon": -77.007792,
+    "heading_deg": 215,
+    "shows": "Senate wing and dome from the north-east",
+    "approximate": true
+  }
+}

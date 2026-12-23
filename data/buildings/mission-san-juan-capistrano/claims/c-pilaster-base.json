@@ -1,0 +1,17 @@
+{
+  "id": "c-pilaster-base",
+  "attribute": "sanctuary.repair",
+  "value": "A sloped plaster base was built under the broken west sanctuary pilaster by 1900.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "chs_2094",
+    "chs_727",
+    "habs_1a_7"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Part of the Landmarks Club repairs that began in 1895-96."
+}

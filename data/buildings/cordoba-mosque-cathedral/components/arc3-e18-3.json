@@ -1,0 +1,73 @@
+{
+  "id": "arc3-e18-3",
+  "name": "Arcade of 962, line E18 (part)",
+  "generator": "mqc_arcade",
+  "params": {
+    "n": 1,
+    "bay": 3.175,
+    "shaft": [
+      0.235,
+      0.215,
+      2.9
+    ],
+    "cap": {
+      "h": 0.6,
+      "w": 0.35,
+      "slab": 0.3,
+      "slab_w": 0.41,
+      "tone": "#d8cfb9"
+    },
+    "low": {
+      "r": 1.238,
+      "ring": 0.58,
+      "t": 0.55,
+      "drop": 18,
+      "n": 13
+    },
+    "pier": {
+      "w": 0.62,
+      "t": 0.72,
+      "corbel": 0.6,
+      "n": 3
+    },
+    "high": {
+      "spring": 6.15,
+      "r": 1.212,
+      "ring": 0.6,
+      "t": 1.07,
+      "n": 13
+    },
+    "top": 10.3,
+    "ends": [
+      "none",
+      "column"
+    ],
+    "red": "#ad5a42",
+    "cream": "#dccbb2",
+    "gutter": "#7d7364",
+    "tones": [
+      "#4b4d52",
+      "#8a5a4e"
+    ]
+  },
+  "position": [
+    17.645,
+    -80.9,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": 1371,
+  "claims": [
+    "c-years-3",
+    "c-plan",
+    "c-heights",
+    "c-columns",
+    "c-color-plaster",
+    "c-color-red",
+    "c-color-cream",
+    "c-color-lead"
+  ],
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

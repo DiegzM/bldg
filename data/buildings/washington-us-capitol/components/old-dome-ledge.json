@@ -1,0 +1,36 @@
+{
+  "id": "old-dome-ledge",
+  "name": "Flat top of the eight-sided base",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            16.5,
+            27.54
+          ],
+          [
+            15.0,
+            27.56
+          ]
+        ]
+      }
+    ],
+    "n": 48
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1856,
+  "claims": [
+    "c-old-dome",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

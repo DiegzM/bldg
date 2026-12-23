@@ -1,0 +1,45 @@
+{
+  "id": "aisle-arches",
+  "name": "Arches between the piers",
+  "generator": "hsoph_cross_arch",
+  "params": {
+    "x0": 10.95,
+    "x1": 18.55,
+    "y0": 22.85,
+    "y1": 28.75,
+    "springs": [
+      [
+        8.6,
+        2.9
+      ],
+      [
+        18.6,
+        2.95
+      ]
+    ],
+    "z0s": [
+      0,
+      13.4
+    ],
+    "top": 24.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-mosaic"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-buttress-towers",
+    "c-piers",
+    "c-fin-mosaic",
+    "c-col-gold"
+  ]
+}

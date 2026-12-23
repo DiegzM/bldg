@@ -1,0 +1,38 @@
+{
+  "id": "oven-lantern-roof",
+  "name": "Roof of the lantern on the Oven",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -1.8,
+        -37.3,
+        1.8,
+        -33.7,
+        11.95
+      ],
+      [
+        0,
+        -35.5,
+        0,
+        -35.5,
+        12.6
+      ]
+    ],
+    "foot": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1803,
+  "valid_to": 1804,
+  "claims": [
+    "c-oven",
+    "c-color-roof-dark"
+  ],
+  "color": {
+    "claim": "c-color-roof-dark"
+  }
+}

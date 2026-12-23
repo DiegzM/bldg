@@ -1,0 +1,16 @@
+{
+  "id": "c-colonnade",
+  "attribute": "colonnade.layout_m",
+  "value": "8 columns on the ends, 17 on the sides; axes 4.295 apart, 3.684 at the corners, 1.023 in from the edge of the top step",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl4"
+  ],
+  "locator": "plate 4 and its corner detail; mean spacing 14.09 ft",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

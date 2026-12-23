@@ -1,0 +1,18 @@
+{
+  "id": "c-school",
+  "attribute": "school",
+  "value": "A school was built on the north side in 1928: a long wing with two taller parts.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "parish_history",
+    "habs_1h_1",
+    "habs_1h_2",
+    "school_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Window places are read from the photos in part and spaced evenly elsewhere; the rooms are not known."
+}

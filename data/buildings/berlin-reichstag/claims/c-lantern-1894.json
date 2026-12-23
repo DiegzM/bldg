@@ -1,0 +1,16 @@
+{
+  "id": "c-lantern-1894",
+  "attribute": "dome.lantern",
+  "value": "lantern on a platform at 58.64 m, four corner columns, bell roof and crown, tip at 74.16 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "zfb_dome_section",
+    "academy_nw_1895"
+  ],
+  "locator": "printed levels",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

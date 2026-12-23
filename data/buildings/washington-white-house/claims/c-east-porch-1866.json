@@ -1,0 +1,16 @@
+{
+  "id": "c-east-porch-1866",
+  "attribute": "porch.east",
+  "value": "one-storey open porch on the east end",
+  "valid_from": 1866,
+  "valid_to": 1902,
+  "level": "documented",
+  "sources": [
+    "owen_1900_plan",
+    "restoration_1903"
+  ],
+  "locator": "plan of 1900 (East Porch); photo of the east front in the 1903 report",
+  "method": null,
+  "derived_from": [],
+  "note": "First year not stated: it can only have been built after the terrace was removed in 1866."
+}

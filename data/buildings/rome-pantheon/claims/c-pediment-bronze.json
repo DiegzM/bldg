@@ -1,0 +1,15 @@
+{
+  "id": "c-pediment-bronze",
+  "attribute": "porch.gable_bronze",
+  "value": "gilded bronze figures filled the gable; their subject is not known for sure and an eagle in a wreath is the usual guess",
+  "level": "guessed",
+  "valid_from": 113,
+  "valid_to": 663,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "the holes prove metal figures; a plain round wreath in the middle stands in for them",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-tile-domes",
+  "attribute": "concourse.side_domes",
+  "value": "low tile domes with oval skylights on three sides",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs",
+    "asce_steel",
+    "habs_record",
+    "dpc_conc_33rd"
+  ],
+  "locator": "ASCE p. 250; HABS photo 22",
+  "method": "Named in the text, seen in the photographs; number of domes from the column spacing",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-door-lining",
+  "attribute": "west_door.lining",
+  "value": "the west doorway is narrowed by a marble lining to about 3.9 wide and 8.0 high, with its own lintel under the old one",
+  "level": "inferred",
+  "valid_from": 360,
+  "valid_to": null,
+  "sources": [
+    "photo_in_1869",
+    "photo_in_1935",
+    "photo_e_2021",
+    "skene_1838"
+  ],
+  "locator": "inside views",
+  "method": "size read against the doorway of 4.92 x 10; the year is that of the repair after the fire, a guess. It still stood in 2021",
+  "derived_from": [],
+  "note": ""
+}

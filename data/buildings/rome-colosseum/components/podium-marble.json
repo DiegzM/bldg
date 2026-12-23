@@ -1,0 +1,53 @@
+{
+  "id": "podium-marble",
+  "name": "Marble wall of the arena",
+  "generator": "colos_podium",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "edge": 53.32,
+    "z0": -0.6,
+    "z1": 3.6,
+    "thick": 1.25,
+    "doors": {
+      "0": [
+        1.6,
+        1.2
+      ],
+      "20": [
+        1.3,
+        1.0
+      ],
+      "40": [
+        1.6,
+        1.2
+      ],
+      "60": [
+        1.3,
+        1.0
+      ]
+    },
+    "panels": "+#c4a98e"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "valid_to": 850,
+  "claims": [
+    "c-podium",
+    "c-fin-marble",
+    "c-col-marble"
+  ],
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  }
+}

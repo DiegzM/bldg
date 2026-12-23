@@ -1,0 +1,17 @@
+{
+  "id": "c-color-ruin",
+  "attribute": "color.ruin",
+  "value": "#6e625c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "braziers_n_2015",
+    "east_2024",
+    "site_2024_nw"
+  ],
+  "locator": "",
+  "method": "Mean of sunlit rubble in two photos (113, 103, 97 and 116, 102, 96), a little darker for the red and black stones.",
+  "derived_from": [],
+  "note": ""
+}

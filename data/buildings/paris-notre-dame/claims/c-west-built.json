@@ -1,0 +1,15 @@
+{
+  "id": "c-west-built",
+  "attribute": "west_front.built",
+  "value": "base and western nave bays 1190 to 1225; rose level about 1220 to 1225",
+  "level": "documented",
+  "valid_from": 1220,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

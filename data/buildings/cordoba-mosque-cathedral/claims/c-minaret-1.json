@@ -1,0 +1,16 @@
+{
+  "id": "c-minaret-1",
+  "attribute": "minaret.first",
+  "value": "square tower 6.06 m wide inside the first court, at its north wall, begun by Hisham I about 793",
+  "valid_from": 793,
+  "valid_to": 951,
+  "level": "inferred",
+  "sources": [
+    "fernandez_puertas_2000",
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": "its foundation was found and measured; the height of about 20 m is a guess by proportion",
+  "derived_from": [],
+  "note": "The English text calls Hisham’s work a small shelter for the caller, the Spanish one a first minaret."
+}

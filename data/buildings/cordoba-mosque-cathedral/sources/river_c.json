@@ -1,0 +1,43 @@
+{
+  "id": "river_c",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba_Cathedral_2024_-_Views_from_Guadalquivir.jpg",
+  "title": "From the river, 2024",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South side: Salazar chapel, choir, crossing and the tower’s upper storeys.",
+  "date": "2024-04-12",
+  "date_basis": "photo data on the file page",
+  "author": "Fernando",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.877981,
+    "lon": -4.776505,
+    "heading_deg": 288.6,
+    "shows": "south side from the river",
+    "approximate": true,
+    "model": {
+      "at": [
+        -149.401,
+        -647.182,
+        9.943
+      ],
+      "look": [
+        27.715,
+        -45.847,
+        4.561
+      ],
+      "fov": 10.278,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 2.2,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "e94dcde11d19183dc2ac7abd18616598f8a687001f85c9aa394e748f18c68ec0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

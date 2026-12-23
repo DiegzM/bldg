@@ -1,0 +1,16 @@
+{
+  "id": "c-bridges",
+  "attribute": "bridges",
+  "value": "one bridge over each carriage court, 5.3 m wide between parapets",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "mono_section"
+  ],
+  "locator": "plates 300, 302",
+  "method": "Read off plan and section",
+  "derived_from": [],
+  "note": ""
+}

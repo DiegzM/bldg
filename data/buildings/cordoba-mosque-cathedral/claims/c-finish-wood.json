@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-wood",
+  "attribute": "finish.ceiling",
+  "value": "plain-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_es"
+  ],
+  "locator": null,
+  "method": "boards and beams in the restored aisles",
+  "derived_from": [],
+  "note": ""
+}

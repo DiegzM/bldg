@@ -1,0 +1,31 @@
+{
+  "id": "gable_knight",
+  "name": "Knight on the west gable",
+  "generator": "nsw_figures",
+  "params": {
+    "at": [
+      {
+        "x": -55.457,
+        "y": -5.331,
+        "z": 40.85,
+        "h": 3.3,
+        "dir": 191.4,
+        "kind": "knight"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "color": {
+    "claim": "c-col-copper"
+  },
+  "claims": [
+    "c-gable-figures",
+    "c-years-palas",
+    "c-col-copper"
+  ]
+}

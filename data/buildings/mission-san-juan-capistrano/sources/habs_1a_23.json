@@ -1,0 +1,25 @@
+{
+  "id": "habs_1a_23",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_EXTERIOR_VIEW_OF_SANCTUARY_AND_WEST_TRANSEPT_WINDOWS._-_Mission_San_Juan_Capistrano,_Stone_Church,_HABS_CAL,30-SAJUC,1A-23.tif",
+  "title": "HABS photo 1A-23: sanctuary and west transept windows",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "51d3aa251d08245b78d56f1527593bc9e48005610d08142d6609dd0b6d6b6657",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 16,
+    "shows": "two splayed square windows",
+    "approximate": true
+  }
+}

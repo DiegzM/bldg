@@ -1,0 +1,24 @@
+{
+  "id": "court_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:Innenhof_vom_Schloss_Neuschwanstein,_Bayern.jpg",
+  "title": "Upper courtyard, 2019",
+  "kind": "photo",
+  "note": "East gable down to the paving; scaffold on the Knights House.",
+  "date": "2019-08-21",
+  "date_basis": "EXIF",
+  "author": "Woffka rus",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5577,
+    "lon": 10.75,
+    "heading_deg": 247,
+    "shows": "east gable",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "0ed368f8532092d4316465de4a1d39962e250d99215d5b3e88998cf01a203465",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

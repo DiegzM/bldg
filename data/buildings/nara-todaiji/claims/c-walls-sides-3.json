@@ -1,0 +1,17 @@
+{
+  "id": "c-walls-sides-3",
+  "attribute": "side.openings",
+  "value": "middle bay of the sides a door with cusped leaves, white boards in two rows beside it, dark lattice window next; back wall alike with a middle door",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "east_2006",
+    "east_2014",
+    "back_deer_2010"
+  ],
+  "locator": null,
+  "method": "east side seen in two photos; west taken as its mirror; the back is mostly behind trees",
+  "derived_from": [],
+  "note": ""
+}

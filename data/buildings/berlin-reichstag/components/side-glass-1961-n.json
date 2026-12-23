@@ -1,0 +1,77 @@
+{
+ "id": "side-glass-1961-n",
+ "name": "Glass entrance bay, north",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     17.62,
+     -1.6
+    ],
+    "b": [
+     35.58,
+     -1.6
+    ],
+    "openings": [
+     {
+      "at": 8.98,
+      "w": 3.2,
+      "sill": 0.3,
+      "head": 5.15,
+      "top": "flat",
+      "panes": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "a": [
+     17.62,
+     -0.7
+    ],
+    "b": [
+     35.58,
+     -0.7
+    ],
+    "openings": [
+     {
+      "at": 8.98,
+      "w": 3.2,
+      "sill": 5.75,
+      "head": 8.195,
+      "top": "flat",
+      "panes": [
+       2,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim",
+  "bar": 0.07,
+  "glass": "#39464a"
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-rebuilt-1960s",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

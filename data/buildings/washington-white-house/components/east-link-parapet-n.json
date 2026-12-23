@@ -1,0 +1,36 @@
+{
+ "id": "east-link-parapet-n",
+ "name": "Link to the east terrace, parapet",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    60.22,
+    14.46
+   ],
+   [
+    51.67,
+    14.46
+   ]
+  ],
+  "z": 3.9,
+  "height": 0.45,
+  "depth": 0.02,
+  "back": 0.24,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-terrace-1902",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

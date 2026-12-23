@@ -1,0 +1,50 @@
+{
+  "id": "gothic-wall-w",
+  "name": "Gothic nave, west wall",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -31.36,
+      -67.1
+    ],
+    "b": [
+      -31.36,
+      -80.2
+    ],
+    "z0": 9.0,
+    "z1": 14.0,
+    "t": 1.0,
+    "peak": [
+      6.55,
+      17.3
+    ],
+    "openings": [
+      {
+        "at": 6.55,
+        "w": 1.8,
+        "sill": 11,
+        "head": 14.2,
+        "shape": "pointed",
+        "kind": "window"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1489,
+  "valid_to": null,
+  "claims": [
+    "c-gothic-nave",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

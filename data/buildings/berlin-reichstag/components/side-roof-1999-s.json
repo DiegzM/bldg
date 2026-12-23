@@ -1,0 +1,42 @@
+{
+ "id": "side-roof-1999-s",
+ "name": "Glazed roof, south",
+ "generator": "brt_shed",
+ "params": {
+  "w": 52.8,
+  "d": 14.95,
+  "foot": 26.0,
+  "low": 29.3,
+  "high": 31.5,
+  "nx": 28,
+  "ny": 8,
+  "solid": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ "position": [
+  63.4,
+  -26.4,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-roof-terrace-1999",
+  "c-reopened-1999",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

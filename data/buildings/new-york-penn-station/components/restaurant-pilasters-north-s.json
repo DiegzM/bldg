@@ -1,0 +1,45 @@
+{
+  "id": "restaurant-pilasters-north-s",
+  "name": "Lunch room: pilasters, s",
+  "generator": "pnyc_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          6.1,
+          -15.9
+        ],
+        "b": [
+          -6.1,
+          -15.9
+        ],
+        "at": [
+          6.1
+        ]
+      }
+    ],
+    "z0": 0,
+    "z1": 8.6,
+    "width": 0.6,
+    "out": 0.16
+  },
+  "position": [
+    140.2,
+    94.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-dining",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-dining"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-dining"
+  },
+  "note": ""
+}

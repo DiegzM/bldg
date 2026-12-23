@@ -1,0 +1,76 @@
+{
+  "id": "old-south-recess-1811-inner",
+  "name": "Bare brick face of the south (old House) wing toward the open middle",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      16.28,
+      -15.13
+    ],
+    "b": [
+      -18.3,
+      -15.13
+    ],
+    "z0": 0,
+    "z1": 19.999999999999996,
+    "t": 0.8,
+    "openings": [
+      {
+        "at": 11.3,
+        "w": 1.5,
+        "sill": 2.0,
+        "head": 4.8,
+        "top": "round"
+      },
+      {
+        "at": 11.3,
+        "w": 1.5,
+        "sill": 8.0,
+        "head": 11.2,
+        "top": "round"
+      },
+      {
+        "at": 23.3,
+        "w": 1.5,
+        "sill": 2.0,
+        "head": 4.8,
+        "top": "round"
+      },
+      {
+        "at": 23.3,
+        "w": 1.5,
+        "sill": 8.0,
+        "head": 11.2,
+        "top": "round"
+      },
+      {
+        "at": 17.3,
+        "w": 2.4,
+        "sill": 0.02,
+        "head": 3.4,
+        "top": "round"
+      }
+    ],
+    "back": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1811,
+  "valid_to": 1824,
+  "claims": [
+    "c-inner-brick",
+    "c-south-wing-1807",
+    "c-south-recess-1814",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

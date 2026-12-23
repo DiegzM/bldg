@@ -1,0 +1,39 @@
+{
+  "id": "chancel-floor",
+  "name": "Main chapel floor",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        38.6,
+        -55.45,
+        49.55,
+        -42.55
+      ]
+    ],
+    "z": 0.75,
+    "foot": -0.35,
+    "tone": "+#c4b8a8"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-floor",
+    "c-finish-floor",
+    "c-color-floor"
+  ],
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  }
+}

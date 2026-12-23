@@ -1,0 +1,17 @@
+{
+  "id": "c-canopy",
+  "attribute": "room.canopy",
+  "value": "Painted canopy above the open eye of the inner dome, 1865; drawn as a stand-in without figures",
+  "valid_from": 1865,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "aoc_rotunda",
+    "allen_10",
+    "dome_section_1859"
+  ],
+  "locator": "page; chapter 10",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

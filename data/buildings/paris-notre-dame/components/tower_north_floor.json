@@ -1,0 +1,54 @@
+{
+  "id": "tower_north_floor",
+  "name": "North tower: belfry floor",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            5.4,
+            7.6,
+            44.85
+          ],
+          [
+            16.0,
+            7.6,
+            44.85
+          ],
+          [
+            16.0,
+            20.0,
+            44.85
+          ],
+          [
+            5.4,
+            20.0,
+            44.85
+          ]
+        ],
+        "t": 0.4
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-towers-form",
+    "c-towers-size",
+    "c-towers-built",
+    "c-plan-west",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

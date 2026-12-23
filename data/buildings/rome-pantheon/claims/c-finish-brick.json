@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-brick",
+  "attribute": "finish.walls",
+  "value": "brick",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_fr"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

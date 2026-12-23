@@ -1,0 +1,63 @@
+{
+  "id": "inner-dome-rail",
+  "name": "Balustrade round the eye of the inner dome",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            9.9,
+            51.55
+          ],
+          [
+            9.75,
+            51.6
+          ],
+          [
+            9.75,
+            51.9
+          ],
+          [
+            9.9,
+            51.95
+          ],
+          [
+            9.9,
+            52.7
+          ],
+          [
+            9.75,
+            52.72
+          ],
+          [
+            9.75,
+            52.95
+          ],
+          [
+            10.2,
+            52.95
+          ],
+          [
+            10.2,
+            51.6
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1864,
+  "claims": [
+    "c-inner-dome",
+    "c-iron-dome",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-front-screens",
+  "attribute": "front.screens",
+  "value": "dark wooden lattice screens in the court arches west of the Palmas door",
+  "valid_from": 1975,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "roof_a",
+    "roof_e"
+  ],
+  "locator": null,
+  "method": "seen on photos of 2015 and 2024; the year is a guess from the restorations of the 1970s",
+  "derived_from": [],
+  "note": ""
+}

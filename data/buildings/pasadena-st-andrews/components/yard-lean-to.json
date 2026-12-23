@@ -1,0 +1,92 @@
+{
+  "id": "yard-lean-to",
+  "name": "Low rooms west of the first south chapel",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          1.3,
+          -6.45
+        ],
+        "b": [
+          8.19,
+          -6.45
+        ],
+        "t": 0.3,
+        "top": 5.28,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.4,
+            "w": 0.62,
+            "sill": 2.9,
+            "head": 4.1,
+            "fill": "glass",
+            "frame": [
+              0.08,
+              0.04
+            ]
+          },
+          {
+            "at": 5.6,
+            "w": 0.95,
+            "sill": 1.36,
+            "head": 3.4,
+            "top": "flat",
+            "fill": "door",
+            "door": true,
+            "rows": 3,
+            "frame": [
+              0.12,
+              0.04
+            ]
+          }
+        ]
+      },
+      {
+        "a": [
+          1.3,
+          -5.51
+        ],
+        "b": [
+          1.3,
+          -6.44
+        ],
+        "t": 0.3,
+        "top": [
+          [
+            0,
+            5.6
+          ],
+          [
+            0.92,
+            5.25
+          ]
+        ],
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-yard-lean-to",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "nave_gallery_parapet",
+  "name": "Parapet of the nave gallery",
+  "generator": "ndame_balustrades",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            21.5,
+            -13.85
+          ],
+          [
+            62.3,
+            -13.85
+          ]
+        ],
+        "z": 20.22,
+        "h": 1.1,
+        "pitch": 1.6
+      },
+      {
+        "path": [
+          [
+            62.3,
+            13.85
+          ],
+          [
+            21.5,
+            13.85
+          ]
+        ],
+        "z": 20.22,
+        "h": 1.1,
+        "pitch": 1.6
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-color-stone"
+  ]
+}

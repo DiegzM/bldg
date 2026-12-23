@@ -1,0 +1,15 @@
+{
+  "id": "c-col-paving-white",
+  "attribute": "color.paving_white",
+  "value": "#dccfb8",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "esri_aerial"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: plinth paving",
+  "derived_from": [],
+  "note": ""
+}

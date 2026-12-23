@@ -1,0 +1,34 @@
+{
+  "id": "roof-s3",
+  "name": "Roof of the Guadalupe chapel",
+  "generator": "hip_shell",
+  "params": {
+    "x0": 30.5,
+    "x1": 35.9,
+    "y0": -8.8,
+    "y1": -5.5,
+    "z": 8.1,
+    "pitch_deg": 30.0,
+    "end": "S",
+    "over": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-chapel-size",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

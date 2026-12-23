@@ -1,0 +1,17 @@
+{
+  "id": "c-walls",
+  "attribute": "garden.walls",
+  "value": "sandstone walls about 8 m high, two mid-wall pavilions, corner towers",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "osm_taj",
+    "esri_aerial",
+    "naubat_2014"
+  ],
+  "locator": null,
+  "method": "lines from the map; heights scaled off a frontal photograph by the width of the pavilion on the map, good to a meter",
+  "derived_from": [],
+  "note": ""
+}

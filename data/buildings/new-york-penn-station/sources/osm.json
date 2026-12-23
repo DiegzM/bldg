@@ -1,0 +1,18 @@
+{
+  "id": "osm",
+  "url": "https://www.openstreetmap.org/#map=18/40.75045/-73.99340",
+  "title": "OpenStreetMap: buildings and streets around the site",
+  "kind": "map",
+  "note": "House lines of Seventh and Eighth Avenue, 31st and 33rd Street from the old buildings that keep them",
+  "date": "2026-12-22",
+  "date_basis": "day the data was read",
+  "author": "OpenStreetMap contributors",
+  "publisher": "OpenStreetMap Foundation",
+  "archive_url": null,
+  "sha256": "750564c7e5b5fdfe0a05b2cd7a0112c74fcc4ed90baa5c847f1f286674f2d804",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

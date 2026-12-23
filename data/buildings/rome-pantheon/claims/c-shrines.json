@@ -1,0 +1,17 @@
+{
+  "id": "c-shrines",
+  "attribute": "rotunda.shrines",
+  "value": "eight small shrines between the recesses, 4.6 wide, standing 1.2 forward: base 2.2 high, two columns 4.3 high, cornice at 7.4 and a gable to 8.4; triangular and curved gables alternate",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_cross",
+    "fpir_plan",
+    "fpir_long"
+  ],
+  "locator": "plates II, X and XI",
+  "method": null,
+  "derived_from": [],
+  "note": "the two shrines beside the apse and beside the door have triangular gables"
+}

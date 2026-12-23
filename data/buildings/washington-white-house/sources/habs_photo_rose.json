@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_rose",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026323pv.jpg",
+  "title": "HABS photo DC-37-172: Rose Garden",
+  "kind": "photo",
+  "note": "West Wing east side and the terrace from the garden",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "e70c10eb3f2d34c933bfa75fefe44705355640a870db5322dc4c0ffd50d6edf5",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8973,
+    "lon": -77.0369,
+    "heading_deg": 320,
+    "shows": "West Wing and west terrace from the south-east",
+    "approximate": true
+  }
+}

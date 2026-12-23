@@ -1,0 +1,45 @@
+{
+  "id": "altar_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon,_Rome,_main_altar,_2013-03-07.jpg",
+  "title": "Apse and high altar, 2013",
+  "kind": "photo",
+  "note": "Apse from the floor to the dome: choir stalls, altar with six candlesticks, icon, benches in two groups, floor.",
+  "date": "2013-03-07",
+  "date_basis": "date in the title",
+  "author": "Szilas",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4c63def13a88f8a1e22e845f0b8c501e1d8a1327a57f1f059fedbb2448b911d4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89866,
+    "lon": 12.47683,
+    "heading_deg": 176,
+    "shows": "inside: apse",
+    "approximate": true,
+    "model": {
+      "at": [
+        0.098,
+        5.643,
+        2.915
+      ],
+      "look": [
+        0.013,
+        -14.659,
+        9.67
+      ],
+      "fov": 62.769,
+      "roll_deg": -0.96,
+      "size_px": [
+        1280,
+        2218
+      ],
+      "residual_px": 13.9,
+      "quality": "rough"
+    }
+  }
+}

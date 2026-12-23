@@ -1,0 +1,53 @@
+{
+ "id": "side-b-ledge-n2",
+ "name": "Ledge over the basement, north, west half",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      0.01,
+      -0.39
+     ],
+     [
+      17.59,
+      -0.39
+     ],
+     [
+      17.59,
+      1.0
+     ],
+     [
+      0.01,
+      1.0
+     ]
+    ],
+    5.45,
+    5.7
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  -9.0,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

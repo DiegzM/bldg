@@ -1,0 +1,44 @@
+{
+ "id": "east-wing-attic",
+ "name": "East Wing attic",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    93.13,
+    -19.3
+   ],
+   [
+    110.1,
+    -19.3
+   ],
+   [
+    110.1,
+    22.0
+   ],
+   [
+    93.13,
+    22.0
+   ]
+  ],
+  "closed": true,
+  "z": 5.56,
+  "height": 1.86,
+  "depth": 0.03,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-wing-1942",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

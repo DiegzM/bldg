@@ -1,0 +1,18 @@
+{
+  "id": "c-sala-chapel",
+  "attribute": "sala.as_church",
+  "value": "From about 1891 until the Serra chapel was repaired in the 1920s the sala was the church: coved ceiling, altar with shelves, a small arched side altar, choir loft and boxed stair.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "chs_726",
+    "chs_724",
+    "sala_chapel",
+    "engelhardt_1922"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The altar is placed at the north end from where the doors fall in the photos."
+}

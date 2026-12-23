@@ -1,0 +1,44 @@
+{
+  "id": "cvc_plaza_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol_Visitor_Center_Plaza.jpg",
+  "title": "Aerial 2008 of the east plaza",
+  "kind": "photo",
+  "note": "East front, roofs and the visitor center plaza with skylights and stairs",
+  "date": "2008-09-23",
+  "date_basis": "page data",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9b3231642682bec88090003c48f72ff018078dea227a295e923a2ab2c3f623d0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8881,
+    "lon": -77.005253,
+    "heading_deg": 305,
+    "shows": "from above, south-east",
+    "approximate": true,
+    "model": {
+      "at": [
+        627.695,
+        -269.967,
+        269.036
+      ],
+      "look": [
+        76.313,
+        38.002,
+        -43.594
+      ],
+      "fov": 20.894,
+      "size_px": [
+        1280,
+        852
+      ],
+      "residual_px": 3.4,
+      "quality": "rough"
+    }
+  }
+}

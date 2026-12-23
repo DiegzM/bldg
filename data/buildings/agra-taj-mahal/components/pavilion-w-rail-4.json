@@ -1,0 +1,29 @@
+{
+ "id": "pavilion-w-rail-4",
+ "name": "Garden pavilion in the middle of the west wall, railing 4",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 9.2,
+  "h": 0.8,
+  "posts": 2.6
+ },
+ "position": [
+  -153.1,
+  -214.6,
+  11.96
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-walls",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

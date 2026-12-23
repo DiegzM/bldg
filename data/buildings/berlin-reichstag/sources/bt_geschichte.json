@@ -1,0 +1,14 @@
+{
+  "id": "bt_geschichte",
+  "url": "https://www.bundestag.de/besuche/architektur/reichstag/geschichte",
+  "title": "Bundestag: history of the building",
+  "kind": "text",
+  "status": "ok",
+  "note": "Fire of 27/28 February 1933, rebuilding to 1973, handover 19 April 1999.",
+  "publisher": "Deutscher Bundestag",
+  "fail_count": 0,
+  "sha256": "84dddcd5f17399c6e55498c5d60e085f842b523fb6bbf966c2e90c7ad98abaaf",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

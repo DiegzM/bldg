@@ -1,0 +1,43 @@
+{
+  "id": "photo_cdv_1860s",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Alamo_CDV_c1860s.jpg",
+  "title": "Church in the 1860s",
+  "kind": "photo",
+  "note": "the Army's gable, upper windows, a flagstaff",
+  "date": "1860/1869",
+  "date_basis": "Commons page: 1860s",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3e9bd3302524e3759405fa1243b4f658af9300644972b09c1b4856668add5021",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4254,
+    "lon": -98.48665,
+    "heading_deg": 55,
+    "shows": "church front and south tower side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -14.035,
+        -55.34,
+        0.3
+      ],
+      "look": [
+        30.256,
+        -34.097,
+        7.674
+      ],
+      "fov": 30.076,
+      "size_px": [
+        1280,
+        808
+      ],
+      "residual_px": 6.4,
+      "quality": "rough"
+    }
+  }
+}

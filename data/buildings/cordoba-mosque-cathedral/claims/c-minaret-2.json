@@ -1,0 +1,18 @@
+{
+  "id": "c-minaret-2",
+  "attribute": "minaret.great",
+  "value": "square minaret 8.46 m wide and about 47 m high in two bodies, paired and triple horseshoe windows, saw-tooth battlements, dome and metal globes",
+  "valid_from": 951,
+  "valid_to": 1593,
+  "level": "documented",
+  "sources": [
+    "chapter_abd3",
+    "wikipedia_en",
+    "fernandez_puertas_2000",
+    "ugr_tower_study"
+  ],
+  "locator": "minaret section; painting of about 1500",
+  "method": null,
+  "derived_from": [],
+  "note": "The storm or earthquake of 1589 broke the upper part. Bells hung in it after 1236."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "palas_chimneys_west",
+  "name": "Palas: chimney stacks, west wing",
+  "generator": "nsw_stacks",
+  "params": {
+    "at": [
+      [
+        -45.51,
+        -14.45,
+        1.5,
+        1.1,
+        23.9,
+        28.4,
+        31.6
+      ],
+      [
+        -47.17,
+        7.46,
+        1.5,
+        1.1,
+        23.9,
+        28.4,
+        31.6
+      ]
+    ],
+    "turn": 11.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-chimneys",
+    "c-roof-south-2025",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

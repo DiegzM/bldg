@@ -1,0 +1,16 @@
+{
+  "id": "c-fire-2019",
+  "attribute": "fire.date",
+  "value": "15 April 2019: spire and the roofs of nave, choir and transept destroyed",
+  "level": "documented",
+  "valid_from": 2019,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia",
+    "fire_aerial_2019"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

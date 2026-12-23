@@ -1,0 +1,44 @@
+{
+  "id": "air_2007_nw",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Capitol_during_restoration_04923v.jpg",
+  "title": "Aerial 2007 from the north-west",
+  "kind": "photo",
+  "note": "Roofs, terraces, stairs and the small domes from above",
+  "date": "2007-04-30",
+  "date_basis": "page description",
+  "author": "Carol M. Highsmith",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "69844ecd2b38b3cc0a33fd36c02aedcac09949ebee57636234cfd4a022ba07f5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.892154,
+    "lon": -77.012524,
+    "heading_deg": 130,
+    "shows": "from above, north-west",
+    "approximate": true,
+    "model": {
+      "at": [
+        -588.011,
+        842.933,
+        326.876
+      ],
+      "look": [
+        -21.941,
+        17.553,
+        29.631
+      ],
+      "fov": 12.598,
+      "size_px": [
+        1024,
+        683
+      ],
+      "residual_px": 3.6,
+      "quality": "rough"
+    }
+  }
+}

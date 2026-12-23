@@ -1,0 +1,490 @@
+{
+ "source": "bourne_1080",
+ "size_px": [
+  1280,
+  1035
+ ],
+ "points": [
+  {
+   "px": [
+    261.0,
+    36.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    48.512
+   ],
+   "what": "SE minaret tip"
+  },
+  {
+   "px": [
+    261.0,
+    181.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    40.422
+   ],
+   "what": "SE minaret gallery 3"
+  },
+  {
+   "px": [
+    262.0,
+    402.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    28.164
+   ],
+   "what": "SE minaret gallery 2"
+  },
+  {
+   "px": [
+    259.0,
+    600.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    17.22
+   ],
+   "what": "SE minaret gallery 1"
+  },
+  {
+   "px": [
+    141.0,
+    343.0
+   ],
+   "at": [
+    -47.042,
+    -47.042,
+    48.512
+   ],
+   "what": "SW minaret tip"
+  },
+  {
+   "px": [
+    142.0,
+    422.0
+   ],
+   "at": [
+    -47.042,
+    -47.042,
+    40.422
+   ],
+   "what": "SW minaret gallery 3"
+  },
+  {
+   "px": [
+    141.0,
+    540.0
+   ],
+   "at": [
+    -47.042,
+    -47.042,
+    28.164
+   ],
+   "what": "SW minaret gallery 2"
+  },
+  {
+   "px": [
+    142.0,
+    646.0
+   ],
+   "at": [
+    -47.042,
+    -47.042,
+    17.22
+   ],
+   "what": "SW minaret gallery 1"
+  },
+  {
+   "px": [
+    741.0,
+    773.0
+   ],
+   "at": [
+    28.45,
+    -11.244,
+    6.685
+   ],
+   "what": "E face SE portal foot"
+  },
+  {
+   "px": [
+    1024.0,
+    770.0
+   ],
+   "at": [
+    28.45,
+    11.244,
+    6.685
+   ],
+   "what": "E face NE portal foot"
+  },
+  {
+   "px": [
+    606.0,
+    776.0
+   ],
+   "at": [
+    28.45,
+    -21.349,
+    6.685
+   ],
+   "what": "E face SE corner foot"
+  },
+  {
+   "px": [
+    480.0,
+    773.0
+   ],
+   "at": [
+    21.349,
+    -28.45,
+    6.685
+   ],
+   "what": "S face SE corner foot"
+  },
+  {
+   "px": [
+    1140.0,
+    767.0
+   ],
+   "at": [
+    28.45,
+    21.349,
+    6.685
+   ],
+   "what": "E face NE corner foot"
+  },
+  {
+   "px": [
+    1167.0,
+    764.0
+   ],
+   "at": [
+    21.349,
+    28.45,
+    6.685
+   ],
+   "what": "N face NE corner foot"
+  },
+  {
+   "px": [
+    447.0,
+    765.0
+   ],
+   "at": [
+    11.244,
+    -28.45,
+    6.685
+   ],
+   "what": "S face SE portal foot"
+  },
+  {
+   "px": [
+    390.0,
+    757.0
+   ],
+   "at": [
+    -11.244,
+    -28.45,
+    6.685
+   ],
+   "what": "S face SW portal foot"
+  },
+  {
+   "px": [
+    367.0,
+    755.0
+   ],
+   "at": [
+    -21.349,
+    -28.45,
+    6.685
+   ],
+   "what": "S face SW corner foot"
+  },
+  {
+   "px": [
+    1024.0,
+    328.0
+   ],
+   "at": [
+    28.45,
+    11.244,
+    39.445
+   ],
+   "what": "E face NE portal spire tip"
+  },
+  {
+   "px": [
+    605.0,
+    371.0
+   ],
+   "at": [
+    28.45,
+    -21.349,
+    34.335
+   ],
+   "what": "E face SE corner spire tip"
+  },
+  {
+   "px": [
+    480.0,
+    381.0
+   ],
+   "at": [
+    21.349,
+    -28.45,
+    34.335
+   ],
+   "what": "S face SE corner spire tip"
+  },
+  {
+   "px": [
+    447.0,
+    336.0
+   ],
+   "at": [
+    11.244,
+    -28.45,
+    39.445
+   ],
+   "what": "S face SE portal spire tip"
+  },
+  {
+   "px": [
+    389.0,
+    381.0
+   ],
+   "at": [
+    -11.244,
+    -28.45,
+    39.445
+   ],
+   "what": "S face SW portal spire tip"
+  },
+  {
+   "px": [
+    367.0,
+    456.0
+   ],
+   "at": [
+    -21.349,
+    -28.45,
+    34.335
+   ],
+   "what": "S face SW corner spire tip"
+  },
+  {
+   "px": [
+    1140.0,
+    402.0
+   ],
+   "at": [
+    28.45,
+    21.349,
+    34.335
+   ],
+   "what": "E face NE corner spire tip"
+  },
+  {
+   "px": [
+    1164.0,
+    418.0
+   ],
+   "at": [
+    21.349,
+    28.45,
+    34.335
+   ],
+   "what": "N face NE corner spire tip"
+  },
+  {
+   "px": [
+    1092.0,
+    373.0
+   ],
+   "at": [
+    11.244,
+    28.45,
+    39.445
+   ],
+   "what": "N face NE portal spire tip"
+  },
+  {
+   "px": [
+    604.0,
+    449.0
+   ],
+   "at": [
+    28.45,
+    -21.349,
+    28.813
+   ],
+   "what": "E face SE corner parapet"
+  },
+  {
+   "px": [
+    1138.0,
+    474.0
+   ],
+   "at": [
+    28.45,
+    21.349,
+    28.813
+   ],
+   "what": "E face NE corner parapet"
+  },
+  {
+   "px": [
+    745.0,
+    386.0
+   ],
+   "at": [
+    28.45,
+    -11.244,
+    33.877
+   ],
+   "what": "E face SE portal parapet"
+  },
+  {
+   "px": [
+    1020.0,
+    402.0
+   ],
+   "at": [
+    28.45,
+    11.244,
+    33.877
+   ],
+   "what": "E face NE portal parapet"
+  },
+  {
+   "px": [
+    886.0,
+    499.0
+   ],
+   "at": [
+    28.45,
+    0.0,
+    26.197
+   ],
+   "what": "E great arch apex"
+  },
+  {
+   "px": [
+    1090.0,
+    526.0
+   ],
+   "at": [
+    28.45,
+    16.396,
+    24.706
+   ],
+   "what": "E face NE upper niche apex"
+  },
+  {
+   "px": [
+    1090.0,
+    660.0
+   ],
+   "at": [
+    28.45,
+    16.396,
+    14.434
+   ],
+   "what": "E face NE lower niche apex"
+  },
+  {
+   "px": [
+    674.0,
+    513.0
+   ],
+   "at": [
+    28.45,
+    -16.396,
+    24.706
+   ],
+   "what": "E face SE upper niche apex"
+  },
+  {
+   "px": [
+    675.0,
+    662.0
+   ],
+   "at": [
+    28.45,
+    -16.396,
+    14.434
+   ],
+   "what": "E face SE lower niche apex"
+  },
+  {
+   "px": [
+    675.0,
+    628.0
+   ],
+   "at": [
+    28.45,
+    -16.396,
+    16.776
+   ],
+   "what": "E face SE upper niche sill"
+  },
+  {
+   "px": [
+    1090.0,
+    630.0
+   ],
+   "at": [
+    28.45,
+    16.396,
+    16.776
+   ],
+   "what": "E face NE upper niche sill"
+  },
+  {
+   "px": [
+    619.0,
+    282.0
+   ],
+   "at": [
+    16.442,
+    -16.442,
+    43.966
+   ],
+   "what": "SE chhatri tip"
+  },
+  {
+   "px": [
+    1000.0,
+    307.0
+   ],
+   "at": [
+    16.442,
+    16.442,
+    43.966
+   ],
+   "what": "NE chhatri tip"
+  },
+  {
+   "px": [
+    508.0,
+    352.0
+   ],
+   "at": [
+    -16.442,
+    -16.442,
+    43.966
+   ],
+   "what": "SW chhatri tip"
+  }
+ ],
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/KITLV_91973_-_Samuel_Bourne_-_Taj_Mahal_at_Agra_in_India_-_Around_1860.tif/lossy-page1-1280px-KITLV_91973_-_Samuel_Bourne_-_Taj_Mahal_at_Agra_in_India_-_Around_1860.tif.jpg"
+}

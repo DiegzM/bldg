@@ -1,0 +1,98 @@
+{
+ "id": "soot-south-west",
+ "name": "Soot of the fire, south-west",
+ "generator": "wh_soot",
+ "params": {
+  "a": [
+   0,
+   0
+  ],
+  "b": [
+   21.066,
+   0
+  ],
+  "openings": [
+   {
+    "at": 19.02,
+    "w": 1.46,
+    "sill": 3.95,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 14.95,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 10.82,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 6.65,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 2.67,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 19.02,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   },
+   {
+    "at": 14.95,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   },
+   {
+    "at": 10.82,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   },
+   {
+    "at": 6.65,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   },
+   {
+    "at": 2.67,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   }
+  ],
+  "tall": 1.7
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1814,
+ "valid_to": 1817,
+ "claims": [
+  "c-burned-1814"
+ ]
+}

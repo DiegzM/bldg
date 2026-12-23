@@ -1,0 +1,16 @@
+{
+  "id": "c-baptistery",
+  "attribute": "baptistery",
+  "value": "square building with a dome south-west of the church",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_plan_mw",
+    "osm_church"
+  ],
+  "locator": null,
+  "method": "measured on the plan and the map, about 1 m",
+  "derived_from": [],
+  "note": ""
+}

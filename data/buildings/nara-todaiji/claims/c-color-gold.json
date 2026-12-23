@@ -1,0 +1,16 @@
+{
+  "id": "c-color-gold",
+  "attribute": "color.ridge_ends",
+  "value": "#d9b45a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "samples #f6db98 and #d8c48b, less glare",
+  "derived_from": [],
+  "note": ""
+}

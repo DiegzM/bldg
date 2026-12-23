@@ -1,0 +1,70 @@
+{
+ "id": "cenotaph-mumtaz",
+ "name": "Cenotaph of Mumtaz Mahal",
+ "generator": "tajm_cenotaph",
+ "params": {
+  "steps": [
+   [
+    1.85,
+    3.35,
+    0,
+    0.5
+   ],
+   [
+    1.2,
+    2.65,
+    0.5,
+    0.68
+   ],
+   [
+    1.0,
+    2.45,
+    0.68,
+    0.86
+   ],
+   [
+    0.85,
+    2.3,
+    0.86,
+    1.02
+   ],
+   [
+    0.65,
+    2.1,
+    1.02,
+    1.45
+   ]
+  ],
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  }
+ },
+ "position": [
+  0,
+  0,
+  6.45
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-cenotaphs",
+  "c-years-tomb",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

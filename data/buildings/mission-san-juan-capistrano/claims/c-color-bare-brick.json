@@ -1,0 +1,16 @@
+{
+  "id": "c-color-bare-brick",
+  "attribute": "color.bare_brick",
+  "value": "#d6b293",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "plaza_church_2019",
+    "bell_wall_2018"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Pale brick with traces of whitewash."
+}

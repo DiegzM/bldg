@@ -1,0 +1,15 @@
+{
+  "id": "c-transept-fronts",
+  "attribute": "transept_fronts.built",
+  "value": "new north front about 1250, then the south front, finished by Pierre de Montreuil, who died in 1267",
+  "level": "documented",
+  "valid_from": 1270,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": "Shown from the stage year 1270."
+}

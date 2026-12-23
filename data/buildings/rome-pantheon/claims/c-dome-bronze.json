@@ -1,0 +1,16 @@
+{
+  "id": "c-dome-bronze",
+  "attribute": "dome.cover_ancient",
+  "value": "gilded bronze tiles over the dome",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": 663,
+  "sources": [
+    "wiki_it",
+    "wiki_en"
+  ],
+  "locator": "taken by Constans II in 663",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

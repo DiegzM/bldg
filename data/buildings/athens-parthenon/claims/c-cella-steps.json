@@ -1,0 +1,15 @@
+{
+  "id": "c-cella-steps",
+  "attribute": "cella.floor_m",
+  "value": "two steps, together 0.698 above the colonnade floor",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888"
+  ],
+  "locator": "2.291 ft",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

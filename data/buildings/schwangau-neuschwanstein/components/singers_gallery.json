@@ -1,0 +1,42 @@
+{
+  "id": "singers_gallery",
+  "name": "Singers' Hall: gallery parapet of small arches",
+  "generator": "nsw_frieze",
+  "params": {
+    "path": [
+      [
+        -28.15,
+        2.69
+      ],
+      [
+        -1.25,
+        2.69
+      ]
+    ],
+    "closed": false,
+    "z": 23.65,
+    "h": 0.7,
+    "step": 0.485,
+    "out": 0.3,
+    "cornice": 0.18
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-plaster",
+    "c-col-gold"
+  ]
+}

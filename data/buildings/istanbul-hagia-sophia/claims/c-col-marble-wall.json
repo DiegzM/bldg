@@ -1,0 +1,17 @@
+{
+  "id": "c-col-marble-wall",
+  "attribute": "color.marble walls",
+  "value": "#aaa69c",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "in_2026_leg",
+    "in_2026_nave",
+    "fossati_1852_navewest"
+  ],
+  "locator": null,
+  "method": "read by eye from photos of 2026 and the color plate of 1852",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,115 @@
+{
+  "id": "s3-bearers",
+  "name": "Stage III, standard-bearers (plain stand-ins)",
+  "generator": "tmay_figures",
+  "params": {
+    "items": [
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          3.0,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      },
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          4.3,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      },
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          5.6,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      },
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          -5.4,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      },
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          -6.7,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      },
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          -8.0,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      },
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          -9.3,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      },
+      {
+        "kind": "bearer",
+        "at": [
+          -19.2,
+          -10.6,
+          -5.05
+        ],
+        "size": 1.7,
+        "turn": 180,
+        "lean": 37
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1431,
+  "claims": [
+    "c-bearers",
+    "c-stage3-date",
+    "c-finish-ruin",
+    "c-color-carved"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-carved"
+  }
+}

@@ -5,10 +5,10 @@
   "kind": "text",
   "note": "The parish's own account.",
   "archive_url": null,
-  "sha256": "b9b943ede06c63412b2eda0fc91a6efe27a72be85c1d0443673d5751da7d94f8",
+  "sha256": "5e7c24d76231b5e13f0113e9c81606120ebfd42ac7252ccbce4ae3b386965beb",
   "content_type": "text/html",
-  "retrieved_at": "2026-12-16",
-  "last_checked": "2026-12-16",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
   "status": "ok",
   "fail_count": 0
 }

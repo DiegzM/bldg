@@ -1,0 +1,16 @@
+{
+  "id": "c-altar-medieval",
+  "attribute": "altar.medieval",
+  "value": "altar in front of the apse from 609; about 1270 it got a marble canopy on four columns, drawn about 3 square and 6 high; replaced in 1711",
+  "level": "inferred",
+  "valid_from": 609,
+  "valid_to": 1711,
+  "sources": [
+    "corpus_cosmatorum",
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": "church, altar and canopy are named in the texts and fragments survive; the sizes follow other Roman altar canopies of the time",
+  "derived_from": [],
+  "note": ""
+}

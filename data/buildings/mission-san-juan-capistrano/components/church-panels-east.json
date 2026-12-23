@@ -1,0 +1,42 @@
+{
+  "id": "church-panels-east",
+  "name": "Nave arches, east side",
+  "generator": "nave_panels",
+  "params": {
+    "side": "E",
+    "x": 8.63,
+    "bays": [
+      [
+        23.35,
+        4.55
+      ],
+      [
+        32.45,
+        4.55
+      ]
+    ],
+    "floor": 0.02,
+    "spring": 3.25,
+    "half": 3.19,
+    "rise": 2.5,
+    "top": 12.68
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-church-panels",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

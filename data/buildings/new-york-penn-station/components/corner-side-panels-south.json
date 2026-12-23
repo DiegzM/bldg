@@ -1,0 +1,62 @@
+{
+  "id": "corner-side-panels-south",
+  "name": "Corner pavilion, south panels",
+  "generator": "pnyc_panels",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          18.3,
+          0
+        ],
+        "items": [
+          [
+            1.5,
+            4.5,
+            8.2,
+            10.6
+          ],
+          [
+            5.5,
+            8.5,
+            8.2,
+            10.6
+          ],
+          [
+            9.5,
+            12.5,
+            8.2,
+            10.6
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    218.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,56 @@
+{
+  "id": "walk-parapet",
+  "name": "Wall along the walk",
+  "generator": "colos_band",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bands": [
+      {
+        "bays": [
+          0,
+          79
+        ],
+        "line": [
+          [
+            34.98,
+            12.5
+          ],
+          [
+            34.98,
+            13.75
+          ],
+          [
+            34.5,
+            13.75
+          ],
+          [
+            34.5,
+            12.5
+          ]
+        ],
+        "caps": false
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1349,
+  "claims": [
+    "c-ruin-inside",
+    "c-fin-brick",
+    "c-col-brick"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  }
+}

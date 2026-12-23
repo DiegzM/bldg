@@ -1,0 +1,17 @@
+{
+  "id": "c-fin-roof",
+  "attribute": "finish.roof",
+  "value": "standing-seam-metal",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "johannes_1886",
+    "aerial_nw",
+    "dop20"
+  ],
+  "locator": "roofs",
+  "method": "Seams running down the slopes show in the photograph of 1882 to 1885 and in those of today.",
+  "derived_from": [],
+  "note": ""
+}

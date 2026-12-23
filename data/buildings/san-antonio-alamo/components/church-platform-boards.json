@@ -1,0 +1,31 @@
+{
+  "id": "church-platform-boards",
+  "name": "Boards under the guns",
+  "generator": "ala_planks",
+  "params": {
+    "x0": 22.0,
+    "x1": 30.9,
+    "y0": 6.1,
+    "y1": 12.9,
+    "z": 5.0,
+    "t": 0.07
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1835,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-wood"
+  },
+  "claims": [
+    "c-church-ramp",
+    "finish-wood",
+    "color-wood"
+  ]
+}

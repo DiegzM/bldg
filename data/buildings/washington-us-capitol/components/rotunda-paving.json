@@ -1,0 +1,49 @@
+{
+  "id": "rotunda-paving",
+  "name": "Stone floor of the Rotunda",
+  "generator": "uscap_paving",
+  "params": {
+    "rings": [
+      0,
+      1.2,
+      2.7,
+      4.4,
+      6.1,
+      8.0,
+      9.9,
+      11.8,
+      13.4,
+      14.62
+    ],
+    "z": 6.4,
+    "tones": [
+      "#ddd8cc",
+      "#8f7b69",
+      "#a8937f",
+      "#8f7b69",
+      "#a8937f",
+      "#8f7b69",
+      "#a8937f",
+      "#8f7b69",
+      "#a8937f"
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-rotunda-wall",
+    "c-rotunda",
+    "c-finish-floor",
+    "c-color-floor"
+  ],
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  }
+}

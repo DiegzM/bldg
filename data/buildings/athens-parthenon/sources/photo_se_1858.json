@@ -1,0 +1,45 @@
+{
+  "id": "photo_se_1858",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non._Angle_sud-est._-_(Gl.I.A.b.48).jpg",
+  "title": "Photo 1858-60: south-east corner",
+  "kind": "photo",
+  "note": "East front and what is left of its pediment; south side broken behind it.",
+  "date": "1858/1860",
+  "date_basis": "Strasbourg University estimate",
+  "author": "Dimitrios Konstantinou",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a185f1f60512693a80f61b4b53e2b2bbd070d399f16c15a1f9831f9ad70f96fd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9711,
+    "lon": 23.7276,
+    "heading_deg": 300,
+    "shows": "east front and south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        183.989,
+        -28.801,
+        -3.143
+      ],
+      "look": [
+        59.655,
+        12.729,
+        9.111
+      ],
+      "fov": 21.143,
+      "roll_deg": -0.107,
+      "size_px": [
+        1280,
+        969
+      ],
+      "residual_px": 2.8,
+      "quality": "rough"
+    }
+  }
+}

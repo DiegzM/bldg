@@ -1,0 +1,43 @@
+{
+  "id": "chs_2093",
+  "url": "https://commons.wikimedia.org/wiki/File:Chapel_and_bell_tower_of_Mission_San_Juan_Capistrano,_1901_(CHS-2093).jpg",
+  "title": "CHS photo 2093: chapel and bell wall",
+  "kind": "photo",
+  "note": "",
+  "date": "1901",
+  "date_basis": "catalog date (California Historical Society)",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "b956d70a3dfe3eb727e1bf0dc0093cd9e891a3bf47c581f23731cefc209a69d3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 23,
+    "shows": "false front, four bells, stone church; a person for scale",
+    "approximate": true,
+    "model": {
+      "at": [
+        -33.16,
+        3.681,
+        1.6
+      ],
+      "look": [
+        -15.659,
+        38.782,
+        3.547
+      ],
+      "fov": 37.31,
+      "size_px": [
+        1920,
+        1516
+      ],
+      "residual_px": 8.1,
+      "quality": "good"
+    }
+  }
+}

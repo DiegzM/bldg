@@ -1,0 +1,16 @@
+{
+  "id": "c-middle-door-1771",
+  "attribute": "middle_door.widened",
+  "value": "middle post and part of the carving taken out by Soufflot, first stone 1 July 1771; a wide pointed door arch, tip about 7.5 m, in their place",
+  "level": "documented",
+  "valid_from": 1771,
+  "valid_to": 1859,
+  "sources": [
+    "projet_1843",
+    "dag_1841"
+  ],
+  "locator": "section on the changes of the 1700s",
+  "method": "the arch is read on the daguerreotype of 1841, scaled between the kings' gallery and the great gallery: about 5.4 m wide, tip 7.4 m",
+  "derived_from": [],
+  "note": "Restored before 1859; the 1853 photo shows the works still going on."
+}

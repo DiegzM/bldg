@@ -1,0 +1,38 @@
+{
+  "id": "house-corridor-east-entablature",
+  "name": "East entablature of the corridor to the House extension",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 16.988,
+    "height": 2.15,
+    "depth": 0.9,
+    "path": [
+      [
+        8.33,
+        -6.38
+      ],
+      [
+        8.33,
+        6.38
+      ]
+    ],
+    "back": 0.86,
+    "blocks": 1.05,
+    "face": 0.02
+  },
+  "position": [
+    0,
+    -60.25,
+    0
+  ],
+  "valid_from": 1862,
+  "valid_to": 1961,
+  "claims": [
+    "c-corridors",
+    "c-house-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

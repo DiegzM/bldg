@@ -1,0 +1,36 @@
+{
+  "id": "steps-e-old",
+  "name": "Steps at the east gates, before the terrace",
+  "generator": "mqc_stoops",
+  "params": {
+    "ys": [
+      -46.9,
+      -60.1,
+      -73.3,
+      -86.6,
+      -99.9
+    ],
+    "w": 7.4,
+    "d": 1.55,
+    "foot": -6
+  },
+  "position": [
+    88.2,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 987,
+  "valid_to": 1500,
+  "claims": [
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

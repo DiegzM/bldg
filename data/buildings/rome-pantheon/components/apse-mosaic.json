@@ -1,0 +1,96 @@
+{
+  "id": "apse-mosaic",
+  "name": "Pictures in the gold half dome",
+  "generator": "panth_mosaic",
+  "params": {
+    "at": 180,
+    "axis": 21.396,
+    "z": 13.23,
+    "radius": 4.67,
+    "deep": 4.604,
+    "items": [
+      {
+        "kind": "cross",
+        "turn": 0,
+        "up": 22,
+        "size": 0.72
+      },
+      {
+        "kind": "octagon",
+        "turn": -34,
+        "up": 23,
+        "size": 0.74
+      },
+      {
+        "kind": "octagon",
+        "turn": 34,
+        "up": 23,
+        "size": 0.74
+      },
+      {
+        "kind": "cross",
+        "turn": -68,
+        "up": 24,
+        "size": 0.7
+      },
+      {
+        "kind": "cross",
+        "turn": 68,
+        "up": 24,
+        "size": 0.7
+      },
+      {
+        "kind": "octagon",
+        "turn": 0,
+        "up": 48,
+        "size": 0.66
+      },
+      {
+        "kind": "cross",
+        "turn": -46,
+        "up": 48,
+        "size": 0.6
+      },
+      {
+        "kind": "cross",
+        "turn": 46,
+        "up": 48,
+        "size": 0.6
+      },
+      {
+        "kind": "cross",
+        "turn": 0,
+        "up": 74,
+        "size": 0.42
+      },
+      {
+        "kind": "octagon",
+        "turn": -72,
+        "up": 60,
+        "size": 0.4
+      },
+      {
+        "kind": "octagon",
+        "turn": 72,
+        "up": 60,
+        "size": 0.4
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-apse-mosaic",
+    "c-color-gold"
+  ],
+  "color": {
+    "claim": "c-color-gold"
+  },
+  "note": "The pattern of octagons and crosses is simplified."
+}

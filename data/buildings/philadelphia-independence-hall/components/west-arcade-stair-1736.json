@@ -1,0 +1,62 @@
+{
+ "id": "west-arcade-stair-1736",
+ "name": "West arcade, open stair",
+ "generator": "ihall_stair",
+ "params": {
+  "flights": [
+   {
+    "at": [
+     -5.18,
+     9.85,
+     0.455
+    ],
+    "dir": "W",
+    "n": 9,
+    "rise": 0.1709,
+    "go": 0.28,
+    "w": 1.1,
+    "rails": "R"
+   },
+   {
+    "at": [
+     -8.7,
+     9.85,
+     1.993
+    ],
+    "dir": "W",
+    "n": 8,
+    "rise": 0.1709,
+    "go": 0.28,
+    "w": 1.1,
+    "rails": "R"
+   }
+  ],
+  "landings": [
+   [
+    -8.7,
+    9.85,
+    -7.7,
+    11.0,
+    1.993
+   ]
+  ],
+  "soffit": 0.12
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1736,
+ "valid_to": 1812,
+ "claims": [
+  "c-wings-first",
+  "c-wings-first-look",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "c-color-wood"
+ ],
+ "color": {
+  "claim": "c-color-wood"
+ }
+}

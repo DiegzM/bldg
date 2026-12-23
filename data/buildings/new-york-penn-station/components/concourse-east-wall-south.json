@@ -1,0 +1,124 @@
+{
+  "id": "concourse-east-wall-south",
+  "name": "Wall between concourse and waiting room, south",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      37.9,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 14.0,
+    "t": 1.48,
+    "openings": [
+      {
+        "at": 24.75,
+        "w": 2.5,
+        "sill": 0.5,
+        "head": 6.5,
+        "top": "round",
+        "panes": [
+          3,
+          5
+        ]
+      },
+      {
+        "at": 20.45,
+        "w": 2.5,
+        "sill": 0.5,
+        "head": 6.5,
+        "top": "round",
+        "panes": [
+          3,
+          5
+        ]
+      },
+      {
+        "at": 12.75,
+        "w": 2.5,
+        "sill": 0.5,
+        "head": 6.5,
+        "top": "round",
+        "panes": [
+          3,
+          5
+        ]
+      },
+      {
+        "at": 8.45,
+        "w": 2.5,
+        "sill": 0.5,
+        "head": 6.5,
+        "top": "round",
+        "panes": [
+          3,
+          5
+        ]
+      },
+      {
+        "at": 24.75,
+        "w": 2.0,
+        "sill": -5.06,
+        "head": -1.6,
+        "top": "flat",
+        "panes": [
+          2,
+          3
+        ],
+        "door": "#5b4632"
+      },
+      {
+        "at": 8.95,
+        "w": 2.0,
+        "sill": -5.06,
+        "head": -1.6,
+        "top": "flat",
+        "panes": [
+          2,
+          3
+        ],
+        "door": "#5b4632"
+      },
+      {
+        "at": 2.95,
+        "w": 2.0,
+        "sill": -5.06,
+        "head": -1.6,
+        "top": "flat",
+        "panes": [
+          2,
+          3
+        ],
+        "door": "#5b4632"
+      }
+    ]
+  },
+  "position": [
+    79.42,
+    53.95,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sub-waiting",
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

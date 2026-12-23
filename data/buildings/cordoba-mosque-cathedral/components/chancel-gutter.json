@@ -1,0 +1,35 @@
+{
+  "id": "chancel-gutter",
+  "name": "Gutter behind the rooms of the main chapel",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        55.62,
+        -57.2,
+        56.7,
+        -40.8
+      ]
+    ],
+    "z0": 10.33,
+    "z1": 10.75,
+    "body": "#7d7364"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-roofs",
+    "c-color-lead"
+  ],
+  "color": {
+    "claim": "c-color-lead"
+  }
+}

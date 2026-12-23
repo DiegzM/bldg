@@ -1,0 +1,17 @@
+{
+  "id": "c-barracks",
+  "attribute": "barracks",
+  "value": "Long adobe building for the soldiers on the west of the front court, built in 1796.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "newcomb_1916",
+    "survey_1854"
+  ],
+  "locator": "report for 1796",
+  "method": "The report names new tile-roofed quarters for the guards; the match to this building follows the 1916 plan.",
+  "derived_from": [],
+  "note": ""
+}

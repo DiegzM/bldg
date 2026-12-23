@@ -1,0 +1,15 @@
+{
+  "id": "c-convento-army-size",
+  "attribute": "long_barrack.army_size",
+  "value": "eaves 6.3 m, ridge 8.1 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "army_photo"
+  ],
+  "locator": "picture",
+  "method": "Scaled against the church tower and the known width of the end wall.",
+  "derived_from": [],
+  "note": ""
+}

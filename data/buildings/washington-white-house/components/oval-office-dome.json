@@ -1,0 +1,50 @@
+{
+ "id": "oval-office-dome",
+ "name": "Oval Office roof",
+ "generator": "wh_shell",
+ "params": {
+  "center": [
+   -48.9,
+   -19.4
+  ],
+  "rx": 4.75,
+  "ry": 5.8,
+  "rings": [
+   [
+    1,
+    7.01
+   ],
+   [
+    1,
+    7.18
+   ],
+   [
+    0.8,
+    7.55
+   ],
+   [
+    0.5,
+    7.8
+   ],
+   [
+    0.05,
+    7.92
+   ]
+  ],
+  "sides": 28
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-white-roof"
+ ],
+ "color": {
+  "claim": "c-color-white-roof"
+ }
+}

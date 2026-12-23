@@ -1,0 +1,47 @@
+{
+  "id": "old-south-recess-1811-pilasters",
+  "name": "Pilasters of the recessed bay of the south (old House) wing",
+  "generator": "uscap_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          16.3,
+          -24.45
+        ],
+        "b": [
+          16.3,
+          -15.15
+        ],
+        "at": [
+          1.0,
+          2.2,
+          7.1,
+          8.5
+        ]
+      }
+    ],
+    "z0": 7.550000000000001,
+    "z1": 17.02,
+    "width": 0.85,
+    "out": 0.22,
+    "foot": 1.15,
+    "fine": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1811,
+  "valid_to": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-south-wing-1807",
+    "c-color-sandstone"
+  ],
+  "color": {
+    "claim": "c-color-sandstone"
+  }
+}

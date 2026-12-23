@@ -1,0 +1,25 @@
+{
+  "id": "loc_towers",
+  "url": "https://www.loc.gov/item/2025708531/",
+  "title": "Postcard: towers and nave roof",
+  "kind": "photo",
+  "note": "From the choir side: back of the towers, lead roof, flying buttresses from above.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8527,
+    "lon": 2.3497,
+    "heading_deg": 310,
+    "shows": "towers from the roof",
+    "approximate": true
+  },
+  "date": "1900/1930",
+  "date_basis": "postcard; the library gives a range, and the look of the card is of about 1900 to 1930",
+  "publisher": "Library of Congress",
+  "author": "Neurdein (ND)"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "wall-doors",
+  "name": "Doors to the hollow piers",
+  "generator": "panth_slots",
+  "params": {
+    "r": 28.42,
+    "items": [
+      {
+        "at": 67.5,
+        "z": -1.27,
+        "w": 0.8,
+        "h": 1.98
+      },
+      {
+        "at": 112.5,
+        "z": -1.27,
+        "w": 0.8,
+        "h": 1.98
+      },
+      {
+        "at": 157.5,
+        "z": -1.27,
+        "w": 0.8,
+        "h": 1.98
+      },
+      {
+        "at": 202.5,
+        "z": -1.27,
+        "w": 0.8,
+        "h": 1.98
+      },
+      {
+        "at": 247.5,
+        "z": -1.27,
+        "w": 0.8,
+        "h": 1.98
+      },
+      {
+        "at": 292.5,
+        "z": -1.27,
+        "w": 0.8,
+        "h": 1.98
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-relieving-arches",
+    "c-color-white-marble"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

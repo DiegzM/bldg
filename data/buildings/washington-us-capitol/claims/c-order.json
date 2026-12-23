@@ -1,0 +1,17 @@
+{
+  "id": "c-order",
+  "attribute": "front.order",
+  "value": "One Corinthian order on a rusticated basement all round: columns 9.4 m, entablature 2.15 m, parapet with balustrade 2.1 m, top about 21.3 m (70 ft) above the east ground",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "brown_extension",
+    "brown_old_complete",
+    "brown_dome_built"
+  ],
+  "locator": "plates 90, 182, 183, 202; written 70 feet to top of balustrade",
+  "method": "Heights scaled from the elevations; the written shaft length (25 ft 2 1/8 in) checks the scale.",
+  "derived_from": [],
+  "note": ""
+}

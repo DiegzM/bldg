@@ -1,0 +1,51 @@
+{
+  "id": "palas_south_bay_roof_first",
+  "name": "South bay: flat roof, first sheets",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -15.65,
+          -11.85,
+          20.4
+        ],
+        [
+          -3.75,
+          -11.85,
+          20.4
+        ],
+        [
+          -3.75,
+          -8.4,
+          20.6
+        ],
+        [
+          -15.65,
+          -8.4,
+          20.6
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof-1880"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof-1880"
+  ],
+  "valid_to": 1950
+}

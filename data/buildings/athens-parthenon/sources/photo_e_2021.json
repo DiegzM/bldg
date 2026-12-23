@@ -1,0 +1,25 @@
+{
+  "id": "photo_e_2021",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_the_sekos_of_the_Parthenon_from_the_East_Facade_on_July_12,_2021.jpg",
+  "title": "Photo 2021: into the east room",
+  "kind": "photo",
+  "note": "Crane in the middle, west door wall with its lintel and the lined doorway, low blocks of the east wall.",
+  "date": "2021-07-12",
+  "date_basis": "date on the page",
+  "author": "George E. Koronaios",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4d2e163990f49469562051af71a4b473a4429e7e69d9d4fb9d642b2e205f7be0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9715,
+    "lon": 23.7272,
+    "heading_deg": 257,
+    "shows": "between the east columns, looking west",
+    "approximate": true
+  }
+}

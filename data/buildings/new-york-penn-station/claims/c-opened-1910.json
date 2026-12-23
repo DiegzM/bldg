@@ -1,0 +1,15 @@
+{
+  "id": "c-opened-1910",
+  "attribute": "opened",
+  "value": "8 September and 27 November 1910",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_station"
+  ],
+  "locator": "construction and opening",
+  "method": null,
+  "derived_from": [],
+  "note": "Long Island trains first, then the whole station"
+}

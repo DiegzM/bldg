@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone-in",
+  "attribute": "color.walls_inside",
+  "value": "#e6d6bd",
+  "level": "inferred",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [
+    "fl_aisle_2025",
+    "fl_nave_2025"
+  ],
+  "locator": null,
+  "method": "sampled from the lit vaults of 2025, made a little less yellow because lamps light them",
+  "derived_from": [],
+  "note": ""
+}

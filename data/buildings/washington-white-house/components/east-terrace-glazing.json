@@ -1,0 +1,124 @@
+{
+ "id": "east-terrace-glazing",
+ "name": "East terrace, glazed colonnade",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   63.6,
+   4.6
+  ],
+  "b": [
+   90.42,
+   4.6
+  ],
+  "openings": [
+   {
+    "at": 1.49,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 4.47,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 7.45,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 10.43,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 13.41,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 16.39,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 19.37,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 22.35,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   },
+   {
+    "at": 25.33,
+    "w": 2.56,
+    "sill": 0.1,
+    "head": 3.05,
+    "panes": [
+     3,
+     3
+    ]
+   }
+  ],
+  "deep": 0.0,
+  "frame": 0.08,
+  "inside": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-terrace-1902",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

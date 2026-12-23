@@ -1,0 +1,17 @@
+{
+  "id": "c-porch-columns",
+  "attribute": "porches.columns_m",
+  "value": "six at each end, 10.08 high; 1.717 thick in the west, 1.647 in the east; axes 4.19 apart, 3.67 at the corners",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl4",
+    "penrose_pl16"
+  ],
+  "locator": "5.632 and 5.402 ft; plate 4 spacings; plate 16 height 33.076 ft",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

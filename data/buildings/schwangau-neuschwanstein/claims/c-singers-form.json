@@ -1,0 +1,17 @@
+{
+  "id": "c-singers-form",
+  "attribute": "singers_hall.form",
+  "value": "stage arcade on the west side, gallery on the north side, coffered timber ceiling",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "singers_loc",
+    "singers_1900",
+    "bsv_singers"
+  ],
+  "locator": null,
+  "method": "Order from the text and both photographs; heights judged against the benches and doors, good to about half a meter.",
+  "derived_from": [],
+  "note": ""
+}

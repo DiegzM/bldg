@@ -1,0 +1,45 @@
+{
+ "id": "east-wing-roof-1736",
+ "name": "East wing, roof",
+ "generator": "ihall_hip",
+ "params": {
+  "ring": [
+   43.04,
+   5.53,
+   57.08,
+   14.52
+  ],
+  "eave": 6.62,
+  "top": 9.08,
+  "inner": [
+   47.81,
+   9.995000000000001,
+   52.31,
+   10.055
+  ],
+  "over": 0.5,
+  "low": 6.36,
+  "thick": 0.12
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1736,
+ "valid_to": 1812,
+ "claims": [
+  "c-wings-first",
+  "c-wings-first-look",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "finish-roof",
+  "c-color-shingle"
+ ],
+ "finish": {
+  "claim": "finish-roof"
+ },
+ "color": {
+  "claim": "c-color-shingle"
+ }
+}

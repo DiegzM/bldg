@@ -1,0 +1,15 @@
+{
+  "id": "c-belfry",
+  "attribute": "belfry.medieval",
+  "value": "a single medieval bell tower stood over the porch until the 1620s",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": 1626,
+  "sources": [
+    "wiki_en"
+  ],
+  "locator": "The medieval belfry was also removed",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

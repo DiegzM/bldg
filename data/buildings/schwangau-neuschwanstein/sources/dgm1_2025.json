@@ -1,0 +1,17 @@
+{
+  "id": "dgm1_2025",
+  "url": "https://download1.bayernwolke.de/a/dgm/dgm1/631_5268.tif",
+  "title": "Laser terrain model, 1 m: the rock, the courts and the road",
+  "kind": "map",
+  "note": "Bare ground every meter, DHHN2016.",
+  "date": "2025-03-08",
+  "date_basis": "date stored in the file",
+  "author": "Bayerische Vermessungsverwaltung",
+  "publisher": "geodaten.bayern.de",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "75d08999c34ca2f913504ee3ba8b50d37ad811f246bf05c5df8384da25495f16",
+  "content_type": "image/tiff",
+  "retrieved_at": "2026-12-22"
+}

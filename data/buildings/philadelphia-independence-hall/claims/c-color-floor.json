@@ -1,0 +1,15 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.floor",
+  "value": "#6d5245",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nps_furnishings"
+  ],
+  "locator": null,
+  "method": "floor boards read #5a4640 in the Park Service photo, lightened for the room's shade",
+  "derived_from": [],
+  "note": ""
+}

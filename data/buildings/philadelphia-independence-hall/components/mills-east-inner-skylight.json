@@ -1,0 +1,45 @@
+{
+ "id": "mills-east-inner-skylight",
+ "name": "Mills row east, inner part, round skylight",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 38.676,
+  "y": 6.782,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 10,
+    "r": 1.75,
+    "z0": 10.6,
+    "z1": 13.2,
+    "t": 0.12,
+    "arch": [
+     0.84,
+     11.95,
+     12.8
+    ],
+    "top": "flat",
+    "blind": true,
+    "fill": "#1d2328",
+    "cornice": [
+     0.3,
+     0.3
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1860,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-skylights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

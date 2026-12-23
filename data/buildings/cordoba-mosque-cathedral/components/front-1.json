@@ -1,0 +1,141 @@
+{
+  "id": "front-1",
+  "name": "Arches to the courtyard, 786",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      36.7,
+      -1.5
+    ],
+    "b": [
+      -36.7,
+      -1.5
+    ],
+    "z0": -0.03,
+    "z1": 10.2,
+    "t": 1.52,
+    "buttress": [],
+    "openings": [
+      {
+        "at": 70.833,
+        "w": 2.681,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 64.635,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 57.775,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 50.915,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 44.055,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 36.7,
+        "w": 4.796,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 29.345,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 22.485,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 15.625,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 8.765,
+        "w": 3.892,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 2.567,
+        "w": 2.681,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      }
+    ],
+    "ends": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 786,
+  "valid_to": null,
+  "claims": [
+    "c-years-1",
+    "c-north-front",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

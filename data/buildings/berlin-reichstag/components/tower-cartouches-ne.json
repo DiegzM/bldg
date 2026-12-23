@@ -1,0 +1,60 @@
+{
+ "id": "tower-cartouches-ne",
+ "name": "Carved shields on the tower corners, north-east",
+ "generator": "brt_shields",
+ "params": {
+  "items": [
+   [
+    -7.45,
+    -7.45,
+    35.1,
+    1.5,
+    4.4,
+    -45
+   ],
+   [
+    7.45,
+    -7.45,
+    35.1,
+    1.5,
+    4.4,
+    45
+   ],
+   [
+    7.45,
+    7.45,
+    35.1,
+    1.5,
+    4.4,
+    135
+   ],
+   [
+    -7.45,
+    7.45,
+    35.1,
+    1.5,
+    4.4,
+    225
+   ]
+  ]
+ },
+ "position": [
+  -57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-tower-crowns",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "Plain bosses in place of the carved shields."
+}

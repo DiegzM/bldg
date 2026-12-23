@@ -1,0 +1,56 @@
+{
+  "id": "front-shop-capitals-north",
+  "name": "Piers behind the colonnade, north",
+  "generator": "pnyc_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          29.9,
+          0
+        ],
+        "at": [
+          3.225,
+          6.575,
+          9.925,
+          13.275,
+          16.625,
+          19.975,
+          23.325,
+          26.675
+        ]
+      }
+    ],
+    "z0": 0.95,
+    "z1": 8.2,
+    "width": 0.9,
+    "out": 0.12
+  },
+  "position": [
+    229.6,
+    79.3,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-block-roof",
+  "attribute": "block.roof",
+  "value": "very low gabled roof on the block, ridge about 0.8 above its edge",
+  "level": "guessed",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_dome",
+    "fpir_side"
+  ],
+  "locator": null,
+  "method": "the side view shows almost no roof over the cornice; the slope is a normal one for lead or tile over a terrace",
+  "derived_from": [],
+  "note": ""
+}

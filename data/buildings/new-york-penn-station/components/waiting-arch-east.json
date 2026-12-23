@@ -1,0 +1,36 @@
+{
+  "id": "waiting-arch-east",
+  "name": "Great arch, east",
+  "generator": "pnyc_archring",
+  "params": {
+    "r0": 6.06,
+    "r1": 7.7,
+    "spring": 10.9,
+    "foot": -5.03,
+    "key": 1.4,
+    "out": 0.22
+  },
+  "position": [
+    131.4,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-arches",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-north-portico-lantern",
+  "attribute": "portico.north.lantern",
+  "value": "hanging lantern in the middle of the portico",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_west_north"
+  ],
+  "locator": "drawn on the elevation of 1988",
+  "method": "seen in the survey; the first year is not known, so it is shown from the 1902 works on",
+  "derived_from": [],
+  "note": ""
+}

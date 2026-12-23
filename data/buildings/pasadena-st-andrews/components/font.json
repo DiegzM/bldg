@@ -1,0 +1,83 @@
+{
+  "id": "font",
+  "name": "Marble baptismal fountain",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "tube": [
+          48.45,
+          22.1,
+          1.41,
+          1.58,
+          1.25,
+          1.25,
+          8
+        ]
+      },
+      {
+        "tube": [
+          48.45,
+          22.1,
+          1.57,
+          2.3,
+          0.42,
+          0.32,
+          8
+        ]
+      },
+      {
+        "tube": [
+          48.45,
+          22.1,
+          2.29,
+          2.6,
+          0.55,
+          0.95,
+          16
+        ]
+      },
+      {
+        "tube": [
+          48.45,
+          22.1,
+          2.6,
+          2.68,
+          1.0,
+          1.0,
+          16
+        ]
+      },
+      {
+        "tube": [
+          48.45,
+          22.1,
+          2.67,
+          2.695,
+          0.86,
+          0.86,
+          16
+        ],
+        "mat": "#4c6f78"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-baptistery",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

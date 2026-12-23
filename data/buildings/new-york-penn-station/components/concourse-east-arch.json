@@ -1,0 +1,31 @@
+{
+  "id": "concourse-east-arch",
+  "name": "Arch of the great window",
+  "generator": "pnyc_archring",
+  "params": {
+    "r0": 4.03,
+    "r1": 5.0,
+    "spring": 9.3,
+    "out": 0.12,
+    "key": 0.9
+  },
+  "position": [
+    78.95,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

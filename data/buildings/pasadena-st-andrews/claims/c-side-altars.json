@@ -1,15 +1,18 @@
 {
   "id": "c-side-altars",
-  "attribute": "side altars.place",
-  "value": "at the west end of each aisle",
+  "attribute": "aisles.altars",
+  "value": "Mary at the south aisle end, Joseph at the north aisle end",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "maitai_2016"
+    "maitai_2016",
+    "maitai_altars_2016",
+    "perez_chapel_altar",
+    "parish_gallery"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "both drawn on the pattern of the one that is photographed closely",
   "derived_from": [],
-  "note": "Simplified"
+  "note": ""
 }

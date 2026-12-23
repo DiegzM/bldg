@@ -1,0 +1,25 @@
+{
+  "id": "may_1858",
+  "url": "https://commons.wikimedia.org/wiki/File:Iron_Columns_of_Peristyle_in_Place_1858_(9269182491).jpg",
+  "title": "May 16, 1858: brackets over the columns",
+  "kind": "photo",
+  "note": "The peristyle columns with the first brackets of the next level",
+  "date": "1858-05-16",
+  "date_basis": "written on the photograph",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "57bfc813a34685134bd2431f9fce164f2844686ac20a6659a4f948d18ada57e1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889857,
+    "lon": -77.007676,
+    "heading_deg": 270,
+    "shows": "dome base and east portico",
+    "approximate": true
+  }
+}

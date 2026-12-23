@@ -1,0 +1,16 @@
+{
+  "id": "c-roofs-1894",
+  "attribute": "roofs.1894",
+  "value": "low metal and glass roofs behind the parapets",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "academy_nw_1895",
+    "kick_southeast"
+  ],
+  "locator": null,
+  "method": "Only their edges are seen; pitch and glass are worked out from the plan and the later roofs.",
+  "derived_from": [],
+  "note": ""
+}

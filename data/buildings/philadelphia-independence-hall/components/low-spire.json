@@ -1,0 +1,43 @@
+{
+ "id": "low-spire",
+ "name": "Thin spire on the low roof",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "roof",
+    "mat": "trim",
+    "n": 4,
+    "r0": 0.46,
+    "r1": 0.46,
+    "z0": 23.2,
+    "z1": 23.75
+   },
+   {
+    "kind": "roof",
+    "mat": "trim",
+    "n": 8,
+    "r0": 0.375,
+    "r1": 0.09,
+    "z0": 23.74,
+    "z1": 29.2
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1781,
+ "valid_to": 1828,
+ "claims": [
+  "c-low-roof",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

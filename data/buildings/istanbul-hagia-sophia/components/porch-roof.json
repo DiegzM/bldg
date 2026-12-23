@@ -1,0 +1,46 @@
+{
+  "id": "porch-roof",
+  "name": "Lead roof of the outer narthex",
+  "generator": "hsoph_tower",
+  "params": {
+    "x0": -31.7,
+    "x1": 31.7,
+    "profile": [
+      [
+        49.6,
+        9.75
+      ],
+      [
+        55.65,
+        9.0
+      ]
+    ],
+    "part": "lead",
+    "axis": "y",
+    "mirror": [
+      -1,
+      1
+    ],
+    "over": 0.0,
+    "cap": 0.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-narthex",
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

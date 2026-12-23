@@ -1,0 +1,17 @@
+{
+  "id": "c-cut-heights",
+  "attribute": "stump.heights",
+  "value": "broken off near the last floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982",
+    "inegi_lidar",
+    "site_2024_nw"
+  ],
+  "locator": "",
+  "method": "What the plan shows standing, with heights from the lidar surface: Stage III and IV stubs 1.5 to 2 m above the street-level zero of the lidar (2230 m).",
+  "derived_from": [],
+  "note": ""
+}

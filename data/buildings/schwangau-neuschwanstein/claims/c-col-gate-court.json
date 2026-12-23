@@ -1,0 +1,15 @@
+{
+  "id": "c-col-gate-court",
+  "attribute": "color.gatehouse_court_side",
+  "value": "#cdb488",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aerial_2005"
+  ],
+  "locator": null,
+  "method": "Yellow limestone of the court side, lightened from a hazy patch, and toned down against the 2019 photograph.",
+  "derived_from": [],
+  "note": ""
+}

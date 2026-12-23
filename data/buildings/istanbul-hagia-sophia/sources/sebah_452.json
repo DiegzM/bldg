@@ -1,0 +1,25 @@
+{
+  "id": "sebah_452",
+  "url": "https://commons.wikimedia.org/wiki/File:Ste._Sophie_-_S%C3%A9bah_%26_Joaillier._LCCN2003680765.jpg",
+  "title": "Imperial door from the nave (Sébah & Joaillier 452)",
+  "kind": "photo",
+  "note": "Middle door with a heavy sloping hood, lower doors beside it, inlaid marble panels above, ring lamps with railings below.",
+  "date": "1888",
+  "date_basis": "date in the Library of Congress record",
+  "author": "Sébah & Joaillier",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d3b970c4d759cf8741383af27b3486de86e2395c1622ba9117a9eaa9aeeb5f8b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 304,
+    "shows": "west wall of the nave",
+    "approximate": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "ballroom-slab",
+ "name": "Ballroom works, ground storey",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    86,
+    -82
+   ],
+   [
+    129,
+    -82
+   ],
+   [
+    129,
+    23.7
+   ],
+   [
+    86,
+    23.7
+   ],
+   [
+    86,
+    -35
+   ],
+   [
+    90,
+    -35
+   ],
+   [
+    90,
+    -60
+   ],
+   [
+    86,
+    -60
+   ]
+  ],
+  "z0": -4.5,
+  "z1": 4.0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 2026,
+ "valid_to": null,
+ "claims": [
+  "c-ballroom-2026",
+  "c-finish-concrete",
+  "c-color-concrete"
+ ],
+ "finish": {
+  "claim": "c-finish-concrete"
+ },
+ "color": {
+  "claim": "c-color-concrete"
+ }
+}

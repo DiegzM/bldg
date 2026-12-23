@@ -1,0 +1,73 @@
+{
+ "id": "main-chimneys-east",
+ "name": "Chimneys, east end",
+ "generator": "ihall_chimneys",
+ "params": {
+  "stacks": [
+   [
+    31.626,
+    3.99,
+    32.426,
+    4.84
+   ],
+   [
+    31.626,
+    5.47,
+    32.426,
+    6.37
+   ],
+   [
+    31.626,
+    7.28,
+    32.426,
+    8.19
+   ],
+   [
+    31.626,
+    8.81,
+    32.426,
+    9.75
+   ]
+  ],
+  "z0": 15.6,
+  "z1": 18.76,
+  "links": [
+   {
+    "w": 0.5,
+    "spring": 17.55,
+    "sill": 15.72,
+    "t": 0.55
+   },
+   {
+    "w": 0.8,
+    "spring": 17.65,
+    "sill": 15.72,
+    "t": 0.55
+   },
+   {
+    "w": 0.5,
+    "spring": 17.55,
+    "sill": 15.72,
+    "t": 0.55
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-chimneys",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

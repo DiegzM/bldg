@@ -1,0 +1,66 @@
+{
+  "id": "dish_rack",
+  "name": "Pipe rack for the dishes",
+  "generator": "roof_rail",
+  "params": {
+    "runs": [
+      [
+        [
+          7.24,
+          7.1
+        ],
+        [
+          27.04,
+          7.1
+        ]
+      ],
+      [
+        [
+          27.04,
+          7.1
+        ],
+        [
+          27.04,
+          26.9
+        ]
+      ],
+      [
+        [
+          27.04,
+          26.9
+        ],
+        [
+          7.24,
+          26.9
+        ]
+      ],
+      [
+        [
+          7.24,
+          26.9
+        ],
+        [
+          7.24,
+          7.1
+        ]
+      ]
+    ],
+    "z": 119.83,
+    "height": 3.0,
+    "posts": 2.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-dishes",
+    "c-steel-color"
+  ]
+}

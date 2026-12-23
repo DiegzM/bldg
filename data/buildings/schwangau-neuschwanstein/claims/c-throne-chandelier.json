@@ -1,0 +1,15 @@
+{
+  "id": "c-throne-chandelier",
+  "attribute": "throne_hall.chandelier",
+  "value": "a gilt crown 4 m high",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_throne"
+  ],
+  "locator": "first paragraph",
+  "method": null,
+  "derived_from": [],
+  "note": "The photograph from the apse shows none; it is drawn from 1905 on as a guess."
+}

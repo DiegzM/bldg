@@ -1,0 +1,16 @@
+{
+  "id": "c-color-north",
+  "attribute": "color.north shrine and sculptures",
+  "value": "#2f7fae",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "escultura_color",
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "Blue pigment is measured on the northern serpents and braziers; its use on the last shrine is the book's reconstruction.",
+  "derived_from": [],
+  "note": ""
+}

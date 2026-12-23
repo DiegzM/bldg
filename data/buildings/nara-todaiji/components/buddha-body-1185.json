@@ -1,0 +1,37 @@
+{
+  "id": "buddha-body-1185",
+  "name": "The Great Buddha: body recast",
+  "generator": "ndj_buddha",
+  "params": {
+    "at": [
+      0,
+      0.4,
+      7.32
+    ],
+    "height": 9.6,
+    "knees": 12.1,
+    "deep": 9.6,
+    "shoulders": 8.9,
+    "neck": 1.8,
+    "faces": 9000,
+    "hand": 1.15,
+    "sleeve": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1185,
+  "valid_to": null,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-color-bronze"
+  ],
+  "replaces": "buddha-body-1181",
+  "color": {
+    "claim": "c-color-bronze"
+  }
+}

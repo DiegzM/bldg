@@ -1,0 +1,17 @@
+{
+  "id": "c-vault-holes-2019",
+  "attribute": "vaults.fallen",
+  "value": "the vault under the crossing and two other vault cells",
+  "level": "documented",
+  "valid_from": 2019,
+  "valid_to": 2024,
+  "sources": [
+    "en_wikipedia",
+    "en_fire",
+    "fire_aerial_2019"
+  ],
+  "locator": "section on the damage",
+  "method": null,
+  "derived_from": [],
+  "note": "The film from the air shows the crossing and north arm open and a hole in the nave about 47 to 55 m from the west front; its exact edges are not known."
+}

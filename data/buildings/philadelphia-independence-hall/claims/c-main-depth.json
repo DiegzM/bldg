@@ -1,0 +1,15 @@
+{
+  "id": "c-main-depth",
+  "attribute": "main.depth_m",
+  "value": 13.564,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09"
+  ],
+  "locator": "written 44'-5\" east side and 44'-7 1/4\" west side",
+  "method": null,
+  "derived_from": [],
+  "note": "The building is slightly out of square; the model uses the middle value and square corners."
+}

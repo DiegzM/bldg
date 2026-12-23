@@ -1,0 +1,42 @@
+{
+  "id": "senate-end-soffit",
+  "name": "Ceiling of the end portico of the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -18.0,
+        -3.3999999999999972
+      ],
+      [
+        18.0,
+        -3.3999999999999972
+      ],
+      [
+        18.0,
+        0.2
+      ],
+      [
+        -18.0,
+        0.2
+      ]
+    ],
+    "z0": 17.28,
+    "z1": 17.34
+  },
+  "position": [
+    0,
+    110.45,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1867,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

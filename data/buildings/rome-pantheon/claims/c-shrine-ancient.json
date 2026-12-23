@@ -1,0 +1,15 @@
+{
+  "id": "c-shrine-ancient",
+  "attribute": "shrines.ancient_statues",
+  "value": "a statue of a god stood in each niche in Roman times",
+  "level": "guessed",
+  "valid_from": 113,
+  "valid_to": 609,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "ancient writers speak of many statues of gods; none is known in place, so plain draped figures stand in",
+  "derived_from": [],
+  "note": ""
+}

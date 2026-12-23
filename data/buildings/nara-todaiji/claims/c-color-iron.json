@@ -1,0 +1,13 @@
+{
+  "id": "c-color-iron",
+  "attribute": "color.steel",
+  "value": "#4a4a48",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "painted steel of the time",
+  "derived_from": [],
+  "note": ""
+}

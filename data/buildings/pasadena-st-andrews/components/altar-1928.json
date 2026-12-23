@@ -1,0 +1,28 @@
+{
+  "id": "altar-1928",
+  "name": "High altar with the tabernacle",
+  "generator": "high_altar",
+  "params": {
+    "x": 2.6,
+    "y": 7.75,
+    "z": 2.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": 1978,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-high-altar",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-col-turret-cone",
+  "attribute": "color.corner_turret_roofs",
+  "value": "#5a6965",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bridge_2025",
+    "court_east_gable"
+  ],
+  "locator": null,
+  "method": "The cones of the Palas corner turrets look blue-green beside the dark main roof in both pictures.",
+  "derived_from": [],
+  "note": ""
+}

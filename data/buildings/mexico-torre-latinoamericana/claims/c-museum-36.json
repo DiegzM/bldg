@@ -1,0 +1,16 @@
+{
+  "id": "c-museum-36",
+  "attribute": "floor_36.use",
+  "value": "history museum (Museo del Bicentenario)",
+  "level": "documented",
+  "valid_from": 2010,
+  "valid_to": null,
+  "sources": [
+    "chilango_facts",
+    "excelsior_2022"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "First year (2010) and the arrangement are guessed"
+}

@@ -18,14 +18,25 @@
     "lat": 34.1505841,
     "lon": -118.1496159,
     "bearing_deg": 0.0,
-    "accuracy_m": 2,
-    "origin": "the south-west ground corner of the nave, where the west wall meets the south nave wall: model (0, 0, 0)",
-    "basis": "Fitted the footprint of the parts standing today (the 2026-12-17 build) to the LA County roof outline PAS6478 by maximum overlap: overlap 0.62 (low because the outline also covers a west wing that is not modeled), the model's outline lies a median 0.4 m and at most 1.6 m (90th percentile) from the county outline. Bearing: the county outline is square to north, North Raymond Avenue runs 359.7 to 0.6 degrees and Chestnut Street 89.8 to 89.9, and the overlap barely changes between -1 and +1 degree, so 0 degrees is taken, good to about 0.5 degrees.",
+    "accuracy_m": 1,
+    "origin": "the south-west corner of the nave, where the west wall meets the south nave wall, at the height of the sidewalk by the tower: model (0, 0, 0)",
+    "basis": "Laid the footprint of the 2026-12-21 model over the LA County roof outline PAS6478. No shift of half a meter or turn of half a degree fits better than this point and 0 degrees. The model's edge lies a median 0.25 m, and 9 times in 10 within 0.8 m, from the outline. The overlap is only 0.67 because the outline also covers a low building joined at the west, which is not drawn. North Raymond Avenue runs 359.7 to 0.6 degrees and Chestnut Street 89.8 to 89.9. Checked again on two aerials with fitted lean: Esri leaves 0.9 m west and 0.8 m north, the USGS NAIP picture 0.4 m east and 0.7 m north.",
     "sources": [
       "la_county",
       "osm_raymond_ave",
-      "osm_chestnut_st"
-    ]
+      "osm_chestnut_st",
+      "lidar_3dep"
+    ],
+    "elevation": {
+      "height_m": 265.6,
+      "datum": "NAVD 88 (North American Vertical Datum of 1988)",
+      "accuracy_m": 0.3,
+      "level": "documented",
+      "basis": "Lidar bare earth: the piazza at 267.6 m less its 2.1 m in the laser scan gives 265.5; the pavement south of the tower reads 265.7 to 265.9.",
+      "sources": [
+        "lidar_3dep"
+      ]
+    }
   },
   "not_confused_with": [
     {
@@ -49,28 +60,27 @@
       "why": "another denomination with the same name"
     }
   ],
-  "orientation": "front facade faces east (onto N Raymond Ave); the altar is at the west end. Model axes: +X is east, +Y is north; the origin is the south-west corner of the nave",
-  "notes": "A Catholic church in the style of an early Roman basilica, designed by Ross Montgomery and built in 1927 and 1928. It is the third St. Andrew's in Pasadena. No original blueprints were found online: the outside is measured from a 2016 laser scan and photos, the inside is scaled from photos. Paintings, carving and stained glass are drawn as plain tones. The piazza and the old garden on the north side and the walled yard at the south-west are drawn too, sized from aerial photos and a plan drawing without a scale. The model stands on level ground.",
+  "orientation": "front facade faces east (onto N Raymond Ave); the altar is at the west end. Model axes: +X is east, +Y is north; the origin is the south-west corner of the nave; height 0 is the sidewalk at the foot of the tower",
+  "notes": "Designed by Ross Montgomery and built in 1927 and 1928, the third St. Andrew's in Pasadena. No original blueprints were found online. The outside is measured from a 2016 laser scan and solved from four 2024 photos together; the inside is solved from two photos and checked on a third. The street rises to the north: the church floor is 1.4 m and the piazza 2.1 m above the sidewalk by the tower. Paintings are drawn as simple flat figures, not copies. The long low building that joins the west end is a neighbor and is not drawn.",
   "open_questions": [
     "Where are the original blueprints? None were found online. The parish, the archdiocese archive, the city permit files or the 2011 book Tower of Pasadena may have them.",
-    "How tall is the tower? The 1927 article says 150 ft, later pages say 140 ft. The laser scan gives about 152 ft to the tip of the roof, without the cross. The model follows the scan.",
+    "How tall is the tower? The 1927 article says 150 ft, later pages say 140 ft. The laser scan gives about 157 ft to the tip of the roof above the sidewalk. The model follows the scan.",
     "What did it cost? The 1927 article says $450,000 to $500,000; later accounts say $1,000,000.",
-    "How tall is the canopy over the altar? A visitor report says 40 ft; photos suggest about 33 ft. The model uses the photos.",
-    "What covered the vestibule paintings? One source says wallpaper, the parish says wood paneling.",
-    "How did the interior look between 1928 and 1930? It was unfinished at the opening and no photo of that time was found.",
-    "Which rooms lie behind the apse and in the north-east block? No floor plan was found.",
-    "The 1927 article places the church at Walnut Street. It stands at Chestnut Street.",
-    "When was the north-west wing built? It is on the 1938 aerial photo. No earlier view of that side was found.",
-    "When exactly was the piazza laid out? A May 2010 aerial still shows the tree garden; the parish showed the piazza by November 2016.",
+    "How tall is the canopy over the altar? A visitor report says 40 ft; the solved photos give about 37 ft from the church floor. The model uses the photos.",
+    "What covered the entrance hall paintings from the late 1970s? One source says wallpaper, the parish says wood paneling. The model shows plain walls.",
+    "How did the inside look between 1928 and 1930? It was unfinished at the opening and no photo of that time was found. The altar and the furniture are drawn from 1928.",
+    "What did the band over the arches look like before the painted Stations of 1935? It is drawn plain, as a guess.",
+    "Was there a communion rail until the 1970s? It is drawn because churches of the time had one; no photo of it was found.",
+    "Where exactly is the baptistery? Visitors describe the room but not its place. The model puts it in the north-east block.",
+    "Which rooms lie behind the apse and in the low lean-tos? No floor plan was found.",
+    "What does the inside of the north-west wing look like? The maintainer says it is a chapel; no photo was found, so its fittings are guessed.",
+    "When was the north-west wing built? It is on the 1938 aerial photo; no earlier view of that side was found.",
+    "When was the walled yard on Chestnut Street built? Its gate posts match the church, so it is drawn from 1928, but the first photo of its palms is from 1998.",
+    "When exactly was the piazza laid out? A May 2010 aerial still shows the tree garden; visitor photos show the piazza in July 2016.",
     "What did the north garden look like from the ground before 2010? Only aerial photos were found.",
-    "The 1983 National Register form calls the tower four-story; photos show seven stages. The model follows the photos.",
-    "The city and the National Register list the church as 273 N. Raymond; the parish uses 311 N. Raymond. Same building.",
-    "When was the walled yard at the south-west corner built? It is in photos of 1998 (palms) and 2017 (wall).",
-    "Was the clock face changed? The photo of about 1990 shows white faces; photos from 2008 on show dark faces with a pale ring. The model shows the later one for every year.",
-    "Which side chapel does the Joe Perez altar photo show? The model repeats that altarpiece in all five chapels as a guess.",
-    "Where do the Yelp and Squarespace photos of the entrance hall come from, and when were they taken? Only the image files were found.",
-    "What is inside the north-west wing? The maintainer says it is a chapel; no photo of the inside was found, so its fittings are guessed.",
-    "Were the entrance hall vaults covered between 1978 and 2016, like its walls?"
+    "Which altar was photographed by Joe Perez? The lamp, wall and tabernacle fit the St. Joseph altar while the tabernacle stood there; the listing does not say.",
+    "The 1927 article places the church at Walnut Street, and the 1983 National Register form calls the tower four-story. The church stands at Chestnut Street and photos show seven stages.",
+    "The city and the National Register list the church as 273 N. Raymond; the parish uses 311 N. Raymond. Same building."
   ],
   "searched": [
     {
@@ -180,30 +190,46 @@
       "query": "St Andrew Pasadena entrance hall, chapel altar and nave photos: pages behind the image files",
       "result": "dianablography (WordPress, July 2015 upload), a Squarespace upload of 2025-05-10, a Yelp image and a Joe Perez photo on a venue listing; none of the pages themselves found",
       "date": "2026-12-19"
+    },
+    {
+      "where": "Flickr",
+      "query": "St Andrew church Pasadena, all years",
+      "result": "64 photos listed; 14 used, from 2005 to 2023, with the first views from behind and of the uncovered hall",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "Web search, nine queries",
+      "query": "construction 1927-1928, floor plan, blueprints, chapels, baptistery, organ, earthquake strengthening, restoration",
+      "result": "a family blog with two photos on the building site in 1928, the contractor's page, a 1995 scaffolding photo, a 2024 article on the loft lamps and the tabernacle; no plan",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "Parish website",
+      "query": "history, restoration, piazza and gallery pages",
+      "result": "names the altars and chapels; no plan",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "USGS laser scan 2016",
+      "query": "points over the church",
+      "result": "measured again for roofs, tower, yard walls and the slope of the ground",
+      "date": "2026-12-21"
+    },
+    {
+      "where": "The Knot; an organ database",
+      "query": "photos and the organ's date",
+      "result": "both refused automated visits, so not opened",
+      "date": "2026-12-21"
     }
   ],
   "interior": {
-    "eye": [
-      42.5,
-      7.75,
-      2.1
-    ],
-    "target": [
-      1.5,
-      7.75,
-      6.2
-    ],
+    "eye": [42, 7.75, 3.1],
+    "target": [1.5, 7.75, 7.5],
     "walk": [
-      [
-        1.5,
-        1.6
-      ],
-      [
-        48.9,
-        13.9
-      ]
+      [1.5, 1.6],
+      [43, 13.9]
     ],
-    "ceiling": 16.5
+    "ceiling": 18
   },
   "history": [
     {
@@ -228,13 +254,6 @@
       ]
     },
     {
-      "year": 1926,
-      "text": "Ground is broken for the new church in November.",
-      "sources": [
-        "shipoffools"
-      ]
-    },
-    {
       "year": 1927,
       "text": "The foundations are poured and the architect's drawing is published. The cornerstone carries this date.",
       "sources": [
@@ -247,7 +266,7 @@
       "text": "First Mass in May. The inside is not finished yet.",
       "sources": [
         "wikipedia",
-        "shipoffools"
+        "katney_1928"
       ]
     },
     {
@@ -295,6 +314,13 @@
       ]
     },
     {
+      "year": 1971,
+      "text": "An earthquake throws down four light pillars on the choir loft.",
+      "sources": [
+        "outlook_2024"
+      ]
+    },
+    {
       "year": 1976,
       "text": "An aerial photo shows the new freeway just north of the rectory.",
       "sources": [
@@ -303,7 +329,7 @@
     },
     {
       "year": 1978,
-      "text": "The painted vestibule walls are covered over, some time in the late 1970s.",
+      "text": "The painted entrance hall walls are covered over, some time in the late 1970s.",
       "sources": [
         "tasca"
       ]
@@ -318,17 +344,16 @@
     },
     {
       "year": 1990,
-      "text": "A restoration program is under way. A color photo shows the outside in about this year.",
+      "text": "A color photo shows the outside in about this year.",
       "sources": [
-        "parish_restoration",
         "calisphere_1990"
       ]
     },
     {
-      "year": 1998,
-      "text": "A state survey photographs the south side.",
+      "year": 1995,
+      "text": "The tower stands in scaffolding while it is strengthened against earthquakes.",
       "sources": [
-        "chrid_1998"
+        "pdh_1995"
       ]
     },
     {
@@ -337,6 +362,14 @@
       "sources": [
         "commons_front_2008",
         "commons_mural_2008"
+      ]
+    },
+    {
+      "year": 2010,
+      "text": "The painted vaults of the entrance hall are uncovered again.",
+      "sources": [
+        "fl_vault_2010",
+        "fl_hall_2013"
       ]
     },
     {
@@ -356,27 +389,338 @@
     },
     {
       "year": 2016,
-      "text": "A laser scan records the roofs. Photos show the restored vestibule.",
+      "text": "A laser scan records the roofs. A visitor photographs almost every room and altar.",
       "sources": [
         "lidar_2016",
         "maitai_2016"
       ]
     },
     {
-      "year": 2017,
-      "text": "The city photographs all four corners.",
-      "sources": [
-        "chrid_2017"
-      ]
-    },
-    {
       "year": 2024,
-      "text": "New photos, some taken from above the roofs.",
+      "text": "The loft light pillars are put back, the roof is renewed, and the tabernacle has returned to the main altar.",
       "sources": [
-        "socal_2024"
+        "outlook_2024"
       ]
     }
   ],
   "seen_from": "south-east",
-  "summary": "A Catholic church in the style of an early Roman basilica, with a bell tower about 150 feet tall. Walk around inside, cut the building open, or go back to 1927, when only the foundations were there."
+  "summary": "A Catholic church in the style of an early Roman basilica, with a brick bell tower about 150 feet tall and a painted, many-colored nave. Walk around inside, cut the building open, or go back to 1927, when only the foundations were there.",
+  "ground": [],
+  "landscape": {
+    "dry": 0.6,
+    "earthworks": [
+      {
+        "what": "Foothill, Ventura and Long Beach freeways, dug in or banked up",
+        "along": [
+          [
+            [34.1525, -118.12004],
+            [34.15201, -118.12827],
+            [34.15197, -118.14946],
+            [34.15181, -118.15076],
+            [34.15103, -118.15314],
+            [34.14704, -118.16079],
+            [34.14557, -118.1664],
+            [34.14355, -118.1705],
+            [34.14208, -118.1745],
+            [34.14143, -118.17707]
+          ],
+          [
+            [34.15171, -118.14661],
+            [34.15166, -118.12782],
+            [34.15216, -118.12]
+          ],
+          [
+            [34.17375, -118.15938],
+            [34.17197, -118.15839],
+            [34.17013, -118.15797],
+            [34.16023, -118.15877],
+            [34.15758, -118.15869],
+            [34.15292, -118.15676],
+            [34.14986, -118.15581]
+          ],
+          [
+            [34.14963, -118.15576],
+            [34.14706, -118.15535],
+            [34.13789, -118.15517],
+            [34.13576, -118.15558]
+          ],
+          [
+            [34.13871, -118.1541],
+            [34.14152, -118.15478],
+            [34.14631, -118.15491],
+            [34.14876, -118.1552]
+          ],
+          [
+            [34.14911, -118.15528],
+            [34.14981, -118.15543]
+          ],
+          [
+            [34.15724, -118.15819],
+            [34.15773, -118.15835]
+          ],
+          [
+            [34.15212, -118.15071],
+            [34.15189, -118.15311],
+            [34.1521, -118.15431],
+            [34.15254, -118.15523],
+            [34.1537, -118.15637],
+            [34.15647, -118.1579]
+          ],
+          [
+            [34.12609, -118.14691],
+            [34.12754, -118.1472]
+          ]
+        ],
+        "width_m": 120,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "its ramps",
+        "along": [
+          [
+            [34.14646, -118.16171],
+            [34.14702, -118.1598],
+            [34.14832, -118.15655],
+            [34.14908, -118.15572],
+            [34.15027, -118.15519],
+            [34.15164, -118.15537],
+            [34.15658, -118.15796],
+            [34.15868, -118.15854],
+            [34.16974, -118.1577],
+            [34.17242, -118.15817],
+            [34.17403, -118.15874]
+          ],
+          [
+            [34.1425, -118.15468],
+            [34.14722, -118.15457],
+            [34.14813, -118.15512],
+            [34.14869, -118.15594]
+          ],
+          [
+            [34.14878, -118.15618],
+            [34.14893, -118.15724],
+            [34.14877, -118.15811],
+            [34.14715, -118.1609],
+            [34.14675, -118.16192]
+          ],
+          [
+            [34.14675, -118.16192],
+            [34.14557, -118.1664],
+            [34.14387, -118.17037]
+          ],
+          [
+            [34.16519, -118.15848],
+            [34.16219, -118.15899],
+            [34.16024, -118.15897]
+          ],
+          [
+            [34.1564, -118.15835],
+            [34.15122, -118.15667],
+            [34.15019, -118.15693],
+            [34.14909, -118.15814]
+          ],
+          [
+            [34.14109, -118.15412],
+            [34.14231, -118.15464]
+          ],
+          [
+            [34.14862, -118.15518],
+            [34.14923, -118.1553]
+          ],
+          [
+            [34.15027, -118.15555],
+            [34.15263, -118.15639]
+          ],
+          [
+            [34.17375, -118.15956],
+            [34.17255, -118.15865]
+          ],
+          [
+            [34.14123, -118.17716],
+            [34.14147, -118.17584],
+            [34.1431, -118.17032],
+            [34.14462, -118.16791]
+          ],
+          [
+            [34.14586, -118.16363],
+            [34.14571, -118.16152]
+          ],
+          [
+            [34.15173, -118.15045],
+            [34.15187, -118.14868],
+            [34.15172, -118.14706],
+            [34.15163, -118.13827],
+            [34.15129, -118.13397]
+          ],
+          [
+            [34.15056, -118.156],
+            [34.14951, -118.15574]
+          ],
+          [
+            [34.14811, -118.15549],
+            [34.14382, -118.15528],
+            [34.14135, -118.15592]
+          ],
+          [
+            [34.15166, -118.13416],
+            [34.15177, -118.12236]
+          ],
+          [
+            [34.14822, -118.15767],
+            [34.14882, -118.15688]
+          ],
+          [
+            [34.14975, -118.15502],
+            [34.15049, -118.15324],
+            [34.15056, -118.15179]
+          ],
+          [
+            [34.15185, -118.15053],
+            [34.1513, -118.15247],
+            [34.15058, -118.15403]
+          ],
+          [
+            [34.15237, -118.15144],
+            [34.15166, -118.15228]
+          ],
+          [
+            [34.15082, -118.15372],
+            [34.15038, -118.15447]
+          ],
+          [
+            [34.14963, -118.15579],
+            [34.14912, -118.15674]
+          ],
+          [
+            [34.15236, -118.13261],
+            [34.15202, -118.1385]
+          ],
+          [
+            [34.15202, -118.14043],
+            [34.15252, -118.14527]
+          ],
+          [
+            [34.15222, -118.14603],
+            [34.15221, -118.14777]
+          ],
+          [
+            [34.15217, -118.14998],
+            [34.15209, -118.15105]
+          ],
+          [
+            [34.15193, -118.15233],
+            [34.15201, -118.15401],
+            [34.15292, -118.15572]
+          ],
+          [
+            [34.14812, -118.15479],
+            [34.14919, -118.15446],
+            [34.14993, -118.15389]
+          ],
+          [
+            [34.15285, -118.12159],
+            [34.15208, -118.12694]
+          ],
+          [
+            [34.15208, -118.12694],
+            [34.15235, -118.13166]
+          ],
+          [
+            [34.14233, -118.15526],
+            [34.13789, -118.15517],
+            [34.13576, -118.15558]
+          ],
+          [
+            [34.14788, -118.15859],
+            [34.14844, -118.15757]
+          ],
+          [
+            [34.15211, -118.12241],
+            [34.15216, -118.12]
+          ],
+          [
+            [34.14363, -118.17103],
+            [34.14271, -118.17308]
+          ],
+          [
+            [34.1476, -118.1575],
+            [34.14732, -118.15637],
+            [34.14658, -118.1557]
+          ],
+          [
+            [34.15106, -118.15144],
+            [34.15148, -118.14867]
+          ],
+          [
+            [34.15237, -118.14767],
+            [34.15247, -118.14989]
+          ],
+          [
+            [34.15159, -118.15341],
+            [34.15139, -118.15419],
+            [34.15087, -118.15509]
+          ],
+          [
+            [34.13871, -118.1541],
+            [34.14152, -118.15478]
+          ]
+        ],
+        "width_m": 60,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "light railway, partly in a trench",
+        "along": [
+          [
+            [34.15232, -118.12013],
+            [34.15185, -118.12864],
+            [34.15186, -118.14467]
+          ],
+          [
+            [34.126, -118.14885],
+            [34.12672, -118.14821],
+            [34.12734, -118.14803],
+            [34.14419, -118.14819]
+          ],
+          [
+            [34.15092, -118.14627],
+            [34.14964, -118.14689]
+          ]
+        ],
+        "width_m": 50,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "the freeway crossing and the end of its unbuilt branch",
+        "outline": [
+          [34.14878, -118.15656],
+          [34.14878, -118.15287],
+          [34.15311, -118.15287],
+          [34.15311, -118.15656]
+        ],
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "the end of the unbuilt branch of the Long Beach Freeway",
+        "along": [
+          [
+            [34.13932, -118.15493],
+            [34.13598, -118.15482]
+          ]
+        ],
+        "width_m": 130,
+        "sources": [
+          "osm_earthworks"
+        ]
+      }
+    ]
+  }
 }

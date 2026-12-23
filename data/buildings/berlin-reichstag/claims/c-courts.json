@@ -1,0 +1,17 @@
+{
+  "id": "c-courts",
+  "attribute": "courts",
+  "value": "two open courts, 15.9 by 28.4 m, paved 1.05 m above the ground outside, each with two rounded bays on its outer side",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "kick_plan_main",
+    "dgm_2025",
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

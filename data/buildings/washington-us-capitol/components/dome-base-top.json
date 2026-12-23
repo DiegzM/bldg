@@ -1,0 +1,56 @@
+{
+  "id": "dome-base-top",
+  "name": "Round step under the columns",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            20.35,
+            26.45
+          ],
+          [
+            20.05,
+            26.6
+          ],
+          [
+            20.0,
+            27.8
+          ],
+          [
+            20.25,
+            27.95
+          ],
+          [
+            20.25,
+            28.2
+          ],
+          [
+            19.8,
+            28.5
+          ],
+          [
+            16.4,
+            28.5
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-skirt",
+    "c-color-dome"
+  ],
+  "replaces": "dome-ring-floor-1860",
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

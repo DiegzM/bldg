@@ -1,0 +1,42 @@
+{
+  "id": "concourse-east-cornice",
+  "name": "Cornice over the great window",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 17.95,
+    "height": 0.95,
+    "depth": 0.6,
+    "path": [
+      [
+        0.02,
+        0
+      ],
+      [
+        19.68,
+        0
+      ]
+    ],
+    "parts": "cornice",
+    "teeth": 0.4,
+    "blocks": 0.8
+  },
+  "position": [
+    78.95,
+    73.65,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

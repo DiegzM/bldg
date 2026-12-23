@@ -1,0 +1,49 @@
+{
+  "id": "lining-attic",
+  "name": "Wall of the attic storey",
+  "generator": "panth_lining",
+  "params": {
+    "inner": 21.78,
+    "thickness": 0.12,
+    "z0": 10.63,
+    "z1": 22.1,
+    "recesses": [
+      {
+        "at": 180,
+        "w": 9.324,
+        "back": 26.0,
+        "head": 17.892,
+        "plan": "round",
+        "arch": true
+      },
+      {
+        "at": 0,
+        "w": 7.844,
+        "back": 26.6,
+        "head": 17.892,
+        "plan": "square",
+        "arch": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-room-radius",
+    "c-inner-levels",
+    "c-finish-faux-marble",
+    "c-color-wall-lining"
+  ],
+  "finish": {
+    "claim": "c-finish-faux-marble"
+  },
+  "color": {
+    "claim": "c-color-wall-lining"
+  }
+}

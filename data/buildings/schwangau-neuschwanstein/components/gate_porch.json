@@ -1,0 +1,122 @@
+{
+  "id": "gate_porch",
+  "name": "Gatehouse: gateway porch",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        76.55,
+        -5.2
+      ],
+      [
+        77.8,
+        -5.2
+      ],
+      [
+        77.8,
+        2.7
+      ],
+      [
+        76.55,
+        2.7
+      ]
+    ],
+    "closed": false,
+    "z0": -14,
+    "z1": 4.2,
+    "tops": {
+      "1": [
+        [
+          0,
+          4.2
+        ],
+        [
+          1.6,
+          4.2
+        ],
+        [
+          1.6,
+          3.4
+        ],
+        [
+          2.6,
+          3.4
+        ],
+        [
+          2.6,
+          4.2
+        ],
+        [
+          5.3,
+          4.2
+        ],
+        [
+          5.3,
+          3.4
+        ],
+        [
+          6.3,
+          3.4
+        ],
+        [
+          6.3,
+          4.2
+        ],
+        [
+          7.9,
+          4.2
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "side": 1,
+        "z": -14,
+        "h": 10.2,
+        "w": 2.9,
+        "n": 1,
+        "at": [
+          3.95
+        ],
+        "fill": "open",
+        "deep": 1.1,
+        "arc": 10,
+        "frame": [
+          0.35,
+          0.12
+        ]
+      },
+      {
+        "side": 1,
+        "z": -1.9,
+        "h": 2.6,
+        "w": 2.4,
+        "n": 1,
+        "top": "flat",
+        "at": [
+          3.95
+        ],
+        "fill": "blind",
+        "deep": 0.12
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-gate-stone"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-fin-limestone",
+    "c-col-gate-stone"
+  ]
+}

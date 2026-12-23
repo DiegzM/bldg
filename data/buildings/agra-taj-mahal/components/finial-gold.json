@@ -1,0 +1,24 @@
+{
+ "id": "finial-gold",
+ "name": "Gold finial of the main dome",
+ "generator": "tajm_finial",
+ "params": {
+  "z": 64.95,
+  "h": 8.75
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": 1810,
+ "claims": [
+  "c-finial-old",
+  "c-dome",
+  "c-col-finial-gold"
+ ],
+ "color": {
+  "claim": "c-col-finial-gold"
+ }
+}

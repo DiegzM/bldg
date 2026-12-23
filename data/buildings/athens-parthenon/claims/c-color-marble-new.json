@@ -1,0 +1,16 @@
+{
+  "id": "c-color-marble-new",
+  "attribute": "color.marble_new",
+  "value": "#d6cfc6",
+  "level": "inferred",
+  "valid_from": 1933,
+  "valid_to": null,
+  "sources": [
+    "photo_ne_2025",
+    "photo_se_2020"
+  ],
+  "locator": null,
+  "method": "brighter half of the new marble patches and blocks",
+  "derived_from": [],
+  "note": ""
+}

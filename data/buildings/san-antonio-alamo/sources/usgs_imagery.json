@@ -1,0 +1,16 @@
+{
+  "id": "usgs_imagery",
+  "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+  "title": "USGS orthophoto",
+  "kind": "photo",
+  "note": "used to check the pin; roofs of the church and barrack show",
+  "author": "U.S. Geological Survey",
+  "publisher": "USGS",
+  "archive_url": null,
+  "sha256": "104d1c5e9bed137b9a4c0bae9aaedc3624afbbdb8f548c3ec2e2f0817e99a217",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

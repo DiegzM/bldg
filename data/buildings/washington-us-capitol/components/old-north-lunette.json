@@ -1,0 +1,29 @@
+{
+  "id": "old-north-lunette",
+  "name": "Half-round window of the old Senate chamber in its dome",
+  "generator": "uscap_lunette",
+  "params": {
+    "x": 9.4,
+    "y": 39.0,
+    "half": 7.6,
+    "z0": 21.0,
+    "rise": 2.75,
+    "back": 8.5,
+    "roof": "#7d7a6c"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1819,
+  "valid_to": 1901,
+  "claims": [
+    "c-rebuilt-1819",
+    "c-small-domes-1901",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

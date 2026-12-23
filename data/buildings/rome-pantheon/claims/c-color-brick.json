@@ -1,0 +1,18 @@
+{
+  "id": "c-color-brick",
+  "attribute": "color.walls",
+  "value": "#8f7260",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "northeast_2022",
+    "west_2025",
+    "east_2004",
+    "front_2010"
+  ],
+  "locator": null,
+  "method": "middle of samples #634a39 (warm, dark), #7f7362, #908785 and #a68274 off the drum in four photos, two overcast and two sunny",
+  "derived_from": [],
+  "note": ""
+}

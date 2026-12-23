@@ -1,0 +1,25 @@
+{
+  "id": "photo_front_2009",
+  "url": "https://commons.wikimedia.org/wiki/File:Alamo_pano_(cropped2).jpg",
+  "title": "Church front, 2009",
+  "kind": "photo",
+  "note": "sharp color view of the whole front",
+  "date": "2009-06-10",
+  "date_basis": "Commons page",
+  "author": "Daniel Schwen",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "464c0d9a6ecb6026371e79919e1d31b27183c984635ef5bf7fbf52850c9766d5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.42565,
+    "lon": -98.48668,
+    "heading_deg": 99,
+    "shows": "west front of the church",
+    "approximate": true
+  }
+}

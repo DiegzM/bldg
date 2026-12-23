@@ -1,0 +1,32 @@
+{
+  "id": "south_gable_statue",
+  "name": "Figure on the south gable",
+  "generator": "ndame_statues",
+  "params": {
+    "items": [
+      [
+        71.1,
+        -25.1,
+        46.6,
+        2.5,
+        -90
+      ]
+    ],
+    "plinth": 0.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1859,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-color-stone"
+  ],
+  "note": "Plain stand-in."
+}

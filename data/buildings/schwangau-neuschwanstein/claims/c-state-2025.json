@@ -1,0 +1,17 @@
+{
+  "id": "c-state-2025",
+  "attribute": "scaffold.today",
+  "value": "no scaffold on the south, west and north sides in May and August 2025",
+  "valid_from": 2025,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bridge_2025",
+    "bridge_may_2025",
+    "below_2025"
+  ],
+  "locator": "whole pictures",
+  "method": null,
+  "derived_from": [],
+  "note": "The gate side is hidden by trees in these pictures."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-chacmool-color",
+  "attribute": "stage 2.chacmool colors",
+  "value": "black skin, red hands and feet, white headdress",
+  "valid_from": 1390,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "escultura_color"
+  ],
+  "locator": "section on the images of the gods",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

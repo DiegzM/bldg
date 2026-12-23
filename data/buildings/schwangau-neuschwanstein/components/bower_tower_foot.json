@@ -1,0 +1,50 @@
+{
+  "id": "bower_tower_foot",
+  "name": "Bower: rough stone foot of the small tower",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -1,
+        -19.8
+      ],
+      [
+        4.2,
+        -21.1
+      ],
+      [
+        5.7,
+        -15.4
+      ],
+      [
+        0.2,
+        -14.1
+      ]
+    ],
+    "z0": -32,
+    "z1": 0,
+    "skip": [
+      2,
+      3
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1887,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-foot"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-rock-foot",
+    "c-fin-limestone",
+    "c-col-foot"
+  ]
+}

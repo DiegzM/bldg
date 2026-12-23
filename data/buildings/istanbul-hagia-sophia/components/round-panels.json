@@ -1,0 +1,77 @@
+{
+  "id": "round-panels",
+  "name": "Eight round panels",
+  "generator": "hsoph_round_panels",
+  "params": {
+    "at": [
+      [
+        15.6,
+        14.8,
+        18.2,
+        -90
+      ],
+      [
+        30.26,
+        8.37,
+        18.2,
+        215
+      ],
+      [
+        15.6,
+        -14.8,
+        18.2,
+        90
+      ],
+      [
+        30.26,
+        -8.37,
+        18.2,
+        145
+      ],
+      [
+        -15.6,
+        14.8,
+        18.2,
+        -90
+      ],
+      [
+        -30.26,
+        8.37,
+        18.2,
+        -35
+      ],
+      [
+        -15.6,
+        -14.8,
+        18.2,
+        90
+      ],
+      [
+        -30.26,
+        -8.37,
+        18.2,
+        35
+      ]
+    ],
+    "diameter": 7.5,
+    "tilt": 4.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-wood"
+  },
+  "color": {
+    "claim": "c-col-panel"
+  },
+  "claims": [
+    "c-panels",
+    "c-fin-wood",
+    "c-col-panel"
+  ]
+}

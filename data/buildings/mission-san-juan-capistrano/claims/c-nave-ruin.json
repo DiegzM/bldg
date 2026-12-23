@@ -1,0 +1,19 @@
+{
+  "id": "c-nave-ruin",
+  "attribute": "nave.ruin",
+  "value": "After the earthquake of 8 December 1812 only the last nave bay stood, whole on the east side and broken on the west.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "powell_1850",
+    "chs_5849",
+    "chs_2091",
+    "stone_church_2019_3"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "About 40 people died. Outline heights are read through the fitted cameras of 1900."
+}

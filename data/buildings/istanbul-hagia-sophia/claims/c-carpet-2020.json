@@ -1,0 +1,15 @@
+{
+  "id": "c-carpet-2020",
+  "attribute": "floor.carpet",
+  "value": "turquoise carpet laid 22 July 2020",
+  "valid_from": 2020,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": "Conversion back to a mosque",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

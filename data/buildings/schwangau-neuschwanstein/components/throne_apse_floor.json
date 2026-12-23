@@ -1,0 +1,35 @@
+{
+  "id": "throne_apse_floor",
+  "name": "Throne Hall: raised floor of the apse",
+  "generator": "nsw_apse_floor",
+  "params": {
+    "x": 7.6,
+    "y": 17.2,
+    "r": 4.2,
+    "y0": 15.5,
+    "y1": 17.31,
+    "step_half": 2.81,
+    "z": 15.6,
+    "low": 14.0
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-fin-marble",
+    "c-col-marble"
+  ],
+  "rotation_deg": 11.38
+}

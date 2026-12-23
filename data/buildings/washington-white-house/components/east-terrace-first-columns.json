@@ -1,0 +1,72 @@
+{
+ "id": "east-terrace-first-columns",
+ "name": "First east terrace, Tuscan columns",
+ "generator": "wh_columns",
+ "params": {
+  "at": [
+   [
+    60.49,
+    4.6
+   ],
+   [
+    63.47,
+    4.6
+   ],
+   [
+    66.45,
+    4.6
+   ],
+   [
+    69.43,
+    4.6
+   ],
+   [
+    72.41,
+    4.6
+   ],
+   [
+    75.39,
+    4.6
+   ],
+   [
+    78.37,
+    4.6
+   ],
+   [
+    81.35,
+    4.6
+   ],
+   [
+    84.33,
+    4.6
+   ],
+   [
+    87.31,
+    4.6
+   ],
+   [
+    90.29,
+    4.6
+   ]
+  ],
+  "z0": 0.05,
+  "z1": 3.11,
+  "radius": 0.225,
+  "order": "tuscan",
+  "sides": 10
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1866,
+ "claims": [
+  "c-east-terrace-1807",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

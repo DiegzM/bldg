@@ -1,0 +1,65 @@
+{
+ "id": "wing-a-pedestals-nw",
+ "name": "Pedestals of the order, north-west",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    5.15,
+    -0.36,
+    5.705,
+    7.25,
+    0.91,
+    7.79
+   ],
+   [
+    11.15,
+    -0.36,
+    5.705,
+    13.25,
+    0.91,
+    7.79
+   ],
+   [
+    17.15,
+    -0.36,
+    5.705,
+    19.25,
+    0.91,
+    7.79
+   ],
+   [
+    23.05,
+    -0.36,
+    5.705,
+    25.15,
+    0.91,
+    7.79
+   ]
+  ],
+  "under": false
+ },
+ "position": [
+  -48.2,
+  -43.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-west-front",
+  "c-order",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

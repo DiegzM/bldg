@@ -1,0 +1,52 @@
+{
+  "id": "mats",
+  "name": "Straw mats over the marble floor",
+  "generator": "hsoph_carpet",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "z": 0.055,
+    "x0": -36.5,
+    "x1": 24.4,
+    "rows": 1.9,
+    "stripe": "+#a8925f",
+    "clear": [
+      [
+        0.8,
+        -10.1,
+        6.6,
+        -4.3
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1453,
+  "valid_to": 1935,
+  "color": {
+    "claim": "c-col-mats"
+  },
+  "claims": [
+    "c-floor-mats",
+    "c-col-mats"
+  ]
+}

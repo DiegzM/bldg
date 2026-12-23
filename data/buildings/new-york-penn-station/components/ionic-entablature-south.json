@@ -1,0 +1,41 @@
+{
+  "id": "ionic-entablature-south",
+  "name": "Ionic screen: entablature, south",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 10.04,
+    "height": 1.9,
+    "depth": 0.7,
+    "path": [
+      [
+        -11.33,
+        -0.5
+      ],
+      [
+        11.33,
+        -0.5
+      ]
+    ],
+    "teeth": 0.42,
+    "back": 1.0
+  },
+  "position": [
+    115.25,
+    21.2,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-ends",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

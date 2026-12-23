@@ -1,0 +1,43 @@
+{
+  "id": "fl_apse_2013",
+  "url": "https://www.flickr.com/photos/twiga_swala/28988329494/",
+  "title": "Photo 2013: apse and spire",
+  "kind": "photo",
+  "note": "Straight on from the garden: lead cone, spire, flying buttresses, transept roofs.",
+  "archive_url": null,
+  "sha256": "223b91aa331eabaceebe1a8e5184c183741f39e0db8753c66bf3b6bac2f5928c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8521,
+    "lon": 2.3517,
+    "heading_deg": 295,
+    "shows": "apse",
+    "approximate": true,
+    "model": {
+      "at": [
+        242.826,
+        -7.509,
+        3.135
+      ],
+      "look": [
+        47.022,
+        0.673,
+        54.035
+      ],
+      "fov": 19.315,
+      "size_px": [
+        1024,
+        769
+      ],
+      "residual_px": 4.1,
+      "quality": "rough"
+    }
+  },
+  "date": "2013-07-27",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

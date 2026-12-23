@@ -1,0 +1,43 @@
+{
+  "id": "old-north-floor",
+  "name": "Principal floor of the north (old Senate) wing",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -17.4,
+        15.95
+      ],
+      [
+        15.450000000000001,
+        15.95
+      ],
+      [
+        15.450000000000001,
+        52.7
+      ],
+      [
+        -17.4,
+        52.7
+      ]
+    ],
+    "z0": 5.9,
+    "z1": 6.380000000000001
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1800,
+  "valid_to": 1814,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "annex_floors",
+  "name": "Floors of the low extension",
+  "generator": "floor_slabs",
+  "params": {
+    "plates": [
+      [
+        14.1,
+        -3.85,
+        33.35,
+        0.15,
+        [
+          0.0,
+          4.45,
+          7.85,
+          11.3
+        ]
+      ],
+      [
+        14.02,
+        -3.92,
+        33.46,
+        -0.09,
+        [
+          14.4
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-annex",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

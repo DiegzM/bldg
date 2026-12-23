@@ -1,0 +1,22 @@
+{
+  "id": "parish_gallery",
+  "url": "https://www.saintandrewpasadena.org/gallery-1",
+  "title": "Parish website: photo gallery",
+  "kind": "photo",
+  "note": "Names the altars and chapels: Blessed Virgin Mary altar, St. Joseph altar, All Saints Chapel, St. Peter; also the capitals, floor medallions, chandeliers, iron gate, entrance hall and piazza.",
+  "publisher": "St. Andrew Catholic Church",
+  "archive_url": null,
+  "sha256": "c6dd8cecf388380fc9bf2aee3540001e90deb545555b41b804d4769a6482e219",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149291,
+    "heading_deg": 270,
+    "shows": "inside: altars, chapels, details; outside: piazza",
+    "approximate": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-north-bays",
+  "attribute": "front.north",
+  "value": "eleven bays, no pilasters outside the portico, hoods alternately curved and pointed",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_north",
+    "habs_north_east_half"
+  ],
+  "locator": "elevation; bay spacing read from the sheet at 328 pixels to the meter",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

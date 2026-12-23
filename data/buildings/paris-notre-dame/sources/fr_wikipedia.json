@@ -1,0 +1,14 @@
+{
+  "id": "fr_wikipedia",
+  "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris",
+  "title": "French Wikipedia: Cathédrale Notre-Dame de Paris",
+  "kind": "text",
+  "note": "Long article with building dates by part, a list of sizes, and the changes of the 1700s, 1800s and since 2019.",
+  "archive_url": null,
+  "sha256": "876de62613fa4c2689676fb89f4d05598cdf67dd1fdc2ae5ebf76288ef240921",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

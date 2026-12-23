@@ -1,0 +1,18 @@
+{
+  "id": "c-road-wall",
+  "attribute": "approach_road.wall",
+  "value": "buttressed wall carrying the road round the gatehouse",
+  "valid_from": 1869,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop20",
+    "dgm1_2025",
+    "loc_photochrom",
+    "bsv_history"
+  ],
+  "locator": null,
+  "method": "Line from the orthophoto, heights from the laser terrain, look from the photochrom. The road was finished in June 1869; the wall is taken as of that date.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,39 @@
+{
+ "id": "first-assembly-speaker-frame",
+ "name": "Speaker's frame, 1748",
+ "generator": "ihall_doorcase",
+ "params": {
+  "a": [
+   31.43,
+   12.95
+  ],
+  "b": [
+   31.43,
+   0.66
+  ],
+  "at": 6.11,
+  "w": 1.5,
+  "z0": 0.93,
+  "h": 3.12,
+  "out": 0.2,
+  "pilaster": 0.2,
+  "entab": 0.36,
+  "pediment": 0.62,
+  "broken": 0.42
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1748,
+ "valid_to": 1816,
+ "claims": [
+  "c-assembly-east",
+  "c-color-room"
+ ],
+ "color": {
+  "claim": "c-color-room"
+ },
+ "note": "The carved shell and leaves of the frieze are drawn plain."
+}

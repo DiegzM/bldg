@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-upper-court",
+  "attribute": "ground.upper_court",
+  "value": "level at 0 (968.9 m above the sea), within 0.1 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dgm1_2025",
+    "dom20"
+  ],
+  "locator": "cells in the court",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

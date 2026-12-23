@@ -1,0 +1,134 @@
+{
+ "id": "guest-house-dome-2",
+ "name": "Guest house (the mosque's twin), one side dome",
+ "generator": "tajm_dome",
+ "params": {
+  "knots": [
+   [
+    5.7,
+    19.6
+   ],
+   [
+    5.7,
+    25.1
+   ],
+   [
+    5.751,
+    25.6
+   ],
+   [
+    6.106,
+    26.25
+   ],
+   [
+    6.035,
+    26.9
+   ],
+   [
+    5.822,
+    27.55
+   ],
+   [
+    5.467,
+    28.2
+   ],
+   [
+    5.041,
+    28.85
+   ],
+   [
+    4.331,
+    29.5
+   ],
+   [
+    3.621,
+    30.15
+   ],
+   [
+    2.982,
+    30.735
+   ],
+   [
+    2.059,
+    31.32
+   ]
+  ],
+  "foot": 25.6,
+  "sides": 32,
+  "scale": 1.4,
+  "steps": 2,
+  "dome_tone": "+#d8ccb4",
+  "bands": [
+   [
+    23.975,
+    24.482000000000003,
+    42,
+    "diamond",
+    0.03
+   ],
+   [
+    24.508000000000003,
+    25.015,
+    42,
+    "diamond",
+    0.03
+   ],
+   [
+    25.080000000000002,
+    25.262,
+    30,
+    "arch",
+    0.03
+   ]
+  ],
+  "lotus": [
+   3.124,
+   30.8,
+   0.639,
+   33.4,
+   20,
+   0.19
+  ],
+  "finial": [
+   33.35,
+   2.4
+  ],
+  "tones": {
+   "band": "#e0d8d2",
+   "ink": "#e0d8d2",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#3a3a38",
+   "ground": "+#e0d8d2",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#e0d8d2",
+   "dark": "#1d1512",
+   "bars": "#966753",
+   "net": "+#a5695a",
+   "rim": "#e0d8d2",
+   "line": "#e0d8d2"
+  }
+ },
+ "position": [
+  144.0,
+  -16.6,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-mosque",
+  "c-mosque",
+  "c-col-marble-dome",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 270,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

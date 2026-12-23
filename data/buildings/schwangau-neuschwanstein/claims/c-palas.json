@@ -1,0 +1,17 @@
+{
+  "id": "c-palas",
+  "attribute": "palas.size",
+  "value": "outline 58 by 23 m with a bend of 11.4 degrees; ridges 39.0 and 40.1 m above the upper court",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lod2_2026",
+    "plan_gesamt",
+    "johannes_1886"
+  ],
+  "locator": "object DEBY_LOD2_107562277",
+  "method": "Roof edges and corners taken from the laser roofs of the survey model; heights it leaves out solved from four photographs together (solves/outside.json).",
+  "derived_from": [],
+  "note": ""
+}

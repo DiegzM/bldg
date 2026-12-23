@@ -1,0 +1,58 @@
+{
+  "id": "front-order-south-blocking",
+  "name": "Front, south half: blocking course",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 14.2,
+    "height": 0.7,
+    "depth": 0.02,
+    "path": [
+      [
+        218.0,
+        0.12
+      ],
+      [
+        238.13,
+        0.12
+      ],
+      [
+        238.13,
+        18.28
+      ],
+      [
+        234.38,
+        18.28
+      ],
+      [
+        234.38,
+        48.3
+      ]
+    ],
+    "parts": "band",
+    "back": 0.9
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1967,
+  "claims": [
+    "c-order",
+    "c-front",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

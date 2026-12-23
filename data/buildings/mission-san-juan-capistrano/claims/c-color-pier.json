@@ -1,0 +1,16 @@
+{
+  "id": "c-color-pier",
+  "attribute": "color.pier",
+  "value": "#a2714f",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "highsmith_2012",
+    "jackson_1899"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

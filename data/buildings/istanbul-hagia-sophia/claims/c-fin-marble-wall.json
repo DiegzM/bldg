@@ -1,0 +1,17 @@
+{
+  "id": "c-fin-marble-wall",
+  "attribute": "finish.marble walls",
+  "value": "weathered-marble",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009",
+    "sebah_nave",
+    "in_2026_leg"
+  ],
+  "locator": null,
+  "method": "book-matched grey slabs on every inside photo; the drawn pattern only stands in for the veins",
+  "derived_from": [],
+  "note": ""
+}

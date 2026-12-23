@@ -1,0 +1,44 @@
+{
+  "id": "model_hall2_front",
+  "url": "https://commons.wikimedia.org/wiki/File:Todaiji_Nara_models_(4)_(retouched).jpg",
+  "title": "Model of the second hall, front",
+  "kind": "photo",
+  "note": "Same model straight on, background removed: seven open middle bays, three upper windows.",
+  "date": "2014-04-22",
+  "date_basis": "EXIF",
+  "author": "Gryffindor",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7b2439703dfd6f337bee8842aa58d1f15bd1df71a4ec0c4112582a17faa43457",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.68916,
+    "lon": 135.83948,
+    "heading_deg": 0,
+    "shows": "model of hall 2, front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -3.173,
+        -135.515,
+        22.62
+      ],
+      "look": [
+        -0.27,
+        -23.904,
+        28.403
+      ],
+      "fov": 42.408,
+      "size_px": [
+        1280,
+        809
+      ],
+      "residual_px": 5.6,
+      "quality": "rough"
+    }
+  }
+}

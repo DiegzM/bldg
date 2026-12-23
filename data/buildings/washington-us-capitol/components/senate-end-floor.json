@@ -1,0 +1,46 @@
+{
+  "id": "senate-end-floor",
+  "name": "Floor of the end portico of the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -19.0,
+        -4.099999999999997
+      ],
+      [
+        19.0,
+        -4.099999999999997
+      ],
+      [
+        19.0,
+        0
+      ],
+      [
+        -19.0,
+        0
+      ]
+    ],
+    "z0": 6.050000000000001,
+    "z1": 6.4
+  },
+  "position": [
+    0,
+    110.45,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1859,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

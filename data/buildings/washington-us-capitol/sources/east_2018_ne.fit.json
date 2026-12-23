@@ -1,0 +1,190 @@
+{
+  "source": "east_2018_ne",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2018-03-26_%E2%80%93_United_States_Capitol_East_Front%2C_viewed_from_the_northeast_%E2%80%93_Washington%2C_D.C.%2C_United_States.jpg/1280px-2018-03-26_%E2%80%93_United_States_Capitol_East_Front%2C_viewed_from_the_northeast_%E2%80%93_Washington%2C_D.C.%2C_United_States.jpg",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        522.0,
+        96.7
+      ],
+      "at": [
+        0,
+        0,
+        87.8
+      ],
+      "what": "top of the statue"
+    },
+    {
+      "px": [
+        270.0,
+        440.0
+      ],
+      "at": [
+        36.85,
+        0.0,
+        24.1
+      ],
+      "what": "apex of the middle pediment"
+    },
+    {
+      "px": [
+        613.3,
+        386.7
+      ],
+      "at": [
+        28.85,
+        53.8,
+        21.25
+      ],
+      "what": "north-east top corner of the old wing"
+    },
+    {
+      "px": [
+        714.7,
+        276.7
+      ],
+      "at": [
+        44.15,
+        76.65,
+        19.25
+      ],
+      "what": "south tip of the Senate pediment"
+    },
+    {
+      "px": [
+        920.0,
+        128.0
+      ],
+      "at": [
+        44.15,
+        88.95,
+        22.8
+      ],
+      "what": "apex of the Senate pediment"
+    },
+    {
+      "px": [
+        312.0,
+        490.0
+      ],
+      "at": [
+        36.35,
+        11.4,
+        16.9
+      ],
+      "what": "cap of the last front column, middle portico"
+    },
+    {
+      "px": [
+        283.3,
+        673.3
+      ],
+      "at": [
+        63.65,
+        73.95,
+        0.1
+      ],
+      "what": "south foot of the Senate stair"
+    },
+    {
+      "px": [
+        748.0,
+        311.3
+      ],
+      "at": [
+        43.55,
+        77.6,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    },
+    {
+      "px": [
+        797.3,
+        298.0
+      ],
+      "at": [
+        43.55,
+        80.8,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    },
+    {
+      "px": [
+        851.3,
+        278.7
+      ],
+      "at": [
+        43.55,
+        83.95,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    },
+    {
+      "px": [
+        911.3,
+        258.7
+      ],
+      "at": [
+        43.55,
+        87.1,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    },
+    {
+      "px": [
+        978.0,
+        234.7
+      ],
+      "at": [
+        43.55,
+        90.3,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    },
+    {
+      "px": [
+        1053.3,
+        209.3
+      ],
+      "at": [
+        43.55,
+        93.45,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    },
+    {
+      "px": [
+        1133.3,
+        183.3
+      ],
+      "at": [
+        43.55,
+        96.6,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    },
+    {
+      "px": [
+        1230.0,
+        152.0
+      ],
+      "at": [
+        43.55,
+        99.8,
+        16.9
+      ],
+      "what": "cap of a front column, Senate portico"
+    }
+  ]
+}

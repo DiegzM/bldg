@@ -1,0 +1,40 @@
+{
+  "id": "minaret_stump",
+  "name": "Broken minaret",
+  "generator": "parth_minaret",
+  "params": {
+    "x": 8.66,
+    "y": 8.3,
+    "z0": 14.58,
+    "radius": 1.0,
+    "balcony": 20,
+    "top": 21.5,
+    "cone": 1,
+    "foot": [
+      1.5,
+      3.6
+    ],
+    "broken": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1687,
+  "valid_to": 1832,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-minaret",
+    "c-tower",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "minaret"
+}

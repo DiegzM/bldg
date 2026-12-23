@@ -1,0 +1,25 @@
+{
+  "id": "commons_el_rule_court_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:El_rule_y_la_latino.jpg",
+  "title": "Commons: courtyard of El Rule and the tower, June 2024",
+  "kind": "photo",
+  "note": "South side of the lower floors above El Rule.",
+  "date": "2024-06-14",
+  "date_basis": "date taken, on the file page",
+  "author": "Ferfive",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f1afdfd09450c0ab1be92617ea399b4fa2af51af6687904b6ed6f4231dea9804",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433345,
+    "lon": -99.140774,
+    "heading_deg": 16,
+    "shows": "south side",
+    "approximate": true
+  }
+}

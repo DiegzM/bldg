@@ -1,0 +1,15 @@
+{
+  "id": "c-color-concrete",
+  "attribute": "color.dome_inside",
+  "value": "#b9b3a8",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": "gray-beige plaster; to be checked on photos",
+  "derived_from": [],
+  "note": ""
+}

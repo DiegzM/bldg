@@ -1,0 +1,36 @@
+{
+  "id": "palas_portal_landing",
+  "name": "Landing before the Palas portal",
+  "generator": "nsw_blocks",
+  "params": {
+    "boxes": [
+      [
+        0.03,
+        3.9,
+        -1,
+        2.98,
+        7.37,
+        3.9
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-paving"
+  },
+  "color": {
+    "claim": "c-col-paving"
+  },
+  "claims": [
+    "c-stairs",
+    "c-levels",
+    "c-years-knights",
+    "c-fin-paving",
+    "c-col-paving"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c-color-plaster",
+  "attribute": "color.plaster",
+  "value": "#ddd6c8",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Usual light plaster.",
+  "derived_from": [],
+  "note": ""
+}

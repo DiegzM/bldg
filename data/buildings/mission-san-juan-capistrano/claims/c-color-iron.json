@@ -1,0 +1,15 @@
+{
+  "id": "c-color-iron",
+  "attribute": "color.iron",
+  "value": "#2c2a28",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "serra_altar_2019"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,75 @@
+{
+  "id": "lantern-end-wall-north",
+  "name": "Waiting room: north end wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      32.3,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 41.0,
+    "t": 1.4,
+    "inside": "+#d6c29c",
+    "reveal": "+#d6c29c",
+    "top": [
+      [
+        0,
+        41.35
+      ],
+      [
+        16.15,
+        45.55
+      ],
+      [
+        32.3,
+        41.35
+      ]
+    ],
+    "openings": [
+      {
+        "at": 16.15,
+        "w": 21.0,
+        "sill": 25.46,
+        "head": 35.96,
+        "top": "half"
+      },
+      {
+        "at": 16.15,
+        "w": 5.0,
+        "sill": 0.0,
+        "head": 7.2,
+        "top": "round"
+      }
+    ]
+  },
+  "position": [
+    131.4,
+    113.3,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-lantern",
+    "c-waiting-ends",
+    "c-lunettes",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

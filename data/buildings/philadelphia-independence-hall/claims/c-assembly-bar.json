@@ -1,0 +1,13 @@
+{
+  "id": "c-assembly-bar",
+  "attribute": "room.assembly_bar",
+  "value": "wooden bar across the Assembly Room at X 22.97 with a double gate 1.36 m wide in the middle, about 1 m high",
+  "level": "documented",
+  "valid_from": 1965,
+  "valid_to": null,
+  "sources": [
+    "habs_09"
+  ],
+  "locator": "first floor plan",
+  "method": "Place and gate read off the plan. The height is an estimate, by the turned rail of the court room across the hall."
+}

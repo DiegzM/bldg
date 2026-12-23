@@ -1,0 +1,16 @@
+{
+  "id": "c-years-throne",
+  "attribute": "throne_hall.finished",
+  "value": "1886",
+  "valid_from": 1884,
+  "valid_to": 1886,
+  "level": "bracketed",
+  "sources": [
+    "dewiki",
+    "board_plan"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Complete when the king died in June 1886."
+}

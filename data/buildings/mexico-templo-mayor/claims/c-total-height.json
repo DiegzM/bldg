@@ -1,0 +1,16 @@
+{
+  "id": "c-total-height",
+  "attribute": "stage 7.height with shrines",
+  "value": "about 45 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mxdesc_etapas",
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "Fig. 77 scales to 45.2 m with the crest of the south shrine; the museum gives close to 45 m.",
+  "derived_from": [],
+  "note": ""
+}

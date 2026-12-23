@@ -1,0 +1,16 @@
+{
+  "id": "c-westwall-size",
+  "attribute": "compound.wall_size",
+  "value": "wall 0.84 m thick, 3.8 m high at the rooms and about 2.1 m between them",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_corners",
+    "ivey_westwall"
+  ],
+  "locator": "text above figure 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,62 @@
+{
+  "id": "house-east-ceiling-1900",
+  "name": "Ceiling and roof of the east portico of the House extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -0.2,
+        -20.7
+      ],
+      [
+        2.899999999999996,
+        -20.7
+      ],
+      [
+        2.899999999999996,
+        -11.3
+      ],
+      [
+        6.599999999999999,
+        -11.3
+      ],
+      [
+        6.599999999999999,
+        11.3
+      ],
+      [
+        2.899999999999996,
+        11.3
+      ],
+      [
+        2.899999999999996,
+        20.7
+      ],
+      [
+        -0.2,
+        20.7
+      ]
+    ],
+    "z0": 17.35,
+    "z1": 19.25
+  },
+  "position": [
+    36.6,
+    -88.7,
+    0
+  ],
+  "valid_from": 1900,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": "house-east-ceiling",
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  }
+}

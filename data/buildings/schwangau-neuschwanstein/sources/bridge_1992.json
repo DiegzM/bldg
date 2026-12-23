@@ -1,0 +1,24 @@
+{
+  "id": "bridge_1992",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_1992.jpg",
+  "title": "The castle from the bridge side, May 1992",
+  "kind": "photo",
+  "note": "Walls grey-yellow before the facade repairs, roof brown.",
+  "date": "1992-05",
+  "date_basis": "date given on the file page",
+  "author": "Brian Crawford",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5553,
+    "lon": 10.7503,
+    "heading_deg": 345,
+    "shows": "whole south side",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "17cc154f25cd0422dc5ebe947e6c69755d843504c5b7340ca3a9021f7fc26089",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

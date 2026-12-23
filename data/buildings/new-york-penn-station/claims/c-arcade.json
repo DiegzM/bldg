@@ -1,0 +1,17 @@
+{
+  "id": "c-arcade",
+  "attribute": "arcade.size",
+  "value": "13.7 m wide, about 69 m long, shops on both sides",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "prr_booklet",
+    "mono_plan",
+    "asce_gibbs"
+  ],
+  "locator": "booklet: 225 by 45 feet",
+  "method": "Written size; bays read off the plan",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "habs_01",
+  "url": "https://www.loc.gov/resource/hhh.ny0411.photos/?sp=1",
+  "title": "HABS photo 1: corner of Seventh Avenue",
+  "kind": "photo",
+  "note": "Corner portico, side front and colonnade",
+  "date": "1962",
+  "date_basis": "survey photographs of the station of 1962",
+  "author": "Historic American Buildings Survey, Cervin Robinson",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 40.7496,
+    "lon": -73.9911,
+    "heading_deg": 330,
+    "shows": "south-east corner",
+    "approximate": true,
+    "model": {
+      "at": [
+        274.148,
+        -24.36,
+        0.829
+      ],
+      "look": [
+        219.451,
+        32.965,
+        16.423
+      ],
+      "fov": 53.859,
+      "size_px": [
+        1024,
+        731
+      ],
+      "residual_px": 5.9,
+      "quality": "rough"
+    }
+  }
+}

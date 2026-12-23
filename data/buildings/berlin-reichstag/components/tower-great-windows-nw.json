@@ -1,0 +1,78 @@
+{
+ "id": "tower-great-windows-nw",
+ "name": "Tower great windows, north-west",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -5.6,
+     -8.0
+    ],
+    "b": [
+     5.6,
+     -8.0
+    ],
+    "openings": [
+     {
+      "at": 5.6,
+      "w": 5.2,
+      "sill": 8.1,
+      "head": 20.8,
+      "top": "round",
+      "panes": [
+       4,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "a": [
+     8.0,
+     -5.6
+    ],
+    "b": [
+     8.0,
+     5.6
+    ],
+    "openings": [
+     {
+      "at": 5.6,
+      "w": 5.2,
+      "sill": 8.1,
+      "head": 20.8,
+      "top": "round",
+      "panes": [
+       4,
+       6
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.9,
+  "tone": "trim",
+  "bar": 0.1,
+  "glass": "#232a2e"
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1894,
+ "valid_to": 1943,
+ "claims": [
+  "c-towers",
+  "c-opened-1894",
+  "c-bricked",
+  "c-color-sash"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-sash"
+ },
+ "note": ""
+}

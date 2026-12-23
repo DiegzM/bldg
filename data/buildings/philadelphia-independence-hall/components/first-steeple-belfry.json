@@ -1,0 +1,64 @@
+{
+ "id": "first-steeple-belfry",
+ "name": "First steeple, belfry and lantern",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 8,
+    "r": 2.3,
+    "z0": 27.4,
+    "z1": 32.4,
+    "t": 0.16,
+    "arch": [
+     0.95,
+     28.6,
+     31.2
+    ],
+    "cornice": [
+     0.4,
+     0.4
+    ],
+    "pilaster": [
+     0.24,
+     0.06
+    ]
+   },
+   {
+    "kind": "drum",
+    "n": 8,
+    "r": 1.0,
+    "z0": 34.55,
+    "z1": 36.45,
+    "t": 0.12,
+    "arch": [
+     0.4,
+     34.8,
+     35.95
+    ],
+    "cornice": [
+     0.25,
+     0.3
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": 1781,
+ "claims": [
+  "c-steeple-first",
+  "c-steeple-first-height",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

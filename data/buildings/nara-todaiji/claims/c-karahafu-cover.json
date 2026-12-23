@@ -1,0 +1,16 @@
+{
+  "id": "c-karahafu-cover",
+  "attribute": "front.pointed_cover",
+  "value": "a steep pointed roof covers the curved gable",
+  "valid_from": 1903,
+  "valid_to": 1911,
+  "level": "bracketed",
+  "sources": [
+    "front_pointed",
+    "front_kudo"
+  ],
+  "locator": null,
+  "method": "seen in photos of about 1903 and before 1910; absent in an older photo and after the repair",
+  "derived_from": [],
+  "note": "Its first and last years are not known."
+}

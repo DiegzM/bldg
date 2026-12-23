@@ -1,0 +1,16 @@
+{
+  "id": "c-color-roof",
+  "attribute": "color.roof",
+  "value": "#8f9490",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wiki_station",
+    "aerial_1910s"
+  ],
+  "locator": "Monel metal",
+  "method": "Dull grey nickel alloy",
+  "derived_from": [],
+  "note": ""
+}

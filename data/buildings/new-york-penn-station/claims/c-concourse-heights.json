@@ -1,0 +1,19 @@
+{
+  "id": "c-concourse-heights",
+  "attribute": "concourse.heights",
+  "value": "column collars 6.9, end girders 14.2, crown of the glass 25.4 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dpc_concourse",
+    "habs_08",
+    "habs_09",
+    "asce_gibbs",
+    "asce_steel"
+  ],
+  "locator": "solves/concourse.json; ASCE p. 252 (100 ft), p. 198 (68 ft 9 in)",
+  "method": "Solved from column places on the plan seen in three photographs; good to about 0.6 m. The written 100 ft height, taken from the concourse floor, gives the same crown",
+  "derived_from": [],
+  "note": ""
+}

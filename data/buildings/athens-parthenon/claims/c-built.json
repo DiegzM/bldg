@@ -1,0 +1,15 @@
+{
+  "id": "c-built",
+  "attribute": "built",
+  "value": "work began in 447 BC, temple and gold-and-ivory statue dedicated in 438 BC, pediment sculpture finished in 432 BC",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "wp_parthenon"
+  ],
+  "locator": "infobox and \"Periclean\" sections",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "small_mosque",
+  "name": "Small mosque in the ruin",
+  "generator": "parth_mosque",
+  "params": {
+    "width": 11.0,
+    "depth": 11.0,
+    "wall_height": 5.62,
+    "drum_height": 1.45,
+    "dome_rise": 3.75,
+    "porch": 4.8,
+    "porch_height": 5.55
+  },
+  "position": [
+    53.03,
+    19.85,
+    2.5730000000000004
+  ],
+  "rotation_deg": 205.1,
+  "valid_from": 1710,
+  "valid_to": 1843,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-small-mosque",
+    "c-small-mosque-size",
+    "c-small-mosque-look",
+    "c-color-tile",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-platform",
+  "attribute": "plinth.size",
+  "value": "95.88 m square, 5.58 m high",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "hodgson_1843"
+  ],
+  "locator": "pp. 52-53: 314 ft 6.81 in mean of four sides, walls 18 ft high",
+  "method": "height solved from four photographs together (solves/outside.json); the held-back photo differs by 0.4 m (median)",
+  "derived_from": [],
+  "note": ""
+}

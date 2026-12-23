@@ -1,0 +1,25 @@
+{
+  "id": "photo_e_1976",
+  "url": "https://commons.wikimedia.org/wiki/File:Parthenon_1976_-_east_facade.jpg",
+  "title": "Photo 1976: east front",
+  "kind": "photo",
+  "note": "East front square on: what is left of the pediment at each corner; low inner porch stumps.",
+  "date": "1976-09",
+  "date_basis": "photo page",
+  "author": "Daniele Piazza",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "07dd5ee636759084212561a345e8e273598863b8d0ee94ac2cbe4c86f2f0461a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9718,
+    "lon": 23.7283,
+    "heading_deg": 257,
+    "shows": "east front",
+    "approximate": true
+  }
+}

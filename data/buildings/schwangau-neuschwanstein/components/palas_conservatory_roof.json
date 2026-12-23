@@ -1,0 +1,51 @@
+{
+  "id": "palas_conservatory_roof",
+  "name": "Conservatory: lean-to roof",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -2.75,
+          7.15,
+          21.3
+        ],
+        [
+          -2.75,
+          13.0,
+          19.3
+        ],
+        [
+          -9.65,
+          13.0,
+          19.3
+        ],
+        [
+          -9.65,
+          7.15,
+          21.3
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1950,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof"
+  ],
+  "replaces": "palas_conservatory_roof_first"
+}

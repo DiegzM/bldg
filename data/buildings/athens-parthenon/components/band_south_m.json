@@ -1,0 +1,43 @@
+{
+  "id": "band_south_m",
+  "name": "Carved band, south, lost",
+  "generator": "parth_procession",
+  "params": {
+    "a": [
+      5.413,
+      4.675
+    ],
+    "b": [
+      64.196,
+      4.675
+    ],
+    "z0": 13.79,
+    "height": 0.84,
+    "stretch": [
+      21.4,
+      40
+    ],
+    "kind": "ride",
+    "way": 1
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-ionic-frieze",
+    "c-porch-entablature",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

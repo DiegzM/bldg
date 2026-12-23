@@ -1,0 +1,15 @@
+{
+  "id": "c-col-verde",
+  "attribute": "color.green marble columns",
+  "value": "#4a5d4c",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": "usual tone of green Thessalian marble",
+  "derived_from": [],
+  "note": ""
+}

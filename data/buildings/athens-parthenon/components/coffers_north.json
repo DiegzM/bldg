@@ -1,0 +1,33 @@
+{
+  "id": "coffers_north",
+  "name": "Marble ceiling, north walk",
+  "generator": "parth_coffers",
+  "params": {
+    "x0": 1.9,
+    "y0": 26.21,
+    "x1": 67.64,
+    "y1": 28.99,
+    "z": 15.0,
+    "nx": 66,
+    "ny": 3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -438,
+  "valid_to": 267,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-ceiling-peristyle",
+    "c-entablature",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

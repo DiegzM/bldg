@@ -1,0 +1,15 @@
+{
+  "id": "c-color-blue",
+  "attribute": "color.paint_blue",
+  "value": "#2f4f7f",
+  "level": "guessed",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "penrose_1888"
+  ],
+  "locator": "plates 22-23",
+  "method": "middle blue as on Penrose's colour plates",
+  "derived_from": [],
+  "note": ""
+}

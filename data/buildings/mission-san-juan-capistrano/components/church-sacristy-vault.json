@@ -1,0 +1,50 @@
+{
+  "id": "church-sacristy-vault",
+  "name": "Vault of the sacristy",
+  "generator": "sail_vault",
+  "params": {
+    "ring": [
+      [
+        -7.6,
+        47.05
+      ],
+      [
+        -1.2,
+        47.05
+      ],
+      [
+        -1.2,
+        55.35
+      ],
+      [
+        -7.6,
+        55.35
+      ]
+    ],
+    "center": [
+      -4.4,
+      51.2
+    ],
+    "spring": 3.0,
+    "flat": 0.72,
+    "thickness": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-sacristy",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

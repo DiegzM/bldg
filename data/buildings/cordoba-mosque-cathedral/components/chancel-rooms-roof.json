@@ -1,0 +1,32 @@
+{
+  "id": "chancel-rooms-roof",
+  "name": "Rooms behind the main chapel, roof",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "width": 4.67,
+    "length": 16.4,
+    "rise": 0.9,
+    "z": 13.63
+  },
+  "position": [
+    51.03,
+    -57.2,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

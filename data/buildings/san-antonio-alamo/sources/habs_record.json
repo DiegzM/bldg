@@ -1,0 +1,18 @@
+{
+  "id": "habs_record",
+  "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/tx/tx0000/tx0035/data/tx0035data.pdf",
+  "title": "HABS TX-318 text: history of the mission and church",
+  "kind": "record",
+  "note": "17 pages; quotes the 1778 Morfi report, the 1793 inventory, Maverick, the Army leases and Grenet",
+  "date": "1968/1983",
+  "date_basis": "dates in the text",
+  "author": "Historic American Buildings Survey",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "c6578fe1918948a4a191312e4e912d8e8a6a1007e9000222802615bf367c6d38",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,110 @@
+{
+  "id": "tower_north_roof",
+  "name": "North tower: low lead roof",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            4.1,
+            6.3,
+            65.52
+          ],
+          [
+            17.3,
+            6.3,
+            65.52
+          ],
+          [
+            10.7,
+            13.8,
+            67.178
+          ]
+        ],
+        "t": 0.25
+      },
+      {
+        "pts": [
+          [
+            17.3,
+            6.3,
+            65.52
+          ],
+          [
+            17.3,
+            21.3,
+            65.52
+          ],
+          [
+            10.7,
+            13.8,
+            67.178
+          ]
+        ],
+        "t": 0.25
+      },
+      {
+        "pts": [
+          [
+            17.3,
+            21.3,
+            65.52
+          ],
+          [
+            4.1,
+            21.3,
+            65.52
+          ],
+          [
+            10.7,
+            13.8,
+            67.178
+          ]
+        ],
+        "t": 0.25
+      },
+      {
+        "pts": [
+          [
+            4.1,
+            21.3,
+            65.52
+          ],
+          [
+            4.1,
+            6.3,
+            65.52
+          ],
+          [
+            10.7,
+            13.8,
+            67.178
+          ]
+        ],
+        "t": 0.25
+      }
+    ],
+    "mat": "roof"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "claims": [
+    "c-towers-form",
+    "c-towers-size",
+    "c-towers-built",
+    "c-plan-west",
+    "c-finish-roof",
+    "c-color-roof"
+  ]
+}

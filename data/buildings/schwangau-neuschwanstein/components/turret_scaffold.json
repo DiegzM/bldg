@@ -1,0 +1,50 @@
+{
+  "id": "turret_scaffold",
+  "name": "Scaffold round the top turret of the Square Tower",
+  "generator": "nsw_scaffold",
+  "params": {
+    "path": [
+      [
+        44.25,
+        8.100000000000001
+      ],
+      [
+        52.150000000000006,
+        8.100000000000001
+      ],
+      [
+        52.150000000000006,
+        16.0
+      ],
+      [
+        44.25,
+        16.0
+      ]
+    ],
+    "out": 0.1,
+    "wide": 0.8,
+    "z0": 27.47,
+    "z1": 37.5,
+    "bay": 2.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1886,
+  "valid_to": 1889,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-scaffold",
+    "c-scaffold-years",
+    "c-square-tower",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ]
+}

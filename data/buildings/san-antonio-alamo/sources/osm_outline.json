@@ -1,0 +1,16 @@
+{
+  "id": "osm_outline",
+  "url": "https://www.openstreetmap.org/way/92060042",
+  "title": "OpenStreetMap: outline of the church",
+  "kind": "map",
+  "note": "36 points; with way 100052478 for the Long Barrack",
+  "author": "OpenStreetMap contributors",
+  "publisher": "OpenStreetMap",
+  "archive_url": null,
+  "sha256": "bd3bc75d0f193b8ebe33755db599935a195972a7fa1cce7f7a89e46da384356f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

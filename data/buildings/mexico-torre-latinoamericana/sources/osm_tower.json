@@ -1,0 +1,14 @@
+{
+  "id": "osm_tower",
+  "url": "https://www.openstreetmap.org/relation/6071992",
+  "title": "OpenStreetMap: Torre Latinoamericana",
+  "kind": "map",
+  "note": "Outline 33.5 by 38.2 m: the base with its low south-east extension under one line.",
+  "archive_url": null,
+  "sha256": "fe629df3c4a99c23bab28dd5f572545d4e63ed557040f3e4a86745c278749142",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

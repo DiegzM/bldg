@@ -1,0 +1,16 @@
+{
+  "id": "c-chamber-1973",
+  "attribute": "chamber.1973",
+  "value": "plain large chamber (about 1375 square meters) with two rows of white balconies, glass walls and a tent-like ceiling",
+  "valid_from": null,
+  "valid_to": 1995,
+  "level": "documented",
+  "sources": [
+    "plenary_1974",
+    "wiki_de"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Finished by 1972; how early is not known."
+}

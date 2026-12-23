@@ -1,0 +1,15 @@
+{
+  "id": "c-foundation-year",
+  "attribute": "foundation.built",
+  "value": "1949",
+  "level": "inferred",
+  "valid_from": 1949,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": "the lecture puts the piles after the clearing of 1948 and the steel in mid-1950",
+  "derived_from": [],
+  "note": ""
+}

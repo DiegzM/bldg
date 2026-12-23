@@ -1,0 +1,60 @@
+{
+  "id": "church-sanctuary-roof",
+  "name": "Roof edge of the sanctuary",
+  "generator": "roof_terrace",
+  "params": {
+    "ring": [
+      [
+        -1.4,
+        46.95
+      ],
+      [
+        10.3,
+        46.95
+      ],
+      [
+        10.3,
+        51.1
+      ],
+      [
+        8.43,
+        56.35
+      ],
+      [
+        0.47,
+        56.35
+      ],
+      [
+        -1.4,
+        51.1
+      ]
+    ],
+    "holes": [
+      [
+        4.45,
+        50.9,
+        3.6
+      ]
+    ],
+    "z": 12.67,
+    "thickness": 0.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-sanctuary",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "lantern",
+  "name": "Bronze lantern",
+  "generator": "ndj_lantern",
+  "params": {
+    "at": [
+      0,
+      -56
+    ],
+    "z": -0.5,
+    "h": 4.7,
+    "r": 1.05,
+    "light": "#d9b45a"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": null,
+  "claims": [
+    "c-lantern",
+    "c-color-gold",
+    "c-color-bronze"
+  ],
+  "color": {
+    "claim": "c-color-bronze"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-burned",
+  "attribute": "color.burned",
+  "value": "#cdbd9c",
+  "valid_from": 1814,
+  "valid_to": 1817,
+  "level": "inferred",
+  "sources": [
+    "munger_1814"
+  ],
+  "locator": null,
+  "method": "bare scorched sandstone in the watercolor",
+  "derived_from": [],
+  "note": ""
+}

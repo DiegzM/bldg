@@ -1,0 +1,43 @@
+{
+ "id": "tower-skirt",
+ "name": "Shingled skirt of the tower",
+ "generator": "ihall_hip",
+ "params": {
+  "ring": [
+   11.07,
+   -9.45,
+   21.49,
+   0
+  ],
+  "eave": 12.62,
+  "top": 12.85,
+  "inner": [
+   11.360000000000001,
+   -9.09,
+   21.2,
+   -0.0
+  ],
+  "over": 0.62,
+  "low": 12.5,
+  "thick": 0.05
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "finish-roof",
+  "c-color-shingle"
+ ],
+ "finish": {
+  "claim": "finish-roof"
+ },
+ "color": {
+  "claim": "c-color-shingle"
+ }
+}

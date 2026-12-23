@@ -1,0 +1,25 @@
+{
+  "id": "c-walls",
+  "attribute": "walls.outer",
+  "value": "sandstone walls 1.15 to 1.5 m thick with square buttresses and stepped battlements, running deep on the south side where the ground falls; ledge under the merlons about 10.6 m on the west and north, 11.4 m on the east, 11.2 m on the south and the south-west corner; merlons 1 m high on top",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "osm_mosque",
+    "mae_plan_1868",
+    "ign_mdt5",
+    "west_b",
+    "west_c",
+    "west_old",
+    "river_a",
+    "river_c",
+    "east_a",
+    "east_b",
+    "debate_nicolas_2026"
+  ],
+  "locator": null,
+  "method": "lines and buttresses from the map, thickness from the plan, depth from the terrain. Ledge heights from bldg solve: west-side 11.0 m, east-side 11.75 m, each give or take 0.5, with lenses held at what the cameras wrote; south merlon tips 11.5 and 12.0 m, give or take 0.6. The west is set lower so that the step at the south-west corner on west_old remains.",
+  "derived_from": [],
+  "note": "Heights above the hall floor. The press gives the San Nicolás gate about 13 m, which fits an east ledge of 11.4 m, merlons and a terrace 0.55 m below the floor. The north wall is taken to be as high as the west wall."
+}

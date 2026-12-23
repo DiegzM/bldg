@@ -1,0 +1,15 @@
+{
+  "id": "c-chapels-choir",
+  "attribute": "choir_chapels.built",
+  "value": "begun in 1296, finished in the first third of the 1300s",
+  "level": "documented",
+  "valid_from": 1330,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": "Shown complete from the stage year 1330."
+}

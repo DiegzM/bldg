@@ -1,0 +1,16 @@
+{
+  "id": "c-shrines-2",
+  "attribute": "stage 2.shrines",
+  "value": "north 15.09 by 7.39 m, south about 15.75 by 7.26 m, 0.61 m apart",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "plan_matos_1982"
+  ],
+  "locator": "section on Stage II",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

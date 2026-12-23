@@ -1,0 +1,45 @@
+{
+ "id": "main-east-dressings",
+ "name": "Brick belt, east",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   32.576,
+   0
+  ],
+  "b": [
+   32.576,
+   13.564
+  ],
+  "belts": [
+   [
+    0.0,
+    8.75,
+    6.1,
+    0.3,
+    0.03
+   ]
+  ],
+  "heads": [],
+  "stone": "wall"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-rear-trim",
+  "c-main-depth",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alinari_5820",
+  "url": "https://commons.wikimedia.org/wiki/File:Colis%C3%A9e_ou_Amphith%C3%A9%C3%A2tre_Flavien_avec_de_nouvelles_fouilles_-_2_-_(It.I.A.a.99a)_-_(It.I.A.a.99a).jpg",
+  "title": "Alinari 582-: new excavations, looking east",
+  "kind": "photo",
+  "note": "Earth in the west half, a curved trench on the north edge, pit beyond.",
+  "date": "1875/1890",
+  "date_basis": "after the digging of 1874 to 1875",
+  "author": "Fratelli Alinari",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "cd25685368ee045e0a0af165b1d4e1ba7dd619d09c6a9a3cc0896a1cbb1635a6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8904,
+    "lon": 12.4916,
+    "heading_deg": 110,
+    "shows": "inside, looking east",
+    "approximate": true
+  }
+}

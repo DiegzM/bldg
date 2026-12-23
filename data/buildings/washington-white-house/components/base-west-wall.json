@@ -1,0 +1,64 @@
+{
+ "id": "base-west-wall",
+ "name": "Ground floor wall, west",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   -0.4,
+   26.45
+  ],
+  "b": [
+   -0.4,
+   -0.4
+  ],
+  "z0": 0,
+  "z1": 3.59,
+  "t": 1.2,
+  "openings": [
+   {
+    "at": 23.52,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 19.07,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 7.84,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 3.5,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-ground-size",
+  "c-wall-heights",
+  "c-end-bays",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

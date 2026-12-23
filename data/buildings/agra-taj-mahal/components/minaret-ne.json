@@ -1,0 +1,152 @@
+{
+ "id": "minaret-ne",
+ "name": "Minaret, ne",
+ "generator": "tajm_minaret",
+ "params": {
+  "stages": [
+   [
+    5.58,
+    2.86,
+    16.1,
+    2.62
+   ],
+   [
+    16.1,
+    2.57,
+    27.1,
+    2.34
+   ],
+   [
+    27.1,
+    2.29,
+    39.6,
+    2.02
+   ]
+  ],
+  "balconies": [
+   {
+    "z": 16.1,
+    "out": 0.72,
+    "h": 0.9,
+    "brackets": 24,
+    "deep": 1.15,
+    "inlay": 40
+   },
+   {
+    "z": 27.1,
+    "out": 0.7,
+    "h": 0.9,
+    "brackets": 22,
+    "deep": 1.15,
+    "inlay": 36
+   },
+   {
+    "z": 39.5,
+    "out": 0.62,
+    "h": 0.9,
+    "brackets": 20,
+    "deep": 1.15,
+    "inlay": 32
+   }
+  ],
+  "kiosk": {
+   "z": 39.6,
+   "r": 1.9,
+   "h": 4.0,
+   "spring": 2.3,
+   "apex": 3.1,
+   "w": 1.0,
+   "t": 0.24,
+   "n": 6,
+   "eave": {
+    "out": 1.0,
+    "drop": 0.3,
+    "t": 0.1
+   },
+   "drum": [
+    1.85,
+    0.35
+   ],
+   "dome": [
+    [
+     1.9,
+     0
+    ],
+    [
+     2.0,
+     0.45
+    ],
+    [
+     1.88,
+     1.05
+    ],
+    [
+     1.4,
+     1.75
+    ],
+    [
+     0.75,
+     2.25
+    ]
+   ],
+   "lotus": [
+    0.95,
+    2.0,
+    0.14,
+    2.62,
+    14
+   ],
+   "finial": 1.8,
+   "dome_sides": 20,
+   "scale": 1.0
+  },
+  "joint": [
+   0.62,
+   9
+  ],
+  "joint_w": 0.035,
+  "sides": 24,
+  "door": [
+   {
+    "z0": 5.58,
+    "z1": 7.68,
+    "w": 0.85,
+    "deg": 0
+   }
+  ],
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0",
+   "line": "#8b867c"
+  }
+ },
+ "position": [
+  47.05,
+  47.05,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-minarets",
+  "c-minarets",
+  "c-col-finial",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "rotation_deg": 315,
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

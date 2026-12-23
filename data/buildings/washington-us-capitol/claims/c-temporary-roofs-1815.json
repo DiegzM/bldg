@@ -1,0 +1,15 @@
+{
+  "id": "c-temporary-roofs-1815",
+  "attribute": "roof.temporary",
+  "value": "Rough board roofs over both wings while they were rebuilt",
+  "valid_from": 1815,
+  "valid_to": 1819,
+  "level": "documented",
+  "sources": [
+    "allen_03"
+  ],
+  "locator": "chapter 3",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

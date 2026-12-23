@@ -1,0 +1,16 @@
+{
+  "id": "c-damage-1945",
+  "attribute": "damage.1945",
+  "value": "dome stripped to its ribs, lantern half gone, figures and many urns lost, walls standing",
+  "valid_from": 1945,
+  "valid_to": 1961,
+  "level": "documented",
+  "sources": [
+    "iwm_ruin_1945",
+    "barch_ruin_1946"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

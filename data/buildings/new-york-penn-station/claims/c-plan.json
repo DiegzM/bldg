@@ -1,0 +1,17 @@
+{
+  "id": "c-plan",
+  "attribute": "footprint",
+  "value": "body 238.5 x 127.6 m, 240.9 x 132.6 m with the porches",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "asce_gibbs",
+    "asce_steel"
+  ],
+  "locator": "plate 300; table on ASCE p. 252 (789 x 430 ft)",
+  "method": "Wall faces read off plate 300 at its printed scale (8.44 px per m); the written 789 by 430 ft is matched to 0.4 m",
+  "derived_from": [],
+  "note": ""
+}

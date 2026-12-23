@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-plaster",
+  "attribute": "finish.plaster",
+  "value": "plaster",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "eckersberg_1815"
+  ],
+  "locator": null,
+  "method": "Smooth pale walls in the painting.",
+  "derived_from": [],
+  "note": ""
+}

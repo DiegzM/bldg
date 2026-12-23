@@ -1,0 +1,61 @@
+{
+  "id": "dome-side-n",
+  "name": "Dome, north part, inside",
+  "generator": "hsoph_dome",
+  "params": {
+    "radius": 16.5,
+    "base": 41.6,
+    "rise": 14.4,
+    "count": 40,
+    "sill": 1.9,
+    "head": 4.3,
+    "width": 1.1,
+    "depth": 1.0,
+    "rib": 1.1,
+    "rib_depth": 0.17,
+    "medal": 5.2,
+    "pier": 1.4,
+    "pier_width": 1.25,
+    "pier_drop": 0.0,
+    "foot": 4.6,
+    "top": 1.4,
+    "steps": [
+      [
+        18.9,
+        46.2
+      ],
+      [
+        16.6,
+        47.4
+      ],
+      [
+        14.4,
+        49.8
+      ]
+    ],
+    "part": "inner",
+    "sector": [
+      7,
+      12
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 562,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-mosaic"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-dome-562",
+    "c-dome-size",
+    "c-fin-mosaic",
+    "c-col-gold"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-chair",
+  "attribute": "color.chairs",
+  "value": "#1c1c20",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nps_furnishings"
+  ],
+  "locator": null,
+  "method": "Windsor chairs read #18181d",
+  "derived_from": [],
+  "note": ""
+}

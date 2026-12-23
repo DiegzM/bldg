@@ -1,0 +1,15 @@
+{
+  "id": "wp_older",
+  "url": "https://en.wikipedia.org/wiki/Older_Parthenon",
+  "title": "Wikipedia: Older Parthenon",
+  "kind": "text",
+  "note": "The unfinished temple: dates, Hill's stylobate 23.51 x 66.888 m, fire of 480 BC.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "e04c23fa8aaaa0c66f4f3cd4747674a324e803d69d20ef18001c5432f6436f8b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

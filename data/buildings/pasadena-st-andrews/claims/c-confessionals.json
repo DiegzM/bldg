@@ -1,15 +1,15 @@
 {
   "id": "c-confessionals",
-  "attribute": "confessionals.look",
-  "value": "three dark wooden doors in a row on an aisle wall",
+  "attribute": "aisles.confessionals",
+  "value": "groups of three dark doors under a small panel",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "maitai_2016"
+    "maitai_aisle_2016"
   ],
   "locator": null,
-  "method": null,
+  "method": "one group is photographed; the places of the others are inferred",
   "derived_from": [],
   "note": ""
 }

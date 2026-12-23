@@ -1,0 +1,156 @@
+{
+ "source": "iwm_ruin_1945",
+ "size_px": [
+  1280,
+  1339
+ ],
+ "points": [
+  {
+   "px": [
+    323,
+    620
+   ],
+   "at": [
+    -14.4,
+    -51.1,
+    22.9
+   ],
+   "what": "portico column -14.4 cap"
+  },
+  {
+   "px": [
+    418,
+    607
+   ],
+   "at": [
+    -8.6,
+    -51.1,
+    22.9
+   ],
+   "what": "portico column -8.6 cap"
+  },
+  {
+   "px": [
+    514,
+    600
+   ],
+   "at": [
+    -2.9,
+    -51.1,
+    22.9
+   ],
+   "what": "portico column -2.9 cap"
+  },
+  {
+   "px": [
+    626,
+    589
+   ],
+   "at": [
+    2.9,
+    -51.1,
+    22.9
+   ],
+   "what": "portico column 2.9 cap"
+  },
+  {
+   "px": [
+    734,
+    582
+   ],
+   "at": [
+    8.6,
+    -51.1,
+    22.9
+   ],
+   "what": "portico column 8.6 cap"
+  },
+  {
+   "px": [
+    850,
+    571
+   ],
+   "at": [
+    14.4,
+    -51.1,
+    22.9
+   ],
+   "what": "portico column 14.4 cap"
+  },
+  {
+   "px": [
+    850,
+    888
+   ],
+   "at": [
+    14.4,
+    -51.1,
+    7.8
+   ],
+   "what": "portico column 14.4 foot"
+  },
+  {
+   "px": [
+    559,
+    396
+   ],
+   "at": [
+    0,
+    -52.6,
+    33.6
+   ],
+   "what": "pediment tip"
+  },
+  {
+   "px": [
+    384,
+    330
+   ],
+   "at": [
+    -16.5,
+    -42,
+    43.9
+   ],
+   "what": "pinnacle N"
+  },
+  {
+   "px": [
+    904,
+    251
+   ],
+   "at": [
+    16.5,
+    -42,
+    43.9
+   ],
+   "what": "pinnacle S"
+  },
+  {
+   "px": [
+    1079,
+    602
+   ],
+   "at": [
+    24.1,
+    -45,
+    22.9
+   ],
+   "what": "half column 24 cap"
+  },
+  {
+   "px": [
+    1207,
+    589
+   ],
+   "at": [
+    30,
+    -45,
+    22.9
+   ],
+   "what": "half column 30 cap"
+  }
+ ],
+ "note": "Column points lie on the front of the shaft or capital.",
+ "eye": 1.6,
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ruins_of_the_Reichstag_in_Berlin%2C_3_June_1945._BU8573.jpg/1280px-Ruins_of_the_Reichstag_in_Berlin%2C_3_June_1945._BU8573.jpg"
+}

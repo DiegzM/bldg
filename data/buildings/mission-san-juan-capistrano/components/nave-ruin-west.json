@@ -1,0 +1,70 @@
+{
+  "id": "nave-ruin-west",
+  "name": "Last nave bay, west side",
+  "generator": "stone_walls",
+  "params": {
+    "rough": 0.42,
+    "lining": "#d0bb92",
+    "runs": [
+      {
+        "a": [
+          -1.39,
+          35.64
+        ],
+        "b": [
+          -1.39,
+          31.6
+        ],
+        "t": 0.79,
+        "top": [
+          [
+            0,
+            7.95
+          ],
+          [
+            1.1,
+            8.2
+          ],
+          [
+            2.0,
+            7.5
+          ],
+          [
+            2.6,
+            6.2
+          ],
+          [
+            3.0,
+            5.1
+          ],
+          [
+            3.5,
+            2.6
+          ],
+          [
+            4.04,
+            1.1
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1812,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-nave-ruin",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

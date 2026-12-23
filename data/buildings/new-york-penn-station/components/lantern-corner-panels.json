@@ -1,0 +1,82 @@
+{
+  "id": "lantern-corner-panels",
+  "name": "Waiting room: corner panels",
+  "generator": "pnyc_panels",
+  "params": {
+    "frame": 0.4,
+    "proud": 0.1,
+    "runs": [
+      {
+        "a": [
+          133.4,
+          14.3
+        ],
+        "b": [
+          133.4,
+          113.3
+        ],
+        "items": [
+          [
+            1.6,
+            6.6,
+            20.0,
+            37.5
+          ],
+          [
+            92.4,
+            97.4,
+            20.0,
+            37.5
+          ]
+        ]
+      },
+      {
+        "a": [
+          97.0,
+          113.3
+        ],
+        "b": [
+          97.0,
+          14.3
+        ],
+        "items": [
+          [
+            1.6,
+            6.6,
+            20.0,
+            37.5
+          ],
+          [
+            92.4,
+            97.4,
+            20.0,
+            37.5
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-lantern",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

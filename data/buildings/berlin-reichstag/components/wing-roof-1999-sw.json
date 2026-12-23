@@ -1,0 +1,32 @@
+{
+ "id": "wing-roof-1999-sw",
+ "name": "Glazed wing roof, sw",
+ "generator": "brt_shed",
+ "params": {
+  "w": 28.4,
+  "d": 14.45,
+  "foot": 26.0,
+  "low": 28.6,
+  "high": 31.4,
+  "nx": 16,
+  "ny": 8
+ },
+ "position": [
+  19.7,
+  -42.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-roof-terrace-1999",
+  "c-reopened-1999",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

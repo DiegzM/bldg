@@ -1,0 +1,17 @@
+{
+  "id": "c-chandeliers",
+  "attribute": "nave.chandeliers",
+  "value": "two rows of five iron chandeliers with two rings of lights and a white globe",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "dianablog_nave_2015",
+    "fl_nave_2019",
+    "parish_gallery"
+  ],
+  "locator": null,
+  "method": "ironwork simplified",
+  "derived_from": [],
+  "note": ""
+}

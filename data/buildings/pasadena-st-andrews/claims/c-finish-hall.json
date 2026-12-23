@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-hall",
+  "attribute": "hall.finish",
+  "value": "faux-marble",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "yelp_hall",
+    "fl_hall_2013"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,144 @@
+{
+  "id": "figures_west",
+  "name": "West pediment figures",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      0.133,
+      30.757
+    ],
+    "b": [
+      0.133,
+      0.133
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0,
+    "sima": 0,
+    "spans": [],
+    "figures": [
+      [
+        2.712,
+        "lie",
+        0.9,
+        -1
+      ],
+      [
+        27.912,
+        "lie",
+        0.9,
+        1
+      ],
+      [
+        4.312,
+        "horse",
+        1.2,
+        1
+      ],
+      [
+        26.312,
+        "horse",
+        1.2,
+        -1
+      ],
+      [
+        6.112,
+        "lie",
+        1.7,
+        -1
+      ],
+      [
+        24.512,
+        "lie",
+        1.7,
+        1
+      ],
+      [
+        22.912,
+        "seat",
+        1.75,
+        -1
+      ],
+      [
+        21.512,
+        "seat",
+        2.1,
+        -1
+      ],
+      [
+        10.512,
+        "stand",
+        2.35,
+        1
+      ],
+      [
+        20.112,
+        "stand",
+        2.35,
+        -1
+      ],
+      [
+        11.812,
+        "robe",
+        2.6,
+        1
+      ],
+      [
+        18.812,
+        "robe",
+        2.6,
+        -1
+      ],
+      [
+        13.112,
+        "horse",
+        2.8,
+        1
+      ],
+      [
+        17.512,
+        "horse",
+        2.8,
+        -1
+      ],
+      [
+        14.412,
+        "stand",
+        3.1,
+        1
+      ],
+      [
+        16.212,
+        "stand",
+        3.1,
+        -1
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -432,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment-figures",
+    "c-pediment",
+    "c-built",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

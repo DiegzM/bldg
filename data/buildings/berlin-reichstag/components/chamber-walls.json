@@ -1,0 +1,224 @@
+{
+ "id": "chamber-walls",
+ "name": "Walls of the old chamber, lined with wood",
+ "generator": "brt_walls",
+ "params": {
+  "path": [
+   [
+    14.5,
+    -2.9
+   ],
+   [
+    -14.5,
+    -2.9
+   ],
+   [
+    -14.5,
+    17.7
+   ],
+   [
+    14.5,
+    17.7
+   ]
+  ],
+  "closed": true,
+  "z0": 6.405,
+  "z1": 25.95,
+  "t": 0.7,
+  "openings": {
+   "0": [
+    {
+     "at": 5.8,
+     "w": 2.4,
+     "sill": 6.405,
+     "head": 10.4,
+     "top": "flat"
+    },
+    {
+     "at": 14.5,
+     "w": 2.4,
+     "sill": 6.405,
+     "head": 10.4,
+     "top": "flat"
+    },
+    {
+     "at": 23.2,
+     "w": 2.4,
+     "sill": 6.405,
+     "head": 10.4,
+     "top": "flat"
+    },
+    {
+     "at": 2.9,
+     "w": 4.2,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 8.7,
+     "w": 4.2,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 14.5,
+     "w": 4.2,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 20.3,
+     "w": 4.2,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 26.1,
+     "w": 4.2,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    }
+   ],
+   "1": [
+    {
+     "at": 4.0,
+     "w": 2.2,
+     "sill": 6.405,
+     "head": 10.2,
+     "top": "flat"
+    },
+    {
+     "at": 16.6,
+     "w": 2.2,
+     "sill": 6.405,
+     "head": 10.2,
+     "top": "flat"
+    },
+    {
+     "at": 3.4333,
+     "w": 4.6,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 10.3,
+     "w": 4.6,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 17.1667,
+     "w": 4.6,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    }
+   ],
+   "2": [
+    {
+     "at": 4.6,
+     "w": 1.8,
+     "sill": 6.405,
+     "head": 10.0,
+     "top": "flat"
+    },
+    {
+     "at": 24.4,
+     "w": 1.8,
+     "sill": 6.405,
+     "head": 10.0,
+     "top": "flat"
+    },
+    {
+     "at": 10.9,
+     "w": 2.5,
+     "sill": 7.8,
+     "head": 12.6,
+     "top": "round"
+    },
+    {
+     "at": 14.5,
+     "w": 2.5,
+     "sill": 7.8,
+     "head": 12.6,
+     "top": "round"
+    },
+    {
+     "at": 18.1,
+     "w": 2.5,
+     "sill": 7.8,
+     "head": 12.6,
+     "top": "round"
+    }
+   ],
+   "3": [
+    {
+     "at": 4.0,
+     "w": 2.2,
+     "sill": 6.405,
+     "head": 10.2,
+     "top": "flat"
+    },
+    {
+     "at": 16.6,
+     "w": 2.2,
+     "sill": 6.405,
+     "head": 10.2,
+     "top": "flat"
+    },
+    {
+     "at": 3.4333,
+     "w": 4.6,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 10.3,
+     "w": 4.6,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    },
+    {
+     "at": 17.1667,
+     "w": 4.6,
+     "sill": 13.4,
+     "head": 19.0,
+     "top": "round"
+    }
+   ]
+  },
+  "inside": "+#d8d0bf"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": 1933,
+ "claims": [
+  "c-chamber-1894",
+  "c-built",
+  "c-fire-1933",
+  "c-finish-wood",
+  "c-color-wood"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-wood"
+ },
+ "color": {
+  "claim": "c-color-wood"
+ },
+ "note": ""
+}

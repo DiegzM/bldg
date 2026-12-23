@@ -1,0 +1,56 @@
+{
+ "id": "east-entrance-hall",
+ "name": "East entrance hall, west wall",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   93.35,
+   8.1
+  ],
+  "b": [
+   93.35,
+   -5.8
+  ],
+  "z0": 0,
+  "z1": 4.1,
+  "t": 0.3,
+  "openings": [
+   {
+    "at": 6.95,
+    "w": 2.2,
+    "sill": 0,
+    "head": 3.0
+   },
+   {
+    "at": 2.2,
+    "w": 1.3,
+    "sill": 0.8,
+    "head": 3.1
+   },
+   {
+    "at": 11.7,
+    "w": 1.3,
+    "sill": 0.8,
+    "head": 3.1
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1942,
+ "claims": [
+  "c-east-entrance-1902",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

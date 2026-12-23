@@ -1,0 +1,46 @@
+{
+  "id": "old-south-roof-boards",
+  "name": "Board roof over the burned south (old House) wing",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -17.779999999999998,
+        -52.97
+      ],
+      [
+        17.38,
+        -52.97
+      ],
+      [
+        17.38,
+        -24.849999999999998
+      ],
+      [
+        -17.779999999999998,
+        -24.849999999999998
+      ]
+    ],
+    "z0": 17.3,
+    "z1": 17.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1815,
+  "valid_to": 1819,
+  "claims": [
+    "c-temporary-roofs-1815",
+    "c-burned",
+    "c-finish-wood",
+    "c-color-wood"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

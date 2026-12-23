@@ -1,0 +1,18 @@
+{
+  "id": "asce_gibbs",
+  "url": "https://archive.org/details/newyorktunnelex00engigoog/page/n415/mode/1up",
+  "title": "ASCE Transactions vol. 69, paper 1165: George Gibbs on the station",
+  "kind": "text",
+  "note": "Floor plans at six levels, a table of sizes, materials, and the architects' own description of the design",
+  "date": "1910",
+  "date_basis": "year of the volume",
+  "author": "George Gibbs",
+  "publisher": "American Society of Civil Engineers; scan Internet Archive",
+  "archive_url": null,
+  "sha256": "4fa0d77c0374497255643245ee2b0fbf52a894692541c537a6cc4707ace6d719",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

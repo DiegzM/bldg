@@ -1,0 +1,18 @@
+{
+  "id": "c-buddha-rail",
+  "attribute": "buddha.rail",
+  "value": "timber rail with knob posts round the seat, about 1.15 m high",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "buddha_side_1935",
+    "inside_2025"
+  ],
+  "locator": null,
+  "method": "height scaled on the petals behind it",
+  "derived_from": [
+    "c-buddha-size"
+  ],
+  "note": ""
+}

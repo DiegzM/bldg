@@ -1,0 +1,16 @@
+{
+  "id": "c-roofless-2",
+  "attribute": "stage 2.shrines without a roof",
+  "value": "no roof since Stage III covered them in 1431",
+  "valid_from": 1431,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado",
+    "mazari_1989"
+  ],
+  "locator": "",
+  "method": "The walls were found cut down and packed with fill. The steel roof since 1982 stands high above them and is open all round.",
+  "derived_from": [],
+  "note": ""
+}

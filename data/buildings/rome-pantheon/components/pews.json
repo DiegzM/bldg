@@ -1,0 +1,60 @@
+{
+  "id": "pews",
+  "name": "Benches",
+  "generator": "panth_benches",
+  "params": {
+    "rows": [
+      [
+        -4.25,
+        -9
+      ],
+      [
+        -4.25,
+        -11.3
+      ],
+      [
+        -4.25,
+        -13.6
+      ],
+      [
+        -4.25,
+        -15.9
+      ],
+      [
+        4.25,
+        -9
+      ],
+      [
+        4.25,
+        -11.3
+      ],
+      [
+        4.25,
+        -13.6
+      ],
+      [
+        4.25,
+        -15.9
+      ]
+    ],
+    "length": 5.5
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1950,
+  "valid_to": null,
+  "claims": [
+    "c-pews",
+    "c-finish-wood",
+    "c-color-choir"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-choir"
+  }
+}

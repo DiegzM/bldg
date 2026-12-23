@@ -1,0 +1,45 @@
+{
+ "id": "north-steps-old-1817",
+ "name": "Stone platform at the north door",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    22.4,
+    26.46
+   ],
+   [
+    28.8,
+    26.46
+   ],
+   [
+    28.8,
+    29.6
+   ],
+   [
+    22.4,
+    29.6
+   ]
+  ],
+  "z0": 0,
+  "z1": 3.72
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": 1830,
+ "claims": [
+  "c-north-entrance-old",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

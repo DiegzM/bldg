@@ -1,0 +1,29 @@
+{
+  "id": "attendant-east",
+  "name": "Seated attendant, east",
+  "generator": "ndj_attendant",
+  "params": {
+    "at": [
+      0,
+      0,
+      4.6
+    ],
+    "height": 6.9,
+    "halo": 1.15,
+    "crown": "#d9b45a"
+  },
+  "position": [
+    15.6,
+    -9,
+    0
+  ],
+  "valid_from": 1751,
+  "valid_to": null,
+  "claims": [
+    "c-attendants",
+    "c-color-gold"
+  ],
+  "color": {
+    "claim": "c-color-gold"
+  }
+}

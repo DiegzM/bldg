@@ -1,0 +1,45 @@
+{
+  "id": "habs_photo_aerial",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0900/pa0939/color/368271cv.jpg",
+  "title": "HABS color photo: aerial view looking north",
+  "kind": "photo",
+  "note": "the roof deck, tower, wings and both neighbors from above, with the mall laid out behind",
+  "date": "1973/1989",
+  "date_basis": "the finished mall; the same survey set as the west elevation",
+  "author": "Jack E. Boucher",
+  "publisher": "Historic American Buildings Survey, Library of Congress",
+  "archive_url": null,
+  "sha256": "e0acb260d462fc498e33c4c0a720a080dc52a3aa119a560d4e5742ce2aa21139",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9468,
+    "lon": -75.1509,
+    "heading_deg": 10,
+    "shows": "the whole group from the south, high up",
+    "approximate": true,
+    "model": {
+      "at": [
+        -10.562,
+        -147.352,
+        85.492
+      ],
+      "look": [
+        8.845,
+        -3.45,
+        18.589
+      ],
+      "fov": 40.469,
+      "roll_deg": -4.026,
+      "size_px": [
+        1024,
+        811
+      ],
+      "residual_px": 2.2,
+      "quality": "rough"
+    }
+  }
+}

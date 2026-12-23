@@ -1,0 +1,15 @@
+{
+  "id": "c-shrines-2-top",
+  "attribute": "stage 2.shrine roof and upper walls",
+  "value": "timber roof over walls about 3.2 m high",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "The walls survive to 2.26 m at most. Height and roof follow the form of the last shrines.",
+  "derived_from": [],
+  "note": ""
+}

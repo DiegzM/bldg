@@ -1,0 +1,16 @@
+{
+  "id": "c-rear-bays",
+  "attribute": "rear.bays",
+  "value": "three windows each side of the tower on both floors",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09",
+    "habs_18"
+  ],
+  "locator": "dimension strings on the south front",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

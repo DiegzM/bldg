@@ -1,0 +1,38 @@
+{
+  "id": "entry_east",
+  "name": "Lookout entrance from the courtyard",
+  "generator": "tall_entry",
+  "params": {
+    "a": [
+      31.0,
+      14.8
+    ],
+    "b": [
+      31.0,
+      19.1
+    ],
+    "height": 11.25,
+    "transom": 3.3,
+    "sign": "mirador"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "replaces": "east_recess_old",
+  "claims": [
+    "c-east-entrance",
+    "c-east-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

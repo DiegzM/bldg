@@ -1,0 +1,17 @@
+{
+  "id": "c-plan-choir",
+  "attribute": "choir.plan",
+  "value": "piers 13.2 m apart, five bays, a half-round end of 7.4 m radius with four free piers, and a double walk round it with columns at 12.1 to 12.6 m",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "mono_plan",
+    "mono_plan_east",
+    "osm_outline"
+  ],
+  "locator": null,
+  "method": "read off the 1853 plates in pixels with their meter scales; bays checked against the map outline, within 0.4 m",
+  "derived_from": [],
+  "note": "Drawn straight. The plan shows the choir leaning a little to one side; the map outline shows less than half a meter."
+}

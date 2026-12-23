@@ -1,0 +1,25 @@
+{
+  "id": "maverick_1838",
+  "url": "https://commons.wikimedia.org/wiki/File:Alamo_1838_Maverick.jpg",
+  "title": "Maverick: the ruins",
+  "kind": "drawing",
+  "note": "earliest known view; church front without gable, end of the barrack",
+  "date": "1838",
+  "date_basis": "Commons page",
+  "author": "Mary Ann Adams Maverick",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9e54a218e22090597b698b8b35538e6ed3a1d2be06edbecbe7bd8d6b5ee5606e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4255,
+    "lon": -98.4866,
+    "heading_deg": 40,
+    "shows": "church front and barrack",
+    "approximate": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "grand-stair-landing",
+ "name": "Landing of the grand stair",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    1.3,
+    10.3
+   ],
+   [
+    4.33,
+    10.3
+   ],
+   [
+    4.33,
+    15.72
+   ],
+   [
+    1.3,
+    15.72
+   ]
+  ],
+  "z0": 6.8,
+  "z1": 7.0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-plan-1803",
+  "c-state-floor-plan",
+  "c-color-floor"
+ ],
+ "color": {
+  "claim": "c-color-floor"
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "old_offices",
+  "name": "The insurer’s earlier offices on the corner",
+  "generator": "old_offices",
+  "params": {
+    "width": 33.5,
+    "depth": 33.5,
+    "height": 20.5,
+    "ground": 4.6,
+    "storeys": 4,
+    "tower": 6.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1937,
+  "valid_to": 1948,
+  "finish": {
+    "claim": "c-old-stone"
+  },
+  "color": {
+    "claim": "c-old-color"
+  },
+  "claims": [
+    "c-old-offices",
+    "c-old-size",
+    "c-old-gone",
+    "c-old-stone",
+    "c-old-color"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "plinth-s-gap-w",
+ "name": "Marble plinth, south face, beside the stair block, west",
+ "generator": "tajm_front",
+ "params": {
+  "strips": [
+   {
+    "y": -47.94,
+    "u0": -10.86,
+    "u1": -9.1,
+    "z0": -1,
+    "z1": 5.58,
+    "frames": [
+     [
+      -10.71,
+      0.3,
+      -9.25,
+      3.65,
+      0.1,
+      0.05,
+      1
+     ],
+     [
+      -10.71,
+      3.85,
+      -9.25,
+      4.85,
+      0.1,
+      0.05,
+      1
+     ]
+    ],
+    "moldings": [
+     [
+      5.05,
+      5.5,
+      0.2
+     ],
+     [
+      -0.02,
+      0.22,
+      0.12
+     ]
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-arch-shape",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "engelhardt_roofed",
+  "url": "https://commons.wikimedia.org/wiki/File:Church_roofed_by_Landamark%27s_club_San_Juan_Capistrano.jpg",
+  "title": "Engelhardt picture: chapel roofed by the Landmarks Club",
+  "kind": "photo",
+  "note": "",
+  "date": "before 1922",
+  "date_basis": "printed in a book of 1922",
+  "author": "Zephyrin Engelhardt, San Juan Capistrano Mission",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ea732bf834c12824534f07083f54727ad2137d743838ebe874e4862b248076b8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 94,
+    "shows": "chapel with new tile roof, bare adobe, corridor without a roof",
+    "approximate": true
+  }
+}

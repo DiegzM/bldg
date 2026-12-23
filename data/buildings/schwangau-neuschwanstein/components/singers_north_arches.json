@@ -1,0 +1,54 @@
+{
+  "id": "singers_north_arches",
+  "name": "Singers' Hall: arches to the corridor",
+  "generator": "nsw_hall_arcade",
+  "params": {
+    "a": [
+      -28.2,
+      2.7
+    ],
+    "b": [
+      -1.2,
+      2.7
+    ],
+    "spring": 22.0,
+    "widths": [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "pier": 0.5,
+    "top": 24.72,
+    "feet": 19.5,
+    "ring": "#b08a3c",
+    "ring_w": 0.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-singers-wall"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-singers-paint",
+    "c-fin-plaster",
+    "c-col-singers-wall"
+  ]
+}

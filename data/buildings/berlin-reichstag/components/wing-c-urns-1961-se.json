@@ -1,0 +1,52 @@
+{
+ "id": "wing-c-urns-1961-se",
+ "name": "Stone candelabra, renewed, south-east",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    6.2,
+    0.3,
+    28.93,
+    2.2
+   ],
+   [
+    12.2,
+    0.3,
+    28.93,
+    2.2
+   ],
+   [
+    18.2,
+    0.3,
+    28.93,
+    2.2
+   ],
+   [
+    24.1,
+    0.3,
+    28.93,
+    2.2
+   ]
+  ],
+  "kind": "spire"
+ },
+ "position": [
+  48.2,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-attic",
+  "c-rebuilt-1960s",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

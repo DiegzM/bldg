@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-west",
+  "attribute": "west_front.plan",
+  "value": "west block 19.4 m deep and about 49 m wide with its buttresses; four large tower piers and doors set in a wall 6 m thick",
+  "level": "inferred",
+  "valid_from": 1220,
+  "valid_to": null,
+  "sources": [
+    "mono_plan",
+    "osm_outline"
+  ],
+  "locator": null,
+  "method": "read off the 1853 plates in pixels with their meter scales; bays checked against the map outline, within 0.4 m",
+  "derived_from": [],
+  "note": ""
+}

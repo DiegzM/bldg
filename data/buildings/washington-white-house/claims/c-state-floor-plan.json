@@ -1,0 +1,15 @@
+{
+  "id": "c-state-floor-plan",
+  "attribute": "rooms.state_floor",
+  "value": "East Room 24.09 x 11.20 m, State Dining Room 14.83 x 10.90, Red and Green Rooms 8.58 x 6.92, oval Blue Room 11.9 x 8.96, Cross Hall 24.2 x 5.4, Entrance Hall 13.5 x 9.4",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_first_plan"
+  ],
+  "locator": "room sizes written on the plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "serpent_n_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Undulating_snake_-_Templo_Mayor_-_Mexico_2024.jpg",
+  "title": "North undulating serpent in 2024",
+  "kind": "photo",
+  "note": "The body in three waves along the platform edge, head at the stair end, rubble wall below.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "299f5854698f00f071b0ac5e8f4255996e3be78621b70c5fb0f80537ccb59c13",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43517,
+    "lon": -99.13182,
+    "heading_deg": 110,
+    "shows": "north serpent",
+    "approximate": true,
+    "model": {
+      "at": [
+        -42.861,
+        12.278,
+        -0.291
+      ],
+      "look": [
+        -36.033,
+        17.985,
+        -2.441
+      ],
+      "fov": 34.0,
+      "size_px": [
+        1280,
+        606
+      ],
+      "residual_px": 7.2,
+      "quality": "rough"
+    }
+  }
+}

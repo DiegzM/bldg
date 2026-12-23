@@ -1,0 +1,32 @@
+{
+  "id": "crown-wall-oe2-1",
+  "name": "Battlements on a buttress, east wall of 833",
+  "generator": "mqc_crown",
+  "params": {
+    "w": 2.0,
+    "d": 1.5,
+    "n": 2,
+    "h": 0.95
+  },
+  "position": [
+    37.9,
+    -55.6,
+    10.6
+  ],
+  "rotation_deg": 90,
+  "valid_from": 833,
+  "valid_to": 987,
+  "claims": [
+    "c-years-2",
+    "c-east-wall-old",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

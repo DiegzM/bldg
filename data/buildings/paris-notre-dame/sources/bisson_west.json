@@ -1,0 +1,25 @@
+{
+  "id": "bisson_west",
+  "url": "https://archive.org/download/gri_33125008638955/page/n24_w1600.jpg",
+  "title": "Bisson brothers: west front during the restoration",
+  "kind": "photo",
+  "note": "Printed photograph bound into the 1853 volume. No spire, no beasts on the balcony, about 18 of the 28 kings back in the middle, works at the doors. Stair caps stand on the outer corners of both towers.",
+  "archive_url": null,
+  "sha256": "11c7fbf449fad6822eb47cf4055df4f340019bfc86569209f88a31dcfc99185a",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8537,
+    "lon": 2.348,
+    "heading_deg": 115,
+    "shows": "west front",
+    "approximate": true
+  },
+  "date": "1853",
+  "date_basis": "title page of the volume",
+  "author": "Bisson brothers",
+  "publisher": "A. Morel; Internet Archive"
+}

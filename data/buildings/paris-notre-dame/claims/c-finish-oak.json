@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-oak",
+  "attribute": "finish.wood",
+  "value": "plain-wood",
+  "level": "documented",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "ffb_forest",
+    "vld_fleche"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Oak"
+}

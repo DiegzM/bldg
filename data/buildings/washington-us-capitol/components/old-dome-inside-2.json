@@ -1,0 +1,101 @@
+{
+  "id": "old-dome-inside-2",
+  "name": "Coffered inner dome with an open eye, part 2 of 4",
+  "generator": "uscap_coffers",
+  "params": {
+    "line": [
+      [
+        14.6,
+        20.95
+      ],
+      [
+        14.535,
+        22.331
+      ],
+      [
+        14.342,
+        23.7
+      ],
+      [
+        14.022,
+        25.045
+      ],
+      [
+        13.578,
+        26.353
+      ],
+      [
+        13.014,
+        27.614
+      ],
+      [
+        12.334,
+        28.816
+      ],
+      [
+        11.545,
+        29.948
+      ],
+      [
+        10.655,
+        31.0
+      ],
+      [
+        9.67,
+        31.964
+      ],
+      [
+        8.599,
+        32.83
+      ],
+      [
+        7.452,
+        33.591
+      ],
+      [
+        6.24,
+        34.24
+      ],
+      [
+        4.972,
+        34.771
+      ],
+      [
+        3.66,
+        35.181
+      ]
+    ],
+    "rows": 6,
+    "n": 28,
+    "deep": 0.3,
+    "rib": 0.5,
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1824,
+  "valid_to": 1856,
+  "claims": [
+    "c-old-dome",
+    "c-finish-plaster",
+    "c-color-rotunda-dome"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-rotunda-dome"
+  }
+}

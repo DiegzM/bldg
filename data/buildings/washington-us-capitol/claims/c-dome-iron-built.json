@@ -1,0 +1,17 @@
+{
+  "id": "c-dome-iron-built",
+  "attribute": "built.iron_dome",
+  "value": "Iron dome put up from 1856; statue set December 2, 1863; inside finished January 1866",
+  "valid_from": 1856,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_08",
+    "allen_09",
+    "allen_10"
+  ],
+  "locator": "chapters 8 to 10",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

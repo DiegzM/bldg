@@ -9,8 +9,8 @@
   "archive_url": null,
   "sha256": "d94ba628fd60b769467f288b63a513c0d83150a6873e1eaee87008271af4fb2b",
   "content_type": "other",
-  "retrieved_at": "2026-12-19",
-  "last_checked": "2026-12-19",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
   "status": "ok",
   "fail_count": 0,
   "view": {
@@ -21,15 +21,22 @@
     "approximate": true,
     "model": {
       "at": [
-        13.15,
-        -3.5,
-        1.6
+        15.925,
+        17.524,
+        3.0
       ],
       "look": [
-        13.15,
-        -8.9,
-        3.0
-      ]
+        1.449,
+        17.524,
+        5.451
+      ],
+      "fov": 40.261,
+      "size_px": [
+        1200,
+        1200
+      ],
+      "residual_px": 13.6,
+      "quality": "rough"
     }
   }
 }

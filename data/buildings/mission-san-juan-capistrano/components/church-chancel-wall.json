@@ -1,0 +1,72 @@
+{
+  "id": "church-chancel-wall",
+  "name": "Wall over the sanctuary arch",
+  "generator": "stone_walls",
+  "params": {
+    "lining": "#d0bb92",
+    "runs": [
+      {
+        "a": [
+          10.9,
+          47.02
+        ],
+        "b": [
+          -2.05,
+          47.02
+        ],
+        "t": 0.95,
+        "top": [
+          [
+            0,
+            12.95
+          ],
+          [
+            0.3,
+            13.05
+          ],
+          [
+            6.45,
+            13.58
+          ],
+          [
+            12.6,
+            13.2
+          ],
+          [
+            12.95,
+            12.6
+          ]
+        ],
+        "openings": [
+          {
+            "at": 6.45,
+            "w": 8.32,
+            "sill": 0,
+            "head": 11.58,
+            "top": "arch",
+            "rise": 3.68
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-sanctuary",
+    "c-church-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

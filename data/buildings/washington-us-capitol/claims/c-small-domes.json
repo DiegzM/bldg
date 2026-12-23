@@ -1,0 +1,17 @@
+{
+  "id": "c-small-domes",
+  "attribute": "domes.small",
+  "value": "Two low copper domes over the old House (south) and Senate (north) halls with round windowed lanterns",
+  "valid_from": 1819,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "plumbe_1846",
+    "brown_old_complete",
+    "cvc_plaza_2008"
+  ],
+  "locator": "plate 90; photographs",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

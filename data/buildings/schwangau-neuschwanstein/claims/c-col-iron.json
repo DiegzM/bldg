@@ -1,0 +1,16 @@
+{
+  "id": "c-col-iron",
+  "attribute": "color.finials",
+  "value": "#3a3d3c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "court_east_gable",
+    "court_2019"
+  ],
+  "locator": null,
+  "method": "Finials and vanes of the turrets are dark metal in both pictures.",
+  "derived_from": [],
+  "note": ""
+}

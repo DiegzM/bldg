@@ -1,0 +1,16 @@
+{
+  "id": "c-color-beams-inside",
+  "attribute": "color.beams_inside",
+  "value": "#94695a",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "inside_2025",
+    "buddha_front_2023"
+  ],
+  "locator": null,
+  "method": "judged against the photos; greyer than the columns",
+  "derived_from": [],
+  "note": ""
+}

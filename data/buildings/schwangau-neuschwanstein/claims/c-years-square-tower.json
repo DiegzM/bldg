@@ -1,0 +1,16 @@
+{
+  "id": "c-years-square-tower",
+  "attribute": "square_tower.built",
+  "value": "in scaffold about 1884 to 1886, finished by 1892",
+  "valid_from": 1884,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_history",
+    "johannes_1886"
+  ],
+  "locator": "Building history",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-structure-a",
+  "attribute": "structure a.plan and height",
+  "value": "about 9.7 by 5.6 m, two stairs, under 2 m high",
+  "valid_from": 1486,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982",
+    "inah_map",
+    "north_patio_panel_2012"
+  ],
+  "locator": "",
+  "method": "Read on the excavators' plan, 0.150 m per pixel. The height is estimated from photos. Set with Stage VI by the site panel.",
+  "derived_from": [],
+  "note": ""
+}

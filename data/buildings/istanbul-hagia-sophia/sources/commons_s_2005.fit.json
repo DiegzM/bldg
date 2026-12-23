@@ -1,0 +1,83 @@
+{
+  "source": "commons_s_2005",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/HagiaSophiaelevationS.jpg",
+  "size_px": [
+    709,
+    472
+  ],
+  "points": [
+    {
+      "px": [
+        357.0,
+        82.0
+      ],
+      "at": [
+        -0.117,
+        -0.467,
+        62.822
+      ],
+      "what": "finial tip"
+    },
+    {
+      "px": [
+        614.0,
+        115.0
+      ],
+      "at": [
+        52.667,
+        36.999,
+        71.202
+      ],
+      "what": "NE tip"
+    },
+    {
+      "px": [
+        618.0,
+        196.0
+      ],
+      "at": [
+        51.817,
+        35.013,
+        57.206
+      ],
+      "what": "NE cone foot"
+    },
+    {
+      "px": [
+        619.0,
+        231.0
+      ],
+      "at": [
+        51.774,
+        34.913,
+        51.474
+      ],
+      "what": "NE balcony"
+    },
+    {
+      "px": [
+        305.0,
+        180.0
+      ],
+      "at": [
+        -14.961,
+        -36.479,
+        41.141
+      ],
+      "what": "tower SW crown"
+    },
+    {
+      "px": [
+        563.0,
+        192.0
+      ],
+      "at": [
+        14.68,
+        -36.458,
+        41.146
+      ],
+      "what": "tower SE crown"
+    }
+  ],
+  "note": "Points on the axis of a minaret or turret are moved to its near side along the line of sight."
+}

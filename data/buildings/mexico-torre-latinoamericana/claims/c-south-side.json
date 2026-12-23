@@ -1,0 +1,17 @@
+{
+  "id": "c-south-side",
+  "attribute": "south_side.form",
+  "value": "blank below the roof of El Rule, windows above",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_el_rule_court_2024",
+    "commons_el_rule_2019",
+    "commons_south_drone_2024"
+  ],
+  "locator": null,
+  "method": "the lowest floors stand 1.6 m from the neighbor and are hidden; drawn blank",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,28 @@
+{
+  "id": "dome-tholus-blocks",
+  "name": "Pedestals under the columns of the lantern",
+  "generator": "uscap_modillions",
+  "params": {
+    "n": 12,
+    "r": 2.4,
+    "z0": 68.66,
+    "z1": 69.19,
+    "width": 0.85,
+    "reach": 0.78,
+    "first": 15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

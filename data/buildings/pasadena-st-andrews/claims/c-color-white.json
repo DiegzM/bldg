@@ -1,15 +1,16 @@
 {
   "id": "c-color-white",
-  "attribute": "color.altar",
+  "attribute": "altar.color",
   "value": "#e6e0d3",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
+    "socal_nave_2024",
     "maitai_2016"
   ],
   "locator": null,
-  "method": "sampled from photos of the lit interior",
+  "method": "read from the photos by eye",
   "derived_from": [],
   "note": ""
 }

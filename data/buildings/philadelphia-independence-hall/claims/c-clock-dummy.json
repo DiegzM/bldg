@@ -1,0 +1,16 @@
+{
+  "id": "c-clock-dummy",
+  "attribute": "clock.dummy_case",
+  "value": "stone case without a clock on the west wall, 1898 to 1973",
+  "valid_from": 1898,
+  "valid_to": 1973,
+  "level": "documented",
+  "sources": [
+    "ushistory_birch22",
+    "nps_handbook"
+  ],
+  "locator": "last paragraph of the plate 22 commentary",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

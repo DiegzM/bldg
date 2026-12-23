@@ -1,0 +1,16 @@
+{
+  "id": "c-sub-waiting",
+  "attribute": "sub_waiting_rooms.size",
+  "value": "two rooms, 30.5 x 17.7 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "prr_booklet",
+    "mono_plan"
+  ],
+  "locator": "58 by 100 feet",
+  "method": "Written size placed on the plan",
+  "derived_from": [],
+  "note": ""
+}

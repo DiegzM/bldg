@@ -1,0 +1,17 @@
+{
+  "id": "c-maqsura",
+  "attribute": "maqsura.domes",
+  "value": "three bays before the mihrab with crossing lobed arches and star-ribbed domes, the middle one covered with mosaic",
+  "valid_from": 965,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "maq_a",
+    "mae_section_1873"
+  ],
+  "locator": "maqsura",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

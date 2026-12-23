@@ -1,0 +1,29 @@
+{
+ "id": "pavilion-e-rail-2",
+ "name": "Garden pavilion in the middle of the east wall, railing 2",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 9.2,
+  "h": 0.8,
+  "posts": 2.6
+ },
+ "position": [
+  143.9,
+  -214.6,
+  11.96
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-walls",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

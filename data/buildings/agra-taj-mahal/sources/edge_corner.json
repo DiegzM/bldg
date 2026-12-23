@@ -1,0 +1,24 @@
+{
+  "id": "edge_corner",
+  "url": "https://commons.wikimedia.org/wiki/File:One_of_the_4_identical_edge_views_of_Taj_Mahal.jpg",
+  "title": "Cut corner from below",
+  "kind": "photo",
+  "note": "A cut corner with its two storeys of niches and the spires",
+  "date": "2019-02-07",
+  "date_basis": "date on the file page",
+  "author": "Jaison Jacob Ayoor",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1747,
+    "lon": 78.0424,
+    "heading_deg": 320,
+    "shows": "a cut corner, looking up",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "e51f6a2df671487c9a220363484f1734a0c0434bac988f21a6fe01b82c35ae86",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

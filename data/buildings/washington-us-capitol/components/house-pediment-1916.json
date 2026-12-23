@@ -1,0 +1,38 @@
+{
+  "id": "house-pediment-1916",
+  "name": "Pediment of the east portico of the House extension, with stand-ins for its sculpture",
+  "generator": "uscap_pediment",
+  "params": {
+    "figures": 13,
+    "a": [
+      6.829999999999998,
+      -11.53
+    ],
+    "b": [
+      6.829999999999998,
+      11.53
+    ],
+    "z": 19.15,
+    "depth": 6.0,
+    "rise": 3.5000000000000044,
+    "out": 0.92,
+    "blocks": 1.05,
+    "cornice": 0.72
+  },
+  "position": [
+    36.6,
+    -88.7,
+    0
+  ],
+  "valid_from": 1916,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-sculpture",
+    "c-color-marble"
+  ],
+  "replaces": "house-pediment",
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

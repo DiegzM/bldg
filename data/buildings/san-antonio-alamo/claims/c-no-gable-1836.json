@@ -1,0 +1,16 @@
+{
+  "id": "c-no-gable-1836",
+  "attribute": "front.no_gable",
+  "value": "the curved gable was not there in 1836",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_03",
+    "ivey_roof"
+  ],
+  "locator": "note on the sheet; caption of figure 1",
+  "method": null,
+  "derived_from": [],
+  "note": "Paintings and films of the battle often show it. The U.S. Army built it about 1850."
+}

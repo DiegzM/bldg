@@ -1,0 +1,31 @@
+{
+  "id": "attendant-west-base",
+  "name": "Base of the west attendant",
+  "generator": "ndj_dais",
+  "params": {
+    "at": [
+      0,
+      0
+    ],
+    "r": 3.6,
+    "z0": 1.5,
+    "z1": 3.3,
+    "sides": 8,
+    "lip": 0.12,
+    "cap": 0.25
+  },
+  "position": [
+    -15.6,
+    -9,
+    0
+  ],
+  "valid_from": 1751,
+  "valid_to": null,
+  "claims": [
+    "c-attendants",
+    "c-color-red-inside"
+  ],
+  "color": {
+    "claim": "c-color-red-inside"
+  }
+}

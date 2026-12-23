@@ -1,0 +1,44 @@
+{
+  "id": "photo_store_1878",
+  "url": "https://commons.wikimedia.org/wiki/File:Old_Alamo_Store,_Great_Stone,_by_Doerr,_H._A._(Henry_A.),_1826-1885.jpg",
+  "title": "Grenet's store",
+  "kind": "photo",
+  "note": "the whole wooden store from the south-west: galleries, battlements, three towers, wagon gate",
+  "date": "1878/1885",
+  "date_basis": "Grenet's signs; the photographer died in 1885",
+  "author": "Henry A. Doerr",
+  "publisher": "New York Public Library; Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "625e464d30ee934a427ba023a05a32a0cf35af1150b6e62625399c176837ab66",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4257,
+    "lon": -98.4872,
+    "heading_deg": 65,
+    "shows": "store, with the church at the right",
+    "approximate": true,
+    "model": {
+      "at": [
+        -40.077,
+        -86.294,
+        2.636
+      ],
+      "look": [
+        33.382,
+        -29.928,
+        10.702
+      ],
+      "fov": 47.274,
+      "size_px": [
+        1280,
+        658
+      ],
+      "residual_px": 4.4,
+      "quality": "rough"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "sunken_museum",
+  "url": "https://commons.wikimedia.org/wiki/File:Vista_desde_el_Museo_del_Templo_Mayor.jpg",
+  "title": "The site from the museum, 2018: looking west",
+  "kind": "photo",
+  "note": "Green roof over Stage II, paving of Stage VI in front, roof of the north red temple.",
+  "date": "2018-11-22",
+  "date_basis": "EXIF on the page",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5c9442bde45ff4ad158d3eaf1328522c0786625181d352b3ab40d1b4ba87ef80",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43478,
+    "lon": -99.13087,
+    "heading_deg": 280,
+    "shows": "east side of the pyramid, green Stage II roof",
+    "approximate": true
+  }
+}

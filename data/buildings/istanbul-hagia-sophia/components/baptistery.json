@@ -1,0 +1,45 @@
+{
+  "id": "baptistery",
+  "name": "Baptistery",
+  "generator": "hsoph_hipped",
+  "params": {
+    "x0": -38,
+    "y0": -63.5,
+    "x1": -18,
+    "y1": -47.7,
+    "height": 11.6,
+    "rise": 0.6,
+    "rows": [
+      [
+        2.0,
+        4.6,
+        1.1,
+        4.6
+      ],
+      [
+        7.2,
+        9.6,
+        1.1,
+        4.6
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-baptistery",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

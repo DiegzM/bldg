@@ -1,0 +1,17 @@
+{
+  "id": "c-pediment-apex",
+  "attribute": "height.center_pediment",
+  "value": "Top of the center pediment of the east front 24.0 m above the plaza",
+  "valid_from": 1826,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plumbe_1846",
+    "dec_1857",
+    "jan_1856"
+  ],
+  "locator": null,
+  "method": "bldg solve old-east-front: two photographs solved together give 24.04 m, give or take 0.13; the third, held back, agrees within 0.21 m (middle error). The front of 1960 repeats it.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ngs_benchmark",
+  "url": "https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=AY1519",
+  "title": "Survey benchmark W 1307",
+  "kind": "record",
+  "note": "202.320 m NAVD 88, on a ledge of the old post office about 90 m north of the Long Barrack, above the top step of its entrance",
+  "date": "1980/2012",
+  "date_basis": "description and recovery notes",
+  "author": "National Geodetic Survey",
+  "publisher": "NOAA",
+  "archive_url": null,
+  "sha256": "e7ba0a2e698f8e71d5394b88c6b9fd12e4d61f458f29c030037ddb97dbdfd398",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

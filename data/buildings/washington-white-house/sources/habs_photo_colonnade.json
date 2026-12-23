@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_colonnade",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026319pv.jpg",
+  "title": "HABS photo DC-37-168: west colonnade",
+  "kind": "photo",
+  "note": "inside the colonnade looking west, Tuscan columns",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "c205c884207f4dda8836b32a1a191ab706475967db795787a60116543203c3b5",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8976,
+    "lon": -77.0369,
+    "heading_deg": 270,
+    "shows": "west colonnade",
+    "approximate": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-shrine-altars",
+  "attribute": "shrines.altars",
+  "value": "a marble altar table 1.8 wide and 1.0 high on three steps stood before each shrine",
+  "level": "inferred",
+  "valid_from": 1700,
+  "valid_to": 1930,
+  "sources": [
+    "inside_1908",
+    "panini_1734",
+    "fpir_view"
+  ],
+  "locator": null,
+  "method": "seen before three shrines in the photo printed in 1908 and before others in 1734 and 1790; not there in the photos of 2008 and 2013",
+  "derived_from": [],
+  "note": ""
+}

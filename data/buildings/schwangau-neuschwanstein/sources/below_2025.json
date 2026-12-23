@@ -1,0 +1,24 @@
+{
+  "id": "below_2025",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle,_Germany,_20250501_1601_8423.jpg",
+  "title": "The castle from the valley side, May 2025",
+  "kind": "photo",
+  "note": "West gable and stair tower from below.",
+  "date": "2025-05-01",
+  "date_basis": "EXIF data of the file",
+  "author": "Jakub Hałun",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.558649,
+    "lon": 10.742211,
+    "heading_deg": 102,
+    "shows": "west and north sides",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "a95e8eed9f0bec9f9ce3c27af470b1a4b04d951fbe78eef77f50cda67c40b7b2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

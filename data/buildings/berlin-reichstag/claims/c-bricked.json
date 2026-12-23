@@ -1,0 +1,16 @@
+{
+  "id": "c-bricked",
+  "attribute": "windows.bricked",
+  "value": "windows bricked up, plastered pale, with small square loopholes in pairs",
+  "valid_from": 1943,
+  "valid_to": 1961,
+  "level": "bracketed",
+  "sources": [
+    "iwm_ruin_1945",
+    "pragher_1956"
+  ],
+  "locator": null,
+  "method": "Seen from June 1945 to December 1956. Done during the war, year not found: drawn from 1943, and until the repairs of 1961.",
+  "derived_from": [],
+  "note": ""
+}

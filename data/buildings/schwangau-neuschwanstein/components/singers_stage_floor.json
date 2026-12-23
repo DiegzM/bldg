@@ -1,0 +1,60 @@
+{
+  "id": "singers_stage_floor",
+  "name": "Singers' Hall: stage and its steps",
+  "generator": "nsw_blocks",
+  "params": {
+    "boxes": [
+      [
+        -28.19,
+        -7.29,
+        19.61,
+        -26.02,
+        2.69,
+        20.2
+      ],
+      [
+        -26.02,
+        -5.38,
+        19.61,
+        -25.2,
+        0.78,
+        20.2
+      ],
+      [
+        -25.19,
+        -5.6,
+        19.61,
+        -24.9,
+        1.0,
+        20.0
+      ],
+      [
+        -24.89,
+        -5.8,
+        19.61,
+        -24.6,
+        1.2,
+        19.8
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-timber"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-timber",
+    "c-col-timber"
+  ]
+}

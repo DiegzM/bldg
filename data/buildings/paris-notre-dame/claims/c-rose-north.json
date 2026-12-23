@@ -1,0 +1,16 @@
+{
+  "id": "c-rose-north",
+  "attribute": "transept_fronts.roses",
+  "value": "two round windows of 13.1 m in glazed squares",
+  "level": "documented",
+  "valid_from": 1270,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia",
+    "friends_layout"
+  ],
+  "locator": "list of sizes",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

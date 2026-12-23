@@ -1,0 +1,16 @@
+{
+  "id": "c-royal-chapel",
+  "attribute": "chapel.royal",
+  "value": "domed burial chapel east of the first main chapel, finished in 1371 for Enrique II, stucco walls, vault of crossed arches",
+  "valid_from": 1371,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_royal",
+    "wikipedia_en"
+  ],
+  "locator": "Royal Chapel",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

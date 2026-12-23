@@ -1,0 +1,99 @@
+{
+  "id": "attic-front-middle-windows",
+  "name": "Middle attic: windows",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          222.0,
+          48.3
+        ],
+        "b": [
+          235.6,
+          48.3
+        ],
+        "openings": [
+          {
+            "at": 2.5,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 6.0,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          }
+        ]
+      },
+      {
+        "a": [
+          235.6,
+          79.3
+        ],
+        "b": [
+          222.0,
+          79.3
+        ],
+        "openings": [
+          {
+            "at": 11.1,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 7.6,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          }
+        ]
+      }
+    ],
+    "deep": 0.25,
+    "tone": "#4a4a45",
+    "frame": 0.09
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east"
+  ],
+  "replaces": null,
+  "note": ""
+}

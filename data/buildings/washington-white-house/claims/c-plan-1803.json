@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-1803",
+  "attribute": "rooms.before_1902",
+  "value": "smaller State Dining Room and a stair hall west of the Cross Hall; four columns between the halls",
+  "valid_from": 1800,
+  "valid_to": 1902,
+  "level": "documented",
+  "sources": [
+    "latrobe_1803_plan",
+    "owen_1900_plan"
+  ],
+  "locator": "both plans agree",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

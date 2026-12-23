@@ -1,0 +1,40 @@
+{
+  "id": "dome-brackets",
+  "name": "Dark band of iron brackets that carry the round floor",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            15.95,
+            25.95
+          ],
+          [
+            19.66,
+            27.02
+          ],
+          [
+            19.66,
+            27.32
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1857,
+  "valid_to": 1863,
+  "claims": [
+    "c-dome-stages",
+    "c-dome-skirt",
+    "c-color-iron-dark"
+  ],
+  "color": {
+    "claim": "c-color-iron-dark"
+  }
+}

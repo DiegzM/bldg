@@ -1,0 +1,92 @@
+{
+  "id": "s2-roof-north",
+  "name": "Stage II, shrine of Tlaloc, roof",
+  "generator": "tmay_shrine_roof",
+  "params": {
+    "rect": [
+      5.45,
+      0.25,
+      12.25,
+      14.7
+    ],
+    "z": 1.9,
+    "roof": {
+      "height": 3.0,
+      "lean": [
+        1.403,
+        1.183,
+        1.403,
+        1.183
+      ],
+      "over": 0.12,
+      "moldings": [
+        [
+          0.0,
+          0.14,
+          0.3
+        ],
+        [
+          0.93,
+          0.12,
+          0.3
+        ]
+      ],
+      "patches": [
+        {
+          "from": 0.1,
+          "to": 0.9,
+          "spans": [
+            [
+              0.068,
+              0.182
+            ],
+            [
+              0.318,
+              0.432
+            ],
+            [
+              0.568,
+              0.682
+            ],
+            [
+              0.818,
+              0.932
+            ]
+          ],
+          "color": "#2f7fae"
+        }
+      ],
+      "crest": {
+        "kind": "shell",
+        "w": 0.775,
+        "h": 1.1,
+        "count": 12,
+        "side_count": 4,
+        "color": "#2f7fae"
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1390,
+  "valid_to": 1431,
+  "claims": [
+    "c-stage2-date",
+    "c-plan-2",
+    "c-heights",
+    "c-shrines-2",
+    "c-shrines-2-top",
+    "c-color-north",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "foundation-senate-stair",
+  "name": "Foundation under the grand stair of the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        43.7,
+        -14.9
+      ],
+      [
+        63.3,
+        -14.9
+      ],
+      [
+        63.3,
+        14.9
+      ],
+      [
+        43.7,
+        14.9
+      ]
+    ],
+    "z0": -3.2,
+    "z1": -1.21,
+    "under": false
+  },
+  "position": [
+    0,
+    88.7,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-foundations",
+    "c-extension-size",
+    "c-senate-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

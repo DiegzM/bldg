@@ -1,0 +1,18 @@
+{
+  "id": "c-transept-windows",
+  "attribute": "transept.windows",
+  "value": "Square splayed windows over the cornice in the transepts.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1a_14",
+    "habs_1a_22",
+    "habs_1a_23",
+    "engelhardt_door"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The north ones still show. The matching south ones before the 1860s are read from the 1850 sketch."
+}

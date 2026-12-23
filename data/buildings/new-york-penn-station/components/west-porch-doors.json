@@ -1,0 +1,67 @@
+{
+  "id": "west-porch-doors",
+  "name": "Eighth Avenue doors",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      15.16,
+      0
+    ],
+    "z0": -1.6,
+    "z1": 11.545,
+    "t": 0.8,
+    "openings": [
+      {
+        "at": 2.98,
+        "w": 3.4,
+        "sill": -1.55,
+        "head": 6.0,
+        "top": "flat",
+        "foot": true
+      },
+      {
+        "at": 7.58,
+        "w": 3.4,
+        "sill": -1.55,
+        "head": 6.0,
+        "top": "flat",
+        "foot": true
+      },
+      {
+        "at": 12.18,
+        "w": 3.4,
+        "sill": -1.55,
+        "head": 6.0,
+        "top": "flat",
+        "foot": true
+      }
+    ]
+  },
+  "position": [
+    8.0,
+    71.38,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-west-front",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

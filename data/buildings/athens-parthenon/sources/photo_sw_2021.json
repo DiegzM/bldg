@@ -1,0 +1,25 @@
+{
+  "id": "photo_sw_2021",
+  "url": "https://commons.wikimedia.org/wiki/File:The_South_Side_of_the_Parthenon_on_March_22,_2021.jpg",
+  "title": "Photo 2021: south side from the south-west",
+  "kind": "photo",
+  "note": "Row of ten western columns, eight with architrave; west front under scaffold.",
+  "date": "2021-03-22",
+  "date_basis": "photo data",
+  "author": "George E. Koronaios",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "94b6d28c853e2bce9f18a2c8b36116f993bec327ea23539702806d1409a0cc1f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9711,
+    "lon": 23.7259,
+    "heading_deg": 65,
+    "shows": "south side",
+    "approximate": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "west-wing-upper-hip",
+ "name": "West Wing upper storey, hipped roof",
+ "generator": "wh_roof",
+ "params": {
+  "rings": [
+   [
+    -81.5,
+    -21.5,
+    -55.0,
+    3.0,
+    9.21
+   ],
+   [
+    -81.5,
+    -21.5,
+    -55.0,
+    3.0,
+    9.27
+   ],
+   [
+    -75.0,
+    -15.0,
+    -61.5,
+    -3.5,
+    10.6
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

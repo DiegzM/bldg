@@ -1,0 +1,24 @@
+{
+  "id": "air_2026",
+  "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/19/210308/90785",
+  "title": "Esri Wayback aerial: release of December 2026",
+  "kind": "photo",
+  "note": "One tile of many; whole site read at zoom 19 to 20.",
+  "date": "2026-12-17",
+  "date_basis": "release date of the picture set (the flight may be earlier)",
+  "publisher": "Esri",
+  "archive_url": null,
+  "sha256": "925f437861668fed28de2cfdd98449c60755d6788bd43ef4e4134ee3239cd951",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 0,
+    "shows": "whole mission from above",
+    "approximate": true
+  }
+}

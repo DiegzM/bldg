@@ -1,0 +1,41 @@
+{
+ "id": "west-wing-upper-roof",
+ "name": "West Wing upper storey, flat roof",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    -81.47,
+    -21.47
+   ],
+   [
+    -55.03,
+    -21.47
+   ],
+   [
+    -55.03,
+    2.97
+   ],
+   [
+    -81.47,
+    2.97
+   ]
+  ],
+  "z0": 8.9,
+  "z1": 9.18
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

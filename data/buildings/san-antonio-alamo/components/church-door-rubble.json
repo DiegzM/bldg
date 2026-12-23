@@ -1,0 +1,35 @@
+{
+  "id": "church-door-rubble",
+  "name": "Rubble in the doorway",
+  "generator": "ala_rubble",
+  "params": {
+    "x0": -0.4,
+    "y0": 7.2,
+    "x1": 7.0,
+    "y1": 12.2,
+    "z0": 0,
+    "height": 1.25,
+    "cells": 9,
+    "stones": 16,
+    "seed": 8.0
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1837,
+  "valid_to": 1850,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-ruin",
+    "c-ruin-front",
+    "finish-walls",
+    "color-walls"
+  ]
+}

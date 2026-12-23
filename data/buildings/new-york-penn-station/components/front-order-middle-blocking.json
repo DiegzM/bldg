@@ -1,0 +1,70 @@
+{
+  "id": "front-order-middle-blocking",
+  "name": "Front, middle: blocking course",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 14.2,
+    "height": 0.7,
+    "depth": 0.02,
+    "path": [
+      [
+        234.5,
+        48.42
+      ],
+      [
+        235.88,
+        48.42
+      ],
+      [
+        235.88,
+        52.32
+      ],
+      [
+        238.13,
+        52.32
+      ],
+      [
+        238.13,
+        75.28
+      ],
+      [
+        235.88,
+        75.28
+      ],
+      [
+        235.88,
+        79.18
+      ],
+      [
+        234.5,
+        79.18
+      ]
+    ],
+    "parts": "band",
+    "back": 0.9
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-order",
+    "c-front",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

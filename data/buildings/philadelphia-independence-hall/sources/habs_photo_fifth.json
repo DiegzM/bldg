@@ -1,0 +1,45 @@
+{
+  "id": "habs_photo_fifth",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0900/pa0939/photos/139488pv.jpg",
+  "title": "HABS photo: from Fifth and Chestnut Streets",
+  "kind": "photo",
+  "note": "east gable with its white-framed round window and S-shaped wall anchors, east wing (its chimney would be hidden by the building in front), tower dials with light numerals on dark glass",
+  "date": "1935/1939",
+  "date_basis": "the car, and the survey sent its first photos to the library in 1939",
+  "author": null,
+  "publisher": "Historic American Buildings Survey, Library of Congress",
+  "archive_url": null,
+  "sha256": "2c915d50ca516fb65dafd25704de86b973751ab5e850c8a5b757cff08926b82b",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.949,
+    "lon": -75.1486,
+    "heading_deg": 250,
+    "shows": "east end, east wing and north front",
+    "approximate": true,
+    "model": {
+      "at": [
+        87.98,
+        44.866,
+        3.076
+      ],
+      "look": [
+        20.658,
+        3.414,
+        17.944
+      ],
+      "fov": 51.354,
+      "roll_deg": 0.727,
+      "size_px": [
+        649,
+        1024
+      ],
+      "residual_px": 4.0,
+      "quality": "good"
+    }
+  }
+}

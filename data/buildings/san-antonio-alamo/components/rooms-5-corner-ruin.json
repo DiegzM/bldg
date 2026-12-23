@@ -1,0 +1,45 @@
+{
+  "id": "rooms-5-corner-ruin",
+  "name": "Ruined rooms on the west side",
+  "generator": "ala_rooms",
+  "params": {
+    "length": 8.0,
+    "depth": 6.552,
+    "height": 3.3,
+    "t": 0.6,
+    "S": [
+      {
+        "at": 4.6,
+        "w": 1.1,
+        "sill": 0.05,
+        "head": 2.1
+      }
+    ],
+    "cross": [],
+    "roof": false,
+    "rough": 0.3,
+    "parapet": 1.0
+  },
+  "position": [
+    -52.06,
+    85.0,
+    -0.45
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1837,
+  "valid_to": 1850,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-west-rooms",
+    "c-west-rooms-place",
+    "c-westwall-size",
+    "c-church-ruin",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

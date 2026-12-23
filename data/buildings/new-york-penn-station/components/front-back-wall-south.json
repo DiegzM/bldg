@@ -1,0 +1,183 @@
+{
+  "id": "front-back-wall-south",
+  "name": "Back wall of the front range, south",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      33.83,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 14.0,
+    "t": 0.6,
+    "openings": [
+      {
+        "at": 2.2,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 2.2,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 5.4,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 5.4,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 8.6,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 8.6,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 11.8,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 11.8,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 15.0,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 15.0,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 18.2,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 18.2,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 21.4,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 21.4,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 24.6,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 24.6,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 27.8,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 27.8,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      },
+      {
+        "at": 31.0,
+        "w": 1.3,
+        "sill": 7.3,
+        "head": 9.2,
+        "top": "flat"
+      },
+      {
+        "at": 31.0,
+        "w": 1.3,
+        "sill": 10.9,
+        "head": 12.8,
+        "top": "flat"
+      }
+    ]
+  },
+  "position": [
+    218.0,
+    49.88,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "note": ""
+}

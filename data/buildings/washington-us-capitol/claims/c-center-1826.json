@@ -1,0 +1,16 @@
+{
+  "id": "c-center-1826",
+  "attribute": "built.center",
+  "value": "Center building begun 1818, west side finished 1822, dome covered 1823, Rotunda open 1824, east portico complete 1826",
+  "valid_from": 1818,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_04",
+    "brown_bulfinch"
+  ],
+  "locator": "chapter 4",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,30 @@
+{
+  "id": "tomb-east",
+  "name": "Tomb of Umberto I",
+  "generator": "panth_tomb",
+  "params": {
+    "r": 24.65,
+    "at": 90,
+    "back": 25.5,
+    "kind": "slab",
+    "porphyry": "#6a2e2e",
+    "gold": "#b88f3a"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1910,
+  "valid_to": null,
+  "claims": [
+    "c-tomb-east",
+    "c-color-bronze",
+    "c-color-gold",
+    "c-color-porphyry"
+  ],
+  "color": {
+    "claim": "c-color-bronze"
+  },
+  "note": "The words on the slab are left out."
+}

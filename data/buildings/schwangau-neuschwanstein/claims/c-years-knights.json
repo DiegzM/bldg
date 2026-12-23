@@ -1,0 +1,17 @@
+{
+  "id": "c-years-knights",
+  "attribute": "knights_house.built",
+  "value": "standing outside by about 1884, finished in plain form by 1892",
+  "valid_from": 1880,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "johannes_1886",
+    "bsv_history",
+    "board_plan"
+  ],
+  "locator": "middle of the picture",
+  "method": "Roofed and with its arcades in the photograph of 1882 to 1885; the board in the court counts it among the parts finished in 1886.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-yellow",
+  "attribute": "color.painted_plaster",
+  "value": "#dcbd84",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ext_core",
+    "roof_d"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: drum and lantern walls",
+  "derived_from": [],
+  "note": ""
+}

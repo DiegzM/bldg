@@ -1,0 +1,43 @@
+{
+  "id": "mosque_1976",
+  "url": "https://commons.wikimedia.org/wiki/File:Agra-20-Tadsch_Mahal-Moschee-1976-gje.jpg",
+  "title": "Mosque in 1976: front from the plinth",
+  "kind": "photo",
+  "note": "Mosque front, both terrace towers, tank, marble rail of the plinth",
+  "date": "1976",
+  "date_basis": "year in the file name",
+  "author": "Gerd Eichmann",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1751,
+    "lon": 78.0417,
+    "heading_deg": 268,
+    "shows": "mosque east front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -65.269,
+        -27.471,
+        7.2
+      ],
+      "look": [
+        -133.135,
+        -10.29,
+        7.504
+      ],
+      "fov": 54.087,
+      "size_px": [
+        1280,
+        835
+      ],
+      "residual_px": 5.5,
+      "quality": "good"
+    }
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "7ac94b53ee760a8d8106527e8f532fe54b6213e92f83db855b6548c989e568cf",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

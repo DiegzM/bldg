@@ -1,0 +1,61 @@
+{
+  "id": "throne_corner_piers",
+  "name": "Throne Hall: corner piers",
+  "generator": "nsw_blocks",
+  "params": {
+    "boxes": [
+      [
+        2.7,
+        2.7,
+        14.03,
+        3.28,
+        3.28,
+        19.38
+      ],
+      [
+        11.92,
+        2.7,
+        14.03,
+        12.5,
+        3.28,
+        19.38
+      ],
+      [
+        2.7,
+        2.7,
+        19.61,
+        3.28,
+        3.28,
+        24.78
+      ],
+      [
+        11.92,
+        2.7,
+        19.61,
+        12.5,
+        3.28,
+        24.78
+      ]
+    ]
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-throne-wall"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-fin-plaster",
+    "c-col-throne-wall"
+  ],
+  "rotation_deg": 11.38
+}

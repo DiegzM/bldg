@@ -1,0 +1,19 @@
+{
+  "id": "c-roofless",
+  "attribute": "corridors.ruin",
+  "value": "The corridors on the north and along the chapel had lost their flat roofs.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "jackson_1899",
+    "engelhardt_roofed",
+    "engelhardt_patio",
+    "chs_716",
+    "chs_712"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Gone by the 1890s; when they went is guessed as the years after the sale of 1845."
+}

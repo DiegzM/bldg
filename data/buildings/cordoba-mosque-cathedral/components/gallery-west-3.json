@@ -1,0 +1,60 @@
+{
+  "id": "gallery-west-3",
+  "name": "Courtyard gallery, west-3, rebuilt",
+  "generator": "mqc_gallery",
+  "params": {
+    "n": 3,
+    "bay": 3.05,
+    "group": 3,
+    "wide": 3.15,
+    "pier": {
+      "w": 1.5,
+      "d": 0.95,
+      "top": 6.0
+    },
+    "column": {
+      "r": 0.2,
+      "cap": 0.5,
+      "slab": 0.22,
+      "w": 0.33
+    },
+    "arch": {
+      "spring": 4.0,
+      "r": 1.27,
+      "ring": 0.2,
+      "drop": 12,
+      "n": 11
+    },
+    "top": 7.6,
+    "t": 0.7,
+    "alfiz": 0.14,
+    "cornice": 0.28,
+    "panel": "#e4dccd",
+    "strip": "#b0926a",
+    "tones": [
+      "#98766a"
+    ]
+  },
+  "position": [
+    -31.5,
+    26.5,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1510,
+  "valid_to": null,
+  "claims": [
+    "c-galleries",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-ochre",
+    "c-color-white"
+  ],
+  "replaces": "gallery-west-3-old",
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

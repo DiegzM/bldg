@@ -1,0 +1,47 @@
+{
+  "id": "kick_east",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_Berlin_Architekt_Wallot_Dresden,_R%C3%BCckseite,_Tafel_41,_Kick_Jahrgang_II.jpg",
+  "title": "Rückfaçade vom Reichstagsgebäude in Berlin, plate 61 of Moderne Neubauten, year II",
+  "kind": "photo",
+  "status": "ok",
+  "note": "East front from the south-east, before the four trophies and towers lost anything.",
+  "date": "1898",
+  "date_basis": "year of the publication; taken 1895 to 1898",
+  "publisher": "Wilhelm Kick, Stuttgart",
+  "view": {
+    "lat": 52.518227,
+    "lon": 13.377716,
+    "heading_deg": 282.8,
+    "shows": "east front and south-east tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        41.03,
+        109.403,
+        1.8
+      ],
+      "look": [
+        26.725,
+        46.381,
+        1.8
+      ],
+      "fov": 57.063,
+      "shift": [
+        0.0,
+        0.2661
+      ],
+      "roll_deg": -0.016,
+      "size_px": [
+        2749,
+        2001
+      ],
+      "residual_px": 18.6,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "e1315a526964eae8838a780072b8b13338b6c5b5062342338902b631816c4d7a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

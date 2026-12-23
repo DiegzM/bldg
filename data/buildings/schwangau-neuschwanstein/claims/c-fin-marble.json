@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-marble",
+  "attribute": "finish.steps",
+  "value": "marble",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dewiki"
+  ],
+  "locator": null,
+  "method": "White marble steps in the old photograph of the Throne Hall; Untersberg marble is named for windows and columns.",
+  "derived_from": [],
+  "note": ""
+}

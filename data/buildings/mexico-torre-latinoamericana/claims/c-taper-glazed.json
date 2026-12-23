@@ -1,0 +1,16 @@
+{
+  "id": "c-taper-glazed",
+  "attribute": "top.new_form",
+  "value": "leaning glass down to floor 42",
+  "level": "documented",
+  "valid_from": 2006,
+  "valid_to": null,
+  "sources": [
+    "commons_northwest_2011",
+    "commons_south_drone_2024"
+  ],
+  "locator": null,
+  "method": "the year is that of the refit of floors 37 to 44",
+  "derived_from": [],
+  "note": ""
+}

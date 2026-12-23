@@ -1,0 +1,40 @@
+{
+  "id": "great-column-west-2",
+  "name": "Great column, west 2",
+  "generator": "pnyc_columns",
+  "params": {
+    "at": [
+      [
+        0,
+        0
+      ]
+    ],
+    "z0": -5.03,
+    "z1": 17.86,
+    "radius": 1.04,
+    "order": "corinthian",
+    "sides": 20,
+    "flutes": 24,
+    "top": 0.88,
+    "block": 4.75
+  },
+  "position": [
+    101.7,
+    50.25,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-order",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

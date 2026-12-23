@@ -1,0 +1,17 @@
+{
+  "id": "c-floor-mats",
+  "attribute": "floor covering",
+  "value": "mats and carpets over the marble while it was a mosque",
+  "valid_from": 1453,
+  "valid_to": 1935,
+  "level": "inferred",
+  "sources": [
+    "sebah_462",
+    "sebah_nave",
+    "fossati_1852_navewest"
+  ],
+  "locator": null,
+  "method": "seen on every inside picture of 1852 to 1888; taken as true from 1453",
+  "derived_from": [],
+  "note": "Color changes with the picture; a straw tone is used."
+}

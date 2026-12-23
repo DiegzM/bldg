@@ -1,0 +1,15 @@
+{
+  "id": "c-stage4b-date",
+  "attribute": "stage 4b.built",
+  "value": "1469",
+  "valid_from": 1469,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mxdesc_etapas"
+  ],
+  "locator": "paragraph on this stage",
+  "method": null,
+  "derived_from": [],
+  "note": "Chronology of Eduardo Matos Moctezuma, from reign of Axayacatl, 1469 to 1481. Other scholars shift some stages to other rulers."
+}

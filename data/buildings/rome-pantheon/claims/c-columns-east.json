@@ -1,0 +1,15 @@
+{
+  "id": "c-columns-east",
+  "attribute": "porch.east_columns",
+  "value": "the other two columns of the east side were replaced under Alexander VII",
+  "level": "documented",
+  "valid_from": 1666,
+  "valid_to": null,
+  "sources": [
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "the Italian article counts one column replaced by him"
+}

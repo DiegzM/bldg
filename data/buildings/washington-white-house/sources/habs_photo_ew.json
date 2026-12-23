@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_ew",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026358pv.jpg",
+  "title": "HABS photo DC-37-207: East Wing east front",
+  "kind": "photo",
+  "note": "whole east front",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "6ca1fe434c6ff983c0eaa6f6e6627f428eaab3507e38785360cef7592f62eb32",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8975,
+    "lon": -77.0344,
+    "heading_deg": 270,
+    "shows": "East Wing east front",
+    "approximate": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-aisle-stone",
+  "attribute": "aisles.stone",
+  "value": "stone paneling with flat piers, 3.6 high",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_aisle_2016",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

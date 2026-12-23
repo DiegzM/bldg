@@ -1,0 +1,43 @@
+{
+  "id": "johannes_1886",
+  "url": "https://commons.wikimedia.org/wiki/File:Johannes,_Bernhard_-_Neuschwanstein_–_Baustelle_des_Schlosses_(Zeno_Fotografie).jpg",
+  "title": "Bernhard Johannes: the castle from the Marienbrücke side, tower in scaffold",
+  "kind": "photo",
+  "note": "Palas and Knights House finished outside, Square Tower in scaffold, Kemenate only a platform.",
+  "date": "1882/1885",
+  "date_basis": "date on the file page",
+  "author": "Bernhard Johannes",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5553,
+    "lon": 10.7484,
+    "heading_deg": 25,
+    "shows": "south-west side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -180.554,
+        -379.787,
+        32.917
+      ],
+      "look": [
+        3.381,
+        -7.002,
+        12.65
+      ],
+      "fov": 16.896,
+      "size_px": [
+        1280,
+        913
+      ],
+      "residual_px": 5.2,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "b6b77e02ab6371e64500de44215c27591d4a6a1a0fd3619d89f34f420f120f74",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

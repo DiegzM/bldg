@@ -1,0 +1,16 @@
+{
+  "id": "c-color-red",
+  "attribute": "color.arch_brick",
+  "value": "#ad5a42",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_a",
+    "west_c"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: red wedges inside and on a gate",
+  "derived_from": [],
+  "note": ""
+}

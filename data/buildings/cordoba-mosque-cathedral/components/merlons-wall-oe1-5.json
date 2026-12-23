@@ -1,0 +1,31 @@
+{
+  "id": "merlons-wall-oe1-5",
+  "name": "Battlements, east wall of the first mosque",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 2,
+    "h": 1.0
+  },
+  "position": [
+    37.9,
+    -4.525,
+    10.6
+  ],
+  "rotation_deg": 90,
+  "valid_from": 786,
+  "valid_to": 987,
+  "claims": [
+    "c-years-1",
+    "c-east-wall-old",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

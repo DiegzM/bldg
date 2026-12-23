@@ -1,0 +1,16 @@
+{
+  "id": "c-north-portico-1830",
+  "attribute": "portico.north.built",
+  "value": "1829-1830",
+  "valid_from": 1830,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "whha_changing",
+    "whha_1790s"
+  ],
+  "locator": "text",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

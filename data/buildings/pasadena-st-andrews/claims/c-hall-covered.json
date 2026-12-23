@@ -1,0 +1,16 @@
+{
+  "id": "c-hall-covered",
+  "attribute": "hall.covered",
+  "value": "late 1970s",
+  "level": "documented",
+  "valid_from": 1978,
+  "valid_to": 2010,
+  "sources": [
+    "tasca",
+    "parish_restoration"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The painter's site says wallpaper, the parish says wood paneling; paneling is drawn"
+}

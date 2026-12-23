@@ -1,0 +1,184 @@
+{
+  "id": "new-center-east-wall",
+  "name": "New east wall of the center behind the portico, wall",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      26.2,
+      -25.4
+    ],
+    "b": [
+      26.2,
+      25.4
+    ],
+    "z0": 0,
+    "z1": 19.13,
+    "t": 0.8,
+    "openings": [
+      {
+        "at": 6.1,
+        "w": 1.35,
+        "sill": 7.6,
+        "head": 11.0,
+        "top": "round",
+        "case": 0.25,
+        "panes": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 12.7,
+        "w": 1.35,
+        "sill": 7.6,
+        "head": 11.0,
+        "top": "round",
+        "case": 0.25,
+        "panes": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 38.1,
+        "w": 1.35,
+        "sill": 7.6,
+        "head": 11.0,
+        "top": "round",
+        "case": 0.25,
+        "panes": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 44.7,
+        "w": 1.35,
+        "sill": 7.6,
+        "head": 11.0,
+        "top": "round",
+        "case": 0.25,
+        "panes": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 6.1,
+        "w": 1.3,
+        "sill": 13.6,
+        "head": 14.9,
+        "top": "full",
+        "case": 0.25
+      },
+      {
+        "at": 44.7,
+        "w": 1.3,
+        "sill": 13.6,
+        "head": 14.9,
+        "top": "full",
+        "case": 0.25
+      },
+      {
+        "at": 12.7,
+        "w": 1.2,
+        "sill": 13.8,
+        "head": 15.0,
+        "case": 0.25,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 18.8,
+        "w": 1.2,
+        "sill": 13.8,
+        "head": 15.0,
+        "case": 0.25,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 32.0,
+        "w": 1.2,
+        "sill": 13.8,
+        "head": 15.0,
+        "case": 0.25,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 38.1,
+        "w": 1.2,
+        "sill": 13.8,
+        "head": 15.0,
+        "case": 0.25,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 25.4,
+        "w": 2.4,
+        "sill": 6.43,
+        "head": 11.0,
+        "foot": true,
+        "case": 0.4,
+        "door": "#5d4a38",
+        "panes": [
+          2,
+          3
+        ],
+        "hood": "shelf"
+      },
+      {
+        "at": 18.8,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.6,
+        "top": "round",
+        "case": 0.25,
+        "fill": true
+      },
+      {
+        "at": 32.0,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.6,
+        "top": "round",
+        "case": 0.25,
+        "fill": true
+      }
+    ],
+    "base": null,
+    "band": null,
+    "back": false,
+    "ends": [
+      0,
+      0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-eastfront-1962",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

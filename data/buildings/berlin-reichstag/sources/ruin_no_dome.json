@@ -1,0 +1,22 @@
+{
+  "id": "ruin_no_dome",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_um_1952.jpg",
+  "title": "The ruin without its dome",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Titled \"around 1952\" but the dome is already gone, so it is later than November 1954.",
+  "date": "1954/1957",
+  "date_basis": "no dome (blown up 22 November 1954), before the repairs",
+  "view": {
+    "lat": 52.5175,
+    "lon": 13.3738,
+    "heading_deg": 50,
+    "shows": "west front from the south-west",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "48ce260c9c45cfdf56f530f2cbecae218153eb9e102c162dc5aa029a981a54e4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

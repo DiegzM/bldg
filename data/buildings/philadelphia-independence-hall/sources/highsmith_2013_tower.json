@@ -1,0 +1,45 @@
+{
+  "id": "highsmith_2013_tower",
+  "url": "https://www.loc.gov/pictures/item/2019689156/",
+  "title": "Highsmith photo: tower, July 2013",
+  "kind": "photo",
+  "note": "tower and steeple from the south-west, in color",
+  "date": "2013-07-12",
+  "date_basis": "library date",
+  "author": "Carol M. Highsmith",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9484,
+    "lon": -75.1504,
+    "heading_deg": 40,
+    "shows": "tower from below",
+    "approximate": true,
+    "model": {
+      "at": [
+        -21.505,
+        -14.188,
+        0.3
+      ],
+      "look": [
+        13.814,
+        -4.017,
+        27.437
+      ],
+      "fov": 36.904,
+      "roll_deg": 2.602,
+      "size_px": [
+        683,
+        1024
+      ],
+      "residual_px": 2.9,
+      "quality": "good"
+    }
+  }
+}

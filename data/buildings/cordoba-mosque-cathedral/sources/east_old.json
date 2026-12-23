@@ -1,0 +1,24 @@
+{
+  "id": "east_old",
+  "url": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ana_exterior_i_una_de_les_portes_de_la_catedral-mesquita_de_C%C3%B2rdova.jpeg",
+  "title": "A side wall with gates, before 1926 (printed mirrored)",
+  "kind": "photo",
+  "status": "ok",
+  "note": "The negative is mirrored: its number reads backwards and the Triunfo column stands on the wrong side. It shows the west wall with the terrace.",
+  "date": "1880/1926",
+  "date_basis": "file page",
+  "author": "Joaquim Morelló",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878443,
+    "lon": -4.780102,
+    "heading_deg": 138.0,
+    "shows": "west wall from the north, mirrored",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "c985a1dac168385d4269a9898efb404f6d05a3a9e6901979a6ed1ed175c3695a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

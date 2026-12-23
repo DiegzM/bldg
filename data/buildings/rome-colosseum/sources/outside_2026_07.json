@@ -1,0 +1,25 @@
+{
+  "id": "outside_2026_07",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_07.jpg",
+  "title": "Colosseum in September 2026: east end from the north-east",
+  "kind": "photo",
+  "note": "Two walled-up arches on each storey and the plain brick buttress of Stern.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4a9c040c54d7255c3081a86c68c1fae67b781df48792b85beb77d13e55d24e6b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8906,
+    "lon": 12.4942,
+    "heading_deg": 250,
+    "shows": "east end from the north-east",
+    "approximate": true
+  }
+}

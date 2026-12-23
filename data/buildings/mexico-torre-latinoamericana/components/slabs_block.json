@@ -1,0 +1,41 @@
+{
+  "id": "slabs_block",
+  "name": "Concrete floors 9 to 13",
+  "generator": "floor_slabs",
+  "params": {
+    "plates": [
+      [
+        3.7,
+        4.1,
+        29.9,
+        29.8,
+        [
+          27.04,
+          30.18,
+          33.36,
+          36.54,
+          39.72
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-slabs",
+    "c-slab-year",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

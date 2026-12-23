@@ -1,0 +1,16 @@
+{
+  "id": "c-barracks-front",
+  "attribute": "barracks.front",
+  "value": "South end rebuilt about 1917: bare adobe gable, brick-arched door with a keystone, small arched niche above, half arch at the veranda.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1f_1",
+    "habs_1f_2"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The carved keystone is left plain."
+}

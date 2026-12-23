@@ -1,0 +1,118 @@
+{
+  "id": "concourse-east-windows-north",
+  "name": "Waiting room windows and doors, north",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          37.9,
+          0
+        ],
+        "openings": [
+          {
+            "at": 29.35,
+            "w": 2.5,
+            "sill": 0.5,
+            "head": 6.5,
+            "top": "round",
+            "panes": [
+              3,
+              5
+            ]
+          },
+          {
+            "at": 25.05,
+            "w": 2.5,
+            "sill": 0.5,
+            "head": 6.5,
+            "top": "round",
+            "panes": [
+              3,
+              5
+            ]
+          },
+          {
+            "at": 17.35,
+            "w": 2.5,
+            "sill": 0.5,
+            "head": 6.5,
+            "top": "round",
+            "panes": [
+              3,
+              5
+            ]
+          },
+          {
+            "at": 13.05,
+            "w": 2.5,
+            "sill": 0.5,
+            "head": 6.5,
+            "top": "round",
+            "panes": [
+              3,
+              5
+            ]
+          },
+          {
+            "at": 34.95,
+            "w": 2.0,
+            "sill": -5.06,
+            "head": -1.6,
+            "top": "flat",
+            "panes": [
+              2,
+              3
+            ],
+            "door": "#5b4632"
+          },
+          {
+            "at": 28.55,
+            "w": 2.0,
+            "sill": -5.06,
+            "head": -1.6,
+            "top": "flat",
+            "panes": [
+              2,
+              3
+            ],
+            "door": "#5b4632"
+          },
+          {
+            "at": 13.05,
+            "w": 2.0,
+            "sill": -5.06,
+            "head": -1.6,
+            "top": "flat",
+            "panes": [
+              2,
+              3
+            ],
+            "door": "#5b4632"
+          }
+        ]
+      }
+    ],
+    "deep": 0.35,
+    "tone": "#4a4a45"
+  },
+  "position": [
+    79.42,
+    111.55,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-heights",
+    "c-opened-1910",
+    "c-gone-west"
+  ],
+  "replaces": null,
+  "note": ""
+}

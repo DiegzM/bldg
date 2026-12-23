@@ -1,0 +1,75 @@
+{
+  "id": "terrace_9",
+  "name": "Tiled terrace on the ninth floor",
+  "generator": "floor_slabs",
+  "params": {
+    "plates": [
+      [
+        3.79,
+        0.15,
+        30.85,
+        33.35,
+        [
+          27.0
+        ]
+      ],
+      [
+        0.15,
+        0.15,
+        3.8,
+        14.05,
+        [
+          27.0
+        ]
+      ],
+      [
+        0.15,
+        19.35,
+        3.8,
+        33.35,
+        [
+          27.0
+        ]
+      ],
+      [
+        30.84,
+        0.15,
+        33.4,
+        14.65,
+        [
+          27.0
+        ]
+      ],
+      [
+        30.84,
+        19.25,
+        33.4,
+        33.35,
+        [
+          27.0
+        ]
+      ]
+    ],
+    "top": "#9a4c36"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-slabs",
+    "c-slab-year",
+    "c-terraces",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

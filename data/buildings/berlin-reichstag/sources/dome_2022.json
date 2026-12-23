@@ -1,0 +1,23 @@
+{
+  "id": "dome_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Berlin-Reichstag-Kuppel-04-2022-gje.jpg",
+  "title": "The dome from the roof terrace, 21 April 2022",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Ribs, rings, overlapping glass, ramps and cone.",
+  "date": "2022-04-21",
+  "date_basis": "EXIF",
+  "author": "Gerd Eichmann",
+  "view": {
+    "lat": 52.5184,
+    "lon": 13.3761,
+    "heading_deg": 0,
+    "shows": "glass dome from the terrace",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "62c49f7143aa8277f37cf561ed0b925a2f39749ec8d03e7633e846f8c664652e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-grottoni",
+  "attribute": "south.buttress_walls",
+  "value": "eight parallel brick walls join the rear of the drum to the hall behind: middle lines at x = 24.1, 18.2, 12.6 and 7.0 on each side, 0.9 to 1.6 thick, with vaulted corridors on two floors between them; the back wall stands at y = -34.2 to -36.1 with a round niche 8.9 wide; about 15 high in two stories, middle part higher",
+  "level": "documented",
+  "valid_from": 117,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "fpir_plan",
+    "fpir_rear",
+    "fpir_side"
+  ],
+  "locator": "walls 48.44 m apart; plate II and VIII",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

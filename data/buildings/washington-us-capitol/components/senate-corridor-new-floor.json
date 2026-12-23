@@ -1,0 +1,46 @@
+{
+  "id": "senate-corridor-new-floor",
+  "name": "New east colonnade floor of the corridor to the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        4.0,
+        -6.68
+      ],
+      [
+        8.65,
+        -6.68
+      ],
+      [
+        8.65,
+        6.68
+      ],
+      [
+        4.0,
+        6.68
+      ]
+    ],
+    "z0": 6.050000000000001,
+    "z1": 6.388000000000001
+  },
+  "position": [
+    14.2,
+    60.25,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-corridor-east-1960",
+    "c-corridors",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "senate-corridor-east-floor",
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

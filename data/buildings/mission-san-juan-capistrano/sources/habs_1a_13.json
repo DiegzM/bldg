@@ -1,0 +1,25 @@
+{
+  "id": "habs_1a_13",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_STONE_CHURCH,_PILASTERS_AT_EAST_(RIGHT)_OF_SANCTUARY_-_Mission_San_Juan_Capistrano,_Stone_Church,_HABS_CAL,30-SAJUC,1A-13.tif",
+  "title": "HABS photo 1A-13: pilasters right of the sanctuary",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "830a31689adf770a08627f2c00def286b0e503f072fc08642d3e21f1f4a12be9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 46,
+    "shows": "sanctuary door, paired pilasters, steps",
+    "approximate": true
+  }
+}

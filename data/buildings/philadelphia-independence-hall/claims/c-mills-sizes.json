@@ -1,0 +1,17 @@
+{
+  "id": "c-mills-sizes",
+  "attribute": "wings.mills_sizes",
+  "value": "each side 25 m long in parts of 9.5 and 15.5 m, eaves about 9.1 m, ridge about 11.5 m; skylight drums 3.6 m across, tops of their walls 13.2 m",
+  "valid_from": 1813,
+  "valid_to": 1896,
+  "level": "inferred",
+  "sources": [
+    "stereo_1896",
+    "daguerreotype_1847",
+    "nps_change"
+  ],
+  "locator": null,
+  "method": "Heights scaled against the belts and gable of the main block in the 1847 and 1896 photos; lengths from the park drawing of 1812 and the space up to the neighbors; depth taken as the main block's because the ridge meets the gable at its middle. Skylights and chimney placed by rays from the fitted 1896 camera on the ridge plane.",
+  "derived_from": [],
+  "note": ""
+}

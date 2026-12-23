@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-walls",
+  "attribute": "finish.walls",
+  "value": "stone",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record",
+    "habs_north"
+  ],
+  "locator": "Aquia sandstone, painted white",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

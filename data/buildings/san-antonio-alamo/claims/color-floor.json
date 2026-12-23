@@ -1,0 +1,13 @@
+{
+  "id": "color-floor",
+  "attribute": "color.floor",
+  "value": "#a89c88",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Chosen for the material: worn flagstones.",
+  "derived_from": [],
+  "note": ""
+}

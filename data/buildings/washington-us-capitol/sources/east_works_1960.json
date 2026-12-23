@@ -1,0 +1,25 @@
+{
+  "id": "east_works_1960",
+  "url": "https://commons.wikimedia.org/wiki/File:Dome_and_East_Front_Extension_work_1960_(9254683439).jpg",
+  "title": "East front works 1960",
+  "kind": "photo",
+  "note": "New east front going up in scaffolding; the dome in red primer",
+  "date": "1960",
+  "date_basis": "page description: late 1959 through 1960",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9a1ed5b40cdd74024de665b6251f26bb50e1d1fec78f84457203d8aa682a3670",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889812,
+    "lon": -77.007099,
+    "heading_deg": 270,
+    "shows": "east front and dome",
+    "approximate": true
+  }
+}

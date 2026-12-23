@@ -1,0 +1,16 @@
+{
+  "id": "c-color-statue",
+  "attribute": "color.statue",
+  "value": "#4a4f46",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "east_2018",
+    "cvc_plaza_2008"
+  ],
+  "locator": null,
+  "method": "Dark bronze in photographs.",
+  "derived_from": [],
+  "note": ""
+}

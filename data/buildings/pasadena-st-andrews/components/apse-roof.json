@@ -1,27 +1,22 @@
 {
   "id": "apse-roof",
   "name": "Apse roof",
-  "generator": "roof",
+  "generator": "fan_roof",
   "params": {
-    "type": "half-cone",
-    "width": 11.6,
-    "depth": {
-      "claim": "c-apse-radius"
-    },
-    "pitch_deg": {
-      "claim": "c-apse-pitch"
-    },
-    "high": "E",
-    "overhang": 0.35
+    "center": [
+      -0.01,
+      7.75
+    ],
+    "rx": 6.05,
+    "ry": 6.3,
+    "z": 15.5,
+    "top": 17.65
   },
   "position": [
-    -5.8,
-    1.95,
-    {
-      "claim": "c-apse-height"
-    }
+    0,
+    0,
+    0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
@@ -32,12 +27,8 @@
   },
   "claims": [
     "c-built",
-    "c-apse-radius",
-    "c-apse-pitch",
-    "c-apse-height",
+    "c-apse-size",
     "c-finish-roofs",
     "c-color-roofs"
-  ],
-  "replaces": null,
-  "note": ""
+  ]
 }

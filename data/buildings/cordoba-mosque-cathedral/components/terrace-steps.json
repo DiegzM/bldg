@@ -1,0 +1,59 @@
+{
+  "id": "terrace-steps",
+  "name": "Low steps at the north end of the terrace",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        -41.08,
+        -67.99,
+        -39.85,
+        -67.63
+      ],
+      [
+        -41.08,
+        -67.63,
+        -39.85,
+        -67.27
+      ],
+      [
+        -41.08,
+        -67.27,
+        -39.85,
+        -66.91
+      ],
+      [
+        -41.08,
+        -66.91,
+        -39.85,
+        -66.55
+      ],
+      [
+        -41.08,
+        -66.55,
+        -39.85,
+        -66.19
+      ]
+    ],
+    "z0": -6,
+    "z1": -0.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1500,
+  "valid_to": null,
+  "claims": [
+    "c-terrace",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

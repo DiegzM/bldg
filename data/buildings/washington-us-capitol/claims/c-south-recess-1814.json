@@ -1,0 +1,16 @@
+{
+  "id": "c-south-recess-1814",
+  "attribute": "south_wing.recess",
+  "value": "Recess bay beside the center at full height in stone by 1814, a mirror copy of the north one; only half built before",
+  "valid_from": 1811,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "munger_1814",
+    "brown_latrobe"
+  ],
+  "locator": null,
+  "method": "The view of 1807-08 (plate 55) shows it half built; the drawing of the burned building shows door, tall window and round window in stone; 1811, when the wing was finished, is the likely year.",
+  "derived_from": [],
+  "note": ""
+}

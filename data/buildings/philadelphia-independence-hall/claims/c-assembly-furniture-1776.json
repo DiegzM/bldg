@@ -1,0 +1,15 @@
+{
+  "id": "c-assembly-furniture-1776",
+  "attribute": "room.assembly_furniture_1776",
+  "value": "speaker's table on the platform and green-covered tables with Windsor chairs in rows",
+  "valid_from": 1748,
+  "valid_to": 1816,
+  "level": "inferred",
+  "sources": [
+    "nps_furnishings"
+  ],
+  "locator": null,
+  "method": "The Park Service article gives green baize covers, tables for each county or colony and Windsor chairs from receipts; the arrangement copies the present one.",
+  "derived_from": [],
+  "note": ""
+}

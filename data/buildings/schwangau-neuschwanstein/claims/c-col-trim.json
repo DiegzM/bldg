@@ -1,0 +1,16 @@
+{
+  "id": "c-col-trim",
+  "attribute": "color.trim",
+  "value": "#cbb796",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "court_east_gable",
+    "aerial_nw"
+  ],
+  "locator": null,
+  "method": "The corner turrets, cornices and chimneys are yellow sandstone; lightened from a hazy patch towards the sunlit side of the turrets.",
+  "derived_from": [],
+  "note": ""
+}

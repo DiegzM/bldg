@@ -1,0 +1,44 @@
+{
+  "id": "northeast_2005",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_from_northeast,_June_2005.jpg",
+  "title": "From the north-east, 2005",
+  "kind": "photo",
+  "note": "Front and the whole east side; block with its own gable, marble remains low on the side of the block.",
+  "date": "2005-06-07",
+  "date_basis": "date on the page",
+  "author": "Eastcoast20",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5a5021cc1ac8c0782395a77c7216d2dbae3f6d01ede05b2cc995343d204d8899",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.899225,
+    "lon": 12.477147,
+    "heading_deg": 215,
+    "shows": "front and east side",
+    "model": {
+      "at": [
+        32.34,
+        79.249,
+        4.647
+      ],
+      "look": [
+        10.523,
+        41.503,
+        13.163
+      ],
+      "fov": 40.742,
+      "roll_deg": -1.626,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 5.3,
+      "quality": "good"
+    }
+  }
+}

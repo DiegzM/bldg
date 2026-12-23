@@ -1,0 +1,102 @@
+{
+  "id": "minaret-1",
+  "name": "Minaret of Hisham I",
+  "generator": "mqc_tower",
+  "params": {
+    "tiers": [
+      {
+        "half": 3.03,
+        "z0": -2,
+        "z1": 17.0,
+        "openings": [
+          {
+            "at": 0,
+            "w": 1.0,
+            "sill": 11,
+            "head": 13.2,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          },
+          {
+            "at": 0,
+            "w": 0.7,
+            "sill": 6.0,
+            "head": 7.8,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          }
+        ],
+        "band": [
+          [
+            15.4,
+            0.25,
+            0.1
+          ]
+        ],
+        "merlons": {
+          "w": 0.8,
+          "h": 0.9
+        }
+      },
+      {
+        "half": 1.6,
+        "z0": 17.0,
+        "z1": 20.2,
+        "openings": [
+          {
+            "at": 0,
+            "w": 0.9,
+            "sill": 17.4,
+            "head": 19.3,
+            "shape": "horseshoe",
+            "kind": "window",
+            "n": 8,
+            "ring": 0.25,
+            "tones": [
+              "#ad5a42",
+              "#dccbb2"
+            ]
+          }
+        ]
+      }
+    ],
+    "dome": {
+      "r": 1.3,
+      "z": 20.2,
+      "rise": 1.1
+    },
+    "finial": 1.2
+  },
+  "position": [
+    -6.0,
+    34.4,
+    0
+  ],
+  "valid_from": 793,
+  "valid_to": 951,
+  "claims": [
+    "c-minaret-1",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-red",
+    "c-color-cream"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

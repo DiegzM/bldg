@@ -1,0 +1,46 @@
+{
+  "id": "pediment-south",
+  "name": "Corner pediment, south",
+  "generator": "pnyc_pediment",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      16.6,
+      0
+    ],
+    "z": 14.95,
+    "depth": 3.85,
+    "rise": 2.45,
+    "cornice": 0.6,
+    "out": 0.85,
+    "sunk": 0.5,
+    "roof": "#8f9490"
+  },
+  "position": [
+    238.25,
+    0.15,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1908,
+  "valid_to": 1967,
+  "claims": [
+    "c-front",
+    "c-order",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

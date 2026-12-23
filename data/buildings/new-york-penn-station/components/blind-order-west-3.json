@@ -1,0 +1,52 @@
+{
+  "id": "blind-order-west-3",
+  "name": "Small wall order, west 3",
+  "generator": "pnyc_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -10.5,
+          0
+        ],
+        "b": [
+          10.5,
+          0
+        ],
+        "at": [
+          0.55,
+          3.393,
+          6.236,
+          9.079,
+          11.922,
+          14.765,
+          17.608,
+          20.451
+        ]
+      }
+    ],
+    "z0": 0.9,
+    "z1": 8.5,
+    "width": 0.8,
+    "out": 0.2
+  },
+  "position": [
+    99.1,
+    90.9,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-room",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

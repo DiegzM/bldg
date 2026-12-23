@@ -1,0 +1,21 @@
+{
+  "id": "c-swing-plan",
+  "attribute": "plan",
+  "value": "Eight rooms in a row about 42 m long: candle room, kitchen, passage and living rooms.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_29",
+    "habs_sheet_30",
+    "habs_sheet_31",
+    "habs_sheet_32",
+    "habs_sheet_34",
+    "newcomb_1916",
+    "osm_south"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

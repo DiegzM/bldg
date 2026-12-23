@@ -1,0 +1,46 @@
+{
+ "id": "garden-wall-w-5",
+ "name": "Garden wall, west side, part 5",
+ "generator": "tajm_run",
+ "params": {
+  "length": 22.7667,
+  "z0": -3.5,
+  "z1": 6.0,
+  "thickness": 1.6,
+  "merlon": [
+   1.0,
+   1.15
+  ],
+  "coping": 0.3,
+  "arches": {
+   "pitch": 7.588888888888889,
+   "w": 6.2,
+   "sill": -0.6,
+   "spring": 1.6,
+   "apex": 2.9,
+   "depth": 0.3,
+   "band": 0.1
+  },
+  "faces": "s"
+ },
+ "position": [
+  -150,
+  -101.4333,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-walls",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 90,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

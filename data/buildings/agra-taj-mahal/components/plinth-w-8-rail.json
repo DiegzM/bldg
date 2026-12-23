@@ -1,0 +1,33 @@
+{
+ "id": "plinth-w-8-rail",
+ "name": "Marble plinth, west face, part 8, parapet",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 10.86,
+  "h": 0.68,
+  "posts": 2.715,
+  "kind": "panel",
+  "t": 0.16
+ },
+ "position": [
+  -47.76,
+  -32.58,
+  5.58
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-arch-shape",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "rotation_deg": 270,
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

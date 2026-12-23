@@ -1,0 +1,48 @@
+{
+ "id": "tower-stage3-west-window",
+ "name": "Third stage window, west",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   11.33,
+   0.78
+  ],
+  "b": [
+   11.33,
+   -9.12
+  ],
+  "openings": [
+   {
+    "at": 4.95,
+    "w": 1.67,
+    "sill": 17.4,
+    "head": 19.75,
+    "panes": [
+     5,
+     5
+    ]
+   }
+  ],
+  "deep": 0.1,
+  "frame": 0.14,
+  "bar": 0.03,
+  "sills": 0.08
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-steeple-1828",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ },
+ "replaces": "tower-stage3-west-louvers"
+}

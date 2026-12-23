@@ -1,0 +1,43 @@
+{
+  "id": "attic-front-north-wall-n",
+  "name": "Front attic, north: wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      227.6,
+      110.0
+    ],
+    "b": [
+      218.4,
+      110.0
+    ],
+    "z0": 14.1,
+    "z1": 18.58,
+    "t": 0.5,
+    "openings": [],
+    "back": false
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

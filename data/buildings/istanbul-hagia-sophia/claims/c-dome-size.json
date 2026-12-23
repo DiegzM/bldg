@@ -1,0 +1,15 @@
+{
+  "id": "c-dome-size",
+  "attribute": "dome.sizes",
+  "value": "inner radius 16.65 m, crown 56.0 m above the floor, 40 ribs and windows",
+  "valid_from": 562,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009"
+  ],
+  "locator": "sections 4.3.3, 1.2 and fig 1.5",
+  "method": null,
+  "derived_from": [],
+  "note": "31.9 m across the cornice north to south, 30.87 m east to west; drawn round."
+}

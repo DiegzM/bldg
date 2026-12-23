@@ -1,0 +1,25 @@
+{
+  "id": "photo_front_1878",
+  "url": "https://commons.wikimedia.org/wiki/File:Alamo,_by_Doerr,_H._A._(Henry_A.),_1826-1885_2.jpg",
+  "title": "Church front beside the store",
+  "kind": "photo",
+  "note": "close view of the carved front from the south-west",
+  "date": "1878/1885",
+  "date_basis": "the store's gallery is at the left; the photographer died in 1885",
+  "author": "Henry A. Doerr",
+  "publisher": "New York Public Library; Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "68cd4abf6723fdd2433b2d9fdcbaa93f4f04cb03afa0153d39bcd697d7984c3d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.42553,
+    "lon": -98.48638,
+    "heading_deg": 60,
+    "shows": "west front of the church",
+    "approximate": true
+  }
+}

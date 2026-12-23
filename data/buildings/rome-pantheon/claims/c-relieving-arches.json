@@ -1,0 +1,17 @@
+{
+  "id": "c-relieving-arches",
+  "attribute": "rotunda.brick_arches",
+  "value": "brick arches show in the outside wall: on the middle and top zones a large one over each recess, 12 to 13 across and 1.3 thick, and a smaller one about 6 across over each shrine; small ones over the shrines on the bottom zone",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_front",
+    "fpir_side",
+    "fpir_rear"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "drawn as relief rings on the wall"
+}

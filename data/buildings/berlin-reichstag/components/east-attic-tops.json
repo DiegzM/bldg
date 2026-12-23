@@ -1,0 +1,53 @@
+{
+ "id": "east-attic-tops",
+ "name": "Ornaments on the east attic",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    -12.2,
+    -47.6,
+    32.5,
+    1.5
+   ],
+   [
+    -4.05,
+    -47.6,
+    32.5,
+    1.5
+   ],
+   [
+    4.05,
+    -47.6,
+    32.5,
+    1.5
+   ],
+   [
+    12.2,
+    -47.6,
+    32.5,
+    1.5
+   ]
+  ],
+  "kind": "ball"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-east-front",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

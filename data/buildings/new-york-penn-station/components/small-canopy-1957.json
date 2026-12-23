@@ -1,0 +1,58 @@
+{
+  "id": "small-canopy-1957",
+  "name": "Smaller canopy of 1956",
+  "generator": "pnyc_shell",
+  "params": {
+    "length": 8.0,
+    "width": 11.0,
+    "low": -2.9,
+    "high": -2.7,
+    "lift": 0.7,
+    "sag": 0.3,
+    "thick": 0.4,
+    "foot": -5.03,
+    "masts": [
+      [
+        -3,
+        -4
+      ],
+      [
+        -3,
+        4
+      ],
+      [
+        3,
+        -4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "counter": [
+      [
+        2.6,
+        -4
+      ],
+      [
+        2.6,
+        4
+      ]
+    ],
+    "desk": "#4a4f52"
+  },
+  "position": [
+    107.5,
+    27.0,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1956,
+  "valid_to": 1965,
+  "claims": [
+    "c-canopy-1956",
+    "c-gone-middle"
+  ],
+  "replaces": null,
+  "note": ""
+}

@@ -1,0 +1,163 @@
+{
+ "id": "main-south-dressings",
+ "name": "Brick belts and arches, south",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   0,
+   0
+  ],
+  "b": [
+   32.576,
+   0
+  ],
+  "belts": [
+   [
+    0.0,
+    11.05,
+    5.45,
+    0.3,
+    0.03
+   ],
+   [
+    21.51,
+    32.576,
+    5.45,
+    0.3,
+    0.03
+   ],
+   [
+    0.0,
+    11.05,
+    8.0,
+    0.25,
+    0.03
+   ],
+   [
+    21.51,
+    32.576,
+    8.0,
+    0.25,
+    0.03
+   ]
+  ],
+  "heads": [
+   {
+    "at": 2.59,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1,
+    "arch": 0.34,
+    "key": false
+   },
+   {
+    "at": 2.59,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   },
+   {
+    "at": 6.11,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1,
+    "arch": 0.34,
+    "key": false
+   },
+   {
+    "at": 6.11,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   },
+   {
+    "at": 9.63,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1,
+    "arch": 0.34,
+    "key": false
+   },
+   {
+    "at": 9.63,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   },
+   {
+    "at": 22.94,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1,
+    "arch": 0.34,
+    "key": false
+   },
+   {
+    "at": 22.94,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   },
+   {
+    "at": 26.47,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1,
+    "arch": 0.34,
+    "key": false
+   },
+   {
+    "at": 26.47,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   },
+   {
+    "at": 29.98,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1,
+    "arch": 0.34,
+    "key": false
+   },
+   {
+    "at": 29.98,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "arch": 0.42,
+    "key": false
+   }
+  ],
+  "stone": "wall"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-rear-trim",
+  "c-rear-bays",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

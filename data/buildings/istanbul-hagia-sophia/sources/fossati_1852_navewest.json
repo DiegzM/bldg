@@ -1,0 +1,25 @@
+{
+  "id": "fossati_1852_navewest",
+  "url": "https://commons.wikimedia.org/wiki/File:Gaspare_Fossati_-_Louis_Haghe_-_Vue_g%C3%A9n%C3%A9rale_de_la_grande_nef,_en_regardant_l%27occident_(Hagia_Sophia_-_Ayasofya_Mosque_nave).png",
+  "title": "Nave looking west, plate of 1852",
+  "kind": "drawing",
+  "note": "Great west window, gallery arches under it, one large and many small ring lamps, eight panels, angels with covered faces.",
+  "date": "1852",
+  "date_basis": "printed date of the book",
+  "author": "Gaspare Fossati, lithograph by Louis Haghe",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e585a71a91fd1296ad3587557abedf7ad21bbf5b827ae45b8b9f68af206a3c1d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 304,
+    "shows": "whole nave looking to the west door",
+    "approximate": true
+  }
+}

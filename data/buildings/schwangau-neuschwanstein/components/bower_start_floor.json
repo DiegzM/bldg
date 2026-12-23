@@ -1,0 +1,84 @@
+{
+  "id": "bower_start_floor",
+  "name": "Bower: floor on the foundation",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          1.52,
+          -18.28,
+          -0.03
+        ],
+        [
+          10.22,
+          -18.28,
+          -0.03
+        ],
+        [
+          10.22,
+          -20.7,
+          -0.03
+        ],
+        [
+          24.28,
+          -20.7,
+          -0.03
+        ],
+        [
+          24.28,
+          -10.77,
+          -0.03
+        ],
+        [
+          1.52,
+          -10.77,
+          -0.03
+        ]
+      ],
+      [
+        [
+          -0.976,
+          -19.785,
+          -0.03
+        ],
+        [
+          4.186,
+          -21.076,
+          -0.03
+        ],
+        [
+          5.675,
+          -15.415,
+          -0.03
+        ],
+        [
+          0.215,
+          -14.124,
+          -0.03
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1887,
+  "valid_to": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "house-west-floor",
+  "name": "Floor of the west portico of the House extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        0,
+        -17.35
+      ],
+      [
+        4.05,
+        -17.35
+      ],
+      [
+        4.05,
+        17.35
+      ],
+      [
+        0,
+        17.35
+      ]
+    ],
+    "z0": 6.050000000000001,
+    "z1": 6.4
+  },
+  "position": [
+    -36.2,
+    -88.7,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1867,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

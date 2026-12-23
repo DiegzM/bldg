@@ -1,0 +1,16 @@
+{
+  "id": "c-color-white",
+  "attribute": "color.old_walls",
+  "value": "#ece8dc",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_2016",
+    "west_2013"
+  ],
+  "locator": null,
+  "method": "Sunlit paint on the old west front, sampled by eye from two photos.",
+  "derived_from": [],
+  "note": ""
+}

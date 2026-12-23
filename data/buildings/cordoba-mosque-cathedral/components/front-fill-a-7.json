@@ -1,0 +1,29 @@
+{
+  "id": "front-fill-a-7",
+  "name": "Wall in a court arch, Almanzor's part",
+  "generator": "mqc_panel",
+  "params": {
+    "w": 3.9,
+    "h": 4.75,
+    "grid": 0
+  },
+  "position": [
+    78.1,
+    -0.75,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1700,
+  "valid_to": null,
+  "claims": [
+    "c-front-closed",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

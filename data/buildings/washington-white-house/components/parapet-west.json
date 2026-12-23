@@ -1,0 +1,63 @@
+{
+ "id": "parapet-west",
+ "name": "Balustrade, west half",
+ "generator": "wh_balustrade",
+ "params": {
+  "path": [
+   [
+    17.4,
+    25.95
+   ],
+   [
+    0.1,
+    25.95
+   ],
+   [
+    0.1,
+    0.1
+   ],
+   [
+    17.213,
+    0.1
+   ]
+  ],
+  "z": 17.31,
+  "height": 0.94,
+  "posts": [
+   4.46,
+   8.53,
+   12.63,
+   16.9,
+   17.7,
+   22.43,
+   26.88,
+   33.62,
+   38.1,
+   42.75,
+   43.55,
+   47.77,
+   51.82,
+   56.02
+  ],
+  "post": 1.05,
+  "thick": 0.36,
+  "step": 0.38,
+  "radius": 0.085,
+  "solid": []
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-entablature",
+  "c-wall-heights",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

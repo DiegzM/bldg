@@ -1,16 +1,18 @@
 {
   "id": "c-tower-form",
-  "attribute": "tower.storeys",
-  "value": "7: plain, two blind arcades, clock, three open belfries",
+  "attribute": "tower.form",
+  "value": "plain base, two storeys of blind arches, a clock storey and three open belfries",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "socal_2024",
-    "commons_se_2016"
+    "commons_tower_2008",
+    "socal_se_2024",
+    "commons_se_2016",
+    "post_1927"
   ],
   "locator": null,
   "method": null,
   "derived_from": [],
-  "note": ""
+  "note": "The National Register form calls the tower four-story; the photos show these stages"
 }

@@ -1,0 +1,264 @@
+{
+ "id": "sash-north",
+ "name": "Sash windows, north",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   51.24,
+   26.05
+  ],
+  "b": [
+   0,
+   26.05
+  ],
+  "openings": [
+   {
+    "at": 30.32,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 20.92,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 36.27,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 14.97,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 40.32,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 10.92,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 44.42,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 6.82,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 48.52,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 2.72,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 30.32,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 20.92,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 36.27,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 14.97,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 40.32,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 10.92,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 44.42,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 6.82,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 48.52,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 2.72,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 25.62,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   }
+  ],
+  "deep": 0.24
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-windows",
+  "c-north-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "court-parapet-east-n",
+  "name": "Wall under the open columns, north",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        -0.01,
+        0,
+        -3.55,
+        14.31,
+        1.95,
+        -0.55
+      ]
+    ]
+  },
+  "position": [
+    149.0,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sides",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,50 @@
+{
+ "id": "court-table",
+ "name": "Table and chairs of the court",
+ "generator": "ihall_furniture",
+ "params": {
+  "z": 0.78,
+  "tables": [
+   [
+    4.5,
+    6.0,
+    90,
+    1.6,
+    0.9
+   ]
+  ],
+  "chairs": [
+   [
+    5.3,
+    5.6,
+    180
+   ],
+   [
+    5.3,
+    6.4,
+    180
+   ],
+   [
+    3.7,
+    6.0,
+    0
+   ]
+  ],
+  "cloth": "#24382a"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1968,
+ "valid_to": null,
+ "claims": [
+  "c-court-furniture",
+  "c-color-table-green",
+  "c-color-chair"
+ ],
+ "color": {
+  "claim": "c-color-chair"
+ }
+}

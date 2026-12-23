@@ -1,0 +1,51 @@
+{
+  "id": "annex_mezzanine",
+  "name": "Low extension, tall windows",
+  "generator": "tall_glazing",
+  "params": {
+    "runs": [
+      [
+        [
+          14.0,
+          -4.0
+        ],
+        [
+          33.55,
+          -4.0
+        ]
+      ],
+      [
+        [
+          33.55,
+          -4.0
+        ],
+        [
+          33.55,
+          0
+        ]
+      ]
+    ],
+    "foot": 4.6,
+    "top": 10.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-annex",
+    "c-east-year",
+    "c-mezzanine-size",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

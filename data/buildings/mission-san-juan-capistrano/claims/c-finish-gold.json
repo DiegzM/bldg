@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-gold",
+  "attribute": "finish.gold",
+  "value": "stencil",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "serra_altar_2019",
+    "serra_nave_2014"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

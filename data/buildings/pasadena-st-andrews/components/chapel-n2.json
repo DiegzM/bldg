@@ -1,0 +1,101 @@
+{
+  "id": "chapel-n2",
+  "name": "All Saints Chapel, outside",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          25.9,
+          25.0
+        ],
+        "b": [
+          19.8,
+          25.0
+        ],
+        "t": 0.45,
+        "top": 7.9,
+        "z0": 0,
+        "openings": []
+      },
+      {
+        "a": [
+          25.9,
+          20.21
+        ],
+        "b": [
+          25.9,
+          24.99
+        ],
+        "t": 0.45,
+        "top": 7.9,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.16,
+            "w": 0.9,
+            "sill": 5.45,
+            "head": 6.35,
+            "top": "full",
+            "fill": "glass",
+            "glow": "~#4a62b8",
+            "frame": [
+              0.16,
+              0.06
+            ]
+          }
+        ]
+      },
+      {
+        "a": [
+          19.8,
+          24.99
+        ],
+        "b": [
+          19.8,
+          20.21
+        ],
+        "t": 0.45,
+        "top": 7.9,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.16,
+            "w": 0.9,
+            "sill": 5.45,
+            "head": 6.35,
+            "top": "full",
+            "fill": "glass",
+            "glow": "~#4a62b8",
+            "frame": [
+              0.16,
+              0.06
+            ]
+          }
+        ]
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-chapel-places",
+    "c-chapel-size",
+    "c-round-windows",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

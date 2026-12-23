@@ -1,0 +1,13 @@
+{
+  "id": "finish-wood",
+  "attribute": "finish.wood",
+  "value": "plain-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Bare or painted boards for galleries, doors and bars.",
+  "derived_from": [],
+  "note": ""
+}

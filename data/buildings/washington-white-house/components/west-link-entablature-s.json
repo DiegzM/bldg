@@ -1,0 +1,34 @@
+{
+ "id": "west-link-entablature-s",
+ "name": "Link to the west terrace, cornice",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -8.98,
+    4.33
+   ],
+   [
+    -0.43,
+    4.33
+   ]
+  ],
+  "z": 3.09,
+  "height": 0.82,
+  "depth": 0.34
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": null,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

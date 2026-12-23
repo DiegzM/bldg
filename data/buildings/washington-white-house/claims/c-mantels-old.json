@@ -1,0 +1,15 @@
+{
+  "id": "c-mantels-old",
+  "attribute": "color.mantels_old",
+  "value": "#26231f",
+  "valid_from": 1829,
+  "valid_to": 1873,
+  "level": "inferred",
+  "sources": [
+    "wiki_east_room"
+  ],
+  "locator": "section on 1829",
+  "method": "the text names black Italian marble; the exact shade is chosen by eye",
+  "derived_from": [],
+  "note": ""
+}

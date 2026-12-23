@@ -1,0 +1,15 @@
+{
+  "id": "c-color-wood-red",
+  "attribute": "color.timber_inside",
+  "value": "#7a3f34",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_panel"
+  ],
+  "locator": null,
+  "method": "red paint on the columns inside, by eye from the photo",
+  "derived_from": [],
+  "note": ""
+}

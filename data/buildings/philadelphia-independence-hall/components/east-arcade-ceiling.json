@@ -1,0 +1,35 @@
+{
+ "id": "east-arcade-ceiling",
+ "name": "East arcade, ceiling",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     32.586,
+     9.8,
+     5.8,
+     43.03,
+     12.16,
+     5.98
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "finish-interior"
+ ],
+ "finish": {
+  "claim": "finish-interior"
+ }
+}

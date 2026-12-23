@@ -1,0 +1,461 @@
+{
+  "unknowns": {
+    "px": {
+      "start": 42,
+      "min": 28,
+      "max": 58
+    },
+    "py": {
+      "start": 22,
+      "min": 10,
+      "max": 30
+    },
+    "porch": {
+      "start": 4,
+      "min": 2,
+      "max": 8
+    },
+    "hall": {
+      "start": 10,
+      "min": 6,
+      "max": 16,
+      "near": [
+        10.5,
+        2.5
+      ],
+      "what": "common size; hall square"
+    },
+    "dz": {
+      "start": 12,
+      "min": 7,
+      "max": 18
+    },
+    "eave": {
+      "start": 8,
+      "min": 4,
+      "max": 12
+    }
+  },
+  "points": {
+    "arch NE bottom": [
+      69.41,
+      30.76,
+      12.325
+    ],
+    "arch NE top": [
+      69.41,
+      30.76,
+      13.674
+    ],
+    "arch SE bottom": [
+      69.41,
+      0.13,
+      12.325
+    ],
+    "arch SE top": [
+      69.41,
+      0.13,
+      13.674
+    ],
+    "north 15 neck": [
+      64.833,
+      29.866,
+      11.462
+    ],
+    "north 14 neck": [
+      60.538,
+      29.866,
+      11.462
+    ],
+    "north 5 neck": [
+      21.886,
+      29.866,
+      11.462
+    ],
+    "north 4 neck": [
+      17.591,
+      29.866,
+      11.462
+    ],
+    "north 15 foot": [
+      64.833,
+      29.866,
+      1.885
+    ],
+    "south 15 neck": [
+      64.833,
+      1.023,
+      11.462
+    ],
+    "east 1 neck": [
+      68.517,
+      1.023,
+      11.462
+    ],
+    "east 2 neck": [
+      68.517,
+      4.709,
+      11.462
+    ],
+    "east 3 neck": [
+      68.517,
+      9.003,
+      11.462
+    ],
+    "east 4 neck": [
+      68.517,
+      13.298,
+      11.462
+    ],
+    "east 5 neck": [
+      68.517,
+      17.592,
+      11.462
+    ],
+    "east 6 neck": [
+      68.517,
+      21.886,
+      11.462
+    ],
+    "east 7 neck": [
+      68.517,
+      26.18,
+      11.462
+    ],
+    "east 8 neck": [
+      68.517,
+      29.866,
+      11.462
+    ],
+    "door foot south": [
+      12.62,
+      12.98,
+      2.583
+    ],
+    "door foot north": [
+      12.62,
+      17.9,
+      2.583
+    ],
+    "door head south": [
+      12.62,
+      12.98,
+      12.58
+    ],
+    "door head north": [
+      12.62,
+      17.9,
+      12.58
+    ],
+    "west room south corner foot": [
+      12.62,
+      5.842,
+      2.583
+    ],
+    "west front 7 neck": [
+      1.023,
+      26.18,
+      11.462
+    ],
+    "south 5 neck": [
+      21.886,
+      1.023,
+      11.462
+    ],
+    "south 4 neck": [
+      17.591,
+      1.023,
+      11.462
+    ],
+    "south 3 neck": [
+      13.296,
+      1.023,
+      11.462
+    ],
+    "porch corner eave": [
+      "px",
+      "py",
+      "eave"
+    ],
+    "hall-porch joint eave": [
+      "px + 0.42262*porch",
+      "py - 0.90631*porch",
+      "eave"
+    ],
+    "hall south corner eave": [
+      "px + 0.42262*porch + 0.42262*hall",
+      "py - 0.90631*porch - 0.90631*hall",
+      "eave"
+    ],
+    "porch far corner eave": [
+      "px - 0.90631*hall",
+      "py - 0.42262*hall",
+      "eave"
+    ],
+    "dome top": [
+      "px + 0.42262*porch + 0.21131*hall - 0.45315*hall",
+      "py - 0.90631*porch - 0.45315*hall - 0.21131*hall",
+      "dz"
+    ],
+    "porch corner foot": [
+      "px",
+      "py",
+      2.583
+    ],
+    "porch far corner foot": [
+      "px - 0.90631*hall",
+      "py - 0.42262*hall",
+      2.583
+    ]
+  },
+  "photos": {
+    "peytier_1830s": {
+      "size_px": [
+        1280,
+        756
+      ],
+      "px": {
+        "arch NE bottom": [
+          463,
+          311
+        ],
+        "arch NE top": [
+          463,
+          281
+        ],
+        "arch SE bottom": [
+          346,
+          399
+        ],
+        "arch SE top": [
+          344,
+          373
+        ],
+        "north 15 neck": [
+          581,
+          338
+        ],
+        "north 14 neck": [
+          697,
+          341
+        ],
+        "north 5 neck": [
+          1157,
+          429
+        ],
+        "north 4 neck": [
+          1219,
+          429
+        ],
+        "north 15 foot": [
+          593,
+          598
+        ],
+        "hall-porch joint eave": [
+          897,
+          446
+        ],
+        "porch corner eave": [
+          979,
+          440
+        ],
+        "porch far corner eave": [
+          1130,
+          446
+        ],
+        "dome top": [
+          878,
+          333
+        ]
+      }
+    },
+    "stuart_1751": {
+      "size_px": [
+        1280,
+        958
+      ],
+      "px": {
+        "east 1 neck": [
+          210,
+          300
+        ],
+        "east 2 neck": [
+          316,
+          300
+        ],
+        "east 3 neck": [
+          443,
+          300
+        ],
+        "east 4 neck": [
+          577,
+          300
+        ],
+        "east 5 neck": [
+          706,
+          300
+        ],
+        "east 6 neck": [
+          836,
+          300
+        ],
+        "east 7 neck": [
+          964,
+          300
+        ],
+        "east 8 neck": [
+          1073,
+          300
+        ],
+        "arch SE bottom": [
+          180,
+          278
+        ],
+        "arch SE top": [
+          180,
+          238
+        ],
+        "arch NE bottom": [
+          1110,
+          279
+        ],
+        "north 15 neck": [
+          1022,
+          326
+        ],
+        "south 15 neck": [
+          252,
+          319
+        ],
+        "hall-porch joint eave": [
+          705,
+          418
+        ],
+        "porch corner eave": [
+          835,
+          420
+        ],
+        "hall south corner eave": [
+          418,
+          419
+        ],
+        "dome top": [
+          573,
+          292
+        ]
+      }
+    },
+    "skene_1838": {
+      "size_px": [
+        800,
+        546
+      ],
+      "px": {
+        "door foot south": [
+          415,
+          455
+        ],
+        "door foot north": [
+          487,
+          455
+        ],
+        "door head south": [
+          417,
+          293
+        ],
+        "door head north": [
+          485,
+          292
+        ],
+        "west room south corner foot": [
+          299,
+          455
+        ],
+        "north 5 neck": [
+          731,
+          208
+        ],
+        "west front 7 neck": [
+          668,
+          320
+        ],
+        "south 5 neck": [
+          122,
+          288
+        ],
+        "south 4 neck": [
+          183,
+          298
+        ],
+        "south 3 neck": [
+          236,
+          312
+        ],
+        "porch far corner eave": [
+          160,
+          207
+        ],
+        "porch far corner foot": [
+          160,
+          470
+        ]
+      }
+    },
+    "dodwell_inside": {
+      "size_px": [
+        1280,
+        923
+      ],
+      "px": {
+        "door foot south": [
+          563,
+          568
+        ],
+        "door foot north": [
+          660,
+          566
+        ],
+        "door head south": [
+          562,
+          347
+        ],
+        "door head north": [
+          658,
+          347
+        ],
+        "west room south corner foot": [
+          398,
+          567
+        ],
+        "north 5 neck": [
+          968,
+          300
+        ],
+        "west front 7 neck": [
+          886,
+          398
+        ],
+        "porch corner eave": [
+          264,
+          92
+        ],
+        "porch corner foot": [
+          264,
+          665
+        ],
+        "porch far corner eave": [
+          355,
+          308
+        ],
+        "porch far corner foot": [
+          355,
+          572
+        ]
+      }
+    }
+  },
+  "check": [
+    "peytier_1830s"
+  ],
+  "note": "The small mosque measured from two views drawn by hand; the temple points are Penrose's measured sizes. Hidden corners (behind columns in the 1751 view) are read to about 15 px."
+}

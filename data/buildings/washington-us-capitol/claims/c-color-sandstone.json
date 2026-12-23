@@ -1,0 +1,16 @@
+{
+  "id": "c-color-sandstone",
+  "attribute": "color.early_walls",
+  "value": "#d9cfb8",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "birch_1800",
+    "munger_1814"
+  ],
+  "locator": null,
+  "method": "Pale buff sandstone in the watercolors; the walls were painted white from 1819.",
+  "derived_from": [],
+  "note": ""
+}

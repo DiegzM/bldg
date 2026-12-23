@@ -1,0 +1,87 @@
+{
+  "id": "attic-side-middle-north-windows",
+  "name": "Side range attic, north: windows",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          149.0,
+          125.2
+        ],
+        "b": [
+          133.6,
+          125.2
+        ],
+        "openings": [
+          {
+            "at": 13.1,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 9.42,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 5.74,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 2.06,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          }
+        ]
+      }
+    ],
+    "deep": 0.25,
+    "tone": "#4a4a45",
+    "frame": 0.09
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle"
+  ],
+  "replaces": null,
+  "note": ""
+}

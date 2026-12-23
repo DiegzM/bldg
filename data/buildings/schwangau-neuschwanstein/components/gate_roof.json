@@ -1,0 +1,56 @@
+{
+  "id": "gate_roof",
+  "name": "Gatehouse: roof of the middle block",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        68.85,
+        -5.5
+      ],
+      [
+        75.75,
+        -5.5
+      ],
+      [
+        75.75,
+        2.9
+      ],
+      [
+        68.85,
+        2.9
+      ]
+    ],
+    "ridge": [
+      [
+        68.85,
+        -1.3
+      ],
+      [
+        75.75,
+        -1.3
+      ]
+    ],
+    "z": 9.0,
+    "top": 13.9,
+    "over": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-fin-roof",
+    "c-col-roof"
+  ]
+}

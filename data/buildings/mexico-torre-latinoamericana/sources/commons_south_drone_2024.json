@@ -1,0 +1,44 @@
+{
+  "id": "commons_south_drone_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Torre_Latinoamericana_hacia_el_norte.jpg",
+  "title": "Commons: drone view from the south, June 2024",
+  "kind": "photo",
+  "note": "Straight on to the south side; storeys, crown, signs and mast can all be measured.",
+  "date": "2024-06-14",
+  "date_basis": "date taken, on the file page",
+  "author": "ProtoplasmaKid",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3e8e6aee844fddb11f20726a1e0f45c574b30b85c8c1d6a7f35104e0d7035dd0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.432359,
+    "lon": -99.140836,
+    "heading_deg": 8,
+    "shows": "south side, crown, mast",
+    "approximate": true,
+    "model": {
+      "at": [
+        17.672,
+        -149.325,
+        83.183
+      ],
+      "look": [
+        18.378,
+        7.443,
+        111.832
+      ],
+      "fov": 40.453,
+      "size_px": [
+        1280,
+        2276
+      ],
+      "residual_px": 5.3,
+      "quality": "rough"
+    }
+  }
+}

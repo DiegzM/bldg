@@ -1,0 +1,25 @@
+{
+  "id": "serra_altar_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Fr._Serra_Church,_Mission_San_Juan_Capistrano.jpg",
+  "title": "Serra chapel altar photo: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "42dc569469fa243ddceabebb0054c6b033619bf0d861380bbcdabaab1461a12d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 6,
+    "shows": "gilded altarpiece, side altars in green marbling, rail",
+    "approximate": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-sj-1666",
+  "attribute": "cenotaph.shah_jahan",
+  "value": "added west of the center after his death on 31 January 1666",
+  "valid_from": 1666,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_taj"
+  ],
+  "locator": "interior section",
+  "method": null,
+  "derived_from": [],
+  "note": "the only thing off the center line"
+}

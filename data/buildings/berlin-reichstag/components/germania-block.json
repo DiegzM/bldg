@@ -1,0 +1,64 @@
+{
+ "id": "germania-block",
+ "name": "Pedestal of the riding group",
+ "generator": "brt_turrets",
+ "params": {
+  "items": [
+   [
+    0,
+    -46.2,
+    2.3,
+    2.6,
+    [
+     [
+      1.15,
+      29.5
+     ],
+     [
+      1.15,
+      32.6
+     ],
+     [
+      1.0,
+      32.8
+     ],
+     [
+      1.0,
+      34.4
+     ],
+     [
+      1.1,
+      34.5
+     ],
+     [
+      1.1,
+      34.9
+     ]
+    ]
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1954,
+ "claims": [
+  "c-germania",
+  "c-opened-1894",
+  "c-dome-removed",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

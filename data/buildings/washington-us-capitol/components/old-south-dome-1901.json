@@ -1,0 +1,58 @@
+{
+  "id": "old-south-dome-1901",
+  "name": "Low copper dome on the south (old House) wing",
+  "generator": "uscap_shell",
+  "params": {
+    "line": [
+      [
+        10.7,
+        20.0
+      ],
+      [
+        10.6,
+        20.3
+      ],
+      [
+        10.0,
+        21.1
+      ],
+      [
+        8.9,
+        21.95
+      ],
+      [
+        7.4,
+        22.65
+      ],
+      [
+        5.6,
+        23.2
+      ],
+      [
+        3.4,
+        23.6
+      ]
+    ],
+    "n": 48,
+    "seams": 24,
+    "seam": 0.06
+  },
+  "position": [
+    0,
+    -38.6,
+    0
+  ],
+  "valid_from": 1901,
+  "claims": [
+    "c-small-domes-1901",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": "old-south-dome",
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  }
+}

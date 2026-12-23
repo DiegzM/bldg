@@ -1,0 +1,101 @@
+{
+  "id": "s7-body",
+  "name": "Stage VII, the pyramid",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -29.7,
+        -35,
+        26.8,
+        33.1
+      ],
+      "z0": 2.3,
+      "foot": 0.33,
+      "tiers": [
+        {
+          "h": 6.7,
+          "lean": [
+            1.795,
+            1.795,
+            1.795,
+            1.795
+          ],
+          "ledge": [
+            1.706,
+            1.74,
+            1.673,
+            1.74
+          ]
+        },
+        {
+          "h": 6.7,
+          "lean": [
+            1.795,
+            1.795,
+            1.795,
+            1.795
+          ],
+          "ledge": [
+            1.706,
+            1.74,
+            1.673,
+            1.74
+          ]
+        },
+        {
+          "h": 6.7,
+          "lean": [
+            1.795,
+            1.795,
+            1.795,
+            1.795
+          ],
+          "ledge": [
+            1.706,
+            1.74,
+            1.673,
+            1.74
+          ]
+        },
+        {
+          "h": 6.7,
+          "lean": [
+            1.795,
+            1.795,
+            1.795,
+            1.795
+          ],
+          "ledge": [
+            1.706,
+            1.74,
+            1.673,
+            1.74
+          ]
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1502,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage7-date",
+    "c-plan-7",
+    "c-recon-vi-vii",
+    "c-tiers",
+    "c-level-not-tilted",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

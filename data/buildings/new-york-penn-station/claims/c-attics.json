@@ -1,0 +1,16 @@
+{
+  "id": "c-attics",
+  "attribute": "sides.heights",
+  "value": "cornice 14.2, attic over the side entrances 21.7 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_section",
+    "mono_elev"
+  ],
+  "locator": "plate 302, levels El. 383.75 and 386.92",
+  "method": "Scaled from the section with its written levels",
+  "derived_from": [],
+  "note": ""
+}

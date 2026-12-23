@@ -1,0 +1,16 @@
+{
+  "id": "c-columns-place",
+  "attribute": "columns.spacing_m",
+  "value": "3.175 apart, first at 5.8 from the west wall, 6.1 high",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_nave_2024",
+    "fl_nave_2019"
+  ],
+  "locator": null,
+  "method": "solved from two 2024 photos (solves/inside.json) with the outside sizes; a 2019 photo held back agrees within a median 0.28 m",
+  "derived_from": [],
+  "note": ""
+}

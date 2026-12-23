@@ -1,0 +1,67 @@
+{
+  "id": "rotunda-gallery-cornice",
+  "name": "Cornice under the inner dome",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            15.0,
+            37.0
+          ],
+          [
+            14.4,
+            37.0
+          ],
+          [
+            14.4,
+            37.6
+          ],
+          [
+            14.5,
+            37.65
+          ],
+          [
+            14.5,
+            38.3
+          ],
+          [
+            14.2,
+            38.5
+          ],
+          [
+            13.85,
+            38.7
+          ],
+          [
+            13.85,
+            39.0
+          ],
+          [
+            13.75,
+            39.1
+          ],
+          [
+            15.2,
+            39.15
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1864,
+  "claims": [
+    "c-inner-dome",
+    "c-iron-dome",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "bridge_2011",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_from_Marienbrücke,_2011_May.jpg",
+  "title": "The castle from the Marienbrücke, May 2011",
+  "kind": "photo",
+  "note": "South side during the last years of the facade repairs.",
+  "date": "2011-05-02",
+  "date_basis": "EXIF data of the file",
+  "author": "Simo Räsänen and Tauno Räsänen",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.554949,
+    "lon": 10.749452,
+    "heading_deg": 350,
+    "shows": "whole south side",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "a7390d0dfca688da7494808c4615b60360578db803f906681bba48dee02a0629",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

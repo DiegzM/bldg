@@ -1,0 +1,17 @@
+{
+  "id": "c-drum-levels",
+  "attribute": "rotunda.outer_cornices",
+  "value": "cornice tops 12.14, 22.12 and 30.57 above the floor; heights 0.8, 1.0 and 1.15; they stand out 0.7, 1.0 and 1.0",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_front",
+    "desgodetz_front",
+    "fpir_cross"
+  ],
+  "locator": "54:4, 99 and 136:10 palmi; projections in Paris feet on Desgodetz plate III",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-gold",
+  "attribute": "color.apse_gold",
+  "value": "#b88f3a",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "gold ground of the half dome; the shaded part samples #715828",
+  "derived_from": [],
+  "note": ""
+}

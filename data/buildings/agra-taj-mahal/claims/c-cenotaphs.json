@@ -1,0 +1,16 @@
+{
+  "id": "c-cenotaphs",
+  "attribute": "cenotaphs.size",
+  "value": "Mumtaz Mahal in the exact middle, Shah Jahan 2.55 m west and larger",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "va_plan",
+    "wp_taj"
+  ],
+  "locator": null,
+  "method": "scaled off the plan; heights by eye from interior photographs",
+  "derived_from": [],
+  "note": ""
+}

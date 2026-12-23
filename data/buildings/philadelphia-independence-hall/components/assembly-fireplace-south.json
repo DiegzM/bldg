@@ -1,0 +1,38 @@
+{
+ "id": "assembly-fireplace-south",
+ "name": "Fireplace, south",
+ "generator": "ihall_fireplace",
+ "params": {
+  "a": [
+   31.43,
+   12.95
+  ],
+  "b": [
+   31.43,
+   0.66
+  ],
+  "at": 8.9,
+  "z0": 0.78,
+  "w": 1.5,
+  "h": 1.25,
+  "wide": 2.3,
+  "tall": 1.68,
+  "out": 0.1,
+  "marble": "#c9c5bb"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1964,
+ "valid_to": null,
+ "claims": [
+  "c-assembly-east",
+  "c-color-marble",
+  "c-color-room"
+ ],
+ "color": {
+  "claim": "c-color-room"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bell-turret-bell",
+ "name": "Bell of the clock",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 14.6,
+  "y": 2.6,
+  "stages": [
+   {
+    "kind": "bell",
+    "r": 0.36,
+    "z0": 16.6,
+    "z1": 17.4,
+    "beam": 0.75
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1754,
+ "valid_to": 1828,
+ "claims": [
+  "c-bell-turret",
+  "c-color-metal"
+ ],
+ "color": {
+  "claim": "c-color-metal"
+ }
+}

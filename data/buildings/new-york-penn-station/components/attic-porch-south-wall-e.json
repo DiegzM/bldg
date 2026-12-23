@@ -1,0 +1,43 @@
+{
+  "id": "attic-porch-south-wall-e",
+  "name": "Attic over the side entrance, south: wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      131.0,
+      1.0
+    ],
+    "b": [
+      131.0,
+      14.0
+    ],
+    "z0": 14.1,
+    "z1": 19.38,
+    "t": 0.5,
+    "openings": [],
+    "back": false
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,68 @@
+{
+  "id": "frame-gables-1907",
+  "name": "Steel frame going up, roof",
+  "generator": "pnyc_girders",
+  "params": {
+    "runs": [
+      [
+        98.3,
+        15.0,
+        132.2,
+        15.0
+      ],
+      [
+        98.3,
+        36.8,
+        132.2,
+        36.8
+      ],
+      [
+        98.3,
+        50.2,
+        132.2,
+        50.2
+      ],
+      [
+        98.3,
+        77.4,
+        132.2,
+        77.4
+      ],
+      [
+        98.3,
+        90.9,
+        132.2,
+        90.9
+      ],
+      [
+        98.3,
+        112.6,
+        132.2,
+        112.6
+      ]
+    ],
+    "z": 44.0,
+    "h": 3.6,
+    "wide": 0.5,
+    "panel": 3.4
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1907,
+  "valid_to": 1909,
+  "claims": [
+    "c-lantern",
+    "c-steel-date",
+    "c-stone-date",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

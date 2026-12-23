@@ -1,0 +1,15 @@
+{
+  "id": "wiki_west_wing",
+  "url": "https://en.wikipedia.org/wiki/West_Wing",
+  "title": "Wikipedia: West Wing",
+  "kind": "text",
+  "note": "1902, 1909, 1929, 1930, 1934 changes",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "b25d7adcf21ccc07671c4ddea4cb4e70cd12c3f3d9cec81e3084bdb1ecbe1b2e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-qibla-2",
+  "attribute": "qibla.second",
+  "value": "wall broken through in 962; its line is today the row of big piers 66.8 m from the court front, 1.66 m thick as rebuilt",
+  "valid_from": 833,
+  "valid_to": 962,
+  "level": "inferred",
+  "sources": [
+    "fernandez_puertas_2000",
+    "mae_plan_1868",
+    "osm_mosque"
+  ],
+  "locator": null,
+  "method": "measured length 24.46 m from the first qibla wall; the piers are at the same place on both plans",
+  "derived_from": [],
+  "note": ""
+}

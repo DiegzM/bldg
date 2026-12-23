@@ -1,0 +1,25 @@
+{
+  "id": "chs_5851",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_the_large_courtyard_at_Mission_San_Juan_Capistrano,_Orange_County,_ca.1900_(CHS-5851).jpg",
+  "title": "CHS photo 5851: large patio from the west",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e40dbedbf89cdefa662e53106e124864e953ddd88db02d70c0892b5383821af7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 119,
+    "shows": "north arcade broken at its west end, chapel, stone church",
+    "approximate": true
+  }
+}

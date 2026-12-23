@@ -1,0 +1,41 @@
+{
+ "id": "east-link-first-roof",
+ "name": "Link to the first east terrace, flat roof",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    51.7,
+    4.4
+   ],
+   [
+    60.21,
+    4.4
+   ],
+   [
+    60.21,
+    14.388
+   ],
+   [
+    51.7,
+    14.388
+   ]
+  ],
+  "z0": 3.1,
+  "z1": 3.94
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1866,
+ "claims": [
+  "c-east-terrace-1807",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

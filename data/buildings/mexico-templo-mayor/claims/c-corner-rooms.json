@@ -1,0 +1,15 @@
+{
+  "id": "c-corner-rooms",
+  "attribute": "platform.corner rooms",
+  "value": "rooms at the north-west and south-west corners",
+  "valid_from": 1454,
+  "valid_to": 1522,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "Measured on Stage IVb (15 m long, L-shaped). For Stages VI and VII they follow fig. 79; the paving of Stage VI keeps no trace, and the authors doubt them after Stage V.",
+  "derived_from": [],
+  "note": ""
+}

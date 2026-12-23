@@ -1,0 +1,17 @@
+{
+  "id": "c-salazar",
+  "attribute": "chapel.salazar",
+  "value": "eight-sided domed chapel and treasury (Santa Teresa) by Francisco Hurtado Izquierdo for Cardinal Salazar, begun 1697, tomb in it 1709",
+  "valid_from": 1697,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "artencordoba_teresa",
+    "chapter_teresa",
+    "mae_plan_1868"
+  ],
+  "locator": "opening paragraphs",
+  "method": null,
+  "derived_from": [],
+  "note": "Outside wall to 20.1 m, tile roof to 24.9 m, stone spike to 29.6 m (photo solve, about 0.8 m)."
+}

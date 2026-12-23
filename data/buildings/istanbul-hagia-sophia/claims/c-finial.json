@@ -1,0 +1,16 @@
+{
+  "id": "c-finial",
+  "attribute": "dome.finial",
+  "value": "gilded finial, tip 63.5 m above the floor",
+  "valid_from": 1577,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009",
+    "wikipedia_en"
+  ],
+  "locator": "fig 1.5; Wikipedia dates the crescent to Sinan's works",
+  "method": "read off the printed survey section by the meter marks on its own frame, good to about 0.15 m",
+  "derived_from": [],
+  "note": ""
+}

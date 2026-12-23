@@ -1,0 +1,22 @@
+{
+  "id": "west_1982",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_berlin_1982.jpg",
+  "title": "West front in 1982",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Blackened stone, no dome, glass walls behind the portico.",
+  "date": "1982",
+  "date_basis": "file entry",
+  "view": {
+    "lat": 52.5186,
+    "lon": 13.372,
+    "heading_deg": 90,
+    "shows": "west front",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "4771285626631783e4c603730bf0dff4db44be20e0f3bdae40ad0a92b0ab08e2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

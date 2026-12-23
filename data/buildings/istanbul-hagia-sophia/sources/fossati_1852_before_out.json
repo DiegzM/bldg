@@ -1,0 +1,25 @@
+{
+  "id": "fossati_1852_before_out",
+  "url": "https://www.loc.gov/item/2004666279/",
+  "title": "South-west side before the repairs, plate of 1852",
+  "kind": "drawing",
+  "note": "Plain pale walls; the outer blocks on the buttress towers have small pitched roofs, no round tops; sloping props lean on the dome.",
+  "date": "1852",
+  "date_basis": "printed date of the book",
+  "author": "Gaspare Fossati, lithograph by Louis Haghe",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0068,
+    "lon": 28.9789,
+    "heading_deg": 20,
+    "shows": "south-west side before 1847",
+    "approximate": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "habs_1d_3",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_CAMPANARIO_AND_SOUTH_WALL_OF_PADRES_HOME_-_Mission_San_Juan_Capistrano,_Padre%27s_Campanerio,_Olive_HABS_CAL,30-SAJUC,1D-3.tif",
+  "title": "HABS photo 1D-3: bell wall and south wall of the padres house",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "976a14a487a6825a094c0bb4fef4dc55fa4bed3fb5c96bb18f2c8fc61abd3980",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 331,
+    "shows": "plaster off the bricks, false front, arches",
+    "approximate": true
+  }
+}

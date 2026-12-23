@@ -1,0 +1,53 @@
+{
+ "id": "wing-d-urns-ne",
+ "name": "Stone candelabra, north-east",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    22.6,
+    0.3,
+    28.93,
+    2.2
+   ],
+   [
+    16.6,
+    0.3,
+    28.93,
+    2.2
+   ],
+   [
+    10.6,
+    0.3,
+    28.93,
+    2.2
+   ],
+   [
+    4.7,
+    0.3,
+    28.93,
+    2.2
+   ]
+  ],
+  "kind": "spire"
+ },
+ "position": [
+  -19.4,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1892,
+ "valid_to": 1945,
+ "claims": [
+  "c-attic",
+  "c-built",
+  "c-battle-1945",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

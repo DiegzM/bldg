@@ -1,0 +1,15 @@
+{
+  "id": "c-color-bronze",
+  "attribute": "color.buddha",
+  "value": "#3f4038",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "temple_page"
+  ],
+  "locator": null,
+  "method": "dark bronze, by eye",
+  "derived_from": [],
+  "note": ""
+}

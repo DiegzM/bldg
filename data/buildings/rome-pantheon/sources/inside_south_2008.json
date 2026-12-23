@@ -1,0 +1,25 @@
+{
+  "id": "inside_south_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_innen.JPG",
+  "title": "Inside, towards the apse, 2008",
+  "kind": "photo",
+  "note": "Apse with its gold half dome, high altar, dark choir stalls, icon, two shrines with statues, floor.",
+  "date": "2008-08-12",
+  "date_basis": "date on the page",
+  "author": "Benreis",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "be3af3b12aa0d4339d861c8f93484867f92b1c9e7719072bb1fc56fabd7b8bdc",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89862,
+    "lon": 12.47683,
+    "heading_deg": 176,
+    "shows": "inside: apse",
+    "approximate": true
+  }
+}

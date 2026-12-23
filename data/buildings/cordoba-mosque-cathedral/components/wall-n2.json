@@ -1,0 +1,46 @@
+{
+  "id": "wall-n2",
+  "name": "North wall of the courtyard, middle",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      37.9,
+      60.6
+    ],
+    "b": [
+      7,
+      60.6
+    ],
+    "z0": -3,
+    "z1": 10.6,
+    "t": 1.5,
+    "buttress": [
+      {
+        "at": 15.9,
+        "w": 2.2,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": []
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": null,
+  "claims": [
+    "c-court-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

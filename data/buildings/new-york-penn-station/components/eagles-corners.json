@@ -1,0 +1,42 @@
+{
+  "id": "eagles-corners",
+  "name": "Stone eagles on the front corners",
+  "generator": "pnyc_eagles",
+  "params": {
+    "items": [
+      [
+        237.0,
+        1.2,
+        14.89,
+        2.3,
+        90
+      ],
+      [
+        237.0,
+        126.4,
+        14.89,
+        2.3,
+        90
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-sculpture",
+    "c-stone-date",
+    "c-gone-sculpture",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,13 @@
+{
+  "id": "wiki_de",
+  "url": "https://de.wikipedia.org/wiki/Reichstagsgeb%C3%A4ude",
+  "title": "German Wikipedia: Reichstagsgebäude",
+  "kind": "text",
+  "status": "ok",
+  "note": "Dates and sizes with references; dome blown up 22 November 1954; details of the 1999 dome.",
+  "fail_count": 0,
+  "sha256": "9514634935a0bb9366ad8d31e5dbfb2296806dc0d6bc5855e7e69eec7faa4d33",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "foundation",
+  "name": "Foundations and floor",
+  "generator": "colos_band",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bands": [
+      {
+        "bays": [
+          53,
+          124
+        ],
+        "line": [
+          [
+            0,
+            -0.004
+          ],
+          [
+            46,
+            -0.004
+          ],
+          [
+            52.29,
+            -0.58
+          ],
+          [
+            52.29,
+            -6.1
+          ],
+          [
+            0,
+            -6.1
+          ]
+        ],
+        "caps": false
+      },
+      {
+        "bays": [
+          45,
+          52
+        ],
+        "line": [
+          [
+            13.52,
+            -0.004
+          ],
+          [
+            46,
+            -0.004
+          ],
+          [
+            52.29,
+            -0.58
+          ],
+          [
+            52.29,
+            -6.1
+          ],
+          [
+            13.52,
+            -6.1
+          ],
+          [
+            13.52,
+            -0.004
+          ]
+        ],
+        "caps": false
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "claims": [
+    "c-plan",
+    "c-fin-paving",
+    "c-col-paving"
+  ],
+  "finish": {
+    "claim": "c-fin-paving"
+  },
+  "color": {
+    "claim": "c-col-paving"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c-foundations",
+  "attribute": "foundations",
+  "value": "walls carried down below the ground on all sides",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Drawn 2 to 3 m deep so that the ground always meets a wall; the real cellar and piles are not drawn.",
+  "derived_from": [],
+  "note": ""
+}

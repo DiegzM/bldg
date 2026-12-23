@@ -1,0 +1,16 @@
+{
+  "id": "c-col-copper",
+  "attribute": "color.copper",
+  "value": "#74897f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "court_east_gable",
+    "aerial_nw"
+  ],
+  "locator": null,
+  "method": "Greenish cones and the roof of the Knights House, between shaded and sunlit patches.",
+  "derived_from": [],
+  "note": ""
+}

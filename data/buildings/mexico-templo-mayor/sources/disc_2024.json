@@ -1,0 +1,25 @@
+{
+  "id": "disc_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Stone_of_Coyolxauhqui_-_Templo_Mayor_-_Mexico_2024.jpg",
+  "title": "Coyolxauhqui stone in 2024: on the platform",
+  "kind": "photo",
+  "note": "The disc on its low step, the platform and the stair stubs behind.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "40c06ff2a754cd4ca5397ff229efb5a378cc83c0d0c1ae185c2714210bfb209e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43482,
+    "lon": -99.13182,
+    "heading_deg": 85,
+    "shows": "the disc from the west",
+    "approximate": true
+  }
+}

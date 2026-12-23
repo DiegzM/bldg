@@ -1,0 +1,16 @@
+{
+  "id": "c-choir-screen",
+  "attribute": "choir.screen",
+  "value": "carved stone screen between the choir piers, first half of the 1300s",
+  "level": "documented",
+  "valid_from": 1330,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia",
+    "monographie_1853"
+  ],
+  "locator": "plates 63 to 72",
+  "method": null,
+  "derived_from": [],
+  "note": "Today only the north and south stretches remain. Reliefs are drawn plain."
+}

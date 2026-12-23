@@ -1,0 +1,81 @@
+{
+  "id": "buttress-feet-inside",
+  "name": "Buttress piers, outer face, inner face",
+  "generator": "hsoph_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          18.72,
+          36.52
+        ],
+        [
+          11.18,
+          36.52
+        ]
+      ],
+      [
+        [
+          -11.18,
+          36.52
+        ],
+        [
+          -18.72,
+          36.52
+        ]
+      ],
+      [
+        [
+          11.18,
+          -36.52
+        ],
+        [
+          18.72,
+          -36.52
+        ]
+      ],
+      [
+        [
+          -18.72,
+          -36.52
+        ],
+        [
+          -11.18,
+          -36.52
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 21.1,
+    "thickness": 0.6,
+    "rows": [
+      {
+        "at": [
+          3.77
+        ],
+        "sill": 0,
+        "head": 3.6,
+        "width": 2.1,
+        "kind": "door",
+        "flat": true,
+        "frame": 0.25,
+        "color": "#6a5230"
+      }
+    ],
+    "part": "core"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "claims": [
+    "c-buttress-towers",
+    "c-fin-plaster"
+  ]
+}

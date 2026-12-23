@@ -1,0 +1,59 @@
+{
+  "id": "red-temple-s-porch-ruin",
+  "name": "South Red Temple, porch walls and round altar base, as found",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -14.2,
+          45.02,
+          -9.88,
+          45.62
+        ],
+        "z0": -4.0,
+        "z1": 0.5
+      },
+      {
+        "rect": [
+          -14.2,
+          49.58,
+          -9.88,
+          50.18
+        ],
+        "z0": -4.0,
+        "z1": 0.5
+      },
+      {
+        "rect": [
+          -13.05,
+          47.1,
+          -12.05,
+          48.1
+        ],
+        "z0": -4.0,
+        "z1": -0.25
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-red-temple-s",
+    "c-stage6-date",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "rotation_deg": 180,
+  "replaces": "red-temple-s-porch"
+}

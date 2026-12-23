@@ -1,0 +1,118 @@
+{
+ "id": "gate-wing-w-5",
+ "name": "Arcade beside the great gate, west, part 5",
+ "generator": "tajm_front",
+ "params": {
+  "strips": [
+   {
+    "y": 0,
+    "u0": 0,
+    "u1": 23.9,
+    "z0": -3.5,
+    "z1": 3.9,
+    "top": 4.5,
+    "arches": [
+     {
+      "at": 2.9875,
+      "w": 4.1825,
+      "sill": -0.5,
+      "spring": 1.4,
+      "apex": 2.6,
+      "depth": 4.2,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "lobes": 7,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d"
+     },
+     {
+      "at": 8.9625,
+      "w": 4.1825,
+      "sill": -0.5,
+      "spring": 1.4,
+      "apex": 2.6,
+      "depth": 4.2,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "lobes": 7,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d"
+     },
+     {
+      "at": 14.9375,
+      "w": 4.1825,
+      "sill": -0.5,
+      "spring": 1.4,
+      "apex": 2.6,
+      "depth": 4.2,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "lobes": 7,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d"
+     },
+     {
+      "at": 20.9125,
+      "w": 4.1825,
+      "sill": -0.5,
+      "spring": 1.4,
+      "apex": 2.6,
+      "depth": 4.2,
+      "flat": true,
+      "m": 1,
+      "n": 6,
+      "lobes": 7,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d"
+     }
+    ],
+    "moldings": [
+     [
+      3.1000000000000005,
+      3.5000000000000004,
+      0.35
+     ]
+    ]
+   }
+  ],
+  "tones": {
+   "band": "#e0d8d2",
+   "ink": "#e0d8d2",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#3a3a38",
+   "ground": "+#e0d8d2",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#e0d8d2",
+   "dark": "#1d1512",
+   "bars": "#966753",
+   "net": "+#a5695a",
+   "rim": "#e0d8d2",
+   "line": "#e0d8d2"
+  }
+ },
+ "position": [
+  -117.1,
+  -352,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-gate",
+  "c-walls",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 180,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

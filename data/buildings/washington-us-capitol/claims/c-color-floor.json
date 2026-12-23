@@ -1,0 +1,16 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.rotunda_floor",
+  "value": "#9a8573",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "rotunda_2024",
+    "aoc_rotunda"
+  ],
+  "locator": null,
+  "method": "Brown-grey Seneca sandstone, polished; white marble disc in the middle.",
+  "derived_from": [],
+  "note": ""
+}

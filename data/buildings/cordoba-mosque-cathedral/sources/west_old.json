@@ -1,0 +1,24 @@
+{
+  "id": "west_old",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba-_exterior_de_la_catedral_(Se%C3%B1an_y_Gonzalez).jpg",
+  "title": "West side, about 1900",
+  "kind": "photo",
+  "status": "ok",
+  "note": "West wall before the gates were restored; terrace, steps and the south-west corner with its arches.",
+  "date": "1885/1915",
+  "date_basis": "file page: end of the 19th or start of the 20th century",
+  "author": "Señán y González",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.877743,
+    "lon": -4.77993,
+    "heading_deg": 7.1,
+    "shows": "west wall and corner from the south-west",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "ca7e172721bc69e809efb875b2c9801a0d09577638ee6ad69f4b0cff973f094f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

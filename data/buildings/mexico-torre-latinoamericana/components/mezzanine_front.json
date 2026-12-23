@@ -1,0 +1,81 @@
+{
+  "id": "mezzanine_front",
+  "name": "Tall windows over the shops",
+  "generator": "tall_glazing",
+  "params": {
+    "runs": [
+      [
+        [
+          0,
+          33.5
+        ],
+        [
+          0,
+          19.2
+        ]
+      ],
+      [
+        [
+          0,
+          19.2
+        ],
+        [
+          3.64,
+          19.2
+        ]
+      ],
+      [
+        [
+          3.64,
+          14.2
+        ],
+        [
+          0,
+          14.2
+        ]
+      ],
+      [
+        [
+          0,
+          14.2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          33.55,
+          33.5
+        ],
+        [
+          0,
+          33.5
+        ]
+      ]
+    ],
+    "foot": 4.6,
+    "top": 10.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-mezzanine",
+    "c-mezzanine-size",
+    "c-front-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

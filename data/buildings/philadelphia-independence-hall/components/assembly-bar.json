@@ -1,0 +1,54 @@
+{
+ "id": "assembly-bar",
+ "name": "Bar across the Assembly Room",
+ "generator": "ihall_guard",
+ "params": {
+  "runs": [
+   [
+    22.97,
+    0.8,
+    22.97,
+    6.1,
+    0.78
+   ],
+   [
+    22.97,
+    7.47,
+    22.97,
+    12.8,
+    0.78
+   ],
+   [
+    23.1,
+    6.1,
+    23.68,
+    6.1,
+    0.84
+   ],
+   [
+    23.1,
+    7.47,
+    23.68,
+    7.47,
+    0.84
+   ]
+  ],
+  "height": 1.0,
+  "step": 0.2
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1965,
+ "valid_to": null,
+ "claims": [
+  "c-assembly-bar",
+  "c-assembly-room",
+  "c-color-room"
+ ],
+ "color": {
+  "claim": "c-color-room"
+ }
+}

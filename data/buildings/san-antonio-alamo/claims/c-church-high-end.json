@@ -1,0 +1,15 @@
+{
+  "id": "c-church-high-end",
+  "attribute": "church.high_walls",
+  "value": "transept and altar walls about 2.1 m higher than the nave walls",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_roof"
+  ],
+  "locator": "pages 131 and 140",
+  "method": null,
+  "derived_from": [],
+  "note": "The HABS sheet draws the old walls lower; Ivey relies on the plan of 1810 and Everett's drawing of 1847."
+}

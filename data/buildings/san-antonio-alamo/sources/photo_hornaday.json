@@ -1,0 +1,24 @@
+{
+  "id": "photo_hornaday",
+  "url": "https://commons.wikimedia.org/wiki/File:Hornaday_1975_070_0135_(15314109823).jpg",
+  "title": "Church front, about 1925",
+  "kind": "photo",
+  "note": "from the south-west",
+  "date": "1920/1939",
+  "date_basis": "clothes and street; not dated on the page",
+  "publisher": "Texas State Archives; Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0f3c40e98c0839e5db237ee40ce1296818adbb9d94cc8f068d7fc8bb40642d50",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4255,
+    "lon": -98.48645,
+    "heading_deg": 70,
+    "shows": "west front and south side of the tower",
+    "approximate": true
+  }
+}

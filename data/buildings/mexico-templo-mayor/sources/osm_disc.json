@@ -1,0 +1,15 @@
+{
+  "id": "osm_disc",
+  "url": "https://www.openstreetmap.org/way/1423779942",
+  "title": "OpenStreetMap: place of the Coyolxauhqui stone",
+  "kind": "map",
+  "note": "A second known point for the pin.",
+  "publisher": "OpenStreetMap contributors",
+  "archive_url": null,
+  "sha256": "224b5d011f166ce97abb769b1bfbd018aee5305c1b0eed9e93ab4cd23ff1228b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

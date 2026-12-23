@@ -1,0 +1,19 @@
+{
+  "id": "c-spire-1859-sizes",
+  "attribute": "spire.storeys",
+  "value": "octagon about 7 m across at the ridge; open storeys from 47 to 54 and 54 to 61 m; needle to 88.5 m, cross and cock to 94 m over the nave floor",
+  "level": "inferred",
+  "valid_from": 1859,
+  "valid_to": null,
+  "sources": [
+    "loc_south",
+    "loc_apse",
+    "vld_fleche",
+    "fr_wikipedia",
+    "fl_west_2025"
+  ],
+  "locator": null,
+  "method": "scaled on the postcards between the ridge at 44 m and the tip at 94 m over the floor (96 m from the old ground)",
+  "derived_from": [],
+  "note": ""
+}

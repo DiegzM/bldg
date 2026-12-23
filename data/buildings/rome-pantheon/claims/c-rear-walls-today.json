@@ -1,0 +1,20 @@
+{
+  "id": "c-rear-walls-today",
+  "attribute": "south.rear_walls_today",
+  "value": "the end walls of the rear rooms were made good in modern brick with a gray coping, top about 17 above the floor; the west one has one low window 2.5 wide and 1.7 high (11.3 to 13.0 above the floor) at y = -30 close under a big round brick arch about 9 across, with a second arch over a half-round window 2.2 wide, 4.9 to 6.0 above the floor; the east one two taller windows 2.5 wide, 8.0 to 11.3, at y = -30 and -21, each under a brick arch; the back wall is closed brick with a large round-headed niche 8.9 wide (crown about 10) in the middle and to the west of it square and round-headed niches 1.5 to 2.5 wide; a stretch of carved marble frieze and cornice is set along the top east of the middle. The brick of the arches is lighter (#b98a68)",
+  "level": "inferred",
+  "valid_from": 1885,
+  "valid_to": null,
+  "sources": [
+    "west_2025",
+    "southwest_2008",
+    "east_2004",
+    "south_2025",
+    "back_niche_2008",
+    "fpir_rear"
+  ],
+  "locator": null,
+  "method": "height from the west photo, whose camera is only a rough fit (about 2 m either way); F. Piranesi drew the broken walls to 15.2 in 1790; the year is taken from the clearing of the houses in the 1880s",
+  "derived_from": [],
+  "note": ""
+}

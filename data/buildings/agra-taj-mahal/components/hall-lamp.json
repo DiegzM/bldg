@@ -1,0 +1,30 @@
+{
+ "id": "hall-lamp",
+ "name": "Bronze lamp over the tombs",
+ "generator": "tajm_lamp",
+ "params": {
+  "z_top": 31.78,
+  "z": 12.75,
+  "r": 0.45,
+  "metal": "#6b5a3c"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1908,
+ "valid_to": null,
+ "claims": [
+  "c-lamp",
+  "c-hall",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

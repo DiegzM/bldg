@@ -1,0 +1,59 @@
+{
+  "id": "figures-ancient",
+  "name": "Statues in the shrines, ancient",
+  "generator": "panth_fills",
+  "params": {
+    "r": 21.78,
+    "z": 2.2,
+    "items": [
+      {
+        "at": 22.5,
+        "kind": "statue"
+      },
+      {
+        "at": 67.5,
+        "kind": "statue"
+      },
+      {
+        "at": 112.5,
+        "kind": "statue"
+      },
+      {
+        "at": 157.5,
+        "kind": "statue"
+      },
+      {
+        "at": 202.5,
+        "kind": "statue"
+      },
+      {
+        "at": 247.5,
+        "kind": "statue"
+      },
+      {
+        "at": 292.5,
+        "kind": "statue"
+      },
+      {
+        "at": 337.5,
+        "kind": "statue"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": 609,
+  "claims": [
+    "c-shrine-ancient",
+    "c-shrines",
+    "c-color-white-marble"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  },
+  "note": "Plain stand-ins: which gods stood here is not known."
+}

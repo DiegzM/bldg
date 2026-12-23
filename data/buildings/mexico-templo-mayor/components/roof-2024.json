@@ -1,0 +1,35 @@
+{
+  "id": "roof-2024",
+  "name": "New roof over Stage II",
+  "generator": "tmay_lean_roof",
+  "params": {
+    "rect": [
+      -9,
+      -18,
+      17,
+      17
+    ],
+    "z_west": 4.6,
+    "z_east": 1.9,
+    "down": -4.0,
+    "thickness": 0.06
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2024,
+  "claims": [
+    "c-roofs-new",
+    "c-finish-steel",
+    "c-color-carved"
+  ],
+  "finish": {
+    "claim": "c-finish-steel"
+  },
+  "color": {
+    "claim": "c-color-carved"
+  },
+  "replaces": "roof-1982"
+}

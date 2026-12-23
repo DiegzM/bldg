@@ -1,0 +1,17 @@
+{
+  "id": "c-explosion",
+  "attribute": "explosion",
+  "value": "26 September 1687: roof, six south and eight north columns, the east porch but one column, and most of three walls fell",
+  "level": "documented",
+  "valid_from": 1687,
+  "valid_to": null,
+  "sources": [
+    "wp_parthenon",
+    "penrose_pl3",
+    "dooge_1909"
+  ],
+  "locator": "Chatziaslani as quoted; plate 3 shows the same columns as lighter",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

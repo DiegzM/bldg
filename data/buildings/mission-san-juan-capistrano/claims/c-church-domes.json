@@ -1,0 +1,18 @@
+{
+  "id": "c-church-domes",
+  "attribute": "roof",
+  "value": "Seven masonry domes: sanctuary, crossing, two transepts, two nave bays and narthex.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "waymark",
+    "powell_1850",
+    "habs_1a_18"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Only the sanctuary vault survives; the others are drawn to its pattern."
+}

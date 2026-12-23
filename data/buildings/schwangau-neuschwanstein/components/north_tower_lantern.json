@@ -1,0 +1,52 @@
+{
+  "id": "north_tower_lantern",
+  "name": "North stair tower: top room",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -37.3,
+    "y": 11.05,
+    "sides": 20,
+    "profile": [
+      [
+        2.75,
+        49.71
+      ],
+      [
+        2.75,
+        53.9
+      ]
+    ],
+    "windows": [
+      {
+        "z": 51.3,
+        "h": 1.5,
+        "w": 0.6,
+        "count": 8,
+        "first": 9,
+        "r": 2.75,
+        "frame": [
+          0.1,
+          0.06
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1881,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

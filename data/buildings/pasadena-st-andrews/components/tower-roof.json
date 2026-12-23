@@ -1,29 +1,22 @@
 {
   "id": "tower-roof",
-  "name": "Tower roof",
-  "generator": "roof",
+  "name": "Tower roof, ball and cross",
+  "generator": "tower_roof",
   "params": {
-    "type": "hip",
-    "width": {
-      "claim": "c-tower-side"
-    },
-    "depth": {
-      "claim": "c-tower-side"
-    },
-    "pitch_deg": {
-      "claim": "c-tower-pitch"
-    },
-    "overhang": 0.45,
-    "cap": 0.12
+    "center": [
+      49.0,
+      -5.8
+    ],
+    "half": 4.15,
+    "z": 45.3,
+    "pitch_deg": 30,
+    "cross_top": 51.0
   },
   "position": [
-    45.1,
-    -9.45,
-    {
-      "claim": "c-tower-height"
-    }
+    0,
+    0,
+    0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
@@ -34,13 +27,8 @@
   },
   "claims": [
     "c-built",
-    "c-color-roofs",
+    "c-tower-size",
     "c-finish-roofs",
-    "c-ridge-tiles",
-    "c-tower-height",
-    "c-tower-pitch",
-    "c-tower-side"
-  ],
-  "replaces": null,
-  "note": ""
+    "c-color-roofs"
+  ]
 }

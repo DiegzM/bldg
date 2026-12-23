@@ -1,0 +1,17 @@
+{
+  "id": "c-finish-marble",
+  "attribute": "walls.finish",
+  "value": "weathered-marble",
+  "level": "inferred",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "dooge_1909",
+    "photo_sw_2025a",
+    "photo_se_2020"
+  ],
+  "locator": null,
+  "method": "Pentelic marble by the text; the photos show soft patches and level streaks, no polished veins. The surface of the ancient years is taken as the same",
+  "derived_from": [],
+  "note": ""
+}

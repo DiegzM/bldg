@@ -1,0 +1,24 @@
+{
+  "id": "south_c",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba_city_view_2.jpg",
+  "title": "South wall, tiers of arches, 2010",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Square-on view of the three tiers of round arches with iron balconies.",
+  "date": "2010-05-08",
+  "date_basis": "photo data on the file page",
+  "author": "John Martin Perry",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.877716,
+    "lon": -4.779296,
+    "heading_deg": 335.0,
+    "shows": "west part of the south wall",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "1ffa015b4be0e5021a89c0913792ca0a23ce81851ef29687473fe1d7330e7f60",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

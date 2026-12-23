@@ -1,0 +1,15 @@
+{
+  "id": "c-color-green",
+  "attribute": "color.lattice",
+  "value": "#4f7a66",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "model_hall1"
+  ],
+  "locator": null,
+  "method": "green-blue lattice panels of the model",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-steps",
+  "attribute": "base.steps",
+  "value": "two steps all round, 0.19 m high and 0.38 m deep",
+  "level": "documented",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "boeri_sheet",
+    "tcn_general"
+  ],
+  "locator": "crepidine",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-dome-first",
+  "attribute": "dome.first form",
+  "value": "a low dome, 6 to 7 m lower than today's",
+  "valid_from": 537,
+  "valid_to": 558,
+  "level": "documented",
+  "sources": [
+    "duppel_2009"
+  ],
+  "locator": "section 1.2",
+  "method": null,
+  "derived_from": [],
+  "note": "Its exact shape is disputed. Drawn as a shallow cap that carries on the curve of the pendentives."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-white-roof",
+  "attribute": "color.oval_roof",
+  "value": "#dcdcd6",
+  "valid_from": 1934,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_wing_1984"
+  ],
+  "locator": null,
+  "method": "white roof of the Oval Office in the aerial photo",
+  "derived_from": [],
+  "note": ""
+}

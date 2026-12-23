@@ -1,0 +1,15 @@
+{
+  "id": "c-choir-built",
+  "attribute": "choir.built",
+  "value": "begun about 1163, high altar consecrated on 19 May 1182",
+  "level": "documented",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

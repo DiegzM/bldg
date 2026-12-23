@@ -1,0 +1,25 @@
+{
+  "id": "bearers_1986",
+  "url": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico,_Tenochitl%C3%A1n_1986_05.jpg",
+  "title": "Stage III stair in 1986: the reclining figures",
+  "kind": "photo",
+  "note": "Five stone figures leaning on the steps, a pale one the largest.",
+  "date": "1986-07",
+  "date_basis": "EXIF on the page",
+  "author": "LBM1948",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "606a0dbfc482e0c4e1907001916d8fa4edd381cd58f3622427a7b81f3f495ed5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43493,
+    "lon": -99.13156,
+    "heading_deg": 60,
+    "shows": "figures on the Stage III stair",
+    "approximate": true
+  }
+}

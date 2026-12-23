@@ -1,0 +1,73 @@
+{
+  "id": "loggia_slabs",
+  "name": "West loggia: floors",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -56.894,
+          -0.027,
+          8.6
+        ],
+        [
+          -58.461,
+          -0.349,
+          8.6
+        ],
+        [
+          -56.269,
+          -11.027,
+          8.6
+        ],
+        [
+          -54.702,
+          -10.705,
+          8.6
+        ]
+      ],
+      [
+        [
+          -56.894,
+          -0.027,
+          14.1
+        ],
+        [
+          -58.461,
+          -0.349,
+          14.1
+        ],
+        [
+          -56.269,
+          -11.027,
+          14.1
+        ],
+        [
+          -54.702,
+          -10.705,
+          14.1
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-loggia"
+  },
+  "claims": [
+    "c-balcony",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-loggia"
+  ]
+}

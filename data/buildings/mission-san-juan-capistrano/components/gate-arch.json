@@ -1,0 +1,27 @@
+{
+  "id": "gate-arch",
+  "name": "Entrance gate of 2012",
+  "generator": "mission_gate",
+  "params": {
+    "length": 5.6
+  },
+  "position": [
+    -49.5,
+    -2.1,
+    0
+  ],
+  "valid_from": 2012,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "replaces": "gate-arch-1955",
+  "claims": [
+    "c-gate-arch",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

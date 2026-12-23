@@ -1,0 +1,19 @@
+{
+  "id": "c-campanario",
+  "attribute": "bell_wall",
+  "value": "Bell wall of 1813 with four arched openings, two large and two small, joining the house to the west transept.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "chs_16",
+    "habs_1d_3",
+    "powell_1850",
+    "habs_sheet_20"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The bells came from the fallen tower."
+}

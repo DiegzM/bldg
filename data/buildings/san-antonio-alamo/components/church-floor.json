@@ -1,0 +1,84 @@
+{
+  "id": "church-floor",
+  "name": "Church floor",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.56,
+        5.0,
+        -0.6,
+        31.5,
+        14.0,
+        0
+      ],
+      [
+        17.8,
+        1.4,
+        -0.6,
+        26.9,
+        5.0,
+        0
+      ],
+      [
+        17.8,
+        14.0,
+        -0.6,
+        26.9,
+        17.5,
+        0
+      ],
+      [
+        0.56,
+        0.6,
+        -0.6,
+        5.1,
+        5.0,
+        0
+      ],
+      [
+        0.56,
+        14.0,
+        -0.6,
+        5.2,
+        18.7,
+        0
+      ],
+      [
+        5.2,
+        14.0,
+        -0.6,
+        12.2,
+        21.86,
+        0
+      ],
+      [
+        12.2,
+        14.0,
+        -0.6,
+        17.8,
+        21.6,
+        0
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1756,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-floor"
+  },
+  "color": {
+    "claim": "color-floor"
+  },
+  "claims": [
+    "c-church-plan",
+    "c-church-begun",
+    "finish-floor",
+    "color-floor"
+  ]
+}

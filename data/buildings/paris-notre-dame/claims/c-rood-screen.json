@@ -1,0 +1,15 @@
+{
+  "id": "c-rood-screen",
+  "attribute": "choir.rood_screen",
+  "value": "carved and painted stone screen closing the choir toward the crossing",
+  "level": "documented",
+  "valid_from": 1245,
+  "valid_to": 1708,
+  "sources": [
+    "culture_jube"
+  ],
+  "locator": null,
+  "method": "Years from the page (built about 1230, gone at the start of the 1700s) set to the stages of the model.",
+  "derived_from": [],
+  "note": "Its size and look are not known from any source opened. Drawn plain between the east crossing piers, about 5 m high with a middle door: a guess from other screens of the 1200s."
+}

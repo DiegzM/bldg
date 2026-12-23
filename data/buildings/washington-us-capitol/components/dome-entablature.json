@@ -1,0 +1,68 @@
+{
+  "id": "dome-entablature",
+  "name": "Entablature and walk above the columns",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            16.5,
+            36.7
+          ],
+          [
+            19.15,
+            36.7
+          ],
+          [
+            19.15,
+            37.25
+          ],
+          [
+            19.22,
+            37.3
+          ],
+          [
+            19.22,
+            37.9
+          ],
+          [
+            19.35,
+            38.05
+          ],
+          [
+            19.6,
+            38.2
+          ],
+          [
+            19.6,
+            38.5
+          ],
+          [
+            19.72,
+            38.8
+          ],
+          [
+            16.5,
+            38.82
+          ]
+        ],
+        "closed": false
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1860,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

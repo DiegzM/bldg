@@ -1,0 +1,85 @@
+{
+  "id": "palas_conservatory_high",
+  "name": "North bay with the conservatory: upper walls",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -3.0,
+        7.15
+      ],
+      [
+        -3.0,
+        12.7
+      ],
+      [
+        -9.65,
+        12.7
+      ]
+    ],
+    "closed": false,
+    "skip": [],
+    "z0": 14.3,
+    "z1": 19.2,
+    "rows": [
+      {
+        "side": 1,
+        "z": 16.0,
+        "h": 2.9,
+        "w": 1.0,
+        "n": 5,
+        "gap": 0.12,
+        "top": "flat",
+        "at": [
+          3.33
+        ],
+        "trim": "wall"
+      },
+      {
+        "side": 0,
+        "z": 16.0,
+        "h": 2.9,
+        "w": 1.0,
+        "n": 4,
+        "gap": 0.12,
+        "top": "flat",
+        "at": [
+          3.0
+        ],
+        "trim": "wall"
+      }
+    ],
+    "tops": {
+      "0": [
+        [
+          0,
+          21.1
+        ],
+        [
+          5.55,
+          19.2
+        ]
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "palas_conservatory_shell"
+}

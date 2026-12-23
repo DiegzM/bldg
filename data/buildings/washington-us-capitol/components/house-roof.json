@@ -1,0 +1,42 @@
+{
+  "id": "house-roof",
+  "name": "Metal roof of the House extension",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -35.900000000000006,
+        -21.45,
+        36.300000000000004,
+        21.45,
+        19.099999999999998
+      ],
+      [
+        -14,
+        -12.8,
+        14,
+        12.8,
+        20.549999999999997
+      ]
+    ]
+  },
+  "position": [
+    0,
+    -88.7,
+    0
+  ],
+  "valid_from": 1857,
+  "valid_to": 1900,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-finish-roof",
+    "c-color-roof-dark"
+  ],
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof-dark"
+  }
+}

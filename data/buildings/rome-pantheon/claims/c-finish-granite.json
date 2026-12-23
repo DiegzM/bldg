@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-granite",
+  "attribute": "finish.columns",
+  "value": "stucco",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Egyptian granite; the plain grain surface stands in for it"
+}

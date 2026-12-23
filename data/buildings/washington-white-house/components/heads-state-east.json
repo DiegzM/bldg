@@ -1,0 +1,68 @@
+{
+ "id": "heads-state-east",
+ "name": "State floor hoods, east",
+ "generator": "wh_heads",
+ "params": {
+  "a": [
+   51.24,
+   0
+  ],
+  "b": [
+   51.24,
+   26.05
+  ],
+  "openings": [
+   {
+    "at": 2.93,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 7.38,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 18.61,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 22.95,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   }
+  ],
+  "frame": 0.3,
+  "proud": 0.07,
+  "frieze": 0.28,
+  "shelf": 0.17,
+  "out": 0.4,
+  "rise": 0.55,
+  "consoles": 1.05,
+  "ledge": 0.2
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "east-wing-chimneys-1930",
+ "name": "East wing, double chimney",
+ "generator": "ihall_chimneys",
+ "params": {
+  "stacks": [
+   [
+    52.8,
+    8.9,
+    54.15,
+    9.4
+   ],
+   [
+    52.8,
+    9.9,
+    54.15,
+    10.7
+   ]
+  ],
+  "z0": 5.92,
+  "z1": 11.9,
+  "base": [
+   52.95,
+   9.38,
+   54.0,
+   9.92,
+   5.92,
+   11.6
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1930,
+ "valid_to": 1975,
+ "claims": [
+  "c-east-wing-chimneys",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ },
+ "replaces": "east-wing-chimney-1898"
+}

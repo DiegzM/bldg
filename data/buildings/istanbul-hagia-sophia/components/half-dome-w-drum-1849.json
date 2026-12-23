@@ -1,0 +1,94 @@
+{
+  "id": "half-dome-w-drum-1849",
+  "name": "West half dome, window wall",
+  "generator": "hsoph_half_dome",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "end": "W",
+    "foot": 35.4,
+    "windows": [
+      [
+        -50,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        -25,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        0,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        25,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        50,
+        32.2,
+        34.1,
+        1.1
+      ]
+    ],
+    "lead": 0.45,
+    "part": "drum",
+    "fins": [
+      -62,
+      -37.5,
+      -12.5,
+      12.5,
+      37.5,
+      62
+    ],
+    "ring": [
+      12.6,
+      36.4,
+      38.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": 1930,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-fossati"
+  },
+  "claims": [
+    "c-halfdomes",
+    "c-fossati",
+    "c-fin-render",
+    "c-col-outer-fossati"
+  ],
+  "replaces": "half-dome-w-drum"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-doors-3",
+  "attribute": "front.openings",
+  "value": "five middle bays: three doorways between boarded panels; dark lattice windows in the end bays",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "front_2011",
+    "front_props"
+  ],
+  "locator": "front view",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

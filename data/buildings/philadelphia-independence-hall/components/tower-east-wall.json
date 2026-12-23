@@ -1,0 +1,52 @@
+{
+ "id": "tower-east-wall",
+ "name": "Tower, east wall",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   21.49,
+   -9.45
+  ],
+  "b": [
+   21.49,
+   0.03
+  ],
+  "z0": 0,
+  "z1": 12.5,
+  "t": 1.05,
+  "openings": [
+   {
+    "at": 4.75,
+    "w": 1.84,
+    "sill": 4.08,
+    "head": 7.13
+   },
+   {
+    "at": 4.75,
+    "w": 1.84,
+    "sill": 8.1,
+    "head": 11.25
+   }
+  ],
+  "inside": "#e6e1d3"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

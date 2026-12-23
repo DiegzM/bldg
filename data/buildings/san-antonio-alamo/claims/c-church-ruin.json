@@ -1,0 +1,16 @@
+{
+  "id": "c-church-ruin",
+  "attribute": "church.ruin",
+  "value": "roofless ruin with broken wall tops",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record",
+    "habs_04"
+  ],
+  "locator": "page 8; dotted line of the old walls",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

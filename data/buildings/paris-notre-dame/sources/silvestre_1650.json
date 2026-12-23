@@ -1,0 +1,25 @@
+{
+  "id": "silvestre_1650",
+  "url": "https://commons.wikimedia.org/wiki/File:Perspective_de_l%27Eglise_nostre_Dame,_Vue_du_quay_de_la_Tournelle,_G.22608(2).jpg",
+  "title": "Silvestre, about 1650: the church from the quay of la Tournelle",
+  "kind": "drawing",
+  "note": "From the southeast: towers, thin first spire behind them, steep choir roof with a cross at its east end, long thin flyers, houses and the bishop's palace below. Not to scale.",
+  "archive_url": null,
+  "sha256": "b6110a0738262e3c8445cf07bae962b220c678caee474130f9eb2df346266e51",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "before 1655",
+  "date_basis": "date on the page",
+  "author": "Israël Silvestre",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 48.8505,
+    "lon": 2.3545,
+    "heading_deg": 305,
+    "shows": "from the southeast across the river",
+    "approximate": true
+  }
+}

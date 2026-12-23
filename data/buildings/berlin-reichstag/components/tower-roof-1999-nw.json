@@ -1,0 +1,101 @@
+{
+ "id": "tower-roof-1999-nw",
+ "name": "Tower roof, north-west",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    -7.6,
+    -7.6
+   ],
+   [
+    7.6,
+    -7.6
+   ],
+   [
+    7.6,
+    7.6
+   ],
+   [
+    -7.6,
+    7.6
+   ]
+  ],
+  "z": 39.9,
+  "thick": 0.3,
+  "holes": [
+   [
+    [
+     4.4,
+     0.0
+    ],
+    [
+     3.8105,
+     2.2
+    ],
+    [
+     2.2,
+     3.8105
+    ],
+    [
+     0.0,
+     4.4
+    ],
+    [
+     -2.2,
+     3.8105
+    ],
+    [
+     -3.8105,
+     2.2
+    ],
+    [
+     -4.4,
+     0.0
+    ],
+    [
+     -3.8105,
+     -2.2
+    ],
+    [
+     -2.2,
+     -3.8105
+    ],
+    [
+     -0.0,
+     -4.4
+    ],
+    [
+     2.2,
+     -3.8105
+    ],
+    [
+     3.8105,
+     -2.2
+    ]
+   ]
+  ]
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-reopened-1999",
+  "c-finish-flat",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-flat"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

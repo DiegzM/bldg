@@ -1,0 +1,41 @@
+{
+  "id": "wall_cross",
+  "name": "Wall between the two rooms",
+  "generator": "parth_wall",
+  "params": {
+    "a": [
+      26.9,
+      5.86
+    ],
+    "b": [
+      26.9,
+      25.03
+    ],
+    "z0": 2.583,
+    "z1": 14.72,
+    "thickness": 0.925,
+    "plinth": [
+      1.2,
+      0.03
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": 590,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-cella-plan",
+    "c-church",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

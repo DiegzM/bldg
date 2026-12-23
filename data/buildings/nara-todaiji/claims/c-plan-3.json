@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-3",
+  "attribute": "footprint",
+  "value": "seven by seven bays, 57.012 m east-west and 50.480 m north-south between the outer columns",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "temple_page",
+    "bunka_156975"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,60 @@
+{
+  "id": "core_high",
+  "name": "Elevator and stair core, floors 14 to 41",
+  "generator": "service_core",
+  "params": {
+    "x0": 13.5,
+    "y0": 7.75,
+    "x1": 25.9,
+    "y1": 13.55,
+    "z0": 42.95,
+    "z1": 119.5,
+    "levels": [
+      42.9,
+      46.104,
+      49.308,
+      52.512,
+      55.716,
+      58.92,
+      62.124,
+      65.328,
+      68.532,
+      71.736,
+      74.94,
+      78.144,
+      81.348,
+      84.552,
+      87.756,
+      90.96,
+      94.164,
+      97.368,
+      100.572,
+      103.776,
+      106.98,
+      110.184,
+      113.388,
+      116.592,
+      119.796
+    ],
+    "shafts": 5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "claims": [
+    "c-core",
+    "c-elevators",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

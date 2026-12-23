@@ -1,0 +1,16 @@
+{
+  "id": "c-qibla-1",
+  "attribute": "qibla.first",
+  "value": "wall 1.14 m thick, inner face 40.4 m from the court front; broken through in 833, stubs of it stay between the aisles",
+  "valid_from": 786,
+  "valid_to": 833,
+  "level": "inferred",
+  "sources": [
+    "fernandez_puertas_2000",
+    "mae_plan_1868"
+  ],
+  "locator": null,
+  "method": "the measured depth of 36.72 m laid behind the 3.7 m deep north front, checked on the stubs in the plan",
+  "derived_from": [],
+  "note": ""
+}

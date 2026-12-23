@@ -1,0 +1,25 @@
+{
+  "id": "alt_1836",
+  "url": "https://commons.wikimedia.org/wiki/File:Jakob_Alt_-_Das_Pantheon_und_die_Piazza_della_Rotonda_in_Rom_-_1836.jpg",
+  "title": "Jakob Alt 1836: the square and the twin bell towers",
+  "kind": "drawing",
+  "note": "Watercolor in color: brown brick towers with lead caps, balustrades at their feet, iron rails between the columns.",
+  "date": "1836",
+  "date_basis": "title on the page",
+  "author": "Jakob Alt",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "1eee893df3dfd9480b61d6da35d44261e4feaccb7bc28aad5da22a2f989fba8e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89955,
+    "lon": 12.4769,
+    "heading_deg": 185,
+    "shows": "front from the north side of the square, with the towers",
+    "approximate": true
+  }
+}

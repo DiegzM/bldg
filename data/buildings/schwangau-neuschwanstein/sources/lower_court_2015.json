@@ -1,0 +1,24 @@
+{
+  "id": "lower_court_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Dvorac_Neuschwanstein_-_pogled_iz_donjeg_dvorišta.jpg",
+  "title": "Retaining wall and Square Tower from the lower court, 2015",
+  "kind": "photo",
+  "note": "Buttressed wall in the shape of the planned apse.",
+  "date": "2015-08-26",
+  "date_basis": "EXIF",
+  "author": "Silverije",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5577,
+    "lon": 10.7503,
+    "heading_deg": 250,
+    "shows": "retaining wall",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "d0797e2cfab45b7711a2f9f8cc78feb889d798555e004ecfbf6b862fbb9675e1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

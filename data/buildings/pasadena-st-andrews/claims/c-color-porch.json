@@ -1,0 +1,16 @@
+{
+  "id": "c-color-porch",
+  "attribute": "porch.color",
+  "value": "#ddccb1",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "commons_front_2008",
+    "socal_ne_2024"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

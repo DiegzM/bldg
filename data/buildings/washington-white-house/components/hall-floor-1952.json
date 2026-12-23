@@ -1,0 +1,33 @@
+{
+ "id": "hall-floor-1952",
+ "name": "Marble floors of the halls",
+ "generator": "wh_checker",
+ "params": {
+  "rooms": [
+   [
+    18.8,
+    16.0,
+    32.7,
+    25.1
+   ],
+   [
+    13.55,
+    10.5,
+    37.7,
+    15.99
+   ]
+  ],
+  "z": 3.882,
+  "step": 1.1
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1952,
+ "valid_to": null,
+ "claims": [
+  "c-entrance-hall"
+ ]
+}

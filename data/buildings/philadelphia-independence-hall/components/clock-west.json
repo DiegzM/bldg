@@ -1,0 +1,57 @@
+{
+ "id": "clock-west",
+ "name": "Tall case clock",
+ "generator": "ihall_case_clock",
+ "params": {
+  "a": [
+   0,
+   13.564
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "at": 6.774,
+  "z0": 0,
+  "base": 2.955,
+  "shaft": 10.6,
+  "hood": [
+   11.64,
+   14.1
+  ],
+  "dial": 1.25,
+  "dial_z": 13.0,
+  "wide": [
+   2.56,
+   2.06,
+   3.48
+  ],
+  "deep": [
+   0.5,
+   0.4,
+   1.3
+  ],
+  "pediment": 1.25,
+  "stone": "#a9a89c",
+  "case": "#e9e6dc",
+  "face": "#3a3438",
+  "ink": "#c9a040"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1973,
+ "valid_to": null,
+ "claims": [
+  "c-clock-case",
+  "c-clock-case-sizes",
+  "c-color-wall-dial",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ },
+ "note": "The carved brackets and garlands are drawn plain."
+}

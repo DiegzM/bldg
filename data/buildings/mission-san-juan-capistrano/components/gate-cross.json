@@ -1,0 +1,24 @@
+{
+  "id": "gate-cross",
+  "name": "Cross on a pedestal behind the gate",
+  "generator": "pedestal_cross",
+  "params": {},
+  "position": [
+    -52.4,
+    2.6,
+    0
+  ],
+  "valid_from": 1920,
+  "valid_to": 1955,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-gate-arch",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

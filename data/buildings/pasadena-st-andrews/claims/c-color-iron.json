@@ -1,15 +1,15 @@
 {
   "id": "c-color-iron",
-  "attribute": "color.ironwork",
-  "value": "#2a2019",
+  "attribute": "iron.color",
+  "value": "#4a3a28",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
     "dianablog_nave_2015"
   ],
   "locator": null,
-  "method": "the dark wrought iron of the chandeliers",
+  "method": "read from the photos by eye",
   "derived_from": [],
   "note": ""
 }

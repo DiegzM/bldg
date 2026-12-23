@@ -1,0 +1,116 @@
+{
+  "id": "front-sashes",
+  "name": "Door leaves and front windows",
+  "generator": "ala_sashes",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          19.19
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "t": 0.97,
+        "openings": [
+          {
+            "at": 9.495,
+            "w": 2.02,
+            "sill": 0,
+            "head": 3.21,
+            "top": "round",
+            "fill": "door",
+            "set": 0.45
+          },
+          {
+            "at": 9.495,
+            "w": 1.02,
+            "sill": 4.98,
+            "head": 6.5,
+            "fill": "glass",
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.3
+          },
+          {
+            "at": 16.270000000000003,
+            "w": 0.76,
+            "sill": 2.35,
+            "head": 3.3,
+            "splay": 0.25,
+            "fill": "glass",
+            "panes": [
+              2,
+              2
+            ],
+            "set": 0.3
+          },
+          {
+            "at": 2.8200000000000003,
+            "w": 0.76,
+            "sill": 2.35,
+            "head": 3.3,
+            "splay": 0.25,
+            "fill": "glass",
+            "panes": [
+              2,
+              2
+            ],
+            "set": 0.3
+          },
+          {
+            "at": 16.270000000000003,
+            "w": 0.76,
+            "sill": 5.3,
+            "head": 6.6,
+            "splay": 0.25,
+            "fill": "glass",
+            "panes": [
+              2,
+              3
+            ],
+            "set": 0.2,
+            "lintel": 1
+          },
+          {
+            "at": 2.8200000000000003,
+            "w": 0.76,
+            "sill": 5.3,
+            "head": 6.6,
+            "splay": 0.25,
+            "fill": "glass",
+            "panes": [
+              2,
+              3
+            ],
+            "set": 0.2,
+            "lintel": 1
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-army-windows",
+    "finish-wood",
+    "finish-walls",
+    "color-walls"
+  ]
+}

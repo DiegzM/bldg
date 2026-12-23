@@ -1,0 +1,48 @@
+{
+  "id": "habs_photo_s",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026247pv.jpg",
+  "title": "HABS photo DC-37-96: south front",
+  "kind": "photo",
+  "note": "south front over the fountain",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "6b73b694233ba6edae94cbd5d511263b6c08ba6326aef6fc1c049cc0f063baa6",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8955,
+    "lon": -77.0365,
+    "heading_deg": 0,
+    "shows": "south front",
+    "approximate": true,
+    "model": {
+      "at": [
+        26.468,
+        -275.688,
+        1.6
+      ],
+      "look": [
+        27.078,
+        -1.754,
+        1.6
+      ],
+      "fov": 19.627,
+      "shift": [
+        0.0,
+        0.0256
+      ],
+      "size_px": [
+        1024,
+        741
+      ],
+      "residual_px": 1.9,
+      "quality": "rough"
+    }
+  }
+}

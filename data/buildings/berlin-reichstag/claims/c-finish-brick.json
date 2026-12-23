@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-brick",
+  "attribute": "finish.infill",
+  "value": "brick",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nac_chamber_1933",
+    "iwm_ruin_1945"
+  ],
+  "locator": null,
+  "method": "Bare chamber walls and window infill are brick in the photographs.",
+  "derived_from": [],
+  "note": ""
+}

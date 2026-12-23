@@ -1,0 +1,16 @@
+{
+  "id": "c-rebuilt-1819",
+  "attribute": "built.wings_again",
+  "value": "Wings rebuilt behind the old walls with low domes and lanterns; Congress back in December 1819",
+  "valid_from": 1819,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_04",
+    "brown_bulfinch"
+  ],
+  "locator": "chapter 4",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

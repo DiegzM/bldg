@@ -1,0 +1,52 @@
+{
+  "id": "chapel-wainscot",
+  "name": "Painted dado of the nave",
+  "generator": "painted_wainscot",
+  "params": {
+    "runs": [
+      [
+        "E",
+        1.45,
+        6.458,
+        8.766
+      ],
+      [
+        "E",
+        1.45,
+        11.212,
+        27.755
+      ],
+      [
+        "W",
+        6.94,
+        6.0,
+        15.898
+      ],
+      [
+        "W",
+        6.94,
+        17.705,
+        26.2
+      ]
+    ]
+  },
+  "position": [
+    -15.273,
+    69.396,
+    0
+  ],
+  "valid_from": 1782,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-wainscot",
+    "c-finish-plaster",
+    "c-color-inside"
+  ]
+}

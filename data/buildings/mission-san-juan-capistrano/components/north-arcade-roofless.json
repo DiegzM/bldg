@@ -1,0 +1,54 @@
+{
+  "id": "north-arcade-roofless",
+  "name": "North corridor",
+  "generator": "arcade",
+  "params": {
+    "piers": [
+      9.9,
+      13.76,
+      17.62,
+      21.48,
+      25.34,
+      29.2,
+      33.06,
+      36.92,
+      40.78,
+      44.64,
+      48.5,
+      52.36,
+      56.22,
+      60.08,
+      63.94,
+      67.8,
+      71.66,
+      75.52
+    ],
+    "spring": 2.45,
+    "crown": 3.65,
+    "top": 4.6,
+    "size": 0.58,
+    "roof": 0
+  },
+  "position": [
+    -98.205,
+    129.472,
+    0
+  ],
+  "valid_from": 1860,
+  "valid_to": 1928,
+  "rotation_deg": -1.75,
+  "finish": {
+    "claim": "c-finish-arcade"
+  },
+  "color": {
+    "claim": "c-color-arcade"
+  },
+  "replaces": "north-arcade-first",
+  "claims": [
+    "c-roofless",
+    "c-arcades",
+    "c-north-range",
+    "c-finish-arcade",
+    "c-color-arcade"
+  ]
+}

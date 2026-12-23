@@ -1,0 +1,25 @@
+{
+  "id": "robertson_1857",
+  "url": "https://commons.wikimedia.org/wiki/File:PF-86_-_Hagia_Sophia_(_1857_).jpg",
+  "title": "Hagia Sophia from the Hippodrome, 1857",
+  "kind": "photo",
+  "note": "Eight years after the Fossati repair: strong stripes on the towers and the dome block; all four minarets; wooden houses in front.",
+  "date": "1857",
+  "date_basis": "caption of the file, print in the National Gallery of Art",
+  "author": "James Robertson and Antonio (Felice) Beato",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "bae2e9983dfd39932b57b67b445ad99a6019f549dd9c6fec2841facf24655b3b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.006,
+    "lon": 28.9765,
+    "heading_deg": 40,
+    "shows": "south-west side, from the Hippodrome",
+    "approximate": true
+  }
+}

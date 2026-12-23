@@ -1,0 +1,16 @@
+{
+  "id": "c-throne-floor",
+  "attribute": "throne_hall.floor",
+  "value": "mosaic of the earth with plants and animals",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_throne",
+    "dewiki"
+  ],
+  "locator": "Throne Hall",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as plain bands and a ring."
+}

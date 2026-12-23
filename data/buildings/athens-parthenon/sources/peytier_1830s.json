@@ -1,0 +1,25 @@
+{
+  "id": "peytier_1830s",
+  "url": "https://commons.wikimedia.org/wiki/File:Peytier_-_Mosque_in_the_Parthenon.jpg",
+  "title": "View 1830s: the mosque in the ruin, from the north-east",
+  "kind": "drawing",
+  "note": "Watercolour. East front, three north-east columns with their entablature, the gap in the north side, the tiled dome, three-arched porch with three small domes, plastered walls.",
+  "date": "1828/1836",
+  "date_basis": "years of the artist's service in Greece, given on the Commons pages of his views",
+  "author": "Pierre Peytier",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "31c20b67bb9277fcd57c11c270e29ade2650a9c650ad30f39cfe1ded2952bedf",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97195,
+    "lon": 23.72745,
+    "heading_deg": 225,
+    "shows": "east front and north side with the mosque",
+    "approximate": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "haviland-door-south",
+ "name": "East door of 1831, south",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   31.43,
+   12.95
+  ],
+  "b": [
+   31.43,
+   0.66
+  ],
+  "at": 11.41,
+  "w": 1.05,
+  "sill": 0.79,
+  "head": 2.85,
+  "deep": -0.075,
+  "frame": 0.07,
+  "leaves": 1,
+  "panels": [
+   0.38,
+   0.42,
+   0.2
+  ],
+  "t": 0.03
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1831,
+ "valid_to": 1964,
+ "claims": [
+  "c-assembly-haviland",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

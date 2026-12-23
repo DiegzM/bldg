@@ -1,0 +1,78 @@
+{
+  "id": "eagles-roof",
+  "name": "House of the Eagles, flat roof round a small court",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -21.2,
+          53.5,
+          -3.7,
+          71.2
+        ],
+        "z0": 4.405,
+        "z1": 4.9
+      },
+      {
+        "rect": [
+          -3.69,
+          53.5,
+          6.1,
+          61.25
+        ],
+        "z0": 4.405,
+        "z1": 4.9
+      },
+      {
+        "rect": [
+          -3.69,
+          66.15,
+          6.1,
+          71.2
+        ],
+        "z0": 4.405,
+        "z1": 4.9
+      },
+      {
+        "rect": [
+          -3.69,
+          61.26,
+          -0.25,
+          66.14
+        ],
+        "z0": 4.405,
+        "z1": 4.9
+      },
+      {
+        "rect": [
+          4.25,
+          61.26,
+          6.1,
+          66.14
+        ],
+        "z0": 4.405,
+        "z1": 4.9
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "valid_to": 1522,
+  "claims": [
+    "c-eagles",
+    "c-stage4b-date",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "east_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Eastern_area_-_Templo_Mayor_Archeological_Area_-_Mexico_2024.jpg",
+  "title": "East side in 2024: Stage VI paving and pits",
+  "kind": "photo",
+  "note": "Paved top, rubble core cut open and deeper pits toward the museum.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4c6022454a97e0ee4513f7889fafcc1615aa35a6f9669182ebb88f3119d8b3e0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4347,
+    "lon": -99.13085,
+    "heading_deg": 300,
+    "shows": "east side",
+    "approximate": true
+  }
+}

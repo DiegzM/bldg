@@ -1,0 +1,17 @@
+{
+  "id": "c-apse-size",
+  "attribute": "apse.size_m",
+  "value": "half round, 5.7 deep, arch 11.0 wide and 17.2 high, roof from 15.6 to 17.8",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "lidar_2016",
+    "socal_nave_2024",
+    "socal_sw_2024"
+  ],
+  "locator": null,
+  "method": "solved from two 2024 photos (solves/inside.json) with the outside sizes; a 2019 photo held back agrees within a median 0.28 m",
+  "derived_from": [],
+  "note": ""
+}

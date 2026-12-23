@@ -1,0 +1,74 @@
+{
+ "id": "tower-base-bricked-se",
+ "name": "Tower basement windows, bricked up, south-east",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -5.95,
+     -11.5
+    ],
+    "b": [
+     5.95,
+     -11.5
+    ],
+    "openings": [
+     {
+      "at": 5.95,
+      "w": 3.0,
+      "sill": 1.7,
+      "head": 4.3,
+      "top": "seg",
+      "rise": 0.45
+     }
+    ]
+   },
+   {
+    "a": [
+     11.5,
+     -5.95
+    ],
+    "b": [
+     11.5,
+     5.95
+    ],
+    "openings": [
+     {
+      "at": 5.95,
+      "w": 3.0,
+      "sill": 1.7,
+      "head": 4.3,
+      "top": "seg",
+      "rise": 0.45
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-towers",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

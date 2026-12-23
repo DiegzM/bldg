@@ -1,0 +1,100 @@
+{
+  "id": "porch-floor",
+  "name": "Floor and steps of the front porch",
+  "generator": "slabs",
+  "params": {
+    "items": [
+      {
+        "box": [
+          50.33,
+          -2.27,
+          53.8,
+          19.29
+        ],
+        "z": [
+          0,
+          1.4
+        ]
+      },
+      {
+        "box": [
+          53.79,
+          -2.97,
+          54.9,
+          13.4
+        ],
+        "z": [
+          0,
+          1.24
+        ]
+      },
+      {
+        "box": [
+          54.89,
+          -3.02,
+          55.25,
+          10.8
+        ],
+        "z": [
+          0,
+          1.07
+        ]
+      },
+      {
+        "box": [
+          55.24,
+          -3.07,
+          55.6,
+          7.4
+        ],
+        "z": [
+          0,
+          0.9
+        ]
+      },
+      {
+        "box": [
+          55.59,
+          -3.12,
+          55.95,
+          4.2
+        ],
+        "z": [
+          0,
+          0.72
+        ]
+      },
+      {
+        "box": [
+          55.94,
+          -3.17,
+          56.3,
+          1.2
+        ],
+        "z": [
+          0,
+          0.54
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-found"
+  },
+  "color": {
+    "claim": "c-color-steps"
+  },
+  "claims": [
+    "c-built",
+    "c-front-steps",
+    "c-finish-found",
+    "c-color-steps"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-col-carpet",
+  "attribute": "color.carpet",
+  "value": "#1f6b62",
+  "valid_from": 2020,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "in_2026_floor",
+    "in_2026_leg"
+  ],
+  "locator": null,
+  "method": "turquoise in the text; tone from photos of October 2026",
+  "derived_from": [],
+  "note": ""
+}

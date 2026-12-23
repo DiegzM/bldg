@@ -1,0 +1,48 @@
+{
+  "id": "passage-walls",
+  "name": "Passage to the concourse",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        80.92,
+        57.55,
+        -14.5,
+        96.97,
+        58.75,
+        17.6
+      ],
+      [
+        80.92,
+        68.85,
+        -14.5,
+        96.97,
+        70.05,
+        17.6
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-sub-waiting",
+    "c-opened-1910",
+    "c-gone-west",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

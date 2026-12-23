@@ -1,0 +1,51 @@
+{
+  "id": "porch-ends",
+  "name": "Outer narthex, end walls",
+  "generator": "hsoph_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          -49.6,
+          31.5
+        ],
+        [
+          -55.38,
+          31.5
+        ]
+      ],
+      [
+        [
+          -55.38,
+          -31.5
+        ],
+        [
+          -49.6,
+          -31.5
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 9.0,
+    "thickness": 1.0,
+    "lining": "+#d6c7a0"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": 1849,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-narthex",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

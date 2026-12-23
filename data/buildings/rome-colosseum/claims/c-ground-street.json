@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-street",
+  "attribute": "ground.street_height_m",
+  "value": "the ground round the outer steps lies at z -0.5, level all round; the street to the north is 0.2 higher, the valley to the south-west 2.2 lower, the Caelian side to the south-east 6.9 higher",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "lazio_ctr"
+  ],
+  "locator": "",
+  "method": "four spot heights of the 1:5000 map, less 23.5 m for z = 0; the level strip at the steps is the paving in the model",
+  "derived_from": [],
+  "note": ""
+}

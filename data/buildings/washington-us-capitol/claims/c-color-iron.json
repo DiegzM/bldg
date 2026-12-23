@@ -1,0 +1,16 @@
+{
+  "id": "c-color-iron",
+  "attribute": "color.iron_primer",
+  "value": "#7a5a48",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "cupola_1862",
+    "ribs_1862"
+  ],
+  "locator": null,
+  "method": "The ribs are dark in the photographs; red-brown primer is the usual paint.",
+  "derived_from": [],
+  "note": ""
+}

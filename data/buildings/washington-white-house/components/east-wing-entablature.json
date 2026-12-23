@@ -1,0 +1,43 @@
+{
+ "id": "east-wing-entablature",
+ "name": "East Wing entablature",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    93.13,
+    -19.3
+   ],
+   [
+    110.1,
+    -19.3
+   ],
+   [
+    110.1,
+    22.0
+   ],
+   [
+    93.13,
+    22.0
+   ]
+  ],
+  "closed": true,
+  "z": 4.6,
+  "height": 1.0,
+  "depth": 0.38
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-wing-1942",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

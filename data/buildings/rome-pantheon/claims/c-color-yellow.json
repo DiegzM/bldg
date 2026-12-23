@@ -1,0 +1,18 @@
+{
+  "id": "c-color-yellow",
+  "attribute": "color.yellow_marble",
+  "value": "#c5a283",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013",
+    "altar_2013",
+    "recess_2014",
+    "digital_piranesi"
+  ],
+  "locator": null,
+  "method": "between column shafts #ccb19e, a pilaster #caa98f, floor squares #aa8d6e to #c39a6e and apse wall #a67b5c; the stronger yellow in the recesses comes from lamps",
+  "derived_from": [],
+  "note": ""
+}

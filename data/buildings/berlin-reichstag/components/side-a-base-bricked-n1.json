@@ -1,0 +1,70 @@
+{
+ "id": "side-a-base-bricked-n1",
+ "name": "Wing basement windows, bricked up, north, east half",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0.0,
+     -0.4
+    ],
+    "b": [
+     17.6,
+     -0.4
+    ],
+    "openings": [
+     {
+      "at": 3.6,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     },
+     {
+      "at": 9.6,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     },
+     {
+      "at": 15.3,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-south-front",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

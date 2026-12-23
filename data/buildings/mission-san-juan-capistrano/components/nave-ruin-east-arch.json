@@ -1,0 +1,39 @@
+{
+  "id": "nave-ruin-east-arch",
+  "name": "Triple arch, east side",
+  "generator": "nave_panels",
+  "params": {
+    "side": "E",
+    "x": 8.63,
+    "bays": [
+      [
+        32.45,
+        4.55
+      ]
+    ],
+    "floor": 0.02,
+    "spring": 3.25,
+    "half": 3.19,
+    "rise": 2.5,
+    "top": 8.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1812,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-nave-ruin",
+    "c-church-panels",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

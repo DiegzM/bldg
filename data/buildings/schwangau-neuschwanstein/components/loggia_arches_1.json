@@ -1,0 +1,40 @@
+{
+  "id": "loggia_arches_1",
+  "name": "West loggia: arches of the lower floor",
+  "generator": "nsw_arcade",
+  "params": {
+    "a": [
+      -58.441,
+      -0.345
+    ],
+    "b": [
+      -56.25,
+      -11.023
+    ],
+    "z": 8.62,
+    "count": 5,
+    "height": 3.6,
+    "top": 13.02,
+    "pier": 0.42,
+    "thick": 0.4,
+    "rail": 0.95
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-loggia"
+  },
+  "claims": [
+    "c-balcony",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-loggia"
+  ]
+}

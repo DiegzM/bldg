@@ -1,0 +1,46 @@
+{
+ "id": "side-a-entablature-s1",
+ "name": "Main cornice, south, west half",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    0.007,
+    0.1
+   ],
+   [
+    17.593,
+    0.1
+   ]
+  ],
+  "z": 22.905,
+  "height": 3.745,
+  "depth": 1.25,
+  "back": 0.85,
+  "teeth": 0.42,
+  "blocks": 1.0
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

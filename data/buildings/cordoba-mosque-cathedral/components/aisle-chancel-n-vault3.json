@@ -1,0 +1,40 @@
+{
+  "id": "aisle-chancel-n-vault3",
+  "name": "Gothic vault by the main chapel, north 3",
+  "generator": "mqc_ribs",
+  "params": {
+    "width": 5.15,
+    "length": 5.35,
+    "n": 2,
+    "z": 7.7,
+    "rise": 2.75,
+    "kind": "cross",
+    "rib": [
+      0.16,
+      0.18
+    ],
+    "seg": 5
+  },
+  "position": [
+    50.625,
+    -39.95,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-cath-vaults",
+    "c-finish-plaster",
+    "c-color-white",
+    "c-color-gold"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

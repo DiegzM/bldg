@@ -1,0 +1,17 @@
+{
+  "id": "c-rings",
+  "attribute": "plan.rings",
+  "value": "from the outer face inward: ring 1 0 to 2.65 m, corridor, ring 2 7.1 to 9.1, corridor, ring 3 13.5 to 15.1, radial walls, ring 4 28.1 to 29.4, corridor, ring 5 34 to 35, radial walls to 43.4, corridor, podium 46.5 to 53.3",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "plan_four_levels",
+    "section_plain",
+    "osm_colosseum"
+  ],
+  "locator": null,
+  "method": "Read off the plan along the west axis and off the section, scaled by the known length and height.",
+  "derived_from": [],
+  "note": ""
+}

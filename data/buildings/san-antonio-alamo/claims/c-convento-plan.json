@@ -1,0 +1,16 @@
+{
+  "id": "c-convento-plan",
+  "attribute": "long_barrack.plan",
+  "value": "58.25 m long and 6.07 m wide, with an arcade on the courtyard side",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_14",
+    "habs_15"
+  ],
+  "locator": "written feet and inches on the sheet",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

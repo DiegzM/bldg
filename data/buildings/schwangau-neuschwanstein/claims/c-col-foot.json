@@ -1,0 +1,15 @@
+{
+  "id": "c-col-foot",
+  "attribute": "color.walls_foot",
+  "value": "#aeada9",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aerial_nw"
+  ],
+  "locator": null,
+  "method": "Median of a sunlit patch in the cited photograph, foot of the north wall.",
+  "derived_from": [],
+  "note": ""
+}

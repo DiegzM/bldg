@@ -1,12 +1,12 @@
 {
   "id": "piazza-palms",
-  "name": "Piazza palms",
+  "name": "Palms by the piazza",
   "generator": "garden",
   "params": {
     "items": [
       {
         "tree": [
-          9.6,
+          11.6,
           28.4,
           15,
           "palm"
@@ -14,8 +14,8 @@
       },
       {
         "tree": [
-          52.2,
-          27.6,
+          48.8,
+          33.4,
           9,
           "palm"
         ]
@@ -25,17 +25,12 @@
   "position": [
     0,
     0,
-    0
+    2.1
   ],
-  "rotation_deg": 0,
   "valid_from": 2011,
   "valid_to": null,
   "feature": "garden",
   "claims": [
-    "c-piazza",
-    "c-palms",
-    "c-palms-size"
-  ],
-  "replaces": null,
-  "note": "They may be older than the piazza: two palms also stand in the old garden on the 2010 aerial."
+    "c-piazza"
+  ]
 }

@@ -1,0 +1,40 @@
+{
+ "id": "gate-row-s",
+ "name": "Great gate, row of small kiosks, south",
+ "generator": "tajm_gallery",
+ "params": {
+  "length": 16.4,
+  "n": 11,
+  "h": 2.55,
+  "depth": 2.6,
+  "w": 1.2524,
+  "eave": 0.8,
+  "dome": [
+   0.62,
+   1.5,
+   0.9
+  ],
+  "dome_tone": "+#d8ccb4",
+  "dark": "#6b5a3c"
+ },
+ "position": [
+  -8.2,
+  -385.75,
+  20.32
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-gate",
+  "c-gate",
+  "c-col-marble-dome",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

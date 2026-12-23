@@ -1,0 +1,35 @@
+{
+ "id": "fan-frame-east",
+ "name": "Fan window frame, east",
+ "generator": "wh_fanframe",
+ "params": {
+  "a": [
+   51.24,
+   0
+  ],
+  "b": [
+   51.24,
+   26.05
+  ],
+  "at": 13.03,
+  "w": 3.9,
+  "sill": 10.5,
+  "head": 13.3,
+  "frame": 0.45,
+  "key_top": 14.48
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

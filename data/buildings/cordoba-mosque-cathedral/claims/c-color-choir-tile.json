@@ -1,0 +1,16 @@
+{
+  "id": "c-color-choir-tile",
+  "attribute": "color.choir_roof",
+  "value": "#857a6c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "roof_a",
+    "roof_e"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: choir roof, sun and shade",
+  "derived_from": [],
+  "note": ""
+}

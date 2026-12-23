@@ -1,0 +1,18 @@
+{
+  "id": "c-church-heights",
+  "attribute": "heights",
+  "value": "Cornice at 7.6 m, crown of the sanctuary arch 11.6 m, top of the sanctuary 13.6 m.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "chs_717",
+    "chs_715",
+    "chs_2093",
+    "osm_church"
+  ],
+  "locator": null,
+  "method": "bldg solve on two photos of 1900 with a third of 1901 held back: held-back points came out 0.1 m off in the middle case, 0.5 m at worst. OpenStreetMap gives 13.62 m for the top.",
+  "derived_from": [],
+  "note": ""
+}

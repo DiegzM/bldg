@@ -1,0 +1,45 @@
+{
+  "id": "house-end-entablature",
+  "name": "Entablature of the end portico of the House extension",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 17.0,
+    "height": 2.15,
+    "depth": 0.9,
+    "path": [
+      [
+        -18.38,
+        -0.3
+      ],
+      [
+        -18.38,
+        -3.7299999999999973
+      ],
+      [
+        18.38,
+        -3.7299999999999973
+      ],
+      [
+        18.38,
+        -0.3
+      ]
+    ],
+    "back": 0.86,
+    "blocks": 1.05,
+    "face": 0.02
+  },
+  "position": [
+    0,
+    -110.45,
+    0
+  ],
+  "valid_from": 1867,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

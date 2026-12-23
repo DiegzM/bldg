@@ -1,0 +1,15 @@
+{
+  "id": "c-color-steel",
+  "attribute": "color.steel",
+  "value": "#5a4a42",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ballroom_2026_10"
+  ],
+  "locator": null,
+  "method": "dark primed and rusty steel in the October 2026 photo, by eye",
+  "derived_from": [],
+  "note": ""
+}

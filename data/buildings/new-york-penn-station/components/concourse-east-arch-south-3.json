@@ -1,0 +1,31 @@
+{
+  "id": "concourse-east-arch-south-3",
+  "name": "Window arch, south 3",
+  "generator": "pnyc_archring",
+  "params": {
+    "r0": 1.28,
+    "r1": 1.75,
+    "spring": 5.25,
+    "out": 0.08,
+    "n": 14
+  },
+  "position": [
+    79.42,
+    41.2,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

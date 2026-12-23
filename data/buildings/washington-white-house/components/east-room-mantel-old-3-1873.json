@@ -1,0 +1,39 @@
+{
+ "id": "east-room-mantel-old-3-1873",
+ "name": "Old East Room mantel 3",
+ "generator": "wh_fireplace",
+ "params": {
+  "a": [
+   50.165,
+   25.1
+  ],
+  "b": [
+   50.165,
+   1.0
+  ],
+  "at": 19.87,
+  "z0": 3.892,
+  "w": 1.2,
+  "h": 1.05,
+  "wide": 1.9,
+  "tall": 1.35,
+  "marble": "#dcd8ce"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1873,
+ "valid_to": 1902,
+ "claims": [
+  "c-east-room-old",
+  "c-state-floor-plan",
+  "c-mantels-old",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "replaces": "east-room-mantel-old-3"
+}

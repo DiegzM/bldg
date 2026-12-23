@@ -1,0 +1,45 @@
+{
+ "id": "north-portico-platform",
+ "name": "North portico platform",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    17.95,
+    26.02
+   ],
+   [
+    33.6,
+    26.02
+   ],
+   [
+    33.6,
+    31.42
+   ],
+   [
+    17.95,
+    31.42
+   ]
+  ],
+  "z0": 2.7,
+  "z1": 3.86
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

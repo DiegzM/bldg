@@ -1,0 +1,18 @@
+{
+  "id": "c-inscription",
+  "attribute": "inscription.west",
+  "value": "\"DEM DEUTSCHEN VOLKE\", 16 m long, letters 0.6 m high, over the west portico",
+  "valid_from": 1916,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bt_beschreibung",
+    "gable_1932",
+    "iwm_ruin_1945",
+    "zuo_west_2025"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Put up in December 1916. Two letters (D and V) are missing in photographs of 1945 and 1956."
+}

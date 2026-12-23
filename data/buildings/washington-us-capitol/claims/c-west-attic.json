@@ -1,0 +1,17 @@
+{
+  "id": "c-west-attic",
+  "attribute": "front.west_attic",
+  "value": "Solid attic raised over the middle of the west part",
+  "valid_from": 1822,
+  "valid_to": 1852,
+  "level": "inferred",
+  "sources": [
+    "west_1848",
+    "brown_old_complete",
+    "allen_04"
+  ],
+  "locator": "plate 88; photograph; West Portico about 1890",
+  "method": "Seen in 1840 and 1848 and missing in later photographs; the end is set at the rebuilding after the library fire of December 24, 1851.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,46 @@
+{
+ "id": "tower-stage3-south-first-window",
+ "name": "Third stage window, south, 1753",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   12.23,
+   -9.12
+  ],
+  "b": [
+   20.330000000000002,
+   -9.12
+  ],
+  "openings": [
+   {
+    "at": 4.05,
+    "w": 1.67,
+    "sill": 17.4,
+    "head": 19.75,
+    "panes": [
+     5,
+     5
+    ]
+   }
+  ],
+  "deep": 0.1,
+  "frame": 0.14,
+  "bar": 0.03,
+  "sills": 0.08
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": 1781,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

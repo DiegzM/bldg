@@ -1,0 +1,40 @@
+{
+  "id": "east_recess_soffit",
+  "name": "Ceiling of the east recess",
+  "generator": "solid_walls",
+  "params": {
+    "runs": [
+      [
+        [
+          30.9,
+          14.75
+        ],
+        [
+          33.35,
+          14.75
+        ]
+      ]
+    ],
+    "z0": 23.5,
+    "z1": 23.72,
+    "thickness": 4.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-render"
+  },
+  "color": {
+    "claim": "c-render-color"
+  },
+  "claims": [
+    "c-east-new",
+    "c-render",
+    "c-render-color"
+  ]
+}

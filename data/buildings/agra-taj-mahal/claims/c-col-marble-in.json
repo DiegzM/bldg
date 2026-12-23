@@ -1,0 +1,15 @@
+{
+  "id": "c-col-marble-in",
+  "attribute": "color.marble_inside",
+  "value": "#b9b4a2",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_arches"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: hall wall, lightened for the dim room",
+  "derived_from": [],
+  "note": ""
+}

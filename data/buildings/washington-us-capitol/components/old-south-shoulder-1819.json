@@ -1,0 +1,50 @@
+{
+  "id": "old-south-shoulder-1819",
+  "name": "Side of the main block of the south (old House) wing beside the recessed bay",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      18.3,
+      -24.45
+    ],
+    "b": [
+      15.9,
+      -24.45
+    ],
+    "z0": 0,
+    "z1": 19.13,
+    "t": 0.6,
+    "openings": [],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      6.0,
+      0.4,
+      0.12
+    ],
+    "back": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-south-wing-1807",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "replaces": "old-south-shoulder",
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

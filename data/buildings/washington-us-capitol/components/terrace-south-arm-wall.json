@@ -1,0 +1,52 @@
+{
+  "id": "terrace-south-arm-wall",
+  "name": "Marble wall of the terrace, south west arm",
+  "generator": "uscap_terrace_face",
+  "params": {
+    "path": [
+      [
+        -55.9,
+        -59.6
+      ],
+      [
+        -55.9,
+        -119
+      ],
+      [
+        -59.4,
+        -119
+      ],
+      [
+        -59.4,
+        -131
+      ]
+    ],
+    "foot": [
+      -11.0,
+      -11.2,
+      -11.8,
+      -11.8
+    ],
+    "z1": -1.86,
+    "courses": 7
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "claims": [
+    "c-terraces",
+    "c-terrace-levels",
+    "c-terrace-corners",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

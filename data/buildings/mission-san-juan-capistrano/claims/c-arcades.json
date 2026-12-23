@@ -1,0 +1,15 @@
+{
+  "id": "c-arcades",
+  "attribute": "corridors",
+  "value": "Brick corridors: 85 and 75 varas built in 1801, 65 more in 1802.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922"
+  ],
+  "locator": "reports for 1801 and 1802",
+  "method": null,
+  "derived_from": [],
+  "note": "The patio had them on all four sides. The report gives lengths, not which side; sides are matched by length."
+}

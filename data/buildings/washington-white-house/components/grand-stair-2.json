@@ -1,0 +1,34 @@
+{
+ "id": "grand-stair-2",
+ "name": "Grand stair west of the Cross Hall",
+ "generator": "wh_woodstair",
+ "params": {
+  "a": [
+   4.35,
+   10.5
+  ],
+  "b": [
+   10.7,
+   10.5
+  ],
+  "width": 1.3,
+  "z0": 7.0,
+  "z1": 9.91,
+  "n": 18
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-plan-1803",
+  "c-state-floor-plan",
+  "c-color-floor"
+ ],
+ "color": {
+  "claim": "c-color-floor"
+ }
+}

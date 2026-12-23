@@ -1,0 +1,25 @@
+{
+  "id": "photo_sw_1890",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non._Angle_sud-ouest._-_(Gl.I.A.b.51).jpg",
+  "title": "Photo 1890-95: south-west corner",
+  "kind": "photo",
+  "note": "Triglyph blocks with empty gaps on the south side, west room wall behind, podium.",
+  "date": "1890/1895",
+  "date_basis": "Strasbourg University estimate",
+  "author": "Paul Bette",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "bcb434a569760ddeb1a1c3edbd51336373edef78f00c9c686ea9d887ae5cbf57",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9711,
+    "lon": 23.726,
+    "heading_deg": 60,
+    "shows": "south side, west part",
+    "approximate": true
+  }
+}

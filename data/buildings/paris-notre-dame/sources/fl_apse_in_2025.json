@@ -1,0 +1,24 @@
+{
+  "id": "fl_apse_in_2025",
+  "url": "https://www.flickr.com/photos/wallyg/54538000392/",
+  "title": "Photo 2025: apse to full height",
+  "kind": "photo",
+  "note": "Three levels of the round end, with colored high windows and plain gallery windows.",
+  "archive_url": null,
+  "sha256": "7d52efd5fb0cb48a64ddda65567161fecdb006fbbbe4e62b2bd3244efa976f8a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.85292,
+    "lon": 2.35015,
+    "heading_deg": 115,
+    "shows": "apse from the nave",
+    "approximate": true
+  },
+  "date": "2025-04-14",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

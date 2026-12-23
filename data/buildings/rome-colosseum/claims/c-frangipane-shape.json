@@ -1,0 +1,17 @@
+{
+  "id": "c-frangipane-shape",
+  "attribute": "fortress.shape",
+  "value": "walled-up arches on two storeys at the east end and a plain battlemented wall top",
+  "level": "guessed",
+  "valid_from": 1100,
+  "valid_to": 1312,
+  "sources": [
+    "tcn_middle"
+  ],
+  "locator": null,
+  "method": "No picture of it is known. Drawn as the simplest form of a fort made inside arches.",
+  "derived_from": [
+    "c-frangipane"
+  ],
+  "note": ""
+}

@@ -1,0 +1,82 @@
+{
+  "id": "barrack-gables-army",
+  "name": "Stone gables of the Army store",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          6.07,
+          0
+        ],
+        "t": 0.6,
+        "z0": 6.3,
+        "top": [
+          [
+            0,
+            6.33
+          ],
+          [
+            3.035,
+            8.09
+          ],
+          [
+            6.07,
+            6.33
+          ]
+        ]
+      },
+      {
+        "a": [
+          6.07,
+          58.25
+        ],
+        "b": [
+          0,
+          58.25
+        ],
+        "t": 0.6,
+        "z0": 6.3,
+        "top": [
+          [
+            0,
+            6.33
+          ],
+          [
+            3.035,
+            8.09
+          ],
+          [
+            6.07,
+            6.33
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1913,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-army-barrack-end",
+    "c-convento-army",
+    "c-convento-army-size",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

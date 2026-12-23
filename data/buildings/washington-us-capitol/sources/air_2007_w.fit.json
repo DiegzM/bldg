@@ -1,0 +1,118 @@
+{
+  "source": "air_2007_w",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Aerial_view%2C_United_States_Capitol_building_04492v.jpg",
+  "size_px": [
+    1024,
+    699
+  ],
+  "points": [
+    {
+      "px": [
+        486.1,
+        215.6
+      ],
+      "at": [
+        0,
+        0,
+        87.8
+      ],
+      "what": "top of the statue"
+    },
+    {
+      "px": [
+        413.9,
+        405.6
+      ],
+      "at": [
+        -41.45,
+        26.15,
+        21.25
+      ],
+      "what": "west projection, north top corner"
+    },
+    {
+      "px": [
+        550.0,
+        405.6
+      ],
+      "at": [
+        -41.45,
+        -26.15,
+        21.25
+      ],
+      "what": "west projection, south top corner"
+    },
+    {
+      "px": [
+        343.3,
+        401.1
+      ],
+      "at": [
+        -18.95,
+        53.8,
+        21.25
+      ],
+      "what": "old north wing, outer top corner"
+    },
+    {
+      "px": [
+        621.1,
+        401.1
+      ],
+      "at": [
+        -18.95,
+        -53.8,
+        21.25
+      ],
+      "what": "old south wing, outer top corner"
+    },
+    {
+      "px": [
+        187.8,
+        408.3
+      ],
+      "at": [
+        -40.45,
+        110.7,
+        21.25
+      ],
+      "what": "Senate wing, north-west top corner"
+    },
+    {
+      "px": [
+        779.4,
+        408.3
+      ],
+      "at": [
+        -40.45,
+        -110.7,
+        21.25
+      ],
+      "what": "House wing, south-west top corner"
+    },
+    {
+      "px": [
+        413.9,
+        463.9
+      ],
+      "at": [
+        -41.45,
+        26.15,
+        0.1
+      ],
+      "what": "west projection, north foot"
+    },
+    {
+      "px": [
+        550.0,
+        463.9
+      ],
+      "at": [
+        -41.45,
+        -26.15,
+        0.1
+      ],
+      "what": "west projection, south foot"
+    }
+  ]
+}

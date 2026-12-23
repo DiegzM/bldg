@@ -1,0 +1,48 @@
+{
+  "id": "habs_photo_e",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026315pv.jpg",
+  "title": "HABS photo DC-37-164: east end",
+  "kind": "photo",
+  "note": "whole east end from the terrace roof",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "b81c47ac78adf84fd287370fa8e2db4e8562b6a6ce4d3197f0d01ebced397ff1",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8977,
+    "lon": -77.0358,
+    "heading_deg": 270,
+    "shows": "east end from the east terrace",
+    "approximate": true,
+    "model": {
+      "at": [
+        91.872,
+        15.061,
+        5.6
+      ],
+      "look": [
+        50.562,
+        13.474,
+        5.6
+      ],
+      "fov": 32.541,
+      "shift": [
+        0.0,
+        0.2643
+      ],
+      "size_px": [
+        1024,
+        726
+      ],
+      "residual_px": 4.8,
+      "quality": "rough"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "chapel-sanctuary-ceiling-1896",
+  "name": "Serra chapel, sanctuary ceiling",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -0.02,
+          1.3,
+          5.49,
+          12.95,
+          6.96,
+          5.57
+        ],
+        "mat": "+#f1ead9"
+      },
+      {
+        "box": [
+          0.688,
+          1.22,
+          5.25,
+          0.928,
+          7.04,
+          5.52
+        ],
+        "mat": "#6b4a30"
+      },
+      {
+        "box": [
+          2.304,
+          1.22,
+          5.25,
+          2.544,
+          7.04,
+          5.52
+        ],
+        "mat": "#6b4a30"
+      },
+      {
+        "box": [
+          3.921,
+          1.22,
+          5.25,
+          4.161,
+          7.04,
+          5.52
+        ],
+        "mat": "#6b4a30"
+      },
+      {
+        "box": [
+          5.537,
+          1.22,
+          5.25,
+          5.777,
+          7.04,
+          5.52
+        ],
+        "mat": "#6b4a30"
+      },
+      {
+        "box": [
+          8.769,
+          1.22,
+          5.25,
+          9.009,
+          7.04,
+          5.52
+        ],
+        "mat": "#6b4a30"
+      },
+      {
+        "box": [
+          10.386,
+          1.22,
+          5.25,
+          10.626,
+          7.04,
+          5.52
+        ],
+        "mat": "#6b4a30"
+      },
+      {
+        "box": [
+          12.002,
+          1.22,
+          5.25,
+          12.242,
+          7.04,
+          5.52
+        ],
+        "mat": "#6b4a30"
+      }
+    ]
+  },
+  "position": [
+    -13.993,
+    99.929,
+    0
+  ],
+  "valid_from": 1896,
+  "valid_to": 1922,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-chapel-inside",
+    "c-chapel-roofless",
+    "c-finish-plaster",
+    "c-color-inside"
+  ]
+}

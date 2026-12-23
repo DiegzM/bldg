@@ -1,0 +1,78 @@
+{
+  "id": "palas_west_buttresses",
+  "name": "Palas, west wing: corner buttresses",
+  "generator": "nsw_buttresses",
+  "params": {
+    "at": [
+      {
+        "x": -53.5,
+        "y": -16.6,
+        "dir": 236,
+        "w": 1.6,
+        "inset": 0.6,
+        "out": [
+          [
+            4.6,
+            -15
+          ],
+          [
+            1.9,
+            4.5
+          ],
+          [
+            1.7,
+            4.5
+          ],
+          [
+            0.35,
+            14.2
+          ]
+        ]
+      },
+      {
+        "x": -58.1,
+        "y": 5.85,
+        "dir": 146,
+        "w": 1.6,
+        "inset": 0.6,
+        "out": [
+          [
+            4.6,
+            -15
+          ],
+          [
+            1.9,
+            4.5
+          ],
+          [
+            1.7,
+            4.5
+          ],
+          [
+            0.35,
+            14.2
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

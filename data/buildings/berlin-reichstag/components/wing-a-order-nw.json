@@ -1,0 +1,49 @@
+{
+ "id": "wing-a-order-nw",
+ "name": "Giant half columns, north-west",
+ "generator": "brt_columns",
+ "params": {
+  "at": [
+   [
+    6.2,
+    0.42
+   ],
+   [
+    12.2,
+    0.42
+   ],
+   [
+    18.2,
+    0.42
+   ],
+   [
+    24.1,
+    0.42
+   ]
+  ],
+  "z0": 7.8,
+  "z1": 22.9,
+  "radius": 0.76,
+  "order": "corinthian",
+  "sides": 14
+ },
+ "position": [
+  -48.2,
+  -43.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-west-front",
+  "c-order",
+  "c-built",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "commons_front_2003",
+  "url": "https://commons.wikimedia.org/wiki/File:Mex-torre.jpg",
+  "title": "Commons: the tower in July 2003",
+  "kind": "photo",
+  "note": "Before the refit: floor 42 set back behind open leaning steel.",
+  "date": "2003-07",
+  "date_basis": "date taken, on the file page",
+  "author": "Bgabel",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "dbb9d05c14da3596dbe42ff01a2eca183b20b7fb0dd83c7d4812041c0feacb08",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434595,
+    "lon": -99.14124,
+    "heading_deg": 140,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

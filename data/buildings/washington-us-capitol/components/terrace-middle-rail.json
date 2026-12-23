@@ -1,0 +1,35 @@
+{
+  "id": "terrace-middle-rail",
+  "name": "Balustrade over the middle front of the west terrace",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": -1.5,
+    "height": 1.0,
+    "path": [
+      [
+        -75.59,
+        21.0
+      ],
+      [
+        -75.59,
+        -21.0
+      ]
+    ],
+    "posts": 3.0,
+    "step": 0.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "claims": [
+    "c-terraces",
+    "c-terrace-levels",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

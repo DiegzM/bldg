@@ -1,0 +1,36 @@
+{
+  "id": "ne-roof",
+  "name": "Roof of the north-east block",
+  "generator": "roof",
+  "params": {
+    "type": "gable",
+    "width": 7.7,
+    "depth": 8.4,
+    "pitch_deg": 20.5,
+    "ridge": "y",
+    "overhang": 0.4,
+    "rake_start": 0.02,
+    "rake_end": 0.25,
+    "filled": false,
+    "cap": 0.1
+  },
+  "position": [
+    44.6,
+    17.0,
+    12.32
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-ne-block",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

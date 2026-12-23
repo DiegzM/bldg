@@ -1,0 +1,25 @@
+{
+  "id": "inside_2026_02",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Interior_of_the_Colosseum_02.jpg",
+  "title": "Colosseum in September 2026: corridor 1, ground level",
+  "kind": "photo",
+  "note": "Vault of the outer corridor, piers and arches.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page of the same set",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "af57104fb1474aa90523482982c3f91d152645bde4d9d0efb008b0a485e80f67",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8909,
+    "lon": 12.492,
+    "heading_deg": 100,
+    "shows": "corridor 1, ground level",
+    "approximate": true
+  }
+}

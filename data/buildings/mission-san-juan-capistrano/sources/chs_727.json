@@ -1,0 +1,25 @@
+{
+  "id": "chs_727",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano,_showing_ruined_altar_of_stone_church,_California,_ca.1900_(CHS-727).jpg",
+  "title": "CHS photo 727: ruined altar of the stone church",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "87ef4421a4e3a3876bc56adf2270ac5957e0216adc506ad4493b3f89ccc715a7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 9,
+    "shows": "adobe wall on the east side, low front wall, buttressed pilaster",
+    "approximate": true
+  }
+}

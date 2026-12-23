@@ -1,0 +1,16 @@
+{
+  "id": "c-porch-floor",
+  "attribute": "porch.floor_pattern",
+  "value": "white marble with four round slabs 3.0 across in the middle lane at y = 29.7, 34.1, 38.65 and 43.25, and three of 2.9 in each side lane at x = -11.7 and 11.7, y = 34.15, 38.7 and 43.2; gray granite, set in white veined bands",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_plan",
+    "door_2013"
+  ],
+  "locator": null,
+  "method": "places and sizes from F. Piranesi plate II, color of one disc from the 2013 photo; his plan shows brick paving between them in 1790",
+  "derived_from": [],
+  "note": ""
+}

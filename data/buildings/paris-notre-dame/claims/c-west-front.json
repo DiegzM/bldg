@@ -1,0 +1,18 @@
+{
+  "id": "c-west-front",
+  "attribute": "west_front.form",
+  "value": "three doors, a gallery of kings, a rose between two pairs of windows, and a tall open colonnade",
+  "level": "inferred",
+  "valid_from": 1220,
+  "valid_to": null,
+  "sources": [
+    "mono_west",
+    "fl_west_2025",
+    "loc_baldus_west",
+    "mono_long"
+  ],
+  "locator": null,
+  "method": "levels scaled from plate 2 with the towers at 67.3 m over the floor; the rose center then lies at 27.2 m, as the photos say (27.2 m, give or take 0.4)",
+  "derived_from": [],
+  "note": "Statues and reliefs are drawn as plain stand-ins."
+}

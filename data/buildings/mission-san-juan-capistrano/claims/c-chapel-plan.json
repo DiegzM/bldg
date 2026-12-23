@@ -1,0 +1,18 @@
+{
+  "id": "c-chapel-plan",
+  "attribute": "plan",
+  "value": "Long narrow adobe chapel: choir end, nave 5.5 m wide, sanctuary and a sacristy behind, a cloister on the west, a baptistry and buttresses on the east.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_11",
+    "habs_sheet_13",
+    "habs_sheet_14",
+    "newcomb_1916"
+  ],
+  "locator": "sheet 11, ground floor plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

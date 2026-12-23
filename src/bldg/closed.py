@@ -4,6 +4,7 @@ From points spread over each space (the `interior` walk area of building.json, a
 in all directions. A ray that climbs at `MIN_ELEVATION` or more and hits nothing in a year the space stands has found
 an opening to the sky. Points inside a solid part are skipped, and so are points that are outdoors: most level rays
 escape, or some do and most of the sky overhead is open (a yard or a nook between wings that the walk area covers).
+Years in `interior.roofless` of building.json (a ruin, with its claim) are left out for the walk area.
 Low rays are ignored: doors and unglazed windows let level rays out, and that is not a hole in the roof.
 """
 import math
@@ -78,9 +79,12 @@ def find(glb, d, min_elevation=MIN_ELEVATION):
         alive_by_year[year] = keep[mesh.part]
     findings, stats = [], {"spaces": 0, "points": 0, "skipped_inside_solid": 0, "skipped_outdoors": 0}
     first = min(starts) if starts else None
+    roofless = [(r["valid_from"], r["valid_to"]) for r in (d["building"].get("interior") or {}).get("roofless") or []]
     for name, points, start, end in spaces(d):
         stats["spaces"] += 1
         years = [y for y in eras if (y is None or ((start or first or y) <= y and (end is None or y < end)))]
+        if name == "interior walk area":  # a ruin: the sources say it had no roof in these years
+            years = [y for y in years if y is None or not any(a <= y < b for a, b in roofless)]
         for point in points:
             hits = cast_all(mesh, point, dirs)
             stats["points"] += 1

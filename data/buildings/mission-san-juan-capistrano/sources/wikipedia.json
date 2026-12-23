@@ -1,0 +1,14 @@
+{
+  "id": "wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mission_San_Juan_Capistrano",
+  "title": "Wikipedia: Mission San Juan Capistrano",
+  "kind": "text",
+  "note": "Good overview; exact numbers taken only where another source agrees.",
+  "archive_url": null,
+  "sha256": "1b7889eeb2c118741964c09b0df919b901042066987d73965ff6d9275d5add7a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

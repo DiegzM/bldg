@@ -1,0 +1,16 @@
+{
+  "id": "c-frame-1951",
+  "attribute": "frame.tower_built",
+  "value": "1951",
+  "level": "inferred",
+  "valid_from": 1951,
+  "valid_to": null,
+  "sources": [
+    "commons_steel_1951",
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": "an archive photo dated about 1951 shows the bare tower steel",
+  "derived_from": [],
+  "note": ""
+}

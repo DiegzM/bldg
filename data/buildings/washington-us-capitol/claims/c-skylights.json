@@ -1,0 +1,15 @@
+{
+  "id": "c-skylights",
+  "attribute": "plaza.skylights",
+  "value": "Two big flat skylights 26 by 17 m and four small ones 9 by 9 m in the east plaza",
+  "valid_from": 2008,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "cvc_plaza_2008"
+  ],
+  "locator": null,
+  "method": "Corners read in the 2008 aerial and put on the ground with its fitted camera; the mirrored pairs agree within 2 m.",
+  "derived_from": [],
+  "note": ""
+}

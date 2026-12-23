@@ -1,0 +1,15 @@
+{
+  "id": "c-old-size",
+  "attribute": "old_offices.size_m",
+  "value": "33.5 square, 20.5 high, corner tower 27",
+  "level": "guessed",
+  "valid_from": 1937,
+  "valid_to": 1948,
+  "sources": [
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": "the plot size of the later tower; storeys of about 4 m counted in the photo",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-plan-transept",
+  "attribute": "transept.plan",
+  "value": "crossing piers 15.6 m apart along the church; the arms are 14 m wide inside",
+  "level": "inferred",
+  "valid_from": 1200,
+  "valid_to": null,
+  "sources": [
+    "mono_plan",
+    "mono_plan_east",
+    "osm_outline",
+    "friends_layout"
+  ],
+  "locator": null,
+  "method": "read off the 1853 plates in pixels with their meter scales; bays checked against the map outline, within 0.4 m",
+  "derived_from": [],
+  "note": ""
+}

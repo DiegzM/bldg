@@ -1,13 +1,13 @@
 {
   "id": "c-finish-inside",
-  "attribute": "finish.inside walls",
+  "attribute": "inside.finish",
   "value": "plaster",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "parish_restoration",
-    "socal_2024"
+    "socal_nave_2024",
+    "maitai_2016"
   ],
   "locator": null,
   "method": null,

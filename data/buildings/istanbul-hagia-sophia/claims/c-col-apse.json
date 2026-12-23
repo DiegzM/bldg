@@ -1,0 +1,15 @@
+{
+  "id": "c-col-apse",
+  "attribute": "color.apse",
+  "value": "#9c4a37",
+  "valid_from": 1930,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_e_2011"
+  ],
+  "locator": null,
+  "method": "read by eye from a daylight photo",
+  "derived_from": [],
+  "note": "The apse red is seen on color photos only; its first year is not known."
+}

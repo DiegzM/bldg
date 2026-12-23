@@ -1,0 +1,45 @@
+{
+  "id": "porch-415",
+  "name": "Porch of the second church",
+  "generator": "hsoph_portico",
+  "params": {
+    "large": [
+      -6.7,
+      -3.1,
+      3.1,
+      6.7
+    ],
+    "small": [
+      -20.9,
+      -17.3,
+      -13.7,
+      -10.2,
+      10.2,
+      13.7,
+      17.3,
+      20.9
+    ],
+    "axis_x": -70.1,
+    "half": 23.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 415,
+  "valid_to": 532,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-second-church",
+    "c-second-porch",
+    "c-fin-marble",
+    "c-col-marble"
+  ],
+  "note": "After the drawing its excavator made; the south half and all heights are a reconstruction."
+}

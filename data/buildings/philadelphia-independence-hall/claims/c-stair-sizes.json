@@ -1,0 +1,17 @@
+{
+  "id": "c-stair-sizes",
+  "attribute": "room.tower_stair_sizes",
+  "value": "open stair with landings about 1.6, 4.1 and 6.4 m up",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09",
+    "habs_10",
+    "habs_22"
+  ],
+  "locator": "scaled from the plans and section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

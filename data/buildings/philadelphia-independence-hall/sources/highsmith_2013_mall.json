@@ -1,0 +1,45 @@
+{
+  "id": "highsmith_2013_mall",
+  "url": "https://www.loc.gov/pictures/item/2019689171/",
+  "title": "Highsmith photo: from the mall, July 2013",
+  "kind": "photo",
+  "note": "north front, arcades and wings from far off",
+  "date": "2013-07-12",
+  "date_basis": "library date",
+  "author": "Carol M. Highsmith",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9511,
+    "lon": -75.1493,
+    "heading_deg": 200,
+    "shows": "north front from the mall",
+    "approximate": true,
+    "model": {
+      "at": [
+        11.832,
+        143.725,
+        6.93
+      ],
+      "look": [
+        11.199,
+        8.297,
+        23.391
+      ],
+      "fov": 32.517,
+      "roll_deg": 0.415,
+      "size_px": [
+        1024,
+        683
+      ],
+      "residual_px": 0.9,
+      "quality": "rough"
+    }
+  }
+}

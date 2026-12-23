@@ -1,0 +1,137 @@
+{
+  "id": "barrack-cross-up",
+  "name": "Upper walls between the rooms",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0.945,
+          8.79
+        ],
+        "b": [
+          5.215,
+          8.79
+        ],
+        "t": 0.85,
+        "z0": 3.18,
+        "top": 6.1,
+        "openings": [
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": -0.3,
+            "head": 2.2
+          },
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": 3.3,
+            "head": 5.5
+          }
+        ]
+      },
+      {
+        "a": [
+          0.945,
+          14.33
+        ],
+        "b": [
+          5.215,
+          14.33
+        ],
+        "t": 0.81,
+        "z0": 3.18,
+        "top": 6.1,
+        "openings": [
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": -0.3,
+            "head": 2.2
+          },
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": 3.3,
+            "head": 5.5
+          }
+        ]
+      },
+      {
+        "a": [
+          0.945,
+          30.57
+        ],
+        "b": [
+          5.215,
+          30.57
+        ],
+        "t": 0.81,
+        "z0": 3.18,
+        "top": 6.1,
+        "openings": [
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": -0.3,
+            "head": 2.2
+          },
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": 3.3,
+            "head": 5.5
+          }
+        ]
+      },
+      {
+        "a": [
+          0.945,
+          36.4
+        ],
+        "b": [
+          5.215,
+          36.4
+        ],
+        "t": 0.95,
+        "z0": 3.18,
+        "top": 6.1,
+        "openings": [
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": -0.3,
+            "head": 2.2
+          },
+          {
+            "at": 3.22,
+            "w": 1.19,
+            "sill": 3.3,
+            "head": 5.5
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1756,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-convento-two-storey",
+    "c-convento-plan",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

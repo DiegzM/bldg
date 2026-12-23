@@ -1,0 +1,25 @@
+{
+  "id": "savage_1880s",
+  "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_old_Mission_San_Juan_de_Capistrano,_Cal._C.R._Savage,_Photo.jpg",
+  "title": "Savage photo: ruins of the old mission",
+  "kind": "photo",
+  "note": "",
+  "date": "1880/1890",
+  "date_basis": "catalog range; the bare gable and board filling are gone in later views",
+  "author": "C. R. Savage",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "01c76b1cec1fc41857e94376e6413bf20c9042be984016072734a5cf41c09c57",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 192,
+    "shows": "chapel arcade from the north, roofed corridor, south range",
+    "approximate": true
+  }
+}

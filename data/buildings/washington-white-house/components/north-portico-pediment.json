@@ -1,0 +1,36 @@
+{
+ "id": "north-portico-pediment",
+ "name": "North portico pediment and roof",
+ "generator": "wh_pediment",
+ "params": {
+  "a": [
+   33.27,
+   38.7
+  ],
+  "b": [
+   18.3,
+   38.7
+  ],
+  "z": 16.35,
+  "rise": 3.05,
+  "cornice": 0.5,
+  "out": 0.76,
+  "blocks": 0.72,
+  "sunk": 0.3,
+  "depth": 24.7
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": 1927,
+ "claims": [
+  "c-north-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

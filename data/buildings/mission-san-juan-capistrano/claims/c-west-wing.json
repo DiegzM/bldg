@@ -1,0 +1,18 @@
+{
+  "id": "c-west-wing",
+  "attribute": "west_wing",
+  "value": "The west side of the patio held the workshops.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "newcomb_1916",
+    "habs_1g_1",
+    "habs_1g_3"
+  ],
+  "locator": null,
+  "method": "Rooms and widths from the 1916 plan and the ruins of 1937; doors and windows are guessed from the south range.",
+  "derived_from": [],
+  "note": ""
+}

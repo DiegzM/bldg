@@ -1,0 +1,45 @@
+{
+  "id": "ramp-ne",
+  "name": "Stair ramp, north-east",
+  "generator": "hsoph_hipped",
+  "params": {
+    "x0": 41.7,
+    "y0": 23.2,
+    "x1": 49.2,
+    "y1": 34.0,
+    "height": 17,
+    "rise": 1.0,
+    "rows": [
+      [
+        3.5,
+        5.2,
+        0.9,
+        3.4
+      ],
+      [
+        10.5,
+        12.2,
+        0.9,
+        3.4
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-ramps",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

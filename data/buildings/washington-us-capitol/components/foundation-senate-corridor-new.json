@@ -1,0 +1,46 @@
+{
+  "id": "foundation-senate-corridor-new",
+  "name": "Foundation under the new east side of the corridor to the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        8.5,
+        53.6
+      ],
+      [
+        22.75,
+        53.6
+      ],
+      [
+        22.75,
+        66.9
+      ],
+      [
+        8.5,
+        66.9
+      ]
+    ],
+    "z0": -2.5,
+    "z1": 0.03,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-foundations",
+    "c-corridor-east-1960",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

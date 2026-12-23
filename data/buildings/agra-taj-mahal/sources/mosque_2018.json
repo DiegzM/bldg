@@ -1,0 +1,24 @@
+{
+  "id": "mosque_2018",
+  "url": "https://commons.wikimedia.org/wiki/File:Agra-Taj_Mahal-24-Moschee-2018-gje.jpg",
+  "title": "Mosque 2018: from the garden walk",
+  "kind": "photo",
+  "note": "Mosque over the south wall of the terrace with its pierced railing",
+  "date": "2018-11-22",
+  "date_basis": "date on the file page",
+  "author": "Gerd Eichmann",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1745,
+    "lon": 78.0414,
+    "heading_deg": 300,
+    "shows": "mosque and terrace wall",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "21522469a5bc1ccf8686e87e17693474d3804791978c725d2b5b374989fb6654",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

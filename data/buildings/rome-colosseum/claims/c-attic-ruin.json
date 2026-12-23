@@ -1,0 +1,17 @@
+{
+  "id": "c-attic-ruin",
+  "attribute": "top_storey.edge",
+  "value": "the cornice survives in bays 4 to 7 and 30 to 36; between them the top is worn, with two dips near bays 8 and 29",
+  "level": "inferred",
+  "valid_from": 1349,
+  "valid_to": null,
+  "sources": [
+    "drone_north_2021",
+    "outside_2026_01",
+    "alinari_5819"
+  ],
+  "locator": null,
+  "method": "Read with fitted cameras: about 49.1 m with cornice, 48.5 m worn, 46.8 and 46.0 m in the dips. Date it broke unknown; drawn from 1349.",
+  "derived_from": [],
+  "note": ""
+}

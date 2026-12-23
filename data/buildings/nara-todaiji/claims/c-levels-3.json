@@ -1,0 +1,21 @@
+{
+  "id": "c-levels-3",
+  "attribute": "height.levels",
+  "value": "from the front yard: floor 2.0 m, lower roof edge 15.8, upper wall foot 22.8, upper roof edge 29.1, ridge 47.4, top of the ridge ends 50.6",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007",
+    "aerial_2023",
+    "front_props",
+    "temple_page"
+  ],
+  "locator": null,
+  "method": "bldg solve outside: four photos at once, within 4 pixels; two more held back agree within 0.3 m (median); the temple's 48.742 m fits the height from the floor to the top of the ridge ends (48.6)",
+  "derived_from": [
+    "c-bays-3"
+  ],
+  "note": ""
+}

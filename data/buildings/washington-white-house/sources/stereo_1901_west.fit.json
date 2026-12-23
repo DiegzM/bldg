@@ -1,0 +1,215 @@
+{
+  "source": "stereo_1901_west",
+  "size_px": [
+    420,
+    440
+  ],
+  "points": [
+    {
+      "px": [
+        9,
+        231
+      ],
+      "at": [
+        0,
+        22.95,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        32.3,
+        229.5
+      ],
+      "at": [
+        0,
+        18.61,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        92.8,
+        226.3
+      ],
+      "at": [
+        0,
+        7.38,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        92.8,
+        243.7
+      ],
+      "at": [
+        0,
+        7.38,
+        10.9
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        118.6,
+        225.2
+      ],
+      "at": [
+        0,
+        2.93,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        118.6,
+        242.5
+      ],
+      "at": [
+        0,
+        2.93,
+        10.9
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        142.8,
+        224.3
+      ],
+      "at": [
+        2.67,
+        0,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        142.8,
+        241
+      ],
+      "at": [
+        2.67,
+        0,
+        10.9
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        154.3,
+        224.6
+      ],
+      "at": [
+        6.65,
+        0,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        165.2,
+        224.6
+      ],
+      "at": [
+        10.82,
+        0,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        175.2,
+        224.6
+      ],
+      "at": [
+        14.95,
+        0,
+        13.72
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        175.2,
+        240.8
+      ],
+      "at": [
+        14.95,
+        0,
+        10.9
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        144,
+        257.4
+      ],
+      "at": [
+        2.67,
+        0,
+        8.32
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        144,
+        279.7
+      ],
+      "at": [
+        2.67,
+        0,
+        4.77
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        176.8,
+        256.3
+      ],
+      "at": [
+        14.95,
+        0,
+        8.32
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        176.8,
+        276.5
+      ],
+      "at": [
+        14.95,
+        0,
+        4.77
+      ],
+      "what": "main house: window head, sill or corner"
+    },
+    {
+      "px": [
+        134,
+        195.4
+      ],
+      "at": [
+        0,
+        0,
+        18.33
+      ],
+      "what": "main house: window head, sill or corner"
+    }
+  ],
+  "roll": true,
+  "note": "read on the left half of the stereo card, cut out of the 1024 px picture at (95, 33); no direct link to a single half exists"
+}

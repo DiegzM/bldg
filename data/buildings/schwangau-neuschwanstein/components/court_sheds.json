@@ -1,0 +1,45 @@
+{
+  "id": "court_sheds",
+  "name": "Timber sheds on the upper court",
+  "generator": "nsw_sheds",
+  "params": {
+    "at": [
+      [
+        5,
+        3,
+        38,
+        8,
+        -0.4,
+        2.9,
+        5.0
+      ],
+      [
+        14,
+        -6,
+        22,
+        -1.5,
+        -0.4,
+        2.4,
+        3.9
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "valid_to": 1880,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-trestles",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ]
+}

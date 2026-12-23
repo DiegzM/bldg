@@ -1,0 +1,17 @@
+{
+  "id": "c-qibla-3",
+  "attribute": "qibla.third",
+  "value": "double wall: inner face 106.3 m from the court front, a row of rooms, outer face at 113.8 m",
+  "valid_from": 962,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mae_plan_1868",
+    "commons_plan_toledano",
+    "osm_mosque"
+  ],
+  "locator": null,
+  "method": "read on the two plans and scaled to the map; about 0.5 m",
+  "derived_from": [],
+  "note": ""
+}

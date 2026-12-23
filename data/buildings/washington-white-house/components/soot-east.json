@@ -1,0 +1,84 @@
+{
+ "id": "soot-east",
+ "name": "Soot of the fire, east",
+ "generator": "wh_soot",
+ "params": {
+  "a": [
+   51.24,
+   0
+  ],
+  "b": [
+   51.24,
+   26.05
+  ],
+  "openings": [
+   {
+    "at": 2.93,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 7.38,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 18.61,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "tri"
+   },
+   {
+    "at": 22.95,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "hood": "arc"
+   },
+   {
+    "at": 2.93,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   },
+   {
+    "at": 7.38,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   },
+   {
+    "at": 18.61,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   },
+   {
+    "at": 22.95,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "hood": "none"
+   }
+  ],
+  "tall": 1.7
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1814,
+ "valid_to": 1817,
+ "claims": [
+  "c-burned-1814"
+ ]
+}

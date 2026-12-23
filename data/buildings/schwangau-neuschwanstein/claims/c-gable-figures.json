@@ -1,0 +1,16 @@
+{
+  "id": "c-gable-figures",
+  "attribute": "palas.gable_figures",
+  "value": "a lion on the east gable, a knight on the west gable",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "court_east_gable",
+    "johannes_1886"
+  ],
+  "locator": "gable tips",
+  "method": "Seen on the photographs; drawn as plain stand-ins without likeness.",
+  "derived_from": [],
+  "note": ""
+}

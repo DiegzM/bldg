@@ -1,0 +1,16 @@
+{
+  "id": "c-opened-1894",
+  "attribute": "dates.opened",
+  "value": "5 December 1894",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_de",
+    "bt_geschichte"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

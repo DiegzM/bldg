@@ -1,0 +1,81 @@
+{
+  "id": "nave_gallery_roof_first_west",
+  "name": "First roof over the nave gallery",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            16.23,
+            -8.0,
+            24.9
+          ],
+          [
+            28.13,
+            -8.0,
+            24.9
+          ],
+          [
+            28.13,
+            -14.1,
+            20.2
+          ],
+          [
+            16.23,
+            -14.1,
+            20.2
+          ]
+        ],
+        "t": 0.2
+      },
+      {
+        "pts": [
+          [
+            16.23,
+            14.1,
+            20.2
+          ],
+          [
+            28.13,
+            14.1,
+            20.2
+          ],
+          [
+            28.13,
+            8.0,
+            24.9
+          ],
+          [
+            16.23,
+            8.0,
+            24.9
+          ]
+        ],
+        "t": 0.2
+      }
+    ],
+    "mat": "roof"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "valid_to": 1245,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-west-built",
+    "c-first-design",
+    "c-finish-roof",
+    "c-color-roof"
+  ]
+}

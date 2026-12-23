@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-concrete",
+  "attribute": "finish.concrete",
+  "value": "rubble-stone",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_above_2021"
+  ],
+  "locator": null,
+  "method": "Bare Roman concrete of the slopes in the photos.",
+  "derived_from": [],
+  "note": ""
+}

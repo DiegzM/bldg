@@ -1,0 +1,36 @@
+{
+ "id": "north-pediment-1817",
+ "name": "Pediment of the first north front",
+ "generator": "wh_pediment",
+ "params": {
+  "a": [
+   33.27,
+   26.6
+  ],
+  "b": [
+   18.3,
+   26.6
+  ],
+  "z": 16.35,
+  "depth": 12.6,
+  "rise": 3.05,
+  "cornice": 0.5,
+  "out": 0.76,
+  "blocks": 0.72
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": 1830,
+ "claims": [
+  "c-north-portico-size",
+  "c-entablature",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

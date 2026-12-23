@@ -1,0 +1,33 @@
+{
+  "id": "mission-store-roof",
+  "name": "Mission store roof",
+  "generator": "tile_roof",
+  "params": {
+    "length": 12.6,
+    "span": 7.6,
+    "rise": 1.35,
+    "eave": 0.4,
+    "rake": [
+      0.3,
+      0
+    ]
+  },
+  "position": [
+    -42.6,
+    -2.3,
+    3.19
+  ],
+  "valid_from": 2012,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-store",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

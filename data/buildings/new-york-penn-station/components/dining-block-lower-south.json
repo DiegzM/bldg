@@ -1,0 +1,215 @@
+{
+  "id": "dining-block-lower-south",
+  "name": "Dining block windows, south",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          147.62,
+          16.2
+        ],
+        "b": [
+          147.62,
+          55.6
+        ],
+        "openings": [
+          {
+            "at": 5.0,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 5.0,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 9.2,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 9.2,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 13.4,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 13.4,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 17.6,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 17.6,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 21.8,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 21.8,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 26.0,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 26.0,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 30.2,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 30.2,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 34.4,
+            "w": 1.2,
+            "sill": 7.4,
+            "head": 9.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          },
+          {
+            "at": 34.4,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.4,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": -0.06,
+    "tone": "#4a4a45",
+    "frame": 0.1
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-dining",
+    "c-stone-date",
+    "c-gone-middle"
+  ],
+  "replaces": null,
+  "note": ""
+}

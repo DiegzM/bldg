@@ -1,0 +1,25 @@
+{
+  "id": "outside_2026_17",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_17.jpg",
+  "title": "Colosseum in September 2026: west end from the south-west",
+  "kind": "photo",
+  "note": "Section through corridors 1 and 2 at the broken end.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "465c51e0a6b00a061398d75dae9529758dd340f09ff2e7e645eb75ca5aff28d5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8898,
+    "lon": 12.4903,
+    "heading_deg": 50,
+    "shows": "west end from the south-west",
+    "approximate": true
+  }
+}

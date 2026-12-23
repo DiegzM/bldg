@@ -1,0 +1,48 @@
+{
+ "id": "main-base-south",
+ "name": "Water table, south",
+ "generator": "ihall_plinth",
+ "params": {
+  "a": [
+   0,
+   0
+  ],
+  "b": [
+   32.576,
+   0
+  ],
+  "z0": 0,
+  "z1": 1.4,
+  "out": 0.06,
+  "t": 0.09,
+  "gaps": [
+   [
+    11.0,
+    21.6
+   ]
+  ],
+  "cap": [
+   0.09,
+   0.004
+  ],
+  "stone": "wall"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-rear-trim",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

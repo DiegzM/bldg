@@ -1,0 +1,50 @@
+{
+ "id": "lantern-frame-1945",
+ "name": "Burnt frame of the lantern",
+ "generator": "brt_columns",
+ "params": {
+  "at": [
+   [
+    -1.9,
+    -1.9
+   ],
+   [
+    -1.9,
+    1.9
+   ],
+   [
+    1.9,
+    -1.9
+   ],
+   [
+    1.9,
+    1.9
+   ]
+  ],
+  "z0": 58.64,
+  "z1": 62.2,
+  "radius": 0.32,
+  "order": "doric",
+  "sides": 6
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1945,
+ "valid_to": 1954,
+ "claims": [
+  "c-lantern-1894",
+  "c-damage-1945",
+  "c-battle-1945",
+  "c-dome-removed",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-villaviciosa",
+  "attribute": "skylight.villaviciosa",
+  "value": "raised ribbed dome over the start of al-Hakam’s hall on the mihrab axis, crossing lobed arches; main chapel of the church from 1236 to 1607",
+  "valid_from": 962,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es"
+  ],
+  "locator": "Villaviciosa chapel",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

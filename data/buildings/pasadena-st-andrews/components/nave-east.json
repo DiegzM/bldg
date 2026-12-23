@@ -1,0 +1,204 @@
+{
+  "id": "nave-east",
+  "name": "Front gable over the porch",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          50.3,
+          -2.29
+        ],
+        "b": [
+          50.3,
+          17.0
+        ],
+        "t": 0.7,
+        "top": [
+          [
+            0,
+            11.75
+          ],
+          [
+            2.28,
+            11.75
+          ],
+          [
+            2.29,
+            19.46
+          ],
+          [
+            10.04,
+            22.6
+          ],
+          [
+            17.79,
+            19.46
+          ],
+          [
+            17.8,
+            11.75
+          ],
+          [
+            19.29,
+            11.75
+          ]
+        ],
+        "z0": 0,
+        "openings": [
+          {
+            "at": 6.04,
+            "w": 1.68,
+            "sill": 13.33,
+            "head": 17.52,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 10.04,
+            "w": 1.68,
+            "sill": 13.33,
+            "head": 17.52,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 14.04,
+            "w": 1.68,
+            "sill": 13.33,
+            "head": 17.52,
+            "grid": [
+              4,
+              8
+            ],
+            "set": 0.22,
+            "frame": [
+              0.12,
+              0.05
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 5.34,
+            "w": 1.95,
+            "sill": 1.38,
+            "head": 4.55,
+            "fill": "door",
+            "top": "flat",
+            "rows": 4,
+            "set": 0.3,
+            "door": true,
+            "frame": [
+              0.22,
+              0.08
+            ]
+          },
+          {
+            "at": 14.74,
+            "w": 1.95,
+            "sill": 1.38,
+            "head": 4.55,
+            "fill": "door",
+            "top": "flat",
+            "rows": 4,
+            "set": 0.3,
+            "door": true,
+            "frame": [
+              0.22,
+              0.08
+            ]
+          },
+          {
+            "at": 10.04,
+            "w": 2.3,
+            "sill": 1.38,
+            "head": 5.0,
+            "fill": "door",
+            "top": "flat",
+            "rows": 4,
+            "set": 0.3,
+            "door": true,
+            "frame": [
+              0.26,
+              0.1
+            ]
+          },
+          {
+            "at": 10.04,
+            "w": 0.7,
+            "sill": 20.35,
+            "head": 21.05,
+            "top": "full",
+            "fill": "glass",
+            "frame": [
+              0.12,
+              0.06
+            ]
+          },
+          {
+            "at": 5.89,
+            "w": 0.5,
+            "sill": 19.1,
+            "head": 19.6,
+            "top": "full",
+            "fill": "glass",
+            "frame": [
+              0.1,
+              0.06
+            ]
+          },
+          {
+            "at": 14.19,
+            "w": 0.5,
+            "sill": 19.1,
+            "head": 19.6,
+            "top": "full",
+            "fill": "glass",
+            "frame": [
+              0.1,
+              0.06
+            ]
+          }
+        ]
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-nave-size",
+    "c-front-windows",
+    "c-front-doors",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-soot",
+  "attribute": "color.soot",
+  "value": "#3a342e",
+  "valid_from": 1814,
+  "valid_to": 1817,
+  "level": "inferred",
+  "sources": [
+    "munger_1814"
+  ],
+  "locator": null,
+  "method": "black soot over the windows in the watercolor",
+  "derived_from": [],
+  "note": ""
+}

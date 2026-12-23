@@ -1,0 +1,83 @@
+{
+  "id": "choir-skin-s",
+  "name": "Choir, south wall, arched recesses",
+  "generator": "mqc_wall",
+  "params": {
+    "end_in": [
+      1
+    ],
+    "end_tone": "#e9e2d2",
+    "a": [
+      -4.5,
+      -58.0
+    ],
+    "b": [
+      23.6,
+      -58.0
+    ],
+    "z0": -0.5,
+    "z1": 26.5,
+    "t": 0.89,
+    "openings": [
+      {
+        "at": 4.1,
+        "w": 5.3,
+        "sill": 14.0,
+        "head": 25.0,
+        "kind": "open",
+        "n": 14
+      },
+      {
+        "at": 11.1,
+        "w": 5.3,
+        "sill": 14.0,
+        "head": 25.0,
+        "kind": "open",
+        "n": 14
+      },
+      {
+        "at": 18.1,
+        "w": 5.3,
+        "sill": 14.0,
+        "head": 25.0,
+        "kind": "open",
+        "n": 14
+      },
+      {
+        "at": 24.9,
+        "w": 5.3,
+        "sill": 14.0,
+        "head": 25.0,
+        "kind": "open",
+        "n": 14
+      }
+    ],
+    "bands": [
+      {
+        "z": 25.9,
+        "h": 0.58,
+        "out": 0.38
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

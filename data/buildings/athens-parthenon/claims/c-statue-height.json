@@ -1,0 +1,15 @@
+{
+  "id": "c-statue-height",
+  "attribute": "statue_base.height_m",
+  "value": 1.3,
+  "level": "documented",
+  "valid_from": -438,
+  "valid_to": 590,
+  "sources": [
+    "wp_athena"
+  ],
+  "locator": "1.30 to 1.50 high; 8.065 x 4.10",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

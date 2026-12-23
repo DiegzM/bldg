@@ -1,0 +1,25 @@
+{
+  "id": "back_deer_2010",
+  "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BB%8F%E6%AE%BF%E5%BE%8C%E3%82%8D%E5%A7%BF%E3%81%A8%E5%AD%90%E9%B9%BF_-_panoramio.jpg",
+  "title": "Back over the lecture hall stones, April 2010",
+  "kind": "photo",
+  "note": "North side whole; ground rises toward the back; red wall below.",
+  "date": "2010-04-04",
+  "date_basis": "page",
+  "author": "Tamachatora",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "eb1db55b0e651b517e3b58737374bea7ca62c204dc7b8c2a883e918856de7369",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.69091,
+    "lon": 135.83994,
+    "heading_deg": 180,
+    "shows": "north side",
+    "approximate": true
+  }
+}

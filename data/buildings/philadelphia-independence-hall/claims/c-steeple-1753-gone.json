@@ -1,0 +1,15 @@
+{
+  "id": "c-steeple-1753-gone",
+  "attribute": "steeple.first_removed",
+  "value": 1781,
+  "valid_from": 1781,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_01"
+  ],
+  "locator": "paragraph 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

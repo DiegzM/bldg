@@ -1,0 +1,45 @@
+{
+ "id": "ruin-rubble",
+ "name": "Rubble in the courts",
+ "generator": "brt_heaps",
+ "params": {
+  "items": [
+   [
+    36,
+    8,
+    4,
+    3,
+    1.3,
+    1.0
+   ],
+   [
+    -31,
+    -6,
+    4,
+    4,
+    1.2,
+    1.0
+   ]
+  ],
+  "seed": 5
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1945,
+ "valid_to": 1957,
+ "claims": [
+  "c-damage-1945",
+  "c-battle-1945",
+  "c-ornament-removed",
+  "c-color-brick"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-brick"
+ },
+ "note": ""
+}

@@ -1,0 +1,117 @@
+{
+ "id": "main-west-wall",
+ "name": "West wall, sandstone",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   0,
+   26.05
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "z0": 3.86,
+  "z1": 16.3,
+  "t": 1.15,
+  "openings": [
+   {
+    "at": 23.12,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 18.67,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 7.44,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 3.1,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32
+   },
+   {
+    "at": 23.12,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 18.67,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 7.44,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 3.1,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 13.02,
+    "w": 1.43,
+    "sill": 4.1,
+    "head": 9.25,
+    "top": "round"
+   },
+   {
+    "at": 11.51,
+    "w": 0.69,
+    "sill": 5.07,
+    "head": 8.54
+   },
+   {
+    "at": 14.53,
+    "w": 0.69,
+    "sill": 5.07,
+    "head": 8.54
+   },
+   {
+    "at": 13.02,
+    "w": 3.9,
+    "sill": 10.5,
+    "head": 13.3,
+    "top": "round"
+   }
+  ],
+  "inside": "#e6e2d6",
+  "reveal": "#e6e2d6"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-main-size",
+  "c-wall-heights",
+  "c-end-bays",
+  "c-windows",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

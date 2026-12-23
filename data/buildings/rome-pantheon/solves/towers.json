@@ -1,0 +1,445 @@
+{
+ "unknowns": {
+  "by": {
+   "start": 35.2,
+   "min": 33,
+   "max": 37
+  },
+  "tin": {
+   "start": 10,
+   "min": 6,
+   "max": 13
+  },
+  "tout": {
+   "start": 15,
+   "min": 12,
+   "max": 18
+  },
+  "ty": {
+   "start": 33,
+   "min": 26,
+   "max": 36
+  },
+  "tr": {
+   "start": 28,
+   "min": 20,
+   "max": 33
+  },
+  "tb": {
+   "start": 33,
+   "min": 31.8,
+   "max": 35
+  },
+  "tc": {
+   "start": 39,
+   "min": 35,
+   "max": 45
+  },
+  "td": {
+   "start": 44,
+   "min": 38,
+   "max": 52
+  }
+ },
+ "points": {
+  "cap c1": [
+   16.01,
+   48.2,
+   15.36
+  ],
+  "cap c2": [
+   11.47,
+   48.2,
+   15.36
+  ],
+  "cap c3": [
+   6.85,
+   48.2,
+   15.36
+  ],
+  "cap c4": [
+   2.39,
+   48.2,
+   15.36
+  ],
+  "cap c5": [
+   -2.5,
+   48.2,
+   15.36
+  ],
+  "cap c6": [
+   -6.99,
+   48.2,
+   15.36
+  ],
+  "cap c7": [
+   -11.42,
+   48.2,
+   15.36
+  ],
+  "cap c8": [
+   -16.01,
+   48.2,
+   15.36
+  ],
+  "foot c1": [
+   16.01,
+   48.35,
+   1.35
+  ],
+  "foot c2": [
+   11.47,
+   48.35,
+   1.35
+  ],
+  "foot c3": [
+   6.85,
+   48.35,
+   1.35
+  ],
+  "foot c4": [
+   2.39,
+   48.35,
+   1.35
+  ],
+  "foot c5": [
+   -2.5,
+   48.35,
+   1.35
+  ],
+  "foot c6": [
+   -6.99,
+   48.35,
+   1.35
+  ],
+  "foot c7": [
+   -11.42,
+   48.35,
+   1.35
+  ],
+  "foot c8": [
+   -16.01,
+   48.35,
+   1.35
+  ],
+  "peak": [
+   0,
+   49.2,
+   26.27
+  ],
+  "gable corner W": [
+   -17.85,
+   49.2,
+   18.75
+  ],
+  "gable corner E": [
+   17.85,
+   49.2,
+   18.75
+  ],
+  "block corner W": [
+   -17.15,
+   "by",
+   31.87
+  ],
+  "block corner E": [
+   17.15,
+   "by",
+   31.87
+  ],
+  "tower W inner": [
+   "-tin",
+   "ty",
+   "tb"
+  ],
+  "tower W outer": [
+   "-tout",
+   "ty",
+   "tb"
+  ],
+  "tower E inner": [
+   "tin",
+   "ty",
+   "tb"
+  ],
+  "tower E outer": [
+   "tout",
+   "ty",
+   "tb"
+  ],
+  "tower E inner rear": [
+   "tin",
+   "tr",
+   "tb"
+  ],
+  "tower W top": [
+   "-0.5*tin - 0.5*tout",
+   "0.5*ty + 0.5*tr",
+   "td"
+  ],
+  "tower E top": [
+   "0.5*tin + 0.5*tout",
+   "0.5*ty + 0.5*tr",
+   "td"
+  ],
+  "tower W cornice": [
+   "-tin + 0.7",
+   "ty + 0.7",
+   "tc"
+  ],
+  "tower E cornice": [
+   "tout + 0.7",
+   "ty + 0.7",
+   "tc"
+  ]
+ },
+ "photos": {
+  "zeno_1853": {
+   "size_px": [
+    1280,
+    1387
+   ],
+   "roll": true,
+   "px": {
+    "cap c1": [
+     60,
+     679
+    ],
+    "cap c3": [
+     299,
+     674
+    ],
+    "cap c4": [
+     423,
+     672
+    ],
+    "cap c5": [
+     560,
+     670
+    ],
+    "cap c6": [
+     693,
+     668
+    ],
+    "cap c7": [
+     824,
+     666
+    ],
+    "cap c8": [
+     962,
+     664
+    ],
+    "foot c3": [
+     299,
+     1086
+    ],
+    "foot c4": [
+     423,
+     1091
+    ],
+    "foot c5": [
+     560,
+     1096
+    ],
+    "foot c6": [
+     693,
+     1099
+    ],
+    "foot c7": [
+     824,
+     1104
+    ],
+    "foot c8": [
+     962,
+     1107
+    ],
+    "peak": [
+     488,
+     349
+    ],
+    "block corner W": [
+     980,
+     304
+    ],
+    "block corner E": [
+     192,
+     342
+    ],
+    "tower W inner": [
+     768,
+     281
+    ],
+    "tower W outer": [
+     925,
+     278
+    ],
+    "tower E outer": [
+     255,
+     311
+    ],
+    "tower E inner": [
+     395,
+     306
+    ],
+    "tower E inner rear": [
+     428,
+     305
+    ],
+    "tower W top": [
+     843,
+     48
+    ],
+    "tower E top": [
+     347,
+     88
+    ],
+    "tower W cornice": [
+     751,
+     140
+    ],
+    "tower E cornice": [
+     238,
+     178
+    ]
+   }
+  },
+  "macpherson": {
+   "size_px": [
+    1280,
+    1023
+   ],
+   "roll": true,
+   "px": {
+    "cap c8": [
+     1088,
+     472
+    ],
+    "foot c8": [
+     1093,
+     868
+    ],
+    "peak": [
+     672,
+     236
+    ],
+    "gable corner E": [
+     243,
+     430
+    ],
+    "block corner W": [
+     1064,
+     228
+    ],
+    "block corner E": [
+     394,
+     262
+    ],
+    "tower W inner": [
+     885,
+     211
+    ],
+    "tower W outer": [
+     1013,
+     209
+    ],
+    "tower E outer": [
+     452,
+     236
+    ],
+    "tower E inner": [
+     566,
+     233
+    ],
+    "tower E inner rear": [
+     586,
+     232
+    ],
+    "tower W top": [
+     941,
+     33
+    ],
+    "tower E top": [
+     523,
+     60
+    ],
+    "tower W cornice": [
+     868,
+     97
+    ],
+    "tower E cornice": [
+     437,
+     125
+    ]
+   }
+  },
+  "brogi_279": {
+   "size_px": [
+    907,
+    720
+   ],
+   "roll": true,
+   "px": {
+    "cap c1": [
+     137,
+     275
+    ],
+    "cap c3": [
+     268,
+     279
+    ],
+    "cap c4": [
+     336,
+     283
+    ],
+    "cap c5": [
+     408,
+     286
+    ],
+    "cap c6": [
+     478,
+     288
+    ],
+    "cap c7": [
+     547,
+     290
+    ],
+    "cap c8": [
+     617,
+     293
+    ],
+    "foot c3": [
+     262,
+     498
+    ],
+    "foot c4": [
+     329,
+     503
+    ],
+    "foot c8": [
+     611,
+     518
+    ],
+    "peak": [
+     374,
+     104
+    ],
+    "gable corner E": [
+     108,
+     219
+    ],
+    "block corner W": [
+     637,
+     99
+    ],
+    "block corner E": [
+     217,
+     93
+    ]
+   }
+  }
+ },
+ "check": [
+  "brogi_279"
+ ],
+ "note": "Sizes of the twin bell towers. The porch and block sizes come from the laser plan and the measured drawings and give the scale. tb is the height where the balustrade hides the foot of a tower. The west corner of the gable is left out: its cornice is broken there in all three photos."
+}

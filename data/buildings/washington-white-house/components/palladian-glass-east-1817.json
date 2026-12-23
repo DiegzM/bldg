@@ -1,0 +1,67 @@
+{
+ "id": "palladian-glass-east-1817",
+ "name": "Three-part door glass, east",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   51.24,
+   0
+  ],
+  "b": [
+   51.24,
+   26.05
+  ],
+  "deep": 0.24,
+  "openings": [
+   {
+    "at": 13.03,
+    "w": 1.43,
+    "sill": 4.1,
+    "head": 9.25,
+    "top": "round",
+    "panes": [
+     3,
+     6
+    ],
+    "meet": 3,
+    "fan": 7
+   },
+   {
+    "at": 11.52,
+    "w": 0.69,
+    "sill": 5.07,
+    "head": 8.54,
+    "panes": [
+     2,
+     5
+    ],
+    "meet": 9
+   },
+   {
+    "at": 14.54,
+    "w": 0.69,
+    "sill": 5.07,
+    "head": 8.54,
+    "panes": [
+     2,
+     5
+    ],
+    "meet": 9
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

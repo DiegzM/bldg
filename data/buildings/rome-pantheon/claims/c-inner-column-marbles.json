@@ -1,0 +1,20 @@
+{
+  "id": "c-inner-column-marbles",
+  "attribute": "rotunda.column_marbles",
+  "value": "recess columns: yellow marble in the four straight-backed recesses (45, 135, 225, 315 degrees), white to cream marble with gray-purple veins in the two round ones (90, 270); the two free columns of the apse are veined too; flat pilasters at the recess edges are yellow",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "tomb_umberto_2010",
+    "tomb_victor_2010",
+    "recess_2014",
+    "inside_north_2013",
+    "inside_south_2008",
+    "digital_piranesi"
+  ],
+  "locator": null,
+  "method": "read off close photos of the round recesses and one square recess. G. B. Piranesi calls all twelve and the two of the apse yellow; the photos show clear purple veins to east and west",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,24 @@
+{
+  "id": "north_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_Taj_Mahal_from_Mehtab_Bagh_05.JPG",
+  "title": "North side from Mehtab Bagh, June 2013",
+  "kind": "photo",
+  "note": "River front, river with sandbanks, river wall in full; no scaffolds",
+  "date": "2013-06-20",
+  "date_basis": "stamp on the picture",
+  "author": "Prakash1972 2000",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 27.1785,
+    "lon": 78.0425,
+    "heading_deg": 185,
+    "shows": "north side and river",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "b91e1c2eae4f8dc607e7f3682b081d0150dff6b986ff0bcb345bdc15badc5aec",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-col-net",
+  "attribute": "color.nets",
+  "value": "#2f4a3c",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_sw_2026"
+  ],
+  "locator": null,
+  "method": "read by eye from a daylight photo",
+  "derived_from": [],
+  "note": ""
+}

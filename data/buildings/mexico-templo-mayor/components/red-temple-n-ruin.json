@@ -1,0 +1,43 @@
+{
+  "id": "red-temple-n-ruin",
+  "name": "North Red Temple, as found",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -15.2,
+        -45.8,
+        -9.75,
+        -40.9
+      ],
+      "z0": -1.0,
+      "foot": 3.0,
+      "tiers": [
+        {
+          "h": 1.7,
+          "lean": 0.22
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-red-temple-n",
+    "c-stage6-date",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "rotation_deg": 180,
+  "replaces": "red-temple-n"
+}

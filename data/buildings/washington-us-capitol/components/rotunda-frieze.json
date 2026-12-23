@@ -1,0 +1,24 @@
+{
+  "id": "rotunda-frieze",
+  "name": "Painted frieze that imitates carved relief, as plain stand-ins",
+  "generator": "uscap_frieze",
+  "params": {
+    "r": 14.56,
+    "z0": 24.56,
+    "z1": 26.98
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "claims": [
+    "c-frieze",
+    "c-rotunda",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

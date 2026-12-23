@@ -1,0 +1,37 @@
+{
+  "id": "raft",
+  "name": "Floating foundation box and three basements",
+  "generator": "raft_box",
+  "params": {
+    "x0": 0.35,
+    "y0": 0.35,
+    "x1": 33.2,
+    "y1": 33.15,
+    "z0": -13.5,
+    "z1": -0.2,
+    "levels": [
+      -8.0,
+      -4.1
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1949,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-raft",
+    "c-foundation-levels",
+    "c-foundation-year",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "s4b-rails",
+  "name": "Stage IVb, balustrades",
+  "generator": "tmay_stairs",
+  "params": {
+    "body": {
+      "base": [
+        -21,
+        -28.6,
+        20.4,
+        27.8
+      ],
+      "z0": -2.5,
+      "foot": 0.3,
+      "tiers": [],
+      "stairs": {
+        "x0": -27.9,
+        "x1": -8.54,
+        "z0": -2.5,
+        "z1": 18.56,
+        "n": 81,
+        "foot": 0.3,
+        "flights": [
+          [
+            1.7,
+            15.4
+          ],
+          [
+            -18,
+            -4.4
+          ]
+        ],
+        "rails": [
+          [
+            15.405,
+            19.3
+          ],
+          [
+            -1.345,
+            1.695
+          ],
+          [
+            -4.395,
+            -1.355
+          ],
+          [
+            -21.4,
+            -18.005
+          ]
+        ],
+        "rail": {
+          "up": 0.4,
+          "front": 0.35,
+          "z_kink": 13.927,
+          "knot": 0.632,
+          "top": 0.02,
+          "steep": 0.18
+        }
+      }
+    },
+    "part": "rails",
+    "edge": "wall"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage4b-date",
+    "c-plan-4",
+    "c-heights",
+    "c-plan-4b",
+    "c-stairs",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

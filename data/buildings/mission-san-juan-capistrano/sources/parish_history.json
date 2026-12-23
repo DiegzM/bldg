@@ -1,0 +1,14 @@
+{
+  "id": "parish_history",
+  "url": "https://www.missionparish.org/about-us/parish-history",
+  "title": "Mission Basilica parish history",
+  "kind": "text",
+  "note": "Priests, the 1918 return to a parish, the school of 1928.",
+  "archive_url": null,
+  "sha256": "bbaf468ed4c5d6b94e3045ec5d61daf167672afcf43391eed329bd088221182f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

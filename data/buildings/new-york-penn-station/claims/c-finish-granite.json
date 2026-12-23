@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-granite",
+  "attribute": "finish.walls",
+  "value": "scored-stucco",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs"
+  ],
+  "locator": "ASCE p. 253: pink Milford granite ashlar",
+  "method": "The surface is chosen for its fine joints; the material is granite",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,43 @@
+{
+  "id": "front_kitlv",
+  "url": "https://commons.wikimedia.org/wiki/File:KITLV_A1372_-_Daibutsuden_(grote_Buddha_zaal)_van_de_Todajiji_tempel_te_Nara,_KITLV_180105.tiff",
+  "title": "Front from the middle gate, 1910s to 1930s: postcard",
+  "kind": "photo",
+  "note": "After the repair: gold ridge ends on, props gone, eaves lifted, three doors open; taken from above ground.",
+  "date": "1913/1940",
+  "date_basis": "postcard; ridge ends and no props put it after the repair",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "70e7dde889424f3395e25920b4124878358c12b80d77b16ce86dc404ea49a3ca",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.688,
+    "lon": 135.8398,
+    "heading_deg": 0,
+    "shows": "south front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -1.351,
+        -98.638,
+        15.356
+      ],
+      "look": [
+        -1.404,
+        -19.245,
+        15.824
+      ],
+      "fov": 54.237,
+      "size_px": [
+        1280,
+        803
+      ],
+      "residual_px": 4.5,
+      "quality": "rough"
+    }
+  }
+}

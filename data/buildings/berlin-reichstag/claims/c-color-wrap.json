@@ -1,0 +1,15 @@
+{
+  "id": "c-color-wrap",
+  "attribute": "color.wrap",
+  "value": "#c3c8ce",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wrap_roof_1995"
+  ],
+  "locator": null,
+  "method": "Silver fabric.",
+  "derived_from": [],
+  "note": ""
+}

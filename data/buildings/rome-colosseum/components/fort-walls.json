@@ -1,0 +1,57 @@
+{
+  "id": "fort-walls",
+  "name": "Arches walled up for the fort",
+  "generator": "colos_fill",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "items": [
+      {
+        "bays": [
+          72,
+          86
+        ],
+        "r": 2.12,
+        "z0": 0,
+        "spring": 4.95,
+        "d": 0.9,
+        "t": 1.0,
+        "slit": true
+      },
+      {
+        "bays": [
+          72,
+          86
+        ],
+        "r": 2.12,
+        "z0": 12.75,
+        "spring": 17.1,
+        "d": 0.9,
+        "t": 1.0,
+        "slit": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1100,
+  "valid_to": 1312,
+  "claims": [
+    "c-frangipane",
+    "c-frangipane-shape",
+    "c-fin-tufa",
+    "c-col-tufa"
+  ],
+  "finish": {
+    "claim": "c-fin-tufa"
+  },
+  "color": {
+    "claim": "c-col-tufa"
+  }
+}

@@ -17,7 +17,7 @@ import bpy
 from mathutils import Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from bldg import data  # noqa: E402
+from bldg import data, glb  # noqa: E402
 from bldg.blender.generators import GENERATORS  # noqa: E402
 
 COLLECTION = "bldg"
@@ -118,7 +118,8 @@ def export(objects, path):
     bpy.ops.export_scene.gltf(filepath=str(path), export_format="GLB", use_selection=True, export_extras=True, export_apply=True,
                               export_cameras=False, export_lights=False, export_yup=True, export_animations=False,
                               export_image_format="JPEG", export_jpeg_quality=85)  # tiles are photos of noise: JPEG is a fraction of PNG
-    raw = path.read_bytes()
+    raw = glb.share_data(path.read_bytes())
+    path.write_bytes(raw)
     gltf = json.loads(raw[20:20 + struct.unpack("<I", raw[12:16])[0]])
     return sorted(n["name"] for n in gltf["nodes"])
 

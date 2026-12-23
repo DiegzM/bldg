@@ -1,0 +1,66 @@
+{
+ "id": "west-arcade-north-heads",
+ "name": "West arcade, north keystones",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   0.03,
+   12.59
+  ],
+  "b": [
+   -11.01,
+   12.59
+  ],
+  "heads": [
+   {
+    "at": 2.22,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round",
+    "arch": 0.33,
+    "key_w": 0.26
+   },
+   {
+    "at": 5.51,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round",
+    "arch": 0.33,
+    "key_w": 0.26
+   },
+   {
+    "at": 8.79,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round",
+    "arch": 0.33,
+    "key_w": 0.26
+   }
+  ],
+  "stone": "#d9d6cb",
+  "proud": 0.02
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

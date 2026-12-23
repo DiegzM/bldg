@@ -1,0 +1,16 @@
+{
+  "id": "finish-roof-lead",
+  "attribute": "finish.roof_now",
+  "value": "standing-seam-metal",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_03",
+    "habs_04"
+  ],
+  "locator": "label on the sheets: lead roof",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

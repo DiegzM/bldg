@@ -1,0 +1,54 @@
+{
+  "id": "map-east-1",
+  "name": "Painted map, east 1",
+  "generator": "pnyc_panels",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -10.25,
+          0
+        ],
+        "b": [
+          10.25,
+          0
+        ],
+        "items": [
+          [
+            0,
+            20.5,
+            12.8,
+            21.5
+          ]
+        ]
+      }
+    ],
+    "frame": 0.6,
+    "proud": 0.16,
+    "fill": "#a9b7a6"
+  },
+  "position": [
+    131.4,
+    36.8,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-maps",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-travertine",
+    "c-color-travertine",
+    "c-color-maps"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

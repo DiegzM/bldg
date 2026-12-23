@@ -1,0 +1,13 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.wood",
+  "value": "#6b4a2f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Rule: dark stained oak, usual for station benches of 1910",
+  "derived_from": [],
+  "note": ""
+}

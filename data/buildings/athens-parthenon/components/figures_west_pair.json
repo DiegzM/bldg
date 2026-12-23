@@ -1,0 +1,60 @@
+{
+  "id": "figures_west_pair",
+  "name": "West pediment, last pair",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      0.133,
+      30.757
+    ],
+    "b": [
+      0.133,
+      0.133
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0,
+    "sima": 0,
+    "spans": [],
+    "figures": [
+      [
+        7.2,
+        "seat",
+        2.05,
+        1
+      ],
+      [
+        8.25,
+        "robe",
+        1.95,
+        -1
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -432,
+  "valid_to": 1977,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment-figures",
+    "c-pediment",
+    "c-built",
+    "c-pediment-lost",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

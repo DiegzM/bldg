@@ -1,0 +1,109 @@
+{
+  "id": "corridors-north",
+  "name": "Corridor vaults, north part",
+  "generator": "colos_corridor",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "vaults": [
+      {
+        "bays": [
+          4,
+          36
+        ],
+        "d0": 2.66,
+        "d1": 7.09,
+        "spring": 9.7,
+        "rise": 2.200000000000001,
+        "top": 12.7
+      },
+      {
+        "bays": [
+          4,
+          36
+        ],
+        "d0": 2.66,
+        "d1": 7.09,
+        "spring": 21.2,
+        "rise": 2.1999999999999993,
+        "top": 24.28
+      },
+      {
+        "bays": [
+          1,
+          36
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 9.7,
+        "rise": 2.200000000000001,
+        "top": 12.7
+      },
+      {
+        "bays": [
+          1,
+          36
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 22.1,
+        "rise": 1.8999999999999986,
+        "top": 24.28
+      },
+      {
+        "bays": [
+          1,
+          36
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 17.0,
+        "rise": 2.2,
+        "top": 20.0
+      },
+      {
+        "bays": [
+          14,
+          27
+        ],
+        "d0": 9.11,
+        "d1": 13.49,
+        "spring": 29.4,
+        "rise": 2.200000000000003,
+        "top": 34.0
+      },
+      {
+        "bays": [
+          17,
+          24
+        ],
+        "d0": 2.66,
+        "d1": 7.09,
+        "spring": 29.4,
+        "rise": 2.200000000000003,
+        "top": 34.0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "claims": [
+    "c-corridors",
+    "c-standing-ranges",
+    "c-fin-concrete",
+    "c-col-concrete"
+  ],
+  "finish": {
+    "claim": "c-fin-concrete"
+  },
+  "color": {
+    "claim": "c-col-concrete"
+  }
+}

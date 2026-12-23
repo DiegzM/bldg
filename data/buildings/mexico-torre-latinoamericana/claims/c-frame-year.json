@@ -1,0 +1,15 @@
+{
+  "id": "c-frame-year",
+  "attribute": "frame.lower_built",
+  "value": "1950",
+  "level": "documented",
+  "valid_from": 1950,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

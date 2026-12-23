@@ -1,0 +1,16 @@
+{
+  "id": "c-foundation-stone",
+  "attribute": "built.started",
+  "value": "foundation stone laid on 5 September 1869; work on the site from summer 1868",
+  "valid_from": 1869,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_history",
+    "dewiki"
+  ],
+  "locator": "Building history",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

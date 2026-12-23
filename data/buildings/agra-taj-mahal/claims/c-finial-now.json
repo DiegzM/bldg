@@ -1,0 +1,16 @@
+{
+  "id": "c-finial-now",
+  "attribute": "finial.present",
+  "value": "gilded copper or bronze copy, put up 1800-1822",
+  "valid_from": 1810,
+  "valid_to": null,
+  "level": "bracketed",
+  "sources": [
+    "wp_taj",
+    "va_section"
+  ],
+  "locator": "exterior section",
+  "method": "Early 19th century is all the sources opened say. 1810 is the usual year given; a drawing of about 1816 to 1822 shows a golden finial with the crescent",
+  "derived_from": [],
+  "note": "the exact year is open"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "shed_walls",
+  "name": "Low shed at the foot of the gallery wing",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        42.8,
+        12.65
+      ],
+      [
+        42.8,
+        16.5
+      ],
+      [
+        37.3,
+        16.5
+      ],
+      [
+        37.3,
+        12.65
+      ]
+    ],
+    "closed": false,
+    "z0": -15,
+    "z1": -0.4,
+    "tops": {
+      "0": [
+        [
+          0,
+          2.7
+        ],
+        [
+          3.85,
+          -0.4
+        ]
+      ],
+      "2": [
+        [
+          0,
+          -0.4
+        ],
+        [
+          3.85,
+          2.7
+        ]
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

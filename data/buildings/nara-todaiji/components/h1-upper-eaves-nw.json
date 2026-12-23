@@ -1,0 +1,70 @@
+{
+  "id": "h1-upper-eaves-nw",
+  "name": "Eaves of the upper roof (north, west)",
+  "generator": "ndj_eaves",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        45.33,
+        27.51
+      ],
+      "top": [
+        19.75,
+        0
+      ],
+      "z": [
+        30.4,
+        47.6
+      ],
+      "sag": 0.32,
+      "corner": [
+        1.9,
+        13,
+        2.2
+      ],
+      "out": 0.7
+    },
+    "wall": [
+      36.23,
+      18.41
+    ],
+    "rows": 12,
+    "rafter": [
+      0.17,
+      0.22
+    ],
+    "spacing": 0.62,
+    "thick": 0.2,
+    "board": 0.24,
+    "tips": "#d8cfae",
+    "cols": 28,
+    "second": {
+      "out": 2.6,
+      "drop": 0.24,
+      "spacing": 0.62
+    },
+    "sides": "SE"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-levels-1",
+    "c-eaves-1",
+    "c-years-1",
+    "c-color-vermilion"
+  ],
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

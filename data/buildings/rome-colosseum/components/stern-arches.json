@@ -1,0 +1,64 @@
+{
+  "id": "stern-arches",
+  "name": "Walled-up arches, east end",
+  "generator": "colos_fill",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "items": [
+      {
+        "bays": [
+          4,
+          5
+        ],
+        "r": 2.12,
+        "z0": 0,
+        "spring": 4.95,
+        "d": 0.55,
+        "t": 1.3
+      },
+      {
+        "bays": [
+          4,
+          5
+        ],
+        "r": 2.12,
+        "z0": 12.75,
+        "spring": 17.1,
+        "d": 0.55,
+        "t": 1.3
+      },
+      {
+        "bays": [
+          4,
+          5
+        ],
+        "r": 2.12,
+        "z0": 24.3,
+        "spring": 28.65,
+        "d": 0.55,
+        "t": 1.3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1807,
+  "claims": [
+    "c-stern-1807",
+    "c-fin-brick",
+    "c-col-brick-stern"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick-stern"
+  }
+}

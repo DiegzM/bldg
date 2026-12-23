@@ -1,0 +1,18 @@
+{
+  "id": "c-finish-tiles",
+  "attribute": "finish.porch_roof",
+  "value": "clay-tile",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "dome_east_2026",
+    "porch_side_2005",
+    "rafters_2014",
+    "desgodetz_long"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "pan tiles from above, tiled eaves from the side, brick tiles from below"
+}

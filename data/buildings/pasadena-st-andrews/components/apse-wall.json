@@ -1,0 +1,68 @@
+{
+  "id": "apse-wall",
+  "name": "Apse wall",
+  "generator": "round_wall",
+  "params": {
+    "center": [
+      0,
+      7.75
+    ],
+    "outer": [
+      5.7,
+      5.95
+    ],
+    "inner": [
+      5.1,
+      5.5
+    ],
+    "z0": 0,
+    "z1": 15.5,
+    "windows": [
+      [
+        32,
+        0.85,
+        8.0,
+        10.2
+      ],
+      [
+        148,
+        0.85,
+        8.0,
+        10.2
+      ],
+      [
+        68,
+        0.85,
+        8.0,
+        10.2
+      ],
+      [
+        112,
+        0.85,
+        8.0,
+        10.2
+      ]
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-apse-size",
+    "c-apse-windows",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "floor_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon,_Rome,_floor,_2013-03-07.jpg",
+  "title": "Floor, 2013",
+  "kind": "photo",
+  "note": "The middle field with its smaller disc, the square with four drain holes next to it, porphyry, yellow, granite and veined white fields.",
+  "date": "2013-03-07",
+  "date_basis": "date in the title",
+  "author": "Szilas",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7942359807c906187383156e5b917b0551c9c20a424058ec8a1d7dbebb2e1715",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89858,
+    "lon": 12.47683,
+    "heading_deg": 176,
+    "shows": "inside: floor at the center",
+    "approximate": true
+  }
+}

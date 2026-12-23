@@ -1,0 +1,33 @@
+{
+ "id": "north-portico-steps",
+ "name": "North portico steps",
+ "generator": "wh_steps",
+ "params": {
+  "a": [
+   32.2,
+   31.4
+  ],
+  "b": [
+   19.4,
+   31.4
+  ],
+  "z0": 2.79,
+  "z1": 3.86,
+  "n": 7,
+  "go": 0.36
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

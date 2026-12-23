@@ -1,0 +1,13 @@
+{
+  "id": "c-roof-hatches",
+  "attribute": "roof.hatches",
+  "value": "two small flush hatches on the north roof slope",
+  "level": "bracketed",
+  "valid_from": 1840,
+  "valid_to": 1905,
+  "sources": [
+    "daguerreotype_1847",
+    "stereo_1901"
+  ],
+  "method": "Seen in 1847, 1896 and 1901, not on the roof plan of the 1980s; first and last years are guesses around those views."
+}

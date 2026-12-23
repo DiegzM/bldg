@@ -1,0 +1,25 @@
+{
+  "id": "gianicolo_2012",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon-Roof-from-Gianicolo-2012.JPG",
+  "title": "Dome from the Gianicolo, 2012",
+  "kind": "photo",
+  "note": "Dome from the west over the roofs: seven steps on a brick ring, stair up the cap.",
+  "date": "2012-06-28",
+  "date_basis": "date on the page",
+  "author": "Bjørn Christian Tørrissen",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3ee6d1bda5f16c3983c34158e57d20a35ae12e3d7e38b358b8dac25bc8ca0dab",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8916,
+    "lon": 12.461,
+    "heading_deg": 60,
+    "shows": "dome from the west, far off",
+    "approximate": true
+  }
+}

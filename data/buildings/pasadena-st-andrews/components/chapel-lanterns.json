@@ -1,123 +1,19 @@
 {
   "id": "chapel-lanterns",
-  "name": "Chapel lanterns",
-  "generator": "fittings",
+  "name": "Small domed lanterns on two chapels",
+  "generator": "small_lanterns",
   "params": {
     "items": [
-      {
-        "tube": [
-          13.15,
-          -6.9,
-          7.9,
-          10.2,
-          0.95,
-          0.95,
-          16
-        ]
-      },
-      {
-        "tube": [
-          13.15,
-          -6.9,
-          10.2,
-          10.4,
-          1.15,
-          1.15,
-          16
-        ],
-        "mat": "trim"
-      },
-      {
-        "dome": [
-          13.15,
-          -6.9,
-          10.4,
-          1.1,
-          0.85,
-          16
-        ],
-        "mat": "#b0623c"
-      },
-      {
-        "tube": [
-          13.15,
-          -6.9,
-          11.25,
-          11.9,
-          0.05,
-          0.05,
-          6
-        ],
-        "mat": "trim"
-      },
-      {
-        "box": [
-          12.9,
-          -6.95,
-          11.6,
-          13.4,
-          -6.8500000000000005,
-          11.7
-        ],
-        "mat": "trim"
-      },
-      {
-        "tube": [
-          33.3,
-          -6.9,
-          7.9,
-          10.2,
-          0.95,
-          0.95,
-          16
-        ]
-      },
-      {
-        "tube": [
-          33.3,
-          -6.9,
-          10.2,
-          10.4,
-          1.15,
-          1.15,
-          16
-        ],
-        "mat": "trim"
-      },
-      {
-        "dome": [
-          33.3,
-          -6.9,
-          10.4,
-          1.1,
-          0.85,
-          16
-        ],
-        "mat": "#b0623c"
-      },
-      {
-        "tube": [
-          33.3,
-          -6.9,
-          11.25,
-          11.9,
-          0.05,
-          0.05,
-          6
-        ],
-        "mat": "trim"
-      },
-      {
-        "box": [
-          33.05,
-          -6.95,
-          11.6,
-          33.55,
-          -6.8500000000000005,
-          11.7
-        ],
-        "mat": "trim"
-      }
+      [
+        13.05,
+        -6.6,
+        9.47
+      ],
+      [
+        33.2,
+        -6.5,
+        9.47
+      ]
     ]
   },
   "position": [
@@ -125,24 +21,18 @@
     0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-walls"
+    "claim": "c-finish-trim"
   },
   "color": {
-    "claim": "c-color-walls"
+    "claim": "c-color-trim"
   },
   "claims": [
     "c-built",
-    "c-chapel-look",
-    "c-chapels",
-    "c-color-roofs",
-    "c-color-walls",
-    "c-finish-walls",
-    "c-lantern-domes"
-  ],
-  "replaces": null,
-  "note": ""
+    "c-lanterns",
+    "c-finish-trim",
+    "c-color-trim"
+  ]
 }

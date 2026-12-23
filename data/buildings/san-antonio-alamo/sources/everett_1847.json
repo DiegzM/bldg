@@ -1,0 +1,25 @@
+{
+  "id": "everett_1847",
+  "url": "https://commons.wikimedia.org/wiki/File:1847_watercolor_of_The_Alamo_in_San_Antonio.jpg",
+  "title": "Everett: ruined church front",
+  "kind": "drawing",
+  "note": "front with no gable, dips beside the towers, rubble in the door",
+  "date": "1847",
+  "date_basis": "title of the picture",
+  "author": "Edward Everett",
+  "publisher": "Amon Carter Museum; Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "edeec636815dcf1264d7b9a3ac0eac9d3a9d81b91fcb92ce7f1fd3c82bfe69e5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.42565,
+    "lon": -98.48665,
+    "heading_deg": 99,
+    "shows": "west front of the church",
+    "approximate": true
+  }
+}

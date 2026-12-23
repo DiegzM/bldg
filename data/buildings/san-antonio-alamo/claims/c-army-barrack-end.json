@@ -1,0 +1,15 @@
+{
+  "id": "c-army-barrack-end",
+  "attribute": "barrack.south_end",
+  "value": "gable with a shuttered window, lean-to on the court side, outside stair to an upper door, chimney",
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "level": "documented",
+  "sources": [
+    "army_photo"
+  ],
+  "locator": "left third",
+  "method": null,
+  "derived_from": [],
+  "note": "The picture has no date; the caption puts it in the Army years."
+}

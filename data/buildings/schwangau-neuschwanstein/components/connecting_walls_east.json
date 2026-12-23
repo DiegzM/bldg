@@ -1,0 +1,108 @@
+{
+  "id": "connecting_walls_east",
+  "name": "Connecting building: walls, half next to the gatehouse",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        64.01,
+        11.5
+      ],
+      [
+        73,
+        11.5
+      ],
+      [
+        73,
+        16.3
+      ],
+      [
+        64.01,
+        16.3
+      ]
+    ],
+    "skip": [
+      1
+    ],
+    "z0": -17,
+    "z1": 3.7,
+    "feet": {
+      "0": -9
+    },
+    "tops": {
+      "3": [
+        [
+          0,
+          3.7
+        ],
+        [
+          2.4,
+          4.95
+        ],
+        [
+          4.8,
+          3.7
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "side": 2,
+        "z": -3.6,
+        "h": 1.6,
+        "w": 0.6,
+        "n": 1,
+        "at": [
+          2.6,
+          4.8,
+          7.0
+        ]
+      },
+      {
+        "side": 0,
+        "z": -0.6,
+        "h": 1.7,
+        "w": 0.7,
+        "n": 2,
+        "gap": 0.22,
+        "at": [
+          1.54,
+          3.49
+        ],
+        "hood": [
+          0.2,
+          0.07
+        ]
+      },
+      {
+        "side": 0,
+        "z": -6.6,
+        "h": 2.2,
+        "w": 1.1,
+        "n": 1,
+        "at": [
+          1.39
+        ],
+        "fill": "door"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-connecting",
+    "c-years-connecting",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

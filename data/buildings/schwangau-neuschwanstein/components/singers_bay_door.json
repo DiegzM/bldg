@@ -1,0 +1,48 @@
+{
+  "id": "singers_bay_door",
+  "name": "Singers' Hall: door of the bay",
+  "generator": "nsw_panels",
+  "params": {
+    "path": [
+      [
+        -11.3,
+        1.75
+      ],
+      [
+        -8.9,
+        1.75
+      ]
+    ],
+    "items": [
+      {
+        "u0": 0.55,
+        "u1": 1.85,
+        "z0": 19.62,
+        "z1": 22.4,
+        "arch": true,
+        "out": 0.02,
+        "color": "+#4d6a48"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-singers-wall"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-singers-paint",
+    "c-fin-plaster",
+    "c-col-singers-wall"
+  ]
+}

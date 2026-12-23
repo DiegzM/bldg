@@ -1,0 +1,62 @@
+{
+  "id": "old-dome-shell",
+  "name": "First dome of wood under copper",
+  "generator": "uscap_shell",
+  "params": {
+    "line": [
+      [
+        15.2,
+        27.5
+      ],
+      [
+        14.75,
+        29.8
+      ],
+      [
+        13.9,
+        31.9
+      ],
+      [
+        12.9,
+        34.1
+      ],
+      [
+        11.6,
+        36.2
+      ],
+      [
+        10.0,
+        38.45
+      ],
+      [
+        7.8,
+        40.5
+      ],
+      [
+        5.3,
+        41.95
+      ]
+    ],
+    "n": 60,
+    "seams": 24,
+    "seam": 0.06
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1856,
+  "claims": [
+    "c-old-dome",
+    "c-finish-copper",
+    "c-color-copper"
+  ],
+  "finish": {
+    "claim": "c-finish-copper"
+  },
+  "color": {
+    "claim": "c-color-copper"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c-eaves-old",
+  "attribute": "roof.sagging",
+  "value": "before the repair the upper roof corners hung about 1.9 m lower than now, the lower ones 0.5 m",
+  "valid_from": null,
+  "valid_to": 1913,
+  "level": "inferred",
+  "sources": [
+    "front_props",
+    "front_2011",
+    "aerial_2023"
+  ],
+  "locator": null,
+  "method": "bldg solve outside, with separate corner heights for the old photo",
+  "derived_from": [
+    "c-eaves-3"
+  ],
+  "note": ""
+}

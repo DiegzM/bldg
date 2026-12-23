@@ -1,0 +1,145 @@
+{
+ "id": "side-a-new-n1",
+ "name": "Wing windows, north, east half",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0,
+     0.9
+    ],
+    "b": [
+     17.6,
+     0.9
+    ],
+    "openings": [
+     {
+      "at": 3.6,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 3.6,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 3.6,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "rise": 0.75,
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 9.6,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 9.6,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 9.6,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "rise": 0.75,
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 15.3,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 15.3,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 15.3,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "rise": 0.75,
+      "panes": [
+       2,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim",
+  "bar": 0.07,
+  "glass": "#39464a"
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-rebuilt-1960s",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

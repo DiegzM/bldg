@@ -1,0 +1,15 @@
+{
+  "id": "c-transept-roof-1850",
+  "attribute": "church.transept_roof_1850",
+  "value": "low roofs hidden behind level wall tops, no gables",
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "level": "inferred",
+  "sources": [
+    "photo_cdv_1860s"
+  ],
+  "locator": "south transept, right of the tower",
+  "method": "nothing shows above the wall top from eye height, and beam ends stick out below it",
+  "derived_from": [],
+  "note": ""
+}

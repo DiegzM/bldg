@@ -1,0 +1,106 @@
+{
+ "id": "hall-walls",
+ "name": "Central hall walls",
+ "generator": "brt_walls",
+ "params": {
+  "path": [
+   [
+    9.1464,
+    -27.3886
+   ],
+   [
+    3.7886,
+    -32.7464
+   ],
+   [
+    -3.7886,
+    -32.7464
+   ],
+   [
+    -9.1464,
+    -27.3886
+   ],
+   [
+    -9.1464,
+    -19.8114
+   ],
+   [
+    -3.7886,
+    -14.4536
+   ],
+   [
+    3.7886,
+    -14.4536
+   ],
+   [
+    9.1464,
+    -19.8114
+   ]
+  ],
+  "closed": true,
+  "z0": 6.405,
+  "z1": 25.75,
+  "t": 0.8,
+  "openings": {
+   "0": [
+    {
+     "at": 3.79,
+     "w": 4.0,
+     "sill": 6.405,
+     "head": 14.6,
+     "top": "round"
+    }
+   ],
+   "2": [
+    {
+     "at": 3.79,
+     "w": 4.0,
+     "sill": 6.405,
+     "head": 14.6,
+     "top": "round"
+    }
+   ],
+   "4": [
+    {
+     "at": 3.79,
+     "w": 4.0,
+     "sill": 6.405,
+     "head": 14.6,
+     "top": "round"
+    }
+   ],
+   "6": [
+    {
+     "at": 3.79,
+     "w": 4.0,
+     "sill": 6.405,
+     "head": 14.6,
+     "top": "round"
+    }
+   ]
+  }
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": 1996,
+ "claims": [
+  "c-lobbies",
+  "c-built",
+  "c-stripped-1995",
+  "c-finish-plaster",
+  "c-color-plaster"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "note": ""
+}

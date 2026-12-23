@@ -1,0 +1,44 @@
+{
+  "id": "serra_nave_2014",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano,_CA_-_interior.jpg",
+  "title": "Serra chapel nave photo: 2014",
+  "kind": "photo",
+  "note": "",
+  "date": "2014-06-27",
+  "date_basis": "date in the photo file",
+  "author": "MPSharwood",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "68c59ebc6daa03a879cd43dbc7d17933b5b4babb5b9f8f2206fd883654adffb7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 6,
+    "shows": "green painted beams on carved brackets, brass chandelier, gilded pulpit, painted dado",
+    "approximate": true,
+    "model": {
+      "at": [
+        -19.273,
+        90.521,
+        0.691
+      ],
+      "look": [
+        -17.99,
+        104.338,
+        6.172
+      ],
+      "fov": 42.556,
+      "size_px": [
+        1910,
+        1432
+      ],
+      "residual_px": 15.5,
+      "quality": "rough"
+    }
+  }
+}

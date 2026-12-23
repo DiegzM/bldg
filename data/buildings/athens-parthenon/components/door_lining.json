@@ -1,0 +1,60 @@
+{
+  "id": "door_lining",
+  "name": "Marble lining of the west doorway",
+  "generator": "parth_slabs",
+  "params": {
+    "items": [
+      [
+        11.05,
+        12.9945,
+        2.579,
+        12.0,
+        13.4945,
+        10.583
+      ],
+      [
+        11.05,
+        17.3945,
+        2.579,
+        12.0,
+        17.8945,
+        10.583
+      ],
+      [
+        11.0,
+        12.9945,
+        10.583,
+        12.05,
+        17.8945,
+        11.533
+      ],
+      [
+        11.15,
+        12.9945,
+        11.533,
+        11.9,
+        17.8945,
+        12.572
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 360,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-door-lining",
+    "c-doors",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

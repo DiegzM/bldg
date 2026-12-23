@@ -1,0 +1,18 @@
+{
+  "id": "c-eagles",
+  "attribute": "house of the eagles.plan and years",
+  "value": "pillared hall and rooms round a small court, north of the pyramid",
+  "valid_from": 1469,
+  "valid_to": 1486,
+  "level": "bracketed",
+  "sources": [
+    "monte_sagrado",
+    "north_patio_panel_2012",
+    "plan_matos_1982",
+    "eagles_2024"
+  ],
+  "locator": "table 7; panel text",
+  "method": "Read on the excavators' plan, 0.150 m per pixel. The book sets the large L-shaped building beside Stages IVb and V; the site panel dates its rooms to 1481 to 1486. Drawn from 1469. A small one stood there before; the north part lies under the street. Heights guessed.",
+  "derived_from": [],
+  "note": ""
+}

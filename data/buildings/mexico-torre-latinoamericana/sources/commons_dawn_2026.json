@@ -1,0 +1,25 @@
+{
+  "id": "commons_dawn_2026",
+  "url": "https://commons.wikimedia.org/wiki/File:Foto_de_la_torre_latinoamericana,_tomada_desde_un_%C3%A1ngulo_inferior_en_Bellas_Artes,_CDMX..jpg",
+  "title": "Commons: the tower from a bench, 2026",
+  "kind": "photo",
+  "note": "Latest photo found of the whole tower.",
+  "date": "before 2026-06-06",
+  "date_basis": "date on the file page",
+  "author": "Gonzaplays45",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5d9cb99685729fc50ed36d57f2e912ca4631a29d4445a01875e4ecf08ab56d3a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.435024,
+    "lon": -99.142041,
+    "heading_deg": 130,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

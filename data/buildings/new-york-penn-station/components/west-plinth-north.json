@@ -1,0 +1,120 @@
+{
+  "id": "west-plinth-north",
+  "name": "Eighth Avenue plinth, north",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      -0.7,
+      -0.725
+    ],
+    "b": [
+      49.0,
+      -0.725
+    ],
+    "z0": -3.55,
+    "z1": 0.945,
+    "t": 0.735,
+    "openings": [
+      {
+        "at": 4.55,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 8.9,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 13.25,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 17.6,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 21.95,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 26.3,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 30.65,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 35.0,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 39.35,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 43.7,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 48.05,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      }
+    ]
+  },
+  "position": [
+    0.0,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-west-front",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

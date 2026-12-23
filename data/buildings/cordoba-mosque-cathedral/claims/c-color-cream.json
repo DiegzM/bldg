@@ -1,0 +1,15 @@
+{
+  "id": "c-color-cream",
+  "attribute": "color.arch_stone",
+  "value": "#dccbb2",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_a"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: pale wedges",
+  "derived_from": [],
+  "note": ""
+}

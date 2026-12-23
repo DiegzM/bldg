@@ -1,0 +1,112 @@
+{
+  "id": "edge_9_new",
+  "name": "Parapet of the ninth-floor terrace",
+  "generator": "terrace_edge",
+  "params": {
+    "runs": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          33.55,
+          0
+        ]
+      ],
+      [
+        [
+          33.55,
+          33.5
+        ],
+        [
+          0,
+          33.5
+        ]
+      ],
+      [
+        [
+          0,
+          33.5
+        ],
+        [
+          0,
+          19.2
+        ]
+      ],
+      [
+        [
+          0,
+          19.2
+        ],
+        [
+          3.64,
+          19.2
+        ]
+      ],
+      [
+        [
+          3.64,
+          19.2
+        ],
+        [
+          3.64,
+          14.2
+        ]
+      ],
+      [
+        [
+          3.64,
+          14.2
+        ],
+        [
+          0,
+          14.2
+        ]
+      ],
+      [
+        [
+          0,
+          14.2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          33.55,
+          0
+        ],
+        [
+          33.55,
+          33.5
+        ]
+      ]
+    ],
+    "z": 27.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "replaces": "edge_9",
+  "claims": [
+    "c-front-bands",
+    "c-terraces",
+    "c-east-new",
+    "c-east-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

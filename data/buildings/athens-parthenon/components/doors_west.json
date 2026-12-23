@@ -1,0 +1,36 @@
+{
+  "id": "doors_west",
+  "name": "West doors",
+  "generator": "parth_doors",
+  "params": {
+    "a": [
+      11.7,
+      17.9045
+    ],
+    "b": [
+      11.7,
+      12.9845
+    ],
+    "z0": 2.583,
+    "z1": 12.58,
+    "rows": 5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -438,
+  "valid_to": 360,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-doors",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

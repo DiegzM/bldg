@@ -1,0 +1,48 @@
+{
+  "id": "dpc_west",
+  "url": "https://www.loc.gov/item/2016815986/",
+  "title": "Detroit photo: Eighth Avenue front",
+  "kind": "photo",
+  "note": "Three floors of windows over a basement, corner pavilion, middle porch with clock group",
+  "date": "1910/1915",
+  "date_basis": "the building is new; automobiles and horses",
+  "author": "Detroit Publishing Co.",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 40.7501,
+    "lon": -73.995,
+    "heading_deg": 50,
+    "shows": "Eighth Avenue front from the south-west",
+    "approximate": true,
+    "model": {
+      "at": [
+        -26.497,
+        -16.713,
+        -0.676
+      ],
+      "look": [
+        4.782,
+        28.475,
+        -0.676
+      ],
+      "fov": 52.721,
+      "shift": [
+        0.0,
+        0.2494
+      ],
+      "size_px": [
+        1024,
+        822
+      ],
+      "residual_px": 2.3,
+      "quality": "good"
+    }
+  }
+}

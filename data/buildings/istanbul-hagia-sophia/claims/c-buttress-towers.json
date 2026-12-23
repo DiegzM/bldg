@@ -1,0 +1,16 @@
+{
+  "id": "c-buttress-towers",
+  "attribute": "buttress towers",
+  "value": "four towers over the galleries, 40 m high, 15 m deep",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009",
+    "commons_plan_mw"
+  ],
+  "locator": "fig 8.8",
+  "method": "measured on the cross-section after Mainstone, about 0.5 m",
+  "derived_from": [],
+  "note": "Raised at some later time; the year is not known, so one form is drawn for all years."
+}

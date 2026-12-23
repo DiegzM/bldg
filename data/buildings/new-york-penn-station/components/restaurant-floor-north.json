@@ -1,0 +1,36 @@
+{
+  "id": "restaurant-floor-north",
+  "name": "Lunch room: floor",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        -6.28,
+        -16.08,
+        -0.45,
+        6.28,
+        16.08,
+        0.0
+      ]
+    ]
+  },
+  "position": [
+    140.2,
+    94.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-dining",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-wood"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "note": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "socal_se_2024",
+  "url": "https://socallandmarks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/StA02.jpg",
+  "title": "SoCal Landmarks 2024: drone view from the south-east",
+  "kind": "photo",
+  "note": "Best single view of the tower, the south chapels and the side porch. From the page socallandmarks.com/index.php/2024/11/10/st-andrew-church/.",
+  "date": "2024",
+  "date_basis": "copyright line on the picture; page posted 10 Nov 2024",
+  "author": "John Bare",
+  "publisher": "SoCal Landmarks",
+  "archive_url": null,
+  "sha256": "b2cac33a62fa0e3a0a929f1ec4bfa22f671195a6d32daed66205a1120b3195e1",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150088,
+    "lon": -118.148695,
+    "heading_deg": 317,
+    "shows": "tower, south side, front in raking view",
+    "approximate": true,
+    "model": {
+      "at": [
+        88.158,
+        -63.142,
+        23.966
+      ],
+      "look": [
+        41.747,
+        -0.626,
+        23.966
+      ],
+      "fov": 46.693,
+      "shift": [
+        0.0,
+        0.0062
+      ],
+      "size_px": [
+        1200,
+        900
+      ],
+      "residual_px": 4.9,
+      "quality": "good"
+    }
+  }
+}

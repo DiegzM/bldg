@@ -1,0 +1,34 @@
+{
+  "id": "end-window-west-1",
+  "name": "Concourse end window, west 1",
+  "generator": "pnyc_fanlight",
+  "params": {
+    "cut": 14.2,
+    "w": 25.5,
+    "spring": 9.6,
+    "rise": 15.7,
+    "bars": [
+      16,
+      5
+    ]
+  },
+  "position": [
+    24.38,
+    36.3,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-glass",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

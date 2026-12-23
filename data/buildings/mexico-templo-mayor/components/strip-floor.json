@@ -1,0 +1,64 @@
+{
+  "id": "strip-floor",
+  "name": "Visitor path between Stages III and II",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -8.1,
+          -19.7,
+          0.4,
+          18.3
+        ],
+        "z0": -4.4,
+        "z1": -3.7
+      },
+      {
+        "outline": [
+          [
+            -8.1,
+            18.31
+          ],
+          [
+            -2.5,
+            18.31
+          ],
+          [
+            -2.5,
+            30.4
+          ],
+          [
+            -8.1,
+            30.4
+          ]
+        ],
+        "z0": -4.4,
+        "z1": [
+          -3.7,
+          -3.7,
+          -0.55,
+          -0.55
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "claims": [
+    "c-dig-1978",
+    "c-walkways",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  }
+}

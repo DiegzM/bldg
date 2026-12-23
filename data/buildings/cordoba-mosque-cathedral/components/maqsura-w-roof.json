@@ -1,0 +1,36 @@
+{
+  "id": "maqsura-w-roof",
+  "name": "West bay of the maqsura: lantern and roof",
+  "generator": "mqc_drum",
+  "params": {
+    "half": 3.45,
+    "z0": 10.0,
+    "z1": 13.2,
+    "rise": 2.3,
+    "finial": 0.6,
+    "windows": {
+      "n": 1,
+      "w": 0.9,
+      "sill": 11.0,
+      "head": 13.1
+    }
+  },
+  "position": [
+    -7.355,
+    -103.125,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-maqsura",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

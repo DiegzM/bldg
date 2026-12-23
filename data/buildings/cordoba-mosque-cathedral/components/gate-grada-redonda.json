@@ -1,0 +1,32 @@
+{
+  "id": "gate-grada-redonda",
+  "name": "Gate of the round step",
+  "generator": "mqc_portal",
+  "params": {
+    "w": 2.2,
+    "h": 4.0,
+    "pier": 0.7,
+    "top": 7.2,
+    "d": 0.4
+  },
+  "position": [
+    88.2,
+    54.9,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1738,
+  "valid_to": null,
+  "claims": [
+    "c-court-3",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

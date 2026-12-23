@@ -1,0 +1,43 @@
+{
+  "id": "s4a-platform",
+  "name": "Stage IVa, the low platform",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -27.5,
+        -31.02,
+        22.97,
+        30.22
+      ],
+      "z0": -4.3,
+      "foot": 1.2,
+      "tiers": [
+        {
+          "h": 0.7,
+          "lean": 0.2
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1460,
+  "claims": [
+    "c-stage4a-date",
+    "c-plan-4",
+    "c-heights",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "valid_to": 1522
+}

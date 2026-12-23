@@ -1,0 +1,35 @@
+{
+ "id": "south-stair-top-west",
+ "name": "Upper flight, south-west",
+ "generator": "wh_steps",
+ "params": {
+  "a": [
+   17.934,
+   -3.944
+  ],
+  "b": [
+   19.514,
+   -5.637
+  ],
+  "z0": 0,
+  "z1": 3.85,
+  "n": 8,
+  "go": 0.32,
+  "low": 2.7,
+  "rail": 1.0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1824,
+ "valid_to": null,
+ "claims": [
+  "c-south-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

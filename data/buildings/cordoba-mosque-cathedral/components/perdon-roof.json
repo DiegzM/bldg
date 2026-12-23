@@ -1,0 +1,35 @@
+{
+  "id": "perdon-roof",
+  "name": "Gate of Forgiveness, roof",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        -0.9,
+        50.55,
+        6.9,
+        61.45
+      ]
+    ],
+    "z": 12.7,
+    "foot": 12.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1377,
+  "valid_to": null,
+  "claims": [
+    "c-perdon",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

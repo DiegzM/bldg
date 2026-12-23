@@ -1,0 +1,24 @@
+{
+  "id": "sala_chapel",
+  "url": "https://commons.wikimedia.org/wiki/File:SJC_Sanctuary_in_Serra_Chapel_-_former_Sala.jpg",
+  "title": "Old sala as the chapel",
+  "kind": "photo",
+  "note": "",
+  "date": "before 1922",
+  "date_basis": "shows the sala in use as a chapel, which ended when the Serra chapel was repaired",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "14b97d6249dc40744bfba3385234cf86810d6adb9718b6688656e1e43a394ab1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 184,
+    "shows": "altar and pews in the padres house",
+    "approximate": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-metopes",
+  "attribute": "metopes",
+  "value": "92 carved panels, 14 on each end and 32 on each side, about 1.2 high and 1.25 wide; drawn as repeated stand-in reliefs",
+  "level": "documented",
+  "valid_from": -442,
+  "valid_to": null,
+  "sources": [
+    "wp_metopes"
+  ],
+  "locator": "intro; themes: Amazons west, Troy north, giants east, centaurs south",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

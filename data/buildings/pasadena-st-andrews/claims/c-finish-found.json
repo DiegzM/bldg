@@ -1,14 +1,14 @@
 {
   "id": "c-finish-found",
-  "attribute": "finish.foundation",
+  "attribute": "foundations.finish",
   "value": "concrete",
-  "valid_from": 1927,
-  "valid_to": null,
   "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
   "sources": [
     "post_1927"
   ],
-  "locator": "article text: concrete being poured",
+  "locator": null,
   "method": null,
   "derived_from": [],
   "note": ""

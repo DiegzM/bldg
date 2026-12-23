@@ -1,0 +1,96 @@
+{
+  "id": "old-north-recess-back-windows-1800",
+  "name": "Windows in the brick west side of the north (old Senate) wing",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -18.3,
+          24.45
+        ],
+        "b": [
+          -18.3,
+          15.15
+        ],
+        "openings": [
+          {
+            "at": 2.95,
+            "w": 1.3,
+            "sill": 1.9,
+            "head": 4.5,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 2.95,
+            "w": 1.3,
+            "sill": 7.6,
+            "head": 10.3,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 2.95,
+            "w": 1.3,
+            "sill": 13.8,
+            "head": 15.2,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 6.35,
+            "w": 1.3,
+            "sill": 1.9,
+            "head": 4.5,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 6.35,
+            "w": 1.3,
+            "sill": 7.6,
+            "head": 10.3,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 6.35,
+            "w": 1.3,
+            "sill": 13.8,
+            "head": 15.2,
+            "panes": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1800,
+  "valid_to": 1814,
+  "claims": [
+    "c-inner-brick",
+    "c-north-wing-1800",
+    "c-color-sandstone"
+  ],
+  "color": {
+    "claim": "c-color-sandstone"
+  }
+}

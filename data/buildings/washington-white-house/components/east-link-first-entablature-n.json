@@ -1,0 +1,34 @@
+{
+ "id": "east-link-first-entablature-n",
+ "name": "Link to the first east terrace, cornice",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    60.22,
+    14.46
+   ],
+   [
+    51.67,
+    14.46
+   ]
+  ],
+  "z": 3.09,
+  "height": 0.82,
+  "depth": 0.34
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1866,
+ "claims": [
+  "c-east-terrace-1807",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

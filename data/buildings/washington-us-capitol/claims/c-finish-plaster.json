@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-plaster",
+  "attribute": "finish.plaster",
+  "value": "plaster",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_04"
+  ],
+  "locator": null,
+  "method": "Plastered inner dome of the 1820s.",
+  "derived_from": [],
+  "note": ""
+}

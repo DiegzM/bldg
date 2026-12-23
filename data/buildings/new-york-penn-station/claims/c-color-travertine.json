@@ -1,0 +1,16 @@
+{
+  "id": "c-color-travertine",
+  "attribute": "color.interior",
+  "value": "#d6c29c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs",
+    "mcgrath"
+  ],
+  "locator": "ASCE p. 251 (light buff)",
+  "method": "Buff named in the text; the 1960s color picture shows it darker; the pale stone of the opening years is drawn",
+  "derived_from": [],
+  "note": ""
+}

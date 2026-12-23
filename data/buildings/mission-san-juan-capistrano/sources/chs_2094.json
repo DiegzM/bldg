@@ -1,0 +1,25 @@
+{
+  "id": "chs_2094",
+  "url": "https://commons.wikimedia.org/wiki/File:Ruin_of_the_church_and_altar_at_Mission_San_Juan_Capistrano,_1901_(CHS-2094).jpg",
+  "title": "CHS photo 2094: altar end of the stone church",
+  "kind": "photo",
+  "note": "",
+  "date": "1901",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "Hervey Friend",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "524c0cc2a3970875062ed728a39c20113abefeb7e3fd3becb1661c07d83896f9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 344,
+    "shows": "sanctuary, west transept, plastered pilaster base",
+    "approximate": true
+  }
+}

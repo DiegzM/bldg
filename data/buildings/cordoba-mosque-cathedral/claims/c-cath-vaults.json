@@ -1,0 +1,18 @@
+{
+  "id": "c-cath-vaults",
+  "attribute": "cathedral.vaults",
+  "value": "Gothic star vaults over transept and main chapel, oval dome on pendentives over the crossing, stucco barrel vault with side windows over the choir",
+  "valid_from": 1547,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_crossing",
+    "choir_a",
+    "transept_a",
+    "crossing_a"
+  ],
+  "locator": "whole page; photos",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,54 @@
+{
+  "id": "knights_north_sides",
+  "name": "Knights' House: sides of the main block",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        26.0,
+        16.98
+      ],
+      [
+        24.1,
+        16.98
+      ],
+      [
+        24.1,
+        21.6
+      ]
+    ],
+    "closed": false,
+    "z0": -18,
+    "z1": 14.4,
+    "tops": {
+      "0": [
+        [
+          0,
+          13.7
+        ],
+        [
+          1.9,
+          14.4
+        ]
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

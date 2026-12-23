@@ -1,17 +1,17 @@
 {
   "id": "c-color-brick",
-  "attribute": "color.brick",
-  "value": "#b47a50",
+  "attribute": "tower.color",
+  "value": "#b87b52",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
     "commons_front_2008",
-    "commons_se_2016",
-    "socal_2024"
+    "fl_front_2005",
+    "socal_se_2024"
   ],
   "locator": null,
-  "method": "averaged from daylight color photos; they differ with the light",
+  "method": "read from the photos by eye",
   "derived_from": [],
-  "note": "Re-sampled 2026-12: sunlit tower brick reads about #d1a876, shaded about #9a6a48. Earlier value #a8603d read too red."
+  "note": ""
 }

@@ -1,0 +1,98 @@
+{
+  "id": "chapel-stations",
+  "name": "Stations of the Cross",
+  "generator": "stations",
+  "params": {
+    "items": [
+      [
+        "E",
+        1.45,
+        7.4
+      ],
+      [
+        "E",
+        1.45,
+        12.2
+      ],
+      [
+        "E",
+        1.45,
+        13.1
+      ],
+      [
+        "E",
+        1.45,
+        17.3
+      ],
+      [
+        "E",
+        1.45,
+        18.2
+      ],
+      [
+        "E",
+        1.45,
+        24.2
+      ],
+      [
+        "E",
+        1.45,
+        26.8
+      ],
+      [
+        "W",
+        6.94,
+        7.4
+      ],
+      [
+        "W",
+        6.94,
+        8.4
+      ],
+      [
+        "W",
+        6.94,
+        14.9
+      ],
+      [
+        "W",
+        6.94,
+        15.8
+      ],
+      [
+        "W",
+        6.94,
+        19.0
+      ],
+      [
+        "W",
+        6.94,
+        20.0
+      ],
+      [
+        "W",
+        6.94,
+        25.4
+      ]
+    ]
+  },
+  "position": [
+    -15.273,
+    69.396,
+    0
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-chapel-stations",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

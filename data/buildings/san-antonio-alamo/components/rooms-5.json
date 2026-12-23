@@ -1,0 +1,57 @@
+{
+  "id": "rooms-5",
+  "name": "Rooms on the west wall",
+  "generator": "ala_rooms",
+  "params": {
+    "length": 14.985,
+    "depth": 6.552,
+    "height": 3.8,
+    "t": 0.6,
+    "S": [
+      {
+        "at": 4.33,
+        "w": 1.1,
+        "sill": 0.05,
+        "head": 2.1,
+        "fill": "planks",
+        "lintel": 1
+      },
+      {
+        "at": 11.78,
+        "w": 1.1,
+        "sill": 0.05,
+        "head": 2.1,
+        "fill": "planks",
+        "lintel": 1
+      }
+    ],
+    "cross": [
+      7.45
+    ],
+    "roof": true,
+    "rough": 0,
+    "spouts": 3.2,
+    "parapet": 0.4
+  },
+  "position": [
+    -52.06,
+    70.0,
+    -0.4
+  ],
+  "rotation_deg": 90.0,
+  "valid_from": 1758,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-west-rooms",
+    "c-west-rooms-place",
+    "c-westwall-size",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

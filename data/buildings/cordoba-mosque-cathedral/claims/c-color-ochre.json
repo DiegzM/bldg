@@ -1,0 +1,16 @@
+{
+  "id": "c-color-ochre",
+  "attribute": "color.south_arches",
+  "value": "#b0926a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "south_c",
+    "ext_core"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: plaster of the south arches and the drum",
+  "derived_from": [],
+  "note": ""
+}

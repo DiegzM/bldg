@@ -1,18 +1,82 @@
 {
   "id": "piazza-shed",
-  "name": "Piazza service block",
-  "generator": "volume",
+  "name": "Shed at the west end of the piazza",
+  "generator": "masonry",
   "params": {
-    "width": 4.6,
-    "depth": 4.4,
-    "height": 2.5
+    "runs": [
+      {
+        "a": [
+          8.4,
+          31.6
+        ],
+        "b": [
+          12.6,
+          31.6
+        ],
+        "t": 0.2,
+        "top": 4.6,
+        "z0": 2.04,
+        "openings": []
+      },
+      {
+        "a": [
+          12.6,
+          31.61
+        ],
+        "b": [
+          12.6,
+          35.79
+        ],
+        "t": 0.2,
+        "top": 4.6,
+        "z0": 2.04,
+        "openings": [
+          {
+            "at": 2.1,
+            "w": 1.6,
+            "sill": 2.11,
+            "head": 4.1,
+            "top": "flat",
+            "fill": "door"
+          }
+        ]
+      },
+      {
+        "a": [
+          12.6,
+          35.8
+        ],
+        "b": [
+          8.4,
+          35.8
+        ],
+        "t": 0.2,
+        "top": 4.6,
+        "z0": 2.04,
+        "openings": []
+      },
+      {
+        "a": [
+          8.4,
+          35.79
+        ],
+        "b": [
+          8.4,
+          31.61
+        ],
+        "t": 0.2,
+        "top": 4.6,
+        "z0": 2.04,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
   },
   "position": [
-    7.4,
-    31.6,
+    0,
+    0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 2011,
   "valid_to": null,
   "finish": {
@@ -22,12 +86,9 @@
     "claim": "c-color-walls"
   },
   "claims": [
+    "c-built",
     "c-piazza",
-    "c-shed",
-    "c-shed-size",
     "c-finish-walls",
     "c-color-walls"
-  ],
-  "replaces": null,
-  "note": "A small block at the west end, with a kitchen for events."
+  ]
 }

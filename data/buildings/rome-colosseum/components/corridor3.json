@@ -1,0 +1,42 @@
+{
+  "id": "corridor3",
+  "name": "Corridor under the walk",
+  "generator": "colos_corridor",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "vaults": [
+      {
+        "bays": [
+          0,
+          79
+        ],
+        "d0": 29.41,
+        "d1": 33.99,
+        "spring": 9.6,
+        "rise": 2.3,
+        "top": 12.65
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "claims": [
+    "c-corridors",
+    "c-fin-concrete",
+    "c-col-concrete"
+  ],
+  "finish": {
+    "claim": "c-fin-concrete"
+  },
+  "color": {
+    "claim": "c-col-concrete"
+  }
+}

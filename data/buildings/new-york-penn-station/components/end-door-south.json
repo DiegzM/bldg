@@ -1,0 +1,52 @@
+{
+  "id": "end-door-south",
+  "name": "Arched window and doors, south end",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          32.3,
+          0
+        ],
+        "openings": [
+          {
+            "at": 16.15,
+            "w": 5.0,
+            "sill": 0.01,
+            "head": 7.2,
+            "top": "round",
+            "panes": [
+              4,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.9,
+    "frame": 0.2,
+    "bar": 0.09,
+    "tone": "#4a4a45",
+    "lit": true
+  },
+  "position": [
+    99.1,
+    14.3,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-ends",
+    "c-opened-1910",
+    "c-gone-middle"
+  ],
+  "replaces": null,
+  "note": ""
+}

@@ -1,0 +1,60 @@
+{
+ "id": "west-mid-bricked-w",
+ "name": "West middle windows, bricked up, upper",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.2,
+     -44.4
+    ],
+    "b": [
+     19.2,
+     -44.4
+    ],
+    "openings": [
+     {
+      "at": 7.7,
+      "w": 2.0,
+      "sill": 16.8,
+      "head": 20.1,
+      "top": "flat"
+     },
+     {
+      "at": 30.7,
+      "w": 2.0,
+      "sill": 16.8,
+      "head": 20.1,
+      "top": "flat"
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-west-portico",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

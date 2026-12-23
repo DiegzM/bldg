@@ -1,0 +1,16 @@
+{
+  "id": "zfb_atlas_1897",
+  "url": "https://archive.org/details/dbc.wroc.pl.35155",
+  "title": "Atlas zur Zeitschrift für Bauwesen 1897: sheets 63 to 66, the dome's iron frame",
+  "kind": "drawing",
+  "status": "ok",
+  "note": "Plan of the frame with sizes (38.74 by 34.725 m outside) and the section from east to west.",
+  "date": "1897",
+  "date_basis": "title page",
+  "publisher": "Ernst & Sohn, scan by the Lower Silesian Digital Library",
+  "fail_count": 0,
+  "sha256": "9b865c26d3264a7304386754c976ebe8e3fa311b744fc05fa7a0a0597841de0a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

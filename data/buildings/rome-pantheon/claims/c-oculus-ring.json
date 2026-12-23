@@ -1,0 +1,16 @@
+{
+  "id": "c-oculus-ring",
+  "attribute": "oculus.bronze_ring",
+  "value": "ring of ancient bronze tiles, now green, round the oculus on top of the dome, from 4.55 to about 6.1 from the center",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "aerial_1970"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

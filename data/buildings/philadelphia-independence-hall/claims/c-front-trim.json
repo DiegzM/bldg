@@ -1,0 +1,16 @@
+{
+  "id": "c-front-trim",
+  "attribute": "front.trim",
+  "value": "marble belts and blank panels, soapstone quoins, water table and keystones, carved modillion cornice",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16",
+    "habs_01"
+  ],
+  "locator": "materials list and text",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,365 @@
+{
+  "id": "rectory",
+  "name": "North-east building",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 26.5,
+    "depth": 10.6,
+    "height": 6.3,
+    "walls": [
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "S": [
+      {
+        "at": 2.875,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 7.025,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 11.175,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 15.325,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 19.475,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 23.625,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 9,
+        "w": 1.2,
+        "sill": 0,
+        "head": 2.3,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 4,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 14,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 19,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 23.5,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "N": [
+      {
+        "at": 2.875,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 7.025,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 11.175,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 15.325,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 19.475,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 23.625,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 2.875,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 7.025,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 11.175,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 15.325,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 19.475,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 23.625,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "W": [
+      {
+        "at": 3.05,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 7.55,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "E": [
+      {
+        "at": 3.05,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 7.55,
+        "w": 1.0,
+        "sill": 3.9,
+        "head": 5.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 3.05,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 7.55,
+        "w": 1.0,
+        "sill": 0.9,
+        "head": 2.3,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "floor": 0.05,
+    "ceiling": 6.1,
+    "beams": 0
+  },
+  "position": [
+    -10.2,
+    114.8,
+    0
+  ],
+  "valid_from": 1950,
+  "valid_to": null,
+  "rotation_deg": 92,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-ochre"
+  },
+  "claims": [
+    "c-rectory",
+    "c-finish-plaster",
+    "c-color-ochre"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-column-colors",
+  "attribute": "columns.colors",
+  "value": "pale blue, crimson, violet, green, orange, yellow, cream",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_nave_2024",
+    "maitai_2016",
+    "dianablog_nave_2015",
+    "parish_restoration"
+  ],
+  "locator": null,
+  "method": "read from photos of the two sides; the ones hidden behind others are guessed",
+  "derived_from": [],
+  "note": "Scagliola, a colored plaster polished like marble"
+}

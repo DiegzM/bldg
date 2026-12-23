@@ -1,0 +1,15 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.wood",
+  "value": "#6e4c31",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [
+    "loc_session"
+  ],
+  "locator": null,
+  "method": "The photograph is black and white and shows a middle tone. No text that was opened names the wood; an oak brown is a guess.",
+  "derived_from": [],
+  "note": ""
+}

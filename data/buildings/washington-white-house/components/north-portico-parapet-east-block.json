@@ -1,0 +1,36 @@
+{
+ "id": "north-portico-parapet-east-block",
+ "name": "Portico balustrade block, east",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    33.02,
+    25.65
+   ],
+   [
+    33.02,
+    37.3
+   ]
+  ],
+  "z": 16.33,
+  "height": 0.99,
+  "depth": 0.02,
+  "parts": "band",
+  "back": 0.44
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

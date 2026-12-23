@@ -1,0 +1,263 @@
+{
+  "source": "drone_north2_2021",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Rom_Colosseum_Sept_2021_7.jpg/1280px-Rom_Colosseum_Sept_2021_7.jpg",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        580,
+        697
+      ],
+      "at": [
+        -6.76,
+        77.7,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 21"
+    },
+    {
+      "px": [
+        624,
+        704
+      ],
+      "at": [
+        -13.49,
+        77.09,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 22"
+    },
+    {
+      "px": [
+        669,
+        709
+      ],
+      "at": [
+        -20.18,
+        76.08,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 23"
+    },
+    {
+      "px": [
+        712,
+        711
+      ],
+      "at": [
+        -26.79,
+        74.67,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 24"
+    },
+    {
+      "px": [
+        754,
+        710
+      ],
+      "at": [
+        -33.31,
+        72.85,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 25"
+    },
+    {
+      "px": [
+        797,
+        707
+      ],
+      "at": [
+        -39.69,
+        70.62,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 26"
+    },
+    {
+      "px": [
+        623,
+        664
+      ],
+      "at": [
+        -13.49,
+        77.09,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 22"
+    },
+    {
+      "px": [
+        667,
+        668
+      ],
+      "at": [
+        -20.18,
+        76.08,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 23"
+    },
+    {
+      "px": [
+        712,
+        670
+      ],
+      "at": [
+        -26.79,
+        74.67,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 24"
+    },
+    {
+      "px": [
+        758,
+        668
+      ],
+      "at": [
+        -33.31,
+        72.85,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 25"
+    },
+    {
+      "px": [
+        800,
+        664
+      ],
+      "at": [
+        -39.69,
+        70.62,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 26"
+    },
+    {
+      "px": [
+        843,
+        657
+      ],
+      "at": [
+        -45.92,
+        67.97,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 27"
+    },
+    {
+      "px": [
+        578,
+        606
+      ],
+      "at": [
+        -6.76,
+        77.7,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 21"
+    },
+    {
+      "px": [
+        623,
+        613
+      ],
+      "at": [
+        -13.49,
+        77.09,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 22"
+    },
+    {
+      "px": [
+        669,
+        619
+      ],
+      "at": [
+        -20.18,
+        76.08,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 23"
+    },
+    {
+      "px": [
+        714,
+        621
+      ],
+      "at": [
+        -26.79,
+        74.67,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 24"
+    },
+    {
+      "px": [
+        758,
+        621
+      ],
+      "at": [
+        -33.31,
+        72.85,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 25"
+    },
+    {
+      "px": [
+        803,
+        615
+      ],
+      "at": [
+        -39.69,
+        70.62,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 26"
+    },
+    {
+      "px": [
+        846,
+        610
+      ],
+      "at": [
+        -45.92,
+        67.97,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 27"
+    },
+    {
+      "px": [
+        1159,
+        403
+      ],
+      "at": [
+        -86.81,
+        28.51,
+        49
+      ],
+      "what": "west end of the attic"
+    },
+    {
+      "px": [
+        173,
+        187
+      ],
+      "at": [
+        88.94,
+        23.59,
+        49
+      ],
+      "what": "east end of the attic"
+    }
+  ],
+  "year": 2021
+}

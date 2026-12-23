@@ -1,0 +1,35 @@
+{
+  "id": "old-dome-drum",
+  "name": "Eight-sided stone base of the first dome",
+  "generator": "uscap_octagon",
+  "params": {
+    "across": 31.4,
+    "z0": 19.15,
+    "z1": 27.4,
+    "t": 0.8,
+    "panel": [
+      7.6,
+      2.3,
+      24.3
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1863,
+  "claims": [
+    "c-old-dome",
+    "c-dome-skirt",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

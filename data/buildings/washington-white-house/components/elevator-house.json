@@ -1,0 +1,39 @@
+{
+ "id": "elevator-house",
+ "name": "Elevator house",
+ "generator": "wh_rooms",
+ "params": {
+  "items": [
+   [
+    15.8,
+    15.8,
+    18.9,
+    18.2,
+    19.0,
+    21.9
+   ],
+   [
+    15.65,
+    15.65,
+    21.9,
+    18.35,
+    19.15,
+    22.0
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1952,
+ "valid_to": null,
+ "claims": [
+  "c-roof-today",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

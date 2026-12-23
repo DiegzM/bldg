@@ -1,0 +1,74 @@
+{
+  "id": "old-north-recess-windows-1819",
+  "name": "Recessed bay of the north (old Senate) wing next to the middle, windows",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          16.3,
+          15.15
+        ],
+        "b": [
+          16.3,
+          24.45
+        ],
+        "openings": [
+          {
+            "at": 4.65,
+            "w": 1.5,
+            "sill": 0.6,
+            "head": 4.6,
+            "case": 0.22,
+            "ledge": 0,
+            "hood": "shelf",
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3,
+            "door": "#5d4a38",
+            "foot": true
+          },
+          {
+            "at": 4.65,
+            "w": 1.7,
+            "sill": 7.4,
+            "head": 11.9,
+            "top": "round",
+            "case": 0.28,
+            "panes": [
+              2,
+              5
+            ]
+          },
+          {
+            "at": 4.65,
+            "w": 1.35,
+            "sill": 13.4,
+            "head": 14.75,
+            "top": "full",
+            "case": 0.24
+          }
+        ]
+      }
+    ],
+    "deep": 0.32
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1819,
+  "valid_to": 1824,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

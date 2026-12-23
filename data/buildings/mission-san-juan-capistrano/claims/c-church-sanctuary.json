@@ -1,0 +1,19 @@
+{
+  "id": "c-church-sanctuary",
+  "attribute": "sanctuary",
+  "value": "Six-sided sanctuary raised on steps, under a ribbed vault that still stands, open to the crossing through a round stone arch.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "habs_1a_7",
+    "habs_1a_18",
+    "chs_2094",
+    "sanctuary_2019_1"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,65 @@
+{
+  "id": "rail_14",
+  "name": "Railing of the fourteenth-floor terrace",
+  "generator": "roof_rail",
+  "params": {
+    "runs": [
+      [
+        [
+          3.5,
+          3.9
+        ],
+        [
+          30.1,
+          3.9
+        ]
+      ],
+      [
+        [
+          30.1,
+          3.9
+        ],
+        [
+          30.1,
+          30.0
+        ]
+      ],
+      [
+        [
+          30.1,
+          30.0
+        ],
+        [
+          3.5,
+          30.0
+        ]
+      ],
+      [
+        [
+          3.5,
+          30.0
+        ],
+        [
+          3.5,
+          3.9
+        ]
+      ]
+    ],
+    "z": 43.43,
+    "height": 0.7
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-rails",
+    "c-steel-color"
+  ]
+}

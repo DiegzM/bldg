@@ -1,0 +1,17 @@
+{
+  "id": "c-all-saints",
+  "attribute": "chapels.all_saints",
+  "value": "domed chapel on the north side, painted end wall \"Queen of All the Saints\", two round windows",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "pv_chapel_2008",
+    "maitai_2016",
+    "parish_gallery"
+  ],
+  "locator": null,
+  "method": "place from the order of the visitor photos and the side windows; paintings drawn as simple figures",
+  "derived_from": [],
+  "note": "Paintings taken to date from 1930, with the apse"
+}

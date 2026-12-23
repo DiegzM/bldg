@@ -1,0 +1,28 @@
+{
+  "id": "h3-shibi",
+  "name": "Gilded ridge ends (shibi)",
+  "generator": "ndj_shibi",
+  "params": {
+    "x": 9.05,
+    "y": 0,
+    "z": 47.2,
+    "h": 3.4,
+    "l": 1.95,
+    "w": 1.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1913,
+  "valid_to": null,
+  "claims": [
+    "c-shibi",
+    "c-color-gold"
+  ],
+  "replaces": "h3-ridge-ends-plain",
+  "color": {
+    "claim": "c-color-gold"
+  }
+}

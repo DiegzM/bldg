@@ -1,0 +1,53 @@
+{
+  "id": "gate_battlements_middle",
+  "name": "Gatehouse: battlements of the middle block",
+  "generator": "nsw_parapet",
+  "params": {
+    "path": [
+      [
+        68.85,
+        -8.4
+      ],
+      [
+        75.75,
+        -8.4
+      ],
+      [
+        75.75,
+        5.8
+      ],
+      [
+        68.85,
+        5.8
+      ]
+    ],
+    "skip": [
+      1,
+      3
+    ],
+    "z": 8.92,
+    "wall_h": 0.55,
+    "merlon_h": 0.7,
+    "merlon_w": 0.8,
+    "gap_w": 0.55,
+    "thick": 0.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-gate-stone"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-fin-limestone",
+    "c-col-gate-stone"
+  ]
+}

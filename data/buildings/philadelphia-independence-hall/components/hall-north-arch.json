@@ -1,0 +1,42 @@
+{
+ "id": "hall-north-arch",
+ "name": "Arch over the front door, inside",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   13.3,
+   12.93
+  ],
+  "b": [
+   19.2,
+   12.93
+  ],
+  "heads": [
+   {
+    "at": 2.98,
+    "w": 2.3,
+    "sill": 0.78,
+    "head": 5.55,
+    "top": "round",
+    "arch": 0.24,
+    "ring": true,
+    "key_w": 0.26
+   }
+  ],
+  "stone": "#e9e6dc"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

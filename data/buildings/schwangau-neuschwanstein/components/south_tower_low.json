@@ -1,0 +1,76 @@
+{
+  "id": "south_tower_low",
+  "name": "South stair tower: lower shaft",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -30.4,
+    "y": -10.5,
+    "sides": 24,
+    "profile": [
+      [
+        3.25,
+        0
+      ],
+      [
+        3.2,
+        14.3
+      ]
+    ],
+    "belts": [
+      [
+        4.05,
+        0.22,
+        0.12,
+        3.2
+      ]
+    ],
+    "windows": [
+      {
+        "z": 1.2,
+        "h": 1.7,
+        "w": 0.65,
+        "angles": [
+          -90
+        ],
+        "r": 3.2
+      },
+      {
+        "z": 6.2,
+        "h": 1.7,
+        "w": 0.65,
+        "angles": [
+          -90
+        ],
+        "r": 3.2
+      },
+      {
+        "z": 11.2,
+        "h": 1.7,
+        "w": 0.65,
+        "angles": [
+          -90
+        ],
+        "r": 3.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "south_tower_start"
+}

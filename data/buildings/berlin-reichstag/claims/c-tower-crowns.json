@@ -1,0 +1,19 @@
+{
+  "id": "c-tower-crowns",
+  "attribute": "towers.top",
+  "value": "until the war a panelled parapet to about 43 m with a crowned figure group on each corner to about 48 m; since the 1960s a low band to 41.9 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "academy_tower_1895",
+    "academy_nw_1895",
+    "ruin_no_dome",
+    "nodome_1964",
+    "dom_2025"
+  ],
+  "locator": null,
+  "method": "bldg solve east-side and west-side (four photographs), joined with the laser survey; the old parapet and figures rest on the pictures of the 1890s (0.5 m either way).",
+  "derived_from": [],
+  "note": "The figure groups are plain stand-ins."
+}

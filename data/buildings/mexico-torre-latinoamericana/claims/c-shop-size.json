@@ -1,0 +1,16 @@
+{
+  "id": "c-shop-size",
+  "attribute": "shops.height_m",
+  "value": 3.9,
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_el_rule_2019",
+    "commons_corner_2015"
+  ],
+  "locator": null,
+  "method": "scaled from the solved floor lines",
+  "derived_from": [],
+  "note": ""
+}

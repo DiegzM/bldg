@@ -1,0 +1,16 @@
+{
+  "id": "c-second-church",
+  "attribute": "second church",
+  "value": "opened 10 October 415, burned 13-14 January 532",
+  "valid_from": 415,
+  "valid_to": 532,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "sahin_2024"
+  ],
+  "locator": "History",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-floor",
+  "attribute": "finish.floor",
+  "value": "plain-wood",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wiki_east_room"
+  ],
+  "locator": null,
+  "method": "oak parquet in the East Room",
+  "derived_from": [],
+  "note": ""
+}

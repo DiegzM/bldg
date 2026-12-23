@@ -1,0 +1,16 @@
+{
+  "id": "c-color-arcade",
+  "attribute": "color.arcade",
+  "value": "#d9c7ad",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "plaza_2019",
+    "highsmith_2012"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos. Plaster is worn off many piers today.",
+  "derived_from": [],
+  "note": ""
+}

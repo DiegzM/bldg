@@ -1,0 +1,60 @@
+{
+ "id": "heads-ground-east",
+ "name": "Ground floor frames, east",
+ "generator": "wh_heads",
+ "params": {
+  "a": [
+   51.64,
+   -0.4
+  ],
+  "b": [
+   51.64,
+   26.45
+  ],
+  "openings": [
+   {
+    "at": 3.33,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 7.78,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 19.01,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 23.35,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   }
+  ],
+  "proud": 0.05,
+  "keys": 0.42,
+  "blocks": 3,
+  "ledge": 0.16
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

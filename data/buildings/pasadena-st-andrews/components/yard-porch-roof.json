@@ -1,0 +1,33 @@
+{
+  "id": "yard-porch-roof",
+  "name": "Roof of the arched porch",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 2.18,
+    "depth": 1.09,
+    "pitch_deg": 22.4,
+    "high": "E",
+    "overhang": 0,
+    "filled": false
+  },
+  "position": [
+    8.2,
+    -6.6,
+    6.12
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-yard-lean-to",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

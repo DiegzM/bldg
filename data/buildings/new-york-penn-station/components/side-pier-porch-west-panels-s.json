@@ -1,0 +1,56 @@
+{
+  "id": "side-pier-porch-west-panels-s",
+  "name": "Wall beside the porch: panels, south",
+  "generator": "pnyc_panels",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          5.6,
+          0
+        ],
+        "items": [
+          [
+            0.9,
+            4.7,
+            1.8,
+            7.0
+          ],
+          [
+            0.9,
+            4.7,
+            7.9,
+            10.7
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    97.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sides",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

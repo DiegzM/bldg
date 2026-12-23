@@ -1,0 +1,117 @@
+{
+  "id": "baptistery-walls",
+  "name": "Inside walls of the baptistery",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          45.75,
+          19.32
+        ],
+        "b": [
+          51.15,
+          19.32
+        ],
+        "t": 0.3,
+        "top": 9.05,
+        "z0": 1.41,
+        "openings": [
+          {
+            "at": 2.0,
+            "w": 1.9,
+            "sill": 1.38,
+            "head": 5.2,
+            "fill": "open"
+          }
+        ]
+      },
+      {
+        "a": [
+          45.45,
+          24.78
+        ],
+        "b": [
+          45.45,
+          19.32
+        ],
+        "t": 0.29,
+        "top": 9.05,
+        "z0": 1.41,
+        "openings": [
+          {
+            "at": 2.0,
+            "w": 1.5,
+            "sill": 6.7,
+            "head": 8.9,
+            "fill": "open"
+          }
+        ]
+      },
+      {
+        "a": [
+          51.45,
+          19.32
+        ],
+        "b": [
+          51.45,
+          24.78
+        ],
+        "t": 0.29,
+        "top": 9.05,
+        "z0": 1.41,
+        "openings": [
+          {
+            "at": 2.5,
+            "w": 1.5,
+            "sill": 6.7,
+            "head": 8.9,
+            "fill": "open"
+          }
+        ]
+      },
+      {
+        "a": [
+          51.15,
+          24.79
+        ],
+        "b": [
+          45.75,
+          24.79
+        ],
+        "t": 0.29,
+        "top": 9.05,
+        "z0": 1.41,
+        "openings": [
+          {
+            "at": 2.7,
+            "w": 1.5,
+            "sill": 6.7,
+            "head": 8.9,
+            "fill": "open"
+          }
+        ]
+      }
+    ],
+    "lining": null
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-built",
+    "c-baptistery",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

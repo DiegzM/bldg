@@ -1,0 +1,43 @@
+{
+ "id": "east-terrace-first-entablature",
+ "name": "First east terrace, cornice",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    60.24,
+    4.33
+   ],
+   [
+    93.0,
+    4.33
+   ],
+   [
+    93.0,
+    14.46
+   ],
+   [
+    60.24,
+    14.46
+   ]
+  ],
+  "z": 3.09,
+  "height": 0.82,
+  "depth": 0.34,
+  "closed": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1866,
+ "claims": [
+  "c-east-terrace-1807",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

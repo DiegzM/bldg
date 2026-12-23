@@ -1,0 +1,25 @@
+{
+  "id": "braziers_n_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_066.jpg",
+  "title": "North side in 2015: layers and a brazier under its small roof",
+  "kind": "photo",
+  "note": "Layers of Stages IV to VI broken open, small metal roof over a brazier.",
+  "date": "2015-07-14",
+  "date_basis": "EXIF on the page",
+  "author": "Mike Peel",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2c708459000844e524b7e0f64633fe5f72f78f8577311ee4eb47356c6bcc3e88",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4353,
+    "lon": -99.13135,
+    "heading_deg": 120,
+    "shows": "north side",
+    "approximate": true
+  }
+}

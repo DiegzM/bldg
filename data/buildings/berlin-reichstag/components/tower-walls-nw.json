@@ -1,0 +1,105 @@
+{
+ "id": "tower-walls-nw",
+ "name": "Tower walls, north-west",
+ "generator": "brt_walls",
+ "params": {
+  "path": [
+   [
+    -8.9,
+    -8.9
+   ],
+   [
+    -5.6,
+    -8.9
+   ],
+   [
+    -5.6,
+    -8.0
+   ],
+   [
+    5.6,
+    -8.0
+   ],
+   [
+    5.6,
+    -8.9
+   ],
+   [
+    8.9,
+    -8.9
+   ],
+   [
+    8.9,
+    -5.6
+   ],
+   [
+    8.0,
+    -5.6
+   ],
+   [
+    8.0,
+    5.6
+   ],
+   [
+    8.9,
+    5.6
+   ],
+   [
+    8.9,
+    8.9
+   ],
+   [
+    -8.9,
+    8.9
+   ]
+  ],
+  "closed": true,
+  "z0": 5.7,
+  "z1": 26.4,
+  "t": 1.2,
+  "openings": {
+   "2": [
+    {
+     "at": 5.6,
+     "w": 5.2,
+     "sill": 8.1,
+     "head": 20.8,
+     "top": "round"
+    }
+   ],
+   "7": [
+    {
+     "at": 5.6,
+     "w": 5.2,
+     "sill": 8.1,
+     "head": 20.8,
+     "top": "round"
+    }
+   ]
+  },
+  "inside": "+#d8d0bf"
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

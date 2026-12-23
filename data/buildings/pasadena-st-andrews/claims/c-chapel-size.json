@@ -1,0 +1,17 @@
+{
+  "id": "c-chapel-size",
+  "attribute": "chapels.size_m",
+  "value": "3.3 to 4.8 deep, eaves 7.9 to 9.7",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "lidar_2016",
+    "socal_sw_2024",
+    "socal_street_sw_2024"
+  ],
+  "locator": null,
+  "method": "solved from four 2024 photos together with the 2016 laser scan (solves/outside.json); two older photos held back agree within a median 0.3 m",
+  "derived_from": [],
+  "note": ""
+}

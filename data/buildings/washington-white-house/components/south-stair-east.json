@@ -1,0 +1,33 @@
+{
+ "id": "south-stair-east",
+ "name": "Curved stair, south-east",
+ "generator": "wh_bowstair",
+ "params": {
+  "center": [
+   25.62,
+   1.64
+  ],
+  "r0": 11.75,
+  "r1": 14.45,
+  "turn0": 288,
+  "turn1": 307,
+  "z0": 0,
+  "z1": 2.7,
+  "n": 16,
+  "solid": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1824,
+ "valid_to": null,
+ "claims": [
+  "c-south-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

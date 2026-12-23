@@ -1,0 +1,25 @@
+{
+  "id": "sewer_panel_2012",
+  "url": "https://commons.wikimedia.org/wiki/File:Drainage_Channel,_Aztec_Great_Temple_(9779824471).jpg",
+  "title": "Site panel: the brick sewer of 1900",
+  "kind": "photo",
+  "note": "A brick duct about 2 m wide cut through every stage, under a metal walkway.",
+  "date": "2012-07-05",
+  "date_basis": "EXIF on the page",
+  "author": "Gary Todd",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e9043116e97e09af627a752a04dceb7ec55275c5f75a8b23ce2500e6a2ab9922",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4348,
+    "lon": -99.1314,
+    "heading_deg": 90,
+    "shows": "panel and brick of the sewer",
+    "approximate": true
+  }
+}

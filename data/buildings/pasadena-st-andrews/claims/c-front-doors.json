@@ -1,0 +1,16 @@
+{
+  "id": "c-front-doors",
+  "attribute": "front.doors",
+  "value": "three pairs of paneled doors",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016",
+    "fl_hall_2013"
+  ],
+  "locator": null,
+  "method": "three door openings show from inside the hall; the outer panels are drawn like the inner doors",
+  "derived_from": [],
+  "note": ""
+}

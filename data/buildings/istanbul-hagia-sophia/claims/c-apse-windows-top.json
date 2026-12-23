@@ -1,0 +1,17 @@
+{
+  "id": "c-apse-windows-top",
+  "attribute": "small windows over the apse",
+  "value": "a pale ring set over the red apse, about 26.1 to 28.7 m up, with a row of small arched windows and a low lead roof",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_e_2011",
+    "photochrom_e",
+    "fossati_1852_eastend"
+  ],
+  "locator": null,
+  "method": "measured on the photo of 2011 with its fitted camera",
+  "derived_from": [],
+  "note": "The camera is rough, so heights are good to about 0.7 m."
+}

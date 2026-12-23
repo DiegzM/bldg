@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-level",
+  "attribute": "ground.level",
+  "value": "level with the nave floor all round, as the square nearly is today",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "ign_alti"
+  ],
+  "locator": "",
+  "method": "the lidar gives up to 1.1 m less on the south side, measured among the building works",
+  "derived_from": [],
+  "note": ""
+}

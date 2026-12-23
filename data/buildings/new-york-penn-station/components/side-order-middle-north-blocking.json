@@ -1,0 +1,62 @@
+{
+  "id": "side-order-middle-north-blocking",
+  "name": "Side entrance, north: blocking course",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 14.2,
+    "height": 0.7,
+    "depth": 0.02,
+    "path": [
+      [
+        149.0,
+        127.48
+      ],
+      [
+        128.28,
+        127.48
+      ],
+      [
+        128.28,
+        130.08
+      ],
+      [
+        102.72,
+        130.08
+      ],
+      [
+        102.72,
+        127.48
+      ],
+      [
+        97.0,
+        127.48
+      ]
+    ],
+    "parts": "band",
+    "back": 0.9
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-order",
+    "c-sides",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

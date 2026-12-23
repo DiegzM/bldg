@@ -1,0 +1,57 @@
+{
+  "id": "gate-e2",
+  "name": "Gate of the Baptistery",
+  "generator": "mqc_gate",
+  "params": {
+    "w": 9.15,
+    "door": {
+      "w": 2.0,
+      "h": 3.7
+    },
+    "z0": 0.0,
+    "arch": {
+      "spring": 3.75,
+      "r": 1.1,
+      "ring": 0.94,
+      "n": 21,
+      "drop": 22,
+      "up": 0.478
+    },
+    "alfiz": 0.5,
+    "side": {
+      "at": 3.76,
+      "w": 0.7,
+      "sill": 5.7,
+      "head": 7.4,
+      "pair": [
+        4.05,
+        5.35
+      ]
+    },
+    "red": "#8c5142",
+    "cream": "#bfa580",
+    "panel": "+#96604a",
+    "carve": "+#a8895f"
+  },
+  "position": [
+    88.2,
+    -33.7,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 987,
+  "valid_to": 1908,
+  "claims": [
+    "c-years-4",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-red"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

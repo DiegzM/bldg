@@ -1,0 +1,15 @@
+{
+  "id": "c-color-towers",
+  "attribute": "color.towers",
+  "value": "#9d7359",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "alt_1836"
+  ],
+  "locator": null,
+  "method": "red-brown brick of the towers in the watercolor of 1836",
+  "derived_from": [],
+  "note": ""
+}

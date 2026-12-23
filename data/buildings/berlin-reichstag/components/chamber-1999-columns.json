@@ -1,0 +1,82 @@
+{
+ "id": "chamber-1999-columns",
+ "name": "Round columns under the dome",
+ "generator": "brt_rounds",
+ "params": {
+  "items": [
+   [
+    12.8468,
+    3.4423
+   ],
+   [
+    9.4045,
+    9.4045
+   ],
+   [
+    3.4423,
+    12.8468
+   ],
+   [
+    -3.4423,
+    12.8468
+   ],
+   [
+    -9.4045,
+    9.4045
+   ],
+   [
+    -12.8468,
+    3.4423
+   ],
+   [
+    -12.8468,
+    -3.4423
+   ],
+   [
+    -9.4045,
+    -9.4045
+   ],
+   [
+    -3.4423,
+    -12.8468
+   ],
+   [
+    3.4423,
+    -12.8468
+   ],
+   [
+    9.4045,
+    -9.4045
+   ],
+   [
+    12.8468,
+    -3.4423
+   ]
+  ],
+  "z0": 6.405,
+  "z1": 25.58,
+  "r": 0.45
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1998,
+ "valid_to": null,
+ "claims": [
+  "c-chamber-1999",
+  "c-dome-1999",
+  "c-finish-plaster",
+  "c-color-plaster"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "note": ""
+}

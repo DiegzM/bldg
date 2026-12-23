@@ -1,0 +1,16 @@
+{
+  "id": "c-passage",
+  "attribute": "passage",
+  "value": "An arched passage runs between the chapel and the refectory.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_11",
+    "habs_sheet_13"
+  ],
+  "locator": "sheet 13, section A-A",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,147 @@
+{
+ "id": "west-wing-south-windows",
+ "name": "West wing, south windows",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   -25.11,
+   5.53
+  ],
+  "b": [
+   -11.43,
+   5.53
+  ],
+  "openings": [
+   {
+    "at": 1.056,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 3.423,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 5.698,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 7.941,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 10.215,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 1.056,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 3.423,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 5.698,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 7.941,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 10.215,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 12.562,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "panes": [
+     3,
+     4
+    ]
+   }
+  ],
+  "deep": 0.08,
+  "frame": 0.11,
+  "bar": 0.026,
+  "sills": 0.06
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

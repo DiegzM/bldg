@@ -1,0 +1,46 @@
+{
+  "id": "narthex-gallery-floor",
+  "name": "Floor of the west gallery",
+  "generator": "hsoph_deck",
+  "params": {
+    "outline": [
+      [
+        -47.6,
+        -30.4
+      ],
+      [
+        -37.58,
+        -30.4
+      ],
+      [
+        -37.58,
+        30.4
+      ],
+      [
+        -47.6,
+        30.4
+      ]
+    ],
+    "z": 13.74,
+    "thickness": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble-wall"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-narthex",
+    "c-levels",
+    "c-fin-marble-wall",
+    "c-col-marble"
+  ]
+}

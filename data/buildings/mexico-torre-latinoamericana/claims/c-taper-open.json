@@ -1,0 +1,16 @@
+{
+  "id": "c-taper-open",
+  "attribute": "top.old_form",
+  "value": "floor 42 set back behind open leaning steel",
+  "level": "documented",
+  "valid_from": 1955,
+  "valid_to": 2006,
+  "sources": [
+    "ttu_general_view",
+    "commons_front_2003"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "How deep the set-back wall stood is guessed"
+}

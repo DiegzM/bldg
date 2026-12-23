@@ -1,0 +1,36 @@
+{
+  "id": "front-join",
+  "name": "Pier between the two court fronts",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        36.72,
+        -1.45,
+        37.88,
+        -0.02
+      ]
+    ],
+    "z0": -0.03,
+    "z1": 7.88
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-north-front",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

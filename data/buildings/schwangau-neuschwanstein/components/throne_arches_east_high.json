@@ -1,0 +1,49 @@
+{
+  "id": "throne_arches_east_high",
+  "name": "Throne Hall: upper arches, east side",
+  "generator": "nsw_hall_arcade",
+  "params": {
+    "a": [
+      11.95,
+      15.49
+    ],
+    "b": [
+      11.95,
+      3.25
+    ],
+    "spring": 23.2,
+    "widths": [
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6
+    ],
+    "pier": 0.4,
+    "top": 25.3,
+    "ring": "#8c3b2e",
+    "feet": 19.55
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-throne-paint",
+    "c-fin-plaster",
+    "c-col-gold"
+  ],
+  "rotation_deg": 11.38
+}

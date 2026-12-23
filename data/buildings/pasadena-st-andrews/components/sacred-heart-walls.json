@@ -1,0 +1,73 @@
+{
+  "id": "sacred-heart-walls",
+  "name": "Sacred Heart Chapel, inside walls",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          20.45,
+          -8.74
+        ],
+        "b": [
+          20.45,
+          -5.51
+        ],
+        "t": 0.68,
+        "top": 6.95,
+        "z0": 1.405,
+        "openings": [
+          {
+            "at": 1.45,
+            "w": 0.82,
+            "sill": 4.39,
+            "head": 6.41,
+            "fill": "open"
+          }
+        ]
+      },
+      {
+        "a": [
+          25.85,
+          -5.51
+        ],
+        "b": [
+          25.85,
+          -8.74
+        ],
+        "t": 0.68,
+        "top": 6.95,
+        "z0": 1.405,
+        "openings": [
+          {
+            "at": 1.78,
+            "w": 0.82,
+            "sill": 4.39,
+            "head": 6.41,
+            "fill": "open"
+          }
+        ]
+      }
+    ],
+    "lining": null
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-built",
+    "c-sacred-heart",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "wing-c-ledge-se",
+ "name": "Ledge over the basement, south-east",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      0.01,
+      -0.39
+     ],
+     [
+      28.79,
+      -0.39
+     ],
+     [
+      28.79,
+      1.0
+     ],
+     [
+      0.01,
+      1.0
+     ]
+    ],
+    5.45,
+    5.7
+   ]
+  ]
+ },
+ "position": [
+  48.2,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

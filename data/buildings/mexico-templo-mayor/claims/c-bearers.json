@@ -1,0 +1,18 @@
+{
+  "id": "c-bearers",
+  "attribute": "stage 3.figures on the stair",
+  "value": "eight plain reclining figures",
+  "valid_from": 1431,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "escultura_color",
+    "bearers_1986",
+    "stage3_2015"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "The digs found 8 to 11 stone figures leaning on the steps, once called standard bearers, now read as armed warriors. Stand-ins without detail."
+}

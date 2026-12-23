@@ -1,0 +1,18 @@
+{
+  "id": "habs_data",
+  "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny0400/ny0411/data/ny0411data.pdf",
+  "title": "HABS NY-5471: written data pages",
+  "kind": "text",
+  "note": "Builders, suppliers, dates, owners and a bibliography",
+  "date": "1962/1970",
+  "date_basis": "survey photographs of 1962; the text already calls the building demolished",
+  "author": "Diana S. Waite",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "3fadb60606b6e0f841d0ce429985bab62000a1a55e0e6dbde1bd77229aff07bc",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-minbar",
+  "attribute": "minbar",
+  "value": "marble pulpit stair by the south-east pier, late 16th century",
+  "valid_from": 1590,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "commons_museum_sign"
+  ],
+  "locator": null,
+  "method": "place from the museum's plan, size from photos",
+  "derived_from": [],
+  "note": ""
+}

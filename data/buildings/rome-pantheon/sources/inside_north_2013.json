@@ -1,0 +1,45 @@
+{
+  "id": "inside_north_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon,_Rome,_general_view_with_the_entrance,_2013-03-07.jpg",
+  "title": "Inside, towards the entrance, 2013",
+  "kind": "photo",
+  "note": "North-west part of the room: door, two recesses, three shrines, wall marbles, attic of the 1750s, floor.",
+  "date": "2013-03-07",
+  "date_basis": "date in the title",
+  "author": "Szilas",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "212972f5360eeda36fb91988f203c56fd4a45ff69c3ab92d23c6f57a707d8e20",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8985,
+    "lon": 12.47688,
+    "heading_deg": 325,
+    "shows": "inside: entrance and north-west side",
+    "approximate": true,
+    "model": {
+      "at": [
+        15.031,
+        -6.667,
+        2.9
+      ],
+      "look": [
+        -5.36,
+        7.692,
+        8.312
+      ],
+      "fov": 50.77,
+      "roll_deg": 0.543,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 16.8,
+      "quality": "rough"
+    }
+  }
+}

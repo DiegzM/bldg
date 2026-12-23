@@ -1,0 +1,16 @@
+{
+  "id": "c-chimneys",
+  "attribute": "chimneys.main",
+  "value": "four brick stacks joined by three arches at each end, top 18.76 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_22",
+    "habs_19"
+  ],
+  "locator": "written 61'-6 3/4\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

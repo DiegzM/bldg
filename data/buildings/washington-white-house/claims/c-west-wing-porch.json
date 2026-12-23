@@ -1,0 +1,16 @@
+{
+  "id": "c-west-wing-porch",
+  "attribute": "west_wing.porch",
+  "value": "porch with columns over the north entrance",
+  "valid_from": 1970,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "whha_1900s",
+    "habs_photo_ww"
+  ],
+  "locator": "text on 1969; photo",
+  "method": null,
+  "derived_from": [],
+  "note": "The text gives 1969."
+}

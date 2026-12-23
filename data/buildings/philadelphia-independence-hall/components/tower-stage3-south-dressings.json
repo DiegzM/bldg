@@ -1,0 +1,86 @@
+{
+ "id": "tower-stage3-south-dressings",
+ "name": "Third stage, south pilasters",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   11.33,
+   -9.12
+  ],
+  "b": [
+   21.23,
+   -9.12
+  ],
+  "pilasters": [
+   [
+    0.28,
+    0.42,
+    16.62,
+    20.5,
+    0.1,
+    "ionic",
+    "brick"
+   ],
+   [
+    2.45,
+    0.42,
+    16.62,
+    20.5,
+    0.1,
+    "ionic",
+    "brick"
+   ],
+   [
+    7.45,
+    0.42,
+    16.62,
+    20.5,
+    0.1,
+    "ionic",
+    "brick"
+   ],
+   [
+    9.62,
+    0.42,
+    16.62,
+    20.5,
+    0.1,
+    "ionic",
+    "brick"
+   ]
+  ],
+  "heads": [
+   {
+    "at": 4.95,
+    "w": 1.67,
+    "sill": 17.4,
+    "head": 19.75,
+    "arch": 0.36,
+    "ring": true,
+    "key_w": 0.34
+   }
+  ],
+  "stone": "#e9e6dc",
+  "proud": 0.02
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ },
+ "note": "The carved mask on the keystone is drawn as a plain block."
+}

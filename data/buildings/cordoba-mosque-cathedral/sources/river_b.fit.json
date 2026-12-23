@@ -1,0 +1,107 @@
+{
+  "source": "river_b",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Blick_vom_Torre_del_la_Calahorra_auf_die_Mezquita-Catedral_von_Cordoba._-_panoramio.jpg/1280px-Blick_vom_Torre_del_la_Calahorra_auf_die_Mezquita-Catedral_von_Cordoba._-_panoramio.jpg",
+  "size_px": [
+    1280,
+    753
+  ],
+  "points": [
+    {
+      "px": [
+        762.0,
+        157.0
+      ],
+      "at": [
+        31.2,
+        -50.0,
+        39.85
+      ],
+      "what": "crossing apex"
+    },
+    {
+      "px": [
+        762.0,
+        137.0
+      ],
+      "at": [
+        31.2,
+        -50.0,
+        42.3
+      ],
+      "what": "crossing ball"
+    },
+    {
+      "px": [
+        549.0,
+        190.0
+      ],
+      "at": [
+        -4.45,
+        -49.0,
+        33.6
+      ],
+      "what": "choir ridge west"
+    },
+    {
+      "px": [
+        715.0,
+        192.0
+      ],
+      "at": [
+        23.2,
+        -49.0,
+        33.6
+      ],
+      "what": "choir ridge east"
+    },
+    {
+      "px": [
+        634.0,
+        233.0
+      ],
+      "at": [
+        18.25,
+        -109.1,
+        24.95
+      ],
+      "what": "salazar apex"
+    },
+    {
+      "px": [
+        621.0,
+        103.0
+      ],
+      "at": [
+        -6.8,
+        55.55,
+        57.5
+      ],
+      "what": "saint top"
+    },
+    {
+      "px": [
+        228.0,
+        317.0
+      ],
+      "at": [
+        -38.2,
+        -113.8,
+        11.508
+      ],
+      "what": "south wall west end"
+    },
+    {
+      "px": [
+        1141.0,
+        328.0
+      ],
+      "at": [
+        88.2,
+        -113.8,
+        11.508
+      ],
+      "what": "south wall east end"
+    }
+  ],
+  "min_z": -15
+}

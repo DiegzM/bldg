@@ -1,0 +1,24 @@
+{
+  "id": "fl_front_up_2025",
+  "url": "https://www.flickr.com/photos/wallyg/54535698467/",
+  "title": "Photo 2025: middle door and front from below",
+  "kind": "photo",
+  "note": "Kings, rose, colonnade with the nave gable seen behind it, towers.",
+  "archive_url": null,
+  "sha256": "adf184e236a321d3ee237816427859f0e6380ea42c31fb7759075ff222c960cf",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.85335,
+    "lon": 2.3489,
+    "heading_deg": 115,
+    "shows": "west front from below",
+    "approximate": true
+  },
+  "date": "2025-04-11",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

@@ -1,15 +1,16 @@
 {
   "id": "c-apse-inside",
-  "attribute": "apse.half-dome",
-  "value": "springs near 8.8 m, 10.6 m across",
+  "attribute": "apse.inside",
+  "value": "red marble dado, yellow panels, red flat piers",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "maitai_2016"
+    "socal_altar_2024",
+    "maitai_altars_2016"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "heights scaled from the canopy",
   "derived_from": [],
   "note": ""
 }

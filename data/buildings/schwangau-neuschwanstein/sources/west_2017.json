@@ -1,0 +1,43 @@
+{
+  "id": "west_2017",
+  "url": "https://commons.wikimedia.org/wiki/File:West_facade_of_Neueschwanstein_Castle_-_Germany_2017.jpg",
+  "title": "West front with the loggia, 2017",
+  "kind": "photo",
+  "note": "The GPS point in the file is the castle itself. Loggia and west turrets have the pale tone of the walls.",
+  "date": "2017-07-21",
+  "date_basis": "EXIF data of the file",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5572,
+    "lon": 10.7475,
+    "heading_deg": 75,
+    "shows": "west gable, loggia, both stair towers",
+    "approximate": true,
+    "model": {
+      "at": [
+        -220.814,
+        -105.301,
+        0.3
+      ],
+      "look": [
+        -36.11,
+        -2.425,
+        9.379
+      ],
+      "fov": 32.087,
+      "size_px": [
+        1280,
+        1920
+      ],
+      "residual_px": 11.2,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "c1b33a6159906a68cbc2f128f0326fa3fc52a85788e9f669aca540d8ad1a8639",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

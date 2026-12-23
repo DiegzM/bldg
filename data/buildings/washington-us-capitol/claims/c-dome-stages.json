@@ -1,0 +1,25 @@
+{
+  "id": "c-dome-stages",
+  "attribute": "dome.progress",
+  "value": "1857 ring of 36 free columns on brackets over the old drum; 1860 entablature, drum wall and the bare posts of the attic; 1861 attic storey; 1862 ribs; 1863 shell, lantern and statue",
+  "valid_from": 1857,
+  "valid_to": 1864,
+  "level": "documented",
+  "sources": [
+    "jan_1856",
+    "dec_1857",
+    "may_1858",
+    "jan_1859",
+    "sept_1860",
+    "attic_1861",
+    "cupola_1862",
+    "july_1863",
+    "winter_1863",
+    "allen_08",
+    "allen_09"
+  ],
+  "locator": "dated photographs; chapters 8 and 9",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-east-wall-old",
+  "attribute": "wall.old_east",
+  "value": "outer wall of the first three halls; broken through with wide arches in 987",
+  "valid_from": 786,
+  "valid_to": 987,
+  "level": "inferred",
+  "sources": [
+    "mae_plan_1868",
+    "commons_plan_toledano"
+  ],
+  "locator": null,
+  "method": "both plans show the piers and columns that stand on its line; it is dated by the extension",
+  "derived_from": [
+    "c-years-4"
+  ],
+  "note": ""
+}

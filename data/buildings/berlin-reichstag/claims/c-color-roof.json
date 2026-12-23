@@ -1,0 +1,15 @@
+{
+  "id": "c-color-roof",
+  "attribute": "color.roof",
+  "value": "#7d8480",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": "Grey metal.",
+  "derived_from": [],
+  "note": ""
+}

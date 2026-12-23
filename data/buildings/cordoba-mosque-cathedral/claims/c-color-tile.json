@@ -1,0 +1,17 @@
+{
+  "id": "c-color-tile",
+  "attribute": "color.roof",
+  "value": "#97795a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "roof_a",
+    "roof_b",
+    "roof_d"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: hall roofs",
+  "derived_from": [],
+  "note": ""
+}

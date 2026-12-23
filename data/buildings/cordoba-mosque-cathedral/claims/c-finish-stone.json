@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-stone",
+  "attribute": "finish.walls",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_c",
+    "south_a"
+  ],
+  "locator": null,
+  "method": "yellow sandstone blocks on photos of every side",
+  "derived_from": [],
+  "note": ""
+}

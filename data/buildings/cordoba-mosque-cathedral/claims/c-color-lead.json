@@ -1,0 +1,16 @@
+{
+  "id": "c-color-lead",
+  "attribute": "color.gutters",
+  "value": "#7d7364",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "roof_a",
+    "roof_c"
+  ],
+  "locator": null,
+  "method": "seen on the roof photos: narrow, dirty gray-brown valleys between the tile roofs",
+  "derived_from": [],
+  "note": ""
+}

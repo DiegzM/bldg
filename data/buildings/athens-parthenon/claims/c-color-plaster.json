@@ -1,0 +1,15 @@
+{
+  "id": "c-color-plaster",
+  "attribute": "color.plaster",
+  "value": "#e9dfc0",
+  "level": "inferred",
+  "valid_from": 1710,
+  "valid_to": 1843,
+  "sources": [
+    "peytier_1830s"
+  ],
+  "locator": null,
+  "method": "between the sunlit and shaded mosque wall in the watercolour",
+  "derived_from": [],
+  "note": ""
+}

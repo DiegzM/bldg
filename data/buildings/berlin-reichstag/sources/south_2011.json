@@ -1,0 +1,42 @@
+{
+  "id": "south_2011",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_-_S%C3%BCdansicht.jpg",
+  "title": "Reichstag building, south view, 3 August 2011",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South front and south-east tower.",
+  "date": "2011-08-03",
+  "date_basis": "uploader, own photograph",
+  "author": "Heinzi",
+  "view": {
+    "lat": 52.517555,
+    "lon": 13.377346,
+    "heading_deg": 306.5,
+    "shows": "south and east fronts",
+    "approximate": true,
+    "model": {
+      "at": [
+        115.777,
+        84.33,
+        1.7
+      ],
+      "look": [
+        66.625,
+        18.008,
+        25.981
+      ],
+      "fov": 41.55,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 7.3,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "4fafbbe42b20728c01d5838b48e6a8fd4690eba33cb748f173b4d4c77dd75320",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "h1-balcony",
+  "name": "Railed balcony",
+  "generator": "ndj_balcony",
+  "params": {
+    "x": 38.0,
+    "y": 20.2,
+    "x_in": 36.35,
+    "y_in": 18.53,
+    "z": 24.5,
+    "t": 0.3,
+    "foot": 22.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-finish-wood",
+    "c-color-vermilion"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

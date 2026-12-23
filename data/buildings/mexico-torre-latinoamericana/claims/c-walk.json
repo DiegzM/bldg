@@ -1,0 +1,16 @@
+{
+  "id": "c-walk",
+  "attribute": "service_walk.form",
+  "value": "steel walk round the foot of the crown, 1.1 wide",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_south_drone_2024",
+    "commons_orbit_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

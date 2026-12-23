@@ -1,0 +1,42 @@
+{
+  "id": "senate-west-soffit",
+  "name": "Ceiling of the west portico of the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -0.2,
+        -15.4
+      ],
+      [
+        2.9999999999999987,
+        -15.4
+      ],
+      [
+        2.9999999999999987,
+        15.4
+      ],
+      [
+        -0.2,
+        15.4
+      ]
+    ],
+    "z0": 17.28,
+    "z1": 17.34
+  },
+  "position": [
+    -36.2,
+    88.7,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1867,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

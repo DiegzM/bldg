@@ -1,0 +1,45 @@
+{
+ "id": "entablature-east",
+ "name": "Entablature, east half",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    34.427,
+    -0.13
+   ],
+   [
+    51.37,
+    -0.13
+   ],
+   [
+    51.37,
+    26.18
+   ],
+   [
+    33.22,
+    26.18
+   ]
+  ],
+  "z": 14.5,
+  "height": 1.85,
+  "depth": 0.86,
+  "teeth": 0.29,
+  "blocks": 0.72
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-entablature",
+  "c-wall-heights",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

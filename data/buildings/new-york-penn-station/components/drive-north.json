@@ -1,0 +1,78 @@
+{
+  "id": "drive-north",
+  "name": "Carriage drive, north",
+  "generator": "pnyc_slope",
+  "params": {
+    "items": [
+      [
+        [
+          155.0,
+          112.6,
+          -5.03
+        ],
+        [
+          217.98,
+          112.6,
+          -1.25
+        ],
+        [
+          217.98,
+          126.28,
+          -1.25
+        ],
+        [
+          155.0,
+          126.28,
+          -5.03
+        ]
+      ],
+      [
+        [
+          149.0,
+          112.6,
+          -5.03
+        ],
+        [
+          154.99,
+          112.6,
+          -5.03
+        ],
+        [
+          154.99,
+          126.28,
+          -5.03
+        ],
+        [
+          149.0,
+          126.28,
+          -5.03
+        ]
+      ]
+    ],
+    "thick": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-drives",
+    "c-levels",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

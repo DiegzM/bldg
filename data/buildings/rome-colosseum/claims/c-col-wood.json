@@ -1,0 +1,13 @@
+{
+  "id": "c-col-wood",
+  "attribute": "color.wood",
+  "value": "#8a6a47",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Weathered pine or oak planks.",
+  "derived_from": [],
+  "note": ""
+}

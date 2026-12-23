@@ -1,0 +1,25 @@
+{
+  "id": "chs_716",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_Quadrangle_at_Mission_San_Juan_Capistrano,_from_the_northeast,_ca.1900_(CHS-716).jpg",
+  "title": "CHS photo 716: patio from the north-east corner",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "50c2c0dedb7c54ce5966df10f28e7900684e1512c86b4a7c98ce0a436e807ae7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 209,
+    "shows": "east arcade without a roof, south range",
+    "approximate": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c-color-oak",
+  "attribute": "color.wood",
+  "value": "#a9814f",
+  "level": "guessed",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "usual tone of dry oak",
+  "derived_from": [],
+  "note": ""
+}

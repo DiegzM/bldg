@@ -1,0 +1,90 @@
+{
+  "id": "nave-foundations",
+  "name": "Low nave walls",
+  "generator": "stone_walls",
+  "params": {
+    "rough": 0.16,
+    "runs": [
+      {
+        "a": [
+          10.29,
+          14.8
+        ],
+        "b": [
+          10.29,
+          26.34
+        ],
+        "t": 1.72,
+        "top": 0.58,
+        "rough": 0.1
+      },
+      {
+        "a": [
+          -1.39,
+          32.0
+        ],
+        "b": [
+          -1.39,
+          23.1
+        ],
+        "t": 1.72,
+        "top": 0.61,
+        "rough": 0.1
+      },
+      {
+        "a": [
+          -1.39,
+          20.7
+        ],
+        "b": [
+          -1.39,
+          14.8
+        ],
+        "t": 1.72,
+        "top": 0.66
+      },
+      {
+        "a": [
+          0.32,
+          14.81
+        ],
+        "b": [
+          3.15,
+          14.81
+        ],
+        "t": 1.76,
+        "top": 0.74
+      },
+      {
+        "a": [
+          5.75,
+          14.81
+        ],
+        "b": [
+          8.58,
+          14.81
+        ],
+        "t": 1.76,
+        "top": 0.75
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1812,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-foundations",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

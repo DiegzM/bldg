@@ -1,0 +1,15 @@
+{
+  "id": "c-col-dormer",
+  "attribute": "color.dormers",
+  "value": "#8a4f38",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aerial_nw"
+  ],
+  "locator": null,
+  "method": "Red-brown painted timber in the photograph.",
+  "derived_from": [],
+  "note": ""
+}

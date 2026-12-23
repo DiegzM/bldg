@@ -1,0 +1,33 @@
+{
+  "id": "ceiling-e5-3",
+  "name": "Painted ceiling, aisle E5, part 3",
+  "generator": "mqc_ceiling",
+  "params": {
+    "width": 4.835,
+    "length": 17.0,
+    "z": 9.6,
+    "xs": [
+      0
+    ],
+    "spacing": 0.9,
+    "beam": [
+      0.21,
+      0.27
+    ]
+  },
+  "position": [
+    31.89,
+    -58.0,
+    0
+  ],
+  "valid_from": 833,
+  "valid_to": 1523,
+  "claims": [
+    "c-years-2",
+    "c-ceiling",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

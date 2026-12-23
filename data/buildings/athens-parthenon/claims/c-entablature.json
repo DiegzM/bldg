@@ -1,0 +1,15 @@
+{
+  "id": "c-entablature",
+  "attribute": "entablature.heights_m",
+  "value": "architrave 1.349, frieze 1.346, cornice 0.595; 3.290 in all",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888"
+  ],
+  "locator": "Measured heights: 4.425, 4.417, 1.951, total 10.793 ft",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

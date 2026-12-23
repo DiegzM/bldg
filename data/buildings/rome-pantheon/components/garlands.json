@@ -1,0 +1,129 @@
+{
+  "id": "garlands",
+  "name": "Marble panels with garlands beside the doors",
+  "generator": "panth_panels",
+  "params": {
+    "walls": [
+      {
+        "x": -4.85,
+        "y": 28.94,
+        "face": "N"
+      },
+      {
+        "x": 4.85,
+        "y": 28.94,
+        "face": "N"
+      },
+      {
+        "x": -5.88,
+        "y": 30.1,
+        "face": "E"
+      },
+      {
+        "x": -5.88,
+        "y": 32.0,
+        "face": "E"
+      },
+      {
+        "x": -5.88,
+        "y": 33.55,
+        "face": "E"
+      },
+      {
+        "x": 5.88,
+        "y": 30.1,
+        "face": "W"
+      },
+      {
+        "x": 5.88,
+        "y": 32.0,
+        "face": "W"
+      },
+      {
+        "x": 5.88,
+        "y": 33.55,
+        "face": "W"
+      }
+    ],
+    "panels": [
+      {
+        "x": 0,
+        "z": 10.45,
+        "w": 1.75,
+        "h": 0.8,
+        "color": "+#ddd8cc"
+      },
+      {
+        "x": 0,
+        "z": 10.6,
+        "w": 1.5,
+        "h": 0.5,
+        "color": "+#ddd8cc",
+        "lay": 1,
+        "swag": true
+      },
+      {
+        "x": 0,
+        "z": 7.85,
+        "w": 1.75,
+        "h": 2.4,
+        "color": "+#ddd8cc"
+      },
+      {
+        "x": 0,
+        "z": 8.02,
+        "w": 1.42,
+        "h": 2.06,
+        "color": "#c9bfae",
+        "lay": 1
+      },
+      {
+        "x": 0,
+        "z": 6.65,
+        "w": 1.75,
+        "h": 0.95,
+        "color": "+#ddd8cc"
+      },
+      {
+        "x": 0,
+        "z": 6.75,
+        "w": 1.5,
+        "h": 0.5,
+        "color": "+#ddd8cc",
+        "lay": 1,
+        "swag": true
+      },
+      {
+        "x": 0,
+        "z": 3.6,
+        "w": 1.75,
+        "h": 2.85,
+        "color": "+#ddd8cc"
+      },
+      {
+        "x": 0,
+        "z": 3.77,
+        "w": 1.42,
+        "h": 2.51,
+        "color": "#c9bfae",
+        "lay": 1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-garlands",
+    "c-vestibule",
+    "c-color-white-marble"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  },
+  "build_note": "two bands, as in the pen drawing of the porch"
+}

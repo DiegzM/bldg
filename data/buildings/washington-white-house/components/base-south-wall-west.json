@@ -1,0 +1,64 @@
+{
+ "id": "base-south-wall-west",
+ "name": "Ground floor wall, S west",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   -0.4,
+   -0.4
+  ],
+  "b": [
+   20.793,
+   -0.4
+  ],
+  "z0": 0,
+  "z1": 3.59,
+  "t": 1.2,
+  "openings": [
+   {
+    "at": 15.35,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 11.22,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 7.05,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 3.07,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-ground-size",
+  "c-wall-heights",
+  "c-south-bays",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

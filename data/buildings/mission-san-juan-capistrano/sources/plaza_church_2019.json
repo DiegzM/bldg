@@ -1,0 +1,44 @@
+{
+  "id": "plaza_church_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Mission_San_Juan_Capistrano_plaza_and_Great_Stone_Church_1_DSC00559.JPG",
+  "title": "Plaza and stone church photo: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "28d0900d2b3de849b9f1d8a4c68914e5b9d01233b3f491ebd4e3812a730a1246",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 39,
+    "shows": "brick false front and bell wall, church ruin, coated wall stepping down",
+    "approximate": true,
+    "model": {
+      "at": [
+        -22.178,
+        -2.374,
+        -0.068
+      ],
+      "look": [
+        -5.317,
+        34.389,
+        0.891
+      ],
+      "fov": 41.628,
+      "size_px": [
+        1920,
+        1188
+      ],
+      "residual_px": 7.6,
+      "quality": "rough"
+    }
+  }
+}

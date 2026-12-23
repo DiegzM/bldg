@@ -1,0 +1,15 @@
+{
+  "id": "c-porch-plan",
+  "attribute": "porch.plan",
+  "value": "front columns at x = 16.01, 11.47, 6.85, 2.39, -2.50, -6.99, -11.42, -16.01 and y = 47.3; second and third rows at y = 42.75 and 38.2 behind the 1st, 3rd, 6th and 8th; plinths 2.04 square; porch floor 34 wide, front edge at y = 48.35",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025"
+  ],
+  "locator": "column spacings 4.54, 4.62, 4.46, 4.89, 4.49, 4.43, 4.59 m; figures 17 and 18",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

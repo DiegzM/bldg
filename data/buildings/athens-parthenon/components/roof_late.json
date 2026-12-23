@@ -1,0 +1,35 @@
+{
+  "id": "roof_late",
+  "name": "Clay roof, inner building",
+  "generator": "parth_roof",
+  "params": {
+    "x0": 5.2,
+    "y0": 4.2,
+    "x1": 64.42,
+    "y1": 26.69,
+    "eave": 15.03,
+    "rise": 2.75,
+    "courses": 22,
+    "tile": 0.6,
+    "rafters": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 360,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-late-roof",
+    "c-fire",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

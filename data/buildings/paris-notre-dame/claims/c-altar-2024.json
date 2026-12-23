@@ -1,0 +1,16 @@
+{
+  "id": "c-altar-2024",
+  "attribute": "altar.new",
+  "value": "low bronze bowl on pale stone steps, at the west side of the choir",
+  "level": "documented",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [
+    "fl_altar_2025",
+    "wallpaper_bardet"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "By Guillaume Bardet."
+}

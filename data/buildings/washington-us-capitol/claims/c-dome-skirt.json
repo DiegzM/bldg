@@ -1,0 +1,16 @@
+{
+  "id": "c-dome-skirt",
+  "attribute": "dome.skirt_built",
+  "value": "The eight-sided iron base round the foot of the dome was closed in between 1861 and 1863",
+  "valid_from": 1861,
+  "valid_to": 1863,
+  "level": "bracketed",
+  "sources": [
+    "attic_1861",
+    "july_1863"
+  ],
+  "locator": "photographs of 1861 (open) and July 1863 (closed)",
+  "method": "The two photographs bound the change: after 1861 and by July 1863.",
+  "derived_from": [],
+  "note": ""
+}

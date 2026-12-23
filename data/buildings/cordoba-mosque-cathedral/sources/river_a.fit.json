@@ -1,0 +1,84 @@
+{
+  "source": "river_a",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cathedral%E2%80%93Mosque_of_C%C3%B3rdoba_-_view_from_the_Roman_bridge_%286933162364%29.jpg/1280px-Cathedral%E2%80%93Mosque_of_C%C3%B3rdoba_-_view_from_the_Roman_bridge_%286933162364%29.jpg",
+  "size_px": [
+    1280,
+    850
+  ],
+  "points": [
+    {
+      "px": [
+        890.0,
+        133.0
+      ],
+      "at": [
+        31.2,
+        -50.0,
+        39.85
+      ],
+      "what": "crossing apex"
+    },
+    {
+      "px": [
+        889.0,
+        107.0
+      ],
+      "at": [
+        31.2,
+        -50.0,
+        42.3
+      ],
+      "what": "crossing ball"
+    },
+    {
+      "px": [
+        554.0,
+        190.0
+      ],
+      "at": [
+        -4.45,
+        -49.0,
+        33.6
+      ],
+      "what": "choir ridge west"
+    },
+    {
+      "px": [
+        853.0,
+        155.0
+      ],
+      "at": [
+        18.25,
+        -109.1,
+        24.95
+      ],
+      "what": "salazar apex"
+    },
+    {
+      "px": [
+        534.0,
+        158.0
+      ],
+      "at": [
+        -6.8,
+        55.55,
+        57.5
+      ],
+      "what": "saint top"
+    },
+    {
+      "px": [
+        50.0,
+        320.0
+      ],
+      "at": [
+        -38.2,
+        -113.8,
+        11.508
+      ],
+      "what": "south wall west end"
+    }
+  ],
+  "eye": -5,
+  "min_z": -15
+}

@@ -1,0 +1,45 @@
+{
+  "id": "aisle-beams-south",
+  "name": "Roof beams of the south aisle",
+  "generator": "aisle_rafters",
+  "params": {
+    "xs": [
+      2.625,
+      5.8,
+      8.975,
+      12.15,
+      15.325,
+      18.5,
+      21.675,
+      24.85,
+      28.025,
+      31.2,
+      34.375,
+      37.55,
+      40.725,
+      43.9
+    ],
+    "y_low": -4.79,
+    "y_high": -0.01,
+    "z_low": 10.4,
+    "z_high": 12.32
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-trusses",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "masts-240",
+  "name": "Masts of the awning",
+  "generator": "colos_masts",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bays": [
+      0,
+      79
+    ],
+    "z0": 43.55,
+    "z1": 54.5,
+    "d": -0.98,
+    "per": 3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 240,
+  "valid_to": 523,
+  "claims": [
+    "c-awning",
+    "c-fin-wood",
+    "c-col-wood"
+  ],
+  "finish": {
+    "claim": "c-fin-wood"
+  },
+  "color": {
+    "claim": "c-col-wood"
+  }
+}

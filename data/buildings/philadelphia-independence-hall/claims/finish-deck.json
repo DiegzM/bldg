@@ -1,0 +1,15 @@
+{
+  "id": "finish-deck",
+  "attribute": "finish.roof_deck",
+  "value": "standing-seam-metal",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_22"
+  ],
+  "locator": "materials list",
+  "method": null,
+  "derived_from": [],
+  "note": "The real deck is flat seam copper; this is the nearest texture."
+}

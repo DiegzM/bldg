@@ -1,0 +1,16 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.floor",
+  "value": "#a99a8c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_a",
+    "maq_a"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: floor, corrected for the lamps",
+  "derived_from": [],
+  "note": ""
+}

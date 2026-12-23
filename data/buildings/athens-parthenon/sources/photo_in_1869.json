@@ -1,0 +1,25 @@
+{
+  "id": "photo_in_1869",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non._Int%C3%A9rieur,_vu_de_l%27est._-_(Gl.I.A.b.58).jpg",
+  "title": "Photo 1869: inside looking west",
+  "kind": "photo",
+  "note": "West door wall with a narrowed doorway, stepped side walls, floor slabs.",
+  "date": "1869",
+  "date_basis": "negative date given by Strasbourg University",
+  "author": "Paul des Granges",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e5823b19751bead4b7b462629b009d7582bb3c201e318287b240f366100f3308",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9716,
+    "lon": 23.727,
+    "heading_deg": 257,
+    "shows": "inside, looking west",
+    "approximate": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-white",
+  "attribute": "color.trim",
+  "value": "#dbd9d3",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "highsmith_north",
+    "highsmith_2013_south"
+  ],
+  "locator": null,
+  "method": "steeple boards read #bec7d9 in blue light and #9b99a4 in shade; taken as an off-white paint",
+  "derived_from": [],
+  "note": ""
+}

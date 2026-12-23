@@ -1,0 +1,15 @@
+{
+  "id": "c-damage-1933",
+  "attribute": "damage.1933",
+  "value": "chamber burnt out to the bare walls, much of the dome's glass broken; the iron frame stood",
+  "valid_from": 1933,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "nac_chamber_1933"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The dome was repaired soon after, so broken glass is drawn for 1933 only; the chamber stayed bare."
+}

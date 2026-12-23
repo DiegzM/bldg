@@ -1,0 +1,52 @@
+{
+ "id": "gate-hall",
+ "name": "Great gate, passage and domed room",
+ "generator": "tajm_tunnel",
+ "params": {
+  "parts": [
+   {
+    "y0": -9.889999999999999,
+    "y1": -6.0,
+    "w": 3.2,
+    "z0": 0.0,
+    "spring": 3.128,
+    "apex": 4.6
+   },
+   {
+    "y0": -6.0,
+    "y1": 6.0,
+    "w": 12.0,
+    "z0": 0.0,
+    "spring": 8.0,
+    "apex": 13.0
+   },
+   {
+    "y0": 6.0,
+    "y1": 9.889999999999999,
+    "w": 3.2,
+    "z0": 0.0,
+    "spring": 3.128,
+    "apex": 4.6
+   }
+  ]
+ },
+ "position": [
+  0,
+  -368.6,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-gate",
+  "c-gate",
+  "c-fin-sandstone",
+  "c-col-plaster"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-plaster"
+ }
+}

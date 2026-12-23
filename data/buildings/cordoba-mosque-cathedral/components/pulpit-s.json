@@ -1,0 +1,16 @@
+{
+  "id": "pulpit-s",
+  "name": "Pulpit, south",
+  "generator": "mqc_pulpit",
+  "params": {},
+  "position": [
+    37.6,
+    -54.4,
+    0.06
+  ],
+  "valid_from": 1777,
+  "valid_to": null,
+  "claims": [
+    "c-cath-fittings"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "s2-stone",
+  "name": "Stage II, stone of sacrifice",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          3.81,
+          -6.82,
+          3.99,
+          -6.38
+        ],
+        "z0": -1.4,
+        "z1": -0.8,
+        "lean": 0.025
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1390,
+  "claims": [
+    "c-furniture-2",
+    "c-stage2-date",
+    "c-color-ruin"
+  ],
+  "color": {
+    "claim": "c-color-ruin"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-vermilion",
+  "attribute": "color.timber_first_hall",
+  "value": "#9c3b26",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "model_hall1"
+  ],
+  "locator": null,
+  "method": "red timber of the model",
+  "derived_from": [],
+  "note": ""
+}

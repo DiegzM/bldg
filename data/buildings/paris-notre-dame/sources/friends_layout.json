@@ -1,0 +1,15 @@
+{
+  "id": "friends_layout",
+  "url": "https://www.friendsofnotredamedeparis.org/cathedral/architecture/layout/",
+  "title": "Friends of Notre-Dame: layout and sizes",
+  "kind": "text",
+  "note": "Length 128 m, width 48 m, towers 69 m, vault 33 m, west rose 9.7 m, side roses 13.1 m.",
+  "archive_url": null,
+  "sha256": "cc924017f5dde8b5d2f4706f6f7915129b6174da09e692f903ac2bbc32672a21",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "publisher": "Friends of Notre-Dame de Paris"
+}

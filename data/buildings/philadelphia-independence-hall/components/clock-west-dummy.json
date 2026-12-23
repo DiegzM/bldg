@@ -1,0 +1,60 @@
+{
+ "id": "clock-west-dummy",
+ "name": "Stone case without a clock",
+ "generator": "ihall_case_clock",
+ "params": {
+  "a": [
+   0,
+   13.564
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "at": 6.774,
+  "z0": 0,
+  "base": 2.955,
+  "shaft": 10.6,
+  "hood": [
+   11.64,
+   14.1
+  ],
+  "dial": 1.25,
+  "dial_z": 13.0,
+  "wide": [
+   2.56,
+   2.06,
+   3.48
+  ],
+  "deep": [
+   0.5,
+   0.4,
+   1.3
+  ],
+  "pediment": 1.25,
+  "stone": "#a9a89c",
+  "case": "#e9e6dc",
+  "face": "#3a3438",
+  "ink": "#c9a040",
+  "parts": "shaft"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": 1973,
+ "claims": [
+  "c-clock-dummy",
+  "c-clock-case-sizes",
+  "finish-clock-shaft",
+  "c-color-quoins"
+ ],
+ "finish": {
+  "claim": "finish-clock-shaft"
+ },
+ "color": {
+  "claim": "c-color-quoins"
+ }
+}

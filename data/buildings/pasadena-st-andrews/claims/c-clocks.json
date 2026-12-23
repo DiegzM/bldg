@@ -1,17 +1,19 @@
 {
   "id": "c-clocks",
-  "attribute": "clock.faces",
-  "value": "south, east and west",
+  "attribute": "tower.clocks",
+  "value": "gray-green glass faces with dark numerals and a pale ring on the south, east and west sides, none on the north",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
-    "maitai_2016",
-    "socal_2024",
-    "commons_south_2014"
+    "commons_tower_2008",
+    "fl_front_2005",
+    "fl_rear_2017",
+    "socal_ne_2024",
+    "calisphere_1990"
   ],
   "locator": null,
   "method": null,
   "derived_from": [],
-  "note": ""
+  "note": "The glass looks pale in sun and dark in shade, which is why photos seem to show different faces"
 }

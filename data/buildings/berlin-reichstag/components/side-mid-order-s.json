@@ -1,0 +1,54 @@
+{
+ "id": "side-mid-order-s",
+ "name": "Side pavilion giant pilasters, south",
+ "generator": "brt_pilasters",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     17.62,
+     -0.7
+    ],
+    "b": [
+     35.58,
+     -0.7
+    ],
+    "at": [
+     1.35,
+     5.0,
+     12.96,
+     16.61
+    ]
+   }
+  ],
+  "z0": 7.8,
+  "z1": 22.9,
+  "width": 1.8,
+  "out": 0.55,
+  "order": "corinthian",
+  "fine": true
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-order",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

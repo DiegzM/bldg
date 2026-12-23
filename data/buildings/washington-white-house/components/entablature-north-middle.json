@@ -1,0 +1,46 @@
+{
+ "id": "entablature-north-middle",
+ "name": "Entablature, first north front",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    33.28,
+    26.05
+   ],
+   [
+    33.28,
+    26.6
+   ],
+   [
+    18.29,
+    26.6
+   ],
+   [
+    18.29,
+    26.05
+   ]
+  ],
+  "back": 0.5,
+  "z": 14.5,
+  "height": 1.85,
+  "depth": 0.86,
+  "teeth": 0.29,
+  "blocks": 0.72
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1830,
+ "claims": [
+  "c-entablature",
+  "c-wall-heights",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

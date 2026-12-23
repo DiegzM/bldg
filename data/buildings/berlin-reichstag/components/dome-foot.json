@@ -1,0 +1,31 @@
+{
+ "id": "dome-foot",
+ "name": "Iron ring at the dome's foot",
+ "generator": "brt_footring",
+ "params": {
+  "hx": 18.05,
+  "hy": 16.0,
+  "wx": 1.15,
+  "wy": 1.0,
+  "z0": 37.2,
+  "z1": 38.45
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1890,
+ "valid_to": 1954,
+ "claims": [
+  "c-dome-1894",
+  "c-dome-removed",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-industrial",
+  "attribute": "work_yard",
+  "value": "Tallow vats, kilns and low work walls lie west of the wing.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "newcomb_1916",
+    "air_2026"
+  ],
+  "locator": null,
+  "method": "Places from the plan and aerial; heights and vat sizes are guessed.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,37 @@
+{
+  "id": "west-entrance-stair",
+  "name": "Stair from Eighth Avenue",
+  "generator": "pnyc_steps",
+  "params": {
+    "width": 14.98,
+    "z0": -5.03,
+    "z1": -1.55,
+    "n": 21,
+    "go": 0.36,
+    "rail": 0.95
+  },
+  "position": [
+    17.01,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-floor",
+    "c-west-front",
+    "c-opened-1910",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

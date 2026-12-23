@@ -44,9 +44,9 @@ header p { margin: 6px 0 0; color: var(--grey); }
 #aim { position: fixed; left: 50%; top: calc((100% - var(--timeline)) / 2); width: 6px; height: 6px; translate: -50% -50%; border: 1px solid var(--bg); background: var(--ink); pointer-events: none; }
 .with-panel #aim { left: calc((100% - var(--panel)) / 2); }
 #move-row .touch, #pad { display: none; }
-.moving header::before, .moving #timeline::before { content: ""; position: fixed; z-index: -1; left: 0; right: 0; pointer-events: none; }
-.moving header::before { top: 0; height: 320px; background: linear-gradient(rgba(10, 10, 10, .82), rgba(10, 10, 10, .6) 60%, transparent); }
-.moving #timeline::before { bottom: 0; height: 260px; background: linear-gradient(transparent, rgba(10, 10, 10, .88) 70%); }
+.moving header::before, .moving #timeline::before, .land header::before, .land #timeline::before { content: ""; position: fixed; z-index: -1; left: 0; right: 0; pointer-events: none; }
+.moving header::before, .land header::before { top: 0; height: 320px; background: linear-gradient(rgba(10, 10, 10, .82), rgba(10, 10, 10, .6) 60%, transparent); }
+.moving #timeline::before, .land #timeline::before { bottom: 0; height: 260px; background: linear-gradient(transparent, rgba(10, 10, 10, .88) 70%); }
 .moving :is(header p, #cut-row, #move-row label) { color: var(--ink); }
 @media (any-pointer: coarse) { /* no keyboard: arrows on the screen */
   #pad:not([hidden]) { position: fixed; left: 20px; bottom: calc(var(--timeline) + 16px); display: grid; grid-template: "a f b u" 48px "l d r n" 48px / 48px 48px 48px 76px; gap: 4px; }

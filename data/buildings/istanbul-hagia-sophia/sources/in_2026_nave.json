@@ -1,0 +1,25 @@
+{
+  "id": "in_2026_nave",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2026-10-15_Innenraum.jpg",
+  "title": "Inside in October 2026, two round panels and an exedra",
+  "kind": "photo",
+  "note": "Panels hang between the two cornices; iron rail on both cornices; damaged paint on the small half dome.",
+  "date": "2026-10-15",
+  "date_basis": "date on the file page",
+  "author": "Josef Moser",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e875edcad1b689b856beb1590918e122e9776d7e2475da2f920f3cfe38df6283",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 150,
+    "shows": "south-east or south-west corner of the nave from the gallery",
+    "approximate": true
+  }
+}

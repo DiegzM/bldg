@@ -1,0 +1,25 @@
+{
+  "id": "view_1670",
+  "url": "https://commons.wikimedia.org/wiki/File:Parthenon_1670,_Maxime_Collignon.jpg",
+  "title": "Drawing of 1670: Acropolis from the south-west",
+  "kind": "drawing",
+  "note": "Copied in Collignon 1914. Before the explosion: complete colonnade, both pediments free-standing, a pitched roof over the inner building only, a minaret with one balcony at the south-west.",
+  "date": "1670",
+  "date_basis": "title given by Collignon",
+  "author": "unknown Venetian draughtsman; reproduced by Maxime Collignon",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "49ed7abbea606773a4a354d85a498561b4d4356ea0db97a523d0bee667306a15",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9695,
+    "lon": 23.7225,
+    "heading_deg": 50,
+    "shows": "whole Acropolis from the south-west",
+    "approximate": true
+  }
+}

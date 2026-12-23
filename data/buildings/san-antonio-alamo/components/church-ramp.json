@@ -1,0 +1,74 @@
+{
+  "id": "church-ramp",
+  "name": "Ramp of rubble and earth",
+  "generator": "ala_earth",
+  "params": {
+    "rings": [
+      {
+        "low": [
+          [
+            1.4,
+            5.62,
+            -0.2
+          ],
+          [
+            17.0,
+            5.62,
+            -0.2
+          ],
+          [
+            17.0,
+            13.4,
+            -0.2
+          ],
+          [
+            1.4,
+            13.4,
+            -0.2
+          ]
+        ],
+        "top": [
+          [
+            1.4,
+            5.62,
+            0.03
+          ],
+          [
+            17.0,
+            5.62,
+            5.0
+          ],
+          [
+            17.0,
+            13.4,
+            5.0
+          ],
+          [
+            1.4,
+            13.4,
+            0.03
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1835,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-earth"
+  },
+  "color": {
+    "claim": "color-earth"
+  },
+  "claims": [
+    "c-church-ramp",
+    "c-ramp-height",
+    "finish-earth",
+    "color-earth"
+  ]
+}

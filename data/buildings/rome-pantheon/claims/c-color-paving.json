@@ -1,0 +1,16 @@
+{
+  "id": "c-color-paving",
+  "attribute": "color.floor",
+  "value": "#c3c4c2",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013",
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "white veined bands of the floor #bfc4ca and #d4dfe8",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,107 @@
+{
+ "id": "side-b-wall-s2",
+ "name": "Wing wall, south, east half",
+ "generator": "brt_wall",
+ "params": {
+  "a": [
+   0,
+   0.9
+  ],
+  "b": [
+   17.6,
+   0.9
+  ],
+  "z0": 5.7,
+  "z1": 26.55,
+  "t": 1.2,
+  "openings": [
+   {
+    "at": 2.3,
+    "w": 1.8,
+    "sill": 8.43,
+    "head": 11.895,
+    "top": "flat"
+   },
+   {
+    "at": 2.3,
+    "w": 1.7,
+    "sill": 13.785,
+    "head": 16.41,
+    "top": "flat"
+   },
+   {
+    "at": 2.3,
+    "w": 1.8,
+    "sill": 18.3,
+    "head": 20.925,
+    "top": "flat"
+   },
+   {
+    "at": 8.0,
+    "w": 1.8,
+    "sill": 8.43,
+    "head": 11.895,
+    "top": "flat"
+   },
+   {
+    "at": 8.0,
+    "w": 1.7,
+    "sill": 13.785,
+    "head": 16.41,
+    "top": "flat"
+   },
+   {
+    "at": 8.0,
+    "w": 1.8,
+    "sill": 18.3,
+    "head": 20.925,
+    "top": "flat"
+   },
+   {
+    "at": 14.0,
+    "w": 1.8,
+    "sill": 8.43,
+    "head": 11.895,
+    "top": "flat"
+   },
+   {
+    "at": 14.0,
+    "w": 1.7,
+    "sill": 13.785,
+    "head": 16.41,
+    "top": "flat"
+   },
+   {
+    "at": 14.0,
+    "w": 1.8,
+    "sill": 18.3,
+    "head": 20.925,
+    "top": "flat"
+   }
+  ],
+  "inside": "+#d8d0bf"
+ },
+ "position": [
+  64.9,
+  9.0,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

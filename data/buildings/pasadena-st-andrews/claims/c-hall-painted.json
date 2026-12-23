@@ -1,0 +1,18 @@
+{
+  "id": "c-hall-painted",
+  "attribute": "hall.painted",
+  "value": "marbled walls, dark red dado, five painted cross vaults by Fausto Tasca",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "tasca",
+    "yelp_hall",
+    "fl_vault_2010",
+    "hall_vaults_2025"
+  ],
+  "locator": null,
+  "method": "the bay count is inferred; the vault pattern is a stand-in, not a copy",
+  "derived_from": [],
+  "note": ""
+}

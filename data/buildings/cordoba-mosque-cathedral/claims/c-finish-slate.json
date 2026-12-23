@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-slate",
+  "attribute": "finish.crossing_roof",
+  "value": "slate",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ext_core",
+    "patio_a"
+  ],
+  "locator": null,
+  "method": "dark small tiles on the crossing roof; slate is the nearest surface on hand",
+  "derived_from": [],
+  "note": ""
+}

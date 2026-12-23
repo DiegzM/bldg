@@ -1,0 +1,85 @@
+{
+  "id": "palas_west_front_shell",
+  "name": "Palas, west front: wall going up, third storey",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -58.1,
+        5.85
+      ],
+      [
+        -53.5,
+        -16.6
+      ]
+    ],
+    "closed": false,
+    "z0": 14.3,
+    "z1": 17.0,
+    "back": 0.8,
+    "tops": {
+      "0": [
+        [
+          0,
+          17.3
+        ],
+        [
+          2.65,
+          17.3
+        ],
+        [
+          2.65,
+          15.05
+        ],
+        [
+          4.15,
+          15.05
+        ],
+        [
+          4.15,
+          17.3
+        ],
+        [
+          18.75,
+          17.3
+        ],
+        [
+          18.75,
+          15.05
+        ],
+        [
+          20.25,
+          15.05
+        ],
+        [
+          20.25,
+          17.3
+        ],
+        [
+          22.916,
+          17.3
+        ]
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "valid_to": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas-shell",
+    "c-cellar-1872",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

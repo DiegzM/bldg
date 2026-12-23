@@ -1,0 +1,108 @@
+{
+ "id": "wing-c-base-se",
+ "name": "Wing basement, south-east",
+ "generator": "brt_basement",
+ "params": {
+  "path": [
+   [
+    0.0,
+    -0.4
+   ],
+   [
+    28.8,
+    -0.4
+   ]
+  ],
+  "z0": -1.6,
+  "z1": 5.7,
+  "openings": {
+   "0": [
+    {
+     "at": 3.2,
+     "w": 1.9,
+     "sill": 1.5,
+     "head": 4.2,
+     "top": "seg",
+     "rise": 0.25,
+     "panes": [
+      2,
+      3
+     ]
+    },
+    {
+     "at": 9.2,
+     "w": 1.9,
+     "sill": 1.5,
+     "head": 4.2,
+     "top": "seg",
+     "rise": 0.25,
+     "panes": [
+      2,
+      3
+     ]
+    },
+    {
+     "at": 15.1,
+     "w": 1.9,
+     "sill": 1.5,
+     "head": 4.2,
+     "top": "seg",
+     "rise": 0.25,
+     "panes": [
+      2,
+      3
+     ]
+    },
+    {
+     "at": 21.0,
+     "w": 1.9,
+     "sill": 1.5,
+     "head": 4.2,
+     "top": "seg",
+     "rise": 0.25,
+     "panes": [
+      2,
+      3
+     ]
+    },
+    {
+     "at": 27.0,
+     "w": 1.9,
+     "sill": 1.5,
+     "head": 4.2,
+     "top": "seg",
+     "rise": 0.25,
+     "panes": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  "foot": 1.0,
+  "granite": "+#8f8a82"
+ },
+ "position": [
+  48.2,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1885,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,40 @@
+{
+  "id": "annex_side",
+  "name": "West wall of the low extension",
+  "generator": "solid_walls",
+  "params": {
+    "runs": [
+      [
+        [
+          13.985,
+          -0.01
+        ],
+        [
+          13.985,
+          -3.94
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 14.38
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-render"
+  },
+  "color": {
+    "claim": "c-render-color"
+  },
+  "replaces": "annex_old",
+  "claims": [
+    "c-annex",
+    "c-render",
+    "c-render-color"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gate_wing_north_court",
+  "name": "Gatehouse: north wing to the court",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        69.3,
+        11.5
+      ],
+      [
+        69.3,
+        5.75
+      ]
+    ],
+    "closed": false,
+    "z0": -9,
+    "z1": 3.9,
+    "rows": [
+      {
+        "z": -1.6,
+        "h": 2.0,
+        "w": 0.7,
+        "n": 2,
+        "gap": 0.24,
+        "at": [
+          2.9
+        ],
+        "hood": [
+          0.2,
+          0.07
+        ]
+      },
+      {
+        "z": -7.2,
+        "h": 2.6,
+        "w": 1.5,
+        "at": [
+          2.9
+        ],
+        "fill": "door",
+        "frame": [
+          0.2,
+          0.07
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-gate-court"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-windows-gate",
+    "c-fin-limestone",
+    "c-col-gate-court"
+  ]
+}

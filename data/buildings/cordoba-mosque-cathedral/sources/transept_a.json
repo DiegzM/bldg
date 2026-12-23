@@ -1,0 +1,24 @@
+{
+  "id": "transept_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Mezquita-Catedral_de_C%C3%B3rdoba_(28805128081).jpg",
+  "title": "Dome and choir vault, 2016",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Ribbed oval dome with a central relief and small windows; net of ribs beside it.",
+  "date": "2016-06-16",
+  "date_basis": "photo data on the file page",
+  "author": "Eric Titcombe",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878842,
+    "lon": -4.779393,
+    "heading_deg": 25.0,
+    "shows": "dome from below",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "284d9add0feeb9c2fd7eae643327f51c05555283e53269d8c1c530983134e1e6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

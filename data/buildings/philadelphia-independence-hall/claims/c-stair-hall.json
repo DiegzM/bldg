@@ -1,0 +1,16 @@
+{
+  "id": "c-stair-hall",
+  "attribute": "room.tower_stair",
+  "value": "8.43 by 8.51 m stair hall, open stair round four sides",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09",
+    "habs_10"
+  ],
+  "locator": "written 27'-8\" x 27'-11\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

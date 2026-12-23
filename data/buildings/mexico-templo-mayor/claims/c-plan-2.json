@@ -1,0 +1,15 @@
+{
+  "id": "c-plan-2",
+  "attribute": "stage 2.plan",
+  "value": "summit about 12 by 34.6 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982"
+  ],
+  "locator": "",
+  "method": "Read on the excavators' plan, whose 2 m grid gives 0.150 m per pixel; the Stage IVb front reads 59.85 m against 59.83 m published.",
+  "derived_from": [],
+  "note": ""
+}

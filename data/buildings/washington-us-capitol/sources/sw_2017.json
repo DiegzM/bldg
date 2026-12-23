@@ -1,0 +1,44 @@
+{
+  "id": "sw_2017",
+  "url": "https://commons.wikimedia.org/wiki/File:2017_US_Capitol_02.jpg",
+  "title": "South-west view 2017",
+  "kind": "photo",
+  "note": "Dome and west front from the south-west",
+  "date": "2017-05-02",
+  "date_basis": "page data",
+  "author": "Farragutful (Wikimedia user)",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3b9a0dfc0671be6f961eac8324b128b3ac00a9a26aeb24762f1cca974339b082",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.888821,
+    "lon": -77.011139,
+    "heading_deg": 50,
+    "shows": "dome and west front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -550.599,
+        -185.596,
+        -26.0
+      ],
+      "look": [
+        -38.383,
+        1.652,
+        36.772
+      ],
+      "fov": 9.582,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 6.7,
+      "quality": "rough"
+    }
+  }
+}

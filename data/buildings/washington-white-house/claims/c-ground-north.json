@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-north",
+  "attribute": "ground.north_height_m",
+  "value": "the ground at the north front lies at z 2.8, a storey above the south side",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "lidar_3dep",
+    "habs_north"
+  ],
+  "locator": "19.0 m at 3 to 12 m before the wall, less 16.07",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

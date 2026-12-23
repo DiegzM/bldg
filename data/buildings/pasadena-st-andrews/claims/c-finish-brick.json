@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-brick",
+  "attribute": "piazza.finish",
+  "value": "brick",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "parish_piazza"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

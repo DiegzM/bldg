@@ -1,0 +1,42 @@
+{
+ "id": "north-portico-ceiling",
+ "name": "North portico ceiling",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    18.8,
+    25.95
+   ],
+   [
+    32.77,
+    25.95
+   ],
+   [
+    32.77,
+    38.2
+   ],
+   [
+    18.8,
+    38.2
+   ]
+  ],
+  "z0": 15.0,
+  "z1": 15.3
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-order",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

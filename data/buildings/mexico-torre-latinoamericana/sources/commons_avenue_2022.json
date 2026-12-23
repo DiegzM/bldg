@@ -1,0 +1,25 @@
+{
+  "id": "commons_avenue_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Torre_Latinoamericana_vista_desde_Eje_Central.jpg",
+  "title": "Commons: the tower from the avenue, November 2022",
+  "kind": "photo",
+  "note": "From the avenue south of the tower: blue LATINO SEGUROS board and the LED clock lit.",
+  "date": "2022-11-12",
+  "date_basis": "date taken, on the file page",
+  "author": "Ehécatl Cabrera",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "343ba9a2ce2ba0b56d4d49b24127a7d80b09492b567351d4c8da8e8e1283c4a8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.432468,
+    "lon": -99.141368,
+    "heading_deg": 27,
+    "shows": "west and south sides",
+    "approximate": true
+  }
+}

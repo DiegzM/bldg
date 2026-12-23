@@ -1,0 +1,16 @@
+{
+  "id": "finish-paint",
+  "attribute": "finish.trim",
+  "value": "painted-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16",
+    "habs_18"
+  ],
+  "locator": "materials list: wood cornices, balustrade, doors and windows",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-choir",
+  "attribute": "apse.choir",
+  "value": "dark wooden choir stalls round the back of the apse on a raised floor, top rail 4.0 above the church floor with pointed crests to 4.6, arched panels under the crests, added in 1840",
+  "level": "inferred",
+  "valid_from": 1840,
+  "valid_to": null,
+  "sources": [
+    "wiki_en",
+    "altar_2013",
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "year from the text, heights read through the fitted camera of the 2013 photo (rough, about 0.2 m either way)",
+  "derived_from": [],
+  "note": ""
+}

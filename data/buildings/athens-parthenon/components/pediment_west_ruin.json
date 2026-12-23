@@ -1,0 +1,75 @@
+{
+  "id": "pediment_west_ruin",
+  "name": "West pediment, what stands",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      0.133,
+      30.757
+    ],
+    "b": [
+      0.133,
+      0.133
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0.36,
+    "sima": 0.44,
+    "spans": [
+      [
+        -0.7,
+        15.6
+      ],
+      [
+        15.6,
+        21.26,
+        0.7
+      ],
+      [
+        21.26,
+        31.32
+      ]
+    ],
+    "cornice_spans": [
+      [
+        -0.7,
+        4.06
+      ],
+      [
+        6.56,
+        8.96
+      ],
+      [
+        27.96,
+        31.32
+      ]
+    ],
+    "sima_spans": []
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1687,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment",
+    "c-explosion",
+    "c-pediment-lost",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "pediment_west_plain"
+}

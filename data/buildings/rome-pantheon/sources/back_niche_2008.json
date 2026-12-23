@@ -1,0 +1,25 @@
+{
+  "id": "back_niche_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_back_niche.jpg",
+  "title": "Large niche in the back wall, 2008",
+  "kind": "photo",
+  "note": "Half dome of the big niche in the middle of the back wall, bare brick and concrete.",
+  "date": "2008-04-21",
+  "date_basis": "date on the page",
+  "author": "Wknight94",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "29e05ca874ca686b263a3d8acd4ccf7d82550de40dfa5248a66f12662120e735",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89822,
+    "lon": 12.47685,
+    "heading_deg": 0,
+    "shows": "niche in the back wall",
+    "approximate": true
+  }
+}

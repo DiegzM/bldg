@@ -1,0 +1,16 @@
+{
+  "id": "c-adobe-worn",
+  "attribute": "nave.adobe_today",
+  "value": "The east adobe wall was worn into a slope and coated some time in 1936-2018.",
+  "level": "bracketed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "bell_wall_2018",
+    "plaza_church_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Whole in 1936, worn by 2018; 1990 is a chosen middle year."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "commons_w_2009",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_304.jpg",
+  "title": "West side in 2009, from a hotel terrace",
+  "kind": "photo",
+  "note": "All four minarets, west half dome, great west window, gallery roof, buttress towers of both sides.",
+  "date": "2009-07",
+  "date_basis": "date on the file page",
+  "author": "Marion Schneider and Christoph Aistleitner",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9d8b4455dc5b1bd4c330bbb6aced81a1898c2e5cf62a3964d112b98d8652e348",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0078,
+    "lon": 28.978,
+    "heading_deg": 65,
+    "shows": "west front, dome and four minarets",
+    "approximate": true,
+    "model": {
+      "at": [
+        -220.594,
+        -58.389,
+        9.943
+      ],
+      "look": [
+        -23.665,
+        4.193,
+        46.567
+      ],
+      "fov": 25.757,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 4.2,
+      "quality": "good"
+    }
+  }
+}

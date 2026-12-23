@@ -1,0 +1,17 @@
+{
+  "id": "c-low-roof",
+  "attribute": "tower.low_roof",
+  "value": "low hip roof with a thin spire and vane on the brick tower, 1781 to 1828",
+  "valid_from": 1781,
+  "valid_to": 1828,
+  "level": "documented",
+  "sources": [
+    "birch_back_1800",
+    "nps_change",
+    "ushistory_birch22"
+  ],
+  "locator": "Birch plate 22 and its commentary",
+  "method": null,
+  "derived_from": [],
+  "note": "Sizes are scaled from the engraving."
+}

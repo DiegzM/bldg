@@ -1,0 +1,87 @@
+{
+  "id": "attic-west-middle-windows",
+  "name": "Eighth Avenue middle attic: windows",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          1.0,
+          78.2
+        ],
+        "b": [
+          1.0,
+          49.4
+        ],
+        "openings": [
+          {
+            "at": 26.2,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 22.8,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 6.0,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 2.6,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          }
+        ]
+      }
+    ],
+    "deep": 0.25,
+    "tone": "#4a4a45",
+    "frame": 0.09
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-west"
+  ],
+  "replaces": null,
+  "note": ""
+}

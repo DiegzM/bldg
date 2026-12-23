@@ -1,0 +1,45 @@
+{
+  "id": "court_south_wall",
+  "name": "Upper courtyard: wall over the gorge",
+  "generator": "nsw_parapet",
+  "params": {
+    "path": [
+      [
+        25.6,
+        -20.6
+      ],
+      [
+        36.7,
+        -19.8
+      ],
+      [
+        42.9,
+        -20.2
+      ]
+    ],
+    "closed": false,
+    "z": -8,
+    "wall_h": 9.0,
+    "merlon_h": 0,
+    "thick": 0.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-foot"
+  },
+  "claims": [
+    "c-courts",
+    "c-levels",
+    "c-courts-year",
+    "c-fin-limestone",
+    "c-col-foot"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-compound-plan",
+  "attribute": "compound.outline",
+  "value": "walled yard about 153 m long and 62 m wide",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_01",
+    "everett_plan_1846",
+    "ivey_westwall",
+    "sanchez_navarro_1836"
+  ],
+  "locator": "plans",
+  "method": "Outline of HABS sheet 1 and Everett's plan of 1846, set to the west wall as dug: 290 feet from the church front. The three differ by up to 4 m.",
+  "derived_from": [],
+  "note": ""
+}

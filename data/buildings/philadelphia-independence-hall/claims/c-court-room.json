@@ -1,0 +1,15 @@
+{
+  "id": "c-court-room",
+  "attribute": "room.supreme_court",
+  "value": "12.29 by 11.99 m, open to the hall through three arches",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09"
+  ],
+  "locator": "written 40'-4\" x 39'-4\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

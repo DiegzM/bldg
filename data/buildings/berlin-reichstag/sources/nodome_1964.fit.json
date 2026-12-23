@@ -1,0 +1,155 @@
+{
+ "source": "nodome_1964",
+ "size_px": [
+  1280,
+  810
+ ],
+ "points": [
+  {
+   "px": [
+    373.0,
+    348.0
+   ],
+   "at": [
+    -64.68,
+    -44.55,
+    39.69
+   ],
+   "what": "NW cornice corner"
+  },
+  {
+   "px": [
+    453.0,
+    348.0
+   ],
+   "at": [
+    -48.43,
+    -44.55,
+    39.69
+   ],
+   "what": "NW cornice south"
+  },
+  {
+   "px": [
+    909.0,
+    351.0
+   ],
+   "at": [
+    48.22,
+    -44.53,
+    39.7
+   ],
+   "what": "SW cornice north"
+  },
+  {
+   "px": [
+    991.0,
+    351.0
+   ],
+   "at": [
+    64.47,
+    -44.52,
+    39.7
+   ],
+   "what": "SW cornice corner"
+  },
+  {
+   "px": [
+    865.0,
+    367.0
+   ],
+   "at": [
+    48.25,
+    24.97,
+    39.71
+   ],
+   "what": "SE cornice N"
+  },
+  {
+   "px": [
+    606.0,
+    332.0
+   ],
+   "at": [
+    -16.55,
+    -43.6,
+    43.69
+   ],
+   "what": "pinnacle N"
+  },
+  {
+   "px": [
+    761.0,
+    333.0
+   ],
+   "at": [
+    16.34,
+    -43.59,
+    43.69
+   ],
+   "what": "pinnacle S"
+  },
+  {
+   "px": [
+    685.0,
+    378.0
+   ],
+   "at": [
+    -0.11,
+    -54.09,
+    33.5
+   ],
+   "what": "pediment tip"
+  },
+  {
+   "px": [
+    643.0,
+    427.0
+   ],
+   "at": [
+    -8.68,
+    -51.5,
+    23.29
+   ],
+   "what": "portico -8.6 cap"
+  },
+  {
+   "px": [
+    671.0,
+    427.0
+   ],
+   "at": [
+    -3.0,
+    -51.5,
+    23.29
+   ],
+   "what": "portico -2.9 cap"
+  },
+  {
+   "px": [
+    702.0,
+    427.0
+   ],
+   "at": [
+    2.78,
+    -51.5,
+    23.29
+   ],
+   "what": "portico 2.9 cap"
+  },
+  {
+   "px": [
+    729.0,
+    427.0
+   ],
+   "at": [
+    8.46,
+    -51.49,
+    23.29
+   ],
+   "what": "portico 8.6 cap"
+  }
+ ],
+ "note": "Each point stands 1.6 m in front of the axis or edge it names, on the line of sight, so that it lies outside the model's surface.",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Reichstag_without_cupola.jpg/1280px-Reichstag_without_cupola.jpg"
+}

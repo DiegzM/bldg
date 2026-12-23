@@ -1,0 +1,18 @@
+{
+  "id": "c-nave-size",
+  "attribute": "nave.size_m",
+  "value": "50.3 long, 15.5 wide, eaves 19.6 and ridge 22.8 above the pavement by the tower",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "lidar_2016",
+    "la_county",
+    "socal_se_2024",
+    "socal_sw_2024"
+  ],
+  "locator": null,
+  "method": "solved from four 2024 photos together with the 2016 laser scan (solves/outside.json); two older photos held back agree within a median 0.3 m",
+  "derived_from": [],
+  "note": ""
+}

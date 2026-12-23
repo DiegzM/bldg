@@ -1,0 +1,751 @@
+{
+ "unknowns": {
+  "xa": 36,
+  "cs": 3.05,
+  "cap": 8,
+  "cy": {
+   "start": 0.35,
+   "near": [
+    0.35,
+    0.15
+   ]
+  },
+  "inn": {
+   "start": 0.6,
+   "near": [
+    0.65,
+    0.1
+   ]
+  },
+  "sill": {
+   "start": 13.7,
+   "near": [
+    13.7,
+    0.15
+   ],
+   "what": "outside solve"
+  },
+  "head": {
+   "start": 17.65,
+   "near": [
+    17.65,
+    0.12
+   ],
+   "what": "outside solve"
+  },
+  "flr": {
+   "start": 1.4,
+   "near": [
+    1.4,
+    0.2
+   ],
+   "what": "laser scan: pavement at the north porch arch"
+  },
+  "ax": {
+   "start": 0.6,
+   "near": [
+    0.6,
+    0.15
+   ]
+  },
+  "ar": {
+   "start": 5.2,
+   "min": 4,
+   "max": 6.8
+  },
+  "aspr": 10.5,
+  "acr": 15.5,
+  "tb": 18,
+  "tx": 38,
+  "ts": 3,
+  "kx": {
+   "start": 8,
+   "min": 3,
+   "max": 14
+  },
+  "kw": {
+   "start": 2,
+   "min": 1,
+   "max": 3.5
+  },
+  "kt": 7.5,
+  "kf": 11
+ },
+ "points": {
+  "column S0 top": [
+   "xa",
+   "cy",
+   "cap"
+  ],
+  "column N0 top": [
+   "xa",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N0 foot": [
+   "xa",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 0": [
+   "tx",
+   7.75,
+   "tb"
+  ],
+  "column S1 top": [
+   "xa - 1*cs",
+   "cy",
+   "cap"
+  ],
+  "column N1 top": [
+   "xa - 1*cs",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N1 foot": [
+   "xa - 1*cs",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 1": [
+   "tx - 1*ts",
+   7.75,
+   "tb"
+  ],
+  "column S2 top": [
+   "xa - 2*cs",
+   "cy",
+   "cap"
+  ],
+  "column N2 top": [
+   "xa - 2*cs",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N2 foot": [
+   "xa - 2*cs",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 2": [
+   "tx - 2*ts",
+   7.75,
+   "tb"
+  ],
+  "column S3 top": [
+   "xa - 3*cs",
+   "cy",
+   "cap"
+  ],
+  "column N3 top": [
+   "xa - 3*cs",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N3 foot": [
+   "xa - 3*cs",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 3": [
+   "tx - 3*ts",
+   7.75,
+   "tb"
+  ],
+  "column S4 top": [
+   "xa - 4*cs",
+   "cy",
+   "cap"
+  ],
+  "column N4 top": [
+   "xa - 4*cs",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N4 foot": [
+   "xa - 4*cs",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 4": [
+   "tx - 4*ts",
+   7.75,
+   "tb"
+  ],
+  "column S5 top": [
+   "xa - 5*cs",
+   "cy",
+   "cap"
+  ],
+  "column N5 top": [
+   "xa - 5*cs",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N5 foot": [
+   "xa - 5*cs",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 5": [
+   "tx - 5*ts",
+   7.75,
+   "tb"
+  ],
+  "column S6 top": [
+   "xa - 6*cs",
+   "cy",
+   "cap"
+  ],
+  "column N6 top": [
+   "xa - 6*cs",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N6 foot": [
+   "xa - 6*cs",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 6": [
+   "tx - 6*ts",
+   7.75,
+   "tb"
+  ],
+  "column S7 top": [
+   "xa - 7*cs",
+   "cy",
+   "cap"
+  ],
+  "column N7 top": [
+   "xa - 7*cs",
+   "15.5 - cy",
+   "cap"
+  ],
+  "column N7 foot": [
+   "xa - 7*cs",
+   "15.5 - cy",
+   "flr"
+  ],
+  "tie beam 7": [
+   "tx - 7*ts",
+   7.75,
+   "tb"
+  ],
+  "window S1 sill": [
+   5.05,
+   "inn",
+   "sill"
+  ],
+  "window N1 sill": [
+   5.05,
+   "15.5 - inn",
+   "sill"
+  ],
+  "window S1 head": [
+   5.95,
+   "inn",
+   "head"
+  ],
+  "window N1 head": [
+   5.95,
+   "15.5 - inn",
+   "head"
+  ],
+  "window S2 sill": [
+   11.6,
+   "inn",
+   "sill"
+  ],
+  "window N2 sill": [
+   11.6,
+   "15.5 - inn",
+   "sill"
+  ],
+  "window S2 head": [
+   12.5,
+   "inn",
+   "head"
+  ],
+  "window N2 head": [
+   12.5,
+   "15.5 - inn",
+   "head"
+  ],
+  "window S3 sill": [
+   18.1,
+   "inn",
+   "sill"
+  ],
+  "window N3 sill": [
+   18.1,
+   "15.5 - inn",
+   "sill"
+  ],
+  "window S3 head": [
+   19.0,
+   "inn",
+   "head"
+  ],
+  "window N3 head": [
+   19.0,
+   "15.5 - inn",
+   "head"
+  ],
+  "window S4 sill": [
+   24.650000000000002,
+   "inn",
+   "sill"
+  ],
+  "window N4 sill": [
+   24.650000000000002,
+   "15.5 - inn",
+   "sill"
+  ],
+  "window S4 head": [
+   25.55,
+   "inn",
+   "head"
+  ],
+  "window N4 head": [
+   25.55,
+   "15.5 - inn",
+   "head"
+  ],
+  "window S5 sill": [
+   31.200000000000003,
+   "inn",
+   "sill"
+  ],
+  "window N5 sill": [
+   31.200000000000003,
+   "15.5 - inn",
+   "sill"
+  ],
+  "window S5 head": [
+   32.1,
+   "inn",
+   "head"
+  ],
+  "window N5 head": [
+   32.1,
+   "15.5 - inn",
+   "head"
+  ],
+  "window S6 sill": [
+   37.7,
+   "inn",
+   "sill"
+  ],
+  "window N6 sill": [
+   37.7,
+   "15.5 - inn",
+   "sill"
+  ],
+  "window S6 head": [
+   38.6,
+   "inn",
+   "head"
+  ],
+  "window N6 head": [
+   38.6,
+   "15.5 - inn",
+   "head"
+  ],
+  "apse arch crown": [
+   "ax",
+   7.75,
+   "acr"
+  ],
+  "apse arch foot S": [
+   "ax",
+   "7.75 - ar",
+   "aspr"
+  ],
+  "apse arch foot N": [
+   "ax",
+   "7.75 + ar",
+   "aspr"
+  ],
+  "west corner S": [
+   "ax",
+   "inn",
+   null
+  ],
+  "west corner N": [
+   "ax",
+   "15.5 - inn",
+   null
+  ],
+  "canopy corner S": [
+   "kx",
+   "7.75 - kw",
+   "kt"
+  ],
+  "canopy corner N": [
+   "kx",
+   "7.75 + kw",
+   "kt"
+  ],
+  "canopy finial": [
+   "kx - kw",
+   7.75,
+   "kf"
+  ]
+ },
+ "photos": {
+  "socal_nave_2024": {
+   "size_px": [
+    1200,
+    871
+   ],
+   "px": {
+    "column S0 top": [
+     115,
+     398
+    ],
+    "column S1 top": [
+     236,
+     474
+    ],
+    "column S2 top": [
+     308,
+     518
+    ],
+    "column S3 top": [
+     356,
+     547
+    ],
+    "column S4 top": [
+     389,
+     567
+    ],
+    "column S5 top": [
+     414,
+     582
+    ],
+    "column N0 top": [
+     1046,
+     399
+    ],
+    "column N1 top": [
+     930,
+     474
+    ],
+    "column N2 top": [
+     861,
+     518
+    ],
+    "column N3 top": [
+     814,
+     548
+    ],
+    "column N4 top": [
+     780,
+     568
+    ],
+    "column N5 top": [
+     757,
+     583
+    ],
+    "window S5 sill": [
+     237,
+     180
+    ],
+    "window S4 sill": [
+     360,
+     351
+    ],
+    "window S3 sill": [
+     420,
+     438
+    ],
+    "window S2 sill": [
+     456,
+     490
+    ],
+    "window S1 sill": [
+     479,
+     523
+    ],
+    "window N5 sill": [
+     923,
+     187
+    ],
+    "window N3 sill": [
+     753,
+     440
+    ],
+    "window S4 head": [
+     343,
+     183
+    ],
+    "window S3 head": [
+     410,
+     321
+    ],
+    "tie beam 0": [
+     582,
+     100
+    ],
+    "tie beam 1": [
+     582,
+     195
+    ],
+    "tie beam 2": [
+     582,
+     258
+    ],
+    "tie beam 3": [
+     582,
+     312
+    ],
+    "tie beam 4": [
+     582,
+     357
+    ],
+    "tie beam 5": [
+     582,
+     391
+    ],
+    "tie beam 6": [
+     582,
+     420
+    ],
+    "apse arch crown": [
+     585,
+     486
+    ],
+    "apse arch foot S": [
+     501,
+     561
+    ],
+    "apse arch foot N": [
+     671,
+     561
+    ],
+    "west corner S": [
+     490,
+     520
+    ],
+    "west corner N": [
+     682,
+     520
+    ],
+    "canopy corner S": [
+     548,
+     609
+    ],
+    "canopy corner N": [
+     626,
+     609
+    ],
+    "canopy finial": [
+     586,
+     535
+    ]
+   },
+   "level": true,
+   "min_z": 0.5
+  },
+  "travel_guide": {
+   "size_px": [
+    750,
+    500
+   ],
+   "px": {
+    "column N0 top": [
+     640,
+     277
+    ],
+    "column N1 top": [
+     555,
+     250
+    ],
+    "column N2 top": [
+     495,
+     232
+    ],
+    "column N3 top": [
+     451,
+     219
+    ],
+    "column N4 top": [
+     420,
+     208
+    ],
+    "column N5 top": [
+     392,
+     201
+    ],
+    "column N6 top": [
+     369,
+     195
+    ],
+    "column N2 foot": [
+     486,
+     407
+    ],
+    "column N3 foot": [
+     446,
+     369
+    ],
+    "column N4 foot": [
+     413,
+     343
+    ],
+    "window N5 sill": [
+     580,
+     21
+    ],
+    "window N4 sill": [
+     460,
+     53
+    ],
+    "window N3 sill": [
+     395,
+     72
+    ],
+    "window N2 sill": [
+     353,
+     83
+    ],
+    "window N1 sill": [
+     323,
+     91
+    ],
+    "apse arch crown": [
+     212,
+     30
+    ],
+    "apse arch foot S": [
+     132,
+     109
+    ],
+    "apse arch foot N": [
+     298,
+     111
+    ],
+    "west corner S": [
+     119,
+     60
+    ],
+    "west corner N": [
+     308,
+     60
+    ],
+    "canopy corner S": [
+     184,
+     168
+    ],
+    "canopy corner N": [
+     258,
+     170
+    ],
+    "canopy finial": [
+     217,
+     90
+    ]
+   },
+   "min_z": 0.5,
+   "roll": true
+  },
+  "fl_nave_2019": {
+   "size_px": [
+    389,
+    800
+   ],
+   "px": {
+    "column N4 top": [
+     377,
+     425
+    ],
+    "column N5 top": [
+     356,
+     440
+    ],
+    "column N6 top": [
+     335,
+     452
+    ],
+    "column N7 top": [
+     320,
+     462
+    ],
+    "column S4 top": [
+     16,
+     425
+    ],
+    "column S5 top": [
+     35,
+     440
+    ],
+    "column S6 top": [
+     54.5,
+     452
+    ],
+    "column S7 top": [
+     69,
+     461
+    ],
+    "window S3 sill": [
+     50,
+     307
+    ],
+    "window N3 sill": [
+     343,
+     302
+    ],
+    "window S3 head": [
+     51,
+     199
+    ],
+    "window N3 head": [
+     346,
+     199
+    ],
+    "window N2 head": [
+     315,
+     268
+    ],
+    "apse arch crown": [
+     195,
+     347
+    ],
+    "apse arch foot S": [
+     118,
+     418
+    ],
+    "apse arch foot N": [
+     271,
+     418
+    ],
+    "west corner S": [
+     111,
+     400
+    ],
+    "west corner N": [
+     282,
+     400
+    ],
+    "canopy corner S": [
+     157,
+     466
+    ],
+    "canopy corner N": [
+     234,
+     466
+    ],
+    "canopy finial": [
+     196,
+     390
+    ]
+   },
+   "min_z": 0.5
+  }
+ },
+ "check": [
+  "fl_nave_2019"
+ ],
+ "note": "Inside: the high windows, placed by the outside solve, tie the interior photos to the outside. Columns are counted from the one nearest the camera in the 2024 photo. The 2019 photo is held back. The tie-beam unknowns (tb, tx, ts) are not settled by these photos: their numbers mean nothing and are not used. Without those points the held-back 2019 photo settles on a wrong camera, so they stay."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-rail",
+  "attribute": "sanctuary.rail",
+  "value": "low marble rail across the front",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": 1978,
+  "sources": [
+    "parish_restoration"
+  ],
+  "locator": null,
+  "method": "usual before the 1970s; no photo of it in place was found",
+  "derived_from": [],
+  "note": ""
+}

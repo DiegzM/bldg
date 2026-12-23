@@ -1,0 +1,19 @@
+{
+  "id": "c-niches",
+  "attribute": "tomb.niches",
+  "value": "two storeys of niches, 5.4 to 5.6 m wide, 3.2 to 3.3 m deep, centers 16.4 m from the middle; half-octagons on the cut corners",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hodgson_1843",
+    "va_plan",
+    "bourne_1080",
+    "from_mosque",
+    "front_long_lens"
+  ],
+  "locator": "18 ft 5.2 in x 10 ft 6.25 in",
+  "method": "width and depth measured by Hodgson; heights solved from four photographs together (solves/outside.json); the held-back photo differs by 0.4 m (median)",
+  "derived_from": [],
+  "note": ""
+}

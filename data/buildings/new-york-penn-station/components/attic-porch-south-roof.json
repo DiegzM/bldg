@@ -1,0 +1,50 @@
+{
+  "id": "attic-porch-south-roof",
+  "name": "Attic over the side entrance, south: roof",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        100.4,
+        1.4
+      ],
+      [
+        130.6,
+        1.4
+      ],
+      [
+        130.6,
+        13.6
+      ],
+      [
+        100.4,
+        13.6
+      ]
+    ],
+    "z": 19.55,
+    "thick": 0.2
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-flat",
+    "c-color-flat"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-flat"
+  },
+  "color": {
+    "claim": "c-color-flat"
+  },
+  "note": ""
+}

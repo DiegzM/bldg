@@ -1,0 +1,24 @@
+{
+  "id": "singers_1900",
+  "url": "https://commons.wikimedia.org/wiki/File:Sängersaal,_Blick_Richtung_Tribünengang,_Schloss_Neuschwanstein.jpg",
+  "title": "Singers' Hall, gallery side, 1900",
+  "kind": "photo",
+  "note": "Openings and gallery of the north side, wooden floor.",
+  "date": "1900",
+  "date_basis": "file page",
+  "author": "Verlag Franz Hanfstaengl",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5574,
+    "lon": 10.7492,
+    "heading_deg": 300,
+    "shows": "Singers' Hall gallery side",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "14f0b19fc6a27a04f10d8ba50dae7602e50167dee33c9a4023e255b4e31aaacf",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

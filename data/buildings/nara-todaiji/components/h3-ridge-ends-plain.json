@@ -1,0 +1,28 @@
+{
+  "id": "h3-ridge-ends-plain",
+  "name": "Ridge end tiles",
+  "generator": "ndj_ridgeends",
+  "params": {
+    "x": 9.28,
+    "y": 0,
+    "z": 45.9,
+    "w": 1.8,
+    "h": 2.7,
+    "t": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": 1913,
+  "claims": [
+    "c-shibi",
+    "c-roof-3",
+    "c-color-tiles"
+  ],
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-scaffold-years",
+  "attribute": "scaffold.years",
+  "value": "Palas 1873 to 1880, Square Tower and Knights House gallery 1884 to 1890, Bower platform 1884 to 1887",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "schradler_1870s",
+    "johannes_1886",
+    "bsv_history"
+  ],
+  "locator": null,
+  "method": "Only the two photographs show scaffolds; the first and last years are fitted between them and the documented dates.",
+  "derived_from": [],
+  "note": ""
+}

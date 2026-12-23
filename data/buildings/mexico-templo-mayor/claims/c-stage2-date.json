@@ -1,0 +1,15 @@
+{
+  "id": "c-stage2-date",
+  "attribute": "stage 2.built",
+  "value": "about 1390",
+  "valid_from": 1390,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mxdesc_etapas"
+  ],
+  "locator": "paragraph on this stage",
+  "method": null,
+  "derived_from": [],
+  "note": "Chronology of Eduardo Matos Moctezuma, from a 2 Rabbit sign on the top step. Other scholars shift some stages to other rulers."
+}

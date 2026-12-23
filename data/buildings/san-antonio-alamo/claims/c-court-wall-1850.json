@@ -1,0 +1,16 @@
+{
+  "id": "c-court-wall-1850",
+  "attribute": "court.south_wall",
+  "value": "one unbroken wall from barrack to church with a level top and one door",
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "level": "documented",
+  "sources": [
+    "army_photo",
+    "photo_cdv_1860s"
+  ],
+  "locator": "left half of both pictures",
+  "method": null,
+  "derived_from": [],
+  "note": "The top, about 4.75 m high, was scaled against the church tower beside it. Neither picture has an exact date; the years are those of the Army. The 1860s card also shows a small shed against the wall next to the tower, not drawn."
+}

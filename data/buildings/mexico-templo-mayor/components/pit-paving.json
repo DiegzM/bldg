@@ -1,0 +1,57 @@
+{
+  "id": "pit-paving",
+  "name": "Upper floors, north and east",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -41,
+          38.2,
+          30.3,
+          77.9
+        ],
+        "z0": -3.9,
+        "z1": -1.05
+      },
+      {
+        "rect": [
+          31.9,
+          -37,
+          51.9,
+          -16.52
+        ],
+        "z0": -3.9,
+        "z1": -1.05
+      },
+      {
+        "rect": [
+          31.9,
+          -14.48,
+          51.9,
+          29.9
+        ],
+        "z0": -3.9,
+        "z1": -1.05
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "claims": [
+    "c-pit",
+    "c-dig-1978",
+    "c-finish-ruin",
+    "c-color-floor"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  }
+}

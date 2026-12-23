@@ -5,10 +5,10 @@
   "kind": "drawing",
   "note": "The earliest drawing found. Printed while the foundations were being poured; gives materials, seats, tower height and cost.",
   "archive_url": null,
-  "sha256": "5f17dbe3c021f660994279e20b5ecca64a42728536269b269842158a83088576",
+  "sha256": "5cab42ad5b77a826c1f38784b1c7e167577272191f62ad8c778e925951187368",
   "content_type": "text/html",
-  "retrieved_at": "2026-12-16",
-  "last_checked": "2026-12-16",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
   "status": "ok",
   "fail_count": 0
 }

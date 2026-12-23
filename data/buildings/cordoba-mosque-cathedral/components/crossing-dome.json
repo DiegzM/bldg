@@ -1,0 +1,40 @@
+{
+  "id": "crossing-dome",
+  "name": "Crossing, oval dome inside",
+  "generator": "mqc_oval_dome",
+  "params": {
+    "a": 6.6,
+    "b": 7.0,
+    "ring": 27.4,
+    "rise": 6.2,
+    "z_arch": 19.5,
+    "half": [
+      6.66,
+      7.1
+    ],
+    "ribs": 24,
+    "rings": 3
+  },
+  "position": [
+    31.25,
+    -49.0,
+    0
+  ],
+  "valid_from": 1598,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-cath-vaults",
+    "c-finish-plaster",
+    "c-color-white",
+    "c-color-gold"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

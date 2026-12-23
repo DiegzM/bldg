@@ -1,0 +1,43 @@
+{
+  "id": "passage-1810",
+  "name": "Wooden passage between the two wings, two storeys",
+  "generator": "uscap_wood_passage",
+  "params": {
+    "x0": -2.5,
+    "x1": 2.5,
+    "y0": -15.1,
+    "y1": 15.1,
+    "z0": 0,
+    "z1": 8.0,
+    "floors": [
+      0.5,
+      4.3
+    ],
+    "rise": 1.5,
+    "bays": 12,
+    "window": [
+      1.0,
+      1.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1810,
+  "valid_to": 1814,
+  "claims": [
+    "c-passage-1807",
+    "c-south-wing-1807",
+    "c-finish-wood",
+    "c-color-wood"
+  ],
+  "replaces": "passage-1807",
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

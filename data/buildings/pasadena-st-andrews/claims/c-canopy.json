@@ -1,16 +1,17 @@
 {
   "id": "c-canopy",
-  "attribute": "canopy.height_m",
-  "value": 10,
+  "attribute": "altar.canopy",
+  "value": "four red marble columns, two tiers of small columns, eight-sided top, 11.3 high",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "maitai_2016",
+    "socal_altar_2024",
+    "maitai_altars_2016",
     "commons_mural_2008"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "height solved from two 2024 photos (solves/inside.json) with the outside sizes; a 2019 photo held back agrees within a median 0.28 m",
   "derived_from": [],
-  "note": "A visitor report says 40 ft (12.2 m); photos suggest less"
+  "note": "A visitor says 40 ft (12.2 m)"
 }

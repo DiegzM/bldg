@@ -1,0 +1,16 @@
+{
+  "id": "c-deck",
+  "attribute": "lookout.form",
+  "value": "open deck on floor 44 round a tiled stair block",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_deck_2015",
+    "commons_mast_2015"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dome-west-6",
+  "name": "Tile dome west-6",
+  "generator": "pnyc_dome",
+  "params": {
+    "w": 6.96,
+    "d": 9.78,
+    "hole": [
+      1.5,
+      1.0
+    ],
+    "z": 7.1,
+    "rise": 4.25,
+    "roof": 1.9
+  },
+  "position": [
+    20.91,
+    73.6,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-tile-domes",
+    "c-concourse-heights",
+    "c-opened-1910",
+    "c-gone-west",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "note": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "portico-block-n-in",
+  "name": "Inner half of the block beside the grand stair, with an arched passage through it",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      26.83,
+      7.41
+    ],
+    "b": [
+      36.0,
+      7.41
+    ],
+    "z0": 0,
+    "z1": 6.37,
+    "t": 1.98,
+    "openings": [
+      {
+        "at": 4.6,
+        "w": 2.4,
+        "sill": 0.02,
+        "head": 4.3,
+        "top": "round"
+      }
+    ],
+    "back": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1826,
+  "valid_to": 1961,
+  "claims": [
+    "c-old-portico",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

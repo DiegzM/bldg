@@ -1,0 +1,25 @@
+{
+  "id": "porch_arches_2014",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_%E2%80%94_Porch_Arches_(14625430308).jpg",
+  "title": "Arches over the inner porch columns, 2014",
+  "kind": "photo",
+  "note": "Rough stone piers and low arches standing on the inner beams, up to the rafters.",
+  "date": "2014-06-18",
+  "date_basis": "date on the page",
+  "author": "Amphipolis",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ebe382ab38d239a98082a0619938a4ba15d1a98173ce6c93ff9e96933cdd5ecb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8989,
+    "lon": 12.4768,
+    "heading_deg": 0,
+    "shows": "porch: walls over the inner columns",
+    "approximate": true
+  }
+}

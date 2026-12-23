@@ -1,0 +1,141 @@
+{
+  "id": "apse-rooms",
+  "name": "Low rooms round the apse",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -6.3,
+          20.2
+        ],
+        "b": [
+          -6.3,
+          -4.6
+        ],
+        "t": 0.35,
+        "top": 5.72,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 4.2,
+            "w": 0.9,
+            "sill": 3.3,
+            "head": 4.7,
+            "top": "flat",
+            "fill": "glass",
+            "frame": [
+              0.12,
+              0.05
+            ]
+          },
+          {
+            "at": 8.2,
+            "w": 0.9,
+            "sill": 3.3,
+            "head": 4.7,
+            "top": "flat",
+            "fill": "glass",
+            "frame": [
+              0.12,
+              0.05
+            ]
+          },
+          {
+            "at": 12.4,
+            "w": 0.9,
+            "sill": 3.3,
+            "head": 4.7,
+            "top": "flat",
+            "fill": "glass",
+            "frame": [
+              0.12,
+              0.05
+            ]
+          },
+          {
+            "at": 16.7,
+            "w": 0.9,
+            "sill": 3.3,
+            "head": 4.7,
+            "top": "flat",
+            "fill": "glass",
+            "frame": [
+              0.12,
+              0.05
+            ]
+          },
+          {
+            "at": 20.7,
+            "w": 0.9,
+            "sill": 3.3,
+            "head": 4.7,
+            "top": "flat",
+            "fill": "glass",
+            "frame": [
+              0.12,
+              0.05
+            ]
+          }
+        ]
+      },
+      {
+        "a": [
+          -6.29,
+          -4.6
+        ],
+        "b": [
+          -0.01,
+          -4.6
+        ],
+        "t": 0.35,
+        "top": [
+          [
+            0,
+            5.72
+          ],
+          [
+            6.28,
+            7.62
+          ]
+        ],
+        "z0": 0,
+        "openings": [
+          {
+            "at": 4.2,
+            "w": 1.0,
+            "sill": 1.4,
+            "head": 3.6,
+            "top": "flat",
+            "fill": "door",
+            "door": true,
+            "frame": [
+              0.14,
+              0.05
+            ]
+          }
+        ]
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-apse-rooms",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

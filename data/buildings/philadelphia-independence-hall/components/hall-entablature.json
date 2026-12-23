@@ -1,0 +1,45 @@
+{
+ "id": "hall-entablature",
+ "name": "Entablature of the hall",
+ "generator": "ihall_entablature",
+ "params": {
+  "path": [
+   [
+    13.9,
+    0.9
+   ],
+   [
+    13.9,
+    12.66
+   ],
+   [
+    18.6,
+    12.66
+   ],
+   [
+    18.6,
+    0.9
+   ]
+  ],
+  "z": 5.87,
+  "height": 0.96,
+  "depth": 0.42,
+  "triglyphs": 0.62,
+  "closed": true,
+  "back": 0.27
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-years-bower",
+  "attribute": "bower.built",
+  "value": "begun 1886 at the latest, finished by 1892 in simpler form",
+  "valid_from": 1886,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_history",
+    "dewiki"
+  ],
+  "locator": "Building history",
+  "method": null,
+  "derived_from": [],
+  "note": "The photograph of 1882 to 1885 shows only a timber platform on its site."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-tufa",
+  "attribute": "finish.tufa",
+  "value": "stone",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "tcn_description"
+  ],
+  "locator": null,
+  "method": "Tuff blocks between the travertine piers.",
+  "derived_from": [],
+  "note": ""
+}

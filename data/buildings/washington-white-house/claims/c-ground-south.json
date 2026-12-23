@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-south",
+  "attribute": "ground.south_height_m",
+  "value": "the ground along the south front lies at z 0",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "lidar_3dep"
+  ],
+  "locator": "",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

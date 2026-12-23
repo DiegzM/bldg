@@ -6,11 +6,21 @@
 - Set `type`, `place`, `summary` (`docs/data-model.md` has the type list).
 - **Does it stand?** Current and older imagery; `status_today` `stands` or `gone` (a gone building gets `ended` and every part a `valid_to`).
 - **Namesakes.** Same or similar names, the same address on another street, earlier or later buildings on the site: list them in `not_confused_with` and check every source is about *this* building.
+- **Its height and ground.** Note spot heights, benchmarks and contour lines on every plan and map you open, and in which years the ground lay lower or higher (step 7).
 - **Pin it** once the masses exist: fit the model's footprint to a cited outline or aerial; `lat`/`lon` with every decimal, `bearing_deg`, honest `accuracy_m`, `origin`, `basis`, `sources` (`docs/data-model.md`, "Pinning the origin"). Never a geocoder point. Can't pin it: `null` and say why.
 - Log every search, empty ones too, in `searched`.
 
 ## 2. Gather everything
-Look for every kind of source across every era, not only enough to start: photos from all sides, inside and out, old and new; drawings, plans, permits; Sanborn and other maps (each edition brackets changes); aerials; National Register and survey forms; newspapers; parish, institutional and architect histories; library, university and historical-society collections; street-level imagery from different years. Read `searched` first so you don't repeat a search.
+The first run does the full source search below; later runs read `searched` and the coverage table in the latest report, and search only the gaps.
+- **Any kind of source counts:** blueprints and measured drawings, maps (each Sanborn edition brackets changes), satellite and aerial images, surveys, permits, National Register and other reports, newspapers, parish, institutional and architect histories, library and historical-society collections, texts, old and new photos, street-level imagery from different years.
+- **Blueprints and measured drawings are gold.** Look for them first (HABS/HAER at the Library of Congress, city permits, university and architect archives). Read every sheet and every written dimension. They outrank other sources for size and layout but never cancel them: check them against photos, and note whether each shows the building as designed, as built or as later changed. If they disagree, record both and say why you chose one.
+- **Cover all angles, outside and in:** front, back, both sides, roof, each main room and each distinctive part, 2 or more sources each. Work out where in the building each inside photo was taken (which room, which way it looks); with no evidence, give your best guess and say so. Many modern photos are fine, but once a side has 5 good ones, stop collecting it and look for the sides with none.
+- **Cover the whole timeline:** sources from every era the building stood in, and from before and after each major change (additions, fires, earthquakes, ruin, restoration). For eras before photography, use drawings, paintings, maps, inventories and written accounts.
+- **Track it in a table:** angles and rooms down, eras across, the number of sources in each cell. Always search the emptiest cells next. Put the table in `reports/run-N.md`.
+- **Budget:** keep about 30-60 sources and open up to about 150 candidates; a drawing set counts as one source. Stop when the table is full, or when 10 candidates in a row add nothing new. This is a guide, not a limit: go past it for a large site, several buildings, many eras, or when historical information is scarce, as long as new sources still fill empty or thin cells.
+- **Gaps:** search each empty cell at least twice in different ways, then log it as a gap in `searched` (what you tried) and `open_questions`. Never hide one.
+
+For every source:
 - One `sources/<id>.json` per link you opened (`id`, `url`, `title`, `kind`, `note`, `status: "unchecked"`; `bldg check-links` fills the rest). Never invent a source, date or author.
 - **Every photo and drawing gets its metadata,** including ones the person hands you: the page it comes from, `date` with `date_basis` (caption, EXIF, upload date, what it shows), `author`, `publisher`, and `view` (where the camera stood). An undated photo still counts: give a range and say why.
 - Download photos to look at them with `bldg inspect` (they stay in the temporary scratch folder, never the repo).
@@ -38,7 +48,7 @@ Start by comparing each close-up photo side by side with the model from the same
 - **Claims:** one claim can cover a group of things (one for the front's sizes, one for all the grilles). Levels: `documented` (states it directly, with `locator`), `bracketed` (two sources bound a date), `inferred` (reasoned from evidence, with `method` and `derived_from`), `guessed` (the best reasonable answer, with the rule in `method`). Every number traces to a claim.
 - **Materials and color:** a `finish.*` claim for every wall, roof and floor (documented, inferred or guessed from the period and region); `color.*` sampled from cited color photos, sunlit and shaded. A guessed material beats grey.
 - **Light enough for a browser:** textures and relief maps for bricks, tiles, shingles and grain (`src/bldg/surfaces.py`, drawn by code, 512 px tiles); geometry for anything with depth. Curves need 12-16 sides to read round, not 64.
-- No ground, trees, cars or people (a garden or terrace excepted, marked with `feature`).
+- No ground, trees, cars or people (a garden or terrace excepted, marked with `feature`). Run walls and steps down into the ground on every side, as deep as the lowest ground there: the building cuts the ground, and what goes too deep is hidden.
 
 ### How parts are drawn
 By code from each component's numbers, so the model rebuilds from the data for any year. Use what draws the part best:
@@ -67,6 +77,8 @@ A component's `bevel` (meters, about 0.02) rounds hard edges where the real mate
 | Columns with bases and capitals, altars, benches, crosses | `fittings` items `column`, `box`, `taper`, `tube` |
 | A part made in Blender's window | `mesh_file` (see above) |
 | Stucco scored like stone; marble or marbleizing; painted ornament; mosaic | surfaces `scored-stucco`, `faux-marble`, `stencil`, `mosaic` |
+| Walls of uncut field stone in mortar; a masonry ruin | surface `rubble-stone` |
+| A ruin whose main room stood without a roof for some years | `interior.roofless` with its claim (`docs/data-model.md`), so the closed-roof check leaves those years out |
 
 A new look for a material is a new pattern in `surfaces.py`, built from its helpers.
 
@@ -75,6 +87,14 @@ A new look for a material is a new pattern in `surfaces.py`, built from its help
 - `bldg overlays` again for every fitted camera (good and rough; `trust` says what a mismatch there proves), each at the photo's year, and look at every contact sheet. Report each camera's `residual_px` and `quality` in the run report. For the real look anywhere else: `bldg shot --at x,y,z --look x,y,z [--inside] [--date YEAR]`; `bldg render` gives plain proportion views.
 - Write `reports/run-N.md`: what each source showed, the building in words, where witnesses disagreed and what you decided, what each overlay still shows wrong, what is still uncertain, and the code you added. Put the open questions in `building.json` too.
 - Once per building, change one claim (say a roof pitch), build, and check in `manifest.json` that only the parts that use it changed their `shape_hash`.
+
+## 7. The ground around it
+The viewer stands the building in the real landscape, so a wrong height floats it or buries it. `docs/data-model.md`, "The ground around it", has the fields.
+1. **Check the pin again**, bearing too: lay the model's outline on a second map or an orthophoto that was not used for the pin, and write the leftover in `basis`.
+2. **`location.elevation`**: find the height of the model's z = 0 in two independent ways, a spot height, benchmark or survey plan first, then lidar beside the walls. Say how far they differ. Mind the height system.
+3. `bldg landscape` (needs numpy, scipy, Pillow; rasterio outside the US and France; `--list` names the height data). Read `natural_z_under_the_walls`: about 0 where the model has the ground at 0. All off by the same amount: the height or the pin is wrong. Fix that, not the ground.
+4. Only then **`ground`** records, each with a claim, for what is left: a level street, a terrace, a yard at another height, an older ground in earlier years.
+5. `bldg check --ground` looks at every year in which something changes; then look yourself with `bldg shot`, low, high, near, far and inside, in several years.
 
 ## Blender
 `bldg build` runs Blender headless (`blender --background --python src/bldg/blender/build_scene.py -- --building <id> [--date YEAR] [--timeline] [--render] [--out PATH]`); its window never needs to open. In a live session, `build(repo, building_id, date=None)` from that file loads the scene to look around.

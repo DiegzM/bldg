@@ -1,0 +1,13 @@
+{
+  "id": "c-throne-chandelier-year",
+  "attribute": "throne_hall.chandelier_year",
+  "value": "1905",
+  "valid_from": 1905,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "The photograph of 1886, printed in the 1890s, shows no chandelier and no source gives its year; shown from after those prints.",
+  "derived_from": [],
+  "note": ""
+}

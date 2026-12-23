@@ -1,0 +1,36 @@
+{
+  "id": "maqsura-c-roof",
+  "name": "Bay before the mihrab: lantern and roof",
+  "generator": "mqc_drum",
+  "params": {
+    "half": 3.47,
+    "z0": 10.0,
+    "z1": 13.9,
+    "rise": 2.7,
+    "finial": 1.0,
+    "windows": {
+      "n": 1,
+      "w": 0.9,
+      "sill": 11.0,
+      "head": 13.1
+    }
+  },
+  "position": [
+    0,
+    -103.125,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-maqsura",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "joseph-altar",
+  "name": "Altar of St. Joseph, north aisle",
+  "generator": "aisle_altar",
+  "params": {
+    "x": 0.69,
+    "y": 17.5,
+    "z": 1.4,
+    "width": 3.4,
+    "statue": "child"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": 1978,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-side-altars",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

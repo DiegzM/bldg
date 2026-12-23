@@ -111,6 +111,12 @@ def _faux_marble(u, v):
     return _mottle(u, v, 0.3, 3, 9) * _mottle(u, v, 0.12, 9, 11) * (1 - 0.12 * vein)
 
 
+def _weathered_marble(u, v):
+    """Old marble out of doors: soft patches, faint nearly level streaks along the stone's bed. No joints, so it suits columns too."""
+    bed = sum(_smooth(u, (v * k) % 1, 4, 31 + k) for k in (7, 11)) / 2  # soft noise squeezed upright: long level streaks
+    return _mottle(u, v, 0.12, 4, 32) * (1 - 0.08 * bed) * (1 - 0.05 * _smooth(u, v, 40, 34)) * _grain(u, v, 128, 0.03)
+
+
 def _stencil(u, v):
     """Painted or gilded ornament: a repeating scroll of leaves and rosettes, drawn in dark lines on a light ground.
 
@@ -136,24 +142,53 @@ def _mosaic(u, v):
 _brick = _courses(12, 4, 0.14, 0.05, 0.3, joint=0.6, bevel=0.18, speckle=0.25)
 _stone = _courses(4, 2, 0.03, 0.015, 0.12, joint=0.58, bevel=0.1)
 
+
+
+def _rubble(across=6, up=9):
+    """Field stones of all sizes in lime mortar: the nearest of a jittered set of points owns each spot; mortar lies between."""
+    near = {}  # for each cell, the points around it: (x, y, size, tone)
+    for i in range(across):
+        for j in range(up):
+            near[i, j] = [(a + 0.15 + 0.7 * _noise(a % across, b % up, 21), b + 0.15 + 0.7 * _noise(a % across, b % up, 22),
+                           0.16 * _noise(a % across, b % up, 24), _noise(a % across, b % up, 23)) for a in (i - 1, i, i + 1) for b in (j - 1, j, j + 1)]
+
+    def draw(u, v):
+        x, y = (u % 1) * across, (v % 1) * up
+        first, second, tone = 9.0, 9.0, 0.0
+        for px, py, size, shade in near[int(x), int(y)]:
+            d = math.hypot(px - x, (py - y) * 0.9) - size
+            if d < first:
+                first, second, tone = d, first, shade
+            elif d < second:
+                second = d
+        gap = second - first
+        if gap < 0.09:
+            return 0.74 * _grain(u, v, 96, 0.1)
+        return (1 - 0.3 * tone) * (0.86 + 0.14 * min(1, (gap - 0.09) / 0.2)) * _mottle(u, v, 0.12, 6, 25)
+    return draw
+
+
 SURFACES = {
     "clapboard": (0.90, _boards(6, 0.12)), "shiplap": (0.84, _boards(6, 0.06)),
     "board-and-batten": (1.2, _boards(4, 0.14, across=True)),
     "wood-shingle": (0.96, _courses(6, 7, 0.12, 0.05, 0.22)), "asphalt-shingle": (1.0, _courses(7, 3, 0.08, 0.02, 0.1)),
     "slate": (1.2, _courses(6, 4, 0.06, 0.03, 0.2)), "clay-tile": (1.15, _pantiles), "standing-seam-metal": (1.35, _seams),
+    "corrugated-metal": (0.8, lambda u, v: 0.9 + 0.1 * math.sin(2 * math.pi * 10 * u)),  # upright ribs 8 cm apart
     "brick": (0.88, lambda u, v: _brick(u, v) * _mottle(u, v, 0.08, 2, 5)),
     "stone": (1.8, lambda u, v: _stone(u, v) * _mottle(u, v, 0.1, 3, 6)),
+    "rubble-stone": (2.0, _rubble()),
     "stucco": (1.5, _stucco), "scored-stucco": (1.6, _scored), "plaster": (2.0, lambda u, v: _mottle(u, v, 0.05, 2) * _grain(u, v, 64, 0.03)),
     "concrete": (2.4, lambda u, v: (0.85 if v < 0.01 else 1) * _mottle(u, v, 0.08, 4) * _grain(u, v, 96, 0.05)),
     "painted-wood": (1.0, lambda u, v: _grain(u, v, 48, 0.03, 0.1)), "plain-wood": (1.0, _planks), "marble": (1.6, _marble),
+    "weathered-marble": (2.6, _weathered_marble),
     "faux-marble": (2.2, _faux_marble), "stencil": (1.4, _stencil), "mosaic": (0.6, _mosaic),
 }
 
 # How deep the relief looks: 0 is flat. Joints and overlaps are deep, troweled surfaces shallow, polished ones flat.
 RELIEF = {
     "clapboard": 3, "shiplap": 2, "board-and-batten": 3, "wood-shingle": 3, "asphalt-shingle": 1.5, "slate": 2,
-    "clay-tile": 7, "standing-seam-metal": 2, "brick": 4, "stone": 4, "stucco": 1.2, "scored-stucco": 2.5,
-    "plaster": 0.6, "concrete": 1, "painted-wood": 0.5, "plain-wood": 1.5, "marble": 0,
+    "clay-tile": 7, "standing-seam-metal": 2, "corrugated-metal": 3, "brick": 4, "stone": 4, "rubble-stone": 4, "stucco": 1.2, "scored-stucco": 2.5,
+    "plaster": 0.6, "concrete": 1, "painted-wood": 0.5, "plain-wood": 1.5, "marble": 0, "weathered-marble": 0.6,
     "faux-marble": 0, "stencil": 0.4, "mosaic": 2,
 }
 

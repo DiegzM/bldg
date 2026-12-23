@@ -1,0 +1,166 @@
+{
+  "source": "jan_1856",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Capitol_Construction_January_1856_%289269184289%29.jpg/1280px-Capitol_Construction_January_1856_%289269184289%29.jpg",
+  "size_px": [
+    1280,
+    1030
+  ],
+  "points": [
+    {
+      "px": [
+        393.3,
+        535.3
+      ],
+      "at": [
+        26.85,
+        0.0,
+        24.1
+      ],
+      "what": "apex of the pediment"
+    },
+    {
+      "px": [
+        276.7,
+        578.7
+      ],
+      "at": [
+        27.05,
+        -12.6,
+        19.25
+      ],
+      "what": "south tip of the pediment"
+    },
+    {
+      "px": [
+        495.3,
+        580.0
+      ],
+      "at": [
+        27.05,
+        12.6,
+        19.25
+      ],
+      "what": "north tip of the pediment"
+    },
+    {
+      "px": [
+        670.7,
+        632.0
+      ],
+      "at": [
+        18.55,
+        39.25,
+        14.6
+      ],
+      "what": "round window of the north wing"
+    },
+    {
+      "px": [
+        605.3,
+        526.7
+      ],
+      "at": [
+        0.25,
+        39.05,
+        29.7
+      ],
+      "what": "top of the north lantern"
+    },
+    {
+      "px": [
+        288.7,
+        603.3
+      ],
+      "at": [
+        26.45,
+        -11.4,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        318.7,
+        603.3
+      ],
+      "at": [
+        26.45,
+        -8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        346.0,
+        603.3
+      ],
+      "at": [
+        26.45,
+        -5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        375.3,
+        603.3
+      ],
+      "at": [
+        26.45,
+        -1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        403.3,
+        603.3
+      ],
+      "at": [
+        26.45,
+        1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        430.7,
+        603.3
+      ],
+      "at": [
+        26.45,
+        5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        458.7,
+        603.3
+      ],
+      "at": [
+        26.45,
+        8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        485.3,
+        603.3
+      ],
+      "at": [
+        26.45,
+        11.4,
+        16.9
+      ],
+      "what": "cap of a front column"
+    }
+  ]
+}

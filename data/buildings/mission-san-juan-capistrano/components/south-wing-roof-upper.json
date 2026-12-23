@@ -1,0 +1,35 @@
+{
+  "id": "south-wing-roof-upper",
+  "name": "South wing roof, upper storey",
+  "generator": "tile_roof",
+  "params": {
+    "length": 10.95,
+    "span": 6.35,
+    "rise": 1.0,
+    "eave": 0.55,
+    "rake": [
+      0.9,
+      0.35
+    ]
+  },
+  "position": [
+    -44.995,
+    54.642,
+    6.19
+  ],
+  "valid_from": 1794,
+  "valid_to": null,
+  "rotation_deg": -1.2,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-swing-upper",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

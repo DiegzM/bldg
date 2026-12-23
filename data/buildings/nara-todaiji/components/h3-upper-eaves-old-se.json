@@ -1,0 +1,70 @@
+{
+  "id": "h3-upper-eaves-old-se",
+  "name": "Eaves of the upper roof, before the repair (south, east)",
+  "generator": "ndj_eaves",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        30.5,
+        27.23
+      ],
+      "top": [
+        8.65,
+        0
+      ],
+      "z": [
+        29.1,
+        45.75
+      ],
+      "sag": 0.36,
+      "corner": [
+        -0.2,
+        11,
+        2.0
+      ],
+      "out": -0.4,
+      "dip": [
+        0.5,
+        9.5,
+        7.5
+      ]
+    },
+    "wall": [
+      21.68,
+      18.41
+    ],
+    "rows": 14,
+    "rafter": [
+      0.19,
+      0.24
+    ],
+    "spacing": 0.62,
+    "fan": 5,
+    "cols": 28,
+    "thick": 0.2,
+    "board": 0.3,
+    "edge": "#3a322c",
+    "sides": "SE"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": 1913,
+  "claims": [
+    "c-roof-3",
+    "c-eaves-3",
+    "c-levels-3",
+    "c-eaves-old",
+    "c-color-wood-out"
+  ],
+  "color": {
+    "claim": "c-color-wood-out"
+  }
+}

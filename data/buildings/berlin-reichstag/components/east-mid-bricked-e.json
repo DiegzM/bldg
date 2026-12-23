@@ -1,0 +1,74 @@
+{
+ "id": "east-mid-bricked-e",
+ "name": "East middle windows, bricked up, side bays",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.4,
+     -43.2
+    ],
+    "b": [
+     19.4,
+     -43.2
+    ],
+    "openings": [
+     {
+      "at": 2.3,
+      "w": 1.5,
+      "sill": 8.43,
+      "head": 12.63,
+      "top": "flat"
+     },
+     {
+      "at": 2.3,
+      "w": 1.5,
+      "sill": 18.195,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 36.5,
+      "w": 1.5,
+      "sill": 8.43,
+      "head": 12.63,
+      "top": "flat"
+     },
+     {
+      "at": 36.5,
+      "w": 1.5,
+      "sill": 18.195,
+      "head": 21.66,
+      "top": "flat"
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-east-front",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

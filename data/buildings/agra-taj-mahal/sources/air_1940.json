@@ -1,0 +1,24 @@
+{
+  "id": "air_1940",
+  "url": "https://commons.wikimedia.org/wiki/File:Ariel_view_of_Taj_Mahal_1940.jpg",
+  "title": "From the air about 1940",
+  "kind": "photo",
+  "note": "Terrace, both side buildings, garden, open country across",
+  "date": "1940",
+  "date_basis": "year in the file name",
+  "author": "Unknown authorUnknown author",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1765,
+    "lon": 78.0445,
+    "heading_deg": 220,
+    "shows": "the complex from the north-east",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "20915f6485319b2a829ba2090c6e9a40c2fe8260eb3eb4ea55324baecbbac606",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

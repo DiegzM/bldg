@@ -1,0 +1,25 @@
+{
+  "id": "chs_2091",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano,_showing_ruined_altar_of_ancient_stone_church,_California,_1901_(CHS-2091).jpg",
+  "title": "CHS photo 2091: ruined altar of the stone church",
+  "kind": "photo",
+  "note": "",
+  "date": "1901",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "594cc556f66e55112dc26421b952b7d27f85572a86e60d5f1992bb7dd7a47b27",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 8,
+    "shows": "nave with west bay standing",
+    "approximate": true
+  }
+}

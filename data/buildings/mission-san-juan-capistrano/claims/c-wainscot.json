@@ -1,0 +1,17 @@
+{
+  "id": "c-wainscot",
+  "attribute": "interior.dado",
+  "value": "Painted band: a black field with hanging chains of bellflowers, a red band with rosettes, then blue-gray scrolls and a yellow wave.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_19",
+    "habs_1b_6",
+    "serra_nave_2014"
+  ],
+  "locator": "sheet 19, painted wainscot",
+  "method": null,
+  "derived_from": [],
+  "note": "The sheet writes the colors at the side. Its first year is unknown."
+}

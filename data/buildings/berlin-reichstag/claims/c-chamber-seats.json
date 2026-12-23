@@ -1,0 +1,16 @@
+{
+  "id": "c-chamber-seats",
+  "attribute": "chamber.seats",
+  "value": "seats in a fan facing the president on the east side",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "kick_plan_main",
+    "loc_session"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,22 @@
+{
+  "id": "c-bays-3",
+  "attribute": "bays",
+  "value": "across: 23, 29, 29, 30, 29, 29, 23 old feet of 0.297 m; deep: 23, 23, 26, 26, 26, 23, 23",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007",
+    "aerial_2023",
+    "front_props",
+    "wiki_beams",
+    "east_2006"
+  ],
+  "locator": null,
+  "method": "bldg solve outside: four photos at once, within 4 pixels; two more held back agree within 0.3 m (median); front bays come within 0.1 m of these whole feet, which add up to the temple's 57.012 m; depth from the beam that spans three bays in 23.1 m, the 170 feet of the old plan and the east side",
+  "derived_from": [
+    "c-plan-3"
+  ],
+  "note": ""
+}

@@ -1,0 +1,114 @@
+{
+  "id": "front-3",
+  "name": "Almanzor's arches to the courtyard",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      86.6,
+      0
+    ],
+    "b": [
+      37.9,
+      0
+    ],
+    "z0": -0.03,
+    "z1": 9.7,
+    "t": 3.02,
+    "buttress": [],
+    "openings": [
+      {
+        "at": 45.8,
+        "w": 3.472,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 39.55,
+        "w": 3.198,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 33.4,
+        "w": 3.289,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 27.15,
+        "w": 3.38,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 20.9,
+        "w": 3.289,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 14.65,
+        "w": 3.38,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 8.5,
+        "w": 3.106,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 2.55,
+        "w": 3.015,
+        "sill": -0.01,
+        "head": 4.8,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      }
+    ],
+    "ends": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-north-front",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-flat",
+  "attribute": "finish.flat_roofs",
+  "value": "concrete",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aerial_1910s",
+    "asce_steel"
+  ],
+  "locator": "ASCE p. 188",
+  "method": "Pale flat roofs in the photograph over concrete slabs",
+  "derived_from": [],
+  "note": ""
+}

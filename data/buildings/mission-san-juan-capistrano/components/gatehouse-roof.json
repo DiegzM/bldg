@@ -1,0 +1,35 @@
+{
+  "id": "gatehouse-roof",
+  "name": "Gatehouse roof",
+  "generator": "tile_roof",
+  "params": {
+    "length": 4.5,
+    "span": 4.7,
+    "rise": 1.1,
+    "eave": 0.33,
+    "rake": [
+      0.3,
+      0.3
+    ]
+  },
+  "position": [
+    -53.2,
+    -2.7,
+    3.19
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "rotation_deg": 90,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "replaces": "gatehouse-flat-roof",
+  "claims": [
+    "c-gatehouse",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

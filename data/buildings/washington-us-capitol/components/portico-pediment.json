@@ -1,0 +1,38 @@
+{
+  "id": "portico-pediment",
+  "name": "Pediment of the east portico",
+  "generator": "uscap_pediment",
+  "params": {
+    "a": [
+      26.35,
+      -11.85
+    ],
+    "b": [
+      26.35,
+      11.85
+    ],
+    "z": 19.15,
+    "depth": 8.2,
+    "rise": 4.85,
+    "out": 0.92,
+    "figures": 5,
+    "blocks": 1.05,
+    "cornice": 0.75
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1826,
+  "valid_to": 1961,
+  "claims": [
+    "c-old-portico",
+    "c-sculpture",
+    "c-pediment-apex",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

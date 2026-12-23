@@ -1,0 +1,16 @@
+{
+  "id": "c-stage1-date",
+  "attribute": "stage 1.built",
+  "value": "1325 to about 1390",
+  "valid_from": 1325,
+  "valid_to": 1390,
+  "level": "bracketed",
+  "sources": [
+    "mxdesc_etapas",
+    "materiales_ecn"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "1325 is the traditional founding year. The stage itself was touched only in small pits and tunnels."
+}

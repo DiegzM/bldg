@@ -1,0 +1,709 @@
+{
+  "unknowns": {
+    "finial": {
+      "start": 63.5,
+      "near": [
+        63.5,
+        1.0
+      ]
+    },
+    "sw_x": {
+      "start": -52.45,
+      "near": [
+        -52.45,
+        0.3
+      ],
+      "what": "Van Nice section"
+    },
+    "sw_y": {
+      "start": -34.5,
+      "near": [
+        -34.5,
+        1.0
+      ],
+      "what": "map"
+    },
+    "nw_x": {
+      "start": -53.5,
+      "near": [
+        -53.5,
+        1.0
+      ],
+      "what": "map"
+    },
+    "nw_y": {
+      "start": 37.9,
+      "near": [
+        37.9,
+        1.0
+      ],
+      "what": "map"
+    },
+    "se_x": {
+      "start": 45.4,
+      "near": [
+        45.4,
+        0.3
+      ],
+      "what": "Van Nice section"
+    },
+    "se_y": {
+      "start": -32.5,
+      "near": [
+        -32.5,
+        1.0
+      ],
+      "what": "map"
+    },
+    "ne_x": {
+      "start": 52.6,
+      "near": [
+        52.6,
+        1.0
+      ],
+      "what": "map"
+    },
+    "ne_y": {
+      "start": 40.2,
+      "near": [
+        40.2,
+        1.0
+      ],
+      "what": "map"
+    },
+    "w_tip": {
+      "start": 74.5,
+      "what": "left free: the section says 74.5"
+    },
+    "w_cone": {
+      "start": 60.2,
+      "near": [
+        60.2,
+        0.4
+      ]
+    },
+    "w_balc": {
+      "start": 52.1,
+      "near": [
+        52.1,
+        0.4
+      ]
+    },
+    "w_ring": {
+      "start": 31.3,
+      "near": [
+        31.3,
+        0.4
+      ]
+    },
+    "se_tip": {
+      "start": 68.1,
+      "near": [
+        68.1,
+        0.4
+      ]
+    },
+    "se_cone": {
+      "start": 54.4,
+      "near": [
+        54.4,
+        0.4
+      ]
+    },
+    "se_balc": {
+      "start": 48,
+      "near": [
+        48,
+        0.4
+      ]
+    },
+    "ne_tip": 68,
+    "ne_cone": 54,
+    "ne_balc": 48,
+    "tower_top": {
+      "start": 39.8,
+      "what": "left free: the cross-section after Mainstone gives 39.8"
+    },
+    "shoulder": {
+      "start": 36.1,
+      "near": [
+        36.1,
+        0.7
+      ]
+    },
+    "tower_in": {
+      "start": 10.5,
+      "min": 8,
+      "max": 13
+    },
+    "tower_out": {
+      "start": 18.5,
+      "min": 16,
+      "max": 21
+    },
+    "tower_y": {
+      "start": 36.1,
+      "near": [
+        36.1,
+        0.3
+      ]
+    },
+    "stair_y": {
+      "start": 9.5,
+      "min": 6,
+      "max": 13
+    }
+  },
+  "points": {
+    "finial tip": [
+      0,
+      0,
+      "finial"
+    ],
+    "dome block NW corner": [
+      -19.7,
+      21.4,
+      41.6
+    ],
+    "dome block SW corner": [
+      -19.7,
+      -21.4,
+      41.6
+    ],
+    "west window crown": [
+      -39.3,
+      0,
+      30.4
+    ],
+    "west eave": [
+      -49.8,
+      null,
+      21.2
+    ],
+    "SW tip": [
+      "sw_x",
+      "sw_y",
+      "w_tip"
+    ],
+    "SW cone foot": [
+      "sw_x",
+      "sw_y",
+      "w_cone"
+    ],
+    "SW balcony": [
+      "sw_x",
+      "sw_y",
+      "w_balc"
+    ],
+    "SW ring": [
+      "sw_x",
+      "sw_y",
+      "w_ring"
+    ],
+    "NW tip": [
+      "nw_x",
+      "nw_y",
+      "w_tip"
+    ],
+    "NW cone foot": [
+      "nw_x",
+      "nw_y",
+      "w_cone"
+    ],
+    "NW balcony": [
+      "nw_x",
+      "nw_y",
+      "w_balc"
+    ],
+    "NW ring": [
+      "nw_x",
+      "nw_y",
+      "w_ring"
+    ],
+    "SE tip": [
+      "se_x",
+      "se_y",
+      "se_tip"
+    ],
+    "SE cone foot": [
+      "se_x",
+      "se_y",
+      "se_cone"
+    ],
+    "SE balcony": [
+      "se_x",
+      "se_y",
+      "se_balc"
+    ],
+    "NE tip": [
+      "ne_x",
+      "ne_y",
+      "ne_tip"
+    ],
+    "NE cone foot": [
+      "ne_x",
+      "ne_y",
+      "ne_cone"
+    ],
+    "NE balcony": [
+      "ne_x",
+      "ne_y",
+      "ne_balc"
+    ],
+    "dome block NE corner": [
+      18.9,
+      21.4,
+      42.1
+    ],
+    "dome block SE corner": [
+      18.9,
+      -21.4,
+      42.1
+    ],
+    "tower NE crown": [
+      "0.5*tower_in + 0.5*tower_out",
+      "tower_y",
+      "tower_top"
+    ],
+    "tower NE east shoulder": [
+      "tower_out",
+      "tower_y",
+      "shoulder"
+    ],
+    "stair turret N": [
+      -36,
+      "stair_y",
+      35.1
+    ],
+    "stair turret S": [
+      -36,
+      "-stair_y",
+      35.1
+    ],
+    "tower SW crown": [
+      "-0.5*tower_in - 0.5*tower_out",
+      "-tower_y",
+      "tower_top"
+    ],
+    "tower SE crown": [
+      "0.5*tower_in + 0.5*tower_out",
+      "-tower_y",
+      "tower_top"
+    ],
+    "tower SW east shoulder": [
+      "-tower_in",
+      "-tower_y",
+      "shoulder"
+    ],
+    "tower SE east shoulder": [
+      "tower_out",
+      "-tower_y",
+      "shoulder"
+    ],
+    "tower NW west shoulder": [
+      "-tower_out",
+      "tower_y",
+      "shoulder"
+    ],
+    "pier N2 north-top": [
+      -61.1,
+      12.3,
+      19.3
+    ],
+    "pier N2 south-top": [
+      -61.1,
+      9.7,
+      19.3
+    ]
+  },
+  "photos": {
+    "commons_w_2009": {
+      "size_px": [
+        1280,
+        960
+      ],
+      "px": {
+        "finial tip": [
+          740,
+          363
+        ],
+        "SW tip": [
+          963,
+          101
+        ],
+        "SW cone foot": [
+          969,
+          241
+        ],
+        "SW balcony": [
+          974,
+          335
+        ],
+        "SW ring": [
+          980,
+          583
+        ],
+        "NW tip": [
+          232,
+          177
+        ],
+        "NW cone foot": [
+          228,
+          308
+        ],
+        "NW balcony": [
+          224,
+          390
+        ],
+        "NW ring": [
+          215,
+          605
+        ],
+        "NE tip": [
+          582,
+          414
+        ],
+        "SE tip": [
+          1087,
+          389
+        ],
+        "SE cone foot": [
+          1090,
+          490
+        ],
+        "SE balcony": [
+          1092,
+          541
+        ],
+        "stair turret N": [
+          543,
+          578
+        ],
+        "stair turret S": [
+          747,
+          577
+        ],
+        "west window crown": [
+          632,
+          624
+        ],
+        "tower NW west shoulder": [
+          367,
+          598
+        ],
+        "dome block NW corner": [
+          488,
+          539
+        ],
+        "west eave": [
+          [
+            350,
+            722
+          ],
+          [
+            700,
+            720
+          ]
+        ]
+      }
+    },
+    "commons_sw_2024": {
+      "size_px": [
+        1280,
+        884
+      ],
+      "px": {
+        "SW tip": [
+          147,
+          17
+        ],
+        "SW cone foot": [
+          137,
+          151
+        ],
+        "SW balcony": [
+          131,
+          254
+        ],
+        "SW ring": [
+          112,
+          549
+        ],
+        "SE tip": [
+          1163,
+          310
+        ],
+        "SE cone foot": [
+          1177,
+          440
+        ],
+        "SE balcony": [
+          1184,
+          505
+        ],
+        "tower SW crown": [
+          636,
+          481
+        ],
+        "tower SE crown": [
+          951,
+          539
+        ],
+        "tower SW east shoulder": [
+          677,
+          553
+        ],
+        "tower SE east shoulder": [
+          986,
+          605
+        ],
+        "dome block SW corner": [
+          489,
+          525
+        ],
+        "stair turret S": [
+          244,
+          604
+        ],
+        "stair turret N": [
+          172,
+          650
+        ]
+      }
+    },
+    "commons_sw_2016": {
+      "size_px": [
+        1280,
+        852
+      ],
+      "px": {
+        "finial tip": [
+          674,
+          249
+        ],
+        "SW tip": [
+          384,
+          74
+        ],
+        "SW cone foot": [
+          380,
+          147
+        ],
+        "SW balcony": [
+          378,
+          199
+        ],
+        "SW ring": [
+          371,
+          340
+        ],
+        "NW tip": [
+          415,
+          253
+        ],
+        "NW cone foot": [
+          414,
+          306
+        ],
+        "NW balcony": [
+          413,
+          339
+        ],
+        "SE tip": [
+          991,
+          162
+        ],
+        "SE cone foot": [
+          997,
+          236
+        ],
+        "SE balcony": [
+          1001,
+          272
+        ],
+        "tower SW crown": [
+          643,
+          285
+        ],
+        "tower SE crown": [
+          836,
+          303
+        ],
+        "tower SE east shoulder": [
+          859,
+          336
+        ],
+        "stair turret S": [
+          491,
+          363
+        ]
+      }
+    },
+    "commons_s_2005": {
+      "size_px": [
+        709,
+        472
+      ],
+      "px": {
+        "finial tip": [
+          357,
+          82
+        ],
+        "NE tip": [
+          614,
+          115
+        ],
+        "NE cone foot": [
+          618,
+          196
+        ],
+        "NE balcony": [
+          619,
+          231
+        ],
+        "tower SW crown": [
+          305,
+          180
+        ],
+        "tower SE crown": [
+          563,
+          192
+        ]
+      }
+    },
+    "commons_e_2011": {
+      "size_px": [
+        1280,
+        777
+      ],
+      "px": {
+        "finial tip": [
+          663,
+          141
+        ],
+        "dome block NE corner": [
+          993,
+          308
+        ],
+        "dome block SE corner": [
+          289,
+          325
+        ],
+        "NW tip": [
+          1048,
+          268
+        ],
+        "NW cone foot": [
+          1057,
+          378
+        ],
+        "tower SE crown": [
+          92,
+          360
+        ],
+        "tower NE crown": [
+          1220,
+          338
+        ],
+        "tower SE east shoulder": [
+          74,
+          421
+        ],
+        "tower NE east shoulder": [
+          1230,
+          401
+        ]
+      }
+    },
+    "commons_sw_2026": {
+      "size_px": [
+        1280,
+        853
+      ],
+      "px": {
+        "SW tip": [
+          260,
+          20
+        ],
+        "SW cone foot": [
+          258,
+          143
+        ],
+        "SW balcony": [
+          254,
+          238
+        ],
+        "SW ring": [
+          238,
+          490
+        ],
+        "NW tip": [
+          289,
+          275
+        ],
+        "NW cone foot": [
+          294,
+          375
+        ],
+        "NW balcony": [
+          297,
+          443
+        ],
+        "NE tip": [
+          1170,
+          310
+        ],
+        "stair turret S": [
+          453,
+          510
+        ]
+      }
+    },
+    "commons_w_2011": {
+      "size_px": [
+        1280,
+        1829
+      ],
+      "px": {
+        "finial tip": [
+          575,
+          420
+        ],
+        "stair turret N": [
+          466,
+          612
+        ],
+        "west window crown": [
+          818,
+          750
+        ],
+        "dome block NW corner": [
+          197,
+          633
+        ],
+        "pier N2 north-top": [
+          545,
+          903
+        ],
+        "pier N2 south-top": [
+          675,
+          908
+        ],
+        "west eave": [
+          [
+            200,
+            900
+          ],
+          [
+            450,
+            908
+          ]
+        ]
+      }
+    }
+  },
+  "check": [
+    "commons_w_2011"
+  ],
+  "note": "Known numbers are read off Van Nice's section (heights, lengths east to west) and the plans. Photos of 2009 to 2024: the outside did not change. The close west view of 2011 is held back."
+}

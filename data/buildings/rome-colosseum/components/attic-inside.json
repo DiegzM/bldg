@@ -1,0 +1,55 @@
+{
+  "id": "attic-inside",
+  "name": "Brick inner face of the attic, north",
+  "generator": "colos_high_wall",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bays": [
+      4,
+      36
+    ],
+    "d": 2.012,
+    "depth": 0.12,
+    "z0": 34.32,
+    "z1": 48.2,
+    "rag": 0.9,
+    "tops": {
+      "8": 46.3,
+      "29": 45.6,
+      "30": 45.8
+    },
+    "window": {
+      "half": 0.95,
+      "sill": 39.0,
+      "head": 41.7,
+      "every": 2,
+      "first": 1,
+      "low": [
+        0.7,
+        34.6,
+        35.9
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 523,
+  "claims": [
+    "c-attic",
+    "c-fin-brick",
+    "c-col-brick"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "attic-front-middle-roof",
+  "name": "Middle attic: roof",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        222.4,
+        48.7
+      ],
+      [
+        235.2,
+        48.7
+      ],
+      [
+        235.2,
+        78.9
+      ],
+      [
+        222.4,
+        78.9
+      ]
+    ],
+    "z": 20.25,
+    "thick": 0.2
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-flat",
+    "c-color-flat"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-flat"
+  },
+  "color": {
+    "claim": "c-color-flat"
+  },
+  "note": ""
+}

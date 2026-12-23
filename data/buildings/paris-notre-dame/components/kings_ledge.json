@@ -1,0 +1,60 @@
+{
+  "id": "kings_ledge",
+  "name": "Ledges of the kings' gallery",
+  "generator": "ndame_moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            0.9,
+            22.5
+          ],
+          [
+            0.9,
+            -21.2
+          ]
+        ],
+        "z": 15.356,
+        "out": 0.85,
+        "h": 0.585,
+        "off": 0.2
+      },
+      {
+        "path": [
+          [
+            0.9,
+            22.5
+          ],
+          [
+            0.9,
+            -21.2
+          ]
+        ],
+        "z": 20.182,
+        "out": 0.85,
+        "h": 0.585,
+        "off": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

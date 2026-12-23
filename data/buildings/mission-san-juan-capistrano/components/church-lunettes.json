@@ -1,0 +1,70 @@
+{
+  "id": "church-lunettes",
+  "name": "Wall arches of the transepts and sanctuary",
+  "generator": "stone_arches",
+  "params": {
+    "items": [
+      {
+        "p": [
+          9.55,
+          45.62
+        ],
+        "q": [
+          15.1,
+          45.62
+        ],
+        "spring": 7.9,
+        "crown": 11.3,
+        "w": 0.3,
+        "d": 0.32
+      },
+      {
+        "p": [
+          -7.4,
+          45.7
+        ],
+        "q": [
+          -0.7,
+          45.7
+        ],
+        "spring": 7.9,
+        "crown": 11.3,
+        "w": 0.3,
+        "d": 0.32
+      },
+      {
+        "p": [
+          1.85,
+          55.12
+        ],
+        "q": [
+          7.05,
+          55.12
+        ],
+        "spring": 7.8,
+        "crown": 9.9,
+        "w": 0.28,
+        "d": 0.3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-church-sanctuary",
+    "c-transept-windows",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

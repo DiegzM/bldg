@@ -1,0 +1,18 @@
+{
+  "id": "c-color-lead",
+  "attribute": "color.dome_lead",
+  "value": "#9a968e",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "dome_east_2026",
+    "gianicolo_2012",
+    "front_2010",
+    "dome_roofs_2003"
+  ],
+  "locator": null,
+  "method": "weathered lead between #b9bec0 (overexposed, 2010), #c3b3a7 (sun, 2012) and #625a53 (dusk, 2026): warm gray",
+  "derived_from": [],
+  "note": ""
+}

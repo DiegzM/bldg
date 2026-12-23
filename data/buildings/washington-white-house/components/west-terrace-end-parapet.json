@@ -1,0 +1,45 @@
+{
+ "id": "west-terrace-end-parapet",
+ "name": "Old west end of the terrace, parapet",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -59.7,
+    4.33
+   ],
+   [
+    -41.92,
+    4.33
+   ],
+   [
+    -41.92,
+    14.46
+   ],
+   [
+    -59.7,
+    14.46
+   ]
+  ],
+  "z": 3.9,
+  "height": 0.45,
+  "depth": 0.02,
+  "back": 0.24,
+  "closed": true,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1902,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "id": "drum-windows",
+ "name": "Windows of the dome's base",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.37,
+     -17.36
+    ],
+    "b": [
+     19.37,
+     -17.36
+    ],
+    "openings": [
+     {
+      "at": 6.17,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 12.77,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 19.37,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 25.97,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 32.57,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "a": [
+     19.37,
+     -17.36
+    ],
+    "b": [
+     19.37,
+     17.36
+    ],
+    "openings": [
+     {
+      "at": 6.36,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 11.86,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 17.36,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 22.86,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 28.36,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "a": [
+     19.37,
+     17.36
+    ],
+    "b": [
+     -19.37,
+     17.36
+    ],
+    "openings": [
+     {
+      "at": 6.17,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 12.77,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 19.37,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 25.97,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 32.57,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "a": [
+     -19.37,
+     17.36
+    ],
+    "b": [
+     -19.37,
+     -17.36
+    ],
+    "openings": [
+     {
+      "at": 6.36,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 11.86,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 17.36,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 22.86,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     },
+     {
+      "at": 28.36,
+      "w": 2.6,
+      "sill": 29.4,
+      "head": 33.6,
+      "top": "round",
+      "panes": [
+       3,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "tone": "trim",
+  "lit": true
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-dome-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-sash"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-sash"
+ },
+ "note": ""
+}

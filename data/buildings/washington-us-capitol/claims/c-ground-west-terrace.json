@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-west-terrace",
+  "attribute": "ground.west_1828_1892",
+  "value": "an earth terrace, level at about z -1 out to 65 m west of the center, then a steep bank down to z -12.6",
+  "level": "inferred",
+  "valid_from": 1828,
+  "valid_to": 1892,
+  "sources": [
+    "brown_bulfinch",
+    "brown_terraces"
+  ],
+  "locator": "",
+  "method": "the texts name the earth terrace and its bank; the line of the top and the foot are worked out from the marble terrace that took its place",
+  "derived_from": [],
+  "note": ""
+}

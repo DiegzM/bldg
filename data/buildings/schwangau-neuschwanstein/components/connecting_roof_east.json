@@ -1,0 +1,56 @@
+{
+  "id": "connecting_roof_east",
+  "name": "Connecting building: roof, half next to the gatehouse",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        64.022,
+        11.5
+      ],
+      [
+        73.4,
+        11.5
+      ],
+      [
+        73.4,
+        16.3
+      ],
+      [
+        64.022,
+        16.3
+      ]
+    ],
+    "ridge": [
+      [
+        64.022,
+        13.7
+      ],
+      [
+        73.4,
+        13.7
+      ]
+    ],
+    "z": 3.7,
+    "top": 5.0,
+    "over": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-connecting",
+    "c-years-connecting",
+    "c-fin-roof",
+    "c-col-roof"
+  ]
+}

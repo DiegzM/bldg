@@ -1,0 +1,23 @@
+{
+  "id": "barch_south_1932",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P016600,_Berlin,_Reichstag_S%C3%BCdseite.jpg",
+  "title": "Berlin, Reichstag, south side, 1932",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South front and south-west tower.",
+  "date": "1932",
+  "date_basis": "archive caption",
+  "author": "A. Frankl",
+  "view": {
+    "lat": 52.5179,
+    "lon": 13.3767,
+    "heading_deg": 290,
+    "shows": "south front looking west",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "9ee464d918e17294123e092bc9df42a311365c953492faac4fa43d7ecb8d5e12",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

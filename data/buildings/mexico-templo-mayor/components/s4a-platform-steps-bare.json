@@ -1,0 +1,51 @@
+{
+  "id": "s4a-platform-steps-bare",
+  "name": "Stage IVa, steps of the low platform, bare stone",
+  "generator": "tmay_stairs",
+  "params": {
+    "body": {
+      "base": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z0": 0,
+      "tiers": [],
+      "stairs": {
+        "x0": -28.0,
+        "x1": -27.3,
+        "z0": -4.3,
+        "z1": -3.6,
+        "n": 3,
+        "foot": 0.8,
+        "flights": [
+          [
+            -20.6,
+            18.1
+          ]
+        ]
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-stage4a-date",
+    "c-plan-4",
+    "c-heights",
+    "c-finish-ruin",
+    "c-color-floor"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  },
+  "replaces": "s4a-platform-steps"
+}

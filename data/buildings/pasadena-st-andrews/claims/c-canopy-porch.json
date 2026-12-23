@@ -1,0 +1,18 @@
+{
+  "id": "c-canopy-porch",
+  "attribute": "porch.canopy",
+  "value": "gabled canopy on two columns over the middle arch, 9.7 high",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "usd_postcard",
+    "socal_front_high_2024",
+    "commons_front_2008",
+    "lidar_2016"
+  ],
+  "locator": null,
+  "method": "height from the laser scan; a fitted 2008 photo agrees",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,38 @@
+{
+  "id": "work-platform",
+  "name": "Steel platform for the works",
+  "generator": "hsoph_work_platform",
+  "params": {
+    "legs": [
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        -9
+      ],
+      [
+        -9,
+        -9
+      ],
+      [
+        -9,
+        9
+      ]
+    ],
+    "side": 4.3,
+    "top": 43.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2025,
+  "valid_to": null,
+  "claims": [
+    "c-platform-2025"
+  ],
+  "note": "Put up under the dome for the repair works."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-open-site",
+  "attribute": "cathedral.open_site",
+  "value": "hall roofs taken down over the building site of the church, open to the sky until the new walls and vaults stood",
+  "valid_from": 1523,
+  "valid_to": 1547,
+  "level": "inferred",
+  "sources": [
+    "chapter_crossing",
+    "arq256_intro"
+  ],
+  "locator": null,
+  "method": "the texts say work began in 1523 with the choir side and that the aisles there were taken down and rebuilt; the church’s own vaults came only later",
+  "derived_from": [],
+  "note": ""
+}

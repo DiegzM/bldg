@@ -1,0 +1,33 @@
+{
+  "id": "east_shaft",
+  "name": "Blank concrete shaft on the east side",
+  "generator": "lift_shaft",
+  "params": {
+    "x0": 30.32,
+    "y0": 7.46,
+    "x1": 33.66,
+    "y1": 14.725,
+    "z0": 17.45,
+    "z1": 36.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": 2003,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-render-color"
+  },
+  "claims": [
+    "c-shaft",
+    "c-shaft-gone",
+    "c-east-year",
+    "c-concrete",
+    "c-render-color"
+  ]
+}

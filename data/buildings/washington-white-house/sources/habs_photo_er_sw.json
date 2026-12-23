@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_er_sw",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026459pv.jpg",
+  "title": "HABS photo DC-37-308: East Room, south-west corner",
+  "kind": "photo",
+  "note": "the room from the north-east",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "8b2ab7b20365bf72c7de229da80f5da0870b0675a77d22439b40e557e5ce643a",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8977,
+    "lon": -77.0361,
+    "heading_deg": 200,
+    "shows": "East Room looking south-west",
+    "approximate": true
+  }
+}

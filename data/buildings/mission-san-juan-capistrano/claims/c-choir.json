@@ -1,0 +1,17 @@
+{
+  "id": "c-choir",
+  "attribute": "choir_loft",
+  "value": "A wooden choir loft over the south end, with a thin rail.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_11",
+    "habs_sheet_14",
+    "engelhardt_loft"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "An older loft shows in a picture before the repair; both are drawn as one."
+}

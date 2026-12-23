@@ -1,0 +1,38 @@
+{
+  "id": "buddha-base",
+  "name": "Stone base of the lotus seat",
+  "generator": "ndj_dais",
+  "params": {
+    "at": [
+      0,
+      0
+    ],
+    "r": 10.4,
+    "z0": 1.5,
+    "z1": 4.3,
+    "sides": 24,
+    "sy": 0.92,
+    "lip": 0.12,
+    "cap": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 749,
+  "valid_to": null,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

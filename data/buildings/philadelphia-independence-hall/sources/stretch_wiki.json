@@ -1,0 +1,14 @@
+{
+  "id": "stretch_wiki",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Stretch",
+  "title": "Wikipedia: Thomas Stretch",
+  "kind": "text",
+  "note": "west clock of 1753; replica put up in the summer of 1973 on a 40 foot stone shaft with a 14 foot case",
+  "archive_url": null,
+  "sha256": "412d9cd0166f96e13385084745c83c7d21bc7a8a22e935238068ac9ea322af69",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

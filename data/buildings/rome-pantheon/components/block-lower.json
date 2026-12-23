@@ -1,0 +1,65 @@
+{
+  "id": "block-lower",
+  "name": "Block behind the porch, lower part",
+  "generator": "panth_block",
+  "params": {
+    "width": 32.3,
+    "front": 34.7,
+    "low": -1.3,
+    "top": 17.42,
+    "outer": 28.06,
+    "bay": {
+      "w": 12.04,
+      "spring": 16.1,
+      "rise": 5.22,
+      "back": 28.8
+    },
+    "niches": [
+      {
+        "x": -11.5,
+        "w": 5.64,
+        "sill": -0.03,
+        "head": 13.0,
+        "deep": 4.72
+      },
+      {
+        "x": 11.5,
+        "w": 5.64,
+        "sill": -0.03,
+        "head": 13.0,
+        "deep": 4.72
+      }
+    ],
+    "cuts": [
+      [
+        -3.012,
+        20,
+        -2,
+        3.012,
+        30,
+        11.815
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-block",
+    "c-vestibule",
+    "c-porch-rows",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

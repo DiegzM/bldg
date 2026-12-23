@@ -1,0 +1,52 @@
+{
+  "id": "church-crossing-roof",
+  "name": "Roof around the crossing dome",
+  "generator": "roof_terrace",
+  "params": {
+    "ring": [
+      [
+        -0.95,
+        37.25
+      ],
+      [
+        9.85,
+        37.25
+      ],
+      [
+        9.85,
+        46.0
+      ],
+      [
+        -0.95,
+        46.0
+      ]
+    ],
+    "holes": [
+      [
+        4.45,
+        41.7,
+        4.3
+      ]
+    ],
+    "z": 12.65,
+    "cornice": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-domes",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

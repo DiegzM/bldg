@@ -1,0 +1,15 @@
+{
+  "id": "c-columns-2",
+  "attribute": "columns.second_hall",
+  "value": "columns 5.2 old feet thick, 1.5 m",
+  "valid_from": 1195,
+  "valid_to": 1567,
+  "level": "documented",
+  "sources": [
+    "nabunken_trees"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

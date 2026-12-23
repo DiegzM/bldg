@@ -1,0 +1,31 @@
+{
+ "id": "wall-anchors-west",
+ "name": "Iron wall anchors, west gable",
+ "generator": "ihall_anchors",
+ "params": {
+  "a": [
+   0,
+   13.564
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "at": [
+   9.564,
+   4.064
+  ],
+  "z": 14.9,
+  "h": 0.8
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-wall-anchors"
+ ]
+}

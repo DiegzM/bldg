@@ -1,0 +1,25 @@
+{
+  "id": "photo_1923a",
+  "url": "https://commons.wikimedia.org/wiki/File:Work_goes_on_the_retouching_of_the_world%27s_most_classic_structure,_the_Parthenon_LCCN2011649943.jpg",
+  "title": "Photo 1923: north side being rebuilt",
+  "kind": "photo",
+  "note": "Timber tower over the gap in the north colonnade; the western columns stand.",
+  "date": "1923",
+  "date_basis": "Library of Congress date",
+  "author": "Frank and Frances Carpenter Collection",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2c89b581686030810b259d2aa5c3dcfc12eb56b1bcc280548eb8e92aaab17806",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.972,
+    "lon": 23.7258,
+    "heading_deg": 130,
+    "shows": "north side and west front",
+    "approximate": true
+  }
+}

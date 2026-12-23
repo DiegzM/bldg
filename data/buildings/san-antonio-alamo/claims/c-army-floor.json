@@ -1,0 +1,15 @@
+{
+  "id": "c-army-floor",
+  "attribute": "church.army_floor",
+  "value": "a wooden upper floor for the Army stores",
+  "valid_from": 1850,
+  "valid_to": 1912,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "The Army cut two rows of windows one above the other, which only makes sense with an upper floor. Its height is set between the two rows.",
+  "derived_from": [
+    "c-army-windows"
+  ],
+  "note": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "exit-concourse",
+  "name": "Exit concourse",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        46,
+        2.0
+      ],
+      [
+        64,
+        2.0
+      ],
+      [
+        64,
+        125.6
+      ],
+      [
+        46,
+        125.6
+      ]
+    ],
+    "z": -8.4,
+    "thick": 0.4
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1967,
+  "claims": [
+    "c-concourse-floor",
+    "c-levels",
+    "c-opened-1910",
+    "c-demolished",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

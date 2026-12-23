@@ -1,0 +1,73 @@
+{
+  "id": "north_balcony",
+  "name": "Small stone balconies to the valley",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -19.6,
+          8.37,
+          14.76
+        ],
+        [
+          -19.6,
+          9.35,
+          14.76
+        ],
+        [
+          -22.2,
+          9.35,
+          14.76
+        ],
+        [
+          -22.2,
+          8.37,
+          14.76
+        ]
+      ],
+      [
+        [
+          -12.0,
+          14.12,
+          17.76
+        ],
+        [
+          -12.0,
+          14.95,
+          17.76
+        ],
+        [
+          -14.1,
+          14.95,
+          17.76
+        ],
+        [
+          -14.1,
+          14.12,
+          17.76
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

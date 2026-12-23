@@ -1,0 +1,15 @@
+{
+  "id": "bsv_history",
+  "url": "https://www.neuschwanstein.de/englisch/palace/history.htm",
+  "title": "Bavarian Palace Administration: building history",
+  "kind": "text",
+  "note": "Dates of the parts, up to 8 m of rock removed, brick clad in light limestone.",
+  "author": "Bayerische Schlösserverwaltung",
+  "publisher": "neuschwanstein.de",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "3f22f4fd3097e44a66a7526b73e832d9e908da1784b30454efc88f09174d1484",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

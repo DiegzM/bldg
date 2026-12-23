@@ -1,0 +1,16 @@
+{
+  "id": "c-sides",
+  "attribute": "sides.plan",
+  "value": "side ranges, entrance porches and open columns",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "asce_gibbs"
+  ],
+  "locator": "plate 300; ASCE figs. 1-6",
+  "method": "Wall piers and columns read off the plan; the north side is taken as the mirror of the south",
+  "derived_from": [],
+  "note": ""
+}

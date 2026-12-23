@@ -1,0 +1,51 @@
+{
+  "id": "choir-west-piers",
+  "name": "Choir, west wall, wall piers",
+  "generator": "mqc_strips",
+  "params": {
+    "runs": [
+      [
+        [
+          -3.0,
+          -55.5
+        ],
+        [
+          -3.0,
+          -42.0
+        ]
+      ]
+    ],
+    "at": [
+      0.6,
+      3.3,
+      5.0,
+      8.5,
+      10.2,
+      12.9
+    ],
+    "w": 0.6,
+    "d": 0.3,
+    "z0": 10.0,
+    "z1": 15.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1607,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

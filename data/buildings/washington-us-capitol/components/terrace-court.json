@@ -1,0 +1,62 @@
+{
+  "id": "terrace-court",
+  "name": "Paved court at the foot of the platform",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -111,
+        -36.2
+      ],
+      [
+        -105.9,
+        -36.2
+      ],
+      [
+        -105.9,
+        -21.3
+      ],
+      [
+        -79.7,
+        -21.3
+      ],
+      [
+        -79.7,
+        21.3
+      ],
+      [
+        -105.9,
+        21.3
+      ],
+      [
+        -105.9,
+        36.2
+      ],
+      [
+        -111,
+        36.2
+      ]
+    ],
+    "z0": -15.8,
+    "z1": -13.98,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "claims": [
+    "c-terraces",
+    "c-terrace-levels",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

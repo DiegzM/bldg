@@ -1,0 +1,20 @@
+{
+  "id": "c-order",
+  "attribute": "order.giant",
+  "value": "giant Corinthian order round the whole building, about 15.1 m high (foot 7.8, top of capitals 22.9): free columns at towers and porticos, half columns on the west wings, pilasters elsewhere",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "kick_plan_main",
+    "kick_east",
+    "kick_southeast",
+    "academy_nw_1895",
+    "zuo_west_2025",
+    "nodome_1964"
+  ],
+  "locator": null,
+  "method": "Places from the plan. Heights solved from photographs together; four held-back photographs give the capitals at 22.8 to 23.8 m and the feet at 7.4 to 8.2 m. The laser survey's cornice at 26.65 m pulls the capitals to the low end.",
+  "derived_from": [],
+  "note": ""
+}

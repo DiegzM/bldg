@@ -1,0 +1,39 @@
+{
+  "id": "frieze-girder-north",
+  "name": "Girder over the small arches, north",
+  "generator": "pnyc_girders",
+  "params": {
+    "runs": [
+      [
+        24.4,
+        104.1,
+        79.3,
+        104.1
+      ]
+    ],
+    "z": 14.2,
+    "h": 0.8,
+    "wide": 0.4,
+    "panel": 0.9
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1966,
+  "claims": [
+    "c-concourse-steel",
+    "c-concourse-heights",
+    "c-steel-date",
+    "c-roofless-1965",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

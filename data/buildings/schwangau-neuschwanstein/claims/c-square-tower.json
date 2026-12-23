@@ -1,0 +1,17 @@
+{
+  "id": "c-square-tower",
+  "attribute": "square_tower.size",
+  "value": "11 by 10.5 m, parapet 28.4 m, round top to 41.7 m above the upper court",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lod2_2026",
+    "aerial_nw",
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "Roof edges and corners taken from the laser roofs of the survey model; heights it leaves out solved from four photographs together (solves/outside.json).",
+  "derived_from": [],
+  "note": ""
+}

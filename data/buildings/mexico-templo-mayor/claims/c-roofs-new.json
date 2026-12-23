@@ -1,0 +1,16 @@
+{
+  "id": "c-roofs-new",
+  "attribute": "site today.new roofs of Stage II and the red temples",
+  "value": "2024",
+  "valid_from": 2024,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "inah_2024_680",
+    "site_2024_se"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

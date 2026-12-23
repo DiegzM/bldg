@@ -1,0 +1,56 @@
+{
+  "id": "gate_side_parapet",
+  "name": "Outer stair: parapet",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        53.0,
+        8.95
+      ],
+      [
+        66.5,
+        8.95
+      ]
+    ],
+    "closed": false,
+    "z0": -9,
+    "z1": 1,
+    "back": 0.3,
+    "tops": {
+      "0": [
+        [
+          0,
+          1.0
+        ],
+        [
+          2.6,
+          1.0
+        ],
+        [
+          13.5,
+          -6.2
+        ]
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-stairs",
+    "c-connecting",
+    "c-years-square-tower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

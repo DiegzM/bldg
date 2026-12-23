@@ -1,0 +1,15 @@
+{
+  "id": "c-court-1",
+  "attribute": "court.first",
+  "value": "open court as wide as the hall, north wall about 37.5 m from the front, no galleries",
+  "valid_from": 786,
+  "valid_to": 951,
+  "level": "inferred",
+  "sources": [
+    "fernandez_puertas_2000"
+  ],
+  "locator": null,
+  "method": "measured whole length 78.88 m of the first mosque less the hall",
+  "derived_from": [],
+  "note": ""
+}

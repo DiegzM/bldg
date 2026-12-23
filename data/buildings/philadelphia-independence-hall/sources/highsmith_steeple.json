@@ -1,0 +1,48 @@
+{
+  "id": "highsmith_steeple",
+  "url": "https://www.loc.gov/pictures/item/2011630516/",
+  "title": "Highsmith photo: steeple",
+  "kind": "photo",
+  "note": "steeple from the south",
+  "date": "1980/2006",
+  "date_basis": "library date",
+  "author": "Carol M. Highsmith",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.948,
+    "lon": -75.1502,
+    "heading_deg": 10,
+    "shows": "steeple from the square",
+    "approximate": true,
+    "model": {
+      "at": [
+        9.278,
+        -68.169,
+        2.071
+      ],
+      "look": [
+        17.085,
+        -5.368,
+        2.071
+      ],
+      "fov": 31.936,
+      "shift": [
+        0.0,
+        0.8479
+      ],
+      "size_px": [
+        811,
+        1024
+      ],
+      "residual_px": 3.3,
+      "quality": "rough"
+    }
+  }
+}

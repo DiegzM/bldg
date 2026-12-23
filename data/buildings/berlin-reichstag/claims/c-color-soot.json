@@ -1,0 +1,16 @@
+{
+  "id": "c-color-soot",
+  "attribute": "color.soot",
+  "value": "#5a5048",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_1982",
+    "pragher_1956"
+  ],
+  "locator": null,
+  "method": "Blackened stone.",
+  "derived_from": [],
+  "note": ""
+}

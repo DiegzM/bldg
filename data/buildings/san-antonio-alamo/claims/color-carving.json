@@ -1,0 +1,15 @@
+{
+  "id": "color-carving",
+  "attribute": "color.carving",
+  "value": "#ded3c1",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "photo_front_2009"
+  ],
+  "locator": null,
+  "method": "Sampled from the photo: cut stone beside the upper window.",
+  "derived_from": [],
+  "note": ""
+}

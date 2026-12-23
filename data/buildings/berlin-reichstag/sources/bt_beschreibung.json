@@ -1,0 +1,14 @@
+{
+  "id": "bt_beschreibung",
+  "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw33-rtg-beschreibung-383518",
+  "title": "Bundestag: the building described",
+  "kind": "text",
+  "status": "ok",
+  "note": "138 m long, almost 100 m wide; inscription 16 m long, letters 60 cm; 16 tower sculptures.",
+  "publisher": "Deutscher Bundestag",
+  "fail_count": 0,
+  "sha256": "d5ad38f5b26313e3807f28d7362254426943e5a14b7dfc7b48d1d2653db06502",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

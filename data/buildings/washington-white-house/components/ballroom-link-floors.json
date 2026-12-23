@@ -1,0 +1,39 @@
+{
+ "id": "ballroom-link-floors",
+ "name": "New east link, floors and roof",
+ "generator": "wh_rooms",
+ "params": {
+  "items": [
+   [
+    52.2,
+    1.4,
+    3.72,
+    85.9,
+    16.7,
+    4.0
+   ],
+   [
+    52.2,
+    1.4,
+    9.2,
+    85.9,
+    16.7,
+    9.5
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 2026,
+ "valid_to": null,
+ "claims": [
+  "c-ballroom-2026",
+  "c-color-white-roof"
+ ],
+ "color": {
+  "claim": "c-color-white-roof"
+ }
+}

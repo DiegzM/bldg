@@ -1,0 +1,17 @@
+{
+  "id": "c-clock-led",
+  "attribute": "clock.led",
+  "value": "LED screens on floors 39 and 40 from February 2017",
+  "level": "documented",
+  "valid_from": 2017,
+  "valid_to": null,
+  "sources": [
+    "nmas_clock_2026",
+    "chilango_clocks",
+    "commons_night_1_2018"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

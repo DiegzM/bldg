@@ -1,0 +1,52 @@
+{
+ "id": "ballroom-steel",
+ "name": "Ballroom works, steel frame",
+ "generator": "wh_frame",
+ "params": {
+  "x0": 90.6,
+  "y0": -60.4,
+  "x1": 127,
+  "y1": 4.9,
+  "z0": 4.02,
+  "levels": [
+   10.2,
+   18.0
+  ],
+  "nx": 4,
+  "ny": 11,
+  "size": 0.5,
+  "inner": false,
+  "braces": [
+   [
+    "W",
+    2
+   ],
+   [
+    "W",
+    8
+   ],
+   [
+    "E",
+    2
+   ],
+   [
+    "E",
+    8
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 2026,
+ "valid_to": null,
+ "claims": [
+  "c-ballroom-2026",
+  "c-color-steel"
+ ],
+ "color": {
+  "claim": "c-color-steel"
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-brick",
+  "attribute": "finish.sewer",
+  "value": "brick",
+  "valid_from": 1900,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "sewer_panel_2012"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "The panel calls it a duct of bricks."
+}

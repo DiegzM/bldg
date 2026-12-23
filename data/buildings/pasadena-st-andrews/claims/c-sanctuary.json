@@ -1,16 +1,16 @@
 {
   "id": "c-sanctuary",
-  "attribute": "sanctuary.steps",
-  "value": "3, dark marble",
+  "attribute": "sanctuary.floor",
+  "value": "dark green and black marble steps",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "socal_2024",
-    "maitai_2016"
+    "socal_altar_2024",
+    "maitai_altars_2016"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": null,
   "derived_from": [],
-  "note": "Their depth is approximate"
+  "note": ""
 }

@@ -1,0 +1,21 @@
+{
+  "id": "c-ruin-walls-later",
+  "attribute": "ruin.walls_later",
+  "value": "west door wall full height; north wall full to about x 18, then stepping down to the floor by x 28; south wall full to about x 13, then 10 high at x 17, 7 at x 22 and 4 at x 28; both broken ends closed with small re-used blocks; of the east wall and the walls beyond only low blocks up to about 1.5 above the floor",
+  "level": "inferred",
+  "valid_from": 1844,
+  "valid_to": null,
+  "sources": [
+    "photo_in_1860",
+    "photo_in_1869",
+    "stillman_14",
+    "photo_in_1935",
+    "photo_in_1967",
+    "photo_e_2013",
+    "photo_e_2021"
+  ],
+  "locator": "the inside views",
+  "method": "heights of the wall steps read against the 10 high door; the same steps show from about 1860 to 2013",
+  "derived_from": [],
+  "note": "x is counted in meters from the west edge of the top step, heights are model heights (z)"
+}

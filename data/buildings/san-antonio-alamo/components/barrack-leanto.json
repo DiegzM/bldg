@@ -1,0 +1,76 @@
+{
+  "id": "barrack-leanto",
+  "name": "Lean-to roof on the court side",
+  "generator": "ala_earth",
+  "params": {
+    "rings": [
+      {
+        "low": [
+          [
+            6.0,
+            0.02,
+            6.12
+          ],
+          [
+            10.7,
+            0.02,
+            4.6
+          ],
+          [
+            10.7,
+            36.4,
+            4.6
+          ],
+          [
+            6.0,
+            36.4,
+            6.12
+          ]
+        ],
+        "top": [
+          [
+            6.0,
+            0.02,
+            6.24
+          ],
+          [
+            10.7,
+            0.02,
+            4.72
+          ],
+          [
+            10.7,
+            36.4,
+            4.72
+          ],
+          [
+            6.0,
+            36.4,
+            6.24
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-roof-1850"
+  },
+  "color": {
+    "claim": "color-roof-1850"
+  },
+  "claims": [
+    "c-army-barrack-end",
+    "c-convento-army",
+    "c-convento-army-size",
+    "finish-roof-1850",
+    "color-roof-1850"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-terrace",
+  "attribute": "ground.south_terrace",
+  "value": "level at -1.2 m, just under the terrace along the south foot of the Palas",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "johannes_1886",
+    "dgm1_2025"
+  ],
+  "locator": null,
+  "method": "The laser terrain under the terrace is filled in between its edges; the photograph shows a level terrace with doors on it.",
+  "derived_from": [],
+  "note": ""
+}

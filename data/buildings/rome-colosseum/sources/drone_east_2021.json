@@ -1,0 +1,44 @@
+{
+  "id": "drone_east_2021",
+  "url": "https://commons.wikimedia.org/wiki/File:Rom_Colosseum_Sept_2021_1.jpg",
+  "title": "Drone view from the east",
+  "kind": "photo",
+  "note": "Stern buttress with its two rows of walled arches, end of the outer wall, south wall of two storeys.",
+  "date": "2021-09-06",
+  "date_basis": "date on the page",
+  "author": "Kasa Fue",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3f9586bdd2c9ee8c97f54f1a0d4bb5375ce5a94397df4de226c5b3fc676dbccf",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.890241,
+    "lon": 12.496058,
+    "heading_deg": 265,
+    "shows": "east end and inside from above",
+    "approximate": true,
+    "model": {
+      "at": [
+        299.271,
+        114.904,
+        159.638
+      ],
+      "look": [
+        52.076,
+        38.182,
+        51.481
+      ],
+      "fov": 43.679,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 1.7,
+      "quality": "rough"
+    }
+  }
+}

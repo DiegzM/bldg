@@ -1,0 +1,51 @@
+{
+  "id": "waiting-floor",
+  "name": "Waiting room floor",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        99.11,
+        15.71
+      ],
+      [
+        131.39,
+        15.71
+      ],
+      [
+        131.39,
+        111.89
+      ],
+      [
+        99.11,
+        111.89
+      ]
+    ],
+    "z": -5.03,
+    "thick": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-waiting-room",
+    "c-levels",
+    "c-stone-date",
+    "c-demolished",
+    "c-finish-floor",
+    "c-color-floor"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  },
+  "note": ""
+}

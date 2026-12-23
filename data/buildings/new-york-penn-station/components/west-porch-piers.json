@@ -1,0 +1,48 @@
+{
+  "id": "west-porch-piers",
+  "name": "Eighth Avenue porch piers",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        0,
+        49.0,
+        -3.55,
+        12.0,
+        56.2,
+        11.545
+      ],
+      [
+        0,
+        71.4,
+        -3.55,
+        12.0,
+        78.6,
+        11.545
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-west-front",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,205 @@
+{
+  "id": "arcade-wall-north",
+  "name": "Arcade wall, north",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      68.55,
+      0
+    ],
+    "z0": -0.45,
+    "z1": 15.6,
+    "t": 0.8,
+    "openings": [
+      {
+        "at": 63.6715,
+        "w": 6.0,
+        "sill": -0.45,
+        "head": 5.9,
+        "top": "flat",
+        "panes": [
+          3,
+          3
+        ]
+      },
+      {
+        "at": 54.1145,
+        "w": 6.0,
+        "sill": -0.45,
+        "head": 5.9,
+        "top": "flat",
+        "panes": [
+          3,
+          3
+        ]
+      },
+      {
+        "at": 44.5575,
+        "w": 6.0,
+        "sill": -0.45,
+        "head": 5.9,
+        "top": "flat",
+        "panes": [
+          3,
+          3
+        ]
+      },
+      {
+        "at": 35.0005,
+        "w": 6.0,
+        "sill": -0.45,
+        "head": 5.9,
+        "top": "flat",
+        "panes": [
+          3,
+          3
+        ]
+      },
+      {
+        "at": 25.4435,
+        "w": 6.0,
+        "sill": -0.45,
+        "head": 5.9,
+        "top": "flat",
+        "panes": [
+          3,
+          3
+        ]
+      },
+      {
+        "at": 15.8865,
+        "w": 6.0,
+        "sill": -0.45,
+        "head": 5.9,
+        "top": "flat",
+        "panes": [
+          3,
+          3
+        ]
+      },
+      {
+        "at": 6.3295,
+        "w": 6.0,
+        "sill": -0.45,
+        "head": 5.9,
+        "top": "flat",
+        "panes": [
+          3,
+          3
+        ]
+      },
+      {
+        "at": 63.6715,
+        "w": 6.5,
+        "sill": 11.45,
+        "head": 14.7,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          6,
+          3
+        ]
+      },
+      {
+        "at": 54.1145,
+        "w": 6.5,
+        "sill": 11.45,
+        "head": 14.7,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          6,
+          3
+        ]
+      },
+      {
+        "at": 44.5575,
+        "w": 6.5,
+        "sill": 11.45,
+        "head": 14.7,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          6,
+          3
+        ]
+      },
+      {
+        "at": 35.0005,
+        "w": 6.5,
+        "sill": 11.45,
+        "head": 14.7,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          6,
+          3
+        ]
+      },
+      {
+        "at": 25.4435,
+        "w": 6.5,
+        "sill": 11.45,
+        "head": 14.7,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          6,
+          3
+        ]
+      },
+      {
+        "at": 15.8865,
+        "w": 6.5,
+        "sill": 11.45,
+        "head": 14.7,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          6,
+          3
+        ]
+      },
+      {
+        "at": 6.3295,
+        "w": 6.5,
+        "sill": 11.45,
+        "head": 14.7,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          6,
+          3
+        ]
+      }
+    ],
+    "inside": "+#d6cec2"
+  },
+  "position": [
+    149.05,
+    70.6,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-truss",
+  "attribute": "roof.steel",
+  "value": "steel lattice girders above the ceiling carry the sagging beams",
+  "valid_from": 1913,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "library_leaflet",
+    "wiki_hall",
+    "wiki_beams"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

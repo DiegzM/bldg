@@ -1,0 +1,17 @@
+{
+  "id": "c-ground-river",
+  "attribute": "ground.river_bank",
+  "value": "foot of the river wall 8.7 m below the terrace, falling on to the river",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wp_koch_table",
+    "va_section",
+    "flood_2023"
+  ],
+  "locator": null,
+  "method": "wall height from the table and the section; the slope beyond is left to the height data",
+  "derived_from": [],
+  "note": ""
+}

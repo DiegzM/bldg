@@ -1,0 +1,24 @@
+{
+  "id": "pragher_1956",
+  "url": "https://commons.wikimedia.org/wiki/File:Berlin-_West;_Reichstagsgeb%C3%A4ude_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._044676.jpeg",
+  "title": "West portico in snow, December 1956",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Two letters missing, windows bricked up, both crowned pinnacles standing, no Germania.",
+  "date": "1956-12",
+  "date_basis": "archive entry",
+  "author": "Willy Pragher",
+  "publisher": "Staatsarchiv Freiburg",
+  "view": {
+    "lat": 52.5186,
+    "lon": 13.3745,
+    "heading_deg": 90,
+    "shows": "west portico",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "b65d67650b6f6b264ca1c644336c22ed6703dde7dfecf8ce625132f132c4c9a2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

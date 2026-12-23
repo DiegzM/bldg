@@ -1,0 +1,16 @@
+{
+  "id": "c-apse",
+  "attribute": "apse.plan_m",
+  "value": "half-round inside, about 6.5 across; three-sided outside, reaching the porch columns at x 63.9",
+  "level": "documented",
+  "valid_from": 590,
+  "valid_to": 1835,
+  "sources": [
+    "penrose_pl3",
+    "dooge_1909"
+  ],
+  "locator": "plate 3, \"remains of great Christian church\"; D'Ooge p. 307",
+  "method": "scaled from the plate",
+  "derived_from": [],
+  "note": ""
+}

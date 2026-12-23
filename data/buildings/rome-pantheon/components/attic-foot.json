@@ -1,0 +1,72 @@
+{
+  "id": "attic-foot",
+  "name": "Plinth of the attic",
+  "generator": "panth_rings",
+  "params": {
+    "items": [
+      {
+        "r": 21.78,
+        "z": 13.1,
+        "h": 1.75,
+        "d": 0.1,
+        "kind": "band",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "from": 11.195434535225262,
+        "to": 166.81867985333204
+      },
+      {
+        "r": 21.78,
+        "z": 13.1,
+        "h": 1.75,
+        "d": 0.1,
+        "kind": "band",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "from": 193.18132014666796,
+        "to": 348.8045654647747
+      },
+      {
+        "r": 21.78,
+        "z": 14.85,
+        "h": 0.25,
+        "d": 0.2,
+        "kind": "plain",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "from": 11.195434535225262,
+        "to": 166.81867985333204
+      },
+      {
+        "r": 21.78,
+        "z": 14.85,
+        "h": 0.25,
+        "d": 0.2,
+        "kind": "plain",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "from": 193.18132014666796,
+        "to": 348.8045654647747
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-inner-levels",
+    "c-color-white-marble"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

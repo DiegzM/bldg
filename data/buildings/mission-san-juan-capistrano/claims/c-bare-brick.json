@@ -1,0 +1,17 @@
+{
+  "id": "c-bare-brick",
+  "attribute": "bell_wall.condition",
+  "value": "The plaster of the bell wall and false front came off in 1921-1936 and the brick is bare today.",
+  "level": "bracketed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1d_3",
+    "bell_wall_2018",
+    "plaza_church_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "White in 1907 and about 1921; 1930 is a chosen middle year."
+}

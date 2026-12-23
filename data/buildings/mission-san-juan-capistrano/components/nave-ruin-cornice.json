@@ -1,0 +1,48 @@
+{
+  "id": "nave-ruin-cornice",
+  "name": "Cornice of the last nave bay",
+  "generator": "inner_cornice",
+  "params": {
+    "top": 7.88,
+    "runs": [
+      [
+        [
+          8.63,
+          28.8
+        ],
+        [
+          8.63,
+          36.1
+        ]
+      ],
+      [
+        [
+          0.27,
+          36.1
+        ],
+        [
+          0.27,
+          33.45
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1812,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-nave-ruin",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

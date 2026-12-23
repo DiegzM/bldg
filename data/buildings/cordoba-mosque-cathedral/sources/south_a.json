@@ -1,0 +1,24 @@
+{
+  "id": "south_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Calle_Corregidor_Luis_de_la_Cerda,_C%C3%B3rdoba,_21_July_2016.JPG",
+  "title": "South street, looking west, 2016",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Tall buttresses, sloped foot, San Clemente balcony, blind frames and merlons of the south wall.",
+  "date": "2016-07-21",
+  "date_basis": "file page",
+  "author": "Kolforn",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878548,
+    "lon": -4.778478,
+    "heading_deg": 242.6,
+    "shows": "south wall from its east end",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "0f35269175dff6a8b0ad451b3ca528b04cdac50d998678a7a9765d34ff6524de",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

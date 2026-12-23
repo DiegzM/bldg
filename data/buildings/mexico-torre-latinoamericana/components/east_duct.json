@@ -1,0 +1,28 @@
+{
+  "id": "east_duct",
+  "name": "Sheet-metal duct in the recess",
+  "generator": "air_duct",
+  "params": {
+    "x0": 31.02,
+    "y0": 14.82,
+    "x1": 33.5,
+    "y1": 19.08,
+    "z0": 8.4,
+    "z1": 22.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": 2003,
+  "color": {
+    "claim": "c-duct-color"
+  },
+  "claims": [
+    "c-duct",
+    "c-east-year",
+    "c-duct-color"
+  ]
+}

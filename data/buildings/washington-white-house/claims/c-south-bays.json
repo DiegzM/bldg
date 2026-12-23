@@ -1,0 +1,17 @@
+{
+  "id": "c-south-bays",
+  "attribute": "front.south",
+  "value": "eleven bays between pilasters with a round bow of three bays in the middle, radius 4.84 m",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_first_plan",
+    "habs_south_portico",
+    "habs_south_east"
+  ],
+  "locator": "plan and elevations; radius from a circle through the plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "loc_nave_1890",
+  "url": "https://www.loc.gov/item/2001698530/",
+  "title": "Color print: nave in about 1890",
+  "kind": "photo",
+  "note": "Nave with gilt ring lamps, chairs with straw seats and pulpit.",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.85318,
+    "lon": 2.34932,
+    "heading_deg": 115,
+    "shows": "nave looking east",
+    "approximate": true,
+    "model": {
+      "at": [
+        19.828,
+        0.854,
+        2.611
+      ],
+      "look": [
+        70.402,
+        0.477,
+        2.611
+      ],
+      "fov": 56.892,
+      "shift": [
+        0.0,
+        0.0958
+      ],
+      "size_px": [
+        770,
+        1024
+      ],
+      "residual_px": 1.9,
+      "quality": "good"
+    }
+  },
+  "date": "1889/1900",
+  "date_basis": "date given by the library",
+  "publisher": "Library of Congress",
+  "author": "Detroit Photographic / Photoglob"
+}

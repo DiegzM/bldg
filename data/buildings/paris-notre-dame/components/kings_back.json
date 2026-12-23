@@ -1,0 +1,55 @@
+{
+  "id": "kings_back",
+  "name": "Shaded wall behind the kings",
+  "generator": "ndame_slabs",
+  "params": {
+    "items": [
+      {
+        "pts": [
+          [
+            1.15,
+            -20.9,
+            20.221
+          ],
+          [
+            1.19,
+            -20.9,
+            20.221
+          ],
+          [
+            1.19,
+            22.2,
+            20.221
+          ],
+          [
+            1.15,
+            22.2,
+            20.221
+          ]
+        ],
+        "t": 4.38
+      }
+    ],
+    "mat": "#a3977f"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ],
+  "note": "The tone stands for soot and shade at the back of the gallery."
+}

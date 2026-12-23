@@ -1,0 +1,54 @@
+{
+ "id": "roof-inner-south-1945",
+ "name": "Holed roof, inner south",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    19.6,
+    -14.85
+   ],
+   [
+    25.1,
+    -14.85
+   ],
+   [
+    25.1,
+    15.25
+   ],
+   [
+    19.6,
+    15.25
+   ]
+  ],
+  "z": 26.3,
+  "thick": 0.5,
+  "holes": [],
+  "under": "+#d8d0bf",
+  "edge": "#3a3430"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1945,
+ "valid_to": 1961,
+ "claims": [
+  "c-roofs-1894",
+  "c-damage-1945",
+  "c-battle-1945",
+  "c-rebuilt-1960s",
+  "c-finish-roof",
+  "c-color-roof"
+ ],
+ "replaces": "roof-inner-south",
+ "finish": {
+  "claim": "c-finish-roof"
+ },
+ "color": {
+  "claim": "c-color-roof"
+ },
+ "note": ""
+}

@@ -1,0 +1,66 @@
+{
+ "id": "heads-second-south-east",
+ "name": "Second floor frames, south-east",
+ "generator": "wh_heads",
+ "params": {
+  "a": [
+   30.174,
+   0
+  ],
+  "b": [
+   51.24,
+   0
+  ],
+  "openings": [
+   {
+    "at": 2.046,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 6.116,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 10.246,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 14.416,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   },
+   {
+    "at": 18.396,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72
+   }
+  ],
+  "frame": 0.24,
+  "proud": 0.06,
+  "ledge": 0.18,
+  "consoles": 0.01
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-south-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "panorama_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_Interior_360_Degree_Panorama.jpg",
+  "title": "Inside, full circle, 2008",
+  "kind": "photo",
+  "note": "Every recess and shrine in one strip from the door round to the door.",
+  "date": "2008-05-29",
+  "date_basis": "date on the page",
+  "author": "MarcusObal",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "69324a7b1652f1d92600889a46dbdcae99159f26c3629af69ff328a223ad4c63",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89855,
+    "lon": 12.47683,
+    "heading_deg": 0,
+    "shows": "inside: all round",
+    "approximate": true
+  }
+}

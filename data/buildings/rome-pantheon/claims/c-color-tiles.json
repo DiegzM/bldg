@@ -1,0 +1,16 @@
+{
+  "id": "c-color-tiles",
+  "attribute": "color.porch_roof",
+  "value": "#8a7460",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "dome_east_2026",
+    "porch_side_2005"
+  ],
+  "locator": null,
+  "method": "porch roof tiles #3f3a34 at dusk, lightened by the same step as the brick beside them (#534842 for #8f7260), then toned toward the gray-brown seen",
+  "derived_from": [],
+  "note": ""
+}

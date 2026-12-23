@@ -1,0 +1,76 @@
+{
+  "id": "court_wall",
+  "name": "Retaining wall between the two courts",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        47.6,
+        -20.9
+      ],
+      [
+        48.1,
+        -12.0
+      ],
+      [
+        48.3,
+        -7.2
+      ],
+      [
+        52.0,
+        -3.1
+      ],
+      [
+        51.8,
+        1.4
+      ],
+      [
+        48.9,
+        4.1
+      ],
+      [
+        48.5,
+        7.6
+      ]
+    ],
+    "closed": false,
+    "z0": -10,
+    "z1": 0.0,
+    "rows": [
+      {
+        "side": 3,
+        "z": -7.2,
+        "h": 2.9,
+        "w": 1.5,
+        "at": [
+          2.25
+        ],
+        "fill": "blind",
+        "deep": 0.3,
+        "frame": [
+          0.3,
+          0.1
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-foot"
+  },
+  "claims": [
+    "c-courts",
+    "c-levels",
+    "c-keep-foundation",
+    "c-fin-limestone",
+    "c-col-foot"
+  ]
+}

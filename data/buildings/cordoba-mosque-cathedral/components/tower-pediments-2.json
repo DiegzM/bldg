@@ -1,0 +1,34 @@
+{
+  "id": "tower-pediments-2",
+  "name": "Bell tower, pediments over the clock storey, east and west",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "width": 3.56,
+    "length": 5.88,
+    "rise": 0.98,
+    "eave": 0.0,
+    "z": 46.05,
+    "edge": 0,
+    "ridge": 0.05,
+    "gable": "+#bfa673"
+  },
+  "position": [
+    -9.74,
+    58.13,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1617,
+  "valid_to": null,
+  "claims": [
+    "c-tower",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

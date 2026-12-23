@@ -1,0 +1,15 @@
+{
+  "id": "c-col-gold",
+  "attribute": "color.gold mosaic and gilding",
+  "value": "#c79a2e",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": "tone of gold mosaic in photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-clock-bulbs",
+  "attribute": "clock.bulbs",
+  "value": "digits of light bulbs between floors 38 and 40",
+  "level": "documented",
+  "valid_from": 1975,
+  "valid_to": 1987,
+  "sources": [
+    "commons_alameda_1986",
+    "ttu_general_view",
+    "nmas_clock_2026"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Lit in July 1986, switched off later in that decade; the end year is guessed"
+}

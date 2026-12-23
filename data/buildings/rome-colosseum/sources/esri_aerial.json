@@ -1,0 +1,24 @@
+{
+  "id": "esri_aerial",
+  "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+  "title": "Esri World Imagery: satellite picture of the Colosseum",
+  "kind": "photo",
+  "note": "Seen steeply from the south: both walls, the seats, the platform, and the new travertine paving on the south side with the excavated strip.",
+  "date": "2025/2026",
+  "date_basis": "shows the southern paving that was laid 2024 to February 2026",
+  "publisher": "Esri",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "needs_browser",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8902,
+    "lon": 12.4922,
+    "heading_deg": 0,
+    "shows": "whole building from above",
+    "approximate": true
+  }
+}

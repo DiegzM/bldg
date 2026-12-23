@@ -1,0 +1,17 @@
+{
+  "id": "c-truman-balcony-size",
+  "attribute": "balcony",
+  "value": "second-floor balcony behind the columns, floor at about 10.2 m, iron rail",
+  "valid_from": 1948,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_west_south",
+    "habs_south_east",
+    "habs_south_portico"
+  ],
+  "locator": "elevations and the dashed section on sheet 26",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,40 @@
+{
+ "id": "crypt-vault",
+ "name": "Vault of the lower tomb chamber and its stair",
+ "generator": "tajm_tunnel",
+ "params": {
+  "parts": [
+   {
+    "y0": -4,
+    "y1": 4,
+    "w": 5.5,
+    "z0": 4.19,
+    "spring": 4.2,
+    "apex": 5.2,
+    "ends": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-crypt",
+  "c-years-platform",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

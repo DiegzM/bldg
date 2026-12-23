@@ -1,0 +1,16 @@
+{
+  "id": "c-germania",
+  "attribute": "sculpture.west_block",
+  "value": "a large metal group (Germania on horseback) on the west block behind the pediment",
+  "valid_from": null,
+  "valid_to": 1954,
+  "level": "documented",
+  "sources": [
+    "iwm_ruin_1945",
+    "academy_nw_1895"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "A plain stand-in. The photograph of 1956 no longer shows it."
+}

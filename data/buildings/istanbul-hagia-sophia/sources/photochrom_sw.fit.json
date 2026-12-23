@@ -1,0 +1,204 @@
+{
+  "source": "photochrom_sw",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg/1280px-Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg",
+  "size_px": [
+    1280,
+    932
+  ],
+  "points": [
+    {
+      "px": [
+        668,
+        186
+      ],
+      "at": [
+        -0.25,
+        -0.54,
+        62.78
+      ],
+      "what": "finial tip"
+    },
+    {
+      "px": [
+        328,
+        115
+      ],
+      "at": [
+        -53.13,
+        -37.26,
+        50.44
+      ],
+      "what": "SW balcony"
+    },
+    {
+      "px": [
+        328,
+        358
+      ],
+      "at": [
+        -53.04,
+        -36.67,
+        30.82
+      ],
+      "what": "SW ring"
+    },
+    {
+      "px": [
+        135,
+        120
+      ],
+      "at": [
+        -52.83,
+        35.2,
+        71.29
+      ],
+      "what": "NW tip"
+    },
+    {
+      "px": [
+        136,
+        222
+      ],
+      "at": [
+        -53.04,
+        32.91,
+        59.08
+      ],
+      "what": "NW cone foot"
+    },
+    {
+      "px": [
+        136,
+        294
+      ],
+      "at": [
+        -53.13,
+        31.92,
+        51.01
+      ],
+      "what": "NW balcony"
+    },
+    {
+      "px": [
+        856,
+        266
+      ],
+      "at": [
+        52.94,
+        37.65,
+        71.21
+      ],
+      "what": "NE tip"
+    },
+    {
+      "px": [
+        1185,
+        135
+      ],
+      "at": [
+        44.99,
+        -34.01,
+        68.08
+      ],
+      "what": "SE tip"
+    },
+    {
+      "px": [
+        1185,
+        238
+      ],
+      "at": [
+        43.37,
+        -35.65,
+        54.14
+      ],
+      "what": "SE cone foot"
+    },
+    {
+      "px": [
+        1184,
+        300
+      ],
+      "at": [
+        42.67,
+        -36.36,
+        47.55
+      ],
+      "what": "SE balcony"
+    },
+    {
+      "px": [
+        728,
+        292
+      ],
+      "at": [
+        -15.11,
+        -36.54,
+        41.01
+      ],
+      "what": "tower SW crown"
+    },
+    {
+      "px": [
+        980,
+        334
+      ],
+      "at": [
+        14.49,
+        -36.48,
+        41.03
+      ],
+      "what": "tower SE crown"
+    },
+    {
+      "px": [
+        695,
+        345
+      ],
+      "at": [
+        -18.65,
+        -36.55,
+        36.03
+      ],
+      "what": "tower SW west shoulder"
+    },
+    {
+      "px": [
+        1006,
+        387
+      ],
+      "at": [
+        18.03,
+        -36.47,
+        36.05
+      ],
+      "what": "tower SE east shoulder"
+    },
+    {
+      "px": [
+        410,
+        384
+      ],
+      "at": [
+        -36.45,
+        -11.85,
+        34.65
+      ],
+      "what": "stair turret S"
+    },
+    {
+      "px": [
+        610,
+        320
+      ],
+      "at": [
+        -19.92,
+        -21.96,
+        41.42
+      ],
+      "what": "dome block SW corner"
+    }
+  ],
+  "year": 1897,
+  "note": "Points on the axis of a minaret or turret, or in a window, are moved toward the camera along the line of sight."
+}

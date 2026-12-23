@@ -1,0 +1,52 @@
+{
+  "id": "s4b-platform-steps",
+  "name": "Stage IVb, steps of the low platform",
+  "generator": "tmay_stairs",
+  "params": {
+    "body": {
+      "base": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z0": 0,
+      "tiers": [],
+      "stairs": {
+        "x0": -37.45,
+        "x1": -36.45,
+        "z0": -3.6,
+        "z1": -2.5,
+        "n": 4,
+        "foot": 1.2,
+        "flights": [
+          [
+            -18.495,
+            15.395
+          ]
+        ]
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "claims": [
+    "c-stage4b-date",
+    "c-plan-4",
+    "c-heights",
+    "c-plan-4b",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "valid_to": 1522
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-outer-coat",
+  "attribute": "rotunda.outer_coating",
+  "value": "the brick of the drum and the block was coated in light plaster and stucco in Roman times, the lowest zone of the block faced with marble; the coating later fell off and bared the brick",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": 800,
+  "sources": [
+    "wiki_it",
+    "wiki_en",
+    "northeast_2022"
+  ],
+  "locator": null,
+  "method": "the Italian article says the coating existed and is lost; no source gives the year, so its end is set to about 800, after the metal was stripped",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-quoins",
+  "attribute": "color.quoins",
+  "value": "#8f938f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "highsmith_north"
+  ],
+  "locator": null,
+  "method": "quoin strip reads #81878c",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-col-inlay-red",
+  "attribute": "color.inlay_red",
+  "value": "#9a4a36",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spandrel_2015"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: flowers in the great spandrel",
+  "derived_from": [],
+  "note": ""
+}

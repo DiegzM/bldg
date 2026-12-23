@@ -1,0 +1,45 @@
+{
+ "id": "mills-east-inner-door-1",
+ "name": "Mills row east, inner part, door 1",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   42.076,
+   13.564
+  ],
+  "b": [
+   32.606,
+   13.564
+  ],
+  "at": 6.9,
+  "w": 1.0,
+  "sill": 0.3,
+  "head": 3.49,
+  "deep": 0.1,
+  "frame": 0.08,
+  "transom": 0.55,
+  "leaves": 1,
+  "panels": [
+   0.3,
+   0.42,
+   0.28
+  ],
+  "leaf": "#3c4a40"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ticket-hall-roof",
+  "name": "Ticket hall roof",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -0.15,
+          -0.15,
+          0,
+          3.85,
+          8.75,
+          0.18
+        ]
+      },
+      {
+        "box": [
+          3.72,
+          2.0,
+          -0.6,
+          9.5,
+          6.0,
+          -0.45
+        ],
+        "mat": "#64645f"
+      }
+    ]
+  },
+  "position": [
+    -53.15,
+    -1.9,
+    3.29
+  ],
+  "valid_from": 2012,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-store",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

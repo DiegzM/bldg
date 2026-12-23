@@ -1,0 +1,15 @@
+{
+  "id": "c-color-flat",
+  "attribute": "color.flat",
+  "value": "#8f8e8a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nodome_1964"
+  ],
+  "locator": null,
+  "method": "Grey roofing.",
+  "derived_from": [],
+  "note": ""
+}

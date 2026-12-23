@@ -1,0 +1,17 @@
+{
+  "id": "c-steps",
+  "attribute": "stairs.west",
+  "value": "curved carriage ramp rising to 2.6 m, a wide lower flight in front and a stair of the portico's width up to 6 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "kick_plan_main",
+    "dgm_2025",
+    "academy_nw_1895"
+  ],
+  "locator": null,
+  "method": "Plan from 1898, ramp height from the terrain model, portico floor from the main floor level.",
+  "derived_from": [],
+  "note": ""
+}

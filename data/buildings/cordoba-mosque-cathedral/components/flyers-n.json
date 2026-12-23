@@ -1,0 +1,46 @@
+{
+  "id": "flyers-n",
+  "name": "Buttress piers of the choir, north",
+  "generator": "mqc_spurs",
+  "params": {
+    "xs": [
+      3.7,
+      -4.2,
+      -11.2,
+      -17.9
+    ],
+    "w": 1.35,
+    "pier": 2.0,
+    "y1": 12.38,
+    "z0": -0.3,
+    "top": 19.3,
+    "foot": 9.0,
+    "dip": 15.5,
+    "wall": 18.6,
+    "strip": [
+      0.5,
+      25.6
+    ]
+  },
+  "position": [
+    0,
+    -27.6,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

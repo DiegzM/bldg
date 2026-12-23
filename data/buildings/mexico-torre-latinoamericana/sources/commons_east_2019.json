@@ -1,0 +1,25 @@
+{
+  "id": "commons_east_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:Torre_Latinoamericana,_Mexico_City_2019-10-03.jpg",
+  "title": "Commons: the tower from the east, October 2019",
+  "kind": "photo",
+  "note": "East side and crown with the LED frame.",
+  "date": "2019-10-03",
+  "date_basis": "date taken, on the file page",
+  "author": "Alexey Komarov",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e812d84b885fa73bb09816187a3f08c66d7336d1ecf567d9099fbd9862cfc45c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433889,
+    "lon": -99.139066,
+    "heading_deg": 270,
+    "shows": "east side",
+    "approximate": true
+  }
+}

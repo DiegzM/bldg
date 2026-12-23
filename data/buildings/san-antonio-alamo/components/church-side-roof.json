@@ -1,0 +1,73 @@
+{
+  "id": "church-side-roof",
+  "name": "Lean-to roof over the side rooms",
+  "generator": "ala_earth",
+  "params": {
+    "rings": [
+      {
+        "low": [
+          [
+            5.0,
+            14.45,
+            7.004
+          ],
+          [
+            18.74,
+            14.45,
+            7.004
+          ],
+          [
+            18.74,
+            22.2,
+            6.423
+          ],
+          [
+            5.0,
+            23.2,
+            6.348
+          ]
+        ],
+        "top": [
+          [
+            5.0,
+            14.45,
+            7.124
+          ],
+          [
+            18.74,
+            14.45,
+            7.124
+          ],
+          [
+            18.74,
+            22.2,
+            6.543
+          ],
+          [
+            5.0,
+            23.2,
+            6.468
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-roof-1850"
+  },
+  "color": {
+    "claim": "color-roof-1850"
+  },
+  "claims": [
+    "c-church-roof-1850",
+    "finish-roof-1850",
+    "color-roof-1850"
+  ]
+}

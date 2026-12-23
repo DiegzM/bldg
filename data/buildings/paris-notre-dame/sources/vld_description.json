@@ -1,0 +1,18 @@
+{
+  "id": "vld_description",
+  "url": "https://fr.wikisource.org/wiki/Description_de_Notre-Dame,_cath%C3%A9drale_de_Paris/Int%C3%A9rieur_de_l%E2%80%99%C3%A9glise",
+  "title": "Guilhermy and Viollet-le-Duc: the inside described",
+  "kind": "text",
+  "note": "Counts of bays, columns and chapels, the organ loft over the first bay, the choir stalls and paintings of the 1700s.",
+  "archive_url": null,
+  "sha256": "3222dc5d197927d25406db411f1757a707e0a8e9b60beb243553acdc1f01d6fa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1856",
+  "date_basis": "publication year of the guide",
+  "author": "F. de Guilhermy and E. Viollet-le-Duc",
+  "publisher": "Wikisource"
+}

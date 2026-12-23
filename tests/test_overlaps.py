@@ -59,6 +59,14 @@ class Overlaps(unittest.TestCase):
     def test_five_mm_proud_passes(self):
         self.assertEqual(self.found(("wall", 1900, None, [("stucco", front(0))]), ("panel", 1900, None, [("tile", front(-0.005, 0.5, 1.5, 0.5, 1.5))])), [])
 
+    def test_tilted_faces_far_from_the_origin_are_measured_where_they_overlap(self):
+        # planes 0.05 degree apart: 40 mm between them at x = 1000, though equally far from the origin
+        def leaning(slope, lift=0.0, x0=1000.0):
+            return [(x0, slope * x0 + lift, 0.0), (x0 + 2, slope * (x0 + 2) + lift, 0.0), (x0 + 2, slope * (x0 + 2) + lift, 2.0), (x0, slope * x0 + lift, 2.0)]
+        self.assertEqual(self.found(("roof", 1900, None, [("tile", leaning(0))]), ("rib", 1900, None, [("wood", leaning(0.00004))])), [])
+        hits = self.found(("roof", 1900, None, [("tile", leaning(0))]), ("rib", 1900, None, [("wood", leaning(0.000001))]))  # 1 mm there
+        self.assertEqual(len(hits), 1)
+
     def test_same_material_passes(self):
         self.assertEqual(self.found(("a", 1900, None, [("stucco", front(0))]), ("b", 1900, None, [("stucco", front(0, 1, 3))])), [])
 

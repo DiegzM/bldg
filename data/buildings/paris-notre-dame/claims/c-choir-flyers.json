@@ -1,0 +1,17 @@
+{
+  "id": "c-choir-flyers",
+  "attribute": "choir.flying_buttresses",
+  "value": "thin leaps of about 15 m with pinnacles on the outer piers",
+  "level": "documented",
+  "valid_from": 1330,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia",
+    "en_wikipedia",
+    "mono_apse_section"
+  ],
+  "locator": "section on Jean Ravy",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

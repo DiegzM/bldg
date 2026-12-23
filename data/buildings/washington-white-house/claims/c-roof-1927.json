@@ -1,0 +1,15 @@
+{
+  "id": "c-roof-1927",
+  "attribute": "roof.third_floor",
+  "value": "full third floor behind the parapet, steel and concrete roof, sunroom on the south",
+  "valid_from": 1927,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "whha_1900s"
+  ],
+  "locator": "text on 1927",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

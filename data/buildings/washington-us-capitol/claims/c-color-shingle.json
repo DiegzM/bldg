@@ -1,0 +1,15 @@
+{
+  "id": "c-color-shingle",
+  "attribute": "color.roofs_shingle",
+  "value": "#8a8378",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_01"
+  ],
+  "locator": null,
+  "method": "Painted and sanded wooden shingles.",
+  "derived_from": [],
+  "note": ""
+}

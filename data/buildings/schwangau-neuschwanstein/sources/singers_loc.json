@@ -1,0 +1,24 @@
+{
+  "id": "singers_loc",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_singer's_hall_00185u.jpg",
+  "title": "Photochrom: Singers' Hall looking to the stage",
+  "kind": "photo",
+  "note": "Stage arcade, coffered ceiling, chandeliers, benches.",
+  "date": "1886/1900",
+  "date_basis": "photograph of 1886 by Josef Albert, print of the 1890s (file page)",
+  "author": "Josef Albert",
+  "publisher": "Library of Congress, via Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5574,
+    "lon": 10.7492,
+    "heading_deg": 247,
+    "shows": "Singers' Hall looking west",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "b448662299fcf8552e997f42bd1ab36cfe23fd49d1eeff73083bdfac8ebda7eb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

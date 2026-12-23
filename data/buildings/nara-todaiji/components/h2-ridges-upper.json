@@ -1,0 +1,60 @@
+{
+  "id": "h2-ridges-upper",
+  "name": "Ridges of the upper roof",
+  "generator": "ndj_ridges",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        52.46,
+        34.64
+      ],
+      "top": [
+        13.6,
+        0
+      ],
+      "z": [
+        22.4,
+        46.5
+      ],
+      "sag": 0.12,
+      "corner": [
+        0.4,
+        10,
+        2.2
+      ],
+      "out": 0.2
+    },
+    "main": [
+      1.1,
+      1.15,
+      0.1
+    ],
+    "hip": [
+      0.7,
+      0.62,
+      0.9,
+      7
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1195,
+  "valid_to": 1567,
+  "claims": [
+    "c-look-2",
+    "c-levels-2",
+    "c-eaves-2",
+    "c-years-2",
+    "c-color-tiles"
+  ],
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

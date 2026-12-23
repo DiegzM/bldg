@@ -1,0 +1,68 @@
+{
+ "id": "terrace-margin",
+ "name": "Pale stone margin round the plinth",
+ "generator": "tajm_boxes",
+ "params": {
+  "boxes": [
+   [
+    -55.5,
+    -55.2,
+    -0.1,
+    55.5,
+    -47,
+    0.012,
+    "wall",
+    "bsewn"
+   ],
+   [
+    -55.5,
+    47,
+    -0.1,
+    55.5,
+    55.5,
+    0.012,
+    "wall",
+    "bsewn"
+   ],
+   [
+    -55.5,
+    -47,
+    -0.1,
+    -47,
+    47,
+    0.012,
+    "wall",
+    "bsewn"
+   ],
+   [
+    47,
+    -47,
+    -0.1,
+    55.5,
+    47,
+    0.012,
+    "wall",
+    "bsewn"
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-fin-paving",
+  "c-col-paving"
+ ],
+ "finish": {
+  "claim": "c-fin-paving"
+ },
+ "color": {
+  "claim": "c-col-paving"
+ }
+}

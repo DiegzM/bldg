@@ -1,0 +1,18 @@
+{
+  "id": "lidar_3dep",
+  "url": "https://epqs.nationalmap.gov/v1/json?x=-98.486254&y=29.425815&units=Meters&wkid=4326&includeDate=true",
+  "title": "USGS lidar: ground at the church front",
+  "kind": "record",
+  "note": "1 m bare earth, flown February 2017; read at 13 points round the buildings",
+  "date": "2017-02-02",
+  "date_basis": "acquisition date in the answer",
+  "author": "U.S. Geological Survey",
+  "publisher": "USGS",
+  "archive_url": null,
+  "sha256": "662e566d6375ce89c621f1574f5ba324690c8a051375f1c6dc4e786bd491a7ae",
+  "content_type": "application/json",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

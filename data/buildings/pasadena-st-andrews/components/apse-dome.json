@@ -1,0 +1,36 @@
+{
+  "id": "apse-dome",
+  "name": "Half dome over the altar",
+  "generator": "half_dome",
+  "params": {
+    "center": [
+      0.02,
+      7.75
+    ],
+    "radii": [
+      5.12,
+      5.52
+    ],
+    "spring": 11.69,
+    "rise": 5.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-built",
+    "c-apse-size",
+    "c-finish-inside",
+    "c-color-inside"
+  ]
+}

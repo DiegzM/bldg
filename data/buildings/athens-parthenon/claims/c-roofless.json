@@ -1,0 +1,17 @@
+{
+  "id": "c-roofless",
+  "attribute": "naos.roofless",
+  "value": "open to the sky from the fire to the repair, and again since the explosion of 1687",
+  "level": "inferred",
+  "valid_from": 267,
+  "valid_to": null,
+  "sources": [
+    "wp_church",
+    "ysma_leaflet",
+    "wp_parthenon"
+  ],
+  "locator": null,
+  "method": "the roof fell in the fire and in 1687; how long the first gap lasted is not known, so 267-360 is the widest reading",
+  "derived_from": [],
+  "note": ""
+}

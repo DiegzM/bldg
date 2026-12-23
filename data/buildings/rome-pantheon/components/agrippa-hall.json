@@ -1,0 +1,55 @@
+{
+  "id": "agrippa-hall",
+  "name": "Hall of Agrippa's temple",
+  "generator": "panth_blocks",
+  "params": {
+    "items": [
+      [
+        -20.9,
+        28.4,
+        2.24,
+        20.9,
+        42.0,
+        15.76,
+        null
+      ],
+      [
+        -2.4,
+        41.9,
+        2.2,
+        2.4,
+        42.12,
+        9.4,
+        "#4a4a3c"
+      ],
+      [
+        -2.9,
+        41.95,
+        2.21,
+        2.9,
+        42.08,
+        9.9,
+        "#d0c9bc"
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -25,
+  "valid_to": 110,
+  "claims": [
+    "c-agrippa-years",
+    "c-agrippa-above",
+    "c-finish-ashlar",
+    "c-color-white-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-ashlar"
+  },
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

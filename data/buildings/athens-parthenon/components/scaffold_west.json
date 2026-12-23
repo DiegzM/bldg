@@ -1,0 +1,23 @@
+{
+  "id": "scaffold_west",
+  "name": "Scaffold on the west front",
+  "generator": "parth_scaffold",
+  "params": {
+    "x0": -3.3,
+    "y0": 4.0,
+    "x1": -1.75,
+    "y1": 31.2,
+    "z0": 0,
+    "z1": 18.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2020,
+  "valid_to": 2023,
+  "claims": [
+    "c-restoration-works"
+  ]
+}

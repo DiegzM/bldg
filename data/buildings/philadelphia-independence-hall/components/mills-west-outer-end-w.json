@@ -1,0 +1,52 @@
+{
+ "id": "mills-west-outer-end-w",
+ "name": "Mills row west, outer part, end wall",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   -25.0,
+   13.164
+  ],
+  "b": [
+   -25.0,
+   0.4
+  ],
+  "z0": 0,
+  "z1": 11.75,
+  "t": 0.4,
+  "top": [
+   [
+    0,
+    9.42
+   ],
+   [
+    6.382,
+    11.71
+   ],
+   [
+    12.764,
+    9.42
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

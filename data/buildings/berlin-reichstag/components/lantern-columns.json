@@ -1,0 +1,50 @@
+{
+ "id": "lantern-columns",
+ "name": "Corner columns of the lantern",
+ "generator": "brt_columns",
+ "params": {
+  "at": [
+   [
+    -3.35,
+    -3.35
+   ],
+   [
+    -3.35,
+    3.35
+   ],
+   [
+    3.35,
+    -3.35
+   ],
+   [
+    3.35,
+    3.35
+   ]
+  ],
+  "z0": 58.65,
+  "z1": 63.6,
+  "radius": 0.27,
+  "order": "doric",
+  "sides": 8,
+  "block": 1.2
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-lantern-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

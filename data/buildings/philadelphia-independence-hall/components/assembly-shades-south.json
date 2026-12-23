@@ -1,0 +1,49 @@
+{
+ "id": "assembly-shades-south",
+ "name": "Window shades, south",
+ "generator": "ihall_shades",
+ "params": {
+  "a": [
+   31.43,
+   0.66
+  ],
+  "b": [
+   19.75,
+   0.66
+  ],
+  "openings": [
+   {
+    "at": 8.47,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 4.96,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   },
+   {
+    "at": 1.45,
+    "w": 1.9,
+    "sill": 1.95,
+    "head": 5.0
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1965,
+ "valid_to": null,
+ "claims": [
+  "c-window-shades",
+  "c-color-shade"
+ ],
+ "color": {
+  "claim": "c-color-shade"
+ }
+}

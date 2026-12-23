@@ -1,0 +1,100 @@
+{
+  "id": "store-wing-front",
+  "name": "Store: shop fronts of the wing",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          10.62,
+          -0.2
+        ],
+        "b": [
+          16.830000000000002,
+          -0.2
+        ],
+        "t": 0.16,
+        "z0": -0.6,
+        "top": 3.2,
+        "openings": [
+          {
+            "at": 1.6,
+            "w": 1.2,
+            "sill": 0.1,
+            "head": 2.7,
+            "fill": "door",
+            "set": 0.05
+          },
+          {
+            "at": 4.0,
+            "w": 1.8,
+            "sill": 0.8,
+            "head": 2.6,
+            "fill": "boards",
+            "set": 0.05
+          },
+          {
+            "at": 5.5,
+            "w": 1.0,
+            "sill": 0.1,
+            "head": 2.7,
+            "fill": "door",
+            "set": 0.05
+          }
+        ]
+      },
+      {
+        "a": [
+          20.07,
+          -0.2
+        ],
+        "b": [
+          31.9,
+          -0.2
+        ],
+        "t": 0.16,
+        "z0": -0.6,
+        "top": 3.2,
+        "openings": [
+          {
+            "at": 1.6,
+            "w": 1.2,
+            "sill": 0.1,
+            "head": 2.7,
+            "fill": "door",
+            "set": 0.05
+          },
+          {
+            "at": 4.0,
+            "w": 1.8,
+            "sill": 0.8,
+            "head": 2.6,
+            "fill": "boards",
+            "set": 0.05
+          }
+        ]
+      }
+    ],
+    "dress": true
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-store-wing",
+    "c-store-gone",
+    "finish-wood",
+    "color-store"
+  ]
+}

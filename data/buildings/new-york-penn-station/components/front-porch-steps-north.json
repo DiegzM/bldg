@@ -1,0 +1,35 @@
+{
+  "id": "front-porch-steps-north",
+  "name": "Colonnade steps, north",
+  "generator": "pnyc_steps",
+  "params": {
+    "width": 29.88,
+    "z0": -0.73,
+    "z1": 0.94,
+    "n": 10,
+    "go": 0.3
+  },
+  "position": [
+    233.21,
+    94.25,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-levels",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

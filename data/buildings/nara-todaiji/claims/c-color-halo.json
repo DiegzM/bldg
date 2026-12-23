@@ -1,0 +1,15 @@
+{
+  "id": "c-color-halo",
+  "attribute": "color.halo",
+  "value": "#b98a3a",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "buddha_front_2023"
+  ],
+  "locator": null,
+  "method": "judged against the photo; old gilding, partly lit",
+  "derived_from": [],
+  "note": ""
+}

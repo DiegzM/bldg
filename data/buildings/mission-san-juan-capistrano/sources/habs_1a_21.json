@@ -1,0 +1,25 @@
+{
+  "id": "habs_1a_21",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey,_June_1936_STONE_CHURCH,_SANCTUARY_and_WEST_TRANSEPT._-_Mission_San_Juan_Capistrano,_Stone_Church,_Olive_HABS_CAL,30-SAJUC,1A-21.tif",
+  "title": "HABS photo 1A-21: sanctuary and west transept",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f93b68b7e42a365d137d7b8066d4aef270b3868eaa887c1816f3d1a2e2439e46",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 325,
+    "shows": "west transept north wall, sacristy door, square window",
+    "approximate": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bower_platform",
+  "name": "Timber platform where the Bower was to stand",
+  "generator": "nsw_trestle",
+  "params": {
+    "plan": [
+      -3.2,
+      -20.5,
+      24,
+      -9.2
+    ],
+    "z": 0.8,
+    "feet": [
+      -20,
+      -32
+    ],
+    "bay": 4.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "valid_to": 1887,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-trestles",
+    "c-scaffold-years",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "main-south-wall-middle",
+ "name": "South front, wall to the tower",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   11.6,
+   0
+  ],
+  "b": [
+   20.96,
+   0
+  ],
+  "z0": 0,
+  "z1": 12.3,
+  "t": 0.62,
+  "openings": [
+   {
+    "at": 4.68,
+    "w": 2.0,
+    "sill": 0.76,
+    "head": 5.5,
+    "top": "round",
+    "floor": true
+   },
+   {
+    "at": 4.68,
+    "w": 1.7,
+    "sill": 7.23,
+    "head": 10.3,
+    "floor": true
+   }
+  ],
+  "inside": "#e6e1d3",
+  "reveal": "#e6e1d3"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-main-built",
+  "c-tower-brick",
+  "c-central-hall",
+  "c-stair-hall",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ },
+ "replaces": "main-south-wall-middle-first"
+}

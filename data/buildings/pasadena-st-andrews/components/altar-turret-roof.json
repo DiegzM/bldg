@@ -1,0 +1,35 @@
+{
+  "id": "altar-turret-roof",
+  "name": "Roof of the half-round turret",
+  "generator": "fan_roof",
+  "params": {
+    "center": [
+      -0.01,
+      -2.6
+    ],
+    "rx": 2.2,
+    "ry": 2.2,
+    "z": 9.0,
+    "top": 10.2,
+    "rays": 14
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-turret",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

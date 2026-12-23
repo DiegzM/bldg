@@ -1,0 +1,66 @@
+{
+ "id": "tower-belfry-columns-sw",
+ "name": "Tower upper half columns, south-west",
+ "generator": "brt_columns",
+ "params": {
+  "at": [
+   [
+    -1.65,
+    -7.65
+   ],
+   [
+    7.65,
+    -1.65
+   ],
+   [
+    -1.65,
+    7.65
+   ],
+   [
+    -7.65,
+    -1.65
+   ],
+   [
+    1.65,
+    -7.65
+   ],
+   [
+    7.65,
+    1.65
+   ],
+   [
+    1.65,
+    7.65
+   ],
+   [
+    -7.65,
+    1.65
+   ]
+  ],
+  "z0": 31.5,
+  "z1": 38.4,
+  "radius": 0.42,
+  "order": "doric",
+  "sides": 10,
+  "block": 0.8
+ },
+ "position": [
+  57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1892,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-order",
+  "c-built",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

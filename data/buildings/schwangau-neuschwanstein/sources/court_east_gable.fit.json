@@ -1,0 +1,98 @@
+{
+  "source": "court_east_gable",
+  "size_px": [
+    1280,
+    960
+  ],
+  "points": [
+    {
+      "px": [
+        633.0,
+        95.0
+      ],
+      "at": [
+        0.0,
+        0.0,
+        39.0
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        854.0,
+        205.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        34.2
+      ],
+      "what": "palas turret NE tip"
+    },
+    {
+      "px": [
+        405.0,
+        180.0
+      ],
+      "at": [
+        0.6,
+        -8.3,
+        34.2
+      ],
+      "what": "palas turret SE tip"
+    },
+    {
+      "px": [
+        875.0,
+        393.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        26.485
+      ],
+      "what": "palas turret NE crown"
+    },
+    {
+      "px": [
+        393.0,
+        372.0
+      ],
+      "at": [
+        0.6,
+        -8.3,
+        26.485
+      ],
+      "what": "palas turret SE crown"
+    },
+    {
+      "px": [
+        362.0,
+        850.0
+      ],
+      "at": [
+        0.6,
+        -8.3,
+        10.983
+      ],
+      "what": "palas turret SE foot"
+    },
+    {
+      "px": [
+        912.0,
+        857.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        10.983
+      ],
+      "what": "palas turret NE foot"
+    }
+  ],
+  "fov": [
+    33.5,
+    37
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Oberer_Schlosshof_Neuschwanstein.jpg/1280px-Oberer_Schlosshof_Neuschwanstein.jpg"
+}

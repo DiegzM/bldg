@@ -1,0 +1,16 @@
+{
+  "id": "c-clock-led-size",
+  "attribute": "clock.led_size_m",
+  "value": "17.8 wide, 3.9 high, from 125.9",
+  "level": "inferred",
+  "valid_from": 2017,
+  "valid_to": null,
+  "sources": [
+    "commons_south_drone_2024",
+    "commons_east_aerial_2016"
+  ],
+  "locator": null,
+  "method": "solved from three photos of 2011, 2016 and 2024 together (solves/outside.json), starting from the 1956 plans; two photos held back agree within a median 0.22 m",
+  "derived_from": [],
+  "note": "The frame was already up in December 2016"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "gatehouse-flat-roof",
+  "name": "Gatehouse, first flat roof",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          -0.06,
+          -0.06,
+          0,
+          4.76,
+          4.56,
+          0.16
+        ]
+      },
+      {
+        "box": [
+          -0.06,
+          -0.06,
+          0.15,
+          4.76,
+          0.14,
+          0.4
+        ]
+      },
+      {
+        "box": [
+          -0.06,
+          4.36,
+          0.15,
+          4.76,
+          4.56,
+          0.4
+        ]
+      },
+      {
+        "box": [
+          -0.06,
+          0.13,
+          0.15,
+          0.14,
+          4.37,
+          0.4
+        ]
+      },
+      {
+        "box": [
+          4.56,
+          0.13,
+          0.15,
+          4.76,
+          4.37,
+          0.4
+        ]
+      },
+      {
+        "box": [
+          0.25,
+          1.6,
+          0.15,
+          0.75,
+          2.1,
+          1.1
+        ]
+      },
+      {
+        "box": [
+          0.2,
+          1.55,
+          1.09,
+          0.8,
+          2.15,
+          1.18
+        ]
+      }
+    ]
+  },
+  "position": [
+    -57.9,
+    -2.7,
+    3.19
+  ],
+  "valid_from": 1916,
+  "valid_to": 1955,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

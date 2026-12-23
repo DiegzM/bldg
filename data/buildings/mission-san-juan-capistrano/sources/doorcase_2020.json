@@ -1,0 +1,25 @@
+{
+  "id": "doorcase_2020",
+  "url": "https://commons.wikimedia.org/wiki/File:San_Cap_SW01.jpg",
+  "title": "South door of the Serra chapel photo: 2020",
+  "kind": "photo",
+  "note": "",
+  "date": "2020-11-12",
+  "date_basis": "date in the photo file",
+  "author": "Scotwriter21",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4f6d4008f51ee0d479e035491c832fbc39c1d0d80a47be2c4152f1a5262cce39",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 8,
+    "shows": "red and green painted doorcase, stacked urns, plaque with the chapel name",
+    "approximate": true
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "source": "inside_north_2013",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pantheon%2C_Rome%2C_general_view_with_the_entrance%2C_2013-03-07.jpg/1280px-Pantheon%2C_Rome%2C_general_view_with_the_entrance%2C_2013-03-07.jpg",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        195,
+        379
+      ],
+      "at": [
+        -21.7,
+        -1.85,
+        11.9
+      ],
+      "what": "west recess, south column, top"
+    },
+    {
+      "px": [
+        291,
+        392
+      ],
+      "at": [
+        -21.7,
+        1.85,
+        11.9
+      ],
+      "what": "west recess, north column, top"
+    },
+    {
+      "px": [
+        605,
+        408
+      ],
+      "at": [
+        -16.6,
+        14.0,
+        11.9
+      ],
+      "what": "north-west recess, west column, top"
+    },
+    {
+      "px": [
+        680,
+        405
+      ],
+      "at": [
+        -14.0,
+        16.6,
+        11.9
+      ],
+      "what": "north-west recess, east column, top"
+    },
+    {
+      "px": [
+        450,
+        451
+      ],
+      "at": [
+        -18.89,
+        7.83,
+        9.7
+      ],
+      "what": "shrine at 292.5 degrees, top"
+    },
+    {
+      "px": [
+        821,
+        437
+      ],
+      "at": [
+        -7.83,
+        18.89,
+        9.7
+      ],
+      "what": "shrine at 337.5 degrees, peak"
+    },
+    {
+      "px": [
+        1088,
+        145
+      ],
+      "at": [
+        0,
+        21.4,
+        19.2
+      ],
+      "what": "crown of the entrance arch"
+    },
+    {
+      "px": [
+        790,
+        795
+      ],
+      "at": [
+        7.94,
+        0.0,
+        1.32
+      ],
+      "what": "gray floor disc, near"
+    },
+    {
+      "px": [
+        262,
+        775
+      ],
+      "at": [
+        3.97,
+        -3.97,
+        1.32
+      ],
+      "what": "gray floor disc, left"
+    },
+    {
+      "px": [
+        780,
+        707
+      ],
+      "at": [
+        3.97,
+        3.97,
+        1.32
+      ],
+      "what": "porphyry floor disc, far"
+    },
+    {
+      "px": [
+        565,
+        737
+      ],
+      "at": [
+        3.97,
+        0.0,
+        1.32
+      ],
+      "what": "porphyry floor square, middle"
+    },
+    {
+      "px": [
+        985,
+        747
+      ],
+      "at": [
+        7.94,
+        3.97,
+        1.32
+      ],
+      "what": "porphyry floor square, right"
+    }
+  ],
+  "eye": 2.9
+}

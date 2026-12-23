@@ -1,0 +1,109 @@
+{
+ "id": "west-terrace-end-walls",
+ "name": "Old west end of the terrace, walls",
+ "generator": "wh_wall",
+ "params": {
+  "path": [
+   [
+    -59.7,
+    7.4
+   ],
+   [
+    -41.92,
+    7.4
+   ],
+   [
+    -41.92,
+    14.4
+   ],
+   [
+    -59.7,
+    14.4
+   ],
+   [
+    -59.7,
+    7.4
+   ]
+  ],
+  "z0": 0,
+  "z1": 3.12,
+  "t": 0.4,
+  "openings": [
+   {
+    "at": 26.262,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "top": "round"
+   },
+   {
+    "at": 29.225,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "top": "round"
+   },
+   {
+    "at": 32.188,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "top": "round"
+   },
+   {
+    "at": 35.152,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "top": "round"
+   },
+   {
+    "at": 38.115,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "top": "round"
+   },
+   {
+    "at": 41.078,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "top": "round"
+   },
+   {
+    "at": 2.963,
+    "w": 1.0,
+    "sill": 0.06,
+    "head": 2.5
+   },
+   {
+    "at": 8.89,
+    "w": 1.0,
+    "sill": 0.06,
+    "head": 2.5
+   },
+   {
+    "at": 14.817,
+    "w": 1.0,
+    "sill": 0.06,
+    "head": 2.5
+   }
+  ],
+  "back": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1902,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

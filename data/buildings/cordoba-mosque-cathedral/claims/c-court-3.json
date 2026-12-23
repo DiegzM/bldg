@@ -1,0 +1,16 @@
+{
+  "id": "c-court-3",
+  "attribute": "court.third",
+  "value": "court widened to the east with the hall",
+  "valid_from": 987,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es"
+  ],
+  "locator": "extension of Almanzor",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

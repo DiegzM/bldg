@@ -1,0 +1,15 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.boards",
+  "value": "#a58d6c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_02"
+  ],
+  "locator": null,
+  "method": "Unpainted boards, weathered.",
+  "derived_from": [],
+  "note": ""
+}

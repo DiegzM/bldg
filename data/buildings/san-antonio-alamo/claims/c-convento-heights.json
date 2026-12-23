@@ -1,0 +1,16 @@
+{
+  "id": "c-convento-heights",
+  "attribute": "long_barrack.heights",
+  "value": "walls 3.3 m high today, 3.7 m at the north room",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16",
+    "habs_17"
+  ],
+  "locator": "scale of the sheets",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

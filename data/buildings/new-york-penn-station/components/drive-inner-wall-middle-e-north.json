@@ -1,0 +1,60 @@
+{
+  "id": "drive-inner-wall-middle-e-north",
+  "name": "Inner wall of the court, north",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      15.6,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 13.8,
+    "t": 0.95,
+    "openings": [
+      {
+        "at": 12.5,
+        "w": 1.5,
+        "sill": 0.6,
+        "head": 5.0,
+        "top": "flat"
+      },
+      {
+        "at": 8.5,
+        "w": 1.5,
+        "sill": 0.6,
+        "head": 5.0,
+        "top": "flat"
+      },
+      {
+        "at": 4.5,
+        "w": 1.5,
+        "sill": 0.6,
+        "head": 5.0,
+        "top": "flat"
+      }
+    ]
+  },
+  "position": [
+    149.0,
+    112.55,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-drives",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "note": ""
+}

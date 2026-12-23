@@ -1,0 +1,16 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.wood",
+  "value": "#6b4a30",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "highsmith_2012",
+    "habs_1b_6"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

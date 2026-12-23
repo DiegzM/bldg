@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-4b",
+  "attribute": "stage 4b.platform",
+  "value": "west front 59.83 m long, 8.6 m deep, 1.10 m high; stair 33.87 m with 4 steps",
+  "valid_from": 1469,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "coatepantli",
+    "plan_matos_1982"
+  ],
+  "locator": "p. 67",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

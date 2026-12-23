@@ -1,0 +1,18 @@
+{
+  "id": "c-kiosks",
+  "attribute": "roof.kiosks",
+  "value": "four octagonal kiosks at 16.45 m, eave 34.6 m, dome top 41.7 m, tip 44.0 m above the terrace",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bourne_1080",
+    "from_mosque",
+    "front_long_lens",
+    "va_section"
+  ],
+  "locator": null,
+  "method": "solved from four photographs together (solves/outside.json); the held-back photo differs by 0.4 m (median); radii read off the fitted cameras",
+  "derived_from": [],
+  "note": ""
+}

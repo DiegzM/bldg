@@ -1,0 +1,32 @@
+{
+  "id": "buddha-lotus",
+  "name": "Bronze lotus seat",
+  "generator": "ndj_lotus",
+  "params": {
+    "at": [
+      0,
+      0
+    ],
+    "r": 9.1,
+    "z0": 4.3,
+    "z1": 7.35,
+    "petals": 28,
+    "sy": 0.92
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 749,
+  "valid_to": null,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-color-bronze"
+  ],
+  "color": {
+    "claim": "c-color-bronze"
+  }
+}

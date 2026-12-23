@@ -1,0 +1,84 @@
+{
+  "id": "podium-old",
+  "name": "Stone platform, first halls",
+  "generator": "ndj_platform",
+  "params": {
+    "x0": -48.5,
+    "y0": -30.5,
+    "x1": 48.5,
+    "y1": 30.5,
+    "top": 2.0,
+    "foot": -1.2,
+    "cap": 0.35,
+    "bay": 3.0,
+    "stairs": [
+      {
+        "side": "S",
+        "at": 30.8,
+        "w": 17.0,
+        "n": 8,
+        "run": 0.36,
+        "cheek": 0.35
+      },
+      {
+        "side": "S",
+        "at": 48.5,
+        "w": 17.0,
+        "n": 8,
+        "run": 0.36,
+        "cheek": 0.35
+      },
+      {
+        "side": "S",
+        "at": 66.2,
+        "w": 17.0,
+        "n": 8,
+        "run": 0.36,
+        "cheek": 0.35
+      },
+      {
+        "side": "N",
+        "at": 48.5,
+        "w": 9.0,
+        "n": 6,
+        "run": 0.36
+      },
+      {
+        "side": "E",
+        "at": 30.5,
+        "w": 7,
+        "n": 6,
+        "run": 0.36
+      },
+      {
+        "side": "W",
+        "at": 30.5,
+        "w": 7,
+        "n": 6,
+        "run": 0.36
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 749,
+  "valid_to": 1709,
+  "claims": [
+    "c-podium",
+    "c-floor-inside",
+    "c-levels-3",
+    "c-podium-1",
+    "c-plan-1",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-chapel-gables",
+  "attribute": "chapels.gables",
+  "value": "steep pierced stone gables over the choir chapel windows, low ones over the nave chapels",
+  "level": "inferred",
+  "valid_from": 1330,
+  "valid_to": null,
+  "sources": [
+    "mono_north",
+    "loc_north",
+    "vld_cathedrale"
+  ],
+  "locator": null,
+  "method": "choir gables belong to the chapels of 1296 to 1330; those of the nave are drawn from the restoration",
+  "derived_from": [],
+  "note": ""
+}

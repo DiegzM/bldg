@@ -1,0 +1,16 @@
+{
+  "id": "c-front-wall",
+  "attribute": "street_wall",
+  "value": "A white garden wall with a waved top runs along the street.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "birdseye_1921",
+    "entrance_1921"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Its ends and its form today are guessed."
+}

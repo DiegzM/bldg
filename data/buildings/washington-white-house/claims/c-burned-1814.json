@@ -1,0 +1,16 @@
+{
+  "id": "c-burned-1814",
+  "attribute": "burned",
+  "value": "burned by British troops on 24 August 1814; walls, parapet and chimneys left standing, roof, floors and windows gone",
+  "valid_from": 1814,
+  "valid_to": 1817,
+  "level": "documented",
+  "sources": [
+    "whha_1790s",
+    "munger_1814"
+  ],
+  "locator": "text on 1814; the watercolor shows the shell",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

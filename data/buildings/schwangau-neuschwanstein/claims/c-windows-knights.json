@@ -1,0 +1,17 @@
+{
+  "id": "c-windows-knights",
+  "attribute": "knights_house.windows",
+  "value": "paired and tripled round-arched lights, arcades to the court",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aerial_nw",
+    "johannes_1886",
+    "aerial_2005"
+  ],
+  "locator": null,
+  "method": "Read off the fitted photographs.",
+  "derived_from": [],
+  "note": ""
+}

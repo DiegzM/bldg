@@ -1,0 +1,54 @@
+{
+  "id": "attic-west-corner-north-cornice",
+  "name": "Eighth Avenue corner attic, north: cornice",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 18.4,
+    "height": 0.7,
+    "depth": 0.55,
+    "path": [
+      [
+        1.6,
+        111.0
+      ],
+      [
+        16.6,
+        111.0
+      ],
+      [
+        16.6,
+        126.0
+      ],
+      [
+        1.6,
+        126.0
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

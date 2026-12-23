@@ -1,0 +1,65 @@
+{
+  "id": "arcade-west-arch",
+  "name": "Wall over the loggia screen",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      13.56,
+      0
+    ],
+    "z0": 11.12,
+    "z1": 17.4,
+    "t": 0.5,
+    "top": [
+      [
+        0,
+        17.3
+      ],
+      [
+        6.78,
+        19.0
+      ],
+      [
+        13.56,
+        17.3
+      ]
+    ],
+    "openings": [
+      {
+        "at": 6.78,
+        "w": 8.0,
+        "sill": 11.9,
+        "head": 15.9,
+        "top": "half",
+        "n": 16
+      }
+    ]
+  },
+  "position": [
+    149.6,
+    57.02,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1910,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-arcade",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

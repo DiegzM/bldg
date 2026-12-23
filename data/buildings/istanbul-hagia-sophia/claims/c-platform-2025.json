@@ -1,0 +1,19 @@
+{
+  "id": "c-platform-2025",
+  "attribute": "works.inside platform",
+  "value": "four white steel lattice legs 43.5 m high on concrete blocks, tied by trusses; meant to carry a platform under the dome",
+  "valid_from": 2025,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "karar_2026",
+    "ntv_2026",
+    "in_2026_east",
+    "in_2026_dome",
+    "in_2026_leg"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "No closed deck is seen on photos of 15 October 2026. A printed cloth in the east arch is left out."
+}

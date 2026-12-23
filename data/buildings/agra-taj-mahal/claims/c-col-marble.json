@@ -1,0 +1,16 @@
+{
+  "id": "c-col-marble",
+  "attribute": "color.marble",
+  "value": "#d9d0ba",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_long_lens",
+    "se_side_2018"
+  ],
+  "locator": null,
+  "method": "sampled by both agents from photographs in sun, set to the warmer of the two",
+  "derived_from": [],
+  "note": ""
+}

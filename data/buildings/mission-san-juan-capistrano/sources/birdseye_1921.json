@@ -1,0 +1,24 @@
+{
+  "id": "birdseye_1921",
+  "url": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_view_of_San_Juan_Capistrano_mission,_California_LCCN96509379.jpg",
+  "title": "Bird's-eye photo: mission from the south",
+  "kind": "photo",
+  "note": "",
+  "date": "1921",
+  "date_basis": "catalog date (Library of Congress)",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2a9e2868a9433753e57f254ae61cc67811aca87e72bf84e5bd5ef912f2b94e8a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 26,
+    "shows": "gate with a curved gable, waved garden wall, flat-roofed gatehouse, front corridor, church ruin",
+    "approximate": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "south-balcony-stair",
+ "name": "Wooden stair to the balcony",
+ "generator": "wh_woodstair",
+ "params": {
+  "a": [
+   13.4,
+   -1.15
+  ],
+  "b": [
+   18.7,
+   -1.15
+  ],
+  "width": 1.3,
+  "z0": 0,
+  "z1": 3.75,
+  "n": 20
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-south-balcony-old",
+  "c-color-wood"
+ ],
+ "color": {
+  "claim": "c-color-wood"
+ }
+}

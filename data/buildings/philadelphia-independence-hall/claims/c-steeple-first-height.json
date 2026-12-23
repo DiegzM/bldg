@@ -1,0 +1,16 @@
+{
+  "id": "c-steeple-first-height",
+  "attribute": "steeple.first_top_m",
+  "value": 37.4,
+  "valid_from": 1753,
+  "valid_to": 1781,
+  "level": "inferred",
+  "sources": [
+    "columbian_1787",
+    "nps_steeple"
+  ],
+  "locator": null,
+  "method": "Top of the small dome, scaled from the 1778 view; agrees with the 120 feet (36.6 m) given by the Park Service.",
+  "derived_from": [],
+  "note": ""
+}

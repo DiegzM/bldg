@@ -1,0 +1,33 @@
+{
+ "id": "north-portico-steps-east",
+ "name": "Portico side steps, east",
+ "generator": "wh_steps",
+ "params": {
+  "a": [
+   33.58,
+   26.5
+  ],
+  "b": [
+   33.58,
+   30.0
+  ],
+  "z0": 2.79,
+  "z1": 3.86,
+  "n": 7,
+  "go": 0.34
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

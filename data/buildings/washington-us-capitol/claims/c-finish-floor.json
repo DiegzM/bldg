@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-floor",
+  "attribute": "finish.rotunda_floor",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aoc_rotunda"
+  ],
+  "locator": null,
+  "method": "Sandstone paving in rings.",
+  "derived_from": [],
+  "note": ""
+}

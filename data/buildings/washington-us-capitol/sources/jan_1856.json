@@ -1,0 +1,44 @@
+{
+  "id": "jan_1856",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol_Construction_January_1856_(9269184289).jpg",
+  "title": "January 1856: the old dome gone",
+  "kind": "photo",
+  "note": "South-east view with the crane tower and one iron column hoisted as a test",
+  "date": "1856-01",
+  "date_basis": "caption on the print and file name",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "77d1d5de8b33b870cccf961f1a2617671d898fd467b0344c46c756789ffb2162",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889091,
+    "lon": -77.007792,
+    "heading_deg": 310,
+    "shows": "east front from the south-east",
+    "approximate": true,
+    "model": {
+      "at": [
+        202.087,
+        -56.716,
+        7.27
+      ],
+      "look": [
+        35.318,
+        26.717,
+        27.143
+      ],
+      "fov": 34.838,
+      "size_px": [
+        1280,
+        1030
+      ],
+      "residual_px": 2.4,
+      "quality": "rough"
+    }
+  }
+}

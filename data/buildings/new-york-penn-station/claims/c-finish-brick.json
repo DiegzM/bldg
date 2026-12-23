@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-brick",
+  "attribute": "finish.drives",
+  "value": "brick",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_gibbs"
+  ],
+  "locator": "ASCE p. 254: cream mottled brick in the driveways, gray brick in the train sheds",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

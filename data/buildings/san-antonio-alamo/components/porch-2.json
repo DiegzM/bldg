@@ -1,0 +1,87 @@
+{
+  "id": "porch-2",
+  "name": "Arched porch",
+  "generator": "ala_rooms",
+  "params": {
+    "length": 18.96,
+    "depth": 2.69,
+    "height": 3.3,
+    "t": 0.55,
+    "S": [
+      {
+        "at": 2.38,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      },
+      {
+        "at": 7.12,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      },
+      {
+        "at": 11.88,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      },
+      {
+        "at": 16.62,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      }
+    ],
+    "skip": "N",
+    "roof": true,
+    "parapet": 0.3,
+    "rough": 0,
+    "spouts": 3.2,
+    "W": [
+      {
+        "at": 1.5,
+        "w": 1.1,
+        "sill": 0.05,
+        "head": 2.1
+      }
+    ],
+    "E": [
+      {
+        "at": 1.5,
+        "w": 1.1,
+        "sill": 0.05,
+        "head": 2.1
+      }
+    ]
+  },
+  "position": [
+    -49.36,
+    -37.98,
+    -0.45
+  ],
+  "rotation_deg": 90.0,
+  "valid_from": 1758,
+  "valid_to": 1829,
+  "finish": {
+    "claim": "finish-adobe"
+  },
+  "color": {
+    "claim": "color-adobe"
+  },
+  "claims": [
+    "c-west-rooms",
+    "c-west-rooms-place",
+    "c-westwall-size",
+    "finish-adobe",
+    "color-adobe"
+  ]
+}

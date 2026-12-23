@@ -1,0 +1,16 @@
+{
+  "id": "c-compound-built",
+  "attribute": "compound.built",
+  "value": "1758",
+  "valid_from": 1750,
+  "valid_to": 1762,
+  "level": "bracketed",
+  "sources": [
+    "ivey_westwall",
+    "thc_low_barrack"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Ivey: not before about 1750 to 1760. State marker: enclosed by 1762."
+}

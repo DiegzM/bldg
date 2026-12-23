@@ -1,0 +1,68 @@
+{
+ "id": "main-south-middle-windows",
+ "name": "Middle windows of the rear, before the tower",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   11.6,
+   0
+  ],
+  "b": [
+   20.96,
+   0
+  ],
+  "openings": [
+   {
+    "at": 4.68,
+    "w": 1.5,
+    "sill": 6.6,
+    "head": 10.5,
+    "top": "round",
+    "panes": [
+     4,
+     8
+    ]
+   },
+   {
+    "at": 1.52,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "panes": [
+     4,
+     6
+    ]
+   },
+   {
+    "at": 7.82,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37,
+    "panes": [
+     4,
+     6
+    ]
+   }
+  ],
+  "deep": 0.09,
+  "frame": 0.17,
+  "bar": 0.03,
+  "sills": 0.09,
+  "casing": 0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": 1753,
+ "claims": [
+  "c-rear-before-tower",
+  "c-main-built",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

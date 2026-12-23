@@ -1,0 +1,17 @@
+{
+  "id": "c-west-niches",
+  "attribute": "west_front.niches",
+  "value": "four standing figures under canopies on the front buttresses, z 5.5 to 9 m",
+  "level": "inferred",
+  "valid_from": 1859,
+  "valid_to": null,
+  "sources": [
+    "mono_west",
+    "loc_baldus_west",
+    "fl_west_2025"
+  ],
+  "locator": null,
+  "method": "drawn on plate 2 (a restoration drawing) and seen in photos since the 1860s",
+  "derived_from": [],
+  "note": "Drawn as plain stand-ins. Older figures were lost before the restoration."
+}

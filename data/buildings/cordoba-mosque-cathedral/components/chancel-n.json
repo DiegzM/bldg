@@ -1,0 +1,126 @@
+{
+  "id": "chancel-n",
+  "name": "Main chapel, north wall",
+  "generator": "mqc_wall",
+  "params": {
+    "inner": "#e9e2d2",
+    "a": [
+      51.0,
+      -41.0
+    ],
+    "b": [
+      39.02,
+      -41.0
+    ],
+    "z0": -0.5,
+    "z1": 26.5,
+    "t": 1.6,
+    "openings": [
+      {
+        "at": 6.0,
+        "w": 2.5,
+        "sill": 15.5,
+        "head": 21.4,
+        "kind": "window",
+        "bars": 4,
+        "n": 12
+      },
+      {
+        "at": 3.25,
+        "w": 1.3,
+        "sill": 15.6,
+        "head": 19.0,
+        "shape": "flat",
+        "kind": "window",
+        "bars": 2
+      },
+      {
+        "at": 8.75,
+        "w": 1.3,
+        "sill": 15.6,
+        "head": 19.0,
+        "shape": "flat",
+        "kind": "window",
+        "bars": 2
+      },
+      {
+        "at": 3.25,
+        "w": 1.4,
+        "sill": 21.3,
+        "head": 22.7,
+        "shape": "oval",
+        "kind": "window",
+        "bars": 1
+      },
+      {
+        "at": 8.75,
+        "w": 1.4,
+        "sill": 21.3,
+        "head": 22.7,
+        "shape": "oval",
+        "kind": "window",
+        "bars": 1
+      },
+      {
+        "at": 6.0,
+        "w": 2.3,
+        "sill": 23.9,
+        "head": 25.1,
+        "shape": "oval",
+        "kind": "window",
+        "bars": 1
+      },
+      {
+        "at": 3.4,
+        "w": 3.4,
+        "sill": -0.4,
+        "head": 7.0,
+        "kind": "open",
+        "n": 10
+      },
+      {
+        "at": 8.6,
+        "w": 3.4,
+        "sill": -0.4,
+        "head": 7.0,
+        "kind": "open",
+        "n": 10
+      }
+    ],
+    "bands": [
+      {
+        "z": 25.8,
+        "h": 0.58,
+        "out": 0.5
+      },
+      {
+        "z": 14.7,
+        "h": 0.35,
+        "out": 0.2
+      }
+    ],
+    "end_in": [
+      1
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

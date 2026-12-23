@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-before-1869",
+  "attribute": "ground.before_1869",
+  "value": "wooded ridge up to 8 m higher, with castle ruins on it",
+  "valid_from": null,
+  "valid_to": 1869,
+  "level": "guessed",
+  "sources": [
+    "bsv_history",
+    "before_1860"
+  ],
+  "locator": null,
+  "method": "The administration says up to 8 m of rock was taken away in 1868. Where the most went is not said: the crest is raised 8 m in the middle and less at both ends, and the foot is kept as today.",
+  "derived_from": [],
+  "note": ""
+}

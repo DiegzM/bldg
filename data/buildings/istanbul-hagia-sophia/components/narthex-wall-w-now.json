@@ -1,0 +1,126 @@
+{
+  "id": "narthex-wall-w-now",
+  "name": "West front over the porch",
+  "generator": "hsoph_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          -49.6,
+          31.7
+        ],
+        [
+          -49.6,
+          -31.7
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 21.2,
+    "thickness": 2.05,
+    "lining": "+#c9c6bd",
+    "rows": [
+      {
+        "at": [
+          31.7,
+          17.1,
+          46.3
+        ],
+        "sill": 0,
+        "head": 4.2,
+        "width": 2.6,
+        "kind": "door",
+        "flat": true,
+        "frame": 0.35,
+        "color": "#6a5230"
+      },
+      {
+        "at": [
+          3.8999999999999986,
+          59.5
+        ],
+        "sill": 0,
+        "head": 3.4,
+        "width": 1.6,
+        "kind": "door",
+        "flat": true,
+        "frame": 0.3,
+        "color": "#6a5230"
+      },
+      {
+        "at": [
+          55.3,
+          47.3,
+          39.05,
+          31.7,
+          24.35,
+          16.1,
+          8.099999999999998
+        ],
+        "sill": 10.4,
+        "head": 12.5,
+        "width": 3.2,
+        "lights": 3,
+        "bars": [
+          6,
+          3
+        ]
+      },
+      {
+        "at": [
+          39.05,
+          31.7,
+          24.35
+        ],
+        "sill": 14.6,
+        "head": 20.4,
+        "width": 4.6,
+        "lights": 3,
+        "bars": [
+          6,
+          6
+        ]
+      },
+      {
+        "at": [
+          55.3,
+          47.3,
+          16.1,
+          8.099999999999998
+        ],
+        "sill": 14.6,
+        "head": 20.6,
+        "width": 6.0,
+        "lights": 3,
+        "bars": [
+          6,
+          6
+        ]
+      }
+    ],
+    "bands": [
+      13.6
+    ],
+    "part": "skin"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-narthex",
+    "c-doors-narthex",
+    "c-fin-brick",
+    "c-col-brick"
+  ],
+  "replaces": "narthex-wall-w-1849"
+}

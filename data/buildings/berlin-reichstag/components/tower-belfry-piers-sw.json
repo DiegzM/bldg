@@ -1,0 +1,92 @@
+{
+ "id": "tower-belfry-piers-sw",
+ "name": "Tower upper pilasters, south-west",
+ "generator": "brt_pilasters",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -7.35,
+     -7.35
+    ],
+    "b": [
+     7.35,
+     -7.35
+    ],
+    "at": [
+     2.3,
+     12.4
+    ]
+   },
+   {
+    "a": [
+     7.35,
+     -7.35
+    ],
+    "b": [
+     7.35,
+     7.35
+    ],
+    "at": [
+     2.3,
+     12.4
+    ]
+   },
+   {
+    "a": [
+     7.35,
+     7.35
+    ],
+    "b": [
+     -7.35,
+     7.35
+    ],
+    "at": [
+     2.3,
+     12.4
+    ]
+   },
+   {
+    "a": [
+     -7.35,
+     7.35
+    ],
+    "b": [
+     -7.35,
+     -7.35
+    ],
+    "at": [
+     2.3,
+     12.4
+    ]
+   }
+  ],
+  "z0": 31.5,
+  "z1": 38.4,
+  "width": 0.95,
+  "out": 0.42
+ },
+ "position": [
+  57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1892,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-order",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

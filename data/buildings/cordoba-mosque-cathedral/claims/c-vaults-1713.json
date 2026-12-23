@@ -1,0 +1,17 @@
+{
+  "id": "c-vaults-1713",
+  "attribute": "ceiling.vaults",
+  "value": "light plaster vaults with side openings over every aisle, put up in the early 1700s, with two roof lanterns in each aisle",
+  "valid_from": 1713,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "arq256_cathedral",
+    "mae_section_1873",
+    "hall_old"
+  ],
+  "locator": "part on the baroque roofs",
+  "method": null,
+  "derived_from": [],
+  "note": "The article says early 18th century; 1713 is the year usually given and is not proved here. The Spanish encyclopedia says 17th century for the east aisles. Almanzor’s aisles still have them."
+}

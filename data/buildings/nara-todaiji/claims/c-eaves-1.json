@@ -1,0 +1,18 @@
+{
+  "id": "c-eaves-1",
+  "attribute": "roof.first_hall",
+  "value": "lower eaves 8.9 m past the outer columns, upper 9.1 m past the second ring; middle 62.7 m of the lower roof raised; ridge 39.5 m long",
+  "valid_from": 752,
+  "valid_to": 1181,
+  "level": "inferred",
+  "sources": [
+    "model_hall1",
+    "model_hall1_se"
+  ],
+  "locator": null,
+  "method": "bldg solve hall1-model",
+  "derived_from": [
+    "c-bays-1"
+  ],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-stages",
+  "attribute": "tower.stages",
+  "value": "two pilastered brick stages above the main cornice, tops at about 16.6 m and 21.3 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_22",
+    "habs_19"
+  ],
+  "locator": "levels 3 and 4 written 54'-5 3/4\" and 69'-11\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chapel-reredos",
+  "name": "Golden altarpiece",
+  "generator": "reredos",
+  "params": {},
+  "position": [
+    -17.893,
+    107.179,
+    0.54
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": -2.4,
+  "finish": {
+    "claim": "c-finish-gold"
+  },
+  "color": {
+    "claim": "c-color-gold"
+  },
+  "claims": [
+    "c-reredos",
+    "c-finish-gold",
+    "c-color-gold"
+  ]
+}

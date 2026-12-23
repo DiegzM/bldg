@@ -1,0 +1,17 @@
+{
+  "id": "c-sign-seguros",
+  "attribute": "sign.seguros",
+  "value": "SEGUROS above it on the crown",
+  "level": "documented",
+  "valid_from": 1968,
+  "valid_to": 2015,
+  "sources": [
+    "ttu_general_view",
+    "commons_alameda_1986",
+    "commons_front_jul_2015"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Still up in 2013, gone in the photos of 2015"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "wikipedia_en",
+  "url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+  "title": "Wikipedia: Hagia Sophia",
+  "kind": "text",
+  "note": "Dates of every church, collapse, repair, minaret and change of use, with references.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "e236e84f490f0f916072ef286d68f61bdd879ae8c2e0e235438e093a34f6ac93",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

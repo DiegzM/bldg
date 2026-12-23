@@ -1,0 +1,66 @@
+{
+  "id": "ring3-sw-rebuilt",
+  "name": "Third ring, brick stretch of 1845",
+  "generator": "colos_ring",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 13.5,
+    "depth": 1.6,
+    "pilaster": [
+      1.0,
+      0.18
+    ],
+    "storeys": [
+      {
+        "bays": [
+          53,
+          59
+        ],
+        "z0": 0,
+        "z1": 12.6,
+        "r": 1.95,
+        "spring": 4.95,
+        "impost": true
+      },
+      {
+        "bays": [
+          53,
+          59
+        ],
+        "z0": 12.6,
+        "z1": 25.0,
+        "r": 1.95,
+        "spring": 17.1,
+        "impost": true,
+        "top": true
+      }
+    ],
+    "own": [
+      false,
+      false
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1845,
+  "claims": [
+    "c-ring3-rebuilt",
+    "c-rings",
+    "c-fin-brick",
+    "c-col-brick-stern"
+  ],
+  "replaces": "ring3-sw-broken",
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick-stern"
+  }
+}

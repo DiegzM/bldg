@@ -1,0 +1,46 @@
+{
+  "id": "frame-side-middle-south-1965",
+  "name": "Bare steel frame, south side",
+  "generator": "pnyc_frame",
+  "params": {
+    "xs": [
+      100.6,
+      108.8,
+      117.0,
+      125.2,
+      133.4,
+      141.6
+    ],
+    "ys": [
+      2.0,
+      8.6,
+      15.4
+    ],
+    "zs": [
+      -14.4,
+      -5.2,
+      0,
+      14
+    ],
+    "size": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1965,
+  "valid_to": 1966,
+  "claims": [
+    "c-steel-date",
+    "c-gone-middle",
+    "c-roofless-1965",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

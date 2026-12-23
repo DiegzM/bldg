@@ -1,0 +1,41 @@
+{
+ "id": "main-west-door",
+ "name": "West door",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   0,
+   13.564
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "at": 11.214,
+  "w": 1.2,
+  "sill": 1.7,
+  "head": 4.1,
+  "deep": 0.1,
+  "frame": 0.1,
+  "leaves": 1,
+  "panels": [
+   0.33,
+   0.45,
+   0.22
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-court-room",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

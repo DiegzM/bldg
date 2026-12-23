@@ -1,0 +1,25 @@
+{
+  "id": "outside_2026_27",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_27.jpg",
+  "title": "Colosseum in September 2026: east buttress from the south-east",
+  "kind": "photo",
+  "note": "Foot of the Stern buttress beside the inner wall.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e7f8d8a783264e792d1290e4096977a89f5782b856a38114f8436035624aeaf7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8897,
+    "lon": 12.4942,
+    "heading_deg": 320,
+    "shows": "east buttress from the south-east",
+    "approximate": true
+  }
+}

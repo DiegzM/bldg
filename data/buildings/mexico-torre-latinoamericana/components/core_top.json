@@ -1,0 +1,40 @@
+{
+  "id": "core_top",
+  "name": "Core of floors 38 to 41",
+  "generator": "service_core",
+  "params": {
+    "x0": 14.4,
+    "y0": 9.3,
+    "x1": 22.6,
+    "y1": 13.0,
+    "z0": 119.88,
+    "z1": 132.35,
+    "levels": [
+      119.8,
+      123.0,
+      126.2,
+      129.4,
+      132.6
+    ],
+    "shafts": 2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "claims": [
+    "c-core",
+    "c-crown-inside",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

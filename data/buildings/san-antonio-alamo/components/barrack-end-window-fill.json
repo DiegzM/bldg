@@ -1,0 +1,54 @@
+{
+  "id": "barrack-end-window-fill",
+  "name": "Old door, walled up",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          6.07,
+          0
+        ],
+        "t": 1.11,
+        "z0": -1.0,
+        "top": 3.2,
+        "openings": [
+          {
+            "at": 2.04,
+            "w": 1.18,
+            "sill": -0.3,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42
+          }
+        ]
+      }
+    ],
+    "plugs": true
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-convento-army",
+    "c-convento-army-size",
+    "finish-walls",
+    "color-barrack"
+  ],
+  "note": "No door shows here in the photograph from the Army years."
+}

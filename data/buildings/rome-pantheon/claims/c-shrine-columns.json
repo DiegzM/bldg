@@ -1,0 +1,17 @@
+{
+  "id": "c-shrine-columns",
+  "attribute": "shrines.column_marbles",
+  "value": "fluted yellow marble columns under the four triangular gables (22.5, 157.5, 202.5, 337.5 degrees); smooth dark gray granite at 67.5 and 292.5; smooth porphyry at 112.5 and 247.5",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "panorama_2008",
+    "inside_north_2013",
+    "panini_1734"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Panini paints the two gray ones green"
+}

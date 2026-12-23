@@ -1,0 +1,64 @@
+{
+  "id": "gatehouse",
+  "name": "Gatehouse of about 1916",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 4.7,
+    "depth": 4.5,
+    "height": 3.2,
+    "walls": [
+      0.35,
+      0.35,
+      0.35,
+      0.35
+    ],
+    "S": [
+      {
+        "at": 2.35,
+        "w": 1.2,
+        "sill": 1.0,
+        "head": 2.1,
+        "fill": "shutter"
+      }
+    ],
+    "E": [
+      {
+        "at": 2.2,
+        "w": 0.95,
+        "sill": 0,
+        "head": 2.1,
+        "fill": "planks"
+      }
+    ],
+    "W": [
+      {
+        "at": 2.2,
+        "w": 0.8,
+        "sill": 1.1,
+        "head": 2.0,
+        "fill": "bars"
+      }
+    ],
+    "floor": 0.05,
+    "ceiling": 3.05,
+    "beams": 0
+  },
+  "position": [
+    -57.9,
+    -2.7,
+    0
+  ],
+  "valid_from": 1916,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

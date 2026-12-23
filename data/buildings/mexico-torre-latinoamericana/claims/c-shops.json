@@ -1,0 +1,16 @@
+{
+  "id": "c-shops",
+  "attribute": "shops.form",
+  "value": "glass shop fronts under a plain metal band, some with roller shutters",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_el_rule_2019",
+    "commons_street_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Tenants changed often; no tenant sign is drawn"
+}

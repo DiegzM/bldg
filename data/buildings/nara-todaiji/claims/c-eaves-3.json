@@ -1,0 +1,20 @@
+{
+  "id": "c-eaves-3",
+  "attribute": "roof.overhang",
+  "value": "lower eaves reach 8.8 m past the outer columns, upper eaves 9.4 m past the upper wall; corners lift 1.3 m and 1.8 m",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007",
+    "aerial_2023",
+    "front_props"
+  ],
+  "locator": null,
+  "method": "bldg solve outside: four photos at once, within 4 pixels; two more held back agree within 0.3 m (median)",
+  "derived_from": [
+    "c-bays-3"
+  ],
+  "note": ""
+}

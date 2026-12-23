@@ -1,0 +1,63 @@
+{
+ "id": "tomb-roof",
+ "name": "Roof terrace of the tomb",
+ "generator": "tajm_slab",
+ "params": {
+  "outline": [
+   [
+    -21.35,
+    -27.8
+   ],
+   [
+    21.35,
+    -27.8
+   ],
+   [
+    27.8,
+    -21.35
+   ],
+   [
+    27.8,
+    21.35
+   ],
+   [
+    21.35,
+    27.8
+   ],
+   [
+    -21.35,
+    27.8
+   ],
+   [
+    -27.8,
+    21.35
+   ],
+   [
+    -27.8,
+    -21.35
+   ]
+  ],
+  "z0": 27.0,
+  "z1": 27.3,
+  "sides": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-tomb",
+  "c-tomb-heights",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-col-brick",
+  "attribute": "color.brick",
+  "value": "#ab7d6a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "loc_photochrom",
+    "aerial_2005"
+  ],
+  "locator": null,
+  "method": "Between the brick of the photochrom and a patch of the 2005 photograph (#8a4649).",
+  "derived_from": [],
+  "note": ""
+}

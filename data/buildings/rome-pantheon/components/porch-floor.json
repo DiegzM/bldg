@@ -1,0 +1,65 @@
+{
+  "id": "porch-floor",
+  "name": "Porch floor",
+  "generator": "panth_blocks",
+  "params": {
+    "items": [
+      [
+        -16.98,
+        33.0,
+        -1.3,
+        16.98,
+        48.2,
+        0,
+        null
+      ],
+      [
+        -5.95,
+        26.4,
+        -1.29,
+        5.95,
+        33.01,
+        0.0,
+        null
+      ],
+      [
+        -14.28,
+        29.95,
+        -1.28,
+        -8.72,
+        33.02,
+        0.0,
+        null
+      ],
+      [
+        8.72,
+        29.95,
+        -1.28,
+        14.28,
+        33.02,
+        0.0,
+        null
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-porch-plan",
+    "c-steps",
+    "c-finish-marble",
+    "c-color-paving"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-paving"
+  }
+}

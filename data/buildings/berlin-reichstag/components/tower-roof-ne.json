@@ -1,0 +1,50 @@
+{
+ "id": "tower-roof-ne",
+ "name": "Tower roof, north-east",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    -7.6,
+    -7.6
+   ],
+   [
+    7.6,
+    -7.6
+   ],
+   [
+    7.6,
+    7.6
+   ],
+   [
+    -7.6,
+    7.6
+   ]
+  ],
+  "z": 39.9,
+  "thick": 0.3
+ },
+ "position": [
+  -57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1892,
+ "valid_to": 1999,
+ "claims": [
+  "c-towers",
+  "c-built",
+  "c-reopened-1999",
+  "c-finish-flat",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-flat"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

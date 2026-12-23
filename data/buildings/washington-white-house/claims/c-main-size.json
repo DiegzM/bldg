@@ -1,0 +1,15 @@
+{
+  "id": "c-main-size",
+  "attribute": "footprint.main",
+  "value": "51.24 x 26.05 m at the state floor (168 ft 1 1/4 in by 85 ft 5 1/2 in)",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_first_plan"
+  ],
+  "locator": "written dimensions",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

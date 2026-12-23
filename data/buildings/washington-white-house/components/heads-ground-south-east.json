@@ -1,0 +1,60 @@
+{
+ "id": "heads-ground-south-east",
+ "name": "Ground floor frames, south-east",
+ "generator": "wh_heads",
+ "params": {
+  "a": [
+   30.447,
+   -0.4
+  ],
+  "b": [
+   51.64,
+   -0.4
+  ],
+  "openings": [
+   {
+    "at": 5.843,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 9.973,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 14.143,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 18.123,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   }
+  ],
+  "proud": 0.05,
+  "keys": 0.42,
+  "blocks": 3,
+  "ledge": 0.16
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-south-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

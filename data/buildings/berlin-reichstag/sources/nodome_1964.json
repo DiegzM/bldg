@@ -1,0 +1,41 @@
+{
+  "id": "nodome_1964",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_without_cupola.jpg",
+  "title": "West front without a dome, May 1964",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Outside repaired, windows glazed, low tower parapets, flat roofs.",
+  "date": "1964-05",
+  "date_basis": "file entry",
+  "view": {
+    "lat": 52.518915,
+    "lon": 13.367951,
+    "heading_deg": 93.0,
+    "shows": "west front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -35.519,
+        -552.054,
+        10.241
+      ],
+      "look": [
+        -9.026,
+        -40.818,
+        28.261
+      ],
+      "fov": 18.922,
+      "size_px": [
+        1280,
+        810
+      ],
+      "residual_px": 1.8,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "aac70e4dbc94062d8ff3f954341fa2e8e12c80508aba8c5dc110fa0ab24a465e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

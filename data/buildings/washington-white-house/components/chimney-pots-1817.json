@@ -1,0 +1,51 @@
+{
+ "id": "chimney-pots-1817",
+ "name": "Slim chimney pots at the ends",
+ "generator": "wh_chimneys",
+ "params": {
+  "stacks": [
+   [
+    0.5,
+    5.0,
+    0.9,
+    5.4
+   ],
+   [
+    0.5,
+    20.6,
+    0.9,
+    21.0
+   ],
+   [
+    50.34,
+    5.0,
+    50.74,
+    5.4
+   ],
+   [
+    50.34,
+    20.6,
+    50.74,
+    21.0
+   ]
+  ],
+  "z0": 18.2,
+  "z1": 19.6,
+  "stone": "#8d5a48"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": 1902,
+ "claims": [
+  "c-roof-today",
+  "c-roof-old",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

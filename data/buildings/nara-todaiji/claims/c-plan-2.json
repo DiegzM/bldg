@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-2",
+  "attribute": "footprint",
+  "value": "same grid as the first hall",
+  "valid_from": 1195,
+  "valid_to": 1567,
+  "level": "documented",
+  "sources": [
+    "sakurai_2004",
+    "nabunken_trees"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-reopened",
+  "attribute": "reopening.date",
+  "value": "7 and 8 December 2024",
+  "level": "documented",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

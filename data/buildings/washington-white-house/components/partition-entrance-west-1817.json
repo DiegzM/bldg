@@ -1,0 +1,41 @@
+{
+ "id": "partition-entrance-west-1817",
+ "name": "West wall of the Entrance Hall",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   18.72,
+   25.17
+  ],
+  "b": [
+   18.72,
+   16.15
+  ],
+  "z0": 3.843,
+  "z1": 9.94,
+  "t": 0.63,
+  "openings": [
+   {
+    "at": 1.47,
+    "w": 1.2,
+    "sill": 3.86,
+    "head": 6.85
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": 1950,
+ "claims": [
+  "c-state-floor-plan",
+  "c-levels",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

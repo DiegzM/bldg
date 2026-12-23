@@ -1,0 +1,31 @@
+{
+  "id": "church-pendentives",
+  "name": "Pendentives round the open crossing",
+  "generator": "ala_pendentives",
+  "params": {
+    "x0": 18.92,
+    "x1": 25.72,
+    "y0": 6.01,
+    "y1": 13.01,
+    "spring": 4.6,
+    "rise": 3.5
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1772,
+  "valid_to": 1835,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-1772",
+    "finish-walls",
+    "color-walls"
+  ]
+}

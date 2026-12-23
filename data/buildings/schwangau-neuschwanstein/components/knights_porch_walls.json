@@ -1,0 +1,68 @@
+{
+  "id": "knights_porch_walls",
+  "name": "Low stair porch at the north foot",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        2.68,
+        11.45
+      ],
+      [
+        2.68,
+        16.7
+      ],
+      [
+        -2.5,
+        16.7
+      ],
+      [
+        -2.5,
+        11.45
+      ]
+    ],
+    "closed": false,
+    "z0": -19,
+    "z1": -3.6,
+    "tops": {
+      "0": [
+        [
+          0,
+          0.2
+        ],
+        [
+          5.25,
+          -3.6
+        ]
+      ],
+      "2": [
+        [
+          0,
+          -3.6
+        ],
+        [
+          5.25,
+          0.2
+        ]
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

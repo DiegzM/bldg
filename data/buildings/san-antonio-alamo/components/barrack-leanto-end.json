@@ -1,0 +1,61 @@
+{
+  "id": "barrack-leanto-end",
+  "name": "South end of the lean-to",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          6.06,
+          0
+        ],
+        "b": [
+          10.58,
+          0
+        ],
+        "t": 0.6,
+        "z0": 3.28,
+        "top": [
+          [
+            0,
+            6.12
+          ],
+          [
+            4.52,
+            4.66
+          ]
+        ],
+        "openings": [
+          {
+            "at": 0.95,
+            "w": 0.95,
+            "sill": 3.3,
+            "head": 5.35
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-army-barrack-end",
+    "c-convento-army",
+    "c-convento-army-size",
+    "finish-walls",
+    "color-barrack"
+  ],
+  "note": "Seen in a photograph from the Army years; sizes are read by eye."
+}

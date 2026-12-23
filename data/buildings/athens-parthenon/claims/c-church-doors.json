@@ -1,0 +1,17 @@
+{
+  "id": "c-church-doors",
+  "attribute": "church.doors",
+  "value": "west door as entrance, doors through the cross wall into the nave, side doors in the north and south walls of the west room",
+  "level": "documented",
+  "valid_from": 590,
+  "valid_to": 1687,
+  "sources": [
+    "wp_church",
+    "dooge_1909",
+    "penrose_pl3"
+  ],
+  "locator": "D'Ooge p. 309-310; Wikipedia",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

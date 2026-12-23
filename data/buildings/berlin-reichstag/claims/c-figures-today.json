@@ -1,0 +1,18 @@
+{
+  "id": "c-figures-today",
+  "attribute": "sculpture.tower_feet",
+  "value": "standing figures on the column heads at the feet of the four towers, and small urns on the wing cornices, still there today",
+  "valid_from": 1894,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "north_2022",
+    "south_2011",
+    "south_2026",
+    "barch_north_1991"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Plain stand-ins."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "oriel_balcony",
+  "name": "South bay: balcony slab under the oriel",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -14.2,
+          -13.95,
+          15.3
+        ],
+        [
+          -7.5,
+          -13.95,
+          15.3
+        ],
+        [
+          -7.5,
+          -11.88,
+          15.3
+        ],
+        [
+          -14.2,
+          -11.88,
+          15.3
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-oriel",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

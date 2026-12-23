@@ -1,0 +1,25 @@
+{
+  "id": "west_wing_2007",
+  "url": "https://commons.wikimedia.org/wiki/File:White_House_West_Wing.jpg",
+  "title": "West Wing north entrance",
+  "kind": "photo",
+  "note": "north front with the porch and the upper storey",
+  "date": "2007-10-13",
+  "date_basis": "EXIF",
+  "author": "Josh Berglund",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c6de42c8814d88e83746ecd25fd246e12457f1df728f4bf8d1a603d8398c073b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8979,
+    "lon": -77.0374,
+    "heading_deg": 185,
+    "shows": "West Wing north front",
+    "approximate": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "tower-join",
+  "name": "Wall between the bell tower and the gate",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        -1.7,
+        60.0,
+        -0.9,
+        61.0
+      ]
+    ],
+    "z0": -2,
+    "z1": 12.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1593,
+  "valid_to": null,
+  "claims": [
+    "c-tower",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

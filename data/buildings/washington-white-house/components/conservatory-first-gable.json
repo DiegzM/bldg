@@ -1,0 +1,46 @@
+{
+ "id": "conservatory-first-gable",
+ "name": "White south gable of the pavilion",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   -57.85,
+   4.6
+  ],
+  "b": [
+   -49.15,
+   4.6
+  ],
+  "z0": 6.5,
+  "z1": 6.6,
+  "t": 0.13,
+  "top": [
+   [
+    0,
+    6.68
+   ],
+   [
+    4.35,
+    10.5
+   ],
+   [
+    8.7,
+    6.68
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1857,
+ "valid_to": 1867,
+ "claims": [
+  "c-conservatory-1857",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

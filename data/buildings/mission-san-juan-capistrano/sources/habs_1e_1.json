@@ -1,0 +1,25 @@
+{
+  "id": "habs_1e_1",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June,_1936_INTERSECTION_OF_SOUTH_CLOISTER_OF_LIVING_QUARTERS_WITH_WEST_CLOISTER_OF_PADRES_HOUSE._-_Mission_San_HABS_CAL,30-SAJUC,1E-1.tif",
+  "title": "HABS photo 1E-1: meeting of the south and west cloisters",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a2e0f52976c56790d8580fc84a2e7e132549141fb7e5ed1415ccd744dfa7d51c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 78,
+    "shows": "corner arches, sala door with hood, barred window",
+    "approximate": true
+  }
+}

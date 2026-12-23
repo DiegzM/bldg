@@ -1,0 +1,17 @@
+{
+  "id": "battle_trust",
+  "url": "https://www.battlefields.org/learn/articles/siege-alamo",
+  "title": "Siege of the Alamo",
+  "kind": "text",
+  "note": "dates of the siege; ranges for the dead; manner of Crockett's death long debated",
+  "date": "2026",
+  "date_basis": "page date",
+  "publisher": "American Battlefield Trust",
+  "archive_url": null,
+  "sha256": "1ceeae3ca35deda3c4439197150436ab7bef670ea099444bf6068e86d5eae009",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

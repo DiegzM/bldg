@@ -1,0 +1,18 @@
+{
+  "id": "usgs_3dep",
+  "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+  "title": "USGS 3DEP: bare-earth elevation",
+  "kind": "map",
+  "note": "Ground heights at 1 m spacing round the building, buildings removed, NAVD 88",
+  "date": "2014-11-06",
+  "date_basis": "acquisition date given by the point service",
+  "author": "U.S. Geological Survey",
+  "publisher": "U.S. Geological Survey",
+  "archive_url": null,
+  "sha256": "d38e5c1d202fdc96d755c68abce2c328a7703695c7d43c8c484731700afad168",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

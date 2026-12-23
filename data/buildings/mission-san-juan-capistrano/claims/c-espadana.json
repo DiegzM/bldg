@@ -1,0 +1,18 @@
+{
+  "id": "c-espadana",
+  "attribute": "south_front",
+  "value": "A false front with a half-round top and a cross hides the gable, added 1890-1900; the plan drawer calls the half round modern.",
+  "level": "bracketed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "newcomb_details",
+    "chs_717",
+    "chs_715",
+    "habs_sheet_20"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Built while the sala served as the church, about 1891. Its shoulder is drawn at 5.9 m from the photos; sheet 20 gives 6.27 m."
+}

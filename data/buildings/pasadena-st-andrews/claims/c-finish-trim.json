@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-trim",
+  "attribute": "trim.finish",
+  "value": "stucco",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "fl_detail_2009"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

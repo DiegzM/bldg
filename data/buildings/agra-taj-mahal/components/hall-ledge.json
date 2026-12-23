@@ -1,0 +1,30 @@
+{
+ "id": "hall-ledge",
+ "name": "Inner hall, foot of the dome",
+ "generator": "tajm_ledge",
+ "params": {
+  "ap": 8.86,
+  "r": 8.84,
+  "z": 24.39
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-tomb",
+  "c-hall",
+  "c-inner-dome",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "wagon-court-floor",
+  "name": "Wagon court floor",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        149.02,
+        16.0
+      ],
+      [
+        217.9,
+        16.0
+      ],
+      [
+        217.9,
+        111.6
+      ],
+      [
+        149.02,
+        111.6
+      ]
+    ],
+    "z": -5.05,
+    "thick": 0.5,
+    "holes": [
+      [
+        [
+          160,
+          17.2
+        ],
+        [
+          208,
+          17.2
+        ],
+        [
+          208,
+          37.6
+        ],
+        [
+          160,
+          37.6
+        ]
+      ],
+      [
+        [
+          160,
+          92.0
+        ],
+        [
+          208,
+          92.0
+        ],
+        [
+          208,
+          105.4
+        ],
+        [
+          160,
+          105.4
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-sheds",
+    "c-levels",
+    "c-stone-date",
+    "c-demolished",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-dome-removed",
+  "attribute": "dates.dome_removed",
+  "value": "22 November 1954",
+  "valid_from": 1954,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_de",
+    "bt_baumgarten",
+    "ruin_no_dome"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

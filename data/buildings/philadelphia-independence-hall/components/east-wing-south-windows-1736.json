@@ -1,0 +1,148 @@
+{
+ "id": "east-wing-south-windows-1736",
+ "name": "East wing, south windows",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   43.49,
+   5.53
+  ],
+  "b": [
+   56.629999999999995,
+   5.53
+  ],
+  "openings": [
+   {
+    "at": 12.14,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 9.86,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 7.67,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 5.51,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 3.32,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 12.14,
+    "w": 0.97,
+    "sill": 4.0,
+    "head": 5.2,
+    "panes": [
+     3,
+     2
+    ]
+   },
+   {
+    "at": 9.86,
+    "w": 0.97,
+    "sill": 4.0,
+    "head": 5.2,
+    "panes": [
+     3,
+     2
+    ]
+   },
+   {
+    "at": 7.67,
+    "w": 0.97,
+    "sill": 4.0,
+    "head": 5.2,
+    "panes": [
+     3,
+     2
+    ]
+   },
+   {
+    "at": 5.51,
+    "w": 0.97,
+    "sill": 4.0,
+    "head": 5.2,
+    "panes": [
+     3,
+     2
+    ]
+   },
+   {
+    "at": 3.32,
+    "w": 0.97,
+    "sill": 4.0,
+    "head": 5.2,
+    "panes": [
+     3,
+     2
+    ]
+   },
+   {
+    "at": 1.06,
+    "w": 0.97,
+    "sill": 4.0,
+    "head": 5.2,
+    "panes": [
+     3,
+     2
+    ]
+   }
+  ],
+  "deep": 0.08,
+  "frame": 0.11,
+  "bar": 0.026,
+  "sills": 0.06
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1736,
+ "valid_to": 1812,
+ "claims": [
+  "c-wings-first",
+  "c-wings-first-look",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

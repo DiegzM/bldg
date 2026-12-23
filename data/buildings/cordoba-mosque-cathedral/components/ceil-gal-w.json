@@ -1,0 +1,32 @@
+{
+  "id": "ceil-gal-w",
+  "name": "Ceiling of the west gallery",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        -36.75,
+        0.1,
+        -31.6,
+        59.15
+      ]
+    ],
+    "z": 7.4,
+    "foot": 7.2,
+    "under": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": null,
+  "claims": [
+    "c-galleries",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

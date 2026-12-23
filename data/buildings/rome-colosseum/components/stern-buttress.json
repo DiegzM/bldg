@@ -1,0 +1,59 @@
+{
+  "id": "stern-buttress",
+  "name": "Brick buttress, east end",
+  "generator": "colos_spur",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "items": [
+      {
+        "u": 3.5,
+        "side": -1,
+        "d": 0.25,
+        "t": 3.0,
+        "outline": [
+          [
+            -0.02,
+            -0.5
+          ],
+          [
+            17.0,
+            -0.5
+          ],
+          [
+            9.6,
+            20.5
+          ],
+          [
+            0.6,
+            44.3
+          ],
+          [
+            -0.02,
+            44.3
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1807,
+  "claims": [
+    "c-stern-1807",
+    "c-fin-brick",
+    "c-col-brick-stern"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick-stern"
+  }
+}

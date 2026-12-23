@@ -1,0 +1,25 @@
+{
+  "id": "inside_2026_54",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Interior_of_the_Colosseum_54.jpg",
+  "title": "Colosseum in September 2026: north half seen from the south",
+  "kind": "photo",
+  "note": "All tiers of the north half, rebuilt rows of the top tier in the middle, travertine blocks along the wall top.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page of the same set",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "98870b7b56f0bba3105ae1000b22fb883e28f653a2cd91b5cf9dd711e6e408f9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8897,
+    "lon": 12.492,
+    "heading_deg": 20,
+    "shows": "north half seen from the south",
+    "approximate": true
+  }
+}

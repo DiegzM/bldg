@@ -1,0 +1,36 @@
+{
+ "id": "east-arcade-south-cornice",
+ "name": "East arcade, south cornice",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    32.546,
+    9.37
+   ],
+   [
+    43.07,
+    9.37
+   ]
+  ],
+  "z": 5.76,
+  "height": 0.6,
+  "depth": 0.42
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

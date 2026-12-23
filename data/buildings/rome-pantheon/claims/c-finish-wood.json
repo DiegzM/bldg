@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-wood",
+  "attribute": "finish.roof_frame",
+  "value": "plain-wood",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "desgodetz_long",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

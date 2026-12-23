@@ -1,0 +1,168 @@
+{
+  "source": "habs_photo_s",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026247pv.jpg",
+  "size_px": [
+    1024,
+    741
+  ],
+  "points": [
+    {
+      "px": [
+        441,
+        286.5
+      ],
+      "at": [
+        17.656,
+        -3.24,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        460,
+        286.5
+      ],
+      "at": [
+        20.263,
+        -6.011,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        486,
+        286.5
+      ],
+      "at": [
+        23.758,
+        -7.512,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        515,
+        286.5
+      ],
+      "at": [
+        27.482,
+        -7.512,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        542,
+        286.5
+      ],
+      "at": [
+        30.977,
+        -6.011,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        560,
+        286.5
+      ],
+      "at": [
+        33.584,
+        -3.24,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        702.4,
+        260
+      ],
+      "at": [
+        51.24,
+        0,
+        18.33
+      ],
+      "what": "south-east corner, balustrade top"
+    },
+    {
+      "px": [
+        300,
+        261
+      ],
+      "at": [
+        0,
+        0,
+        18.33
+      ],
+      "what": "south-west corner, balustrade top"
+    },
+    {
+      "px": [
+        583,
+        296
+      ],
+      "at": [
+        36.29,
+        0,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        583,
+        317.6
+      ],
+      "at": [
+        36.29,
+        0,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        582,
+        336.5
+      ],
+      "at": [
+        36.29,
+        0,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        593.6,
+        236.5
+      ],
+      "at": [
+        37.75,
+        5.35,
+        21.65
+      ],
+      "what": "chimney top"
+    },
+    {
+      "px": [
+        405,
+        238
+      ],
+      "at": [
+        13.06,
+        5.35,
+        21.65
+      ],
+      "what": "chimney top"
+    }
+  ],
+  "level": true,
+  "eye": 1.6
+}

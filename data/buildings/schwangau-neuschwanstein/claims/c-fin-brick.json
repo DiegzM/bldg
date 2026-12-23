@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-brick",
+  "attribute": "finish.gatehouse",
+  "value": "brick",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dewiki",
+    "loc_photochrom"
+  ],
+  "locator": "Torhaus",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

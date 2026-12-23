@@ -1,0 +1,44 @@
+{
+  "id": "red-temple-s",
+  "name": "South Red Temple",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -9.9,
+        45,
+        -3.5,
+        50.2
+      ],
+      "z0": -1.0,
+      "foot": 3.0,
+      "tiers": [
+        {
+          "h": 1.7,
+          "lean": 0.22
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1486,
+  "valid_to": 1522,
+  "claims": [
+    "c-red-temple-s",
+    "c-stage6-date",
+    "c-color-south",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "rotation_deg": 180
+}

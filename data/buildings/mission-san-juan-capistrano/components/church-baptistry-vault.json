@@ -1,0 +1,50 @@
+{
+  "id": "church-baptistry-vault",
+  "name": "Vault of the baptistry",
+  "generator": "sail_vault",
+  "params": {
+    "ring": [
+      [
+        10.19,
+        9.5
+      ],
+      [
+        14.4,
+        9.5
+      ],
+      [
+        14.4,
+        14.1
+      ],
+      [
+        10.19,
+        14.1
+      ]
+    ],
+    "center": [
+      12.3,
+      11.8
+    ],
+    "spring": 3.4,
+    "flat": 0.6,
+    "thickness": 0.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-baptistry",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-central-hall",
+  "attribute": "room.central_hall",
+  "value": "12.01 by 6.07 m, engaged Doric columns, three arches on each side, brick floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09",
+    "habs_22"
+  ],
+  "locator": "written 39'-5\" x 19'-11\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

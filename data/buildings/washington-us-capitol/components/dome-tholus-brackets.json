@@ -1,0 +1,28 @@
+{
+  "id": "dome-tholus-brackets",
+  "name": "Brackets under the roof of the lantern",
+  "generator": "uscap_modillions",
+  "params": {
+    "n": 12,
+    "r": 2.95,
+    "z0": 75.35,
+    "z1": 75.98,
+    "width": 0.32,
+    "reach": 0.36,
+    "first": 15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

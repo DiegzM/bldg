@@ -1,0 +1,15 @@
+{
+  "id": "c-col-limestone",
+  "attribute": "color.walls",
+  "value": "#cbc4bc",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "aerial_nw"
+  ],
+  "locator": null,
+  "method": "Median of a sunlit patch in the cited photograph of the Palas wing (#c8c1bc), a touch lighter for the haze.",
+  "derived_from": [],
+  "note": ""
+}

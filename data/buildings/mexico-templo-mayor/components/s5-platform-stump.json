@@ -1,0 +1,77 @@
+{
+  "id": "s5-platform-stump",
+  "name": "Stage V, the low platform under the leveling fill",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -42.5,
+        -34.1,
+        25.5,
+        33.4
+      ],
+      "z0": -2.4,
+      "foot": 1.2,
+      "tiers": [
+        {
+          "h": 1.0
+        }
+      ]
+    },
+    "inner": [
+      {
+        "base": [
+          -40,
+          -34,
+          -24,
+          -18
+        ],
+        "z0": -3.6,
+        "foot": 0,
+        "tiers": [
+          {
+            "h": 12
+          }
+        ]
+      }
+    ],
+    "cut": {
+      "rect": [
+        -55,
+        -41,
+        33,
+        39
+      ],
+      "step": 3.0,
+      "rough": 0.2,
+      "z": -1.0,
+      "seed": 5,
+      "zones": []
+    },
+    "core": "+#7d7266"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "valid_to": 1978,
+  "claims": [
+    "c-stage5-date",
+    "c-plan-5",
+    "c-heights",
+    "c-cut-heights",
+    "c-demolition",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "replaces": "s5-platform",
+  "build_note": "Gamio's hole of 1914 is left out of this part from the start: until 1914 the leveling fill hides it."
+}

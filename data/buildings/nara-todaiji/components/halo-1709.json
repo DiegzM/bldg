@@ -1,0 +1,49 @@
+{
+  "id": "halo-1709",
+  "name": "Gilded wooden halo",
+  "generator": "ndj_halo",
+  "params": {
+    "at": [
+      0,
+      7.6,
+      5.5
+    ],
+    "w": 21.4,
+    "h": 23.0,
+    "t": 0.6,
+    "rays": 16,
+    "foot": 0.35,
+    "posts": [
+      [
+        -5,
+        0,
+        16
+      ],
+      [
+        5,
+        0,
+        16
+      ]
+    ],
+    "figures": 16,
+    "size": 2.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-halo",
+    "c-finish-halo",
+    "c-color-halo"
+  ],
+  "finish": {
+    "claim": "c-finish-halo"
+  },
+  "color": {
+    "claim": "c-color-halo"
+  }
+}

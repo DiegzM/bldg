@@ -1,0 +1,25 @@
+{
+  "id": "east_2004",
+  "url": "https://commons.wikimedia.org/wiki/File:East_side_of_the_Pantheon_in_Rome,_2004.jpg",
+  "title": "East side of the drum, 2004",
+  "kind": "photo",
+  "note": "Drum from the south-east: relieving arches, slit windows, bracketed cornices and the plain end wall of the rear rooms with two windows.",
+  "date": "2004-08-26",
+  "date_basis": "date on the page",
+  "author": "HombreDHojalata",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9547e69b173ca1e217205e3cf8db07a92f602a101c2657526d8e3633ac7ed65e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8983,
+    "lon": 12.47725,
+    "heading_deg": 310,
+    "shows": "east side of the drum and the rear wall",
+    "approximate": true
+  }
+}

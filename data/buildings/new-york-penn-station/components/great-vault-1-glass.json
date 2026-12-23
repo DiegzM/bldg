@@ -1,0 +1,39 @@
+{
+  "id": "great-vault-1-glass",
+  "name": "Concourse vault 1: glass",
+  "generator": "pnyc_glassbay",
+  "params": {
+    "spring": 9.6,
+    "rise": 15.7,
+    "part": "glass",
+    "rows": 20,
+    "shut": 4,
+    "purlin": 1,
+    "skip": 0,
+    "edges": "",
+    "width": 30.0,
+    "bay": 25.6,
+    "panes": 11,
+    "rib": 0.6,
+    "rib_deep": 1.1
+  },
+  "position": [
+    56.1,
+    36.3,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-glass",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

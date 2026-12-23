@@ -1,0 +1,15 @@
+{
+  "id": "c-church-fittings",
+  "attribute": "church fittings",
+  "value": "ambo, altar screen and altar of the church",
+  "valid_from": 562,
+  "valid_to": 1453,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": "known from Paul the Silentiary's poem of 563; only the kind and place are drawn",
+  "derived_from": [],
+  "note": "Shapes are plain stand-ins."
+}

@@ -1,0 +1,71 @@
+{
+  "id": "scaffold_north_1",
+  "name": "Scaffold round the Palas, north side, stage 1",
+  "generator": "nsw_scaffold",
+  "params": {
+    "path": [
+      [
+        0.3,
+        7.4
+      ],
+      [
+        -2.7,
+        13.0
+      ],
+      [
+        -9.6,
+        14.4
+      ],
+      [
+        -16.7,
+        14.4
+      ],
+      [
+        -28,
+        11.6
+      ],
+      [
+        -31.5,
+        16.0
+      ],
+      [
+        -42.8,
+        16.0
+      ],
+      [
+        -43.5,
+        9.6
+      ],
+      [
+        -58.4,
+        6.2
+      ]
+    ],
+    "z0": -14,
+    "z1": 3.9,
+    "closed": false,
+    "lift": 4.2,
+    "bay": 3.6,
+    "dense": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "valid_to": 1876,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-scaffold",
+    "c-scaffold-years",
+    "c-years-palas-shell",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ]
+}

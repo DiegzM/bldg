@@ -1,0 +1,15 @@
+{
+  "id": "byzantine_legacy",
+  "url": "https://www.thebyzantinelegacy.com/hagia-sophia",
+  "title": "The Byzantine Legacy: Hagia Sophia",
+  "kind": "text",
+  "note": "Building history by date: atrium remains gone in the 1870s, which buttresses are Byzantine, windows of the side walls, first dome, porches.",
+  "publisher": "The Byzantine Legacy",
+  "archive_url": null,
+  "sha256": "d1415c485b9a48a414f02218ec0876be9de00f036f899424191aa4709298e65f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

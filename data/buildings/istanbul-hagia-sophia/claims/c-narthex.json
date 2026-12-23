@@ -1,0 +1,16 @@
+{
+  "id": "c-narthex",
+  "attribute": "narthexes.sizes",
+  "value": "inner 8.6 m wide with a gallery over it, outer 4.5 m wide and 9 m high",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009",
+    "commons_plan_140"
+  ],
+  "locator": "fig 1.5",
+  "method": "read off the printed survey section by the meter marks on its own frame, good to about 0.15 m",
+  "derived_from": [],
+  "note": ""
+}

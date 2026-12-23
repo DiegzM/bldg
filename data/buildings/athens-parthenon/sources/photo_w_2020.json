@@ -1,0 +1,25 @@
+{
+  "id": "photo_w_2020",
+  "url": "https://commons.wikimedia.org/wiki/File:West_Facade_of_the_Parthenon_on_September_20,_2020.jpg",
+  "title": "Photo 2020: west front in scaffold",
+  "kind": "photo",
+  "note": "Pipe scaffold over the whole west front; a coffer slab in front shows the ceiling panels.",
+  "date": "2020-09-20",
+  "date_basis": "photo data",
+  "author": "George E. Koronaios",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0d9d4163ff441147fde44a43dcc524d8d010f0ca7669a6e4da356e7cfe359f90",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97105,
+    "lon": 23.72575,
+    "heading_deg": 60,
+    "shows": "west front",
+    "approximate": true
+  }
+}

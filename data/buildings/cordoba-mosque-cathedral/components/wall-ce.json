@@ -1,0 +1,71 @@
+{
+  "id": "wall-ce",
+  "name": "East wall of the courtyard",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      88.2,
+      0
+    ],
+    "b": [
+      88.2,
+      60.6
+    ],
+    "z0": -3,
+    "z1": 11.4,
+    "t": 1.6,
+    "buttress": [
+      {
+        "at": 59.4,
+        "w": 2.4,
+        "d": 1.5,
+        "top": 11.4
+      },
+      {
+        "at": 46,
+        "w": 2.0,
+        "d": 1.5,
+        "top": 11.4
+      },
+      {
+        "at": 33,
+        "w": 2.0,
+        "d": 1.5,
+        "top": 11.4
+      },
+      {
+        "at": 20,
+        "w": 2.0,
+        "d": 1.5,
+        "top": 11.4
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 11.11,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-court-3",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

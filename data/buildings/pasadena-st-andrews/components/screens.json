@@ -1,0 +1,49 @@
+{
+  "id": "screens",
+  "name": "Marble screens with gilt grilles",
+  "generator": "gilt_screens",
+  "params": {
+    "items": [
+      [
+        6.42,
+        8.36,
+        0.4
+      ],
+      [
+        2.75,
+        5.18,
+        0.4
+      ],
+      [
+        6.42,
+        8.36,
+        15.1
+      ],
+      [
+        2.75,
+        5.18,
+        15.1
+      ]
+    ],
+    "z": 1.4,
+    "h": 2.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-screens",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

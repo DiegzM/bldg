@@ -1,0 +1,38 @@
+{
+ "id": "floor-hall",
+ "name": "Brick floor of the hall",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     13.3,
+     0.02,
+     0.4,
+     19.2,
+     12.96,
+     0.78
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-floor-heights",
+  "c-central-hall",
+  "finish-hall-floor",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-hall-floor"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

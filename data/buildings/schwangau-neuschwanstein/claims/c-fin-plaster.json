@@ -1,0 +1,13 @@
+{
+  "id": "c-fin-plaster",
+  "attribute": "finish.inside",
+  "value": "plaster",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Painted plaster is the usual ground for wall paintings of the period.",
+  "derived_from": [],
+  "note": ""
+}

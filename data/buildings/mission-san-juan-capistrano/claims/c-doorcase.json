@@ -1,0 +1,16 @@
+{
+  "id": "c-doorcase",
+  "attribute": "entrance.doorcase",
+  "value": "The south door has a plaster frame painted red and green: two pilasters with stacked urns, and a plaque under a stepped cornice.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_18",
+    "doorcase_2020"
+  ],
+  "locator": "sheet 18, details of entrance",
+  "method": null,
+  "derived_from": [],
+  "note": "The plaque reads Serra's Church; the letters are not drawn."
+}

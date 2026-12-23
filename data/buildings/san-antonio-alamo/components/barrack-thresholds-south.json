@@ -1,0 +1,94 @@
+{
+  "id": "barrack-thresholds-south",
+  "name": "Door sills of the Long Barrack, south part",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.006,
+        28.646,
+        -0.65,
+        0.89,
+        29.864,
+        -0.006
+      ],
+      [
+        0.006,
+        21.116,
+        -0.65,
+        0.89,
+        23.264,
+        -0.006
+      ],
+      [
+        0.006,
+        16.186,
+        -0.65,
+        0.89,
+        17.364,
+        -0.006
+      ],
+      [
+        0.006,
+        12.496,
+        -0.65,
+        0.89,
+        14.634,
+        -0.006
+      ],
+      [
+        0.006,
+        9.886,
+        -0.65,
+        0.89,
+        11.044,
+        -0.006
+      ],
+      [
+        0.006,
+        3.486,
+        -0.65,
+        0.89,
+        5.624,
+        -0.006
+      ],
+      [
+        1.446,
+        0.006,
+        -0.65,
+        2.634,
+        0.99,
+        -0.006
+      ],
+      [
+        7.106,
+        0.006,
+        -0.65,
+        8.294,
+        0.99,
+        -0.006
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "valid_from": 1727,
+  "valid_to": 1913,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "note": "Drawn so that each doorway has a floor: the ground lay about 0.3 m below the floors before 1889.",
+  "claims": [
+    "c-convento-1727",
+    "c-convento-plan",
+    "c-convento-heights",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone",
+  "attribute": "color.walls",
+  "value": "#bfa673",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_c",
+    "south_a"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: sunlit buttresses",
+  "derived_from": [],
+  "note": ""
+}

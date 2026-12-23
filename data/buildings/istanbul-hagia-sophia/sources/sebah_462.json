@@ -1,0 +1,25 @@
+{
+  "id": "sebah_462",
+  "url": "https://commons.wikimedia.org/wiki/File:Ste._Sophie_-_S%C3%A9bah_%26_Joaillier._LCCN2003680769.jpg",
+  "title": "South-east corner of the nave (Sébah & Joaillier 462)",
+  "kind": "photo",
+  "note": "Panel fills the height between the cornices; minbar, ring lamps on long chains, muezzin platform, steps up to the east part, mats on the floor.",
+  "date": "1888",
+  "date_basis": "date in the Library of Congress record",
+  "author": "Sébah & Joaillier",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8b7f5694d8ca8ed70896abb872a4805cebe96dd9c6d608d16b0efd1d9eecf2e1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 145,
+    "shows": "apse windows, minbar and south-east exedra",
+    "approximate": true
+  }
+}

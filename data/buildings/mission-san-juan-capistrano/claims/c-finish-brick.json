@@ -1,0 +1,17 @@
+{
+  "id": "c-finish-brick",
+  "attribute": "finish.floor",
+  "value": "brick",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "habs_sheet_11",
+    "highsmith_2012"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Square and diamond clay tiles."
+}

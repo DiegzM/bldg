@@ -1,0 +1,15 @@
+{
+  "id": "c-col-metal",
+  "attribute": "color.metal",
+  "value": "#5f5f5d",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_2026_54"
+  ],
+  "locator": null,
+  "method": "Grey of the metal cross in the photo.",
+  "derived_from": [],
+  "note": ""
+}

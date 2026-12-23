@@ -1,0 +1,18 @@
+{
+  "id": "c-chapel-bare",
+  "attribute": "walls.condition",
+  "value": "The plaster had fallen and the chapel stood in bare adobe.",
+  "level": "documented",
+  "valid_from": 1860,
+  "valid_to": 1922,
+  "sources": [
+    "engelhardt_roofed",
+    "engelhardt_chapel",
+    "chs_725",
+    "jackson_1899"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The start year is a guess: the decay followed the sale of 1845."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c-rear-before-tower",
+  "attribute": "rear.before_tower",
+  "value": "plain brick wall with a middle door and a stair window",
+  "valid_from": 1735,
+  "valid_to": 1750,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "No view of the south side before the tower was found. The stair stood at the south end of the hall, so a door and a tall stair window are drawn in the style of the rest.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,27 @@
+{
+ "id": "north-portico-lantern",
+ "name": "Hanging lantern",
+ "generator": "wh_lantern",
+ "params": {
+  "at": [
+   [
+    25.62,
+    32.6
+   ]
+  ],
+  "top": 15.0,
+  "low": 7.6,
+  "r": 0.42
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-lantern",
+  "c-north-portico-size"
+ ]
+}

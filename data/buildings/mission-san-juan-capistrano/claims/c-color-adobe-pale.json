@@ -1,0 +1,16 @@
+{
+  "id": "c-color-adobe-pale",
+  "attribute": "color.adobe_pale",
+  "value": "#c2ab88",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "plaza_church_2019",
+    "jackson_1899"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

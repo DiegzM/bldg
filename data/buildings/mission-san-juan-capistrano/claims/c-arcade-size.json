@@ -1,0 +1,18 @@
+{
+  "id": "c-arcade-size",
+  "attribute": "corridors.size",
+  "value": "Square brick piers about 0.57 m thick with stepped foot and head; arches of uneven width, crown about 3.7 m, wall 4.7 m high.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_11",
+    "habs_sheet_23",
+    "habs_sheet_29",
+    "habs_sheet_30"
+  ],
+  "locator": "sheets 29 and 30, elevations of arcade",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

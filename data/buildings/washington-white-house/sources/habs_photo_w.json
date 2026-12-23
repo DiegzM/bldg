@@ -1,0 +1,48 @@
+{
+  "id": "habs_photo_w",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026236pv.jpg",
+  "title": "HABS photo DC-37-85: west end",
+  "kind": "photo",
+  "note": "whole west end from the terrace roof, paint removed",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "c01dea91b7d84cb12b7be6b6d869cedbb31eaacfa90dd49288514acdfbe9b1d6",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8977,
+    "lon": -77.0371,
+    "heading_deg": 90,
+    "shows": "west end from the west terrace",
+    "approximate": true,
+    "model": {
+      "at": [
+        -35.723,
+        13.013,
+        5.725
+      ],
+      "look": [
+        1.963,
+        13.647,
+        5.725
+      ],
+      "fov": 41.332,
+      "shift": [
+        0.0,
+        0.1896
+      ],
+      "size_px": [
+        1024,
+        727
+      ],
+      "residual_px": 2.5,
+      "quality": "good"
+    }
+  }
+}

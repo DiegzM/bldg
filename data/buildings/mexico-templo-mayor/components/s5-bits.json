@@ -1,0 +1,92 @@
+{
+  "id": "s5-bits",
+  "name": "Stage V, what is left of the low platform",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          -22,
+          30.6,
+          25.5,
+          33.4
+        ],
+        "z0": -4.2,
+        "z1": -1.45
+      },
+      {
+        "rect": [
+          23.4,
+          -31,
+          25.5,
+          30.5
+        ],
+        "z0": -4.2,
+        "z1": -1.45
+      },
+      {
+        "rect": [
+          -22,
+          -34.1,
+          25.5,
+          -31.5
+        ],
+        "z0": -4.2,
+        "z1": -1.45
+      }
+    ],
+    "inner": [
+      {
+        "base": [
+          15.18,
+          -16.52,
+          50.02,
+          -14.48
+        ],
+        "z0": -3.93,
+        "foot": 0,
+        "tiers": [
+          {
+            "h": 8
+          }
+        ]
+      }
+    ],
+    "cut": {
+      "rect": [
+        -24,
+        -36,
+        28,
+        35
+      ],
+      "step": 1.3,
+      "rough": 0.15,
+      "z": -1.55,
+      "seed": 51,
+      "zones": []
+    },
+    "core": "+#7d7266"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "claims": [
+    "c-stage5-date",
+    "c-plan-5",
+    "c-heights",
+    "c-cut-heights",
+    "c-demolition",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "replaces": "s5-platform-stump"
+}

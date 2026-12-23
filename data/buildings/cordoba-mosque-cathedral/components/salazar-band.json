@@ -1,0 +1,33 @@
+{
+  "id": "salazar-band",
+  "name": "Chapel of Cardinal Salazar, lower cornice",
+  "generator": "mqc_drum",
+  "params": {
+    "half": 7.55,
+    "z0": 16.6,
+    "z1": 17.2,
+    "rise": 0.05,
+    "over": 0.35,
+    "inner": 7.38,
+    "band": 0.3,
+    "roof": "#bfa673"
+  },
+  "position": [
+    18.25,
+    -108.0,
+    0
+  ],
+  "valid_from": 1697,
+  "valid_to": null,
+  "claims": [
+    "c-salazar",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "roof-a1-2",
+  "name": "Roof, Almanzor's aisles 2, 3, part 2",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "width": 5.81,
+    "length": 12.0,
+    "rise": 1.85,
+    "eave": 0.05,
+    "z": 10.3,
+    "xs": [
+      0,
+      6.15
+    ],
+    "gable": "#dcbd84"
+  },
+  "position": [
+    44.195,
+    -41.0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": 1547,
+  "claims": [
+    "c-years-4",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

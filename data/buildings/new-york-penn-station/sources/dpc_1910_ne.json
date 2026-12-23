@@ -1,0 +1,44 @@
+{
+  "id": "dpc_1910_ne",
+  "url": "https://www.loc.gov/item/2016815432/",
+  "title": "Detroit photo: from the north-east across the pit",
+  "kind": "photo",
+  "note": "Whole front with the waiting room above",
+  "date": "1910",
+  "date_basis": "the front is finished, the lot opposite still a pit",
+  "author": "Detroit Publishing Co.",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 40.7514,
+    "lon": -73.9902,
+    "heading_deg": 235,
+    "shows": "whole front from the north-east",
+    "approximate": true,
+    "model": {
+      "at": [
+        318.231,
+        145.995,
+        15.245
+      ],
+      "look": [
+        184.445,
+        65.282,
+        12.37
+      ],
+      "fov": 55.794,
+      "size_px": [
+        1024,
+        822
+      ],
+      "residual_px": 2.5,
+      "quality": "good"
+    }
+  }
+}

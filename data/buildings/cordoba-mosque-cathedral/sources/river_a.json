@@ -1,0 +1,43 @@
+{
+  "id": "river_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Cathedral%E2%80%93Mosque_of_C%C3%B3rdoba_-_view_from_the_Roman_bridge_(6933162364).jpg",
+  "title": "From the Roman bridge, 2012",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South side: crossing, choir roof, Salazar chapel and tower above the outer wall.",
+  "date": "2012-04-08",
+  "date_basis": "photo data on the file page",
+  "author": "Michal Osmenda",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878309,
+    "lon": -4.777392,
+    "heading_deg": 283.3,
+    "shows": "south side from the bridge",
+    "approximate": true,
+    "model": {
+      "at": [
+        -3.299,
+        -251.132,
+        -5.0
+      ],
+      "look": [
+        5.101,
+        -50.909,
+        8.954
+      ],
+      "fov": 24.299,
+      "size_px": [
+        1280,
+        850
+      ],
+      "residual_px": 4.6,
+      "quality": "good"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "241c8cb3227d9d39cf9736f5fd6cbcaa170802ab974a434de94f53b9ffce5876",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

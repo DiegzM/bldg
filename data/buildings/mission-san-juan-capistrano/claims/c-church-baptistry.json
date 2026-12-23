@@ -1,0 +1,15 @@
+{
+  "id": "c-church-baptistry",
+  "attribute": "baptistry",
+  "value": "A small room on the east side of the narthex was the baptistry.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02"
+  ],
+  "locator": "sheet 2, lettered at the south end",
+  "method": null,
+  "derived_from": [],
+  "note": "Only its base is known; the walls above are guessed."
+}

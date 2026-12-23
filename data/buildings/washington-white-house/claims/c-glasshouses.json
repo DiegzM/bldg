@@ -1,0 +1,17 @@
+{
+  "id": "c-glasshouses",
+  "attribute": "glasshouses.lower",
+  "value": "lower glasshouses on the ground west and south of the terrace",
+  "valid_from": 1880,
+  "valid_to": 1902,
+  "level": "inferred",
+  "sources": [
+    "stereo_1901_west",
+    "stereo_1869_west",
+    "restoration_1903"
+  ],
+  "locator": "photos of 1869, 1901 and 1902",
+  "method": "places and sizes judged by eye from one high photo; no plan was found",
+  "derived_from": [],
+  "note": ""
+}

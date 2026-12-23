@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-concrete",
+  "attribute": "finish.below_ground",
+  "value": "concrete",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_gibbs"
+  ],
+  "locator": "platforms and floors",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

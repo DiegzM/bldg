@@ -1,0 +1,16 @@
+{
+  "id": "c-color-gilt",
+  "attribute": "color.lamps",
+  "value": "#b08a3c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "fl_nave_2012",
+    "fl_nave_2025"
+  ],
+  "locator": null,
+  "method": "read by eye from the photos",
+  "derived_from": [],
+  "note": ""
+}

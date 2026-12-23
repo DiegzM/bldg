@@ -1,0 +1,15 @@
+{
+  "id": "c-color-spire",
+  "attribute": "color.spire",
+  "value": "#6f7678",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "fl_apse_2013"
+  ],
+  "locator": null,
+  "method": "the spire is of lead too and looks darker because of its many edges",
+  "derived_from": [],
+  "note": ""
+}

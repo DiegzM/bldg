@@ -1,0 +1,57 @@
+{
+ "id": "tower-east-windows",
+ "name": "Tower windows, east",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   21.49,
+   -9.45
+  ],
+  "b": [
+   21.49,
+   0.03
+  ],
+  "openings": [
+   {
+    "at": 4.75,
+    "w": 1.84,
+    "sill": 4.08,
+    "head": 7.13,
+    "panes": [
+     4,
+     6
+    ]
+   },
+   {
+    "at": 4.75,
+    "w": 1.84,
+    "sill": 8.1,
+    "head": 11.25,
+    "panes": [
+     4,
+     6
+    ]
+   }
+  ],
+  "deep": 0.09,
+  "frame": 0.17,
+  "bar": 0.03,
+  "sills": 0.09,
+  "casing": 0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

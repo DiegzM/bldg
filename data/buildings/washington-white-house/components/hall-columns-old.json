@@ -1,0 +1,45 @@
+{
+ "id": "hall-columns-old",
+ "name": "Four columns between the halls",
+ "generator": "wh_columns",
+ "params": {
+  "at": [
+   [
+    19.85,
+    16.0
+   ],
+   [
+    23.5,
+    16.0
+   ],
+   [
+    27.7,
+    16.0
+   ],
+   [
+    31.8,
+    16.0
+   ]
+  ],
+  "z0": 3.862,
+  "z1": 8.45,
+  "radius": 0.24,
+  "order": "tuscan",
+  "sides": 14
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-plan-1803",
+  "c-state-floor-plan",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

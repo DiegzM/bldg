@@ -20,7 +20,7 @@ def _handler():
     return functools.partial(Handler, directory=str(data.REPO))
 
 
-def render(building_id, jobs, quality="high"):
+def render(building_id, jobs, quality="high", land=True):
     """Render each job {at, look, fov, inside, year, width, height, path} in one headless browser. Outside views go
     first: the inside view changes the light for the rest of the page. Returns (page errors, console warnings)."""
     try:
@@ -31,7 +31,7 @@ def render(building_id, jobs, quality="high"):
         raise BldgError("there is no built model to look at", f"run `bldg build --timeline --building {building_id}` first")
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), _handler())
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    url = f"http://127.0.0.1:{server.server_port}/viewer/index.html?b={building_id}&cover&q={quality}"
+    url = f"http://127.0.0.1:{server.server_port}/viewer/index.html?b={building_id}&cover&q={quality}{'' if land else '&land=0'}"
     flags = ["--ignore-gpu-blocklist", "--enable-unsafe-swiftshader"] + (["--use-angle=swiftshader"] if sys.platform.startswith("linux") else [])
     proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
     errors, warnings = [], []
@@ -48,7 +48,7 @@ def render(building_id, jobs, quality="high"):
             page.on("pageerror", lambda e: errors.append(str(e)))
             page.on("console", lambda m: warnings.append(m.text) if m.type in ("warning", "error") else None)
             page.goto(url, wait_until="networkidle", timeout=120000)
-            page.wait_for_function("window.bldg && window.bldg.items && window.bldg.items.size > 0", timeout=120000)
+            page.wait_for_function("window.bldg && window.bldg.items && window.bldg.items.size > 0 && window.bldg.settled !== false", timeout=120000)  # settled: the landscape is in, or there is none
             start_year = page.evaluate("window.bldg.api.year")
             waited = False
             for job in ordered:

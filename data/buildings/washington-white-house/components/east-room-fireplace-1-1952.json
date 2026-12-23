@@ -1,0 +1,37 @@
+{
+ "id": "east-room-fireplace-1-1952",
+ "name": "East Room fireplace 1",
+ "generator": "wh_fireplace",
+ "params": {
+  "a": [
+   38.95,
+   1.0
+  ],
+  "b": [
+   38.95,
+   25.1
+  ],
+  "at": 4.23,
+  "z0": 3.892,
+  "w": 1.2,
+  "h": 1.05,
+  "wide": 2.0,
+  "tall": 1.45,
+  "marble": "#6e4038"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1952,
+ "valid_to": null,
+ "claims": [
+  "c-state-floor-plan",
+  "c-east-room",
+  "c-color-east-room"
+ ],
+ "color": {
+  "claim": "c-color-east-room"
+ }
+}

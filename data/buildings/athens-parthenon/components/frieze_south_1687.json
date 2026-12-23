@@ -1,0 +1,96 @@
+{
+  "id": "frieze_south_1687",
+  "name": "Triglyphs and panels, south",
+  "generator": "parth_entablature",
+  "params": {
+    "a": [
+      0.133,
+      0.133
+    ],
+    "b": [
+      69.407,
+      0.133
+    ],
+    "z0": 12.325,
+    "stretch": [
+      [
+        0,
+        21.7529
+      ],
+      [
+        51.8159,
+        69.274
+      ]
+    ],
+    "thickness": 1.78,
+    "architrave": 1.349,
+    "frieze": 1.346,
+    "geison": 0.595,
+    "projection": 0.7,
+    "triglyphs": [
+      0.4215,
+      2.4977,
+      4.574,
+      6.7214,
+      8.8687,
+      11.016,
+      13.1634,
+      15.3108,
+      17.4581,
+      19.6055,
+      21.7529,
+      23.9002,
+      26.0476,
+      28.1949,
+      30.3423,
+      32.4896,
+      34.637,
+      36.7844,
+      38.9317,
+      41.079,
+      43.2264,
+      45.3738,
+      47.5211,
+      49.6685,
+      51.8159,
+      53.9633,
+      56.1106,
+      58.2579,
+      60.4053,
+      62.5526,
+      64.7,
+      66.7763,
+      68.8525
+    ],
+    "triglyph_width": 0.843,
+    "corners": [
+      1,
+      1
+    ],
+    "layers": [
+      "frieze"
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1687,
+  "valid_to": 1801,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-entablature",
+    "c-colonnade",
+    "c-metopes",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "frieze_south"
+}

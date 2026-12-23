@@ -1,0 +1,35 @@
+{
+  "id": "senate-roof-house",
+  "name": "Low raised roof over the chamber of the Senate extension",
+  "generator": "uscap_face4",
+  "params": {
+    "x0": -13,
+    "y0": -12.5,
+    "x1": 13,
+    "y1": 12.5,
+    "z0": 20.15,
+    "z1": 21.3,
+    "t": 0.5,
+    "panels": 4.2
+  },
+  "position": [
+    0,
+    88.7,
+    0
+  ],
+  "valid_from": 1859,
+  "valid_to": 1950,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-wing-roofs-1950",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

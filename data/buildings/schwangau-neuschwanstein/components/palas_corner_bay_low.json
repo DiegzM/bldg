@@ -1,0 +1,77 @@
+{
+  "id": "palas_corner_bay_low",
+  "name": "Bay beside the stair tower: lower walls",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -28.05,
+        8.4
+      ],
+      [
+        -28.05,
+        11.3
+      ],
+      [
+        -32.2,
+        11.3
+      ]
+    ],
+    "closed": false,
+    "skip": [],
+    "z0": 0,
+    "z1": 14.3,
+    "rows": [
+      {
+        "side": 1,
+        "z": 9.8,
+        "h": 2.0,
+        "w": 0.9,
+        "n": 1,
+        "at": [
+          2.1
+        ]
+      },
+      {
+        "side": 1,
+        "z": 5.05,
+        "h": 1.9,
+        "w": 0.9,
+        "n": 1,
+        "at": [
+          2.1
+        ]
+      },
+      {
+        "side": 1,
+        "z": 0.125,
+        "h": 1.95,
+        "w": 0.9,
+        "n": 1,
+        "at": [
+          2.1
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "palas_corner_bay_start"
+}

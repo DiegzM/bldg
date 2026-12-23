@@ -1,0 +1,40 @@
+{
+  "id": "crossing-drum",
+  "name": "Crossing, eight-sided drum, lower storey",
+  "generator": "mqc_drum",
+  "params": {
+    "half": 8.0,
+    "z0": 26.6,
+    "z1": 31.0,
+    "rise": 0.25,
+    "over": 0.35,
+    "inner": 7.38,
+    "trim": "#9a4a38",
+    "windows": {
+      "n": 1,
+      "w": 1.7,
+      "sill": 28.0,
+      "head": 30.1,
+      "shape": "round",
+      "plain": 1
+    },
+    "band": 0.4,
+    "roof": "#97795a"
+  },
+  "position": [
+    31.25,
+    -49.0,
+    0
+  ],
+  "valid_from": 1598,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-color-yellow"
+  ],
+  "color": {
+    "claim": "c-color-yellow"
+  }
+}

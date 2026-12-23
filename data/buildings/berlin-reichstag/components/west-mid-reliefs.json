@@ -1,0 +1,57 @@
+{
+ "id": "west-mid-reliefs",
+ "name": "Reliefs in the outer bays (plain panels)",
+ "generator": "brt_panels",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.2,
+     -44.4
+    ],
+    "b": [
+     19.2,
+     -44.4
+    ],
+    "items": [
+     [
+      5.8,
+      9.6,
+      8.2,
+      15.0
+     ],
+     [
+      28.8,
+      32.6,
+      8.2,
+      15.0
+     ]
+    ]
+   }
+  ],
+  "frame": 0.25,
+  "proud": 0.12
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

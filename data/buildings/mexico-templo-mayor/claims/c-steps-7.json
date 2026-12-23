@@ -1,0 +1,16 @@
+{
+  "id": "c-steps-7",
+  "attribute": "stage 7.steps",
+  "value": "about 104 on the pyramid and 9 on the platform",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado",
+    "ruinas_sobre"
+  ],
+  "locator": "",
+  "method": "Three eyewitnesses gave 113 or 114 steps; nine steps of the platform were found.",
+  "derived_from": [],
+  "note": ""
+}

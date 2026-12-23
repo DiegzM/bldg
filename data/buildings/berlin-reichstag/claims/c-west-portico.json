@@ -1,0 +1,18 @@
+{
+  "id": "c-west-portico",
+  "attribute": "portico.west",
+  "value": "six free columns under a pediment, two more behind; tip of the pediment at 33.55 m; two crowned pinnacles beside it to about 44 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "kick_plan_main",
+    "academy_nw_1895",
+    "dom_2025",
+    "zuo_west_2025"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The relief in the pediment and the coats of arms are plain stand-ins."
+}

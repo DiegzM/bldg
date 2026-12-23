@@ -1,0 +1,13 @@
+{
+  "id": "c-finish-plaster",
+  "attribute": "finish.inner_walls",
+  "value": "plaster",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Usual finish of the period.",
+  "derived_from": [],
+  "note": ""
+}

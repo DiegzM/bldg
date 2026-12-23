@@ -1,0 +1,15 @@
+{
+  "id": "c-carved-front",
+  "attribute": "front.carving",
+  "value": "carved limestone front: four columns, four shell niches, arched door",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_05"
+  ],
+  "locator": "written feet and inches on the sheet",
+  "method": null,
+  "derived_from": [],
+  "note": "The four niches are drawn empty and the leaf carving as plain stand-ins. The sheet says the carving beside the door and on the column bases is a guess of 1961."
+}

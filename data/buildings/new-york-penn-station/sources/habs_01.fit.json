@@ -1,0 +1,108 @@
+{
+  "source": "habs_01",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119989pv.jpg",
+  "size_px": [
+    1024,
+    731
+  ],
+  "points": [
+    {
+      "px": [
+        379,
+        339
+      ],
+      "at": [
+        238.4,
+        1.5,
+        11.55
+      ],
+      "what": "south corner column, top"
+    },
+    {
+      "px": [
+        379,
+        499
+      ],
+      "at": [
+        238.6,
+        1.5,
+        0.95
+      ],
+      "what": "south corner column, foot"
+    },
+    {
+      "px": [
+        494,
+        360
+      ],
+      "at": [
+        238.4,
+        11.1,
+        11.55
+      ],
+      "what": "3rd column, top"
+    },
+    {
+      "px": [
+        535,
+        366
+      ],
+      "at": [
+        238.4,
+        15.4,
+        11.55
+      ],
+      "what": "4th column, top"
+    },
+    {
+      "px": [
+        470,
+        258
+      ],
+      "at": [
+        238.6,
+        8.5,
+        17.3
+      ],
+      "what": "south pediment tip"
+    },
+    {
+      "px": [
+        920,
+        412
+      ],
+      "at": [
+        238.6,
+        119.1,
+        17.3
+      ],
+      "what": "north pediment tip"
+    },
+    {
+      "px": [
+        66,
+        274
+      ],
+      "at": [
+        115.2,
+        13.6,
+        46.7
+      ],
+      "what": "waiting room, end gable tip"
+    },
+    {
+      "px": [
+        95,
+        277
+      ],
+      "at": [
+        133.9,
+        13.6,
+        41.6
+      ],
+      "what": "waiting room, south-east eaves corner"
+    }
+  ],
+  "year": 1962,
+  "min_z": -1.5
+}

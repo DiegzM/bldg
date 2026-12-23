@@ -1,0 +1,43 @@
+{
+  "id": "chapel-pieta",
+  "name": "Chapel of Santa Maria della Pieta",
+  "generator": "colos_houses",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "items": [
+      {
+        "u": 1.5,
+        "d": 41.5,
+        "z": -0.05,
+        "w": 6.6,
+        "l": 8.0,
+        "h": 9.05,
+        "rise": 1.6,
+        "bell": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1517,
+  "valid_to": 1827,
+  "claims": [
+    "c-chapel-pieta",
+    "c-col-tiles",
+    "c-fin-plaster",
+    "c-col-plaster"
+  ],
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-plaster"
+  }
+}

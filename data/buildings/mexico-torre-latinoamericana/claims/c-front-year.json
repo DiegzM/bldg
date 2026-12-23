@@ -1,0 +1,16 @@
+{
+  "id": "c-front-year",
+  "attribute": "fronts.built",
+  "value": "1955",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986",
+    "wikipedia_es"
+  ],
+  "locator": null,
+  "method": "windows and aluminum came after the slabs; the building was finished in March 1956",
+  "derived_from": [],
+  "note": ""
+}

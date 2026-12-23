@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_hall",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026489pv.jpg",
+  "title": "HABS photo DC-37-338: Entrance Hall, south-west corner",
+  "kind": "photo",
+  "note": "columns between the halls, checkered marble floor",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "4a10b418f6cb7824b62aaf82f7786829531c4eb4194f3ed9079affc46426f234",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8978,
+    "lon": -77.0365,
+    "heading_deg": 215,
+    "shows": "Entrance Hall and column screen",
+    "approximate": true
+  }
+}

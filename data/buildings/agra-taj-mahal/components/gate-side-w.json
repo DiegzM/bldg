@@ -1,0 +1,219 @@
+{
+ "id": "gate-side-w",
+ "name": "Great gate, west side",
+ "generator": "tajm_front",
+ "params": {
+  "strips": [
+   {
+    "y": -18.3,
+    "u0": -16.0,
+    "u1": 16.0,
+    "z0": -2.0,
+    "z1": 16.15,
+    "arches": [
+     {
+      "at": 0,
+      "w": 5.6,
+      "sill": 0.02,
+      "spring": 7.6,
+      "apex": 10.2,
+      "depth": 1.6,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.8
+      ],
+      "scroll": [
+       0.16,
+       0.5,
+       0.05,
+       14
+      ],
+      "edge": 0.07
+     },
+     {
+      "at": -8.4,
+      "w": 3.12,
+      "sill": 0.02,
+      "spring": 3.97,
+      "apex": 5.228,
+      "depth": 0.8,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.16,
+       0.5,
+       0.05,
+       14
+      ],
+      "edge": 0.07
+     },
+     {
+      "at": -8.4,
+      "w": 3.12,
+      "sill": 7.5,
+      "spring": 11.45,
+      "apex": 12.708,
+      "depth": 0.8,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.16,
+       0.5,
+       0.05,
+       14
+      ],
+      "edge": 0.07
+     },
+     {
+      "at": 8.4,
+      "w": 3.12,
+      "sill": 0.02,
+      "spring": 3.97,
+      "apex": 5.228,
+      "depth": 0.8,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.16,
+       0.5,
+       0.05,
+       14
+      ],
+      "edge": 0.07
+     },
+     {
+      "at": 8.4,
+      "w": 3.12,
+      "sill": 7.5,
+      "spring": 11.45,
+      "apex": 12.708,
+      "depth": 0.8,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.16,
+       0.5,
+       0.05,
+       14
+      ],
+      "edge": 0.07
+     }
+    ],
+    "frames": [
+     [
+      -3.9,
+      0.02,
+      3.9,
+      12.2,
+      0.2,
+      0.06,
+      0
+     ]
+    ],
+    "frame_tone": "+#e0d8d2",
+    "crests": [
+     [
+      -15.9,
+      15.9,
+      15.2,
+      15.9,
+      0.7,
+      "crest"
+     ]
+    ],
+    "moldings": [
+     [
+      14.8,
+      15.1,
+      0.13
+     ]
+    ]
+   }
+  ],
+  "tones": {
+   "band": "#e0d8d2",
+   "ink": "#e0d8d2",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#3a3a38",
+   "ground": "+#e0d8d2",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#e0d8d2",
+   "dark": "#1d1512",
+   "bars": "#966753",
+   "net": "+#a5695a",
+   "rim": "#e0d8d2",
+   "line": "#e0d8d2"
+  }
+ },
+ "position": [
+  0,
+  -368.6,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-gate",
+  "c-gate",
+  "c-arch-shape",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 270,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

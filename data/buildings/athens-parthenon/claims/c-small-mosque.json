@@ -1,0 +1,16 @@
+{
+  "id": "c-small-mosque",
+  "attribute": "small_mosque.dates",
+  "value": "a small domed mosque stood in the ruined east room from the early 18th century until 1842-43",
+  "level": "bracketed",
+  "valid_from": 1700,
+  "valid_to": 1843,
+  "sources": [
+    "wp_mosque",
+    "dooge_1909"
+  ],
+  "locator": "D'Ooge p. 328 says 1842 and repaired in 1688; Wikipedia after Ousterhout: after 1699, removed 1843",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

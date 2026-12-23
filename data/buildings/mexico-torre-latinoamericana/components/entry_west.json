@@ -1,0 +1,36 @@
+{
+  "id": "entry_west",
+  "name": "Main entrance, Eje Central 2",
+  "generator": "tall_entry",
+  "params": {
+    "a": [
+      3.64,
+      19.2
+    ],
+    "b": [
+      3.64,
+      14.2
+    ],
+    "height": 11.25,
+    "transom": 3.3,
+    "sign": "TORRE LATINOAMERICANA"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-entrance",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

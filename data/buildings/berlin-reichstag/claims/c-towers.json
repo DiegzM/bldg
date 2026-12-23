@@ -1,0 +1,18 @@
+{
+  "id": "c-towers",
+  "attribute": "towers",
+  "value": "four corner towers 17 m square at the cornice of 39.95 m: arch storey with columns, attic with panels, belfry storey with three arches a side",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "academy_tower_1895",
+    "kick_southeast",
+    "dom_2025",
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "polimi_thesis",
+  "url": "https://www.politesi.polimi.it/retrieve/a81cb05b-3507-616b-e053-1605fe0a889a/28.pdf",
+  "title": "Politecnico di Milano thesis, appendix on Hagia Sophia",
+  "kind": "text",
+  "note": "On the flying buttresses of the west side and the belfry.",
+  "publisher": "Politecnico di Milano",
+  "archive_url": null,
+  "sha256": "4ce8aaa7d24e65ce48d2c2bf4ab95a3e77fc06522e01b28ab34f7a00b6a16f1c",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

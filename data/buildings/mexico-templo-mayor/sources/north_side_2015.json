@@ -1,0 +1,25 @@
+{
+  "id": "north_side_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_064.jpg",
+  "title": "North side in 2015: tiers and stucco",
+  "kind": "photo",
+  "note": "Rubble of the inner stages, paved ledge and stucco wall, cathedral behind.",
+  "date": "2015-07-14",
+  "date_basis": "EXIF on the page",
+  "author": "Mike Peel",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a97acc43ba43efd41344c40f33e45280b6e24ac3576617374edcd154a6a5210c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43525,
+    "lon": -99.13115,
+    "heading_deg": 235,
+    "shows": "north side of the pyramid",
+    "approximate": true
+  }
+}

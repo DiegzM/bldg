@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-paving",
+  "attribute": "finish.paving",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop20"
+  ],
+  "locator": null,
+  "method": "Light slabs and cobbles seen from above.",
+  "derived_from": [],
+  "note": ""
+}

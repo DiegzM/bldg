@@ -1,0 +1,51 @@
+{
+  "id": "court_stair_landing",
+  "name": "Stair between the courts: landing",
+  "generator": "nsw_deck",
+  "params": {
+    "plan": [
+      [
+        43.35,
+        -24.9
+      ],
+      [
+        47.95,
+        -24.9
+      ],
+      [
+        47.95,
+        -20.95
+      ],
+      [
+        47.3,
+        -20.55
+      ],
+      [
+        43.35,
+        -20.55
+      ]
+    ],
+    "z": -3.02,
+    "thick": 6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "finish": {
+    "claim": "c-fin-paving"
+  },
+  "color": {
+    "claim": "c-col-paving"
+  },
+  "claims": [
+    "c-courts",
+    "c-levels",
+    "c-courts-year",
+    "c-stairs",
+    "c-fin-paving",
+    "c-col-paving"
+  ]
+}

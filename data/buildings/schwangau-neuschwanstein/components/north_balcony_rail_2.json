@@ -1,0 +1,48 @@
+{
+  "id": "north_balcony_rail_2",
+  "name": "Balcony of the stair bay: parapet",
+  "generator": "nsw_parapet",
+  "params": {
+    "path": [
+      [
+        -12.02,
+        14.13
+      ],
+      [
+        -12.02,
+        14.93
+      ],
+      [
+        -14.08,
+        14.93
+      ],
+      [
+        -14.08,
+        14.13
+      ]
+    ],
+    "closed": false,
+    "z": 17.77,
+    "wall_h": 0.95,
+    "merlon_h": 0,
+    "thick": 0.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

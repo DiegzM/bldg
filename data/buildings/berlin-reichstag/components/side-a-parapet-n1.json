@@ -1,0 +1,46 @@
+{
+ "id": "side-a-parapet-n1",
+ "name": "Parapet, north, east half",
+ "generator": "brt_balustrade",
+ "params": {
+  "path": [
+   [
+    0.4,
+    0.35
+   ],
+   [
+    17.2,
+    0.35
+   ]
+  ],
+  "z": 26.65,
+  "height": 1.35,
+  "posts": 0,
+  "step": 0,
+  "post": 0.9,
+  "thick": 0.5
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1892,
+ "valid_to": null,
+ "claims": [
+  "c-attic",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

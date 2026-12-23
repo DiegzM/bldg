@@ -1,0 +1,25 @@
+{
+  "id": "chapel_east_2020",
+  "url": "https://commons.wikimedia.org/wiki/File:San_Cap_SW04.jpg",
+  "title": "East side of the Serra chapel photo: 2020",
+  "kind": "photo",
+  "note": "",
+  "date": "2020-11-12",
+  "date_basis": "date in the photo file",
+  "author": "Scotwriter21",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c5909406d0231a80ea3490800897fde6579216fa56008ebdba35eaaf7c7c6138",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 221,
+    "shows": "ochre walls, buttress, baptistry with a barred window",
+    "approximate": true
+  }
+}

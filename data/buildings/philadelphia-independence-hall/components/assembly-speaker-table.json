@@ -1,0 +1,43 @@
+{
+ "id": "assembly-speaker-table",
+ "name": "Speaker's table and chair",
+ "generator": "ihall_furniture",
+ "params": {
+  "z": 0.93,
+  "tables": [
+   [
+    29.95,
+    6.84,
+    90,
+    2.6,
+    0.8
+   ]
+  ],
+  "chairs": [
+   [
+    30.85,
+    6.84,
+    180,
+    "arm"
+   ]
+  ],
+  "cloth": "#24382a"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1965,
+ "valid_to": null,
+ "claims": [
+  "c-assembly-furniture",
+  "c-assembly-room",
+  "c-color-table-green",
+  "c-assembly-east",
+  "c-color-wood"
+ ],
+ "color": {
+  "claim": "c-color-wood"
+ }
+}

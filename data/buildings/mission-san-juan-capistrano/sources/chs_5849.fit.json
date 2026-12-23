@@ -1,0 +1,226 @@
+{
+ "source": "chs_5849",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/View_of_parts_of_Mission_San_Juan_Capistrano_in_ruins%2C_Orange_County%2C_ca.1900_%28CHS-5849%29.jpg/1920px-View_of_parts_of_Mission_San_Juan_Capistrano_in_ruins%2C_Orange_County%2C_ca.1900_%28CHS-5849%29.jpg",
+ "size_px": [
+  1920,
+  1535
+ ],
+ "points": [
+  {
+   "px": [
+    629.8,
+    870.4
+   ],
+   "at": [
+    3.13,
+    55.2,
+    4.85
+   ],
+   "what": "niche row 1 place 1 top"
+  },
+  {
+   "px": [
+    713.0,
+    870.4
+   ],
+   "at": [
+    4.45,
+    55.2,
+    4.85
+   ],
+   "what": "niche row 1 place 2 top"
+  },
+  {
+   "px": [
+    798.7,
+    870.4
+   ],
+   "at": [
+    5.77,
+    55.2,
+    4.85
+   ],
+   "what": "niche row 1 place 3 top"
+  },
+  {
+   "px": [
+    629.8,
+    727.0
+   ],
+   "at": [
+    3.13,
+    55.2,
+    7.07
+   ],
+   "what": "niche row 2 place 1 top"
+  },
+  {
+   "px": [
+    713.0,
+    727.0
+   ],
+   "at": [
+    4.45,
+    55.2,
+    7.07
+   ],
+   "what": "niche row 2 place 2 top"
+  },
+  {
+   "px": [
+    798.7,
+    727.0
+   ],
+   "at": [
+    5.77,
+    55.2,
+    7.07
+   ],
+   "what": "niche row 2 place 3 top"
+  },
+  {
+   "px": [
+    629.8,
+    605.4
+   ],
+   "at": [
+    3.13,
+    55.2,
+    8.95
+   ],
+   "what": "niche row 3 place 1 top"
+  },
+  {
+   "px": [
+    713.0,
+    605.4
+   ],
+   "at": [
+    4.45,
+    55.2,
+    8.95
+   ],
+   "what": "niche row 3 place 2 top"
+  },
+  {
+   "px": [
+    798.7,
+    605.4
+   ],
+   "at": [
+    5.77,
+    55.2,
+    8.95
+   ],
+   "what": "niche row 3 place 3 top"
+  },
+  {
+   "px": [
+    629.8,
+    998.4
+   ],
+   "at": [
+    3.13,
+    55.2,
+    2.85
+   ],
+   "what": "niche row 1 place 1 sill"
+  },
+  {
+   "px": [
+    798.7,
+    998.4
+   ],
+   "at": [
+    5.77,
+    55.2,
+    2.85
+   ],
+   "what": "niche row 1 place 3 sill"
+  },
+  {
+   "px": [
+    629.8,
+    849.9
+   ],
+   "at": [
+    3.13,
+    55.2,
+    5.15
+   ],
+   "what": "niche row 2 place 1 sill"
+  },
+  {
+   "px": [
+    798.7,
+    849.9
+   ],
+   "at": [
+    5.77,
+    55.2,
+    5.15
+   ],
+   "what": "niche row 2 place 3 sill"
+  },
+  {
+   "px": [
+    629.8,
+    705.3
+   ],
+   "at": [
+    3.13,
+    55.2,
+    7.4
+   ],
+   "what": "niche row 3 place 1 sill"
+  },
+  {
+   "px": [
+    798.7,
+    705.3
+   ],
+   "at": [
+    5.77,
+    55.2,
+    7.4
+   ],
+   "what": "niche row 3 place 3 sill"
+  },
+  {
+   "px": [
+    1536.0,
+    707.8
+   ],
+   "at": [
+    9.5,
+    32.45,
+    5.75
+   ],
+   "what": "triple arch, inner crown"
+  },
+  {
+   "px": [
+    774.4,
+    335.4
+   ],
+   "at": [
+    4.45,
+    45.93,
+    11.61
+   ],
+   "what": "sanctuary arch crown"
+  },
+  {
+   "px": [
+    1039.4,
+    646.4
+   ],
+   "at": [
+    7.85,
+    45.7,
+    7.57
+   ],
+   "what": "sanctuary arch, right springing"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "arcade-vault-2",
+  "name": "Arcade vault, bay 2",
+  "generator": "pnyc_groin",
+  "params": {
+    "width": 13.66,
+    "bay": 9.557,
+    "spring": 11.0,
+    "rise": 6.7,
+    "cross": 3.3,
+    "rise2": 3.75,
+    "rows": 12,
+    "cell": 30,
+    "start": 99,
+    "rows2": 10,
+    "seg": 2,
+    "reach": 0.0
+  },
+  "position": [
+    203.1645,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1910,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-arcade",
+    "c-color-vault"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-vault"
+  },
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-retaining",
+  "attribute": "pit",
+  "value": "cut down to the rail bed 14.4 m below the street, only drawn under the building",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_steel",
+    "mono_section"
+  ],
+  "locator": "ASCE pp. 155-166",
+  "method": "Depth from the rail level; the real pit reached under both streets",
+  "derived_from": [],
+  "note": ""
+}

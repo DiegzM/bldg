@@ -1,0 +1,147 @@
+{
+ "id": "tower-belfry-se",
+ "name": "Tower upper storey, south-east",
+ "generator": "brt_walls",
+ "params": {
+  "path": [
+   [
+    -7.35,
+    -7.35
+   ],
+   [
+    7.35,
+    -7.35
+   ],
+   [
+    7.35,
+    7.35
+   ],
+   [
+    -7.35,
+    7.35
+   ]
+  ],
+  "closed": true,
+  "z0": 31.4,
+  "z1": 38.7,
+  "t": 0.9,
+  "openings": {
+   "0": [
+    {
+     "at": 4.05,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 7.35,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 10.65,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    }
+   ],
+   "1": [
+    {
+     "at": 4.05,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 7.35,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 10.65,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    }
+   ],
+   "2": [
+    {
+     "at": 4.05,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 7.35,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 10.65,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    }
+   ],
+   "3": [
+    {
+     "at": 4.05,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 7.35,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    },
+    {
+     "at": 10.65,
+     "w": 2.0,
+     "sill": 32.8,
+     "head": 36.9,
+     "top": "round"
+    }
+   ]
+  },
+  "inside": "+#d8d0bf"
+ },
+ "position": [
+  57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1892,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

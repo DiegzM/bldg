@@ -1,0 +1,47 @@
+{
+  "id": "senate-end-ceiling-1900",
+  "name": "Ceiling and roof of the end portico of the Senate extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -18.1,
+        -3.4999999999999973
+      ],
+      [
+        18.1,
+        -3.4999999999999973
+      ],
+      [
+        18.1,
+        0.2
+      ],
+      [
+        -18.1,
+        0.2
+      ]
+    ],
+    "z0": 17.35,
+    "z1": 19.25
+  },
+  "position": [
+    0,
+    110.45,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1900,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": "senate-end-ceiling",
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  }
+}

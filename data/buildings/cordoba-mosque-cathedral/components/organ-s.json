@@ -1,0 +1,22 @@
+{
+  "id": "organ-s",
+  "name": "Organ, south",
+  "generator": "mqc_organ",
+  "params": {
+    "w": 5.6,
+    "h": 9.0,
+    "z": 7.4
+  },
+  "position": [
+    10.9,
+    -55.0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1700,
+  "valid_to": null,
+  "claims": [
+    "c-cath-fittings",
+    "c-color-gold"
+  ]
+}

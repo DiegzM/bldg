@@ -1,0 +1,47 @@
+{
+  "id": "cornice-gallery",
+  "name": "Cornice under the galleries",
+  "generator": "hsoph_ledge",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "z": 12.75,
+    "out": 0.6,
+    "height": 0.8,
+    "blocks": 2.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-levels",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

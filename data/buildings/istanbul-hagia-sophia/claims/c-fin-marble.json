@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-marble",
+  "attribute": "finish.marble",
+  "value": "marble",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009",
+    "wikipedia_en"
+  ],
+  "locator": "section 6.3.1",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

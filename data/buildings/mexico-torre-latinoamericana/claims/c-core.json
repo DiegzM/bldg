@@ -1,0 +1,16 @@
+{
+  "id": "c-core",
+  "attribute": "core.form",
+  "value": "elevators, stairs and service rooms in one core at the south side of each floor",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": "the outline follows the shaded openings in the paper's plans; rooms inside it are reasoned",
+  "derived_from": [],
+  "note": ""
+}

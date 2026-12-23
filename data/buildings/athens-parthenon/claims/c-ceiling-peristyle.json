@@ -1,0 +1,16 @@
+{
+  "id": "c-ceiling-peristyle",
+  "attribute": "ceiling.colonnade",
+  "value": "marble coffers in two rows between marble beams, underside about 13.1 above the top step",
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "penrose_pl16",
+    "dooge_1909"
+  ],
+  "locator": "plate 16; D'Ooge p. 131",
+  "method": "height scaled on plate 16",
+  "derived_from": [],
+  "note": ""
+}

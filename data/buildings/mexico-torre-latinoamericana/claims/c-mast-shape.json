@@ -1,0 +1,16 @@
+{
+  "id": "c-mast-shape",
+  "attribute": "mast.form",
+  "value": "four legs into a round cage of thin ribs, with aerials and loudspeakers",
+  "level": "documented",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_mast_2015",
+    "commons_mast_2_2007"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

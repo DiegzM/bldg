@@ -1,0 +1,17 @@
+{
+  "id": "c-front",
+  "attribute": "fronts.form",
+  "value": "curtain wall of glass and aluminum hung outside the frame on all four sides",
+  "level": "documented",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "zeevaert_1986",
+    "commons_detail_1_2013"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

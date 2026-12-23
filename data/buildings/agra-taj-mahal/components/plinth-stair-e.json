@@ -1,0 +1,35 @@
+{
+ "id": "plinth-stair-e",
+ "name": "Stair inside the plinth, east flight",
+ "generator": "tajm_steps",
+ "params": {
+  "x0": 1.2,
+  "x1": 8.7,
+  "y0": -50.54,
+  "y1": -48.339999999999996,
+  "z0": 0,
+  "z1": 5.5600000000000005,
+  "n": 26,
+  "rise_to": "W",
+  "sides": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

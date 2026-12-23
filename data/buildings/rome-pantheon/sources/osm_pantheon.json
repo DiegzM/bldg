@@ -1,0 +1,15 @@
+{
+  "id": "osm_pantheon",
+  "url": "https://www.openstreetmap.org/relation/3374342",
+  "title": "OpenStreetMap: outline of the Pantheon",
+  "kind": "map",
+  "note": "Roof outline of the round room, block and porch. A circle fits it with a radius of 29.15 m.",
+  "publisher": "OpenStreetMap contributors",
+  "archive_url": null,
+  "sha256": "2bba42f6cf2f926a0ef1d35ebb7dbf4688915aade4437dc3943af02ad4755491",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

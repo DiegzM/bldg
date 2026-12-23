@@ -1,0 +1,38 @@
+{
+ "id": "east-gate-steps-n",
+ "name": "Steps in the carriage arches",
+ "generator": "brt_flight",
+ "params": {
+  "a": [
+   -10.56,
+   -47.31
+  ],
+  "b": [
+   -5.68,
+   -47.31
+  ],
+  "z1": 0.9,
+  "z0": 0.0,
+  "n": 6,
+  "go": 0.32,
+  "foot": -1.6
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-steps",
+  "c-rebuilt-1960s",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

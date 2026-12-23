@@ -1,0 +1,87 @@
+{
+ "id": "side-b-urn-posts-n2",
+ "name": "Pedestals of the stone urns, north, west half",
+ "generator": "brt_turrets",
+ "params": {
+  "items": [
+   [
+    5.0,
+    0.3,
+    0.6,
+    0.6,
+    [
+     [
+      1,
+      26.63
+     ],
+     [
+      1,
+      28.45
+     ],
+     [
+      1.2,
+      28.5
+     ],
+     [
+      1.2,
+      28.7
+     ],
+     [
+      0.7,
+      28.95
+     ]
+    ]
+   ],
+   [
+    11.0,
+    0.3,
+    0.6,
+    0.6,
+    [
+     [
+      1,
+      26.63
+     ],
+     [
+      1,
+      28.45
+     ],
+     [
+      1.2,
+      28.5
+     ],
+     [
+      1.2,
+      28.7
+     ],
+     [
+      0.7,
+      28.95
+     ]
+    ]
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  -9.0,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1892,
+ "valid_to": null,
+ "claims": [
+  "c-attic",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

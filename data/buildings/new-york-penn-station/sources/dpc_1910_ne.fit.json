@@ -1,0 +1,143 @@
+{
+  "source": "dpc_1910_ne",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23700/4a23765v.jpg",
+  "size_px": [
+    1024,
+    822
+  ],
+  "points": [
+    {
+      "px": [
+        755,
+        431
+      ],
+      "at": [
+        237.6,
+        126.1,
+        11.55
+      ],
+      "what": "capital, north corner column"
+    },
+    {
+      "px": [
+        625,
+        430
+      ],
+      "at": [
+        237.6,
+        112.2,
+        11.55
+      ],
+      "what": "capital, 4th column"
+    },
+    {
+      "px": [
+        70,
+        420
+      ],
+      "at": [
+        237.6,
+        1.5,
+        11.55
+      ],
+      "what": "capital, south corner column"
+    },
+    {
+      "px": [
+        682,
+        377
+      ],
+      "at": [
+        238.6,
+        119.1,
+        17.3
+      ],
+      "what": "north pediment tip"
+    },
+    {
+      "px": [
+        85,
+        390
+      ],
+      "at": [
+        238.6,
+        8.5,
+        17.3
+      ],
+      "what": "south pediment tip"
+    },
+    {
+      "px": [
+        517,
+        282
+      ],
+      "at": [
+        134,
+        36.6,
+        46.7
+      ],
+      "what": "south gable tip"
+    },
+    {
+      "px": [
+        609,
+        274
+      ],
+      "at": [
+        134,
+        63.8,
+        46.7
+      ],
+      "what": "middle gable tip"
+    },
+    {
+      "px": [
+        712,
+        265
+      ],
+      "at": [
+        134,
+        91,
+        46.7
+      ],
+      "what": "north gable tip"
+    },
+    {
+      "px": [
+        827,
+        265
+      ],
+      "at": [
+        115.2,
+        113.8,
+        46.7
+      ],
+      "what": "end gable tip"
+    },
+    {
+      "px": [
+        815,
+        277
+      ],
+      "at": [
+        133.9,
+        113.8,
+        41.6
+      ],
+      "what": "north-east eaves corner"
+    },
+    {
+      "px": [
+        449,
+        306
+      ],
+      "at": [
+        133.9,
+        13.8,
+        41.6
+      ],
+      "what": "south-east eaves corner"
+    }
+  ],
+  "year": 1910
+}

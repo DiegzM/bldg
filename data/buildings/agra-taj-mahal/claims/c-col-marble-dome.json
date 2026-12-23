@@ -1,0 +1,15 @@
+{
+  "id": "c-col-marble-dome",
+  "attribute": "color.dome",
+  "value": "#d8ccb4",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "se_side_2018"
+  ],
+  "locator": null,
+  "method": "dome in sun, warmer than the walls",
+  "derived_from": [],
+  "note": ""
+}

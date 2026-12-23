@@ -1,0 +1,15 @@
+{
+  "id": "c-years-gate",
+  "attribute": "great gate built",
+  "value": "standing by 1643, inscription finished 1648",
+  "valid_from": 1643,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table"
+  ],
+  "locator": "construction section",
+  "method": null,
+  "derived_from": [],
+  "note": "north arch dated 1648"
+}

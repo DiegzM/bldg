@@ -1,0 +1,25 @@
+{
+  "id": "fire_aerial_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Paris_roof_damage_aerial.webm",
+  "title": "Film from the air, 17 April 2019: roofs gone",
+  "kind": "photo",
+  "note": "From the north two days after the fire: roofs gone, burnt frame on the vaults, hole at the crossing and in the north arm, a hole in the nave near the crossing, all gables, flyers and high windows standing, burnt scaffold round the crossing.",
+  "archive_url": null,
+  "sha256": "858df6be75e24a96fbec2255be9726d17ade5fbf5768e3882a7358834db82d01",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "2019-04-17",
+  "date_basis": "date on the page",
+  "author": "Tasnim News Agency",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 48.8541,
+    "lon": 2.3502,
+    "heading_deg": 190,
+    "shows": "from the north, in the air",
+    "approximate": true
+  }
+}

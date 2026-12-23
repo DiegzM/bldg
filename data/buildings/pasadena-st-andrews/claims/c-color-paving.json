@@ -1,15 +1,15 @@
 {
   "id": "c-color-paving",
-  "attribute": "color.paving",
+  "attribute": "piazza.color",
   "value": "#af9b80",
-  "valid_from": 2011,
-  "valid_to": null,
   "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
   "sources": [
     "air_2025"
   ],
   "locator": null,
-  "method": "average of the open paving at the east end on the 2025 aerial; a picture from above in sunlight, so only roughly right",
+  "method": "read from the photos by eye",
   "derived_from": [],
   "note": ""
 }

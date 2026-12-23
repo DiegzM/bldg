@@ -1,0 +1,79 @@
+{
+ "id": "side-mid-frames-upper-s",
+ "name": "Frames of the three narrow windows, south",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    24.25,
+    -0.9,
+    17.35,
+    28.95,
+    -0.69,
+    17.69
+   ],
+   [
+    24.25,
+    -0.9,
+    21.02,
+    28.95,
+    -0.69,
+    21.3
+   ],
+   [
+    24.13,
+    -0.86,
+    17.7,
+    24.61,
+    -0.69,
+    21.01
+   ],
+   [
+    25.61,
+    -0.86,
+    17.7,
+    26.09,
+    -0.69,
+    21.01
+   ],
+   [
+    27.11,
+    -0.86,
+    17.7,
+    27.59,
+    -0.69,
+    21.01
+   ],
+   [
+    28.59,
+    -0.86,
+    17.7,
+    29.07,
+    -0.69,
+    21.01
+   ]
+  ]
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

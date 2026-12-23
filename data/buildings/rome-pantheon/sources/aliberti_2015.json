@@ -1,0 +1,17 @@
+{
+  "id": "aliberti_2015",
+  "url": "https://isprs-archives.copernicus.org/articles/XL-5-W4/291/2015/isprsarchives-XL-5-W4-291-2015.pdf",
+  "title": "Aliberti 2015: survey of the dome",
+  "kind": "text",
+  "note": "Point-cloud survey: the dome fits a sphere of 22.03 m radius with its center 0.37 m behind the axis.",
+  "date": "2015",
+  "date_basis": "publication date",
+  "publisher": "ISPRS Archives",
+  "archive_url": null,
+  "sha256": "95795937f962238976f37f9a4d43054ea45e0d067b55348cb78ce5a7894124e4",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

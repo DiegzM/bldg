@@ -1,15 +1,16 @@
 {
   "id": "c-porch-look",
-  "attribute": "front porch.arches",
-  "value": "5, small windows above",
+  "attribute": "porch.look",
+  "value": "light smooth walls, a small lattice window over each arch, a cornice with blocks",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "commons_front_2008",
-    "socal_2024"
+    "socal_ne_2024",
+    "fl_front_2005"
   ],
-  "locator": "the fifth arch is at the north end",
+  "locator": null,
   "method": null,
   "derived_from": [],
   "note": ""

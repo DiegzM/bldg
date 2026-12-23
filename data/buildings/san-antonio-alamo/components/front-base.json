@@ -1,0 +1,76 @@
+{
+  "id": "front-base",
+  "name": "Ledge along the foot",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        -0.07,
+        -0.07,
+        -1,
+        0.02,
+        5.68,
+        0.93
+      ],
+      [
+        -0.07,
+        13.72,
+        -1,
+        0.02,
+        19.26,
+        0.93
+      ],
+      [
+        0.03,
+        -0.07,
+        -1,
+        5.64,
+        0.02,
+        0.93
+      ],
+      [
+        -0.1,
+        -0.1,
+        0.925,
+        0.03,
+        5.7,
+        0.99
+      ],
+      [
+        -0.1,
+        13.7,
+        0.925,
+        0.03,
+        19.29,
+        0.99
+      ],
+      [
+        0.035,
+        -0.1,
+        0.925,
+        5.67,
+        0.03,
+        0.99
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1756,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-heights",
+    "c-church-begun",
+    "finish-walls",
+    "color-walls"
+  ]
+}

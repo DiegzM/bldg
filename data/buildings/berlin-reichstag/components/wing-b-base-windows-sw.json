@@ -1,0 +1,102 @@
+{
+ "id": "wing-b-base-windows-sw",
+ "name": "Wing basement windows, south-west",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0.0,
+     -0.4
+    ],
+    "b": [
+     28.8,
+     -0.4
+    ],
+    "openings": [
+     {
+      "at": 25.6,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     },
+     {
+      "at": 19.6,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     },
+     {
+      "at": 13.7,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     },
+     {
+      "at": 7.8,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     },
+     {
+      "at": 1.8,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25,
+      "panes": [
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim"
+ },
+ "position": [
+  19.4,
+  -43.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": 1943,
+ "claims": [
+  "c-west-front",
+  "c-built",
+  "c-bricked",
+  "c-color-sash"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-sash"
+ },
+ "note": ""
+}

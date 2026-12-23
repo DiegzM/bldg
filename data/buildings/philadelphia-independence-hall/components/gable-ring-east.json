@@ -1,0 +1,46 @@
+{
+ "id": "gable-ring-east",
+ "name": "White ring of the gable window, east",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   32.576,
+   0
+  ],
+  "b": [
+   32.576,
+   13.564
+  ],
+  "heads": [
+   {
+    "at": 6.75,
+    "w": 1.0,
+    "sill": 13.28,
+    "head": 14.28,
+    "top": "full",
+    "arch": 0.085,
+    "key": false,
+    "ring": true
+   }
+  ],
+  "stone": "#e9e6dc"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-gable-windows",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

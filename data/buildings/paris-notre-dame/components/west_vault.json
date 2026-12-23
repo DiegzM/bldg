@@ -1,0 +1,65 @@
+{
+  "id": "west_vault",
+  "name": "Vault at the west end",
+  "generator": "ndame_vaults",
+  "params": {
+    "spring": 25.6,
+    "crown": 33.4,
+    "n": 5,
+    "rib": [
+      0.36,
+      0.36
+    ],
+    "cells": [
+      {
+        "pts": [
+          [
+            5.9,
+            -6.3
+          ],
+          [
+            16.2,
+            -6.3
+          ],
+          [
+            16.2,
+            6.3
+          ],
+          [
+            5.9,
+            6.3
+          ]
+        ],
+        "crown": 33.2,
+        "edge": [
+          32.4,
+          33.0,
+          32.4,
+          33.0
+        ],
+        "spring": 25.6,
+        "stilt": [
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ]
+}

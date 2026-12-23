@@ -1,0 +1,39 @@
+{
+  "id": "passage-ceiling",
+  "name": "Passage ceiling",
+  "generator": "pnyc_beams",
+  "params": {
+    "x0": 80.92,
+    "y0": 58.75,
+    "x1": 96.98,
+    "y1": 68.85,
+    "z": 17.2,
+    "nx": 4,
+    "ny": 3,
+    "wide": 0.8,
+    "drop": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-sub-waiting",
+    "c-opened-1910",
+    "c-gone-west",
+    "c-finish-vault",
+    "c-color-vault"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-vault"
+  },
+  "color": {
+    "claim": "c-color-vault"
+  },
+  "note": ""
+}

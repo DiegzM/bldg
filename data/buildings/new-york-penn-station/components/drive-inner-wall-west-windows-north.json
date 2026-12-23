@@ -1,0 +1,72 @@
+{
+  "id": "drive-inner-wall-west-windows-north",
+  "name": "Inner wall of the court: grilles, north",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          16.49,
+          0
+        ],
+        "openings": [
+          {
+            "at": 12.99,
+            "w": 1.3,
+            "sill": 0.6,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 8.19,
+            "w": 1.3,
+            "sill": 0.6,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 3.39,
+            "w": 1.3,
+            "sill": 0.6,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.3,
+    "tone": "#4a4a45",
+    "bar": 0.07
+  },
+  "position": [
+    96.99,
+    112.55,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-drives",
+    "c-stone-date",
+    "c-gone-west"
+  ],
+  "replaces": null,
+  "note": ""
+}

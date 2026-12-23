@@ -1,0 +1,14 @@
+{
+  "id": "dewiki",
+  "url": "https://de.wikipedia.org/wiki/Schloss_Neuschwanstein",
+  "title": "German Wikipedia: Schloss Neuschwanstein",
+  "kind": "text",
+  "note": "Dates, sizes of halls and towers, materials, later repairs.",
+  "publisher": "Wikipedia",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "e995e2ac0db01c6b6f5a00bb8ec4f0f72c9bda71b6d2d982bdd5507dbed587db",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

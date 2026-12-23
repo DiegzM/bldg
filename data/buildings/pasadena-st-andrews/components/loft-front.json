@@ -1,0 +1,33 @@
+{
+  "id": "loft-front",
+  "name": "Marble front of the choir loft",
+  "generator": "loft_front",
+  "params": {
+    "x": 44.02,
+    "y0": 0.72,
+    "y1": 14.78,
+    "z0": 1.407,
+    "z1": 9.1,
+    "floor": 7.55,
+    "door_w": 1.95,
+    "door_h": 2.89
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-yellow"
+  },
+  "claims": [
+    "c-loft",
+    "c-finish-marble",
+    "c-color-yellow"
+  ]
+}

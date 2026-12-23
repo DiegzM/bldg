@@ -1,0 +1,37 @@
+{
+  "id": "floor-3",
+  "name": "Marble floor, 962",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        -36.8,
+        -111.5,
+        36.8,
+        -67.0
+      ]
+    ],
+    "rim": false,
+    "tone": "+#c4b8a8"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1900,
+  "valid_to": null,
+  "claims": [
+    "c-floor",
+    "c-years-3",
+    "c-finish-floor",
+    "c-color-floor"
+  ],
+  "replaces": "floor-3-old",
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  }
+}

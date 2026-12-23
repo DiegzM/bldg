@@ -1,0 +1,29 @@
+{
+  "id": "merlons-q1-5",
+  "name": "Battlements, first south wall",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 2,
+    "h": 1.0
+  },
+  "position": [
+    32.025,
+    -41.6,
+    10.24
+  ],
+  "valid_from": 786,
+  "valid_to": 833,
+  "claims": [
+    "c-years-1",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

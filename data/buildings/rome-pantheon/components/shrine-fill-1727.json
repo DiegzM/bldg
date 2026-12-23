@@ -1,0 +1,30 @@
+{
+  "id": "shrine-fill-1727",
+  "name": "Statue of 1727",
+  "generator": "panth_fills",
+  "params": {
+    "r": 21.78,
+    "z": 2.2,
+    "items": [
+      {
+        "at": 157.5,
+        "kind": "statue"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1727,
+  "valid_to": null,
+  "claims": [
+    "c-shrine-figures",
+    "c-color-white-marble"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  },
+  "note": "A plain stand-in shape, not a likeness."
+}

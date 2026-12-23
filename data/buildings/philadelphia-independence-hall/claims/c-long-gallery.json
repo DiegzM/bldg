@@ -1,0 +1,15 @@
+{
+  "id": "c-long-gallery",
+  "attribute": "room.second_floor",
+  "value": "Long Gallery across the front, two chambers and a lobby behind",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_10"
+  ],
+  "locator": "written 20'-2\" x 100'-9\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

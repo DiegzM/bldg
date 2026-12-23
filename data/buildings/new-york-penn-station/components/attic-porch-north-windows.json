@@ -1,0 +1,111 @@
+{
+  "id": "attic-porch-north-windows",
+  "name": "Attic over the side entrance, north: windows",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          131.0,
+          126.6
+        ],
+        "b": [
+          100.0,
+          126.6
+        ],
+        "openings": [
+          {
+            "at": 27.6,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 23.6,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 19.6,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 11.4,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 7.4,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 3.4,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          }
+        ]
+      }
+    ],
+    "deep": 0.25,
+    "tone": "#4a4a45",
+    "frame": 0.09
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle"
+  ],
+  "replaces": null,
+  "note": ""
+}

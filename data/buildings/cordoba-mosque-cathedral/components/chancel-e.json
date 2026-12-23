@@ -1,0 +1,69 @@
+{
+  "id": "chancel-e",
+  "name": "Main chapel, east wall",
+  "generator": "mqc_wall",
+  "params": {
+    "inner": "#e9e2d2",
+    "a": [
+      51.0,
+      -56.99
+    ],
+    "b": [
+      51.0,
+      -41.01
+    ],
+    "z0": -0.5,
+    "z1": 26.5,
+    "t": 1.5,
+    "openings": [
+      {
+        "at": 2.6,
+        "w": 1.8,
+        "sill": 20,
+        "head": 23.6,
+        "kind": "blind",
+        "n": 8
+      },
+      {
+        "at": 14.3,
+        "w": 1.8,
+        "sill": 20,
+        "head": 23.6,
+        "kind": "blind",
+        "n": 8
+      }
+    ],
+    "bands": [
+      {
+        "z": 25.8,
+        "h": 0.58,
+        "out": 0.5
+      },
+      {
+        "z": 14.7,
+        "h": 0.35,
+        "out": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

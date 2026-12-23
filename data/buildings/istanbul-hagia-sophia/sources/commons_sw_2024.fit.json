@@ -1,0 +1,179 @@
+{
+  "source": "commons_sw_2024",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Hagia_Sophia_from_Northwest%2C_2024.jpg/1280px-Hagia_Sophia_from_Northwest%2C_2024.jpg",
+  "size_px": [
+    1280,
+    884
+  ],
+  "points": [
+    {
+      "px": [
+        147.0,
+        17.0
+      ],
+      "at": [
+        -52.698,
+        -34.071,
+        71.125
+      ],
+      "what": "SW tip"
+    },
+    {
+      "px": [
+        137.0,
+        151.0
+      ],
+      "at": [
+        -53.126,
+        -36.01,
+        58.693
+      ],
+      "what": "SW cone foot"
+    },
+    {
+      "px": [
+        131.0,
+        254.0
+      ],
+      "at": [
+        -53.279,
+        -36.7,
+        50.619
+      ],
+      "what": "SW balcony"
+    },
+    {
+      "px": [
+        112.0,
+        549.0
+      ],
+      "at": [
+        -53.232,
+        -36.49,
+        30.847
+      ],
+      "what": "SW ring"
+    },
+    {
+      "px": [
+        1163.0,
+        310.0
+      ],
+      "at": [
+        44.799,
+        -33.802,
+        68.046
+      ],
+      "what": "SE tip"
+    },
+    {
+      "px": [
+        1177.0,
+        440.0
+      ],
+      "at": [
+        43.251,
+        -35.234,
+        54.152
+      ],
+      "what": "SE cone foot"
+    },
+    {
+      "px": [
+        1184.0,
+        505.0
+      ],
+      "at": [
+        43.161,
+        -35.317,
+        47.817
+      ],
+      "what": "SE balcony"
+    },
+    {
+      "px": [
+        636.0,
+        481.0
+      ],
+      "at": [
+        -15.093,
+        -36.418,
+        41.101
+      ],
+      "what": "tower SW crown"
+    },
+    {
+      "px": [
+        951.0,
+        539.0
+      ],
+      "at": [
+        14.549,
+        -36.373,
+        41.117
+      ],
+      "what": "tower SE crown"
+    },
+    {
+      "px": [
+        677.0,
+        553.0
+      ],
+      "at": [
+        -11.565,
+        -36.417,
+        36.037
+      ],
+      "what": "tower SW east shoulder"
+    },
+    {
+      "px": [
+        986.0,
+        605.0
+      ],
+      "at": [
+        18.081,
+        -36.37,
+        36.051
+      ],
+      "what": "tower SE east shoulder"
+    },
+    {
+      "px": [
+        489.0,
+        525.0
+      ],
+      "at": [
+        -19.901,
+        -21.836,
+        41.462
+      ],
+      "what": "dome block SW corner"
+    },
+    {
+      "px": [
+        244.0,
+        604.0
+      ],
+      "at": [
+        -36.566,
+        -11.853,
+        34.647
+      ],
+      "what": "stair turret S"
+    },
+    {
+      "px": [
+        172.0,
+        650.0
+      ],
+      "at": [
+        -36.502,
+        8.095,
+        34.698
+      ],
+      "what": "stair turret N"
+    }
+  ],
+  "note": "Points on the axis of a minaret or turret are moved to its near side along the line of sight."
+}

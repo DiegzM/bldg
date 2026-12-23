@@ -1,0 +1,72 @@
+{
+  "id": "h2-upper-eaves-se",
+  "name": "Eaves and roof boards (south, east)",
+  "generator": "ndj_eaves",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        52.46,
+        34.64
+      ],
+      "top": [
+        13.6,
+        0
+      ],
+      "z": [
+        22.4,
+        46.5
+      ],
+      "sag": 0.12,
+      "corner": [
+        0.4,
+        10,
+        2.2
+      ],
+      "out": 0.2
+    },
+    "wall": [
+      43.06,
+      25.24
+    ],
+    "to": [
+      13.6,
+      0.03
+    ],
+    "rows": 12,
+    "rafter": [
+      0.19,
+      0.24
+    ],
+    "spacing": 0.68,
+    "fan": 6,
+    "thick": 0.2,
+    "board": 0.28,
+    "fascia": [
+      0.36,
+      "#9c3b26"
+    ],
+    "cols": 28,
+    "sides": "SE"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1195,
+  "valid_to": 1567,
+  "claims": [
+    "c-look-2",
+    "c-levels-2",
+    "c-eaves-2",
+    "c-years-2",
+    "c-color-vermilion"
+  ],
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

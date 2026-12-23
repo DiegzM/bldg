@@ -1,0 +1,16 @@
+{
+  "id": "c-gothic-nave",
+  "attribute": "nave.gothic",
+  "value": "wide nave with pointed stone cross arches and a gabled wooden roof made in the mosque in 1489 west of the skylight",
+  "valid_from": 1489,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_villaviciosa",
+    "chapter_history"
+  ],
+  "locator": "Villaviciosa chapel",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

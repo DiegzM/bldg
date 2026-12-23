@@ -1,0 +1,18 @@
+{
+  "id": "c-west-terrace",
+  "attribute": "terrace.west",
+  "value": "low service wing with a colonnade of 11 columns on the south and half-round windows on the north, about 42 m long; about 60 m long before 1902",
+  "valid_from": 1807,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "restoration_1903",
+    "ncpc_narrative",
+    "habs_site",
+    "ppmsca_1857_west"
+  ],
+  "locator": "plan of the west terrace, plate 12; photo of its north side in 1902; project narrative on 1805-1808; photo of 1857",
+  "method": "present length from the plans; the old length measured in the photo of 1857 with its fitted camera (2.2 px), about 1 m either way",
+  "derived_from": [],
+  "note": "Built 1805-1808, repaired after 1814 and in 1902. That it was as long from the start is assumed."
+}

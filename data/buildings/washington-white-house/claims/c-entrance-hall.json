@@ -1,0 +1,16 @@
+{
+  "id": "c-entrance-hall",
+  "attribute": "entrance_hall",
+  "value": "checkered marble floor, white walls, a screen of six columns toward the Cross Hall",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_photo_hall",
+    "habs_first_plan"
+  ],
+  "locator": "photo; plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

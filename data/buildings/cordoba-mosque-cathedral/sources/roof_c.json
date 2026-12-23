@@ -1,0 +1,44 @@
+{
+  "id": "roof_c",
+  "url": "https://commons.wikimedia.org/wiki/File:Vista_desde_la_torre_de_la_mezquita-catedral_de_C%C3%B3rdoba_01.jpg",
+  "title": "Roofs from the bell tower, 2024: choir and crossing",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Choir nave with its four big recesses and flying buttress piers, drum of the crossing, roofs of brown and grey clay tile.",
+  "date": "2024-06-22",
+  "date_basis": "photo data on the file page",
+  "author": "Rodelar",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879542,
+    "lon": -4.78032,
+    "heading_deg": 141.1,
+    "shows": "choir and crossing from the north",
+    "approximate": true,
+    "model": {
+      "at": [
+        -4.267,
+        51.346,
+        42.0
+      ],
+      "look": [
+        20.158,
+        -35.738,
+        27.047
+      ],
+      "fov": 33.0,
+      "roll_deg": -0.596,
+      "size_px": [
+        1280,
+        933
+      ],
+      "residual_px": 6.4,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "b6978cdb76590dc008205443e98fea401a9cacef85fda184f7b1fe436f15d6e7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

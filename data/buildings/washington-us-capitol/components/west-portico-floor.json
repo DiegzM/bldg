@@ -1,0 +1,45 @@
+{
+  "id": "west-portico-floor",
+  "name": "Floor of the west portico",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -46.05,
+        -15.55
+      ],
+      [
+        -41.18,
+        -15.55
+      ],
+      [
+        -41.18,
+        15.55
+      ],
+      [
+        -46.05,
+        15.55
+      ]
+    ],
+    "z0": 6.1000000000000005,
+    "z1": 6.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

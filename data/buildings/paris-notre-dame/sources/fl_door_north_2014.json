@@ -1,0 +1,25 @@
+{
+  "id": "fl_door_north_2014",
+  "url": "https://www.flickr.com/photos/cunningba/32893952647/",
+  "title": "Photo 2014: door of the north transept",
+  "kind": "photo",
+  "note": "Pointed door under a tall gable with small roses, carved arches, statue on the middle post, red doors with iron scrolls, glazed arcade above.",
+  "archive_url": null,
+  "sha256": "f154b94fea518c6e1b01edb47cd40a0bb7ecfa07cb72defc48d7e009ebe448f4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "2014-05-02",
+  "date_basis": "date taken, on the page",
+  "author": "cunningba",
+  "publisher": "Flickr",
+  "view": {
+    "lat": 48.8536,
+    "lon": 2.35,
+    "heading_deg": 205,
+    "shows": "north transept door",
+    "approximate": true
+  }
+}

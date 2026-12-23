@@ -1,0 +1,49 @@
+{
+  "id": "annex_shops",
+  "name": "Low extension, street level",
+  "generator": "shop_fronts",
+  "params": {
+    "runs": [
+      [
+        [
+          14.0,
+          -4.0
+        ],
+        [
+          33.55,
+          -4.0
+        ]
+      ],
+      [
+        [
+          33.55,
+          -4.0
+        ],
+        [
+          33.55,
+          0
+        ]
+      ]
+    ],
+    "height": 3.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-annex",
+    "c-east-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

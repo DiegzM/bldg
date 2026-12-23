@@ -1,0 +1,15 @@
+{
+  "id": "c-early-choir-walls",
+  "attribute": "choir.first_outer_walls",
+  "value": "plain outer walls with single pointed windows and flat buttresses, no chapels",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": 1330,
+  "sources": [
+    "vld_cathedrale"
+  ],
+  "locator": null,
+  "method": "the first plan had few or no chapels; the window shape follows the first gallery and high windows",
+  "derived_from": [],
+  "note": ""
+}

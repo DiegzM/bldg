@@ -1,0 +1,44 @@
+{
+  "id": "sebah_nave",
+  "url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_de_la_Mosque_de_Ste._Sophie_-_S%C3%A9bah_%26_Joaillier,_Phot._LCCN2003680779.jpg",
+  "title": "Nave looking east from the west gallery",
+  "kind": "photo",
+  "note": "Both tympana with 7 and 5 windows, 7 blind niches, east half dome, all eight panels, lamps, sultan's loge, muezzin platforms along the piers.",
+  "date": "1888",
+  "date_basis": "date in the Library of Congress record",
+  "author": "Sébah & Joaillier",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "884ef19b21388386e675805cadc7f9b430b897074f80742f64704961281fac5c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 124,
+    "shows": "whole nave looking to the apse",
+    "approximate": true,
+    "model": {
+      "at": [
+        -39.894,
+        -0.093,
+        15.546
+      ],
+      "look": [
+        13.968,
+        -0.499,
+        19.043
+      ],
+      "fov": 62.0,
+      "size_px": [
+        1024,
+        800
+      ],
+      "residual_px": 5.6,
+      "quality": "rough"
+    }
+  }
+}

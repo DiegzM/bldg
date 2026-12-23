@@ -1,0 +1,16 @@
+{
+  "id": "gsi_lidar",
+  "url": "https://cyberjapandata2.gsi.go.jp/general/dem/scripts/getelevation.php?lon=135.8398644&lat=34.6886400&outtype=JSON",
+  "title": "GSI bare-earth heights, 1 m laser survey",
+  "kind": "map",
+  "note": "Height at any point; read at over 100 points round the hall. Sea level of Tokyo Bay.",
+  "author": "Geospatial Information Authority of Japan",
+  "publisher": "GSI",
+  "archive_url": null,
+  "sha256": "b4f80ea190834e76965cb4858799a15ce941d0ffba5d259454d19d05f2bf4210",
+  "content_type": "application/json",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

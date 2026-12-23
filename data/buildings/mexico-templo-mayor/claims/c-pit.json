@@ -1,0 +1,17 @@
+{
+  "id": "c-pit",
+  "attribute": "site today.floors and edges",
+  "value": "floors 1 to 5 m below the last plaza, walls at the rim",
+  "valid_from": 1978,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "inegi_lidar",
+    "inah_map",
+    "plan_matos_1982"
+  ],
+  "locator": "",
+  "method": "Outline from the visitor map, levels from the lidar surface. Patios north and south have sunk up to 2.5 m more than the core; they are drawn at the original level.",
+  "derived_from": [],
+  "note": ""
+}

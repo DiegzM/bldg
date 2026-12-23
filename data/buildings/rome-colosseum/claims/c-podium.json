@@ -1,0 +1,17 @@
+{
+  "id": "c-podium",
+  "attribute": "podium.height_m",
+  "value": 3.6,
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "tcn_general",
+    "wiki_it",
+    "section_plain"
+  ],
+  "locator": null,
+  "method": "Texts say 3.6 m and about 4 m; the section gives 4.2 m from the arena floor.",
+  "derived_from": [],
+  "note": ""
+}

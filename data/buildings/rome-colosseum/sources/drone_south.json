@@ -1,0 +1,44 @@
+{
+  "id": "drone_south",
+  "url": "https://commons.wikimedia.org/wiki/File:Foto_aerea_del_Colosseo.jpg",
+  "title": "Aerial view from the south",
+  "kind": "photo",
+  "note": "South wall: two storeys of arches and a brick wall with square windows; edge of the Stern buttress.",
+  "date": "before 2024",
+  "date_basis": "no paving on the south side yet; upload page",
+  "author": "Aeroshot.it",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "be6d1f21eaca48ea18b0602da1f64bd6a45287795acca5db8631ed38be1a9950",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.888,
+    "lon": 12.4935,
+    "heading_deg": 345,
+    "shows": "south side from above",
+    "approximate": true,
+    "model": {
+      "at": [
+        187.692,
+        -184.991,
+        105.791
+      ],
+      "look": [
+        23.753,
+        -42.971,
+        40.904
+      ],
+      "fov": 41.685,
+      "size_px": [
+        1280,
+        760
+      ],
+      "residual_px": 2.2,
+      "quality": "rough"
+    }
+  }
+}

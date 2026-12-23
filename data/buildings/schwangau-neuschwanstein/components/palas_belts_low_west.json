@@ -1,0 +1,54 @@
+{
+  "id": "palas_belts_low_west",
+  "name": "Palas, west wing: lower string course",
+  "generator": "nsw_belts",
+  "params": {
+    "path": [
+      [
+        -53.5,
+        -16.6
+      ],
+      [
+        -32.2,
+        -12.3
+      ],
+      [
+        -32.2,
+        11.55
+      ],
+      [
+        -58.1,
+        5.85
+      ]
+    ],
+    "at": [
+      [
+        4.05,
+        0.22,
+        0.12
+      ]
+    ],
+    "skip": [
+      1
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

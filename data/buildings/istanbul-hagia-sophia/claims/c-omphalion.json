@@ -1,0 +1,16 @@
+{
+  "id": "c-omphalion",
+  "attribute": "floor.square of colored discs",
+  "value": "5.65 m square of inlaid marble discs",
+  "valid_from": 562,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lethaby_1894",
+    "commons_museum_sign"
+  ],
+  "locator": "Salzenberg's plate 22 described",
+  "method": "place from the museum's plan, about 1.5 m; size from the same plan",
+  "derived_from": [],
+  "note": "Center disc 3.1 m across, grey-brown granite. Its year is not known."
+}

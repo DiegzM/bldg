@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-1",
+  "attribute": "footprint",
+  "value": "290 by 170 old feet (86.1 by 50.5 m); 244 by 124 without the outer ring; eleven by seven bays",
+  "valid_from": 752,
+  "valid_to": 1567,
+  "level": "documented",
+  "sources": [
+    "sakurai_2004",
+    "nabunken_trees"
+  ],
+  "locator": "section 3",
+  "method": null,
+  "derived_from": [],
+  "note": "From a plan of the precinct in the second period; the study takes the first hall to be the same."
+}

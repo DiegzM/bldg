@@ -1,0 +1,25 @@
+{
+  "id": "commons_steel_1951",
+  "url": "https://commons.wikimedia.org/wiki/File:MCM_4_37_17_CALLE_DE_FRANCISCO_I._MADERO_c.a._1951_(31794581745).jpg",
+  "title": "Commons: Madero street about 1951",
+  "kind": "photo",
+  "note": "The steel frame of the tower standing without floors or walls. From the city photo archive.",
+  "date": "1951",
+  "date_basis": "title says about 1951; the picture shows bare steel",
+  "author": "Gobierno CDMX",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ec98c812adb83c97dec7195544995b67622561cc82efa8919fbfdddc5b6799aa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433906,
+    "lon": -99.139323,
+    "heading_deg": 269,
+    "shows": "steel frame from the east on Madero",
+    "approximate": true
+  }
+}

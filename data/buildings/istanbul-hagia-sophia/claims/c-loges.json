@@ -1,0 +1,18 @@
+{
+  "id": "c-loges",
+  "attribute": "loges",
+  "value": "marble platforms on slender columns and round arches by the main piers",
+  "valid_from": 1590,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "commons_museum_sign",
+    "sebah_496",
+    "sebah_nave"
+  ],
+  "locator": null,
+  "method": "places from the museum's plan, sizes from photos",
+  "derived_from": [],
+  "note": ""
+}

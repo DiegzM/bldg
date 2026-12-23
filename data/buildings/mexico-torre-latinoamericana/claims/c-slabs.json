@@ -1,0 +1,16 @@
+{
+  "id": "c-slabs",
+  "attribute": "floors.form",
+  "value": "concrete slabs on the steel beams",
+  "level": "documented",
+  "valid_from": 1953,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

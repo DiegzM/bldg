@@ -1,0 +1,17 @@
+{
+  "id": "c-north-portico-size",
+  "attribute": "portico.north",
+  "value": "four Ionic columns across the front and two more on each side, 12.9 m in front of the wall, under a pediment",
+  "valid_from": 1830,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_first_plan",
+    "habs_north",
+    "habs_west_north"
+  ],
+  "locator": "plan: 92 ft 6 3/4 in and 50 ft 11 1/2 in lines",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

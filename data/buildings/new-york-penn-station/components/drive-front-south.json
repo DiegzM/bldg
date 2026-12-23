@@ -1,0 +1,56 @@
+{
+  "id": "drive-front-south",
+  "name": "Carriage drive from Seventh Avenue, south",
+  "generator": "pnyc_slope",
+  "params": {
+    "items": [
+      [
+        [
+          218.04,
+          1.32,
+          -1.25
+        ],
+        [
+          232.2,
+          1.32,
+          -0.45
+        ],
+        [
+          232.2,
+          15.0,
+          -0.45
+        ],
+        [
+          218.04,
+          15.0,
+          -1.25
+        ]
+      ]
+    ],
+    "thick": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-drives",
+    "c-levels",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

@@ -1,0 +1,53 @@
+{
+  "id": "porch_beams_east",
+  "name": "Beams of the east porch",
+  "generator": "parth_slabs",
+  "params": {
+    "items": [
+      [
+        62.696,
+        4.675,
+        12.663,
+        64.196,
+        26.214,
+        14.72
+      ],
+      [
+        60.42,
+        4.675,
+        12.663,
+        62.696,
+        5.98,
+        14.72
+      ],
+      [
+        60.42,
+        24.909,
+        12.663,
+        62.696,
+        26.214,
+        14.72
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-porch-entablature",
+    "c-porch-columns",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

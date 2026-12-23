@@ -1,0 +1,16 @@
+{
+  "id": "finish-walls",
+  "attribute": "finish.walls",
+  "value": "brick",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16",
+    "habs_01"
+  ],
+  "locator": "materials list: handmade brick, Flemish bond",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

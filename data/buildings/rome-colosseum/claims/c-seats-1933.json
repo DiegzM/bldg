@@ -1,0 +1,16 @@
+{
+  "id": "c-seats-1933",
+  "attribute": "seats.rebuilt",
+  "value": "a patch of white marble seats beside the east entrance was rebuilt in 1933, not as the original was",
+  "level": "documented",
+  "valid_from": 1933,
+  "valid_to": null,
+  "sources": [
+    "tcn_modern",
+    "drone_above_2021"
+  ],
+  "locator": "1933",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

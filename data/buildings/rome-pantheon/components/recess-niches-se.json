@@ -1,0 +1,54 @@
+{
+  "id": "recess-niches-se",
+  "name": "Niches in the bare brick wall",
+  "generator": "panth_panels",
+  "params": {
+    "walls": [
+      {
+        "at": 135,
+        "r": 25.9,
+        "flat": true
+      }
+    ],
+    "panels": [
+      {
+        "x": 2.72,
+        "z": 2.3,
+        "w": 1.5,
+        "h": 4.2,
+        "color": "#3d2f28",
+        "both": true
+      },
+      {
+        "x": 0,
+        "z": 1.9,
+        "w": 2.0,
+        "h": 4.9,
+        "color": "#3d2f28"
+      },
+      {
+        "x": 0,
+        "z": 2.0,
+        "w": 1.8,
+        "h": 4.65,
+        "color": "#a5693f",
+        "lay": 1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1700,
+  "valid_to": null,
+  "claims": [
+    "c-recess-crucifix",
+    "c-color-brick"
+  ],
+  "replaces": "recess-panels-se",
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

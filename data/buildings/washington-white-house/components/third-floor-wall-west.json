@@ -1,0 +1,65 @@
+{
+ "id": "third-floor-wall-west",
+ "name": "Third floor wall, west",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   3.6,
+   22.6
+  ],
+  "b": [
+   3.6,
+   3.87
+  ],
+  "z0": 16.6,
+  "z1": 18.75,
+  "t": 0.3,
+  "openings": [
+   {
+    "at": 1.873,
+    "w": 1.1,
+    "sill": 17.25,
+    "head": 18.45
+   },
+   {
+    "at": 5.619,
+    "w": 1.1,
+    "sill": 17.25,
+    "head": 18.45
+   },
+   {
+    "at": 9.365,
+    "w": 1.1,
+    "sill": 17.25,
+    "head": 18.45
+   },
+   {
+    "at": 13.111,
+    "w": 1.1,
+    "sill": 17.25,
+    "head": 18.45
+   },
+   {
+    "at": 16.857,
+    "w": 1.1,
+    "sill": 17.25,
+    "head": 18.45
+   }
+  ],
+  "back": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1927,
+ "valid_to": null,
+ "claims": [
+  "c-roof-today",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

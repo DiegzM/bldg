@@ -1,0 +1,29 @@
+{
+  "id": "merlons-wall-sa-4",
+  "name": "Battlements, almanzor's south wall",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 2,
+    "h": 1.0
+  },
+  "position": [
+    85.1,
+    -113.8,
+    11.2
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

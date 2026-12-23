@@ -1,0 +1,17 @@
+{
+  "id": "c-plan",
+  "attribute": "plan.size",
+  "value": "137.7 m north to south by 104.2 m west to east with the porticos; four corner towers, two courts of 15.9 by 28.4 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "kick_plan_main",
+    "osm_outline",
+    "alkis_2026"
+  ],
+  "locator": "plan with printed scale; outline relation 2201742",
+  "method": "The plan of 1898 was laid on today's official outline; the two agree to about 0.5 m.",
+  "derived_from": [],
+  "note": ""
+}

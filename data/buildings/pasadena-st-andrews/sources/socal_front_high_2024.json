@@ -1,0 +1,25 @@
+{
+  "id": "socal_front_high_2024",
+  "url": "https://socallandmarks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/StA01.jpg",
+  "title": "SoCal Landmarks 2024: drone view of the front",
+  "kind": "photo",
+  "note": "Front, canopy porch and tower from above Raymond Avenue. From the page socallandmarks.com/index.php/2024/11/10/st-andrew-church/.",
+  "date": "2024",
+  "date_basis": "copyright line on the picture; page posted 10 Nov 2024",
+  "author": "John Bare",
+  "publisher": "SoCal Landmarks",
+  "archive_url": null,
+  "sha256": "216f24bc7d4b67d076e5fd465dccd917034f2d471fd857e64b1066a28172f890",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150359,
+    "lon": -118.148587,
+    "heading_deg": 303,
+    "shows": "front and tower",
+    "approximate": true
+  }
+}

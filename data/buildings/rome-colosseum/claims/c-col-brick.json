@@ -1,0 +1,16 @@
+{
+  "id": "c-col-brick",
+  "attribute": "color.brick",
+  "value": "#bba28c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_south",
+    "outside_2026_17"
+  ],
+  "locator": null,
+  "method": "Sampled in sunlight as #b28260 and in shade as #84736e; the photo is warm, so the tone of the photos taken inside in 2026 (#bbad9c to #c7ad94) is used.",
+  "derived_from": [],
+  "note": ""
+}

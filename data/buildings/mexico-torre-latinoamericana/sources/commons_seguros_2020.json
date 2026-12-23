@@ -1,0 +1,25 @@
+{
+  "id": "commons_seguros_2020",
+  "url": "https://commons.wikimedia.org/wiki/File:Latinos_Seguros.jpg",
+  "title": "Commons: Latino Seguros, February 2020",
+  "kind": "photo",
+  "note": "The blue LATINO SEGUROS board on the south side.",
+  "date": "2020-02-16",
+  "date_basis": "date taken, on the file page",
+  "author": "Daniel Zamora",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3bcab7e4632933006f2b5a3fcdf8c714b0e9ed6c5d917e70db289b55f2628371",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433151,
+    "lon": -99.141025,
+    "heading_deg": 28,
+    "shows": "south side, sign",
+    "approximate": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "east-room-floor",
+ "name": "East Room parquet",
+ "generator": "wh_parquet",
+ "params": {
+  "x0": 38.94,
+  "y0": 0.99,
+  "x1": 50.16,
+  "y1": 25.11,
+  "z": 3.884
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1950,
+ "claims": [
+  "c-state-floor-plan",
+  "c-east-room",
+  "c-color-parquet"
+ ],
+ "color": {
+  "claim": "c-color-parquet"
+ }
+}

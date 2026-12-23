@@ -1,0 +1,35 @@
+{
+  "id": "church-altar-vault",
+  "name": "Vault over the altar",
+  "generator": "ala_vault",
+  "params": {
+    "x0": 26.9,
+    "y0": 5.55,
+    "x1": 31.0,
+    "y1": 13.36,
+    "spring": 4.6,
+    "rise": 3.75,
+    "top": 8.75,
+    "kind": "barrel-x",
+    "cells": 12
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1772,
+  "valid_to": 1835,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-1772",
+    "c-ribs-1835",
+    "finish-walls",
+    "color-walls"
+  ]
+}

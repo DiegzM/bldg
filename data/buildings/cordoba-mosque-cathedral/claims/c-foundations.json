@@ -1,0 +1,13 @@
+{
+  "id": "c-foundations",
+  "attribute": "foundations",
+  "value": "walls run down below the lowest street",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "any wall on a slope must reach under the lower ground",
+  "derived_from": [],
+  "note": ""
+}

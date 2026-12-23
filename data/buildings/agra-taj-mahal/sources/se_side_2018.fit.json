@@ -1,0 +1,250 @@
+{
+ "source": "se_side_2018",
+ "size_px": [
+  1280,
+  1706
+ ],
+ "points": [
+  {
+   "px": [
+    806.0,
+    213.0
+   ],
+   "at": [
+    0.0,
+    0.0,
+    73.683
+   ],
+   "what": "finial tip"
+  },
+  {
+   "px": [
+    806.0,
+    327.0
+   ],
+   "at": [
+    0.0,
+    0.0,
+    65.419
+   ],
+   "what": "finial foot"
+  },
+  {
+   "px": [
+    197.0,
+    100.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    48.512
+   ],
+   "what": "SE minaret tip"
+  },
+  {
+   "px": [
+    200.0,
+    290.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    40.422
+   ],
+   "what": "SE minaret gallery 3"
+  },
+  {
+   "px": [
+    202.0,
+    583.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    28.164
+   ],
+   "what": "SE minaret gallery 2"
+  },
+  {
+   "px": [
+    204.0,
+    848.0
+   ],
+   "at": [
+    47.042,
+    -47.042,
+    17.22
+   ],
+   "what": "SE minaret gallery 1"
+  },
+  {
+   "px": [
+    829.0,
+    550.0
+   ],
+   "at": [
+    28.45,
+    -11.244,
+    39.445
+   ],
+   "what": "E face SE portal spire tip"
+  },
+  {
+   "px": [
+    1192.0,
+    579.0
+   ],
+   "at": [
+    28.45,
+    11.244,
+    39.445
+   ],
+   "what": "E face NE portal spire tip"
+  },
+  {
+   "px": [
+    652.0,
+    625.0
+   ],
+   "at": [
+    28.45,
+    -21.349,
+    34.335
+   ],
+   "what": "E face SE corner spire tip"
+  },
+  {
+   "px": [
+    482.0,
+    650.0
+   ],
+   "at": [
+    21.349,
+    -28.45,
+    34.335
+   ],
+   "what": "S face SE corner spire tip"
+  },
+  {
+   "px": [
+    436.0,
+    615.0
+   ],
+   "at": [
+    11.244,
+    -28.45,
+    39.445
+   ],
+   "what": "S face SE portal spire tip"
+  },
+  {
+   "px": [
+    351.0,
+    711.0
+   ],
+   "at": [
+    -11.244,
+    -28.45,
+    39.445
+   ],
+   "what": "S face SW portal spire tip"
+  },
+  {
+   "px": [
+    321.0,
+    811.0
+   ],
+   "at": [
+    -21.349,
+    -28.45,
+    34.335
+   ],
+   "what": "S face SW corner spire tip"
+  },
+  {
+   "px": [
+    662.0,
+    530.0
+   ],
+   "at": [
+    16.442,
+    -16.442,
+    43.966
+   ],
+   "what": "SE chhatri tip"
+  },
+  {
+   "px": [
+    1149.0,
+    573.0
+   ],
+   "at": [
+    16.442,
+    16.442,
+    43.966
+   ],
+   "what": "NE chhatri tip"
+  },
+  {
+   "px": [
+    505.0,
+    675.0
+   ],
+   "at": [
+    -16.442,
+    -16.442,
+    43.966
+   ],
+   "what": "SW chhatri tip"
+  },
+  {
+   "px": [
+    1019.0,
+    793.0
+   ],
+   "at": [
+    28.45,
+    0.0,
+    26.197
+   ],
+   "what": "E great arch apex"
+  },
+  {
+   "px": [
+    652.0,
+    722.0
+   ],
+   "at": [
+    28.45,
+    -21.349,
+    28.813
+   ],
+   "what": "E face SE corner parapet"
+  },
+  {
+   "px": [
+    836.0,
+    643.0
+   ],
+   "at": [
+    28.45,
+    -11.244,
+    33.877
+   ],
+   "what": "E face SE portal parapet"
+  },
+  {
+   "px": [
+    1190.0,
+    667.0
+   ],
+   "at": [
+    28.45,
+    11.244,
+    33.877
+   ],
+   "what": "E face NE portal parapet"
+  }
+ ],
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Agra-Taj_Mahal-49-Suedostseite-2018-gje.jpg/1280px-Agra-Taj_Mahal-49-Suedostseite-2018-gje.jpg"
+}

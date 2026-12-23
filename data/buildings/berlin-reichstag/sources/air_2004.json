@@ -1,0 +1,23 @@
+{
+  "id": "air_2004",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_Luft_2004.jpg",
+  "title": "The Reichstag from the air, September 2004",
+  "kind": "photo",
+  "status": "ok",
+  "note": "From the south: dome, roof terrace, solar roofs.",
+  "date": "2004-09",
+  "date_basis": "uploader, own photograph",
+  "author": "Michael J. Zirbes",
+  "view": {
+    "lat": 52.5135,
+    "lon": 13.3765,
+    "heading_deg": 0,
+    "shows": "south front and roofs from the air",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "3b352a4365da4d4f076e4e1b5812e7488bf60b6b220c2555c0f3a49acae8473b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

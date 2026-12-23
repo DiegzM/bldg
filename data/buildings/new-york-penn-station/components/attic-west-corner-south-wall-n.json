@@ -1,0 +1,43 @@
+{
+  "id": "attic-west-corner-south-wall-n",
+  "name": "Eighth Avenue corner attic, south: wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      16.6,
+      16.6
+    ],
+    "b": [
+      1.6,
+      16.6
+    ],
+    "z0": 14.1,
+    "z1": 19.08,
+    "t": 0.5,
+    "openings": [],
+    "back": false
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

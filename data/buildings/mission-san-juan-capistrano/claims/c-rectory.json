@@ -1,0 +1,16 @@
+{
+  "id": "c-rectory",
+  "attribute": "north_east_building",
+  "value": "A two-storey ochre building with a tile roof stands behind the north-east corner.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "school_2019",
+    "air_2026"
+  ],
+  "locator": null,
+  "method": "Outline from the aerial, upper windows from the 2019 photo; it is not on the 1936 plan, so 1950 is a guess, and the other sides are guessed.",
+  "derived_from": [],
+  "note": ""
+}

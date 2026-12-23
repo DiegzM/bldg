@@ -1,16 +1,17 @@
 {
   "id": "c-porch-size",
-  "attribute": "front porch.arch_width_m",
-  "value": 3.0,
+  "attribute": "porch.size_m",
+  "value": "five arches 4.25 apart, 2.85 wide, 6.2 high, wall face 2.9 in front of the nave",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "commons_se_2016",
-    "commons_front_2008"
+    "socal_ne_2024",
+    "socal_front_high_2024",
+    "lidar_2016"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "solved from four 2024 photos together with the 2016 laser scan (solves/outside.json); two older photos held back agree within a median 0.3 m",
   "derived_from": [],
   "note": ""
 }

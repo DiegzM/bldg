@@ -1,0 +1,18 @@
+{
+  "id": "c-small-mosque-size",
+  "attribute": "small_mosque.size_m",
+  "value": "hall 11 x 11 and porch 4.8 deep, eaves about 5.6 and dome top about 11 above the floor; turned 25 degrees",
+  "level": "inferred",
+  "valid_from": 1710,
+  "valid_to": 1843,
+  "sources": [
+    "stuart_1751",
+    "skene_1838",
+    "dodwell_inside",
+    "peytier_1830s"
+  ],
+  "locator": null,
+  "method": "solved together from three hand-drawn views (solves/mosque.json). The last run gives hall 12.7, porch 6.3, eaves 5.9 and top 12.0, each about 1 m either way; the smaller common size is drawn. The fourth view (1830s), held back, does not fit and is not trusted for size",
+  "derived_from": [],
+  "note": ""
+}

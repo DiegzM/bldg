@@ -1,0 +1,51 @@
+{
+ "id": "roof-east-south-1961",
+ "name": "Flat roof, east south",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    19.6,
+    15.3
+   ],
+   [
+    48.1,
+    15.3
+   ],
+   [
+    48.1,
+    41.9
+   ],
+   [
+    19.6,
+    41.9
+   ]
+  ],
+  "z": 26.3,
+  "thick": 0.5,
+  "under": "+#d8d0bf"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1961,
+ "valid_to": 1996,
+ "claims": [
+  "c-flat-roof",
+  "c-rebuilt-1960s",
+  "c-stripped-1995",
+  "c-finish-flat",
+  "c-color-flat"
+ ],
+ "replaces": "roof-east-south-1945",
+ "finish": {
+  "claim": "c-finish-flat"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

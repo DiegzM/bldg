@@ -1,0 +1,25 @@
+{
+  "id": "photo_lyk_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_on_March_26,_2022.jpg",
+  "title": "Photo 2022: from Mount Lycabettus",
+  "kind": "photo",
+  "note": "High view from the north-east: open inside, inner porch columns, wall tops, north side.",
+  "date": "2022-03-26",
+  "date_basis": "photo data",
+  "author": "George E. Koronaios",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c416779fde968f5d6a1c6e4eaaf85d6393291f3d4867f735e300ba268049f6db",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.982,
+    "lon": 23.743,
+    "heading_deg": 232,
+    "shows": "north and east sides from above",
+    "approximate": true
+  }
+}

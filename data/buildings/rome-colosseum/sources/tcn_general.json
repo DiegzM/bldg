@@ -1,0 +1,15 @@
+{
+  "id": "tcn_general",
+  "url": "https://the-colosseum.net/wp/?p=229",
+  "title": "The-Colosseum.net: overview",
+  "kind": "text",
+  "note": "Axes 188 x 156 m, height 48.5 m, arches 4.20 x 7.05 m and 6.45 m high, two steps, 240 masts.",
+  "publisher": "the-colosseum.net",
+  "archive_url": null,
+  "sha256": "b351f69a574d55c6ad72cdbbed24a1a447c9e326f1b43b0bb47b7653e862bd0f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

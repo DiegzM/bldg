@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-shake",
+  "attribute": "finish.shake",
+  "value": "wood-shingle",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1f_1",
+    "habs_1f_4"
+  ],
+  "locator": null,
+  "method": "Split shakes show in black and white; the gray-brown is usual for weathered wood.",
+  "derived_from": [],
+  "note": ""
+}

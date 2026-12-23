@@ -1,0 +1,16 @@
+{
+  "id": "c-roof-tiles",
+  "attribute": "roof.finish",
+  "value": "weathered-marble",
+  "level": "documented",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "dooge_1909",
+    "penrose_1888"
+  ],
+  "locator": "p. 127: marble flat tiles, ridged covers and edge ornaments",
+  "method": null,
+  "derived_from": [],
+  "note": "the tiles were marble; the soft surface is used because polished veins do not suit Pentelic or island marble outdoors"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "corner-side-pilasters-north",
+  "name": "Corner pavilion, north pilasters",
+  "generator": "pnyc_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          18.3,
+          0
+        ],
+        "at": [
+          17.3,
+          13.3,
+          9.3,
+          5.1
+        ]
+      }
+    ],
+    "z0": 0.95,
+    "z1": 11.55,
+    "width": 1.45,
+    "out": 0.5
+  },
+  "position": [
+    236.3,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

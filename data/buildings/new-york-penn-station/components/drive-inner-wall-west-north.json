@@ -1,0 +1,60 @@
+{
+  "id": "drive-inner-wall-west-north",
+  "name": "Inner wall of the court, north",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      16.49,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 13.8,
+    "t": 0.95,
+    "openings": [
+      {
+        "at": 12.99,
+        "w": 1.3,
+        "sill": 0.6,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 8.19,
+        "w": 1.3,
+        "sill": 0.6,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 3.39,
+        "w": 1.3,
+        "sill": 0.6,
+        "head": 3.8,
+        "top": "flat"
+      }
+    ]
+  },
+  "position": [
+    96.99,
+    112.55,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-drives",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "powell_1850",
+  "url": "https://commons.wikimedia.org/wiki/File:San_Juan_Capistrano_1850_by_HMT_Powell.jpg",
+  "title": "Powell drawing: the mission in 1850",
+  "kind": "photo",
+  "note": "A sketch: read for what stood, not for sizes.",
+  "date": "1850",
+  "date_basis": "catalog date",
+  "author": "H. M. T. Powell",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c23edadaeb0da489f77489b27440a4ca37c374a6ac54cd003ca5c4926376051c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 7,
+    "shows": "stone church with its sanctuary lantern, bell wall, front corridor",
+    "approximate": true
+  }
+}

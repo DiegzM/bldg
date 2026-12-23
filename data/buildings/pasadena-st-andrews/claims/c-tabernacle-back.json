@@ -1,0 +1,17 @@
+{
+  "id": "c-tabernacle-back",
+  "attribute": "tabernacle.back",
+  "value": "2019-2024",
+  "level": "bracketed",
+  "valid_from": 2020,
+  "valid_to": null,
+  "sources": [
+    "fl_nave_2019",
+    "outlook_2024",
+    "socal_altar_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn from 2020"
+}

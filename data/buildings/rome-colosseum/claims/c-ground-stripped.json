@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-stripped",
+  "attribute": "south_side.ground",
+  "value": "the paving of the two lost corridors was carried off; bare ground there until 2026",
+  "level": "inferred",
+  "valid_from": 1349,
+  "valid_to": 2026,
+  "sources": [
+    "park_press_2026",
+    "drone_south"
+  ],
+  "locator": null,
+  "method": "The press sheet tells of the loss from the 7th century on; drawn from the fall of 1349.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-chapels",
+  "attribute": "arena.shrines",
+  "value": "fourteen small shrines of the Stations of the Cross stood round the arena, most of them two columns with a pediment",
+  "level": "documented",
+  "valid_from": 1749,
+  "valid_to": 1874,
+  "sources": [
+    "park_christian",
+    "altobelli_1860",
+    "piranesi_1776",
+    "tcn_modern"
+  ],
+  "locator": "Via Crucis",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

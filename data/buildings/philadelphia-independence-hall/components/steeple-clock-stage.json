@@ -1,0 +1,48 @@
+{
+ "id": "steeple-clock-stage",
+ "name": "Clock stage",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 4,
+    "r": 3.38,
+    "z0": 23.8,
+    "z1": 29.05,
+    "rustic": 0.2,
+    "cornice": [
+     0.65,
+     0.68
+    ],
+    "teeth": 0.42,
+    "pilaster": [
+     0.45,
+     0.09
+    ],
+    "clock": 1.475,
+    "clock_z": 26.15,
+    "wreath": true,
+    "dial": false
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ },
+ "note": "The leafy capitals are drawn as plain moldings."
+}

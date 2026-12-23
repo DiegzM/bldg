@@ -1,0 +1,41 @@
+{
+  "id": "s4b-disc",
+  "name": "Coyolxauhqui stone (plain stand-in)",
+  "generator": "tmay_disc",
+  "params": {
+    "center": [
+      -29.4,
+      -11.2,
+      -2.5
+    ],
+    "radius": 1.6,
+    "thickness": 0.3,
+    "turn": 90,
+    "ground": "#a5342b",
+    "figure": "#c08a35",
+    "trim": "#2f7fae",
+    "sides": 40
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "claims": [
+    "c-coyolxauhqui",
+    "c-stage4b-date",
+    "c-color-ocher",
+    "c-color-south",
+    "c-color-north",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "valid_to": 1522
+}

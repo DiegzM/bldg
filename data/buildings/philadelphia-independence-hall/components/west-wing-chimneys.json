@@ -1,0 +1,43 @@
+{
+ "id": "west-wing-chimneys",
+ "name": "West wing, chimneys",
+ "generator": "ihall_chimneys",
+ "params": {
+  "stacks": [
+   [
+    -16.465,
+    5.56,
+    -15.315,
+    6.46
+   ],
+   [
+    -21.185,
+    5.56,
+    -20.035,
+    6.46
+   ]
+  ],
+  "z0": 5.9,
+  "z1": 11.15
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

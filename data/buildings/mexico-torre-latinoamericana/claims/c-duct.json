@@ -1,0 +1,15 @@
+{
+  "id": "c-duct",
+  "attribute": "east_duct.form",
+  "value": "sheet-metal air duct in the recess",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": 2003,
+  "sources": [
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Its first year is guessed"
+}

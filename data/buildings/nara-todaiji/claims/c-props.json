@@ -1,0 +1,17 @@
+{
+  "id": "c-props",
+  "attribute": "props",
+  "value": "tall timber posts hold up the corners of both roofs",
+  "valid_from": null,
+  "valid_to": 1913,
+  "level": "documented",
+  "sources": [
+    "front_props",
+    "front_pointed",
+    "front_kudo"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "When they were put in is not known."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-singers-paint",
+  "attribute": "singers_hall.paintings",
+  "value": "scenes of Parzival and the Holy Grail, a forest behind the stage",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_singers"
+  ],
+  "locator": "Singers' Hall",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as plain fields of color, not as pictures."
+}

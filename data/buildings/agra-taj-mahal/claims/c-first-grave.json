@@ -1,0 +1,15 @@
+{
+  "id": "c-first-grave",
+  "attribute": "grave.first_building",
+  "value": "a small domed building over the grave on the unfinished terrace",
+  "valid_from": 1632,
+  "valid_to": 1643,
+  "level": "inferred",
+  "sources": [
+    "wp_koch_table"
+  ],
+  "locator": "construction section",
+  "method": "Its size is not known: a chronicle only mentions it, so any drawing of it is a plain stand-in",
+  "derived_from": [],
+  "note": ""
+}

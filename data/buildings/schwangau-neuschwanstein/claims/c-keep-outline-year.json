@@ -1,0 +1,13 @@
+{
+  "id": "c-keep-outline-year",
+  "attribute": "keep.outline_year",
+  "value": "1892",
+  "valid_from": 1892,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "No source dates the marking. It is shown from the year the last parts were finished.",
+  "derived_from": [],
+  "note": ""
+}

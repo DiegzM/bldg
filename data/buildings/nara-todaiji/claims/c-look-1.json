@@ -1,0 +1,17 @@
+{
+  "id": "c-look-1",
+  "attribute": "form.first_hall",
+  "value": "lean-to roof with its middle raised, railed balcony, hipped upper roof with gilded ridge ends",
+  "valid_from": 752,
+  "valid_to": 1181,
+  "level": "inferred",
+  "sources": [
+    "model_hall1"
+  ],
+  "locator": null,
+  "method": "no picture from the time shows it whole; follows the 1:50 model designed by Amanuma Shun'ichi, a scholar's reconstruction",
+  "derived_from": [
+    "c-plan-1"
+  ],
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "walkway_1986",
+  "url": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico,_Tenochitl%C3%A1n_1986_03.jpg",
+  "title": "The site in 1986: walkway and roof",
+  "kind": "photo",
+  "note": "Wood-decked steel walkway on posts and the dark roof on a lattice beam.",
+  "date": "1986-07",
+  "date_basis": "EXIF on the page",
+  "author": "LBM1948",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a89730c83a1a9068d5337a205a2f96fd2524cf13593fb5996b9a602a7cabe8a2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4352,
+    "lon": -99.13115,
+    "heading_deg": 235,
+    "shows": "walkway and roof over Stage II",
+    "approximate": true
+  }
+}

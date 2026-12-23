@@ -1,0 +1,82 @@
+{
+  "id": "nave_chapel_walls_south",
+  "name": "Nave chapels, south windows",
+  "generator": "ndame_bays",
+  "params": {
+    "path": [
+      [
+        22.3,
+        -24.1
+      ],
+      [
+        28.1,
+        -24.1
+      ],
+      [
+        34.2,
+        -24.1
+      ],
+      [
+        39.9,
+        -24.1
+      ],
+      [
+        45.6,
+        -24.1
+      ],
+      [
+        51.2,
+        -24.1
+      ],
+      [
+        56.9,
+        -24.1
+      ],
+      [
+        62.4,
+        -24.1
+      ]
+    ],
+    "t": 0.6,
+    "z0": 0,
+    "z1": 12.2,
+    "openings": [
+      {
+        "w": 3.9,
+        "sill": 2.1,
+        "spring": 8.3,
+        "head": 11.6,
+        "fill": "tracery",
+        "lancets": 4,
+        "foil": 6,
+        "set": 0.2,
+        "drop": 0.6,
+        "frame": [
+          0.3,
+          0.12
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-chapels-nave",
+    "c-plan-nave",
+    "c-heights",
+    "c-chapel-windows",
+    "c-glass-tones",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

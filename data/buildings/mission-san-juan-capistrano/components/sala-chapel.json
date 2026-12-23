@@ -1,0 +1,25 @@
+{
+  "id": "sala-chapel",
+  "name": "Sala fitted as the church",
+  "generator": "sala_chapel",
+  "params": {},
+  "position": [
+    -16.761,
+    35.789,
+    0
+  ],
+  "valid_from": 1891,
+  "valid_to": 1922,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-sala-chapel",
+    "c-finish-plaster",
+    "c-color-inside"
+  ]
+}

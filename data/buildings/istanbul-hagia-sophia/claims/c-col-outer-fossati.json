@@ -1,0 +1,22 @@
+{
+  "id": "c-col-outer-fossati",
+  "attribute": "color.outer walls 1849, ground",
+  "value": "#e6cf94",
+  "valid_from": 1849,
+  "valid_to": 1930,
+  "level": "inferred",
+  "sources": [
+    "photochrom_sw",
+    "abdullah_sw",
+    "sebah_301",
+    "robertson_1857",
+    "eth_1934_se",
+    "fortepan_1937",
+    "wikipedia_en",
+    "caa_nelson_1999"
+  ],
+  "locator": null,
+  "method": "yellow in the text; tone from color prints of about 1897 and the lithographs of 1852",
+  "derived_from": [],
+  "note": "Strong on photos of 1857 to about 1905, almost gone on the aerial of June 1934 and the photo of 1937. 1930 stands for any year between."
+}

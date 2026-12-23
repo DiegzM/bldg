@@ -1,0 +1,42 @@
+{
+  "id": "north_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_Nordfassade.jpg",
+  "title": "North front, 17 July 2022",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Whole north front with its glazed middle opening.",
+  "date": "2022-07-17",
+  "date_basis": "EXIF",
+  "author": "Lukas Beck",
+  "view": {
+    "lat": 52.519737,
+    "lon": 13.376659,
+    "heading_deg": 202.7,
+    "shows": "north front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -126.936,
+        37.837,
+        0.557
+      ],
+      "look": [
+        -61.862,
+        10.574,
+        21.197
+      ],
+      "fov": 49.431,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 7.2,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "64640f5360df56ce2c2142fef0db98d86d116a9b5bb1dd565805aa727d51fa49",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

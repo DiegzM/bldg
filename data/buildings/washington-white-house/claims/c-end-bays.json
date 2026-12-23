@@ -1,0 +1,18 @@
+{
+  "id": "c-end-bays",
+  "attribute": "front.ends",
+  "value": "five bays between six pilasters; a three-part arched door-window and a fan lunette in the middle",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_west_north",
+    "habs_west_south",
+    "habs_palladian",
+    "habs_fan"
+  ],
+  "locator": "elevations",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

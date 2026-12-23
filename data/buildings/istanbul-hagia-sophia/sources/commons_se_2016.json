@@ -1,0 +1,25 @@
+{
+  "id": "commons_se_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_exterior_SE_side_in_2016_9183.jpg",
+  "title": "Buttress tower from the south-east, 2016",
+  "kind": "photo",
+  "note": "Rosette disc, slit windows, shoulders and round top of the tower.",
+  "date": "2016-10-11",
+  "date_basis": "EXIF date on the file page",
+  "author": "Dosseman",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "631018bc987dbdcfc452ead16d8f8e9da9451f5e61f2a035cf32466b110a42d2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0078,
+    "lon": 28.9806,
+    "heading_deg": 330,
+    "shows": "south-west buttress tower",
+    "approximate": true
+  }
+}

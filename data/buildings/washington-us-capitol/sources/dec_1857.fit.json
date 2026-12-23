@@ -1,0 +1,527 @@
+{
+  "source": "dec_1857",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Columns_In_Place_1857_%289271964580%29.jpg/1280px-Columns_In_Place_1857_%289271964580%29.jpg",
+  "size_px": [
+    1280,
+    954
+  ],
+  "points": [
+    {
+      "px": [
+        641.3,
+        432.0
+      ],
+      "at": [
+        26.85,
+        0.0,
+        24.1
+      ],
+      "what": "apex of the pediment"
+    },
+    {
+      "px": [
+        513.3,
+        478.7
+      ],
+      "at": [
+        27.05,
+        -12.6,
+        19.25
+      ],
+      "what": "south tip of the pediment"
+    },
+    {
+      "px": [
+        524.7,
+        503.3
+      ],
+      "at": [
+        26.45,
+        -11.4,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        558.0,
+        503.3
+      ],
+      "at": [
+        26.45,
+        -8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        591.3,
+        503.3
+      ],
+      "at": [
+        26.45,
+        -5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        624.7,
+        503.3
+      ],
+      "at": [
+        26.45,
+        -1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        658.0,
+        503.3
+      ],
+      "at": [
+        26.45,
+        1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        690.7,
+        503.3
+      ],
+      "at": [
+        26.45,
+        5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        723.3,
+        503.3
+      ],
+      "at": [
+        26.45,
+        8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        388.7,
+        508.7
+      ],
+      "at": [
+        23.15,
+        -24.2,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        428.7,
+        508.7
+      ],
+      "at": [
+        23.15,
+        -20.9,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        462.0,
+        508.7
+      ],
+      "at": [
+        23.15,
+        -17.7,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        494.0,
+        508.7
+      ],
+      "at": [
+        23.15,
+        -14.4,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        625.0,
+        298.0
+      ],
+      "at": [
+        19.13,
+        -1.67,
+        36.6
+      ],
+      "what": "top of a dome column, -5 degrees from the east"
+    },
+    {
+      "px": [
+        625.0,
+        380.0
+      ],
+      "at": [
+        19.13,
+        -1.67,
+        28.5
+      ],
+      "what": "foot of a dome column, -5 degrees from the east"
+    },
+    {
+      "px": [
+        656.0,
+        297.0
+      ],
+      "at": [
+        19.13,
+        1.67,
+        36.6
+      ],
+      "what": "top of a dome column, 5 degrees from the east"
+    },
+    {
+      "px": [
+        656.0,
+        380.0
+      ],
+      "at": [
+        19.13,
+        1.67,
+        28.5
+      ],
+      "what": "foot of a dome column, 5 degrees from the east"
+    },
+    {
+      "px": [
+        687.0,
+        297.0
+      ],
+      "at": [
+        18.55,
+        4.97,
+        36.6
+      ],
+      "what": "top of a dome column, 15 degrees from the east"
+    },
+    {
+      "px": [
+        687.0,
+        380.0
+      ],
+      "at": [
+        18.55,
+        4.97,
+        28.5
+      ],
+      "what": "foot of a dome column, 15 degrees from the east"
+    },
+    {
+      "px": [
+        717.0,
+        299.0
+      ],
+      "at": [
+        17.41,
+        8.12,
+        36.6
+      ],
+      "what": "top of a dome column, 25 degrees from the east"
+    },
+    {
+      "px": [
+        717.0,
+        381.0
+      ],
+      "at": [
+        17.41,
+        8.12,
+        28.5
+      ],
+      "what": "foot of a dome column, 25 degrees from the east"
+    },
+    {
+      "px": [
+        744.0,
+        302.0
+      ],
+      "at": [
+        15.73,
+        11.02,
+        36.6
+      ],
+      "what": "top of a dome column, 35 degrees from the east"
+    },
+    {
+      "px": [
+        744.0,
+        382.0
+      ],
+      "at": [
+        15.73,
+        11.02,
+        28.5
+      ],
+      "what": "foot of a dome column, 35 degrees from the east"
+    },
+    {
+      "px": [
+        766.0,
+        304.0
+      ],
+      "at": [
+        13.58,
+        13.58,
+        36.6
+      ],
+      "what": "top of a dome column, 45 degrees from the east"
+    },
+    {
+      "px": [
+        766.0,
+        385.0
+      ],
+      "at": [
+        13.58,
+        13.58,
+        28.5
+      ],
+      "what": "foot of a dome column, 45 degrees from the east"
+    },
+    {
+      "px": [
+        785.0,
+        308.0
+      ],
+      "at": [
+        11.02,
+        15.73,
+        36.6
+      ],
+      "what": "top of a dome column, 55 degrees from the east"
+    },
+    {
+      "px": [
+        785.0,
+        388.0
+      ],
+      "at": [
+        11.02,
+        15.73,
+        28.5
+      ],
+      "what": "foot of a dome column, 55 degrees from the east"
+    },
+    {
+      "px": [
+        807.0,
+        316.0
+      ],
+      "at": [
+        4.97,
+        18.55,
+        36.6
+      ],
+      "what": "top of a dome column, 75 degrees from the east"
+    },
+    {
+      "px": [
+        807.0,
+        395.0
+      ],
+      "at": [
+        4.97,
+        18.55,
+        28.5
+      ],
+      "what": "foot of a dome column, 75 degrees from the east"
+    },
+    {
+      "px": [
+        592.0,
+        299.0
+      ],
+      "at": [
+        18.55,
+        -4.97,
+        36.6
+      ],
+      "what": "top of a dome column, -15 degrees from the east"
+    },
+    {
+      "px": [
+        592.0,
+        381.0
+      ],
+      "at": [
+        18.55,
+        -4.97,
+        28.5
+      ],
+      "what": "foot of a dome column, -15 degrees from the east"
+    },
+    {
+      "px": [
+        562.0,
+        302.0
+      ],
+      "at": [
+        17.41,
+        -8.12,
+        36.6
+      ],
+      "what": "top of a dome column, -25 degrees from the east"
+    },
+    {
+      "px": [
+        562.0,
+        383.0
+      ],
+      "at": [
+        17.41,
+        -8.12,
+        28.5
+      ],
+      "what": "foot of a dome column, -25 degrees from the east"
+    },
+    {
+      "px": [
+        535.0,
+        305.0
+      ],
+      "at": [
+        15.73,
+        -11.02,
+        36.6
+      ],
+      "what": "top of a dome column, -35 degrees from the east"
+    },
+    {
+      "px": [
+        535.0,
+        387.0
+      ],
+      "at": [
+        15.73,
+        -11.02,
+        28.5
+      ],
+      "what": "foot of a dome column, -35 degrees from the east"
+    },
+    {
+      "px": [
+        513.0,
+        308.0
+      ],
+      "at": [
+        13.58,
+        -13.58,
+        36.6
+      ],
+      "what": "top of a dome column, -45 degrees from the east"
+    },
+    {
+      "px": [
+        513.0,
+        390.0
+      ],
+      "at": [
+        13.58,
+        -13.58,
+        28.5
+      ],
+      "what": "foot of a dome column, -45 degrees from the east"
+    },
+    {
+      "px": [
+        495.0,
+        313.0
+      ],
+      "at": [
+        11.02,
+        -15.73,
+        36.6
+      ],
+      "what": "top of a dome column, -55 degrees from the east"
+    },
+    {
+      "px": [
+        495.0,
+        393.0
+      ],
+      "at": [
+        11.02,
+        -15.73,
+        28.5
+      ],
+      "what": "foot of a dome column, -55 degrees from the east"
+    },
+    {
+      "px": [
+        482.0,
+        318.0
+      ],
+      "at": [
+        8.12,
+        -17.41,
+        36.6
+      ],
+      "what": "top of a dome column, -65 degrees from the east"
+    },
+    {
+      "px": [
+        482.0,
+        396.0
+      ],
+      "at": [
+        8.12,
+        -17.41,
+        28.5
+      ],
+      "what": "foot of a dome column, -65 degrees from the east"
+    },
+    {
+      "px": [
+        471.0,
+        323.0
+      ],
+      "at": [
+        4.97,
+        -18.55,
+        36.6
+      ],
+      "what": "top of a dome column, -75 degrees from the east"
+    },
+    {
+      "px": [
+        471.0,
+        398.0
+      ],
+      "at": [
+        4.97,
+        -18.55,
+        28.5
+      ],
+      "what": "foot of a dome column, -75 degrees from the east"
+    }
+  ],
+  "roll": true
+}

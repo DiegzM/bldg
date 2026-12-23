@@ -1,0 +1,15 @@
+{
+  "id": "c-col-marble-shade",
+  "attribute": "color.marble_shade",
+  "value": "#b3a88e",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_long_lens"
+  ],
+  "locator": null,
+  "method": "marble inside the recesses, shaded",
+  "derived_from": [],
+  "note": ""
+}

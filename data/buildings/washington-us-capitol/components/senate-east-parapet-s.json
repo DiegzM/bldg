@@ -1,0 +1,39 @@
+{
+  "id": "senate-east-parapet-s",
+  "name": "Parapet over the east portico of the Senate extension",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        0.3,
+        -20.98
+      ],
+      [
+        3.129999999999996,
+        -20.98
+      ],
+      [
+        3.129999999999996,
+        -13.0
+      ]
+    ],
+    "posts": 3.2
+  },
+  "position": [
+    36.6,
+    88.7,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

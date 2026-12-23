@@ -1,0 +1,47 @@
+{
+  "id": "concourse-door-columns-north",
+  "name": "Concourse entrance columns, north",
+  "generator": "pnyc_columns",
+  "params": {
+    "at": [
+      [
+        -2.65,
+        0.95
+      ],
+      [
+        2.65,
+        0.95
+      ]
+    ],
+    "z0": -3.5,
+    "z1": 11.55,
+    "radius": 0.685,
+    "top": 0.876,
+    "block": 4.45,
+    "sides": 16
+  },
+  "position": [
+    56.05,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-order",
+    "c-sides",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

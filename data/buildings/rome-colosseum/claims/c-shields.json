@@ -1,0 +1,15 @@
+{
+  "id": "c-shields",
+  "attribute": "top_storey.shields",
+  "value": "bronze shields hung between the windows of the top storey; drawn as plain discs",
+  "level": "inferred",
+  "valid_from": 90,
+  "valid_to": 523,
+  "sources": [
+    "tcn_description"
+  ],
+  "locator": null,
+  "method": "The text names them; size and place are inferred from the windowless bays.",
+  "derived_from": [],
+  "note": ""
+}

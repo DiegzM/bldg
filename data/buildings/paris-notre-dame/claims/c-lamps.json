@@ -1,0 +1,16 @@
+{
+  "id": "c-lamps",
+  "attribute": "nave.lamps",
+  "value": "gilt ring lamps hung in the arches",
+  "level": "documented",
+  "valid_from": 1859,
+  "valid_to": null,
+  "sources": [
+    "loc_nave_1890",
+    "fl_crossing_2025"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

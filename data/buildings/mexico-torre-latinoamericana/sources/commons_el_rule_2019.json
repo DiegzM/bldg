@@ -1,0 +1,25 @@
+{
+  "id": "commons_el_rule_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_El_Rule_y_Torre_Latinoamericana,_Eje_Central_L%C3%A1zaro_C%C3%A1rdenas,_Ciudad_de_M%C3%A9xico.jpg",
+  "title": "Commons: El Rule and the tower from the avenue, 2019",
+  "kind": "photo",
+  "note": "West front, the blank south wall behind El Rule, shop fronts.",
+  "date": "2019-09-30",
+  "date_basis": "date taken, on the file page",
+  "author": "Juan Carlos Fonseca Mata",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a19f33aa1e366c819b35a097a0d75a627161a7089092975995a2dc758bb6573d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433349,
+    "lon": -99.141139,
+    "heading_deg": 38,
+    "shows": "west front, south side",
+    "approximate": true
+  }
+}

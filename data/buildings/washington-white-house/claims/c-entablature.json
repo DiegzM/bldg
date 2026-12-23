@@ -1,0 +1,15 @@
+{
+  "id": "c-entablature",
+  "attribute": "entablature",
+  "value": "1.85 m high: architrave, plain frieze, dentils, modillions; parapet and balustrade 1.99 m above",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_orders"
+  ],
+  "locator": "written sizes",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

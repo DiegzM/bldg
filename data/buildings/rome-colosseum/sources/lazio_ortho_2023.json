@@ -1,0 +1,18 @@
+{
+  "id": "lazio_ortho_2023",
+  "url": "https://geoportale.regione.lazio.it/geoserver/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+  "title": "Regione Lazio: orthophoto 2023 (layer geonode:2023_AGEA_25833_COG)",
+  "kind": "photo",
+  "note": "Aerial picture laid on the map; high parts lean.",
+  "date": "2023",
+  "date_basis": "name of the layer",
+  "author": "AGEA",
+  "publisher": "Regione Lazio, Geoportale",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

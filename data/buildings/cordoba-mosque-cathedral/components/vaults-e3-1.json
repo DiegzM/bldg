@@ -1,0 +1,35 @@
+{
+  "id": "vaults-e3-1",
+  "name": "Plaster vaults, aisles E3, E4, part 1",
+  "generator": "mqc_groins",
+  "params": {
+    "width": 5.81,
+    "length": 26.0,
+    "n": 8,
+    "z": 8.05,
+    "rise": 1.35,
+    "xs": [
+      0,
+      6.86
+    ]
+  },
+  "position": [
+    18.17,
+    -29.0,
+    0
+  ],
+  "valid_from": 1713,
+  "valid_to": 1975,
+  "claims": [
+    "c-vaults-1713",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "replaces": "ceiling-e3-1",
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

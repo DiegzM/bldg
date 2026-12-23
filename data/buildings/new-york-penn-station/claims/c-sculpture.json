@@ -1,0 +1,17 @@
+{
+  "id": "c-sculpture",
+  "attribute": "sculpture",
+  "value": "clocks with two standing figures and eagles, drawn as plain stand-ins",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs",
+    "dpc_32nd",
+    "demolition_1966"
+  ],
+  "locator": "ASCE p. 251 (by A. A. Weinman)",
+  "method": "Places and sizes from photographs; the carving is not copied",
+  "derived_from": [],
+  "note": ""
+}

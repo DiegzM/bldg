@@ -1,0 +1,17 @@
+{
+  "id": "c-front-plan",
+  "attribute": "front.plan",
+  "value": "colonnade of 8 columns each side of a portico of 6, corner porticos of 4",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "mono_elev",
+    "dpc_32nd"
+  ],
+  "locator": "plates 300 and 301",
+  "method": "Column centers read off the plan and checked against the elevation, 0.3 m",
+  "derived_from": [],
+  "note": ""
+}

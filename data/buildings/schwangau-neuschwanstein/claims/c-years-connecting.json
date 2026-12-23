@@ -1,0 +1,16 @@
+{
+  "id": "c-years-connecting",
+  "attribute": "connecting_building.built",
+  "value": "1873, with the gatehouse",
+  "valid_from": 1873,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "schradler_1870s",
+    "plan_gesamt"
+  ],
+  "locator": null,
+  "method": "A low range stands behind the gatehouse in the photograph of about 1875; it is taken as built with the gatehouse.",
+  "derived_from": [],
+  "note": ""
+}

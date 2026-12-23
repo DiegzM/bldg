@@ -1,0 +1,24 @@
+{
+  "id": "throne_1900",
+  "url": "https://commons.wikimedia.org/wiki/File:Thronsaal,_Schloss_Neuschwanstein.jpg",
+  "title": "Throne Hall with the empty apse, 1900",
+  "kind": "photo",
+  "note": "Marble steps, apse without a throne, candelabra.",
+  "date": "1900",
+  "date_basis": "file page",
+  "author": "Verlag Franz Hanfstaengl",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5573,
+    "lon": 10.7488,
+    "heading_deg": 350,
+    "shows": "Throne Hall looking north",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "aeb9e5d2ba748f6cc99a1b73e2e84ba4507df1b87098e70ee3d6c4368704d159",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

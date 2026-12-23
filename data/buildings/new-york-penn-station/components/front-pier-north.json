@@ -1,0 +1,40 @@
+{
+  "id": "front-pier-north",
+  "name": "Pier beside the middle portico, north",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        217.6,
+        0,
+        -3.55,
+        236.0,
+        5.4,
+        11.545
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    73.9,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

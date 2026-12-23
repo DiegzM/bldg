@@ -1,0 +1,33 @@
+{
+  "id": "oculus-tiles",
+  "name": "Old bronze tiles round the oculus",
+  "generator": "panth_rings",
+  "params": {
+    "items": [
+      {
+        "r": 4.66,
+        "z": 44.98,
+        "h": 0.5,
+        "d": 1.47,
+        "kind": "band",
+        "tuck": 0.0,
+        "segments": 50
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 663,
+  "valid_to": null,
+  "claims": [
+    "c-oculus-ring",
+    "c-color-oculus-ring"
+  ],
+  "color": {
+    "claim": "c-color-oculus-ring"
+  },
+  "note": "From the dome's first covering, still in place; before 663 it is part of the gilded roof."
+}

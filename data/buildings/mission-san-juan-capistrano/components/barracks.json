@@ -1,0 +1,211 @@
+{
+  "id": "barracks",
+  "name": "Soldiers' barracks",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 33.0,
+    "depth": 7.5,
+    "height": 4.1,
+    "walls": [
+      0.85,
+      0.85,
+      0.85,
+      0.85
+    ],
+    "S": [
+      {
+        "at": 3.194,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 6.583,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 9.972,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 13.361,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 16.75,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 20.139,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 23.528,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 26.917,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 30.306,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      }
+    ],
+    "N": [
+      {
+        "at": 4.417,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 9.25,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 14.083,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 18.917,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 23.75,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      },
+      {
+        "at": 28.583,
+        "w": 0.95,
+        "sill": 1.05,
+        "head": 2.15,
+        "fill": "bars",
+        "lintel": true,
+        "splay": 0.2
+      }
+    ],
+    "E": [
+      {
+        "at": 3.7,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.1,
+        "fill": "planks",
+        "lintel": true
+      }
+    ],
+    "cross": [
+      {
+        "x": 10.5,
+        "t": 0.7,
+        "openings": [
+          {
+            "at": 3.7,
+            "w": 1.0,
+            "sill": 0,
+            "head": 2.0
+          }
+        ]
+      },
+      {
+        "x": 21.5,
+        "t": 0.7,
+        "openings": [
+          {
+            "at": 3.7,
+            "w": 1.0,
+            "sill": 0,
+            "head": 2.0
+          }
+        ]
+      }
+    ],
+    "open_sides": "W",
+    "floor": 0.05,
+    "ceiling": null
+  },
+  "position": [
+    -66.35,
+    14.95,
+    0
+  ],
+  "valid_from": 1885,
+  "valid_to": null,
+  "rotation_deg": 96.7,
+  "finish": {
+    "claim": "c-finish-adobe"
+  },
+  "color": {
+    "claim": "c-color-adobe-pale"
+  },
+  "replaces": "barracks-first",
+  "claims": [
+    "c-barracks",
+    "c-barracks-ruin",
+    "c-finish-adobe",
+    "c-color-adobe-pale"
+  ]
+}

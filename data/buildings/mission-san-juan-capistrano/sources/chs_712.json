@@ -1,0 +1,25 @@
+{
+  "id": "chs_712",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano,_showing_the_arches_from_the_northwest_side,_1900_(CHS-712).jpg",
+  "title": "CHS photo 712: arches from the north-west",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "42fa0fcc789a9640bccc5121c252c0cb1dbb92c9783a7680a03a0cf776919f24",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 125,
+    "shows": "north arcade broken at the west end, chapel gable",
+    "approximate": true
+  }
+}

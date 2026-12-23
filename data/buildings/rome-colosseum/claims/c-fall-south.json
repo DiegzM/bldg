@@ -1,0 +1,17 @@
+{
+  "id": "c-fall-south",
+  "attribute": "south_side.fall",
+  "value": "the two outer rings on the south side fell in stages: after 500, 847, 1231 and mostly in the earthquake of 1349",
+  "level": "inferred",
+  "valid_from": 1349,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "tcn_middle",
+    "park_press_2026"
+  ],
+  "locator": null,
+  "method": "Drawn as one loss in 1349, the date most sources give for the largest fall; part had already gone.",
+  "derived_from": [],
+  "note": ""
+}

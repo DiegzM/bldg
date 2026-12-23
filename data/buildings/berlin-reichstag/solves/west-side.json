@@ -1,0 +1,782 @@
+{
+ "unknowns": {
+  "base": {
+   "start": 7.4,
+   "what": "foot of the giant columns"
+  },
+  "cap": {
+   "start": 22.5,
+   "what": "top of the giant capitals"
+  },
+  "tcorn": {
+   "start": 39.9,
+   "near": [
+    39.95,
+    0.2
+   ],
+   "what": "lip of the tower cornice; laser survey"
+  },
+  "tpar": {
+   "start": 43,
+   "what": "top of the old panelled tower parapet"
+  },
+  "lpar": {
+   "start": 41.6,
+   "near": [
+    41.9,
+    0.4
+   ],
+   "what": "top of the low parapet of the 1960s; laser survey"
+  },
+  "fig": {
+   "start": 48,
+   "what": "tip of the old tower figure groups"
+  },
+  "pin": {
+   "start": 44,
+   "what": "tip of the crowned pinnacles beside the west pediment"
+  },
+  "ped": {
+   "start": 33.5,
+   "near": [
+    33.55,
+    0.2
+   ],
+   "what": "tip of the west pediment; laser survey"
+  },
+  "domey": {
+   "start": 1,
+   "what": "how far east of the middle the old dome stood"
+  },
+  "txo": {
+   "start": 65.5,
+   "near": [
+    65.5,
+    0.4
+   ],
+   "what": "outer edge of the tower cornice, across; laser survey 2025, 1 m grid"
+  },
+  "txi": {
+   "start": 48.7,
+   "near": [
+    48.7,
+    0.4
+   ],
+   "what": "inner edge of the tower cornice, across; laser survey 2025, 1 m grid"
+  },
+  "tyo": {
+   "start": 43.5,
+   "near": [
+    43.5,
+    0.4
+   ],
+   "what": "outer edge of the tower cornice, deep; laser survey 2025, 1 m grid"
+  },
+  "tyi": {
+   "start": 26.5,
+   "near": [
+    26.5,
+    0.4
+   ],
+   "what": "inner edge of the tower cornice, deep; laser survey 2025, 1 m grid"
+  }
+ },
+ "points": {
+  "NW W1 base": [
+   -61.4,
+   -45.2,
+   "base"
+  ],
+  "NW W1 cap": [
+   -61.4,
+   -45.2,
+   "cap"
+  ],
+  "NW W2 base": [
+   -51.5,
+   -45.2,
+   "base"
+  ],
+  "NW W2 cap": [
+   -51.5,
+   -45.2,
+   "cap"
+  ],
+  "NW N1 base": [
+   -67,
+   -40,
+   "base"
+  ],
+  "NW N1 cap": [
+   -67,
+   -40,
+   "cap"
+  ],
+  "NW N2 cap": [
+   -67,
+   -30.2,
+   "cap"
+  ],
+  "half -42 base": [
+   -42,
+   -43.9,
+   "base"
+  ],
+  "half -42 cap": [
+   -42,
+   -43.9,
+   "cap"
+  ],
+  "half -36 base": [
+   -36,
+   -43.9,
+   "base"
+  ],
+  "half -36 cap": [
+   -36,
+   -43.9,
+   "cap"
+  ],
+  "half -30 base": [
+   -30,
+   -43.9,
+   "base"
+  ],
+  "half -30 cap": [
+   -30,
+   -43.9,
+   "cap"
+  ],
+  "half -24.1 base": [
+   -24.1,
+   -43.9,
+   "base"
+  ],
+  "half -24.1 cap": [
+   -24.1,
+   -43.9,
+   "cap"
+  ],
+  "half 24.1 cap": [
+   24.1,
+   -43.9,
+   "cap"
+  ],
+  "half 30 cap": [
+   30,
+   -43.9,
+   "cap"
+  ],
+  "half 36 cap": [
+   36,
+   -43.9,
+   "cap"
+  ],
+  "half 42 cap": [
+   42,
+   -43.9,
+   "cap"
+  ],
+  "portico -14.4 cap": [
+   -14.4,
+   -49.9,
+   "cap"
+  ],
+  "portico -8.6 cap": [
+   -8.6,
+   -49.9,
+   "cap"
+  ],
+  "portico -2.9 cap": [
+   -2.9,
+   -49.9,
+   "cap"
+  ],
+  "portico 2.9 cap": [
+   2.9,
+   -49.9,
+   "cap"
+  ],
+  "portico 8.6 cap": [
+   8.6,
+   -49.9,
+   "cap"
+  ],
+  "portico 14.4 cap": [
+   14.4,
+   -49.9,
+   "cap"
+  ],
+  "portico -14.4 base": [
+   -14.4,
+   -49.9,
+   "base"
+  ],
+  "portico -8.6 base": [
+   -8.6,
+   -49.9,
+   "base"
+  ],
+  "SW W1 base": [
+   51.5,
+   -45.2,
+   "base"
+  ],
+  "SW W1 cap": [
+   51.5,
+   -45.2,
+   "cap"
+  ],
+  "SW W2 cap": [
+   61.4,
+   -45.2,
+   "cap"
+  ],
+  "NW cornice corner": [
+   "-txo",
+   "-tyo",
+   "tcorn"
+  ],
+  "NW cornice south": [
+   "-txi",
+   "-tyo",
+   "tcorn"
+  ],
+  "NW cornice back": [
+   "-txo",
+   "-tyi",
+   "tcorn"
+  ],
+  "NW cornice inner": [
+   "-txi",
+   "-tyi",
+   "tcorn"
+  ],
+  "NW parapet corner": [
+   "1 - txo",
+   "1 - tyo",
+   "tpar"
+  ],
+  "NW parapet south": [
+   "-1 - txi",
+   "1 - tyo",
+   "tpar"
+  ],
+  "NW parapet back": [
+   "1 - txo",
+   "-1 - tyi",
+   "tpar"
+  ],
+  "NW low parapet N": [
+   "1 - txo",
+   "1 - tyo",
+   "lpar"
+  ],
+  "NW low parapet S": [
+   "-1 - txi",
+   "1 - tyo",
+   "lpar"
+  ],
+  "NW figure corner": [
+   -63.7,
+   -41.6,
+   "fig"
+  ],
+  "NW figure south": [
+   -50.7,
+   -41.6,
+   "fig"
+  ],
+  "NW figure back": [
+   -63.7,
+   -28.6,
+   "fig"
+  ],
+  "NE cornice near": [
+   "-txo",
+   "tyi",
+   "tcorn"
+  ],
+  "NE cornice south": [
+   "-txi",
+   "tyi",
+   "tcorn"
+  ],
+  "NE cornice far": [
+   "-txo",
+   "tyo",
+   "tcorn"
+  ],
+  "SW cornice north": [
+   "txi",
+   "-tyo",
+   "tcorn"
+  ],
+  "SW cornice corner": [
+   "txo",
+   "-tyo",
+   "tcorn"
+  ],
+  "SW cornice back": [
+   "txi",
+   "-tyi",
+   "tcorn"
+  ],
+  "lantern tip": [
+   0,
+   "domey",
+   74.16
+  ],
+  "pinnacle N": [
+   -16.5,
+   -42,
+   "pin"
+  ],
+  "pinnacle S": [
+   16.5,
+   -42,
+   "pin"
+  ],
+  "pediment tip": [
+   0,
+   -52.5,
+   "ped"
+  ],
+  "wing cornice N": [
+   -40,
+   -44.7,
+   26.65
+  ],
+  "wing cornice S": [
+   38,
+   -44.7,
+   26.65
+  ],
+  "SE cornice N": [
+   "txi",
+   "tyi",
+   "tcorn"
+  ]
+ },
+ "photos": {
+  "academy_nw_1895": {
+   "size_px": [
+    1280,
+    799
+   ],
+   "px": {
+    "NW W1 base": [
+     490,
+     648
+    ],
+    "NW W1 cap": [
+     490,
+     464
+    ],
+    "NW W2 base": [
+     584,
+     641
+    ],
+    "NW W2 cap": [
+     587,
+     466
+    ],
+    "NW N1 base": [
+     396,
+     648
+    ],
+    "NW N1 cap": [
+     386,
+     463
+    ],
+    "NW N2 cap": [
+     332,
+     469
+    ],
+    "half -42 base": [
+     639,
+     632
+    ],
+    "half -42 cap": [
+     639,
+     470
+    ],
+    "half -36 base": [
+     687,
+     628
+    ],
+    "half -36 cap": [
+     688,
+     470
+    ],
+    "half -30 base": [
+     732,
+     624
+    ],
+    "half -30 cap": [
+     733,
+     471
+    ],
+    "half -24.1 base": [
+     775,
+     621
+    ],
+    "half -24.1 cap": [
+     776,
+     472
+    ],
+    "portico -14.4 cap": [
+     913,
+     472
+    ],
+    "portico -8.6 cap": [
+     949,
+     472
+    ],
+    "portico -2.9 cap": [
+     983,
+     473
+    ],
+    "portico 2.9 cap": [
+     1020,
+     475
+    ],
+    "portico 8.6 cap": [
+     1051,
+     475
+    ],
+    "portico 14.4 cap": [
+     1080,
+     476
+    ],
+    "portico -14.4 base": [
+     909,
+     619
+    ],
+    "portico -8.6 base": [
+     944,
+     621
+    ],
+    "SW W1 base": [
+     1212,
+     594
+    ],
+    "SW W1 cap": [
+     1212,
+     481
+    ],
+    "SW W2 cap": [
+     1249,
+     482
+    ],
+    "NW cornice corner": [
+     439,
+     265
+    ],
+    "NW cornice south": [
+     594,
+     283
+    ],
+    "NW cornice back": [
+     336,
+     285
+    ],
+    "NW parapet corner": [
+     439,
+     226
+    ],
+    "NW parapet south": [
+     577,
+     247
+    ],
+    "NW parapet back": [
+     355,
+     252
+    ],
+    "NW figure corner": [
+     443,
+     169
+    ],
+    "NW figure south": [
+     562,
+     187
+    ],
+    "NW figure back": [
+     368,
+     194
+    ],
+    "NE cornice near": [
+     110,
+     344
+    ],
+    "NE cornice south": [
+     234,
+     356
+    ],
+    "NE cornice far": [
+     60,
+     354
+    ],
+    "SW cornice north": [
+     1175,
+     354
+    ],
+    "SW cornice corner": [
+     1239,
+     362
+    ],
+    "SW cornice back": [
+     1068,
+     365
+    ],
+    "lantern tip": [
+     666,
+     97
+    ],
+    "pinnacle N": [
+     831,
+     275
+    ],
+    "pinnacle S": [
+     1021,
+     303
+    ],
+    "pediment tip": [
+     1010,
+     375
+    ]
+   }
+  },
+  "zuo_west_2025": {
+   "size_px": [
+    4096,
+    3072
+   ],
+   "eye": 1.7,
+   "px": {
+    "NW W1 base": [
+     563,
+     2233
+    ],
+    "NW W1 cap": [
+     573,
+     1878
+    ],
+    "NW W2 base": [
+     800,
+     2233
+    ],
+    "NW W2 cap": [
+     803,
+     1878
+    ],
+    "half -42 base": [
+     1043,
+     2243
+    ],
+    "half -42 cap": [
+     1043,
+     1885
+    ],
+    "half -36 base": [
+     1187,
+     2243
+    ],
+    "half -36 cap": [
+     1187,
+     1885
+    ],
+    "half -30 base": [
+     1327,
+     2243
+    ],
+    "half -30 cap": [
+     1327,
+     1885
+    ],
+    "half -24.1 base": [
+     1467,
+     2243
+    ],
+    "half -24.1 cap": [
+     1467,
+     1885
+    ],
+    "half 24.1 cap": [
+     2653,
+     1884
+    ],
+    "half 30 cap": [
+     2802,
+     1884
+    ],
+    "half 36 cap": [
+     2950,
+     1884
+    ],
+    "half 42 cap": [
+     3095,
+     1884
+    ],
+    "portico -14.4 cap": [
+     1688,
+     1861
+    ],
+    "portico -8.6 cap": [
+     1833,
+     1861
+    ],
+    "portico 8.6 cap": [
+     2268,
+     1861
+    ],
+    "portico 14.4 cap": [
+     2416,
+     1861
+    ],
+    "NW cornice corner": [
+     528,
+     1490
+    ],
+    "NW cornice south": [
+     912,
+     1490
+    ],
+    "NW cornice inner": [
+     1010,
+     1545
+    ],
+    "NW low parapet N": [
+     572,
+     1450
+    ],
+    "NW low parapet S": [
+     895,
+     1448
+    ],
+    "pinnacle N": [
+     1676,
+     1396
+    ],
+    "pinnacle S": [
+     2444,
+     1392
+    ],
+    "wing cornice N": [
+     1096,
+     1793
+    ],
+    "wing cornice S": [
+     2998,
+     1790
+    ]
+   }
+  },
+  "west_1992": {
+   "size_px": [
+    1280,
+    871
+   ],
+   "eye": 1.7,
+   "px": {
+    "NW cornice corner": [
+     395,
+     389
+    ],
+    "NW cornice south": [
+     465,
+     389
+    ],
+    "SW cornice north": [
+     847,
+     398
+    ],
+    "SW cornice corner": [
+     920,
+     395
+    ],
+    "pinnacle N": [
+     593,
+     377
+    ],
+    "pinnacle S": [
+     725,
+     378
+    ],
+    "pediment tip": [
+     669,
+     420
+    ],
+    "NE cornice south": [
+     485,
+     413
+    ],
+    "SE cornice N": [
+     803,
+     417
+    ]
+   }
+  },
+  "nodome_1964": {
+   "size_px": [
+    1280,
+    810
+   ],
+   "px": {
+    "NW cornice corner": [
+     373,
+     348
+    ],
+    "NW cornice south": [
+     453,
+     348
+    ],
+    "SW cornice north": [
+     909,
+     351
+    ],
+    "SW cornice corner": [
+     991,
+     351
+    ],
+    "SE cornice N": [
+     865,
+     367
+    ],
+    "pinnacle N": [
+     606,
+     332
+    ],
+    "pinnacle S": [
+     761,
+     333
+    ],
+    "pediment tip": [
+     685,
+     378
+    ],
+    "portico -8.6 cap": [
+     643,
+     427
+    ],
+    "portico -2.9 cap": [
+     671,
+     427
+    ],
+    "portico 2.9 cap": [
+     702,
+     427
+    ],
+    "portico 8.6 cap": [
+     729,
+     427
+    ]
+   }
+  }
+ },
+ "check": [
+  "west_1992",
+  "nodome_1964"
+ ],
+ "note": "Plan from the 1898 floor plan on the official outline; cornice heights from the 2025 laser survey."
+}

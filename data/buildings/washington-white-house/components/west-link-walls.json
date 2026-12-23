@@ -1,0 +1,67 @@
+{
+ "id": "west-link-walls",
+ "name": "Link to the west terrace, walls",
+ "generator": "wh_wall",
+ "params": {
+  "path": [
+   [
+    -8.98,
+    4.45
+   ],
+   [
+    -0.43,
+    4.45
+   ],
+   [
+    -0.43,
+    14.4
+   ],
+   [
+    -8.98,
+    14.4
+   ],
+   [
+    -8.98,
+    4.45
+   ]
+  ],
+  "z0": 0,
+  "z1": 3.12,
+  "t": 0.4,
+  "openings": [
+   {
+    "at": 1.425,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75
+   },
+   {
+    "at": 4.275,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75
+   },
+   {
+    "at": 7.125,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75
+   }
+  ],
+  "back": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": null,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

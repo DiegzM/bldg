@@ -1,0 +1,25 @@
+{
+  "id": "model_front_1to50",
+  "url": "https://commons.wikimedia.org/wiki/File:Todaiji_Nara_models_(3).jpg",
+  "title": "Model of the first temple, 1:50, front",
+  "kind": "photo",
+  "note": "The first hall's front: white walls in the end bays, seven open bays, raised middle roof.",
+  "date": "2014-04-22",
+  "date_basis": "EXIF",
+  "author": "Gryffindor",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8f43609c19742e459e52c609bff7ed96ab2843b0f6fc226deacd22590b9d9c3c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.689,
+    "lon": 135.84,
+    "heading_deg": 0,
+    "shows": "model of hall 1, front",
+    "approximate": true
+  }
+}

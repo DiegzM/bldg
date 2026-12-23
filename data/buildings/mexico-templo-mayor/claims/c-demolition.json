@@ -1,0 +1,16 @@
+{
+  "id": "c-demolition",
+  "attribute": "destruction",
+  "value": "torn down to the floor after the conquest of 1521",
+  "valid_from": 1521,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mazari_1989",
+    "mxdesc_etapas"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn from 1522. The Spaniards reused the stone."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-frieze",
+  "attribute": "room.frieze",
+  "value": "Painted frieze that looks like carving, in the belt below the windows: begun 1878, a gap until finished in 1953",
+  "valid_from": 1878,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "aoc_rotunda",
+    "rotunda_2024"
+  ],
+  "locator": "page",
+  "method": null,
+  "derived_from": [],
+  "note": "The page says painting was authorized in 1877; drawn as a plain stand-in from 1878."
+}

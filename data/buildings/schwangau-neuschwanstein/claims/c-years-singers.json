@@ -1,0 +1,16 @@
+{
+  "id": "c-years-singers",
+  "attribute": "singers_hall.finished",
+  "value": "1884",
+  "valid_from": 1884,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bsv_history",
+    "board_plan"
+  ],
+  "locator": "Building history",
+  "method": "Interior decoration finished by mid 1884; the board counts the hall among the rooms complete in 1886.",
+  "derived_from": [],
+  "note": ""
+}

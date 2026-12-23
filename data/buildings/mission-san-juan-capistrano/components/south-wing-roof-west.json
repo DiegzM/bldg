@@ -1,0 +1,35 @@
+{
+  "id": "south-wing-roof-west",
+  "name": "South wing roof, west",
+  "generator": "tile_roof",
+  "params": {
+    "length": 21.0,
+    "span": 6.35,
+    "rise": 1.15,
+    "eave": 0.6,
+    "rake": [
+      0.31,
+      0
+    ]
+  },
+  "position": [
+    -65.89,
+    55.08,
+    4.72
+  ],
+  "valid_from": 1794,
+  "valid_to": null,
+  "rotation_deg": -1.2,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-swing-plan",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "source": "river_c",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cordoba_Cathedral_2024_-_Views_from_Guadalquivir.jpg/1280px-Cordoba_Cathedral_2024_-_Views_from_Guadalquivir.jpg",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        674.0,
+        158.0
+      ],
+      "at": [
+        31.2,
+        -50.0,
+        39.85
+      ],
+      "what": "crossing apex"
+    },
+    {
+      "px": [
+        674.0,
+        136.0
+      ],
+      "at": [
+        31.2,
+        -50.0,
+        42.3
+      ],
+      "what": "crossing ball"
+    },
+    {
+      "px": [
+        410.0,
+        203.0
+      ],
+      "at": [
+        -4.45,
+        -49.0,
+        33.6
+      ],
+      "what": "choir ridge west"
+    },
+    {
+      "px": [
+        615.0,
+        205.0
+      ],
+      "at": [
+        23.2,
+        -49.0,
+        33.6
+      ],
+      "what": "choir ridge east"
+    },
+    {
+      "px": [
+        713.0,
+        262.0
+      ],
+      "at": [
+        18.25,
+        -109.1,
+        24.95
+      ],
+      "what": "salazar apex"
+    },
+    {
+      "px": [
+        229.0,
+        72.0
+      ],
+      "at": [
+        -6.8,
+        55.55,
+        57.5
+      ],
+      "what": "saint top"
+    }
+  ],
+  "min_z": -15
+}

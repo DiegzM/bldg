@@ -1,0 +1,33 @@
+{
+  "id": "roof-south-link",
+  "name": "Low roof between the nave and the tower",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 4.75,
+    "depth": 2.26,
+    "pitch_deg": 22,
+    "high": "N",
+    "overhang": 0,
+    "filled": false
+  },
+  "position": [
+    45.52,
+    -2.27,
+    11.52
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-aisle-size",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

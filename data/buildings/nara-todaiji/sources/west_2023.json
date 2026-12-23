@@ -1,0 +1,25 @@
+{
+  "id": "west_2023",
+  "url": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Daibutsuden_Exterior_West_Side_1.jpg",
+  "title": "West side over the trees, 2023",
+  "kind": "photo",
+  "note": "Upper roof and wall from the west, hip roof with ridge end on.",
+  "date": "2023-10-17",
+  "date_basis": "EXIF",
+  "author": "Zairon",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7e718dd5c183f15d6051734858ed91a392d31f18094be762a3232f7dde7a4052",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.689,
+    "lon": 135.8378,
+    "heading_deg": 90,
+    "shows": "west side",
+    "approximate": true
+  }
+}

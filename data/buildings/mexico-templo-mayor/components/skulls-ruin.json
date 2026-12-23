@@ -1,0 +1,87 @@
+{
+  "id": "skulls-ruin",
+  "name": "Rows of stone skulls, as found",
+  "generator": "tmay_skulls",
+  "params": {
+    "runs": [
+      {
+        "from": [
+          -7.9,
+          40.9
+        ],
+        "to": [
+          -1.9,
+          40.9
+        ],
+        "z0": -0.9,
+        "z1": 0.7,
+        "rows": 5,
+        "count": 12
+      },
+      {
+        "from": [
+          -1.9,
+          45.8
+        ],
+        "to": [
+          -7.9,
+          45.8
+        ],
+        "z0": -0.9,
+        "z1": 0.7,
+        "rows": 5,
+        "count": 12
+      },
+      {
+        "from": [
+          -8.0,
+          45.7
+        ],
+        "to": [
+          -8.0,
+          44.9
+        ],
+        "z0": -0.9,
+        "z1": 0.7,
+        "rows": 5,
+        "count": 2
+      },
+      {
+        "from": [
+          -8.0,
+          41.8
+        ],
+        "to": [
+          -8.0,
+          41.0
+        ],
+        "z0": -0.9,
+        "z1": 0.7,
+        "rows": 5,
+        "count": 2
+      }
+    ],
+    "size": 0.3,
+    "dark": "#6e625c"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-skull-altar",
+    "c-stage6-date",
+    "c-color-ruin",
+    "c-finish-ruin",
+    "c-color-carved"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-carved"
+  },
+  "replaces": "skulls"
+}

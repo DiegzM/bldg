@@ -1,0 +1,16 @@
+{
+  "id": "c-color-glass",
+  "attribute": "color.glass",
+  "value": "#7fa3a3",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop_2024",
+    "zuo_west_2025"
+  ],
+  "locator": null,
+  "method": "Green-blue tint.",
+  "derived_from": [],
+  "note": ""
+}

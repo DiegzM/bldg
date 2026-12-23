@@ -1,0 +1,17 @@
+{
+  "id": "c-altar-rail",
+  "attribute": "altar.rail",
+  "value": "marble balustrade about 0.95 high closing off the sanctuary in front of the apse; half-oval in the view of 1790, a straight front with square corners in the photo printed in 1908, reaching out to about y = -15 and from x = -8 to 8",
+  "level": "inferred",
+  "valid_from": 1711,
+  "valid_to": 1930,
+  "sources": [
+    "fpir_view",
+    "fpir_plan",
+    "inside_1908"
+  ],
+  "locator": null,
+  "method": "drawn in 1790 and seen in 1908; gone in every photo since 2008. Start taken from the altar of 1711; the end is a guess from the works of the 1930s",
+  "derived_from": [],
+  "note": ""
+}

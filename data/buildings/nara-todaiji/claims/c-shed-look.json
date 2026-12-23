@@ -1,0 +1,16 @@
+{
+  "id": "c-shed-look",
+  "attribute": "makeshift_hall.form",
+  "value": "plain plank shed on posts with a gabled roof, 30 by 28 m",
+  "valid_from": 1568,
+  "valid_to": 1610,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "no picture is known; the smallest simple timber shed that clears a seated figure 18 m high",
+  "derived_from": [
+    "c-shed",
+    "c-buddha-size"
+  ],
+  "note": ""
+}

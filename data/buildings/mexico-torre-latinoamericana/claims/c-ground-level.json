@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-level",
+  "attribute": "ground.level",
+  "value": "the street is level all round the tower within 0.2 m",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inegi_lidar"
+  ],
+  "locator": "",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

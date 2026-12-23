@@ -1,0 +1,16 @@
+{
+  "id": "c-north-wing-1800",
+  "attribute": "built.north_wing",
+  "value": "North wing alone, in use from November 1800; shingle roof kept below the balustrade, skylights",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_01",
+    "brown_thornton"
+  ],
+  "locator": "chapter 1, end; chapter III",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

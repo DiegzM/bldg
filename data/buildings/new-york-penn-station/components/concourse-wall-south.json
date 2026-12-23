@@ -1,0 +1,227 @@
+{
+  "id": "concourse-wall-south",
+  "name": "Concourse wall, south",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      61.98,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 14.0,
+    "t": 0.9,
+    "openings": [
+      {
+        "at": 58.5,
+        "w": 2.7,
+        "sill": 0.2,
+        "head": 3.1,
+        "top": "flat",
+        "panes": [
+          4,
+          3
+        ]
+      },
+      {
+        "at": 58.5,
+        "w": 2.7,
+        "sill": 4.2,
+        "head": 5.55,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          4,
+          2
+        ]
+      },
+      {
+        "at": 50.85,
+        "w": 2.7,
+        "sill": 0.2,
+        "head": 3.1,
+        "top": "flat",
+        "panes": [
+          4,
+          3
+        ]
+      },
+      {
+        "at": 50.85,
+        "w": 2.7,
+        "sill": 4.2,
+        "head": 5.55,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          4,
+          2
+        ]
+      },
+      {
+        "at": 42.5,
+        "w": 2.7,
+        "sill": 0.2,
+        "head": 3.1,
+        "top": "flat",
+        "panes": [
+          4,
+          3
+        ]
+      },
+      {
+        "at": 42.5,
+        "w": 2.7,
+        "sill": 4.2,
+        "head": 5.55,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          4,
+          2
+        ]
+      },
+      {
+        "at": 34.1,
+        "w": 2.7,
+        "sill": 0.2,
+        "head": 3.1,
+        "top": "flat",
+        "panes": [
+          4,
+          3
+        ]
+      },
+      {
+        "at": 34.1,
+        "w": 2.7,
+        "sill": 4.2,
+        "head": 5.55,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          4,
+          2
+        ]
+      },
+      {
+        "at": 12.45,
+        "w": 2.7,
+        "sill": 0.2,
+        "head": 3.1,
+        "top": "flat",
+        "panes": [
+          4,
+          3
+        ]
+      },
+      {
+        "at": 12.45,
+        "w": 2.7,
+        "sill": 4.2,
+        "head": 5.55,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          4,
+          2
+        ]
+      },
+      {
+        "at": 4.2,
+        "w": 2.7,
+        "sill": 0.2,
+        "head": 3.1,
+        "top": "flat",
+        "panes": [
+          4,
+          3
+        ]
+      },
+      {
+        "at": 4.2,
+        "w": 2.7,
+        "sill": 4.2,
+        "head": 5.55,
+        "top": "half",
+        "n": 12,
+        "panes": [
+          4,
+          2
+        ]
+      },
+      {
+        "at": 34.1,
+        "w": 5.5,
+        "sill": -5.06,
+        "head": -2.7,
+        "top": "flat",
+        "panes": [
+          1,
+          1
+        ],
+        "door": "#24272a"
+      },
+      {
+        "at": 12.45,
+        "w": 5.5,
+        "sill": -5.06,
+        "head": -2.7,
+        "top": "flat",
+        "panes": [
+          1,
+          1
+        ],
+        "door": "#24272a"
+      },
+      {
+        "at": 23.35,
+        "w": 4.6,
+        "sill": -5.06,
+        "head": 6.9,
+        "top": "round"
+      },
+      {
+        "at": 18.45,
+        "w": 2.3,
+        "sill": -5.06,
+        "head": 3.3,
+        "top": "flat"
+      },
+      {
+        "at": 28.25,
+        "w": 2.3,
+        "sill": -5.06,
+        "head": 3.3,
+        "top": "flat"
+      }
+    ]
+  },
+  "position": [
+    79.4,
+    16.05,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-floor",
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-tile",
+  "attribute": "color.roof_tile",
+  "value": "#b67938",
+  "level": "inferred",
+  "valid_from": 267,
+  "valid_to": 1843,
+  "sources": [
+    "peytier_1830s"
+  ],
+  "locator": null,
+  "method": "sampled from the sunlit mosque dome in the watercolour; the late roman and church roof is given the same clay",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,67 @@
+{
+  "id": "west_niche_columns",
+  "name": "Columns of the buttress niches",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        0.2,
+        20.07
+      ],
+      [
+        0.2,
+        21.93
+      ],
+      [
+        0.2,
+        6.47
+      ],
+      [
+        0.2,
+        8.33
+      ],
+      [
+        0.2,
+        -8.33
+      ],
+      [
+        0.2,
+        -6.47
+      ],
+      [
+        0.2,
+        -20.73
+      ],
+      [
+        0.2,
+        -18.87
+      ]
+    ],
+    "r": 0.1,
+    "cap": 8.775,
+    "z0": 5.46,
+    "base": 0.3,
+    "bell": 0.35,
+    "sides": 6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1859,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-west-niches",
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

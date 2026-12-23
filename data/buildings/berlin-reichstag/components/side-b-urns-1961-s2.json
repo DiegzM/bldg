@@ -1,0 +1,40 @@
+{
+ "id": "side-b-urns-1961-s2",
+ "name": "Stone candelabra, renewed, south, east half",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    5.0,
+    0.3,
+    28.93,
+    2.2
+   ],
+   [
+    11.0,
+    0.3,
+    28.93,
+    2.2
+   ]
+  ],
+  "kind": "spire"
+ },
+ "position": [
+  64.9,
+  9.0,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-attic",
+  "c-rebuilt-1960s",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

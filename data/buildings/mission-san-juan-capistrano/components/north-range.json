@@ -1,0 +1,300 @@
+{
+  "id": "north-range",
+  "name": "North range, mission years",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 75.9,
+    "depth": 7.0,
+    "height": 4.6,
+    "walls": [
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "S": [
+      {
+        "at": 5.156,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 9.469,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 13.781,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 18.094,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 22.406,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 26.719,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 31.031,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 35.344,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 39.656,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 43.969,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 48.281,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 52.594,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 56.906,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 61.219,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 65.531,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": true
+      },
+      {
+        "at": 69.844,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      }
+    ],
+    "N": [
+      {
+        "at": 6.45,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 13.35,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 20.25,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 27.15,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 34.05,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 40.95,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 47.85,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 54.75,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 61.65,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      },
+      {
+        "at": 68.55,
+        "w": 0.95,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "bars",
+        "splay": 0.2,
+        "lintel": true
+      }
+    ],
+    "cross": [
+      {
+        "x": 8.2,
+        "t": 0.8
+      },
+      {
+        "x": 17,
+        "t": 0.8
+      },
+      {
+        "x": 25.5,
+        "t": 0.8
+      },
+      {
+        "x": 34.5,
+        "t": 0.8
+      },
+      {
+        "x": 43,
+        "t": 0.8
+      },
+      {
+        "x": 52,
+        "t": 0.8
+      },
+      {
+        "x": 60.5,
+        "t": 0.8
+      },
+      {
+        "x": 68,
+        "t": 0.8
+      }
+    ],
+    "floor": 0.05
+  },
+  "position": [
+    -98.1,
+    132.9,
+    0
+  ],
+  "valid_from": 1797,
+  "valid_to": 1860,
+  "rotation_deg": -1.75,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-north-range",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

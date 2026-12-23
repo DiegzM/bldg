@@ -1,0 +1,68 @@
+{
+  "id": "front-wall",
+  "name": "Front garden wall",
+  "generator": "garden_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          -49.2,
+          -3.75
+        ],
+        [
+          -6,
+          -5.6
+        ]
+      ],
+      [
+        [
+          -6,
+          -5.6
+        ],
+        [
+          24,
+          -7.4
+        ]
+      ],
+      [
+        [
+          -74,
+          2.0
+        ],
+        [
+          -60,
+          -3.75
+        ]
+      ],
+      [
+        [
+          -60,
+          -3.75
+        ],
+        [
+          -52.6,
+          -3.75
+        ]
+      ]
+    ],
+    "height": 2.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1917,
+  "valid_to": 1955,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-front-wall",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

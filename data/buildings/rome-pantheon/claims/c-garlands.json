@@ -1,0 +1,15 @@
+{
+  "id": "c-garlands",
+  "attribute": "porch.garland_panels",
+  "value": "bands of white marble panels carved with garlands between candelabra on the walls beside the door bay",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "garland_panel"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "plain raised garland shapes are enough"
+}

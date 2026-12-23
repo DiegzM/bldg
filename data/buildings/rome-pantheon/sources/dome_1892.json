@@ -1,0 +1,25 @@
+{
+  "id": "dome_1892",
+  "url": "https://commons.wikimedia.org/wiki/File:Roman_Pantheon_interior_dome_intrados,_1892.jpg",
+  "title": "Dome laid bare for study, 1892",
+  "kind": "photo",
+  "note": "Lowest coffers with the plaster off: brick arches in the shell, cracks, holes for scaffolding.",
+  "date": "1892",
+  "date_basis": "year in the title",
+  "author": "Unknown authorUnknown author",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "330490ec894b47129eca30dd200d34794cfc556cb279a5672ef86a067907b73d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8985,
+    "lon": 12.4768,
+    "heading_deg": 0,
+    "shows": "inside: lowest ring of coffers",
+    "approximate": true
+  }
+}

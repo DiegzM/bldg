@@ -1,0 +1,25 @@
+{
+  "id": "barracks-front",
+  "name": "Barracks south front of 1917",
+  "generator": "barracks_front",
+  "params": {},
+  "position": [
+    -73.792,
+    14.015,
+    0
+  ],
+  "valid_from": 1917,
+  "valid_to": null,
+  "rotation_deg": 6.7,
+  "finish": {
+    "claim": "c-finish-adobe"
+  },
+  "color": {
+    "claim": "c-color-adobe-pale"
+  },
+  "claims": [
+    "c-barracks-front",
+    "c-finish-adobe",
+    "c-color-adobe-pale"
+  ]
+}

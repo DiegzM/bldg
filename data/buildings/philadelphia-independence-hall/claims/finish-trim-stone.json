@@ -1,0 +1,15 @@
+{
+  "id": "finish-trim-stone",
+  "attribute": "finish.trim_stone",
+  "value": "marble",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16"
+  ],
+  "locator": "materials list: marble panels, belts and keystones",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

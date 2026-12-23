@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-wood",
+  "attribute": "finish.chamber_1894",
+  "value": "plain-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "loc_session"
+  ],
+  "locator": null,
+  "method": "Dark carved panelling.",
+  "derived_from": [],
+  "note": ""
+}

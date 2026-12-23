@@ -1,0 +1,16 @@
+{
+  "id": "c-screen-marble",
+  "attribute": "screen.present",
+  "value": "pierced and inlaid marble screen that replaced the gold one",
+  "valid_from": 1643,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table",
+    "wp_taj"
+  ],
+  "locator": "construction and interior sections",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

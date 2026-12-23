@@ -1,0 +1,47 @@
+{
+  "id": "porch-lanterns",
+  "name": "Lanterns on the front porch",
+  "generator": "wall_lamps",
+  "params": {
+    "items": [
+      [
+        53.21,
+        -2.5,
+        4.7,
+        1,
+        0
+      ],
+      [
+        53.21,
+        1.375,
+        4.7,
+        1,
+        0
+      ],
+      [
+        53.21,
+        14.125,
+        4.7,
+        1,
+        0
+      ],
+      [
+        53.21,
+        18.55,
+        4.7,
+        1,
+        0
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "claims": [
+    "c-lamps"
+  ]
+}

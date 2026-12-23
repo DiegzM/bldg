@@ -1,0 +1,19 @@
+{
+  "id": "c-street-rise",
+  "attribute": "street.level",
+  "value": "the street rose over the centuries: it had covered the ancient steps by the 900s, stood seven steps above the porch floor in the 1500s, and today lies about level with the porch floor in front and 1.1 m above it at the back",
+  "level": "inferred",
+  "valid_from": 950,
+  "valid_to": null,
+  "sources": [
+    "wiki_en",
+    "wiki_fr",
+    "fpir_front",
+    "saccone_2017",
+    "lazio_ctr"
+  ],
+  "locator": null,
+  "method": "read from the texts and the drawings; today's heights are two spot heights of the 1:5000 map less 13.9 m, with the terrain model's fall toward the porch between them",
+  "derived_from": [],
+  "note": "The ground is drawn in one step, from 950, at its height today. The higher street of the 1500s and the open ditch round the drum are not drawn."
+}

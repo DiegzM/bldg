@@ -1,0 +1,14 @@
+{
+  "id": "dewiki_vorder",
+  "url": "https://de.wikipedia.org/wiki/Burg_Vorderhohenschwangau",
+  "title": "German Wikipedia: Vorderhohenschwangau",
+  "kind": "text",
+  "note": "Which medieval castle stood where, and their clearing in 1868.",
+  "publisher": "Wikipedia",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "3551cb6c11d63d3d4e252743ade9add8b262d1ed50049ef2ae481263f0cfc614",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

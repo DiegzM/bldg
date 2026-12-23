@@ -1,18 +1,17 @@
 {
   "id": "c-color-walls",
-  "attribute": "color.walls",
-  "value": "#d3ae93",
+  "attribute": "walls.color",
+  "value": "#dbae93",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "calisphere_1990",
+    "socal_se_2024",
     "commons_front_2008",
-    "commons_se_2016",
-    "socal_2024"
+    "calisphere_1990"
   ],
   "locator": null,
-  "method": "averaged from daylight color photos; they differ with the light",
+  "method": "read from the photos by eye",
   "derived_from": [],
-  "note": "Re-sampled 2026-12: sunlit stucco reads about #ebdabf, shaded much darker. #cf9f85 read too pink and #d8bea2 too pale; the model uses a tone between them."
+  "note": ""
 }

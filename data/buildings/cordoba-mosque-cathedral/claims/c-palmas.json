@@ -1,0 +1,17 @@
+{
+  "id": "c-palmas",
+  "attribute": "gate.palmas",
+  "value": "middle arch of the court front with a taller stone front above it, two niches with statues, 1533, by Hernán Ruiz I; top 13.3 m",
+  "valid_from": 1533,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_doors",
+    "roof_e",
+    "roof_a"
+  ],
+  "locator": "Door of the Palms; height from the photo solve",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

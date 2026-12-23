@@ -1,0 +1,80 @@
+{
+  "id": "transept_piers",
+  "name": "Transept side piers",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        63.3,
+        -13.1
+      ],
+      [
+        63.3,
+        13.1
+      ],
+      [
+        78.9,
+        -13.1
+      ],
+      [
+        78.9,
+        13.1
+      ],
+      [
+        63.3,
+        -18.5
+      ],
+      [
+        63.3,
+        18.5
+      ],
+      [
+        78.9,
+        -18.5
+      ],
+      [
+        78.9,
+        18.5
+      ]
+    ],
+    "r": 0.85,
+    "cap": 7.0,
+    "ring": 8,
+    "ring_r": 0.14,
+    "shafts": {
+      "r": 0.14,
+      "n": 3,
+      "out": 0.75,
+      "z1": 25.6,
+      "to": [
+        0,
+        0,
+        180,
+        180,
+        0,
+        0,
+        180,
+        180
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-transept",
+    "c-heights",
+    "c-nave-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-main-built",
+  "attribute": "built.main",
+  "value": "begun 1732, first meetings 1735, complete without the tower 1748",
+  "valid_from": 1735,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "nps_architecture",
+    "habs_01"
+  ],
+  "locator": "architecture page, second paragraph",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn whole from 1735, when the Assembly began to meet in it; work went on until 1748. HABS gives 1733 for the start of the walls."
+}

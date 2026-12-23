@@ -1,0 +1,71 @@
+{
+ "id": "wing-a-band-nw",
+ "name": "String course, north-west",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    0.01,
+    0.58,
+    15.3,
+    5.33,
+    0.91,
+    15.62
+   ],
+   [
+    7.07,
+    0.58,
+    15.3,
+    11.33,
+    0.91,
+    15.62
+   ],
+   [
+    13.07,
+    0.58,
+    15.3,
+    17.33,
+    0.91,
+    15.62
+   ],
+   [
+    19.07,
+    0.58,
+    15.3,
+    23.23,
+    0.91,
+    15.62
+   ],
+   [
+    24.97,
+    0.58,
+    15.3,
+    28.79,
+    0.91,
+    15.62
+   ]
+  ]
+ },
+ "position": [
+  -48.2,
+  -43.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-west-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mono_plan",
+  "url": "https://archive.org/download/gri_33125008638955/page/n118_w1600.jpg",
+  "title": "Monographie plates 48-49: ground plan",
+  "kind": "drawing",
+  "note": "West half; the east half is the page before (n117). South is up. Piers, chapels, doors, scale of 24 m.",
+  "archive_url": null,
+  "sha256": "70e4fd51e15cc07cbcc590404fd1b9291dbd7082b12f65f1ddeb2379f787c691",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1853",
+  "date_basis": "title page of the volume",
+  "author": "J.-B. Lassus and E. Viollet-le-Duc",
+  "publisher": "A. Morel; Internet Archive"
+}

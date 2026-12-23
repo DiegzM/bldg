@@ -1,0 +1,77 @@
+{
+  "id": "fort-outwork-n",
+  "name": "Half-round outwork, north",
+  "generator": "ala_bank",
+  "params": {
+    "path": [
+      [
+        -15.0,
+        96.464
+      ],
+      [
+        -15.245,
+        98.009
+      ],
+      [
+        -15.955,
+        99.403
+      ],
+      [
+        -17.061,
+        100.509
+      ],
+      [
+        -18.455,
+        101.219
+      ],
+      [
+        -20.0,
+        101.464
+      ],
+      [
+        -21.545,
+        101.219
+      ],
+      [
+        -22.939,
+        100.509
+      ],
+      [
+        -24.045,
+        99.403
+      ],
+      [
+        -24.755,
+        98.009
+      ],
+      [
+        -25.0,
+        96.464
+      ]
+    ],
+    "height": 1.5,
+    "top": 0.7,
+    "foot": 2.4,
+    "base": -0.45,
+    "z0": -1.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1835,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-earth"
+  },
+  "color": {
+    "claim": "color-earth"
+  },
+  "claims": [
+    "c-fort-works",
+    "c-fort-gone",
+    "finish-earth",
+    "color-earth"
+  ]
+}

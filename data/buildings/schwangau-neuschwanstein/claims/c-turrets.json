@@ -1,0 +1,18 @@
+{
+  "id": "c-turrets",
+  "attribute": "corner_turrets.size",
+  "value": "corner turrets of the Palas: foot 11.0, crown 26.5, tip 34.2 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "court_east_gable",
+    "aerial_nw",
+    "johannes_1886",
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "Solved from four photographs together.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,78 @@
+{
+  "id": "h1-lower-eaves-w",
+  "name": "Eaves of the lower roof, west",
+  "generator": "ndj_eaves",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        51.96,
+        34.14
+      ],
+      "top": [
+        36.4,
+        18.58
+      ],
+      "z": [
+        17.1,
+        23.6
+      ],
+      "sag": 0.22,
+      "corner": [
+        1.4,
+        11,
+        2.2
+      ],
+      "out": 0.6,
+      "gap": [
+        -29.9,
+        29.9
+      ]
+    },
+    "wall": [
+      43.06,
+      25.24
+    ],
+    "to": [
+      36.45,
+      18.65
+    ],
+    "rows": 7,
+    "sides": "E",
+    "rafter": [
+      0.17,
+      0.22
+    ],
+    "spacing": 0.62,
+    "thick": 0.2,
+    "board": 0.22,
+    "tips": "#d8cfae",
+    "cols": 28,
+    "second": {
+      "out": 2.6,
+      "drop": 0.24,
+      "spacing": 0.62
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-levels-1",
+    "c-eaves-1",
+    "c-years-1",
+    "c-color-vermilion"
+  ],
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

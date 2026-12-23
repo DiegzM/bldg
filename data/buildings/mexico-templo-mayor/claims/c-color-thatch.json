@@ -1,0 +1,13 @@
+{
+  "id": "c-color-thatch",
+  "attribute": "color.thatch",
+  "value": "#a08a5a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": "",
+  "method": "Dry straw.",
+  "derived_from": [],
+  "note": ""
+}

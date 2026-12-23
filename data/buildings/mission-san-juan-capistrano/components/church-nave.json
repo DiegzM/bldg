@@ -1,0 +1,228 @@
+{
+  "id": "church-nave",
+  "name": "Stone church, nave walls",
+  "generator": "stone_walls",
+  "params": {
+    "lining": "#d0bb92",
+    "runs": [
+      {
+        "a": [
+          10.29,
+          7.24
+        ],
+        "b": [
+          10.29,
+          35.97
+        ],
+        "t": 0.79,
+        "top": 12.7,
+        "openings": [
+          {
+            "at": 16.11,
+            "w": 0.99,
+            "sill": 2.1,
+            "head": 4.05,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.4
+          },
+          {
+            "at": 25.21,
+            "w": 0.99,
+            "sill": 2.1,
+            "head": 4.05,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.4
+          },
+          {
+            "at": 16.11,
+            "w": 1.3,
+            "sill": 8.6,
+            "head": 10.3,
+            "top": "round",
+            "fill": "glass",
+            "panes": [
+              3,
+              3
+            ],
+            "splay": 0.3
+          },
+          {
+            "at": 25.21,
+            "w": 1.3,
+            "sill": 8.6,
+            "head": 10.3,
+            "top": "round",
+            "fill": "glass",
+            "panes": [
+              3,
+              3
+            ],
+            "splay": 0.3
+          },
+          {
+            "at": 4.56,
+            "w": 1.6,
+            "sill": 0,
+            "head": 2.9,
+            "top": "round"
+          }
+        ]
+      },
+      {
+        "a": [
+          -1.39,
+          35.64
+        ],
+        "b": [
+          -1.39,
+          7.24
+        ],
+        "t": 0.79,
+        "top": 12.7,
+        "openings": [
+          {
+            "at": 3.19,
+            "w": 0.99,
+            "sill": 2.1,
+            "head": 4.05,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.4
+          },
+          {
+            "at": 13.74,
+            "w": 1.9,
+            "sill": 0,
+            "head": 3.6,
+            "top": "round",
+            "fill": "door",
+            "panels": [
+              4,
+              5
+            ],
+            "set": 0.45
+          },
+          {
+            "at": 12.29,
+            "w": 1.3,
+            "sill": 8.6,
+            "head": 10.3,
+            "top": "round",
+            "fill": "glass",
+            "panes": [
+              3,
+              3
+            ],
+            "splay": 0.3
+          },
+          {
+            "at": 3.19,
+            "w": 1.3,
+            "sill": 8.6,
+            "head": 10.3,
+            "top": "round",
+            "fill": "glass",
+            "panes": [
+              3,
+              3
+            ],
+            "splay": 0.3
+          },
+          {
+            "at": 23.84,
+            "w": 1.9,
+            "sill": 0,
+            "head": 3.6,
+            "top": "round",
+            "fill": "door",
+            "panels": [
+              4,
+              5
+            ],
+            "set": 0.45
+          }
+        ]
+      },
+      {
+        "a": [
+          -0.61,
+          7.24
+        ],
+        "b": [
+          9.51,
+          7.24
+        ],
+        "t": 1.6,
+        "top": 12.7,
+        "openings": [
+          {
+            "at": 5.06,
+            "w": 2.6,
+            "sill": 0,
+            "head": 4.4,
+            "top": "round",
+            "splay": 0.25
+          }
+        ]
+      },
+      {
+        "a": [
+          -0.61,
+          14.8
+        ],
+        "b": [
+          9.51,
+          14.8
+        ],
+        "t": 1.77,
+        "top": 12.7,
+        "openings": [
+          {
+            "at": 5.06,
+            "w": 2.6,
+            "sill": 0,
+            "head": 4.4,
+            "top": "round",
+            "fill": "door",
+            "panels": [
+              4,
+              6
+            ],
+            "splay": 0.35,
+            "set": 0.5
+          },
+          {
+            "at": 5.06,
+            "w": 5.4,
+            "sill": 5.2,
+            "head": 9.6,
+            "top": "round"
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-plan",
+    "c-church-built",
+    "c-church-heights",
+    "c-church-openings",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

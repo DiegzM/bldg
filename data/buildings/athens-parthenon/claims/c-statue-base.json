@@ -1,0 +1,15 @@
+{
+  "id": "c-statue-base",
+  "attribute": "statue_base.size_m",
+  "value": "about 8.1 wide and 4.0 deep, its middle 7.7 from the axis of the west row",
+  "level": "documented",
+  "valid_from": -438,
+  "valid_to": 590,
+  "sources": [
+    "penrose_pl4"
+  ],
+  "locator": "dark limestone patch and the trace of a step round it, scaled on plate 4",
+  "method": "scaled from the plate",
+  "derived_from": [],
+  "note": "last year is a guess: no plan or view after antiquity shows the block, only its trace in the floor"
+}

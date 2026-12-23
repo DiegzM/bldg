@@ -1,0 +1,70 @@
+{
+  "id": "front_tower_west",
+  "name": "Tower front, west side, floors 14 to 37",
+  "generator": "curtain_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          6.64,
+          27.5
+        ],
+        [
+          6.64,
+          6.5
+        ]
+      ]
+    ],
+    "floors": [
+      42.9,
+      46.104,
+      49.308,
+      52.512,
+      55.716,
+      58.92,
+      62.124,
+      65.328,
+      68.532,
+      71.736,
+      74.94,
+      78.144,
+      81.348,
+      84.552,
+      87.756,
+      90.96,
+      94.164,
+      97.368,
+      100.572,
+      103.776,
+      106.98,
+      110.184,
+      113.388,
+      116.592
+    ],
+    "height": 3.204,
+    "pane": 1.312
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-front",
+    "c-front-bands",
+    "c-panes",
+    "c-tower-size",
+    "c-floor-height",
+    "c-front-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

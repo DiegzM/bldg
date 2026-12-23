@@ -1,0 +1,18 @@
+{
+  "id": "c-tiers",
+  "attribute": "pyramid.tiers",
+  "value": "four",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mxdesc_etapas",
+    "monte_sagrado",
+    "museum_model",
+    "codex_temple"
+  ],
+  "locator": "",
+  "method": "Most codices, the book and the museum model show four; Stage III keeps edges of its four tiers.",
+  "derived_from": [],
+  "note": ""
+}

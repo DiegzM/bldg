@@ -1,0 +1,16 @@
+{
+  "id": "c-col-brick",
+  "attribute": "color.bare brick",
+  "value": "#a58d7f",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_w_2011",
+    "commons_w_2009"
+  ],
+  "locator": null,
+  "method": "read by eye from daylight photos, lit and shaded parts averaged; made greyer after laying the model over the photos",
+  "derived_from": [],
+  "note": ""
+}

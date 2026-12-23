@@ -1,0 +1,17 @@
+{
+  "id": "nps_change",
+  "url": "https://www.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm",
+  "title": "Park Service page: architectural change over time",
+  "kind": "text",
+  "note": "eight stages 1732 to 1898 with modern drawings after written descriptions, and the 1732 drawing",
+  "date": "2016-09-22",
+  "date_basis": "page footer",
+  "publisher": "National Park Service",
+  "archive_url": null,
+  "sha256": "d11494984bff9cd99f4f3a3ed78680783505213e465699b5f07f80323f873ae2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

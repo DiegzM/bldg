@@ -1,0 +1,25 @@
+{
+  "id": "site_2024_nw",
+  "url": "https://commons.wikimedia.org/wiki/File:Main_Pyramid_-_Templo_Mayor_-_Mexico_2024.jpg",
+  "title": "The site in 2024: from the north-west corner",
+  "kind": "photo",
+  "note": "Stage IVb platform, serpent, paving, walkways and the walls round the site.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3a8a445bb7ea39f8c370e377ad15fb606f22dbae8530c8fb54a4b490834c122a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.435295,
+    "lon": -99.131763,
+    "heading_deg": 140,
+    "shows": "Stage IVb platform from its north-west corner",
+    "approximate": true
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "source": "cvc_plaza_2008",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Capitol_Visitor_Center_Plaza.jpg/1280px-Capitol_Visitor_Center_Plaza.jpg",
+  "size_px": [
+    1280,
+    852
+  ],
+  "points": [
+    {
+      "px": [
+        106.7,
+        283.3
+      ],
+      "at": [
+        40.45,
+        -110.15,
+        21.25
+      ],
+      "what": "House wing, south-east top corner of the portico"
+    },
+    {
+      "px": [
+        254.7,
+        253.3
+      ],
+      "at": [
+        40.45,
+        -67.75,
+        21.25
+      ],
+      "what": "House wing, north-east top corner of the portico"
+    },
+    {
+      "px": [
+        32.0,
+        195.3
+      ],
+      "at": [
+        -35.95,
+        -110.7,
+        21.25
+      ],
+      "what": "House wing, south-west top corner"
+    },
+    {
+      "px": [
+        163.3,
+        174.7
+      ],
+      "at": [
+        -35.95,
+        -67.2,
+        21.25
+      ],
+      "what": "House wing, north-west top corner"
+    },
+    {
+      "px": [
+        781.3,
+        154.7
+      ],
+      "at": [
+        40.45,
+        110.15,
+        21.25
+      ],
+      "what": "Senate wing, north-east top corner of the portico"
+    },
+    {
+      "px": [
+        555.3,
+        105.3
+      ],
+      "at": [
+        -35.95,
+        67.2,
+        21.25
+      ],
+      "what": "Senate wing, south-west top corner"
+    },
+    {
+      "px": [
+        665.3,
+        84.7
+      ],
+      "at": [
+        -35.95,
+        110.7,
+        21.25
+      ],
+      "what": "Senate wing, north-west top corner"
+    },
+    {
+      "px": [
+        465.3,
+        201.3
+      ],
+      "at": [
+        36.85,
+        0.0,
+        24.1
+      ],
+      "what": "apex of the middle pediment"
+    },
+    {
+      "px": [
+        286.7,
+        230.0
+      ],
+      "at": [
+        28.85,
+        -53.8,
+        21.25
+      ],
+      "what": "old wing, south-east top corner"
+    },
+    {
+      "px": [
+        610.0,
+        163.3
+      ],
+      "at": [
+        28.85,
+        53.8,
+        21.25
+      ],
+      "what": "old wing, north-east top corner"
+    },
+    {
+      "px": [
+        118.7,
+        350.0
+      ],
+      "at": [
+        40.45,
+        -110.15,
+        0.1
+      ],
+      "what": "House portico, south-east foot"
+    }
+  ]
+}

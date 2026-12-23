@@ -1,0 +1,31 @@
+{
+  "id": "crown-wall-s-8",
+  "name": "Battlements on a buttress, south wall",
+  "generator": "mqc_crown",
+  "params": {
+    "w": 2.2,
+    "d": 1.5,
+    "n": 2,
+    "h": 0.95
+  },
+  "position": [
+    31.6,
+    -113.8,
+    11.2
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-qibla-3",
+    "c-years-3",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-porch-granite",
+  "attribute": "porch.shaft_colors",
+  "value": "the eight front shafts were gray granite, the eight behind pink; the corner one of the 1620s is pink and the last on the east side gray",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

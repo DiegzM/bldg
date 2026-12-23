@@ -1,0 +1,39 @@
+{
+  "id": "loggia-ceiling",
+  "name": "Loggia ceiling",
+  "generator": "pnyc_beams",
+  "params": {
+    "x0": 133.42,
+    "y0": 57.0,
+    "x1": 149.0,
+    "y1": 70.6,
+    "z": 17.05,
+    "nx": 3,
+    "ny": 3,
+    "wide": 0.9,
+    "drop": 0.5
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-vault",
+    "c-color-vault"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-vault"
+  },
+  "color": {
+    "claim": "c-color-vault"
+  },
+  "note": ""
+}

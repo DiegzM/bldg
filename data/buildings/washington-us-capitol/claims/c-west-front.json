@@ -1,0 +1,17 @@
+{
+  "id": "c-west-front",
+  "attribute": "front.west",
+  "value": "West projection with ten columns in pairs and singles, no pediment, a solid attic over the portico; columns built of drums",
+  "valid_from": 1822,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_04",
+    "brown_extension",
+    "brown_frontis"
+  ],
+  "locator": "West Portico caption; plate 167; frontispiece",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

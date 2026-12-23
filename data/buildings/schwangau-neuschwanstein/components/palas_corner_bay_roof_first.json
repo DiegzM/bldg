@@ -1,0 +1,51 @@
+{
+  "id": "palas_corner_bay_roof_first",
+  "name": "Bay beside the stair tower: roof, first sheets",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -27.8,
+          8.1,
+          28.6
+        ],
+        [
+          -27.8,
+          11.6,
+          26.2
+        ],
+        [
+          -32.2,
+          11.6,
+          26.2
+        ],
+        [
+          -32.2,
+          8.1,
+          28.6
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof-1880"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof-1880"
+  ],
+  "valid_to": 1950
+}

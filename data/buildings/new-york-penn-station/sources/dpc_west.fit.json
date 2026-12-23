@@ -1,0 +1,146 @@
+{
+  "source": "dpc_west",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a25000/4a25600/4a25615v.jpg",
+  "size_px": [
+    1024,
+    822
+  ],
+  "points": [
+    {
+      "px": [
+        279,
+        482
+      ],
+      "at": [
+        -1.68,
+        56.18,
+        11.41
+      ],
+      "what": "porch, south column, top (near face)"
+    },
+    {
+      "px": [
+        261.5,
+        486
+      ],
+      "at": [
+        -1.62,
+        60.33,
+        11.45
+      ],
+      "what": "porch, 2nd column, top (near face)"
+    },
+    {
+      "px": [
+        242,
+        493
+      ],
+      "at": [
+        -1.54,
+        65.63,
+        11.48
+      ],
+      "what": "porch, 3rd column, top (near face)"
+    },
+    {
+      "px": [
+        230.5,
+        497
+      ],
+      "at": [
+        -1.58,
+        69.78,
+        11.46
+      ],
+      "what": "porch, 4th column, top (near face)"
+    },
+    {
+      "px": [
+        279,
+        597
+      ],
+      "at": [
+        -1.71,
+        56.08,
+        0.93
+      ],
+      "what": "porch, south column, foot (near face)"
+    },
+    {
+      "px": [
+        589,
+        369
+      ],
+      "at": [
+        -0.4,
+        14.36,
+        11.46
+      ],
+      "what": "corner pavilion, 4th pilaster, top (near face)"
+    },
+    {
+      "px": [
+        650,
+        343
+      ],
+      "at": [
+        -0.4,
+        10.09,
+        11.46
+      ],
+      "what": "3rd pilaster, top (near face)"
+    },
+    {
+      "px": [
+        729,
+        313
+      ],
+      "at": [
+        -0.2,
+        6.0,
+        11.55
+      ],
+      "what": "2nd pilaster, top"
+    },
+    {
+      "px": [
+        816,
+        280
+      ],
+      "at": [
+        -0.4,
+        1.66,
+        11.46
+      ],
+      "what": "corner pilaster, top (near face)"
+    },
+    {
+      "px": [
+        589,
+        584
+      ],
+      "at": [
+        -0.2,
+        14.6,
+        0.95
+      ],
+      "what": "4th pilaster, foot"
+    },
+    {
+      "px": [
+        816,
+        571
+      ],
+      "at": [
+        -0.2,
+        1.8,
+        0.95
+      ],
+      "what": "corner pilaster, foot"
+    }
+  ],
+  "year": 1912,
+  "min_z": -2,
+  "level": true,
+  "note": "Points on a post are taken on its near face."
+}

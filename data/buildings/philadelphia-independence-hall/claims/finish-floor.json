@@ -1,0 +1,15 @@
+{
+  "id": "finish-floor",
+  "attribute": "finish.assembly_floor",
+  "value": "plain-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09"
+  ],
+  "locator": "materials list: random width yellow pine",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-arena",
+  "attribute": "arena.floor",
+  "value": "wooden floor covered with sand, about 81 x 49 m inside the arena wall",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "plan_four_levels",
+    "tcn_description"
+  ],
+  "locator": null,
+  "method": "Texts give 76 x 44 to 86 x 54 m, depending on whether the service passage is counted; the plan gives 80 x 49 m.",
+  "derived_from": [],
+  "note": ""
+}

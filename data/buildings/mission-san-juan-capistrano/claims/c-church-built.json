@@ -1,0 +1,16 @@
+{
+  "id": "c-church-built",
+  "attribute": "construction",
+  "value": "Stone church begun February 1797 under the mason Isidro Aguilar, five domes closed by the end of 1804, blessed 7 September 1806.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "waymark"
+  ],
+  "locator": "chapters on 1797-1806",
+  "method": null,
+  "derived_from": [],
+  "note": "Engelhardt quotes both 2 February and 2 March 1797 for the start."
+}

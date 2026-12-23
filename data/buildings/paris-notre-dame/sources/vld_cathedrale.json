@@ -1,0 +1,18 @@
+{
+  "id": "vld_cathedrale",
+  "url": "https://fr.wikisource.org/wiki/Dictionnaire_raisonn%C3%A9_de_l%E2%80%99architecture_fran%C3%A7aise_du_XIe_au_XVIe_si%C3%A8cle/Cath%C3%A9drale",
+  "title": "Viollet-le-Duc, Dictionnaire: Cathédrale",
+  "kind": "text",
+  "note": "The building stages as the restorer read them: first plan without chapels, small high windows over round openings, two-leap flying buttresses with a pier between, and the changes after about 1235.",
+  "archive_url": null,
+  "sha256": "5bcc8ebb1e75a91567e2e2e70ee10d9c4b362ade8f1583f3b6ce4c14d86f37ab",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1856",
+  "date_basis": "volume 2 of the work",
+  "author": "E. Viollet-le-Duc",
+  "publisher": "Wikisource"
+}

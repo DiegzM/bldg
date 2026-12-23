@@ -1,0 +1,16 @@
+{
+  "id": "c-dome-562",
+  "attribute": "dome.second form",
+  "value": "higher ribbed dome by Isidore the Younger, rededicated 24 December 562",
+  "valid_from": 562,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009",
+    "wikipedia_en"
+  ],
+  "locator": "section 1.2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

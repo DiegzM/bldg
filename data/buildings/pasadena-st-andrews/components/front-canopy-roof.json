@@ -1,0 +1,35 @@
+{
+  "id": "front-canopy-roof",
+  "name": "Roof of the front canopy",
+  "generator": "roof",
+  "params": {
+    "type": "gable",
+    "width": 1.6,
+    "depth": 5.1,
+    "pitch_deg": 26.4,
+    "ridge": "x",
+    "overhang": 0.16,
+    "rake_end": 0.14,
+    "filled": false,
+    "cap": 0.09
+  },
+  "position": [
+    53.22,
+    5.2,
+    8.33
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-canopy-porch",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

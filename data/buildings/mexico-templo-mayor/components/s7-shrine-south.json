@@ -1,0 +1,103 @@
+{
+  "id": "s7-shrine-south",
+  "name": "Stage VII, shrine of Huitzilopochtli",
+  "generator": "tmay_shrine",
+  "params": {
+    "rect": [
+      0.0,
+      -19.1,
+      12.6,
+      -3.5
+    ],
+    "z": 29.1,
+    "wall": 4.9,
+    "thickness": 0.8,
+    "door": [
+      -14.3,
+      -8.3,
+      3.332
+    ],
+    "batter": {
+      "out": 0.5,
+      "height": 1.7
+    },
+    "bench": {
+      "depth": 1.4,
+      "height": 0.45
+    },
+    "roof": {
+      "height": 8.9,
+      "lean": [
+        2.55,
+        2.15,
+        2.55,
+        2.15
+      ],
+      "over": 0.12,
+      "moldings": [
+        [
+          0.0,
+          0.14,
+          0.3
+        ],
+        [
+          0.93,
+          0.12,
+          0.3
+        ]
+      ],
+      "patches": [
+        {
+          "from": 0.1,
+          "to": 0.9,
+          "spans": [
+            [
+              0.08,
+              0.92
+            ]
+          ],
+          "color": "#a5342b"
+        }
+      ],
+      "studs": {
+        "rows": 5,
+        "count": 8,
+        "size": 0.62,
+        "color": "#ece7da",
+        "from": 0.14,
+        "to": 0.86
+      },
+      "crest": {
+        "kind": "step",
+        "w": 1.25,
+        "h": 2.0,
+        "count": 7,
+        "side_count": 5,
+        "color": "#a5342b"
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1502,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage7-date",
+    "c-plan-7",
+    "c-recon-vi-vii",
+    "c-shrines-7",
+    "c-total-height",
+    "c-color-south",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

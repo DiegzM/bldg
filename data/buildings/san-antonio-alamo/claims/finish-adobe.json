@@ -1,0 +1,15 @@
+{
+  "id": "finish-adobe",
+  "attribute": "finish.adobe",
+  "value": "stucco",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ivey_westwall"
+  ],
+  "locator": null,
+  "method": "Adobe brick walls were kept plastered with mud.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,43 @@
+{
+ "id": "west-terrace-entablature",
+ "name": "West terrace, cornice",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -41.9,
+    4.33
+   ],
+   [
+    -9.0,
+    4.33
+   ],
+   [
+    -9.0,
+    14.46
+   ],
+   [
+    -41.9,
+    14.46
+   ]
+  ],
+  "z": 3.09,
+  "height": 0.82,
+  "depth": 0.34,
+  "closed": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": null,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-years-3",
+  "attribute": "mosque.second_extension",
+  "value": "twelve bays added to the south under al-Hakam II from 961, domes 965, mosaics 970-971",
+  "valid_from": 962,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "great-entablature-east-1",
+  "name": "Block over the great column, east 1",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 17.86,
+    "height": 4.1,
+    "depth": 0.85,
+    "path": [
+      [
+        -2.55,
+        -1.05
+      ],
+      [
+        1.1,
+        -1.05
+      ],
+      [
+        1.1,
+        1.05
+      ],
+      [
+        -2.55,
+        1.05
+      ]
+    ],
+    "teeth": 0.4,
+    "back": 1.04
+  },
+  "position": [
+    128.8,
+    23.3,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-order",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

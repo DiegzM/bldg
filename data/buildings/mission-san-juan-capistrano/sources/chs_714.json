@@ -1,0 +1,25 @@
+{
+  "id": "chs_714",
+  "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_tile_chimney_and_elliptical_arches_at_Mission_San_Juan_Capistrano,_California,_ca.1900_(CHS-714).jpg",
+  "title": "CHS photo 714: tile chimney and arches",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a213ae6ca1bb77003190c05bd3ed67ac01d45ec8778cf5c31e4ffe9563c6f598",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 16,
+    "shows": "lattice chimney, front corridor, ruined adobe room at the west end",
+    "approximate": true
+  }
+}

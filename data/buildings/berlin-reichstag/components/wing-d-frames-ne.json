@@ -1,0 +1,266 @@
+{
+ "id": "wing-d-frames-ne",
+ "name": "Wing window frames, north-east",
+ "generator": "brt_sashes",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0,
+     0.9
+    ],
+    "b": [
+     28.8,
+     0.9
+    ],
+    "openings": [
+     {
+      "at": 25.6,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "case": 0.28,
+      "ledge": 0.2,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 25.6,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "case": 0.26,
+      "ledge": 0.14,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 25.6,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "case": 0.24,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.75,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 19.6,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "case": 0.28,
+      "ledge": 0.2,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 19.6,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "case": 0.26,
+      "ledge": 0.14,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 19.6,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "case": 0.24,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.75,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 13.7,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "case": 0.28,
+      "ledge": 0.2,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 13.7,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "case": 0.26,
+      "ledge": 0.14,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 13.7,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "case": 0.24,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.75,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 7.8,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "case": 0.28,
+      "ledge": 0.2,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 7.8,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "case": 0.26,
+      "ledge": 0.14,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 7.8,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "case": 0.24,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.75,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 1.8,
+      "w": 1.8,
+      "sill": 8.43,
+      "head": 11.895,
+      "top": "flat",
+      "case": 0.28,
+      "ledge": 0.2,
+      "panes": [
+       2,
+       3
+      ],
+      "fill": false
+     },
+     {
+      "at": 1.8,
+      "w": 1.7,
+      "sill": 13.785,
+      "head": 16.41,
+      "top": "flat",
+      "case": 0.26,
+      "ledge": 0.14,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 1.8,
+      "w": 1.8,
+      "sill": 18.3,
+      "head": 20.925,
+      "top": "flat",
+      "case": 0.24,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.75,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     }
+    ]
+   }
+  ],
+  "out": 0.38,
+  "proud": 0.1
+ },
+ "position": [
+  -19.4,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,36 @@
+{
+ "id": "west-link-parapet-n",
+ "name": "Link to the west terrace, parapet",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -0.43,
+    14.46
+   ],
+   [
+    -8.98,
+    14.46
+   ]
+  ],
+  "z": 3.9,
+  "height": 0.45,
+  "depth": 0.02,
+  "back": 0.24,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": null,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

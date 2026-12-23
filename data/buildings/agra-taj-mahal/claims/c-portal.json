@@ -1,0 +1,19 @@
+{
+  "id": "c-portal",
+  "attribute": "tomb.portal",
+  "value": "arch 12.9 to 13.4 m wide, apex 25.97 m above the terrace, recess 7.7 m deep, block 22.5 m wide",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hodgson_1843",
+    "va_plan",
+    "bourne_1080",
+    "from_mosque",
+    "front_long_lens"
+  ],
+  "locator": "pesh-tak 42 ft 2.86 in = 12.87 m",
+  "method": "width measured by Hodgson; heights solved from four photographs together (solves/outside.json); the held-back photo differs by 0.4 m (median); depth from the plan",
+  "derived_from": [],
+  "note": ""
+}

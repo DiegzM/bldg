@@ -1,0 +1,15 @@
+{
+  "id": "c-jars",
+  "attribute": "marble jars",
+  "value": "two big marble jars in the west side bays, under Murad III",
+  "valid_from": 1580,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_museum_sign"
+  ],
+  "locator": null,
+  "method": "place from the museum's plan; size from photos",
+  "derived_from": [],
+  "note": ""
+}

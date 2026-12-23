@@ -1,0 +1,30 @@
+{
+ "id": "east-room-ceiling-1952",
+ "name": "East Room plaster ceiling",
+ "generator": "wh_ceiling",
+ "params": {
+  "x0": 39.37,
+  "y0": 1.42,
+  "x1": 49.73,
+  "y1": 24.68,
+  "z": 9.918,
+  "bays": 3,
+  "deep": 0.07,
+  "rose": 0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1952,
+ "valid_to": null,
+ "claims": [
+  "c-state-floor-plan",
+  "c-east-room",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

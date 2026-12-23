@@ -1,0 +1,12 @@
+{
+  "id": "c-color-court",
+  "attribute": "color.court",
+  "value": "#c9a97f",
+  "level": "inferred",
+  "valid_from": 1968,
+  "valid_to": null,
+  "sources": [
+    "nps_court"
+  ],
+  "method": "Paneling in the Park Service photo, warm light taken down by eye; rails and jury boxes are nearly black brown."
+}

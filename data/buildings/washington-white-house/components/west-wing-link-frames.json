@@ -1,0 +1,84 @@
+{
+ "id": "west-wing-link-frames",
+ "name": "Rooms beside the West Wing, window frames",
+ "generator": "wh_heads",
+ "params": {
+  "path": [
+   [
+    -52.48,
+    -6.0
+   ],
+   [
+    -41.92,
+    -6.0
+   ],
+   [
+    -41.92,
+    3.9
+   ],
+   [
+    -52.48,
+    3.9
+   ],
+   [
+    -52.48,
+    -6.0
+   ]
+  ],
+  "openings": [
+   {
+    "at": 1.76,
+    "w": 1.1,
+    "sill": 0.8,
+    "head": 2.8
+   },
+   {
+    "at": 5.28,
+    "w": 1.1,
+    "sill": 0.8,
+    "head": 2.8
+   },
+   {
+    "at": 8.8,
+    "w": 1.1,
+    "sill": 0.8,
+    "head": 2.8
+   },
+   {
+    "at": 12.21,
+    "w": 1.1,
+    "sill": 0.1,
+    "head": 2.7
+   },
+   {
+    "at": 15.51,
+    "w": 1.1,
+    "sill": 0.1,
+    "head": 2.7
+   },
+   {
+    "at": 18.81,
+    "w": 1.1,
+    "sill": 0.1,
+    "head": 2.7
+   }
+  ],
+  "frame": 0.16,
+  "proud": 0.04,
+  "ledge": 0.12
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1934,
+ "claims": [
+  "c-west-wing-1902",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

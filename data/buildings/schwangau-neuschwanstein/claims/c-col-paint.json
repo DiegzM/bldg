@@ -1,0 +1,15 @@
+{
+  "id": "c-col-paint",
+  "attribute": "color.gable_paintings",
+  "value": "#a5563a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "court_east_gable"
+  ],
+  "locator": null,
+  "method": "Mean of the red and brown tones of the two scenes; drawn as plain fields.",
+  "derived_from": [],
+  "note": ""
+}

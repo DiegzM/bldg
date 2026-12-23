@@ -1,0 +1,49 @@
+{
+ "id": "wing-b-order-sw",
+ "name": "Giant half columns, south-west",
+ "generator": "brt_columns",
+ "params": {
+  "at": [
+   [
+    22.6,
+    0.42
+   ],
+   [
+    16.6,
+    0.42
+   ],
+   [
+    10.6,
+    0.42
+   ],
+   [
+    4.7,
+    0.42
+   ]
+  ],
+  "z0": 7.8,
+  "z1": 22.9,
+  "radius": 0.76,
+  "order": "corinthian",
+  "sides": 14
+ },
+ "position": [
+  19.4,
+  -43.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-west-front",
+  "c-order",
+  "c-built",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

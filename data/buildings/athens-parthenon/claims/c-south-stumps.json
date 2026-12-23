@@ -1,0 +1,18 @@
+{
+  "id": "c-south-stumps",
+  "attribute": "south.broken_columns",
+  "value": "south columns 9 to 12 from the west stand 7.95, 3.7, 2.3 and 7.2 high without capitals; 7 and 8 whole with architrave",
+  "level": "inferred",
+  "valid_from": 1933,
+  "valid_to": null,
+  "sources": [
+    "photo_s_1978",
+    "photo_s_1935",
+    "photo_se_2020",
+    "photo_s_2022"
+  ],
+  "locator": null,
+  "method": "solved from three photos together (solves/south-columns.json), spread 0.08 to 0.16; the 1935 slide, held back, agrees to 0.1",
+  "derived_from": [],
+  "note": ""
+}

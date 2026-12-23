@@ -1,0 +1,16 @@
+{
+  "id": "c-church-begun",
+  "attribute": "church.begun",
+  "value": "1756",
+  "valid_from": 1756,
+  "valid_to": 1758,
+  "level": "bracketed",
+  "sources": [
+    "habs_record",
+    "habs_05"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "After a visit of June 1756 and before the 1758 date on the front. Other writers give 1755 to 1758."
+}

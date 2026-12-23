@@ -1,0 +1,472 @@
+{
+  "id": "house-west-wall",
+  "name": "West front of the House extension, wall",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      0,
+      -21.75
+    ],
+    "b": [
+      0,
+      21.75
+    ],
+    "z0": 0,
+    "z1": 19.13,
+    "t": 0.9,
+    "openings": [
+      {
+        "at": 3.2,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 3.2,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 3.2,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 8.05,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 8.05,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 8.05,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 11.45,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 11.45,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 11.45,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 14.88,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 14.88,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 14.88,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 18.33,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 18.33,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 18.33,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 21.75,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 21.75,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 21.75,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 25.17,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 25.17,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 25.17,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 28.62,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 28.62,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 28.62,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 32.05,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 32.05,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 32.05,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 35.45,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 35.45,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 35.45,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 40.3,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 40.3,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "tri",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 40.3,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      }
+    ],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      6.0,
+      0.4,
+      0.12
+    ],
+    "back": false,
+    "ends": [
+      0,
+      0
+    ]
+  },
+  "position": [
+    -36.2,
+    -88.7,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1857,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

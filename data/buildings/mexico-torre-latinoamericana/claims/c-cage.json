@@ -1,0 +1,15 @@
+{
+  "id": "c-cage",
+  "attribute": "lookout.cage",
+  "value": "wire mesh on leaning posts",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_deck_2015"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Seen in 2015; an earlier form was not found"
+}

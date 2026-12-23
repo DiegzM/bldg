@@ -1,0 +1,17 @@
+{
+  "id": "c-store-size",
+  "attribute": "store.size",
+  "value": "gallery deck 3.4 m, eaves 6.3 m, battlements 8.6 m; towers 4.3 and 6.1 m tall",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "photo_store_1878",
+    "photo_plaza_1878",
+    "habs_record"
+  ],
+  "locator": "picture; page 11",
+  "method": "Tower heights from the text (14 and 20 feet); the rest scaled in the photo against the church tower beside it.",
+  "derived_from": [],
+  "note": ""
+}

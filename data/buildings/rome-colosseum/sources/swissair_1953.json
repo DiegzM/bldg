@@ -1,0 +1,25 @@
+{
+  "id": "swissair_1953",
+  "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Rom,_Colosseum,_Italien-LBS_H1-019303.tif",
+  "title": "Swissair aerial 1953",
+  "kind": "photo",
+  "note": "Whole building from the air with the open hypogeum.",
+  "date": "1953-11-15",
+  "date_basis": "date on the page",
+  "author": "Swissair Photo AG",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3ad274e409cfe4ad080216058dff8e436361183e628f60907b934f0e5ce1be5b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.892,
+    "lon": 12.495,
+    "heading_deg": 220,
+    "shows": "whole building from the north-east",
+    "approximate": true
+  }
+}

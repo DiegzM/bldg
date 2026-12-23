@@ -1,0 +1,16 @@
+{
+  "id": "c-color-white",
+  "attribute": "color.cathedral_inside",
+  "value": "#e4dccd",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "crossing_a",
+    "choir_a"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: stucco",
+  "derived_from": [],
+  "note": ""
+}

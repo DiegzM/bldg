@@ -1,0 +1,15 @@
+{
+  "id": "c-shaft",
+  "attribute": "east_shaft.form",
+  "value": "plain concrete shaft with a grille and a few small windows, floors 6 to 11",
+  "level": "documented",
+  "valid_from": 1953,
+  "valid_to": 2003,
+  "sources": [
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": "height counted in storeys on the photo",
+  "derived_from": [],
+  "note": ""
+}

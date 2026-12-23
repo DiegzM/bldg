@@ -1,0 +1,24 @@
+{
+  "id": "hall_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Mosque_Cordoba.jpg",
+  "title": "Inside the hall, 2004",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Two tiers of red and pale arches on dark shafts; plaster vaults above.",
+  "date": "2004-12-29",
+  "date_basis": "file page",
+  "author": "Timor Espallargas",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878458,
+    "lon": -4.779721,
+    "heading_deg": 87.1,
+    "shows": "column forest",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "5bf4ea16d015e922132db584bc0c37dd27d509682d78e73d73881f67817d16cd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

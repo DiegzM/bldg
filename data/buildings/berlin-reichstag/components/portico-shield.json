@@ -1,0 +1,35 @@
+{
+ "id": "portico-shield",
+ "name": "Shield in the west pediment",
+ "generator": "brt_shields",
+ "params": {
+  "items": [
+   [
+    0,
+    -50.1,
+    29.25,
+    1.9,
+    2.9,
+    0
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-built",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "A plain boss in place of the carved arms."
+}

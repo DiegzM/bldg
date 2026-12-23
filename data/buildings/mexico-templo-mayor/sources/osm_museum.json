@@ -1,0 +1,15 @@
+{
+  "id": "osm_museum",
+  "url": "https://www.openstreetmap.org/way/1421957023",
+  "title": "OpenStreetMap: Museo del Templo Mayor",
+  "kind": "map",
+  "note": "The museum on the east side of the site.",
+  "publisher": "OpenStreetMap contributors",
+  "archive_url": null,
+  "sha256": "82d8c3b24be3a70bb3f9ed57a72a675255d0df1bafc82bc41477328100622a6a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tower_cap_north",
+  "name": "Stair cap of the north tower",
+  "generator": "ndame_spire",
+  "params": {
+    "stages": [
+      {
+        "kind": "skirt",
+        "z0": 63.375,
+        "z1": 69.225,
+        "r0": 1.12,
+        "r1": 1.12
+      },
+      {
+        "kind": "needle",
+        "z0": 69.225,
+        "z1": 71.468,
+        "r0": 1.25
+      }
+    ],
+    "mat": "wall"
+  },
+  "position": [
+    5.5,
+    19.2,
+    0
+  ],
+  "valid_from": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-towers-form",
+    "c-towers-size",
+    "c-towers-built",
+    "c-plan-west",
+    "c-tower-stair-caps",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

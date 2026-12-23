@@ -1,0 +1,24 @@
+{
+  "id": "site_2012_ne",
+  "url": "https://commons.wikimedia.org/wiki/File:FVH_ZA43_1_Templo_Mayor.jpg",
+  "title": "The site in 2012: from high in the north-east",
+  "kind": "photo",
+  "note": "Green roofs of the House of the Eagles, the north red temple and Stage II; walkway and museum wall.",
+  "date": "2012-02-05",
+  "date_basis": "EXIF on the page",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "32703ee627cecb0640bdfc72a9fbc3894f7fcb1afd65bd55bcf8fbc62ce088d3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4356,
+    "lon": -99.131,
+    "heading_deg": 215,
+    "shows": "north side of the site and its roofs",
+    "approximate": true
+  }
+}

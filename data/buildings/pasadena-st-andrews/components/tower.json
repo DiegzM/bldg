@@ -1,72 +1,29 @@
 {
   "id": "tower",
   "name": "Bell tower",
-  "generator": "tower",
+  "generator": "campanile",
   "params": {
-    "width": {
-      "claim": "c-tower-side"
-    },
-    "depth": {
-      "claim": "c-tower-side"
-    },
-    "height": {
-      "claim": "c-tower-height"
-    },
-    "clock_faces": "SEW",
-    "storeys": [
-      {
-        "top": 11.7,
-        "kind": "plain",
-        "items": [
-          {
-            "kind": "window",
-            "at": 3.7,
-            "sill": 6.4,
-            "head": 7.7,
-            "width": 0.65
-          }
-        ]
-      },
-      {
-        "top": 16.5,
-        "kind": "blind",
-        "arches": 2
-      },
-      {
-        "top": 21.2,
-        "kind": "blind",
-        "arches": 3
-      },
-      {
-        "top": 26.3,
-        "kind": "clock",
-        "panel": "#c39168"
-      },
-      {
-        "top": 31.9,
-        "kind": "open",
-        "arches": 3
-      },
-      {
-        "top": 37.8,
-        "kind": "open",
-        "arches": 3
-      },
-      {
-        "top": 44.2,
-        "kind": "open",
-        "arches": 3
-      }
+    "center": [
+      49.0,
+      -5.8
     ],
-    "rings": 0.2,
-    "corners": 0.5
+    "half": 3.5,
+    "foot": 0,
+    "ledges": [
+      13.0,
+      17.5,
+      22.24,
+      27.2,
+      32.65,
+      38.55
+    ],
+    "eave": 45.33
   },
   "position": [
-    45.1,
-    -9.45,
+    0,
+    0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
   "valid_to": null,
   "finish": {
@@ -77,16 +34,10 @@
   },
   "claims": [
     "c-built",
-    "c-clocks",
-    "c-color-brick",
-    "c-color-clock-panel",
-    "c-finish-tower",
-    "c-tower-detail",
     "c-tower-form",
-    "c-tower-height",
-    "c-tower-levels",
-    "c-tower-side"
-  ],
-  "replaces": null,
-  "note": "Holds the tubular chimes of 1927. The north side has no clock."
+    "c-tower-size",
+    "c-clocks",
+    "c-finish-tower",
+    "c-color-brick"
+  ]
 }

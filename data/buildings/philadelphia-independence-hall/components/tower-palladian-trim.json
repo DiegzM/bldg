@@ -1,0 +1,112 @@
+{
+ "id": "tower-palladian-trim",
+ "name": "Palladian window, stonework",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   11.07,
+   -9.45
+  ],
+  "b": [
+   21.49,
+   -9.45
+  ],
+  "pilasters": [
+   [
+    2.73,
+    0.42,
+    5.32,
+    7.92,
+    0.1,
+    "ionic",
+    "brick"
+   ],
+   [
+    4.07,
+    0.42,
+    5.32,
+    7.92,
+    0.1,
+    "ionic",
+    "brick"
+   ],
+   [
+    6.35,
+    0.42,
+    5.32,
+    7.92,
+    0.1,
+    "ionic",
+    "brick"
+   ],
+   [
+    7.69,
+    0.42,
+    5.32,
+    7.92,
+    0.1,
+    "ionic",
+    "brick"
+   ]
+  ],
+  "entabs": [
+   [
+    2.46,
+    4.3,
+    7.92,
+    0.91,
+    0.3,
+    0.14
+   ],
+   [
+    6.12,
+    7.96,
+    7.92,
+    0.91,
+    0.3,
+    0.14
+   ]
+  ],
+  "heads": [
+   {
+    "at": 5.21,
+    "w": 1.8,
+    "sill": 5.32,
+    "head": 9.67,
+    "top": "round",
+    "arch": 0.43,
+    "ring": true,
+    "key_w": 0.42
+   }
+  ],
+  "blocks": [
+   [
+    2.41,
+    5.14,
+    8.01,
+    5.33,
+    0.14
+   ]
+  ],
+  "stone": "#e9e6dc",
+  "proud": 0.05
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-south",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

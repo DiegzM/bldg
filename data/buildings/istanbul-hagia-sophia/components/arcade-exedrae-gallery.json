@@ -1,0 +1,80 @@
+{
+  "id": "arcade-exedrae-gallery",
+  "name": "Gallery columns of the corners",
+  "generator": "hsoph_arcade",
+  "params": {
+    "runs": [
+      {
+        "arc": [
+          24.596,
+          12.966,
+          5.7,
+          6,
+          117
+        ]
+      },
+      {
+        "arc": [
+          -24.596,
+          12.966,
+          5.7,
+          174,
+          63
+        ]
+      },
+      {
+        "arc": [
+          24.596,
+          -12.966,
+          5.7,
+          -6,
+          -117
+        ]
+      },
+      {
+        "arc": [
+          -24.596,
+          -12.966,
+          5.7,
+          186,
+          297
+        ]
+      }
+    ],
+    "z0": 13.7,
+    "height": 6.7,
+    "top": 24.105,
+    "bays": 7,
+    "radius": 0.275,
+    "thickness": 1.2,
+    "rise": 1.0,
+    "shafts": [
+      "#4a5d4c"
+    ],
+    "parapet": 1.05,
+    "sides": 8,
+    "strips": 3,
+    "margin": 0.1
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-arcades",
+    "c-col-verde",
+    "c-exedrae",
+    "c-levels",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "court-north-wall",
+  "name": "Cross wall in the court",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          6.05,
+          36.4
+        ],
+        "b": [
+          20.57,
+          36.4
+        ],
+        "t": 0.95,
+        "z0": -1.0,
+        "top": {
+          "z": 2.6,
+          "rough": 0.06,
+          "seed": 233
+        },
+        "openings": [
+          {
+            "at": 2.2,
+            "w": 1.2,
+            "sill": -0.3,
+            "head": 2.1
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1758,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-compound-built",
+    "c-convento-plan",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

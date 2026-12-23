@@ -1,0 +1,167 @@
+{
+  "source": "aerial_1910s",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Pennsylvania_Station_aerial_view%2C_1910s.jpg/1280px-Pennsylvania_Station_aerial_view%2C_1910s.jpg",
+  "size_px": [
+    1280,
+    1001
+  ],
+  "points": [
+    {
+      "px": [
+        659,
+        637
+      ],
+      "at": [
+        237.6,
+        126.1,
+        11.55
+      ],
+      "what": "capital, north corner column"
+    },
+    {
+      "px": [
+        561.5,
+        624
+      ],
+      "at": [
+        237.6,
+        112.2,
+        11.55
+      ],
+      "what": "capital, 4th column from the north"
+    },
+    {
+      "px": [
+        602,
+        586
+      ],
+      "at": [
+        238.6,
+        119.1,
+        17.3
+      ],
+      "what": "north pediment tip"
+    },
+    {
+      "px": [
+        49,
+        514
+      ],
+      "at": [
+        238.6,
+        8.5,
+        17.3
+      ],
+      "what": "south pediment tip"
+    },
+    {
+      "px": [
+        29,
+        543
+      ],
+      "at": [
+        237.6,
+        1.5,
+        11.55
+      ],
+      "what": "capital, south corner column"
+    },
+    {
+      "px": [
+        598,
+        327
+      ],
+      "at": [
+        134,
+        36.6,
+        46.7
+      ],
+      "what": "waiting room, south gable tip"
+    },
+    {
+      "px": [
+        707,
+        328
+      ],
+      "at": [
+        134,
+        63.8,
+        46.7
+      ],
+      "what": "middle gable tip"
+    },
+    {
+      "px": [
+        828,
+        331
+      ],
+      "at": [
+        134,
+        91,
+        46.7
+      ],
+      "what": "north gable tip"
+    },
+    {
+      "px": [
+        984.6,
+        329.6
+      ],
+      "at": [
+        115.2,
+        113.8,
+        46.7
+      ],
+      "what": "end gable tip"
+    },
+    {
+      "px": [
+        953,
+        359
+      ],
+      "at": [
+        133.9,
+        113.8,
+        41.6
+      ],
+      "what": "north-east corner of the eaves"
+    },
+    {
+      "px": [
+        1023,
+        352.5
+      ],
+      "at": [
+        96.5,
+        113.8,
+        41.6
+      ],
+      "what": "north-west corner of the eaves"
+    },
+    {
+      "px": [
+        511,
+        346
+      ],
+      "at": [
+        133.9,
+        13.8,
+        41.6
+      ],
+      "what": "south-east corner of the eaves"
+    },
+    {
+      "px": [
+        828,
+        445
+      ],
+      "at": [
+        133.4,
+        91,
+        25
+      ],
+      "what": "sill of the north window"
+    }
+  ],
+  "year": 1912
+}

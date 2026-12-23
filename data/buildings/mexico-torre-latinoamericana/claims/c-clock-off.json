@@ -1,0 +1,15 @@
+{
+  "id": "c-clock-off",
+  "attribute": "clock.dark",
+  "value": "dark since the start of 2026, panels being taken down for repair in July",
+  "level": "documented",
+  "valid_from": 2026,
+  "valid_to": null,
+  "sources": [
+    "nmas_clock_2026"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

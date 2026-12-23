@@ -1,0 +1,15 @@
+{
+  "id": "c-buddha-gilded",
+  "attribute": "buddha.gilding",
+  "value": "the first Buddha was gilded all over, begun a month before the 752 ceremony and finished in 757",
+  "valid_from": 752,
+  "valid_to": 1181,
+  "level": "documented",
+  "sources": [
+    "wiki_buddha"
+  ],
+  "locator": "section on the making",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn gilded from 757. How far the gold had worn by 1181 is not known."
+}

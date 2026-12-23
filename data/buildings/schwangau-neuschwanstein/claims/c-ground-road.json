@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-road",
+  "attribute": "ground.approach_road",
+  "value": "climbs behind its wall from -13.8 m on the north to -7.5 m at the gate",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dgm1_2025",
+    "dop20"
+  ],
+  "locator": "cells inside the wall",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

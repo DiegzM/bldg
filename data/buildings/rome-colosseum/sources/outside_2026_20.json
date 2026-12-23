@@ -1,0 +1,25 @@
+{
+  "id": "outside_2026_20",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_20.jpg",
+  "title": "Colosseum in September 2026: west end from the west",
+  "kind": "photo",
+  "note": "Stepped end of the outer wall, west end of ring 2 with the plaque of Pius IX.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "91ad066a01e895fa3a1a7ab8c5f662ec7166c2e82013798dbff012972ff40c32",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8906,
+    "lon": 12.4899,
+    "heading_deg": 110,
+    "shows": "west end from the west",
+    "approximate": true
+  }
+}

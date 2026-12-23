@@ -1,0 +1,45 @@
+{
+ "id": "tower-stage3-east",
+ "name": "Third stage, east wall",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   21.23,
+   -9.12
+  ],
+  "b": [
+   21.23,
+   0.78
+  ],
+  "z0": 16.5,
+  "z1": 20.6,
+  "t": 0.9,
+  "openings": [
+   {
+    "at": 4.95,
+    "w": 1.67,
+    "sill": 17.4,
+    "head": 19.75
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

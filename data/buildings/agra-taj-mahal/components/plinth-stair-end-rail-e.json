@@ -1,0 +1,32 @@
+{
+ "id": "plinth-stair-end-rail-e",
+ "name": "Stair block, east end, parapet",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 2.6,
+  "h": 0.68,
+  "posts": 2.715,
+  "kind": "panel",
+  "t": 0.16
+ },
+ "position": [
+  8.92,
+  -50.57,
+  5.58
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "rotation_deg": 90,
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-house-roof",
+  "attribute": "roof",
+  "value": "Low tile roof running on over house and refectory, with flat terraces over the cloisters.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_20",
+    "habs_sheet_23",
+    "habs_1a_3",
+    "chs_712"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

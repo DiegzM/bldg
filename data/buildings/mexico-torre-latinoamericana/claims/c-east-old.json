@@ -1,0 +1,16 @@
+{
+  "id": "c-east-old",
+  "attribute": "east_side.form",
+  "value": "blind brick wall toward the hotel next door, windows only on floors 6 to 8 at the north end",
+  "level": "documented",
+  "valid_from": 1953,
+  "valid_to": 2003,
+  "sources": [
+    "ttu_36122",
+    "universal_2002"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

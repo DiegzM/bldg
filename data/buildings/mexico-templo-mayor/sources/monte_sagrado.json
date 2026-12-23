@@ -1,0 +1,18 @@
+{
+  "id": "monte_sagrado",
+  "url": "https://www.mesoweb.com/es/articulos/sub/Monte_Sagrado.pdf",
+  "title": "López Austin and López Luján: Monte Sagrado, Templo Mayor",
+  "kind": "drawing",
+  "note": "The book this model follows for Stages VI and VII: scaled front (fig. 77) and plan (fig. 79) by Tenoch Medina, shrine drawings (figs. 131, 132), the list of stages and part stages with measured sizes, and the history of the digs.",
+  "date": "2009",
+  "date_basis": "imprint",
+  "author": "A. López Austin, L. López Luján",
+  "publisher": "INAH and UNAM, via Mesoweb",
+  "archive_url": null,
+  "sha256": "924c33b00365973e26d6647ff7fbc4dd0335401834ba373a85ec17f0bb281ac5",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

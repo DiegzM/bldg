@@ -1,0 +1,41 @@
+{
+  "id": "gothic-end",
+  "name": "Gothic nave, wall to the skylight bay",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -4.45,
+      -79.25
+    ],
+    "b": [
+      -4.45,
+      -68.1
+    ],
+    "z0": 10.32,
+    "z1": 13.9,
+    "t": 0.9,
+    "peak": [
+      5.6,
+      17.0
+    ],
+    "top": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1489,
+  "valid_to": null,
+  "claims": [
+    "c-gothic-nave",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

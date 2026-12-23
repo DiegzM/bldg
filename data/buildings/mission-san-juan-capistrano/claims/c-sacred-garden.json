@@ -1,0 +1,18 @@
+{
+  "id": "c-sacred-garden",
+  "attribute": "sacred_garden",
+  "value": "The Sacred Garden behind the bell wall, with a wall and an eight-sided fountain, was made about 1920.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1d_4",
+    "habs_1d_5",
+    "osullivan_wiki",
+    "habs_sheet_20"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

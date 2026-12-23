@@ -1,0 +1,25 @@
+{
+  "id": "dpc_waiting",
+  "url": "https://www.loc.gov/item/2016811184/",
+  "title": "Detroit photo: main waiting room",
+  "kind": "photo",
+  "note": "The great room along its length",
+  "date": "1910/1911",
+  "date_basis": "the room is new",
+  "author": "Detroit Publishing Co.",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 40.7502,
+    "lon": -73.9928,
+    "heading_deg": 29,
+    "shows": "Inside: general waiting room looking north from the south stair",
+    "approximate": true
+  }
+}

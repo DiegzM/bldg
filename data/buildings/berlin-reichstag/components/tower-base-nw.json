@@ -1,0 +1,110 @@
+{
+ "id": "tower-base-nw",
+ "name": "Tower basement, north-west",
+ "generator": "brt_basement",
+ "params": {
+  "path": [
+   [
+    -9.3,
+    -6.6
+   ],
+   [
+    -9.3,
+    -9.3
+   ],
+   [
+    -5.95,
+    -9.3
+   ],
+   [
+    -5.95,
+    -11.5
+   ],
+   [
+    5.95,
+    -11.5
+   ],
+   [
+    5.95,
+    -9.3
+   ],
+   [
+    9.3,
+    -9.3
+   ],
+   [
+    9.3,
+    -5.95
+   ],
+   [
+    11.5,
+    -5.95
+   ],
+   [
+    11.5,
+    5.95
+   ],
+   [
+    9.3,
+    5.95
+   ],
+   [
+    9.3,
+    9.3
+   ],
+   [
+    6.6,
+    9.3
+   ]
+  ],
+  "z0": -1.6,
+  "z1": 5.7,
+  "openings": {
+   "3": [
+    {
+     "at": 5.95,
+     "w": 3.0,
+     "sill": 1.7,
+     "head": 4.3,
+     "top": "seg",
+     "rise": 0.45
+    }
+   ],
+   "8": [
+    {
+     "at": 5.95,
+     "w": 3.0,
+     "sill": 1.7,
+     "head": 4.3,
+     "top": "seg",
+     "rise": 0.45
+    }
+   ]
+  },
+  "foot": 1.0,
+  "granite": "+#8f8a82"
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1885,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

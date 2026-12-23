@@ -1,0 +1,42 @@
+{
+  "id": "sacred-heart-altar",
+  "name": "Altar of the Sacred Heart Chapel",
+  "generator": "stone_frame",
+  "params": {
+    "items": [
+      {
+        "at": [
+          23.15,
+          -8.72
+        ],
+        "face": "N",
+        "w": 3.0,
+        "z": 1.4,
+        "top": 5.0,
+        "flat": true,
+        "niche": [
+          0.9,
+          1.9
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-sacred-heart",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

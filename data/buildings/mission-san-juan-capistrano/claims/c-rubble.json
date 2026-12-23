@@ -1,0 +1,17 @@
+{
+  "id": "c-rubble",
+  "attribute": "nave.rubble",
+  "value": "Fallen stone lay in the nave until the ruin was cleared in the 1890s.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "maynard_1876",
+    "savage_1880s",
+    "chs_727"
+  ],
+  "locator": null,
+  "method": "The 1876 painting shows heaps in the nave and the photos of 1900 show little; heap sizes are guessed.",
+  "derived_from": [],
+  "note": ""
+}

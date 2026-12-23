@@ -1,0 +1,84 @@
+{
+  "id": "west_gablets",
+  "name": "Small gables on the west buttresses",
+  "generator": "ndame_gables",
+  "params": {
+    "items": [
+      {
+        "a": [
+          1.42,
+          22.14
+        ],
+        "b": [
+          1.42,
+          19.86
+        ],
+        "z": 26.276,
+        "h": 1.95,
+        "t": 0.25,
+        "edge": 0.14,
+        "crockets": 9
+      },
+      {
+        "a": [
+          1.42,
+          8.54
+        ],
+        "b": [
+          1.42,
+          6.26
+        ],
+        "z": 26.276,
+        "h": 1.95,
+        "t": 0.25,
+        "edge": 0.14,
+        "crockets": 9
+      },
+      {
+        "a": [
+          1.42,
+          -6.26
+        ],
+        "b": [
+          1.42,
+          -8.54
+        ],
+        "z": 26.276,
+        "h": 1.95,
+        "t": 0.25,
+        "edge": 0.14,
+        "crockets": 9
+      },
+      {
+        "a": [
+          1.42,
+          -18.66
+        ],
+        "b": [
+          1.42,
+          -20.94
+        ],
+        "z": 26.276,
+        "h": 1.95,
+        "t": 0.25,
+        "edge": 0.14,
+        "crockets": 9
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ]
+}

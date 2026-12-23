@@ -1,0 +1,18 @@
+{
+  "id": "c-finish-faux-marble",
+  "attribute": "finish.room_marble",
+  "value": "faux-marble",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013",
+    "tomb_umberto_2010",
+    "raphael_2006",
+    "floor_2013"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "veined marble slabs on the walls, columns and floor of the room; the painted-marble surface stands in for real stone"
+}

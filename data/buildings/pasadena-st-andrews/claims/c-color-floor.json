@@ -1,0 +1,15 @@
+{
+  "id": "c-color-floor",
+  "attribute": "floor.color",
+  "value": "#a9603f",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "fl_door_2019"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

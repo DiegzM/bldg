@@ -1,0 +1,16 @@
+{
+  "id": "c-built",
+  "attribute": "built",
+  "value": "about AD 113 to 128",
+  "level": "bracketed",
+  "valid_from": 113,
+  "valid_to": 129,
+  "sources": [
+    "wiki_fr",
+    "aung_bork_2025"
+  ],
+  "locator": null,
+  "method": "brick stamps run from 114 to 127; the work began under Trajan after the fire of 110 and ended under Hadrian",
+  "derived_from": [],
+  "note": ""
+}

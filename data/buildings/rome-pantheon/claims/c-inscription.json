@@ -1,0 +1,17 @@
+{
+  "id": "c-inscription",
+  "attribute": "porch.inscription",
+  "value": "M·AGRIPPA·L·F·COS·TERTIVM·FECIT in one line across the frieze, letters 0.70 high",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "front_2010",
+    "northeast_2005",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "height read off the 2010 photo: about seven tenths of the 1.0 frieze",
+  "derived_from": [],
+  "note": "bronze letters put back in the 1880s; the sunk beds are ancient"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "wp_mosque",
+  "url": "https://en.wikipedia.org/wiki/Parthenon_mosque",
+  "title": "Wikipedia: Parthenon mosque",
+  "kind": "text",
+  "note": "The two mosques: church converted about 1458-70; free-standing domed mosque early 18th century to 1843. Cites Ousterhout 2005 and Fowden 2019.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "d98efa0f0191da60914eb40b58b60f441f111a291707af657d7ad29ad694d592",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

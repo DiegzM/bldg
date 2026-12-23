@@ -1,0 +1,123 @@
+{
+  "id": "drive-inner-wall-east-south",
+  "name": "Inner wall of the drive, south",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      69.0,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 13.8,
+    "t": 0.95,
+    "openings": [
+      {
+        "at": 17.945,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 22.435,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 26.925,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 31.415,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 35.905,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 40.395,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 44.885,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 49.375,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 53.865,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 58.355,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 62.845,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      },
+      {
+        "at": 67.335,
+        "w": 1.5,
+        "sill": 0.2,
+        "head": 3.8,
+        "top": "flat"
+      }
+    ]
+  },
+  "position": [
+    149.0,
+    15.05,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-drives",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "note": ""
+}

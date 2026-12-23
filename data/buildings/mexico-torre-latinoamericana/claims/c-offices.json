@@ -1,0 +1,16 @@
+{
+  "id": "c-offices",
+  "attribute": "offices.form",
+  "value": "a corridor by the core and rooms along the glass, with light partitions clear of the columns",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "zeevaert_1986",
+    "paper_1956"
+  ],
+  "locator": null,
+  "method": "the lecture says partitions are separate from the frame; the room layout is the usual one for the period and was changed by each tenant",
+  "derived_from": [],
+  "note": ""
+}

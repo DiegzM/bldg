@@ -1,0 +1,15 @@
+{
+  "id": "wp_metopes",
+  "url": "https://en.wikipedia.org/wiki/Metopes_of_the_Parthenon",
+  "title": "Wikipedia: Metopes of the Parthenon",
+  "kind": "text",
+  "note": "92 metopes, sizes, themes by side, colours, which survive and where.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "a770db8238d2d213d7c3d09ddb82d6d6be13c8f9a6b7c66d8010e3b3ec6c80a7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

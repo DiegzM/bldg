@@ -1,0 +1,17 @@
+{
+  "id": "c-buddha-years",
+  "attribute": "buddha.years",
+  "value": "cast 747 to 749; head lost in the fires of 1181 and 1567; made good 1185; patched with copper sheet; new head by 1691",
+  "valid_from": 749,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_buddha",
+    "temple_history",
+    "temple_edo"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

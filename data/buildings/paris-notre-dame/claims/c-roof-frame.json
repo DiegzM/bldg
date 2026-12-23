@@ -1,0 +1,15 @@
+{
+  "id": "c-roof-frame",
+  "attribute": "roof.frame",
+  "value": "oak rafters in close-set trusses, about 10 m high and nearly 14 m wide",
+  "level": "documented",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "ffb_forest"
+  ],
+  "locator": "text",
+  "method": null,
+  "derived_from": [],
+  "note": "The choir has 35 full trusses and 22 half trusses. Few are drawn."
+}

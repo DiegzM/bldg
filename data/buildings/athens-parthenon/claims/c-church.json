@@ -1,0 +1,16 @@
+{
+  "id": "c-church",
+  "attribute": "church.dates",
+  "value": "used as a church from the late 5th or the 6th century until about 1458-70",
+  "level": "inferred",
+  "valid_from": 590,
+  "valid_to": 1458,
+  "sources": [
+    "wp_parthenon",
+    "dooge_1909"
+  ],
+  "locator": null,
+  "method": "sources give dates between the late 5th century and about 590; the later one is drawn",
+  "derived_from": [],
+  "note": ""
+}

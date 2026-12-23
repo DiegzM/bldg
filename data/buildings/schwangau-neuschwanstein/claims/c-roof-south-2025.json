@@ -1,0 +1,16 @@
+{
+  "id": "c-roof-south-2025",
+  "attribute": "palas.south_roof.layout",
+  "value": "three chimneys and five dormers on the east part; one chimney, six dormers and a shed dormer on the west wing",
+  "valid_from": 1880,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bridge_2025",
+    "johannes_1886"
+  ],
+  "locator": "south roof slope",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

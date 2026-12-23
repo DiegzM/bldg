@@ -1,0 +1,79 @@
+{
+  "id": "portals_side",
+  "name": "Side portals of the west front",
+  "generator": "ndame_portals",
+  "params": {
+    "items": [
+      {
+        "a": [
+          1.2,
+          22.2
+        ],
+        "b": [
+          1.2,
+          -21.9
+        ],
+        "at": 8.0,
+        "w": 10.0,
+        "spring": 5.46,
+        "head": 12.968,
+        "depth": 3.7,
+        "orders": 5,
+        "door": [
+          4.3,
+          5.362
+        ],
+        "post": 0.7,
+        "figures": [
+          2.34,
+          2.5
+        ],
+        "rows": 2,
+        "lumps": 7
+      },
+      {
+        "a": [
+          1.2,
+          22.2
+        ],
+        "b": [
+          1.2,
+          -21.9
+        ],
+        "at": 35.8,
+        "w": 10.0,
+        "spring": 5.46,
+        "head": 13.943,
+        "depth": 3.7,
+        "orders": 4,
+        "door": [
+          5.4,
+          5.362
+        ],
+        "post": 0.7,
+        "figures": [
+          2.34,
+          2.5
+        ],
+        "rows": 2,
+        "lumps": 7
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ],
+  "note": "Figures and reliefs are plain stand-ins."
+}

@@ -1,0 +1,62 @@
+{
+  "id": "chapel-s3-cornice",
+  "name": "Our Lady of Guadalupe Chapel, outside: cornice",
+  "generator": "moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            30.5,
+            -5.52,
+            7.6
+          ],
+          [
+            30.5,
+            -8.8,
+            7.6
+          ],
+          [
+            35.9,
+            -8.8,
+            7.6
+          ],
+          [
+            35.9,
+            -5.52,
+            7.6
+          ]
+        ],
+        "shape": "eave",
+        "d": 0.26,
+        "h": 0.36,
+        "dentils": [
+          0.12,
+          0.27,
+          0.12,
+          0.14
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-trim"
+  },
+  "color": {
+    "claim": "c-color-trim"
+  },
+  "claims": [
+    "c-built",
+    "c-cornices",
+    "c-chapel-size",
+    "c-finish-trim",
+    "c-color-trim"
+  ]
+}

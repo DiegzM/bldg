@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-travertine",
+  "attribute": "finish.interior",
+  "value": "scored-stucco",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs",
+    "mono_room_detail"
+  ],
+  "locator": "ASCE pp. 250, 254: Roman travertine and cast stone matching it",
+  "method": "The surface is chosen for its fine joints; the material is travertine",
+  "derived_from": [],
+  "note": ""
+}

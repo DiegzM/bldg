@@ -1,0 +1,69 @@
+{
+  "id": "gallery-roof-corners",
+  "name": "Lead over the corner bays",
+  "generator": "hsoph_piers",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "grow": 0.35,
+    "blocks": [
+      [
+        [
+          [
+            18.55,
+            6.0
+          ],
+          [
+            39.35,
+            6.0
+          ],
+          [
+            39.35,
+            32.1
+          ],
+          [
+            18.55,
+            32.1
+          ]
+        ],
+        24.07,
+        24.3,
+        "all"
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

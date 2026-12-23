@@ -1,0 +1,88 @@
+{
+  "id": "arcade-end-doors",
+  "name": "Doors from the vestibule",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          20.16,
+          0
+        ],
+        "openings": [
+          {
+            "at": 4.88,
+            "w": 3.0,
+            "sill": 0.03,
+            "head": 6.2,
+            "top": "flat",
+            "panes": [
+              2,
+              3
+            ]
+          },
+          {
+            "at": 10.08,
+            "w": 5.6,
+            "sill": 0.03,
+            "head": 9.7,
+            "top": "round",
+            "panes": [
+              4,
+              7
+            ]
+          },
+          {
+            "at": 15.28,
+            "w": 3.0,
+            "sill": 0.03,
+            "head": 6.2,
+            "top": "flat",
+            "panes": [
+              2,
+              3
+            ]
+          },
+          {
+            "at": 10.08,
+            "w": 8.0,
+            "sill": 11.2,
+            "head": 15.2,
+            "top": "half",
+            "n": 14,
+            "panes": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.3,
+    "frame": 0.18,
+    "lit": true
+  },
+  "position": [
+    218.4,
+    53.72,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1910,
+  "valid_to": 1967,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-east",
+    "c-color-wood"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "note": ""
+}

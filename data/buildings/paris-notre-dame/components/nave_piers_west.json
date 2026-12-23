@@ -1,0 +1,60 @@
+{
+  "id": "nave_piers_west",
+  "name": "Nave piers and wall shafts",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        22.3,
+        -7.05
+      ],
+      [
+        28.1,
+        -7.05
+      ],
+      [
+        22.3,
+        7.05
+      ],
+      [
+        28.1,
+        7.05
+      ]
+    ],
+    "r": 0.725,
+    "cap": 7.0,
+    "ring": 4,
+    "ring_r": 0.2,
+    "shafts": {
+      "r": 0.14,
+      "n": 3,
+      "out": 0.27,
+      "z1": 25.6,
+      "to": [
+        90,
+        90,
+        -90,
+        -90
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

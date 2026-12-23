@@ -1,0 +1,15 @@
+{
+  "id": "c-waiting-order",
+  "attribute": "waiting_room.columns",
+  "value": "eight fluted Corinthian columns, shaft 14.63 m, 2.08 m thick at the foot",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mono_room_detail"
+  ],
+  "locator": "plate 310: 48 ft shaft, 6 ft 10 in and 6 ft 0 in thick, 8 ft 3 in capital",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

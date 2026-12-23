@@ -1,0 +1,476 @@
+{
+ "unknowns": {
+  "shoulder": {
+   "start": 6.2
+  },
+  "arc": {
+   "start": 8.05
+  },
+  "cross": {
+   "start": 9.6
+  },
+  "wtop": {
+   "start": 8.5
+  },
+  "etop": {
+   "start": 10
+  },
+  "eback": {
+   "start": 10
+  },
+  "crown": {
+   "start": 11.5
+  },
+  "crest": {
+   "start": 12.9
+  },
+  "impost": {
+   "start": 7.9
+  },
+  "upridge": {
+   "start": 7.2
+  },
+  "lowridge": {
+   "start": 5.9
+  }
+ },
+ "points": {
+  "bell 1 sill left": [
+   -16.04,
+   35.792,
+   3.05
+  ],
+  "bell 1 sill right": [
+   -14.59,
+   35.777,
+   3.05
+  ],
+  "bell 1 head": [
+   -15.315,
+   35.785,
+   5.42
+  ],
+  "bell 2 sill left": [
+   -13.93,
+   35.77,
+   3.05
+  ],
+  "bell 2 sill right": [
+   -12.53,
+   35.756,
+   3.05
+  ],
+  "bell 2 head": [
+   -13.23,
+   35.763,
+   5.42
+  ],
+  "bell 3 sill left": [
+   -11.84,
+   35.748,
+   3.05
+  ],
+  "bell 3 sill right": [
+   -10.875,
+   35.738,
+   3.05
+  ],
+  "bell 3 head": [
+   -11.358,
+   35.743,
+   5.46
+  ],
+  "bell 4 sill left": [
+   -10.185,
+   35.731,
+   3.05
+  ],
+  "bell 4 sill right": [
+   -9.245,
+   35.721,
+   3.05
+  ],
+  "bell 4 head": [
+   -9.715,
+   35.726,
+   5.46
+  ],
+  "front shoulder west": [
+   -24.147,
+   36.058,
+   "shoulder"
+  ],
+  "front shoulder east": [
+   -16.734,
+   35.747,
+   "shoulder"
+  ],
+  "front arc top": [
+   -20.49,
+   35.905,
+   "arc"
+  ],
+  "front cross top": [
+   -20.49,
+   35.905,
+   "cross"
+  ],
+  "west transept corner": [
+   -8.79,
+   35.65,
+   "wtop"
+  ],
+  "east transept corner": [
+   16.5,
+   35.98,
+   "etop"
+  ],
+  "east transept back corner": [
+   16.5,
+   47.07,
+   "eback"
+  ],
+  "arch crown": [
+   4.45,
+   45.93,
+   "crown"
+  ],
+  "crest peak": [
+   4.45,
+   47.0,
+   "crest"
+  ],
+  "impost": [
+   null,
+   45.8,
+   "impost"
+  ],
+  "wing arch crown 1": [
+   -65.627,
+   51.644,
+   3.68
+  ],
+  "wing arch crown 3": [
+   -57.404,
+   51.471,
+   3.68
+  ],
+  "wing arch crown 5": [
+   -49.141,
+   51.298,
+   3.68
+  ],
+  "wing arch crown 7": [
+   -40.932,
+   51.126,
+   3.68
+  ],
+  "wing upper ridge west end": [
+   -45.828,
+   57.835,
+   "upridge"
+  ],
+  "wing low ridge west end": [
+   -66.133,
+   58.261,
+   "lowridge"
+  ]
+ },
+ "photos": {
+  "chs_717": {
+   "size_px": [
+    1920,
+    1433
+   ],
+   "px": {
+    "bell 1 sill left": [
+     915.5,
+     754.0
+    ],
+    "bell 1 sill right": [
+     945.0,
+     754.0
+    ],
+    "bell 1 head": [
+     930.2,
+     696.0
+    ],
+    "bell 2 sill left": [
+     958.8,
+     753.5
+    ],
+    "bell 2 sill right": [
+     988.0,
+     753.5
+    ],
+    "bell 2 head": [
+     973.4,
+     696.8
+    ],
+    "bell 3 sill left": [
+     1001.2,
+     753.0
+    ],
+    "bell 3 sill right": [
+     1023.0,
+     753.0
+    ],
+    "bell 3 head": [
+     1012.1,
+     694.0
+    ],
+    "bell 4 sill left": [
+     1036.5,
+     754.0
+    ],
+    "bell 4 sill right": [
+     1057.8,
+     754.0
+    ],
+    "bell 4 head": [
+     1047.1,
+     694.0
+    ],
+    "front shoulder west": [
+     755.5,
+     692.0
+    ],
+    "front shoulder east": [
+     903.8,
+     692.0
+    ],
+    "front arc top": [
+     831.2,
+     650.0
+    ],
+    "front cross top": [
+     833.8,
+     615.0
+    ],
+    "west transept corner": [
+     1067.3,
+     643.3
+    ],
+    "east transept corner": [
+     1719.3,
+     611.7
+    ],
+    "east transept back corner": [
+     1729.0,
+     599.3
+    ],
+    "arch crown": [
+     1436.7,
+     559.0
+    ],
+    "crest peak": [
+     1433.3,
+     515.0
+    ],
+    "impost": [
+     1358.3,
+     653.3
+    ]
+   },
+   "eye": 1.6
+  },
+  "chs_715": {
+   "size_px": [
+    1920,
+    1446
+   ],
+   "px": {
+    "bell 1 sill left": [
+     1421.2,
+     848.0
+    ],
+    "bell 1 sill right": [
+     1451.2,
+     848.0
+    ],
+    "bell 1 head": [
+     1436.2,
+     792.4
+    ],
+    "bell 2 sill left": [
+     1466.0,
+     848.0
+    ],
+    "bell 2 sill right": [
+     1494.8,
+     848.0
+    ],
+    "bell 2 head": [
+     1480.4,
+     793.6
+    ],
+    "bell 3 sill left": [
+     1510.0,
+     849.2
+    ],
+    "bell 3 sill right": [
+     1530.0,
+     849.2
+    ],
+    "bell 3 head": [
+     1520.0,
+     792.4
+    ],
+    "bell 4 sill left": [
+     1544.8,
+     849.2
+    ],
+    "bell 4 sill right": [
+     1564.8,
+     849.2
+    ],
+    "bell 4 head": [
+     1554.8,
+     793.6
+    ],
+    "front shoulder west": [
+     1237.2,
+     782.0
+    ],
+    "front shoulder east": [
+     1406.0,
+     785.2
+    ],
+    "front arc top": [
+     1325.2,
+     741.2
+    ],
+    "front cross top": [
+     1324.8,
+     706.0
+    ],
+    "west transept corner": [
+     1574.0,
+     744.0
+    ],
+    "arch crown": [
+     1716.0,
+     684.8
+    ],
+    "crest peak": [
+     1710.0,
+     652.0
+    ],
+    "wing arch crown 1": [
+     286.0,
+     840.0
+    ],
+    "wing arch crown 3": [
+     468.0,
+     840.0
+    ],
+    "wing arch crown 5": [
+     646.0,
+     842.8
+    ],
+    "wing arch crown 7": [
+     820.0,
+     845.2
+    ],
+    "wing upper ridge west end": [
+     700.8,
+     771.2
+    ],
+    "wing low ridge west end": [
+     290.0,
+     790.8
+    ]
+   },
+   "eye": 1.6
+  },
+  "chs_2093": {
+   "size_px": [
+    1920,
+    1516
+   ],
+   "px": {
+    "bell 1 sill left": [
+     1026.0,
+     784.0
+    ],
+    "bell 1 sill right": [
+     1103.3,
+     784.0
+    ],
+    "bell 1 head": [
+     1064.7,
+     632.0
+    ],
+    "bell 2 sill left": [
+     1136.7,
+     782.7
+    ],
+    "bell 2 sill right": [
+     1208.0,
+     782.7
+    ],
+    "bell 2 head": [
+     1172.3,
+     639.3
+    ],
+    "bell 3 sill left": [
+     1240.0,
+     784.0
+    ],
+    "bell 3 sill right": [
+     1289.3,
+     784.0
+    ],
+    "bell 3 head": [
+     1264.7,
+     636.7
+    ],
+    "bell 4 sill left": [
+     1319.3,
+     784.0
+    ],
+    "bell 4 sill right": [
+     1366.7,
+     784.0
+    ],
+    "bell 4 head": [
+     1343.0,
+     642.7
+    ],
+    "front shoulder west": [
+     514.7,
+     588.0
+    ],
+    "front shoulder east": [
+     984.7,
+     608.0
+    ],
+    "front arc top": [
+     763.3,
+     480.0
+    ],
+    "front cross top": [
+     764.0,
+     385.3
+    ],
+    "arch crown": [
+     1548.7,
+     458.7
+    ],
+    "crest peak": [
+     1543.3,
+     386.7
+    ],
+    "west transept corner": [
+     1380.0,
+     514.7
+    ]
+   },
+   "eye": 1.6
+  }
+ },
+ "check": [
+  "chs_2093"
+ ],
+ "note": "Plan positions from HABS sheets 1, 9, 11 and 20 and the 2026 aerial; bell openings from HABS sheet 20. Solved: heights."
+}

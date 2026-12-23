@@ -1,0 +1,41 @@
+{
+ "id": "west-pylon-crowns",
+ "name": "Crowned spires on the west pylons",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    -16.9,
+    -42.2,
+    38.93,
+    5.4
+   ],
+   [
+    16.9,
+    -42.2,
+    38.93,
+    5.4
+   ]
+  ],
+  "kind": "spire"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-tower-crowns",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

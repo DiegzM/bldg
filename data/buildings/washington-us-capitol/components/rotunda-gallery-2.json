@@ -1,0 +1,52 @@
+{
+  "id": "rotunda-gallery-2",
+  "name": "Inner drum with thirty-six windows, part 2 of 4",
+  "generator": "uscap_drum",
+  "params": {
+    "n": 36,
+    "r": 15.1,
+    "z0": 28.9,
+    "z1": 37.4,
+    "t": 0.3,
+    "opening": {
+      "w": 1.35,
+      "sill": 30.2,
+      "head": 36.0,
+      "top": "round"
+    },
+    "back": true,
+    "lit": true,
+    "case": 0,
+    "panes": [
+      2,
+      5
+    ],
+    "deep": 0.1,
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1864,
+  "claims": [
+    "c-inner-dome",
+    "c-iron-dome",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

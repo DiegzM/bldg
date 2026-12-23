@@ -1,0 +1,25 @@
+{
+  "id": "jan_1859",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_Construction_-_1859_(9271965632).jpg",
+  "title": "January 1859: House wing and dome base",
+  "kind": "photo",
+  "note": "House wing portico without columns, the round base of the dome, the old portico beyond",
+  "date": "1859-01",
+  "date_basis": "written on the photograph",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d32a79eca1b335ab168f074c7c079509ea02632e848fbfea84d7963a2eb9c719",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.888821,
+    "lon": -77.008427,
+    "heading_deg": 345,
+    "shows": "House wing, dome base and old portico",
+    "approximate": true
+  }
+}

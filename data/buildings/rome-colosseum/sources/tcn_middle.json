@@ -1,0 +1,15 @@
+{
+  "id": "tcn_middle",
+  "url": "https://the-colosseum.net/wp/en/middle-ages/",
+  "title": "The-Colosseum.net: Middle Ages",
+  "kind": "text",
+  "note": "Earthquakes, houses, Frangipane fortress on two floors on the east side, quarrying.",
+  "publisher": "the-colosseum.net",
+  "archive_url": null,
+  "sha256": "d68e1a23afbd5d950e9861f89c6c6220b85587e635d2d467bb1a7fd04828d812",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,32 @@
+{
+  "id": "altar-1978",
+  "name": "High altar without the tabernacle",
+  "generator": "high_altar",
+  "params": {
+    "x": 2.6,
+    "y": 7.75,
+    "z": 2.2,
+    "tabernacle": false,
+    "screen": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "valid_to": 2020,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "replaces": "altar-1928",
+  "claims": [
+    "c-tabernacle-moved",
+    "c-high-altar",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

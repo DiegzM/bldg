@@ -1,0 +1,15 @@
+{
+  "id": "c-col-road-wall",
+  "attribute": "color.road_wall",
+  "value": "#8c8a86",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "Median of a sunlit patch in the cited photograph (#828285).",
+  "derived_from": [],
+  "note": ""
+}

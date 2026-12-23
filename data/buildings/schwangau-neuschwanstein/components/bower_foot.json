@@ -1,0 +1,76 @@
+{
+  "id": "bower_foot",
+  "name": "Bower: rough stone foot on the rock",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        1.5,
+        -18.3
+      ],
+      [
+        10.2,
+        -18.3
+      ],
+      [
+        10.2,
+        -20.72
+      ],
+      [
+        24.3,
+        -20.72
+      ],
+      [
+        24.3,
+        -10.75
+      ],
+      [
+        1.5,
+        -10.75
+      ]
+    ],
+    "skip": [
+      4,
+      5
+    ],
+    "z0": -30,
+    "z1": 0,
+    "feet": {
+      "3": -6
+    },
+    "rows": [
+      {
+        "side": 0,
+        "z": -14.8,
+        "h": 8.3,
+        "w": 2.4,
+        "n": 1,
+        "at": [
+          6.1
+        ],
+        "fill": "blind",
+        "deep": 1.2,
+        "arc": 8
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1887,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-foot"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-rock-foot",
+    "c-fin-limestone",
+    "c-col-foot"
+  ]
+}

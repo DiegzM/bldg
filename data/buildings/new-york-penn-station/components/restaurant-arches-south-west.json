@@ -1,0 +1,109 @@
+{
+  "id": "restaurant-arches-south-west",
+  "name": "Dining room: arched panels, west",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -6.1,
+          -15.9
+        ],
+        "b": [
+          -6.1,
+          15.9
+        ],
+        "openings": [
+          {
+            "at": 2.65,
+            "w": 2.3,
+            "sill": 1.0,
+            "head": 6.4,
+            "top": "round",
+            "panes": [
+              1,
+              1
+            ]
+          },
+          {
+            "at": 7.95,
+            "w": 2.3,
+            "sill": 1.0,
+            "head": 6.4,
+            "top": "round",
+            "panes": [
+              1,
+              1
+            ]
+          },
+          {
+            "at": 13.25,
+            "w": 2.3,
+            "sill": 1.0,
+            "head": 6.4,
+            "top": "round",
+            "panes": [
+              1,
+              1
+            ]
+          },
+          {
+            "at": 18.55,
+            "w": 2.3,
+            "sill": 1.0,
+            "head": 6.4,
+            "top": "round",
+            "panes": [
+              1,
+              1
+            ]
+          },
+          {
+            "at": 23.85,
+            "w": 2.3,
+            "sill": 1.0,
+            "head": 6.4,
+            "top": "round",
+            "panes": [
+              1,
+              1
+            ]
+          },
+          {
+            "at": 29.15,
+            "w": 2.3,
+            "sill": 1.0,
+            "head": 6.4,
+            "top": "round",
+            "panes": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.08,
+    "frame": 0.14,
+    "glass": "#a9b3a0"
+  },
+  "position": [
+    140.2,
+    33.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-dining",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-dining"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-dining"
+  },
+  "note": ""
+}

@@ -1,0 +1,56 @@
+{
+  "id": "bower_roof_west",
+  "name": "Bower: roof, west half",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        1.5,
+        -18.3
+      ],
+      [
+        13.1,
+        -18.3
+      ],
+      [
+        13.1,
+        -10.75
+      ],
+      [
+        1.5,
+        -10.75
+      ]
+    ],
+    "ridge": [
+      [
+        4.2,
+        -14.55
+      ],
+      [
+        13.1,
+        -14.55
+      ]
+    ],
+    "z": 13.1,
+    "top": 16.9,
+    "over": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-roof",
+    "c-col-roof"
+  ]
+}

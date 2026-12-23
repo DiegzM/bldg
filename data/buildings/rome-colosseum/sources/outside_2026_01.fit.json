@@ -1,0 +1,191 @@
+{
+  "source": "outside_2026_01",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/202612_Exterior_of_the_Colosseum_01.jpg/1280px-202612_Exterior_of_the_Colosseum_01.jpg",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        1155,
+        489
+      ],
+      "at": [
+        -92.59,
+        13.44,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 38"
+    },
+    {
+      "px": [
+        1062,
+        482
+      ],
+      "at": [
+        -90.86,
+        19.98,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 37"
+    },
+    {
+      "px": [
+        958,
+        478.5
+      ],
+      "at": [
+        -88.48,
+        26.31,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 36"
+    },
+    {
+      "px": [
+        855,
+        478
+      ],
+      "at": [
+        -85.5,
+        32.38,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 35"
+    },
+    {
+      "px": [
+        750,
+        478
+      ],
+      "at": [
+        -81.96,
+        38.15,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 34"
+    },
+    {
+      "px": [
+        643,
+        481
+      ],
+      "at": [
+        -77.92,
+        43.57,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 33"
+    },
+    {
+      "px": [
+        545,
+        486
+      ],
+      "at": [
+        -73.43,
+        48.63,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 32"
+    },
+    {
+      "px": [
+        944,
+        311
+      ],
+      "at": [
+        -88.48,
+        26.31,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 36"
+    },
+    {
+      "px": [
+        844,
+        309
+      ],
+      "at": [
+        -85.5,
+        32.38,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 35"
+    },
+    {
+      "px": [
+        744,
+        311
+      ],
+      "at": [
+        -81.96,
+        38.15,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 34"
+    },
+    {
+      "px": [
+        646,
+        315
+      ],
+      "at": [
+        -77.92,
+        43.57,
+        30.65
+      ],
+      "what": "ring 1, third storey arch crown, bay 33"
+    },
+    {
+      "px": [
+        1180,
+        671
+      ],
+      "at": [
+        -92.59,
+        13.44,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 38"
+    },
+    {
+      "px": [
+        862,
+        670
+      ],
+      "at": [
+        -85.5,
+        32.38,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 35"
+    },
+    {
+      "px": [
+        750,
+        668
+      ],
+      "at": [
+        -81.96,
+        38.15,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 34"
+    },
+    {
+      "px": [
+        640,
+        668
+      ],
+      "at": [
+        -77.92,
+        43.57,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 33"
+    }
+  ],
+  "year": 2026
+}

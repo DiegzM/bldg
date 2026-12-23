@@ -1,0 +1,68 @@
+{
+  "id": "nave-floor",
+  "name": "Marble floor of the nave",
+  "generator": "hsoph_floor",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "z": 0.02,
+    "bands": [
+      [
+        -24.0,
+        1.1
+      ],
+      [
+        -12.6,
+        1.1
+      ],
+      [
+        0.0,
+        1.1
+      ],
+      [
+        12.4,
+        1.1
+      ]
+    ],
+    "omphalion": [
+      3.7,
+      -7.2,
+      5.65
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble-wall"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-plan",
+    "c-omphalion",
+    "c-fin-marble-wall",
+    "c-col-marble"
+  ]
+}

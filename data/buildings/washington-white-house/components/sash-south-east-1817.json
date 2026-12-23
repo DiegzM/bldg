@@ -1,0 +1,145 @@
+{
+ "id": "sash-south-east-1817",
+ "name": "Sash windows, south-east",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   30.174,
+   0
+  ],
+  "b": [
+   51.24,
+   0
+  ],
+  "openings": [
+   {
+    "at": 2.046,
+    "w": 1.46,
+    "sill": 3.95,
+    "head": 8.32,
+    "panes": [
+     3,
+     5
+    ],
+    "meet": 3,
+    "hood": "arc",
+    "foot": true
+   },
+   {
+    "at": 6.116,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 10.246,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 14.416,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "tri"
+   },
+   {
+    "at": 18.396,
+    "w": 1.46,
+    "sill": 4.77,
+    "head": 8.32,
+    "panes": [
+     3,
+     4
+    ],
+    "hood": "arc"
+   },
+   {
+    "at": 2.046,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 6.116,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 10.246,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 14.416,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   },
+   {
+    "at": 18.396,
+    "w": 1.4,
+    "sill": 10.9,
+    "head": 13.72,
+    "panes": [
+     3,
+     4
+    ],
+    "inside": false
+   }
+  ],
+  "deep": 0.24
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-south-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

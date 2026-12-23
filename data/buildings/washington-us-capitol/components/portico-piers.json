@@ -1,0 +1,43 @@
+{
+  "id": "portico-piers",
+  "name": "Square end piers of the east portico",
+  "generator": "uscap_boxes",
+  "params": {
+    "items": [
+      [
+        18.6,
+        23.6,
+        6.4,
+        19.8,
+        24.75,
+        17.036
+      ],
+      [
+        18.6,
+        -24.75,
+        6.4,
+        19.8,
+        -23.6,
+        17.036
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1826,
+  "valid_to": 1961,
+  "claims": [
+    "c-old-portico",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

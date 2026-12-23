@@ -1,0 +1,18 @@
+{
+  "id": "c-rotunda-paintings",
+  "attribute": "room.paintings",
+  "value": "Eight big history paintings in gilt frames: four in place by 1826, four added 1840 to 1855; drawn as plain stand-ins",
+  "valid_from": 1826,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "aoc_rotunda",
+    "allen_04",
+    "allen_05",
+    "rotunda_2024"
+  ],
+  "locator": "page; chapters 4 and 5",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

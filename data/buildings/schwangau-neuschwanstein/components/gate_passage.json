@@ -1,0 +1,51 @@
+{
+  "id": "gate_passage",
+  "name": "Gatehouse: passage",
+  "generator": "nsw_blocks",
+  "params": {
+    "boxes": [
+      [
+        68.75,
+        -2.95,
+        -9,
+        75.85,
+        -2.76,
+        -3.2
+      ],
+      [
+        68.75,
+        0.16,
+        -9,
+        75.85,
+        0.35,
+        -3.2
+      ],
+      [
+        68.75,
+        -2.95,
+        -3.75,
+        75.85,
+        0.35,
+        -3.55
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-gate-court"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-fin-limestone",
+    "c-col-gate-court"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sebah_301",
+  "url": "https://commons.wikimedia.org/wiki/File:Ste._Sophie_C%C3%B4t%C3%A8_(...)_-_S%C3%A9bah_%26_Joaillier._LCCN2003680782.jpg",
+  "title": "South-west side (Sébah & Joaillier 301)",
+  "kind": "photo",
+  "note": "Bands on the towers, plain gallery walls, south-east and south-west minarets.",
+  "date": "1888",
+  "date_basis": "date in the Library of Congress record",
+  "author": "Sébah & Joaillier",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2c6bea3befa6bcad850bd55bb3c5602a238ad20ef4e0c7b4cb116c3ecdde7699",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0068,
+    "lon": 28.9789,
+    "heading_deg": 15,
+    "shows": "south-west side from the square",
+    "approximate": true,
+    "model": {
+      "at": [
+        -93.496,
+        -157.707,
+        4.427
+      ],
+      "look": [
+        -12.891,
+        -12.221,
+        29.879
+      ],
+      "fov": 43.7,
+      "size_px": [
+        1024,
+        808
+      ],
+      "residual_px": 5.4,
+      "quality": "rough"
+    }
+  }
+}

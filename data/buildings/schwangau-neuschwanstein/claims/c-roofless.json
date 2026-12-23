@@ -1,0 +1,16 @@
+{
+  "id": "c-roofless",
+  "attribute": "palas.open_to_sky",
+  "value": "no roof before January 1880",
+  "valid_from": 1873,
+  "valid_to": 1880,
+  "level": "documented",
+  "sources": [
+    "schradler_1870s",
+    "bsv_history"
+  ],
+  "locator": "whole picture",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

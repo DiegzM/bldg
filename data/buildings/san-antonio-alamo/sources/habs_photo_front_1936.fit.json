@@ -1,0 +1,178 @@
+{
+  "source": "habs_photo_front_1936",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tx/tx0000/tx0035/photos/154906pv.jpg",
+  "size_px": [
+    1024,
+    741
+  ],
+  "points": [
+    {
+      "px": [
+        751,
+        231
+      ],
+      "at": [
+        30,
+        -40,
+        6.95
+      ],
+      "what": "south tower, front corner top"
+    },
+    {
+      "px": [
+        850,
+        298
+      ],
+      "at": [
+        35.58,
+        -40,
+        6.95
+      ],
+      "what": "south tower, rear corner top"
+    },
+    {
+      "px": [
+        74,
+        357
+      ],
+      "at": [
+        30,
+        -20.81,
+        6.9
+      ],
+      "what": "north tower, front corner top"
+    },
+    {
+      "px": [
+        352,
+        160
+      ],
+      "at": [
+        30,
+        -30.37,
+        10.19
+      ],
+      "what": "gable top"
+    },
+    {
+      "px": [
+        547,
+        243
+      ],
+      "at": [
+        30,
+        -35.37,
+        7.82
+      ],
+      "what": "gable shoulder, south"
+    },
+    {
+      "px": [
+        590,
+        448
+      ],
+      "at": [
+        30,
+        -36.7,
+        3.3
+      ],
+      "what": "south window top left"
+    },
+    {
+      "px": [
+        625,
+        448
+      ],
+      "at": [
+        30,
+        -37.46,
+        3.3
+      ],
+      "what": "south window top right"
+    },
+    {
+      "px": [
+        592,
+        503
+      ],
+      "at": [
+        30,
+        -36.7,
+        2.35
+      ],
+      "what": "south window bottom left"
+    },
+    {
+      "px": [
+        131,
+        485
+      ],
+      "at": [
+        30,
+        -23.25,
+        3.3
+      ],
+      "what": "north window top left"
+    },
+    {
+      "px": [
+        133,
+        524
+      ],
+      "at": [
+        30,
+        -23.25,
+        2.35
+      ],
+      "what": "north window bottom left"
+    },
+    {
+      "px": [
+        371,
+        625
+      ],
+      "at": [
+        30,
+        -31.31,
+        0
+      ],
+      "what": "door foot right"
+    },
+    {
+      "px": [
+        317,
+        624
+      ],
+      "at": [
+        30,
+        -29.3,
+        0
+      ],
+      "what": "door foot left"
+    },
+    {
+      "px": [
+        321,
+        326
+      ],
+      "at": [
+        30,
+        -29.8,
+        6.7
+      ],
+      "what": "middle window top left"
+    },
+    {
+      "px": [
+        352,
+        395
+      ],
+      "at": [
+        30,
+        -30.82,
+        5.15
+      ],
+      "what": "middle window bottom right"
+    }
+  ]
+}

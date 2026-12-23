@@ -1,0 +1,51 @@
+{
+  "id": "bower_porch_floor",
+  "name": "Bower: floor and roof of the porch balcony",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          15.3,
+          -9.38,
+          5.28
+        ],
+        [
+          15.3,
+          -7.8,
+          5.28
+        ],
+        [
+          11.0,
+          -7.8,
+          5.28
+        ],
+        [
+          11.0,
+          -9.38,
+          5.28
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.45
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

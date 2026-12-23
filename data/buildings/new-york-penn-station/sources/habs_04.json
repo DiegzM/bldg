@@ -1,0 +1,25 @@
+{
+  "id": "habs_04",
+  "url": "https://www.loc.gov/resource/hhh.ny0411.photos/?sp=4",
+  "title": "HABS photo 4: side entrance",
+  "kind": "photo",
+  "note": "Side porch with clock group and eagles",
+  "date": "1962",
+  "date_basis": "survey photographs of the station of 1962",
+  "author": "Historic American Buildings Survey, Cervin Robinson",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 40.75,
+    "lon": -73.9925,
+    "heading_deg": 290,
+    "shows": "side entrance porch",
+    "approximate": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "barrack-chimney",
+  "name": "Chimney",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        2.5,
+        3.6,
+        7.3,
+        3.6,
+        4.7,
+        9.4
+      ],
+      [
+        2.42,
+        3.52,
+        9.15,
+        3.68,
+        4.78,
+        9.28
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-army-barrack-end",
+    "c-convento-army",
+    "c-convento-army-size",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

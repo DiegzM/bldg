@@ -1,0 +1,31 @@
+{
+  "id": "perdon-merlons-3",
+  "name": "Gate of Forgiveness, battlements",
+  "generator": "mqc_merlons",
+  "params": {
+    "n": 10,
+    "z": 13.0,
+    "w": 0.95,
+    "h": 1.0,
+    "pitch": 1.1
+  },
+  "position": [
+    -0.95,
+    61.45,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1377,
+  "valid_to": null,
+  "claims": [
+    "c-perdon",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-keep-foundation",
+  "attribute": "keep.foundations",
+  "value": "foundation walls laid in the upper court",
+  "valid_from": 1882,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dewiki",
+    "albert_court_1886"
+  ],
+  "locator": null,
+  "method": "The photograph shows timber platforms and masonry where the chapel was to stand.",
+  "derived_from": [],
+  "note": ""
+}

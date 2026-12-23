@@ -1,0 +1,25 @@
+{
+  "id": "fossati_1852_aisle",
+  "url": "https://www.loc.gov/item/2004666260/",
+  "title": "North aisle, plate of 1852",
+  "kind": "drawing",
+  "note": "Green columns with rings, gold vaults with painted bands, dark marble on the walls.",
+  "date": "1852",
+  "date_basis": "printed date of the book",
+  "author": "Gaspare Fossati, lithograph by Louis Haghe",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0087,
+    "lon": 28.9802,
+    "heading_deg": 200,
+    "shows": "north aisle toward the nave",
+    "approximate": true
+  }
+}

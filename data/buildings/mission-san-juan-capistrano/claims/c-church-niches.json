@@ -1,0 +1,18 @@
+{
+  "id": "c-church-niches",
+  "attribute": "sanctuary.niches",
+  "value": "Nine round-topped niches in three rows of three on the end wall, over a stone altar base.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1a_7",
+    "chs_5849",
+    "sanctuary_2019_1",
+    "habs_sheet_02"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Heights are read from the fitted photo of about 1900 (chs_5849): sills about 2.85, 5.15 and 7.4 m above the floor. No source says which statues stood in them; they are drawn empty."
+}

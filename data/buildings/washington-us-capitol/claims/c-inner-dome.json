@@ -1,0 +1,16 @@
+{
+  "id": "c-inner-dome",
+  "attribute": "room.inner_dome",
+  "value": "Coffered iron inner dome with five rows of coffers and an open eye 19.8 m across",
+  "valid_from": 1864,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dome_section_1859",
+    "rotunda_up_2024"
+  ],
+  "locator": "section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

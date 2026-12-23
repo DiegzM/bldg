@@ -1,0 +1,54 @@
+{
+  "id": "attic-front-middle-cornice",
+  "name": "Middle attic: cornice",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 19.0,
+    "height": 1.0,
+    "depth": 0.8,
+    "path": [
+      [
+        222.0,
+        48.3
+      ],
+      [
+        235.6,
+        48.3
+      ],
+      [
+        235.6,
+        79.3
+      ],
+      [
+        222.0,
+        79.3
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

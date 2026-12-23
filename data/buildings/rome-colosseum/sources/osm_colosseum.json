@@ -1,0 +1,17 @@
+{
+  "id": "osm_colosseum",
+  "url": "https://www.openstreetmap.org/relation/1834818",
+  "title": "OpenStreetMap: Colosseum outline and building parts",
+  "kind": "map",
+  "note": "Outline of the outer wall, rings, radial walls and hypogeum walls as polygons traced from aerial pictures.",
+  "date": "2026-12-22",
+  "date_basis": "day the data was read",
+  "publisher": "OpenStreetMap contributors",
+  "archive_url": null,
+  "sha256": "2a11f477d478300c3a1d013fe67fed3c3245723fab6bbc8e532b64016c989d7d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

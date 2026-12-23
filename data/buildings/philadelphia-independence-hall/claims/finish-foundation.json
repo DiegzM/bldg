@@ -1,0 +1,15 @@
+{
+  "id": "finish-foundation",
+  "attribute": "finish.foundation",
+  "value": "rubble-stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16"
+  ],
+  "locator": "materials list: roughly squared coursed rubble",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

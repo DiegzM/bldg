@@ -1,0 +1,17 @@
+{
+  "id": "c-west-wing-heights",
+  "attribute": "west_wing.heights",
+  "value": "cornice about 7.5 m, upper eaves 9.2 m, roof 10.5 m above the south ground of the house",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_photo_ww",
+    "west_wing_2007",
+    "habs_site"
+  ],
+  "locator": null,
+  "method": "scaled from the north front photo by its length on the site plan",
+  "derived_from": [],
+  "note": ""
+}

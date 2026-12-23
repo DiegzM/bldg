@@ -1,0 +1,30 @@
+{
+  "id": "top_open",
+  "name": "Upper of the two leaning floors, with the parapet",
+  "generator": "sloped_glazing",
+  "params": {
+    "d0": 4.5,
+    "z0": 132.65,
+    "d1": 5.3,
+    "z1": 138.5,
+    "parapet": 140.0,
+    "glazed": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": 2006,
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-taper",
+    "c-taper-size",
+    "c-taper-open",
+    "c-front-year",
+    "c-aluminum-color"
+  ]
+}

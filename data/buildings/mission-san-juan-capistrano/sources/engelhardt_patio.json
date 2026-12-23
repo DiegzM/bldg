@@ -1,0 +1,25 @@
+{
+  "id": "engelhardt_patio",
+  "url": "https://commons.wikimedia.org/wiki/File:Corridors_of_patio_before_restoration_San_Juan_Capistrano.jpg",
+  "title": "Engelhardt picture: patio before restoration",
+  "kind": "photo",
+  "note": "",
+  "date": "before 1922",
+  "date_basis": "printed in a book of 1922",
+  "author": "Zephyrin Engelhardt, San Juan Capistrano Mission",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ddb2902162852c8793d034b61d879011c3922cc69dda92a2bb9ef3eba7b64e60",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 147,
+    "shows": "east and south arcades, piles of stone from the north range",
+    "approximate": true
+  }
+}

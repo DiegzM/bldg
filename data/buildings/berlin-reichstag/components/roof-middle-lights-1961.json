@@ -1,0 +1,60 @@
+{
+ "id": "roof-middle-lights-1961",
+ "name": "Roof lights over the chamber",
+ "generator": "brt_glassroofs",
+ "params": {
+  "items": [
+   [
+    -14.0,
+    -9,
+    -8.6,
+    14,
+    26.29,
+    1.2
+   ],
+   [
+    -6.8,
+    -9,
+    -1.4,
+    14,
+    26.29,
+    1.2
+   ],
+   [
+    0.4,
+    -9,
+    5.8,
+    14,
+    26.29,
+    1.2
+   ],
+   [
+    7.6,
+    -9,
+    13.0,
+    14,
+    26.29,
+    1.2
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1961,
+ "valid_to": 1996,
+ "claims": [
+  "c-flat-roof",
+  "c-rebuilt-1960s",
+  "c-stripped-1995",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

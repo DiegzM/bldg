@@ -1,0 +1,16 @@
+{
+  "id": "c-pediment",
+  "attribute": "pediments.heights_m",
+  "value": "tympanum 3.46, sloping cornice 0.36, gutter 0.44; top 17.95 above the top step; slope about 13.5 degrees",
+  "level": "documented",
+  "valid_from": -438,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl16"
+  ],
+  "locator": "58.902 ft to the top of the gutter; plate 16: 11.357 ft; rise nearly 6 in 25",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

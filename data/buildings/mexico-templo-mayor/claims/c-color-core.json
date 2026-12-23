@@ -1,0 +1,16 @@
+{
+  "id": "c-color-core",
+  "attribute": "color.rubble core",
+  "value": "#7d7266",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "site_2024_nw",
+    "site_2024_se"
+  ],
+  "locator": "",
+  "method": "Gray-brown fill of stones and mud where the layers are broken open.",
+  "derived_from": [],
+  "note": ""
+}

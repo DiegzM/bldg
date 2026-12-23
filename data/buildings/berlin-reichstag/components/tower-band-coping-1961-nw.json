@@ -1,0 +1,53 @@
+{
+ "id": "tower-band-coping-1961-nw",
+ "name": "Coping of the low tower parapet, north-west",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    -7.2,
+    -7.2
+   ],
+   [
+    7.2,
+    -7.2
+   ],
+   [
+    7.2,
+    7.2
+   ],
+   [
+    -7.2,
+    7.2
+   ]
+  ],
+  "closed": true,
+  "z": 41.3,
+  "height": 0.3,
+  "depth": 0.3,
+  "back": 0.7,
+  "parts": "coping"
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-rebuilt-1960s",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

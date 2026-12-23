@@ -1,0 +1,59 @@
+{
+  "id": "nave_aisle_ringed_east",
+  "name": "Aisle columns, ringed",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        28.1,
+        -13.1
+      ],
+      [
+        39.9,
+        -13.1
+      ],
+      [
+        51.2,
+        -13.1
+      ],
+      [
+        28.1,
+        13.1
+      ],
+      [
+        39.9,
+        13.1
+      ],
+      [
+        51.2,
+        13.1
+      ]
+    ],
+    "r": 0.5,
+    "cap": 7.0,
+    "sides": 9,
+    "bell": 0.75,
+    "ring": 12,
+    "ring_r": 0.09,
+    "abacus": 1.45
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-nave-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

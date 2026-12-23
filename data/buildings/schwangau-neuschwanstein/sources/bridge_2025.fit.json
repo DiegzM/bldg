@@ -1,0 +1,158 @@
+{
+  "source": "bridge_2025",
+  "size_px": [
+    1280,
+    852
+  ],
+  "fov": [
+    30,
+    33
+  ],
+  "points": [
+    {
+      "px": [
+        401,
+        279
+      ],
+      "at": [
+        -55.8,
+        -5.4,
+        40.1
+      ],
+      "what": "ridge west end"
+    },
+    {
+      "px": [
+        706,
+        285
+      ],
+      "at": [
+        0,
+        0,
+        39.0
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        494,
+        131
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        65.07
+      ],
+      "what": "north tower cone tip"
+    },
+    {
+      "px": [
+        542,
+        236
+      ],
+      "at": [
+        -30.4,
+        -10.5,
+        48.56
+      ],
+      "what": "south tower cone tip"
+    },
+    {
+      "px": [
+        950,
+        263
+      ],
+      "at": [
+        48.2,
+        11.9,
+        41.7
+      ],
+      "what": "Square Tower tip"
+    },
+    {
+      "px": [
+        919,
+        332
+      ],
+      "at": [
+        42.7,
+        6.8,
+        28.4
+      ],
+      "what": "Square Tower SW corner"
+    },
+    {
+      "px": [
+        980,
+        335
+      ],
+      "at": [
+        53.7,
+        6.8,
+        28.4
+      ],
+      "what": "Square Tower SE corner"
+    },
+    {
+      "px": [
+        783,
+        374
+      ],
+      "at": [
+        17.9,
+        7.4,
+        20.0
+      ],
+      "what": "Knights House gable"
+    },
+    {
+      "px": [
+        1152,
+        434
+      ],
+      "at": [
+        76.1,
+        -18.3,
+        13.79
+      ],
+      "what": "gate SE turret tip"
+    },
+    {
+      "px": [
+        803,
+        421
+      ],
+      "at": [
+        13.1,
+        -20.8,
+        16.9
+      ],
+      "what": "Bower bay tip"
+    },
+    {
+      "px": [
+        740,
+        404
+      ],
+      "at": [
+        2.2,
+        -17.6,
+        19.9
+      ],
+      "what": "Bower small tower tip"
+    },
+    {
+      "px": [
+        713,
+        323
+      ],
+      "at": [
+        0.6,
+        -8.3,
+        34.23
+      ],
+      "what": "Palas SE turret tip"
+    }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Neuschwanstein_Castle_2025.jpg/1280px-Neuschwanstein_Castle_2025.jpg"
+}

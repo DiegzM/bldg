@@ -1,0 +1,52 @@
+{
+  "id": "adobe-nave-west",
+  "name": "Adobe wall of the 1860s, west side",
+  "generator": "wall_line",
+  "params": {
+    "rough": 0.14,
+    "length": 4.6,
+    "top": [
+      [
+        0,
+        3.0
+      ],
+      [
+        2.0,
+        2.9
+      ],
+      [
+        3.1,
+        2.4
+      ],
+      [
+        3.9,
+        1.6
+      ],
+      [
+        4.6,
+        1.0
+      ]
+    ],
+    "thickness": 1.62,
+    "base": 0.5
+  },
+  "position": [
+    -1.36,
+    33.3,
+    0
+  ],
+  "valid_from": 1862,
+  "valid_to": 1990,
+  "rotation_deg": -90,
+  "finish": {
+    "claim": "c-finish-adobe"
+  },
+  "color": {
+    "claim": "c-color-adobe"
+  },
+  "claims": [
+    "c-adobe-rebuild",
+    "c-finish-adobe",
+    "c-color-adobe"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c-color-wood-new",
+  "attribute": "color.shed",
+  "value": "#82776a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "fresh sawn cedar planks",
+  "derived_from": [],
+  "note": "Weathered boards of the makeshift hall, which stood 42 years."
+}

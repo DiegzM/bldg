@@ -1,0 +1,25 @@
+{
+  "id": "street_clock",
+  "name": "Corner clock over the shops",
+  "generator": "corner_clock",
+  "params": {
+    "x": 0,
+    "y": 33.5,
+    "z": 11.35,
+    "size": 2.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-street-clock",
+    "c-aluminum-color"
+  ]
+}

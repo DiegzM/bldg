@@ -1,0 +1,25 @@
+{
+  "id": "columbian_1787",
+  "url": "https://www.loc.gov/pictures/item/2004671521/",
+  "title": "Columbian Magazine engraving: north-west view of the State House in 1778",
+  "kind": "drawing",
+  "note": "the first steeple, west clock case, first wings, arcades and sheds",
+  "date": "1778/1787",
+  "date_basis": "title says taken 1778; the magazine is of July 1787",
+  "author": "James Trenchard after Charles Willson Peale",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9494,
+    "lon": -75.1512,
+    "heading_deg": 140,
+    "shows": "north and west sides from the north-west",
+    "approximate": true
+  }
+}

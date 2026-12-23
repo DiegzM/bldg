@@ -1,0 +1,48 @@
+{
+  "id": "highsmith_2013_south",
+  "url": "https://www.loc.gov/pictures/item/2019689157/",
+  "title": "Highsmith photo: south front, July 2013",
+  "kind": "photo",
+  "note": "garden front and whole tower, in color. Perspective-edited: the picture is squeezed upright to about 91%, so do not scale heights from it.",
+  "date": "2013-07-12",
+  "date_basis": "library date",
+  "author": "Carol M. Highsmith",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9481,
+    "lon": -75.1502,
+    "heading_deg": 10,
+    "shows": "south front and tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        16.193,
+        -46.903,
+        0.3
+      ],
+      "look": [
+        14.665,
+        -4.869,
+        0.3
+      ],
+      "fov": 64.925,
+      "shift": [
+        0.0,
+        0.4441
+      ],
+      "size_px": [
+        683,
+        1024
+      ],
+      "residual_px": 12.8,
+      "quality": "rough"
+    }
+  }
+}

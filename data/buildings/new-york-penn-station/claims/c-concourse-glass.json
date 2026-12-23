@@ -1,0 +1,16 @@
+{
+  "id": "c-concourse-glass",
+  "attribute": "concourse.roof",
+  "value": "glass between the steel ribs of the vaults",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_gibbs",
+    "dpc_concourse"
+  ],
+  "locator": "ASCE p. 250",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

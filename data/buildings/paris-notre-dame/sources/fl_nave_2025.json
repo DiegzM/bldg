@@ -1,0 +1,43 @@
+{
+  "id": "fl_nave_2025",
+  "url": "https://www.flickr.com/photos/nikonpaul/54886196717/",
+  "title": "Photo 2025: nave from the west end",
+  "kind": "photo",
+  "note": "Whole nave after cleaning: pale vaults, gallery openings, lamps in the arches, checkered floor path.",
+  "archive_url": null,
+  "sha256": "f9d5f04e556c588c790dc2d938c4d9ce73f193f3de7af7e414c883beca08e688",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.85318,
+    "lon": 2.34932,
+    "heading_deg": 115,
+    "shows": "nave looking east",
+    "approximate": true,
+    "model": {
+      "at": [
+        16.429,
+        0.101,
+        2.177
+      ],
+      "look": [
+        53.843,
+        -0.518,
+        21.552
+      ],
+      "fov": 75.369,
+      "size_px": [
+        1024,
+        682
+      ],
+      "residual_px": 7.6,
+      "quality": "rough"
+    }
+  },
+  "date": "2024/2025",
+  "date_basis": "the cleaned inside is only seen after the opening of December 2024; the upload number falls in 2025",
+  "publisher": "Flickr"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "wall-cw2",
+  "name": "West wall of the courtyard, 951",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -38.2,
+      60.6
+    ],
+    "b": [
+      -38.2,
+      37.5
+    ],
+    "z0": -3,
+    "z1": 10.6,
+    "t": 1.5,
+    "buttress": [
+      {
+        "at": 1.2,
+        "w": 2.2,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 14.6,
+        "w": 2.0,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 10.31,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": null,
+  "claims": [
+    "c-court-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

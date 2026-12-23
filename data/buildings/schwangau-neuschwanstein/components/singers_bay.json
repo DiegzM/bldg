@@ -1,0 +1,45 @@
+{
+  "id": "singers_bay",
+  "name": "Singers' Hall: projecting bay with a door",
+  "generator": "nsw_blocks",
+  "params": {
+    "boxes": [
+      [
+        -11.3,
+        1.75,
+        19.55,
+        -8.9,
+        2.82,
+        24.3
+      ],
+      [
+        -11.45,
+        1.6,
+        23.3,
+        -8.75,
+        2.6,
+        23.6,
+        "#b08a3c"
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-singers-wall"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-plaster",
+    "c-col-singers-wall"
+  ]
+}

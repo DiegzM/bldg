@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-halo",
+  "attribute": "finish.halo",
+  "value": "stencil",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [
+    "buddha_front_2023"
+  ],
+  "locator": null,
+  "method": "nearest surface in the list for the carved openwork",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,74 @@
+{
+  "id": "west_gable",
+  "name": "West gable of the nave roof",
+  "generator": "ndame_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          18.9,
+          8.0
+        ],
+        "b": [
+          18.9,
+          -8.0
+        ],
+        "t": 0.8,
+        "z0": 33.5,
+        "top": [
+          [
+            0,
+            34.9
+          ],
+          [
+            8.0,
+            44.3
+          ],
+          [
+            16.0,
+            34.9
+          ]
+        ],
+        "openings": [
+          {
+            "top": "circle",
+            "at": 8,
+            "cz": 39.4,
+            "r": 1.2,
+            "fill": "glass",
+            "set": 0.2,
+            "glow": "#20262c"
+          },
+          {
+            "at": 8,
+            "w": 1.6,
+            "sill": 34.4,
+            "spring": 36.4,
+            "head": 37.2,
+            "fill": "door",
+            "leaves": 1,
+            "set": 0.2
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-west-front",
+    "c-roof-size",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

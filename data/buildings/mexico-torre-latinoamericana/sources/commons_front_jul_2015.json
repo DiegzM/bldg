@@ -1,0 +1,25 @@
+{
+  "id": "commons_front_jul_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Mexico_df_-_Torre_Latinoamerica.jpg",
+  "title": "Commons: the tower on 19 July 2015",
+  "kind": "photo",
+  "note": "Whole height; SEGUROS sign already gone.",
+  "date": "2015-07-19",
+  "date_basis": "date taken, on the file page",
+  "author": "Thomas Ledl",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8c34a808224a6c28d1ab06bf0dfa9366d24326b32bcc8d426c088b8fe79101ff",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434653,
+    "lon": -99.141327,
+    "heading_deg": 138,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

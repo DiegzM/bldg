@@ -1,0 +1,42 @@
+{
+  "id": "narthex-roof-ends-now",
+  "name": "Sloping ends of the narthex roof",
+  "generator": "hsoph_lean_ends",
+  "params": {
+    "profile": [
+      [
+        -49.85,
+        21.2
+      ],
+      [
+        -38.95,
+        24.6
+      ]
+    ],
+    "base": 21.15,
+    "at": [
+      -31.68,
+      31.68
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-now"
+  },
+  "claims": [
+    "c-narthex",
+    "c-roofs",
+    "c-fin-render",
+    "c-col-outer-now"
+  ],
+  "replaces": "narthex-roof-ends-1849"
+}

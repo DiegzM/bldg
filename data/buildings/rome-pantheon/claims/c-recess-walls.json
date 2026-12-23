@@ -1,0 +1,19 @@
+{
+  "id": "c-recess-walls",
+  "attribute": "rotunda.recess_walls",
+  "value": "back wall of a straight-backed recess: dado to 2.2, then three tall flat niches with a larger one in the middle, a row of framed dark veined panels on yellow above them, a green strip, and the same row of upright yellow and dark panels as the room under the ceiling; round recesses the same with discs in place of the oblong panels",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "recess_2014",
+    "inside_north_2013",
+    "crucifix_2010",
+    "fpir_order",
+    "fpir_plan"
+  ],
+  "locator": null,
+  "method": "one view of each kind of recess, the others drawn the same; the recess at 135 degrees has bare brick today",
+  "derived_from": [],
+  "note": ""
+}

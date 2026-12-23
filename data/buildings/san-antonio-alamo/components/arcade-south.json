@@ -1,0 +1,153 @@
+{
+  "id": "arcade-south",
+  "name": "Court gallery, southern arches",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          10.58,
+          0
+        ],
+        "b": [
+          10.58,
+          36.45
+        ],
+        "t": 0.85,
+        "trim": [
+          1.1,
+          19.45
+        ],
+        "z0": -1.0,
+        "top": {
+          "z": [
+            [
+              0,
+              3.0
+            ],
+            [
+              58.25,
+              3.0
+            ]
+          ],
+          "rough": 0.04,
+          "seed": 221
+        },
+        "openings": [
+          {
+            "at": 28.42,
+            "w": 2.46,
+            "sill": -0.3,
+            "head": 2.47,
+            "top": "round",
+            "rise": 0.42
+          },
+          {
+            "at": 23.59,
+            "w": 2.46,
+            "sill": -0.3,
+            "head": 2.47,
+            "top": "round",
+            "rise": 0.42
+          },
+          {
+            "at": 18.705,
+            "w": 2.47,
+            "sill": -0.3,
+            "head": 2.47,
+            "top": "round",
+            "rise": 0.42
+          },
+          {
+            "at": 13.585,
+            "w": 2.47,
+            "sill": -0.3,
+            "head": 2.47,
+            "top": "round",
+            "rise": 0.42
+          },
+          {
+            "at": 8.69,
+            "w": 2.44,
+            "sill": -0.3,
+            "head": 2.47,
+            "top": "round",
+            "rise": 0.42
+          },
+          {
+            "at": 32.925,
+            "w": 1.27,
+            "sill": 0.7,
+            "head": 2.0,
+            "top": "arch",
+            "rise": 0.42
+          },
+          {
+            "at": 4.31,
+            "w": 1.22,
+            "sill": 0.7,
+            "head": 2.0,
+            "top": "arch",
+            "rise": 0.42
+          },
+          {
+            "at": 28.42,
+            "w": 2.1,
+            "sill": 3.95,
+            "head": 5.7,
+            "top": "round"
+          },
+          {
+            "at": 23.59,
+            "w": 2.1,
+            "sill": 3.95,
+            "head": 5.7,
+            "top": "round"
+          },
+          {
+            "at": 18.705,
+            "w": 2.1,
+            "sill": 3.95,
+            "head": 5.7,
+            "top": "round"
+          },
+          {
+            "at": 13.585,
+            "w": 2.1,
+            "sill": 3.95,
+            "head": 5.7,
+            "top": "round"
+          },
+          {
+            "at": 8.69,
+            "w": 2.1,
+            "sill": 3.95,
+            "head": 5.7,
+            "top": "round"
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1727,
+  "valid_to": 1850,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-convento-1727",
+    "c-convento-plan",
+    "c-convento-two-storey",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

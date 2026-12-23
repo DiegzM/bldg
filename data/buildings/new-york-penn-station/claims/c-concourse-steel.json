@@ -1,0 +1,15 @@
+{
+  "id": "c-concourse-steel",
+  "attribute": "concourse.vaults",
+  "value": "three barrels of 26.2, 29.4 and 26.2 m crossed by one of 29.9 m, on lattice columns 0.91 m square",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_steel"
+  ],
+  "locator": "ASCE pp. 197-198 (85 ft 10 in, 96 ft 4 in, 98 ft; columns 3 ft square)",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-west-recess",
+  "attribute": "west_recess.size_m",
+  "value": "5.0 wide, 3.6 deep",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "commons_northwest_2011"
+  ],
+  "locator": null,
+  "method": "solved from three photos of 2011, 2016 and 2024 together (solves/outside.json), starting from the 1956 plans; two photos held back agree within a median 0.22 m",
+  "derived_from": [],
+  "note": ""
+}

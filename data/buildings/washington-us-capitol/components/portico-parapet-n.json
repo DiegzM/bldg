@@ -1,0 +1,39 @@
+{
+  "id": "portico-parapet-n",
+  "name": "Parapet over the side of the portico",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        23.05,
+        13.3
+      ],
+      [
+        23.05,
+        24.65
+      ],
+      [
+        18.3,
+        24.65
+      ]
+    ],
+    "posts": 3.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1826,
+  "valid_to": 1961,
+  "claims": [
+    "c-old-portico",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

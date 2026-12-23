@@ -1,0 +1,102 @@
+{
+  "id": "s6-body",
+  "name": "Stage VI, the pyramid",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -28.5,
+        -33.8,
+        25.6,
+        31.9
+      ],
+      "z0": 1.3,
+      "foot": 0.33,
+      "tiers": [
+        {
+          "h": 6.55,
+          "lean": [
+            1.755,
+            1.755,
+            1.755,
+            1.755
+          ],
+          "ledge": [
+            1.693,
+            1.66,
+            1.66,
+            1.66
+          ]
+        },
+        {
+          "h": 6.55,
+          "lean": [
+            1.755,
+            1.755,
+            1.755,
+            1.755
+          ],
+          "ledge": [
+            1.693,
+            1.66,
+            1.66,
+            1.66
+          ]
+        },
+        {
+          "h": 6.55,
+          "lean": [
+            1.755,
+            1.755,
+            1.755,
+            1.755
+          ],
+          "ledge": [
+            1.693,
+            1.66,
+            1.66,
+            1.66
+          ]
+        },
+        {
+          "h": 6.55,
+          "lean": [
+            1.755,
+            1.755,
+            1.755,
+            1.755
+          ],
+          "ledge": [
+            1.693,
+            1.66,
+            1.66,
+            1.66
+          ]
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1486,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage6-date",
+    "c-plan-6",
+    "c-recon-vi-vii",
+    "c-height-6",
+    "c-tiers",
+    "c-level-not-tilted",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

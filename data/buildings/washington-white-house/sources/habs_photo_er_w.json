@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_er_w",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026460pv.jpg",
+  "title": "HABS photo DC-37-309: East Room, west wall north half",
+  "kind": "photo",
+  "note": "doors, mantel, mirror and pilasters",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "778e29ce21ada4e43049c3d404d726368876d77d5a1de5c1a0b2fe69ed829600",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8977,
+    "lon": -77.0361,
+    "heading_deg": 270,
+    "shows": "East Room west wall",
+    "approximate": true
+  }
+}

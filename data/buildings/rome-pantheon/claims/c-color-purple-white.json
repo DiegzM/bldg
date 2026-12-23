@@ -1,0 +1,16 @@
+{
+  "id": "c-color-purple-white",
+  "attribute": "color.veined_marble",
+  "value": "#b9aca4",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013",
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "west recess columns #8b796b in shade, floor bands #bfc4ca in light",
+  "derived_from": [],
+  "note": ""
+}

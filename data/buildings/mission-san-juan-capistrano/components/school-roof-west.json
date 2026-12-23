@@ -1,0 +1,35 @@
+{
+  "id": "school-roof-west",
+  "name": "School roof (west)",
+  "generator": "tile_roof",
+  "params": {
+    "length": 26.7,
+    "span": 10.2,
+    "rise": 1.75,
+    "eave": 0.55,
+    "rake": [
+      0.3,
+      0.3
+    ]
+  },
+  "position": [
+    -98.1,
+    132.9,
+    5.99
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "rotation_deg": -1.75,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-school",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

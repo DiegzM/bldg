@@ -1,0 +1,46 @@
+{
+  "id": "royal-side-n",
+  "name": "Royal Chapel, north wall",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      10.8,
+      -68.25
+    ],
+    "b": [
+      3.9,
+      -68.25
+    ],
+    "z0": -0.3,
+    "z1": 10.2,
+    "t": 0.6,
+    "openings": [
+      {
+        "at": 3.45,
+        "w": 3.6,
+        "sill": 1.6,
+        "head": 7.5,
+        "shape": "lobed",
+        "kind": "blind"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1371,
+  "valid_to": null,
+  "claims": [
+    "c-royal-chapel",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "id": "chapel-nave-walls-first",
+  "name": "Serra chapel, nave walls",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 30.56,
+    "depth": 8.18,
+    "height": 5.86,
+    "walls": [
+      1.45,
+      1.24,
+      1.32,
+      0.6
+    ],
+    "S": [
+      {
+        "at": 12.534,
+        "w": 0.99,
+        "sill": 1.42,
+        "head": 2.6,
+        "fill": "bars",
+        "splay": 0.32,
+        "lintel": true,
+        "panes": [
+          2,
+          3
+        ],
+        "set": 0.32
+      },
+      {
+        "at": 17.319,
+        "w": 0.99,
+        "sill": 1.42,
+        "head": 2.6,
+        "fill": "bars",
+        "splay": 0.32,
+        "lintel": true,
+        "panes": [
+          2,
+          3
+        ],
+        "set": 0.32
+      },
+      {
+        "at": 23.007,
+        "w": 0.99,
+        "sill": 1.42,
+        "head": 2.6,
+        "fill": "bars",
+        "splay": 0.32,
+        "lintel": true,
+        "panes": [
+          2,
+          3
+        ],
+        "set": 0.32
+      },
+      {
+        "at": 28.582,
+        "w": 1.0,
+        "sill": 0,
+        "head": 2.54,
+        "fill": "door",
+        "panels": [
+          2,
+          6
+        ],
+        "splay": 0.12,
+        "set": 0.6
+      },
+      {
+        "at": 9.943,
+        "w": 1.57,
+        "sill": 0,
+        "head": 2.3,
+        "fill": "door",
+        "panels": [
+          4,
+          3
+        ],
+        "splay": 0.17,
+        "set": 1.05,
+        "lintel": true
+      },
+      {
+        "at": 5.95,
+        "w": 0.76,
+        "sill": 0,
+        "head": 1.95,
+        "fill": "open",
+        "splay": 0.0
+      },
+      {
+        "at": 3.085,
+        "w": 0.65,
+        "sill": 4.05,
+        "head": 4.75,
+        "fill": "shutter",
+        "splay": 0.1,
+        "panes": [
+          2,
+          2
+        ]
+      }
+    ],
+    "N": [
+      {
+        "at": 27.104,
+        "w": 0.79,
+        "sill": 1.72,
+        "head": 2.84,
+        "fill": "glass",
+        "panes": [
+          4,
+          4
+        ],
+        "set": 0.25,
+        "splay": 0.1
+      },
+      {
+        "at": 21.404,
+        "w": 0.83,
+        "sill": 1.6,
+        "head": 2.75,
+        "fill": "bars",
+        "splay": 0.38,
+        "lintel": true,
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 16.801,
+        "w": 1.12,
+        "sill": 0,
+        "head": 2.08,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ],
+        "splay": 0.15,
+        "frame": [
+          0.28,
+          0.06,
+          "#efe9dc"
+        ]
+      },
+      {
+        "at": 10.279,
+        "w": 0.83,
+        "sill": 1.62,
+        "head": 2.8,
+        "fill": "bars",
+        "splay": 0.38,
+        "lintel": true
+      },
+      {
+        "at": 5.006,
+        "w": 0.85,
+        "sill": 1.62,
+        "head": 2.8,
+        "fill": "bars",
+        "splay": 0.38,
+        "lintel": true
+      }
+    ],
+    "W": [
+      {
+        "at": 4.05,
+        "w": 1.55,
+        "sill": 0,
+        "head": 2.05,
+        "fill": "door",
+        "panels": [
+          4,
+          4
+        ],
+        "splay": 0.2,
+        "set": 0.75
+      }
+    ],
+    "open_sides": "E",
+    "floor": 0.09,
+    "ceiling": 5.49,
+    "beams": 1.6,
+    "lining": "#f1ead9",
+    "floor_color": "#a5644a"
+  },
+  "position": [
+    -15.273,
+    69.396,
+    0
+  ],
+  "valid_from": 1782,
+  "valid_to": 1860,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-chapel-built",
+    "c-chapel-plan",
+    "c-chapel-inside",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

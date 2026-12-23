@@ -1,0 +1,52 @@
+{
+  "id": "dome-block-roof",
+  "name": "Lead round the dome",
+  "generator": "hsoph_base_block",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "half_y": 21.4,
+    "z0": 21.0,
+    "top": 41.6,
+    "x0": -19.7,
+    "x1": 18.9,
+    "part": "lead",
+    "dome_radius": 17.4,
+    "circle_top": 42.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-roofs",
+    "c-levels",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-west-hill",
+  "attribute": "ground.west_before_1828",
+  "value": "the bare hill fell from about z -1 at the west front to z -16 at 140 m west",
+  "level": "inferred",
+  "valid_from": 1800,
+  "valid_to": 1828,
+  "sources": [
+    "brown_bulfinch",
+    "usgs_3dep"
+  ],
+  "locator": "",
+  "method": "today's heights at the ends of the building and on the lawn, joined where the terraces now stand",
+  "derived_from": [],
+  "note": ""
+}

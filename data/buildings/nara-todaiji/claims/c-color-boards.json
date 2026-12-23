@@ -1,0 +1,15 @@
+{
+  "id": "c-color-boards",
+  "attribute": "color.boards_inside",
+  "value": "#a39a86",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_panel"
+  ],
+  "locator": null,
+  "method": "by eye from the photo",
+  "derived_from": [],
+  "note": ""
+}

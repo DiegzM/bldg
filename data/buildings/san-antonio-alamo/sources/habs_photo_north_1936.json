@@ -1,0 +1,44 @@
+{
+  "id": "habs_photo_north_1936",
+  "url": "https://www.loc.gov/pictures/item/tx0035.photos.154911p/",
+  "title": "Church from the courtyard, 1936",
+  "kind": "photo",
+  "note": "altar end, north transept with its door and round gable",
+  "date": "1936-04-09",
+  "date_basis": "caption",
+  "author": "Arthur W. Stewart, Historic American Buildings Survey",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4261,
+    "lon": -98.486,
+    "heading_deg": 190,
+    "shows": "north side and altar end",
+    "approximate": true,
+    "model": {
+      "at": [
+        63.555,
+        -7.421,
+        3.137
+      ],
+      "look": [
+        53.895,
+        -21.944,
+        4.413
+      ],
+      "fov": 56.902,
+      "size_px": [
+        1024,
+        745
+      ],
+      "residual_px": 10.2,
+      "quality": "rough"
+    }
+  }
+}

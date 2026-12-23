@@ -1,0 +1,16 @@
+{
+  "id": "osm_outline",
+  "url": "https://www.openstreetmap.org/relation/2201742",
+  "title": "OpenStreetMap: outline of the Reichstagsgebäude",
+  "kind": "map",
+  "status": "ok",
+  "note": "137.7 by 104.2 m; same place as the land register to 0.1 m.",
+  "date": "2026-12-22",
+  "date_basis": "read on that day",
+  "publisher": "OpenStreetMap contributors",
+  "fail_count": 0,
+  "sha256": "af21d102d740d26973f9617b2d80c7f99b3dd9cfee298c350d37735d3297d0d8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

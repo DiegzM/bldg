@@ -1,0 +1,17 @@
+{
+  "id": "c-naos-columns-late",
+  "attribute": "naos.columns_late",
+  "value": "after the fire the inner rows were rebuilt with re-used Hellenistic columns: 22 below, 23 above",
+  "level": "documented",
+  "valid_from": 360,
+  "valid_to": 1687,
+  "sources": [
+    "dooge_1909",
+    "penrose_1888",
+    "wp_athena"
+  ],
+  "locator": "Penrose p. 10 quoting Wheler: 22 below and 23 above",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

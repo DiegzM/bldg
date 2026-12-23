@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-rock",
+  "attribute": "ground.rock_height_m",
+  "value": "rock and paving round the temple: z -0.1 at the middle of the north side, 0.1 at the north-east corner, -2.0 at the north-west corner, -0.4 at the middle of the west side, -1.7 at the south-west, -2.5 before the east front, -3.8 on the terrace to the west",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "kawerau_plan"
+  ],
+  "locator": "red figures on the plan, less 155.33",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

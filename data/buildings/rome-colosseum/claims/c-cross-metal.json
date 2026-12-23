@@ -1,0 +1,17 @@
+{
+  "id": "c-cross-metal",
+  "attribute": "arena_side.cross",
+  "value": "a metal cross on a travertine base, set at the edge of the arena in 1926, in its present place on the north side since 2000",
+  "level": "documented",
+  "valid_from": 2000,
+  "valid_to": null,
+  "sources": [
+    "park_christian",
+    "inside_2026_54",
+    "inside_2026_58"
+  ],
+  "locator": "1926, 2000",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

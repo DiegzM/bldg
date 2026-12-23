@@ -1,0 +1,15 @@
+{
+  "id": "c-sacred-heart",
+  "attribute": "chapels.sacred_heart",
+  "value": "coffered vault, gray stone altar with a small statue, Christ above, low iron gate",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "the larger south chapel is the only one deep enough for the vault",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-east-wing-size",
+  "attribute": "wings.east_size",
+  "value": "arcade 10.46 m long, building 14.04 m wide and 8.99 m deep",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_14"
+  ],
+  "locator": "written 34'-3 7/8\", 46'-0 3/4\", 29'-6\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

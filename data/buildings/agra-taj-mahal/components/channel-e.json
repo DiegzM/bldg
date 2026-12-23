@@ -1,0 +1,50 @@
+{
+ "id": "channel-e",
+ "name": "Water channel toward the east pavilion",
+ "generator": "tajm_pool",
+ "params": {
+  "outline": [
+   [
+    -2.475,
+    0
+   ],
+   [
+    2.475,
+    0
+   ],
+   [
+    2.475,
+    98.75
+   ],
+   [
+    -2.475,
+    98.75
+   ]
+  ],
+  "rim": 1.0,
+  "z_rim": -0.95,
+  "z_water": -1.25,
+  "z_bed": -2.6,
+  "jets": []
+ },
+ "position": [
+  19.25,
+  -203.5,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-garden",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 270,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

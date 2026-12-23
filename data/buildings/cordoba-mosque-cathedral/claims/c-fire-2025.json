@@ -1,0 +1,17 @@
+{
+  "id": "c-fire-2025",
+  "attribute": "fire.2025",
+  "value": "fire on 8 August 2025 in a store chapel on the east side; the vault of the Anunciación chapel fell, 50 to 60 square meters; vault rebuilt by July 2026, a column shaft, tiles and the altar still to do",
+  "valid_from": 2025,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "euronews_2025",
+    "debate_2026_07",
+    "wikipedia_en"
+  ],
+  "locator": "whole articles",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-frogs",
+  "attribute": "stage 4b.altar of the frogs",
+  "value": "small altar, north half",
+  "valid_from": 1469,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bajorrelieves",
+    "plan_matos_1982"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Stand-in."
+}

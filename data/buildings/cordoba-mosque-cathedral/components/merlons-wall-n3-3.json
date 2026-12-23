@@ -1,0 +1,30 @@
+{
+  "id": "merlons-wall-n3-3",
+  "name": "Battlements, north wall of the courtyard, east",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 1.0
+  },
+  "position": [
+    46.25,
+    60.6,
+    10.6
+  ],
+  "rotation_deg": 180,
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-court-3",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

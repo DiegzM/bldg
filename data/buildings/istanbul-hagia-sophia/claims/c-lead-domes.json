@@ -1,0 +1,18 @@
+{
+  "id": "c-lead-domes",
+  "attribute": "lead roof of the domes",
+  "value": "main dome: smooth lead from radius 14.4 m up, below it stepped caps over the 40 buttresses; half domes: lead cap of about 12.3 m radius over two rings of stepped buttresses",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_w_2009",
+    "commons_e_2011",
+    "commons_sw_2016",
+    "duppel_2009"
+  ],
+  "locator": null,
+  "method": "measured on the photo of 2009 with its fitted camera, scaled by the drum radius of 18.9 m, and checked against the photos of 2011 and 2016",
+  "derived_from": [],
+  "note": ""
+}

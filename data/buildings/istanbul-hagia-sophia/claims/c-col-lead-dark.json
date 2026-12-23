@@ -1,0 +1,16 @@
+{
+  "id": "c-col-lead-dark",
+  "attribute": "color.lead on the drum of the dome",
+  "value": "#4b5258",
+  "valid_from": 562,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_w_2009",
+    "commons_sw_2016"
+  ],
+  "locator": null,
+  "method": "read by eye from daylight photos; paler on photos of 1880 to 1905",
+  "derived_from": [],
+  "note": "Read on photos of today; the shade before 1935 is not known, and looks paler on photos of 1880 to 1905."
+}

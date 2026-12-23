@@ -1,0 +1,16 @@
+{
+  "id": "c-years-4",
+  "attribute": "mosque.third_extension",
+  "value": "eight aisles added on the east under Almanzor, 987 to 988, court widened too",
+  "valid_from": 987,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,77 @@
+{
+  "id": "church-arm-beams",
+  "name": "Beam ends of the south transept",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        18.3,
+        0.42,
+        6.88,
+        18.5,
+        1.4,
+        7.08
+      ],
+      [
+        19.8,
+        0.42,
+        6.88,
+        20.0,
+        1.4,
+        7.08
+      ],
+      [
+        21.3,
+        0.42,
+        6.88,
+        21.5,
+        1.4,
+        7.08
+      ],
+      [
+        22.8,
+        0.42,
+        6.88,
+        23.0,
+        1.4,
+        7.08
+      ],
+      [
+        24.3,
+        0.42,
+        6.88,
+        24.5,
+        1.4,
+        7.08
+      ],
+      [
+        25.8,
+        0.42,
+        6.88,
+        26.0,
+        1.4,
+        7.08
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": 1921,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-wood"
+  },
+  "claims": [
+    "c-transept-roof-1850",
+    "c-church-roof-1850",
+    "finish-wood",
+    "color-wood"
+  ],
+  "note": "A photograph of the 1860s shows it."
+}

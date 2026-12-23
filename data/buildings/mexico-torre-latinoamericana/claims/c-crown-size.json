@@ -1,0 +1,17 @@
+{
+  "id": "c-crown-size",
+  "attribute": "crown.size_m",
+  "value": "16.2 square, 119.8 to 132.6",
+  "level": "inferred",
+  "valid_from": 1953,
+  "valid_to": null,
+  "sources": [
+    "commons_south_drone_2024",
+    "commons_east_aerial_2016",
+    "commons_northwest_2011"
+  ],
+  "locator": null,
+  "method": "solved from three photos of 2011, 2016 and 2024 together (solves/outside.json), starting from the 1956 plans; two photos held back agree within a median 0.22 m",
+  "derived_from": [],
+  "note": ""
+}

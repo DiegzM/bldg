@@ -1,0 +1,20 @@
+{
+  "id": "c-block",
+  "attribute": "block.size",
+  "value": "brick block as wide as the porch, 33.3 at the pilasters and 32.3 above; its lower part runs from the drum out to y = 34.7, the part above the porch cornice only to y = 32.8, with the edge of its two cornices at y = 33.8; as high as the drum with the same two upper cornices; marble order of three pilasters on each side at y = 33.5, 29.0 and 23.7",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "fpir_front",
+    "fpir_side",
+    "fpir_dome",
+    "front_2010",
+    "northeast_2005"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The front of the upper part is read off the side elevation of 1790 (32.8). Two photos solved together (solves/outside.json) put its top corner between y = 31.9 and 33.0, so an earlier reading of 34.2 was dropped"
+}

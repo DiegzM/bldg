@@ -1,0 +1,203 @@
+{
+  "source": "jones_1846",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Calvert_Richard_Jones_Kolosseum.jpg/1280px-Calvert_Richard_Jones_Kolosseum.jpg",
+  "size_px": [
+    1280,
+    1063
+  ],
+  "points": [
+    {
+      "px": [
+        410,
+        490
+      ],
+      "at": [
+        -92.59,
+        13.44,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 38"
+    },
+    {
+      "px": [
+        358,
+        502
+      ],
+      "at": [
+        -90.86,
+        19.98,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 37"
+    },
+    {
+      "px": [
+        318,
+        514
+      ],
+      "at": [
+        -88.48,
+        26.31,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 36"
+    },
+    {
+      "px": [
+        478,
+        671
+      ],
+      "at": [
+        -93.65,
+        6.76,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 39"
+    },
+    {
+      "px": [
+        412,
+        677
+      ],
+      "at": [
+        -92.59,
+        13.44,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 38"
+    },
+    {
+      "px": [
+        358,
+        683
+      ],
+      "at": [
+        -90.86,
+        19.98,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 37"
+    },
+    {
+      "px": [
+        648,
+        668
+      ],
+      "at": [
+        -86.9,
+        -0.0,
+        6.95
+      ],
+      "what": "ring 2, ground arch crown, bay 40"
+    },
+    {
+      "px": [
+        737,
+        664
+      ],
+      "at": [
+        -86.58,
+        -6.01,
+        6.95
+      ],
+      "what": "ring 2, ground arch crown, bay 41"
+    },
+    {
+      "px": [
+        640,
+        471
+      ],
+      "at": [
+        -86.9,
+        -0.0,
+        19.1
+      ],
+      "what": "ring 2, second storey arch crown, bay 40"
+    },
+    {
+      "px": [
+        863,
+        468
+      ],
+      "at": [
+        -79.38,
+        -10.65,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 42"
+    },
+    {
+      "px": [
+        950,
+        466
+      ],
+      "at": [
+        -78.0,
+        -15.86,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 43"
+    },
+    {
+      "px": [
+        1042,
+        454
+      ],
+      "at": [
+        -76.09,
+        -20.94,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 44"
+    },
+    {
+      "px": [
+        1132,
+        450
+      ],
+      "at": [
+        -73.67,
+        -25.86,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 45"
+    },
+    {
+      "px": [
+        962,
+        657
+      ],
+      "at": [
+        -78.0,
+        -15.86,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 43"
+    },
+    {
+      "px": [
+        1047,
+        656
+      ],
+      "at": [
+        -76.09,
+        -20.94,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 44"
+    },
+    {
+      "px": [
+        1140,
+        655
+      ],
+      "at": [
+        -73.67,
+        -25.86,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 45"
+    }
+  ],
+  "year": 1846
+}

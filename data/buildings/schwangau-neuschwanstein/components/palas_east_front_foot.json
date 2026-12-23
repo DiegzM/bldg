@@ -1,0 +1,38 @@
+{
+  "id": "palas_east_front_foot",
+  "name": "Palas, court front: foot of the wall",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        0,
+        -8.35
+      ],
+      [
+        0,
+        7.1
+      ]
+    ],
+    "closed": false,
+    "z0": -9,
+    "z1": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

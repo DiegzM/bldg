@@ -1,0 +1,43 @@
+{
+  "id": "front_props",
+  "url": "https://commons.wikimedia.org/wiki/File:Todaiji_1st_restore.jpg",
+  "title": "Front with props under the eaves: photo before the Meiji repair",
+  "kind": "photo",
+  "note": "Straight-on view from the path. Round gable roof bare, no gold ridge ends, four tall posts prop the corners of both eaves. The page dates it 1913, but the props show it is from before the repair ended.",
+  "date": "before 1913",
+  "date_basis": "page says 1913; the props under the eaves went when the roof was repaired, 1906 to 1913",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2b6e38b5eaed9b7072d5e1f467c801efc9f9bafb5d3447962b0dfdc932398ac7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.6875,
+    "lon": 135.8398,
+    "heading_deg": 0,
+    "shows": "south front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -1.006,
+        -135.875,
+        0.956
+      ],
+      "look": [
+        1.699,
+        -24.927,
+        18.088
+      ],
+      "fov": 33.385,
+      "size_px": [
+        1000,
+        687
+      ],
+      "residual_px": 3.2,
+      "quality": "rough"
+    }
+  }
+}

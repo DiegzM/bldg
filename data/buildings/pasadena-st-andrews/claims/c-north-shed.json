@@ -1,0 +1,16 @@
+{
+  "id": "c-north-shed",
+  "attribute": "north.shed",
+  "value": "low lean-to with two doors",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "lidar_2016",
+    "maitai_piazza_2016"
+  ],
+  "locator": null,
+  "method": "outline and heights from the laser scan; its date is not known",
+  "derived_from": [],
+  "note": ""
+}

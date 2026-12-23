@@ -1,0 +1,117 @@
+{
+  "id": "lantern-east-wall",
+  "name": "Waiting room: east wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      99.0,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 41.0,
+    "t": 2.0,
+    "inside": "+#d6c29c",
+    "reveal": "+#d6c29c",
+    "top": [
+      [
+        0,
+        40.85
+      ],
+      [
+        9.0,
+        40.85
+      ],
+      [
+        22.5,
+        45.55
+      ],
+      [
+        36.0,
+        40.85
+      ],
+      [
+        49.5,
+        45.55
+      ],
+      [
+        63.0,
+        40.85
+      ],
+      [
+        63.1,
+        40.85
+      ],
+      [
+        76.6,
+        45.55
+      ],
+      [
+        90.1,
+        40.85
+      ],
+      [
+        99.0,
+        40.85
+      ]
+    ],
+    "openings": [
+      {
+        "at": 22.5,
+        "w": 21.0,
+        "sill": 25.46,
+        "head": 35.96,
+        "top": "half"
+      },
+      {
+        "at": 49.5,
+        "w": 21.0,
+        "sill": 25.46,
+        "head": 35.96,
+        "top": "half"
+      },
+      {
+        "at": 76.6,
+        "w": 21.0,
+        "sill": 25.46,
+        "head": 35.96,
+        "top": "half"
+      },
+      {
+        "at": 49.5,
+        "w": 12.1,
+        "sill": -5.06,
+        "head": 16.95,
+        "top": "round"
+      }
+    ]
+  },
+  "position": [
+    133.4,
+    14.3,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-lantern",
+    "c-waiting-arches",
+    "c-lunettes",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

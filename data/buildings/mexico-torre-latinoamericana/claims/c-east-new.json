@@ -1,0 +1,17 @@
+{
+  "id": "c-east-new",
+  "attribute": "east_side.form",
+  "value": "same windows as the other sides, over glass doors to the courtyard",
+  "level": "documented",
+  "valid_from": 2003,
+  "valid_to": null,
+  "sources": [
+    "commons_east_aerial_2016",
+    "commons_courtyard_2010",
+    "commons_madero_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

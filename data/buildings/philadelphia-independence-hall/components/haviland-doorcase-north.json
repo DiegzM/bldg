@@ -1,0 +1,37 @@
+{
+ "id": "haviland-doorcase-north",
+ "name": "Frame of the north east door, 1831",
+ "generator": "ihall_doorcase",
+ "params": {
+  "a": [
+   31.43,
+   12.95
+  ],
+  "b": [
+   31.43,
+   0.66
+  ],
+  "at": 0.81,
+  "w": 1.0,
+  "z0": 0.79,
+  "h": 2.12,
+  "out": 0.16,
+  "pilaster": 0.12,
+  "entab": 0.24,
+  "pediment": 0.36
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1831,
+ "valid_to": 1964,
+ "claims": [
+  "c-assembly-haviland",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

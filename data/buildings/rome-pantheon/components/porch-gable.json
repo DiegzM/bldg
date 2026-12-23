@@ -1,0 +1,37 @@
+{
+  "id": "porch-gable",
+  "name": "Front gable",
+  "generator": "panth_pediment",
+  "params": {
+    "width": 35.7,
+    "rise": 7.52,
+    "y": 47.96,
+    "z": 17.45,
+    "thickness": 1.0,
+    "cornice": [
+      1.15,
+      1.2
+    ],
+    "blocks": 1.2,
+    "recess": 0.3
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-porch-gable",
+    "c-finish-marble",
+    "c-color-white-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

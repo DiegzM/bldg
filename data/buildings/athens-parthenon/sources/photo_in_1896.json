@@ -1,0 +1,25 @@
+{
+  "id": "photo_in_1896",
+  "url": "https://commons.wikimedia.org/wiki/File:Fotografi_av_Parthenon_p%C3%A5_Akropolis_i_Aten_-_Hallwylska_museet_-_103039.tif",
+  "title": "Photo 1896: inside looking east",
+  "kind": "photo",
+  "note": "East colonnade from behind; two broken north columns at the left; floor.",
+  "date": "before 1896",
+  "date_basis": "museum date",
+  "author": "unknown",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9ec984291b10be4d7f85d448a3c4643d449e12e10576a37109c0610a46916b1e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9714,
+    "lon": 23.7266,
+    "heading_deg": 77,
+    "shows": "inside, looking east",
+    "approximate": true
+  }
+}

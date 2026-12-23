@@ -1,0 +1,54 @@
+{
+ "id": "screen-gold",
+ "name": "Gold railing round the grave (plain stand-in)",
+ "generator": "tajm_screen",
+ "params": {
+  "ap": 4.45,
+  "base": 0.25,
+  "panel": 1.55,
+  "band": 1.75,
+  "h": 2.1,
+  "post_top": 2.5,
+  "gate": {
+   "w": 1.75,
+   "h": 3.1,
+   "top": 3.6,
+   "arch_w": 1.35,
+   "arch": 2.6,
+   "shut": [
+    4
+   ]
+  },
+  "doors": [
+   0
+  ],
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#8a6420",
+   "flower": "#8a6420",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  },
+  "pierced": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1633,
+ "valid_to": 1643,
+ "claims": [
+  "c-screen-gold",
+  "c-screen",
+  "c-col-finial-gold"
+ ],
+ "color": {
+  "claim": "c-col-finial-gold"
+ }
+}

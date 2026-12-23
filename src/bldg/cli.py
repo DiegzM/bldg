@@ -28,7 +28,8 @@ COMMANDS = {
     "validate": "check the JSON against every rule; build needs this to pass",
     "check-links": "open every source link and record what is there",
     "build": "make the GLB and manifest.json in Blender (--timeline, or --date YEAR); fails if `check --overlaps` finds anything",
-    "check": "read the built model: --overlaps lists every pair of faces that would flicker (same plane or under 5 mm apart, facing the same way, different materials, standing in the same years), by part; --closed casts rays from every space (the interior walk area, each room) and lists where they reach the sky",
+    "check": "read the built model: --overlaps lists every pair of faces that would flicker (same plane or under 5 mm apart, facing the same way, different materials, standing in the same years), by part; --closed casts rays from every space (the interior walk area, each room) and lists where they reach the sky; --ground looks at every year for parts that float, walls that end above the ground and pits with no floor",
+    "landscape": "make the real ground around the building, bare earth within 100 km, for the viewer (needs location.elevation); reports how the height data lies under the walls and how much `ground` moved it; --list names the height data",
     "publish": "build what is out of date, assemble site/ and bucket/, and with --upload <rclone dest> send bucket/ there (--force, --public-url, --building)",
     "inspect": "full inspection of a photo: bldg inspect <file or url> saves it whole and in zoomed tiles, each with a labeled pixel grid, to read positions and measure from (--tiles, --grid, --crop x0,y0,x1,y1)",
     "shot": "a picture of the model as visitors see it (textures, light) from a photo's camera: --source <id>, or --at x,y,z --look x,y,z; --overlay <photo> lays it over the photo, cropped to the photo's frame (shifted and rolled cameras too); --quality low|medium|high (default high); needs Playwright",
@@ -78,6 +79,11 @@ def next_action(building_id):
     if manifest["warnings"]:
         return {"do": f"review the {len(manifest['warnings'])} warnings in out/{building_id}/manifest.json", "why": manifest["warnings"][0]["message"],
                 "playbook": "playbooks/add-building.md (Review)"}
+    if (d["building"].get("location") or {}).get("elevation"):
+        from . import landscape
+        if not landscape.is_current(building_id, d):
+            return {"do": "bldg landscape, then bldg check --ground", "why": "the ground around the building is not made yet, or the place, the ground or the model changed since",
+                    "playbook": "playbooks/add-building.md (step 7: the ground around it)"}
     if not list((data.data_dir(building_id) / "reports").glob("run-*.md")):
         return {"do": f"bldg render, look at the images, write data/buildings/{building_id}/reports/run-1.md", "why": "no run report yet",
                 "playbook": "playbooks/add-building.md (Review)"}
@@ -115,7 +121,7 @@ def describe(args, building_id):
             ("components/<id>.json", "one building part per file, with valid_from / valid_to"))},
         "levels": data.LEVELS,
         "schema": {"version": data.SCHEMA_VERSION, **{name: {f: ("required: " if req else "optional: ") + what for f, (req, what) in table.items()}
-                                                      for name, table in (("building.json", data.BUILDING_FIELDS), ("location", data.LOCATION_FIELDS), ("sources", data.SOURCE_FIELDS),
+                                                      for name, table in (("building.json", data.BUILDING_FIELDS), ("location", data.LOCATION_FIELDS), ("location.elevation", data.ELEVATION_FIELDS), ("ground", data.GROUND_FIELDS), ("landscape", data.LANDSCAPE_FIELDS), ("sources", data.SOURCE_FIELDS),
                                                                           ("claims", data.CLAIM_FIELDS), ("components", data.COMPONENT_FIELDS))}},
         "generators": {n: {"kind": g["kind"], "does": g["does"], "params": {p: g["defaults"].get(p, "required") for p in g["params"]}} for n, g in GENERATORS.items()},
         "surfaces": list(SURFACES),
@@ -266,7 +272,8 @@ def weight_warning(glb, limit_mb=HEAVY_MB):
 
 
 CLOSED_FIX = ("the inside must be closed above: a roof or ceiling meets every wall top, a lower roof meets the wall it leans on, no slot is left "
-              "between parts. Look up from `seen_from` along `looking` (bldg shot --at <seen_from> --look <at> --inside), then close the gap at `at`")
+              "between parts. Look up from `seen_from` along `looking` (bldg shot --at <seen_from> --look <at> --inside), then close the gap at `at`. "
+              "If a source shows it really stood without a roof, say so in `interior.roofless` (docs/data-model.md)")
 
 
 def openings(building_id, glb):
@@ -276,8 +283,8 @@ def openings(building_id, glb):
 
 
 def check(args, building_id):
-    if not (args.overlaps or args.closed):
-        raise BldgError("say what to check", "bldg check --overlaps, or bldg check --closed")
+    if not (args.overlaps or args.closed or args.ground):
+        raise BldgError("say what to check", "bldg check --overlaps, --closed or --ground")
     glb = data.out_dir(building_id) / "timeline.glb"
     if not glb.exists():
         raise BldgError(f"{building_id} is not built yet", "bldg build --timeline")
@@ -294,7 +301,31 @@ def check(args, building_id):
         report.update(openings=found, tested=stats)
         if found:
             report.update(fix_closed=CLOSED_FIX, how_to_read_closed="space: where the rays started; at: about where the opening is (model meters), extent: the box round it; rays: how many found it; years: from which years it is open")
+    if args.ground:
+        from . import landscape
+        found, stats = landscape.check(building_id)
+        bad = [f for f in found if not f["what"].startswith("lid")]
+        ok = ok and not bad and stats["current"]
+        report.update(ground=found[:SHOWN], ground_count=len(found), ground_tested=stats)
+        if found or not stats["current"]:
+            report.update(fix_ground=GROUND_FIX)
     return {"ok": ok, **report, "next": next_action(building_id) if ok else "fix each finding, build, and check again"}
+
+
+GROUND_FIX = ("first make sure location.elevation and the pin are right (bldg landscape prints how nature lies under the walls); then give the ground its shape there with a `ground` "
+              "record (docs/data-model.md, The ground around it), run bldg landscape and check again. A part that really hung in the air needs what carried it. A lid is only "
+              "a note: give the pit a floor if it had one. If `current` is false, run bldg landscape first")
+
+
+def cmd_landscape(args, building_id):
+    from . import landscape
+    if args.list:
+        return {"height_data": landscape.PROVIDERS, "by_country": landscape.BY_COUNTRY, "elsewhere": "gedtm30, then glo30 for gaps", "next": "bldg landscape --building <id>"}
+    building_id = data.resolve(building_id)
+    data.require_validated(building_id)
+    report = landscape.make(building_id, scratch(building_id, "heights"), lambda text: print(text, file=sys.stderr, flush=True))
+    data.write_bundle(building_id)  # the viewer reads the height and the place from out/<id>/data.json
+    return {"ok": True, **report, "next": f"bldg check --ground --building {building_id}, then look: bldg shot from low, high, near and far, in several years"}
 
 
 def write_index():
@@ -348,8 +379,9 @@ def make_site(public_url=None):
     ids = [b for b in data.buildings() if (data.out_dir(b) / "timeline.glb").exists()]
     for b in ids:
         (bucket / b).mkdir(parents=True)
-        for name in ("data.json", "manifest.json", "timeline.glb"):
-            shutil.copy2(data.out_dir(b) / name, bucket / b / name)
+        for name in ("data.json", "manifest.json", "timeline.glb", "landscape.glb"):
+            if name != "landscape.glb" or (data.out_dir(b) / name).exists():  # a building without an elevation has none
+                shutil.copy2(data.out_dir(b) / name, bucket / b / name)
         (site / "data/buildings" / b).mkdir(parents=True)
         for name in ("building.json", "cover.jpg"):
             if (data.data_dir(b) / name).exists():
@@ -392,11 +424,22 @@ def publish(args, building_id):
         built = build(SimpleNamespace(date=None), b)
         if not built.get("ok", True):
             raise BldgError(f"{b}: {built['error']}", f"run `bldg check --overlaps --building {b}` and fix each pair, then publish again")
+    ground, no_ground = [], []
+    for b in ids:  # the landscape: made again when the place, the ground or the model changed; an old one still shows
+        d = data.load(b)
+        if (d["building"].get("location") or {}).get("elevation"):
+            from . import landscape
+            if args.force or not landscape.is_current(b, d):
+                try:
+                    cmd_landscape(SimpleNamespace(list=False), b)
+                    ground.append(b)
+                except (BldgError, ImportError) as e:
+                    no_ground.append(f"{b}: {getattr(e, 'message', e)}")
     on_site = make_site(public_url)
     done = bool(destination) and not args.no_upload
     if done:
         upload(destination)
-    return {"ok": True, "built": stale, "up_to_date": [b for b in ids if b not in stale], "site": f"site/ and bucket/ ({len(on_site)} buildings)",
+    return {"ok": True, "built": stale, "up_to_date": [b for b in ids if b not in stale], "landscapes": ground, **({"landscapes_not_made": no_ground} if no_ground else {}), "site": f"site/ and bucket/ ({len(on_site)} buildings)",
             "uploaded_to": destination if done else None,
             "next": ("upload done: put site/ on any static host (it holds no models when --public-url is set)" if done else
                      "look at it with `python3 -m http.server -d site 8000`, then add `--upload <rclone remote>:<bucket>` to send bucket/ to your bucket")}
@@ -430,7 +473,8 @@ def fetch_image(src, building_id):
         except OSError as e:
             raise BldgError(str(e), "give a public http(s) link or a file path")
         name = re.sub(r"[^A-Za-z0-9_.-]+", "_", urllib.parse.urlparse(src).path.rsplit("/", 1)[-1] or "image")
-        keep = scratch(building_id, "photos") / name
+        # the short code from the whole link keeps apart two photos whose links end alike (".../default.jpg")
+        keep = scratch(building_id, "photos") / f"{hashlib.sha256(src.encode()).hexdigest()[:8]}-{name[-100:]}"
         if not keep.exists():
             req = urllib.request.Request(src, headers={"User-Agent": "bldg-inspect/1"})
             with urllib.request.build_opener(links._PublicRedirects).open(req, timeout=60) as r:
@@ -550,7 +594,7 @@ def shot(args, building_id):
         job = shots.job_for(model, path, out_height=height, size=size, inside=bool(inside), year=year)
         if not job["warp"]:
             job["width"] = round(height * photo.width / photo.height) if photo is not None else args.width
-    errors, warnings = shots.render(building_id, [job], args.quality)
+    errors, warnings = shots.render(building_id, [job], args.quality, land=not (photo is not None or args.no_land))  # over a photo, the landscape would hide what differs
     path = shots.finish(job)
     compare = None
     if photo is not None:  # the photo and the shot side by side, and the shot laid over the photo at half strength
@@ -660,7 +704,7 @@ def fit_camera(args, building_id):
             shot_path = None
             if not args.no_render and glb.exists():
                 job = shots.job_for(model, folder / f"{args.source}-model.png", out_height=min(1000, pairs["size"][1]), inside=is_inside(src), year=year)
-                shots.render(building_id, [job], args.quality)
+                shots.render(building_id, [job], args.quality, land=False)
                 shot_path = shots.finish(job)
                 files.append(str(shot_path))
             files.append(str(shots.mark_fit(photo, pairs, result, folder / f"{args.source}-fit.jpg", shot_path)))
@@ -785,7 +829,7 @@ def overlays(args, building_id):
         jobs.append((src, model, photo, job))
     if not jobs:
         return {"ok": True, "rendered": [], "skipped": skipped, "next": "fit cameras first (bldg fit-camera <source>): good and rough ones are drawn, failed and hand-set ones only with --source"}
-    errors, warnings = shots.render(building_id, [j for *_, j in jobs], args.quality)
+    errors, warnings = shots.render(building_id, [j for *_, j in jobs], args.quality, land=False)
     entries, done = [], []
     for src, model, photo, job in jobs:
         shot_path = shots.finish(job)
@@ -870,6 +914,7 @@ def main(argv=None):
             p.add_argument("--width", type=int, default=1600)
             p.add_argument("--height", type=int, help="picture height in pixels (default 1000; 900 when it matches a photo)")
             p.add_argument("--fov", type=float, help="vertical field of view in degrees, to match the photo's lens (default: the viewer's 32)")
+            p.add_argument("--no-land", action="store_true", help="without the landscape, on the plain floor (always so with --overlay)")
             p.add_argument("--overlay", help="a photo file or link: also save the photo and the shot side by side and laid over each other, in the scratch folder")
             p.add_argument("--quality", choices=["low", "medium", "high"], default="high", help="the viewer's picture quality (default high, as visitors on a computer see it)")
         if name == "fit-camera":
@@ -908,6 +953,9 @@ def main(argv=None):
         if name == "check":
             p.add_argument("--overlaps", action="store_true", help="faces that would flicker (z-fighting): coplanar or under 5 mm apart, different materials")
             p.add_argument("--closed", action="store_true", help="openings to the sky: rays from each space that climb and hit nothing")
+            p.add_argument("--ground", action="store_true", help="floating parts, hanging walls and pits without a floor, in every year something changes")
+        if name == "landscape":
+            p.add_argument("--list", action="store_true", help="name the height data and where each is used")
         if name == "serve":
             p.add_argument("--port", type=int, default=8000)
         if name == "publish":
@@ -917,7 +965,7 @@ def main(argv=None):
             p.add_argument("--public-url", metavar="URL", help="where visitors fetch out/ from, such as the bucket's public address (or set BLDG_PUBLIC_URL)")
     args = parser.parse_args(argv)
     runs = {"describe": describe, "next": cmd_next, "validate": cmd_validate, "check-links": check_links,
-            "build": build, "check": check, "publish": publish, "render": render, "serve": serve, "shot": shot, "inspect": inspect,
+            "build": build, "check": check, "landscape": cmd_landscape, "publish": publish, "render": render, "serve": serve, "shot": shot, "inspect": inspect,
             "fit-camera": fit_camera, "vp": cmd_vp, "solve": solve_photos, "overlays": overlays}
     try:
         if args.command == "new":
@@ -925,7 +973,7 @@ def main(argv=None):
         elif args.command == "kit":
             result = kit(args)
         else:  # serve and publish can work on all the buildings, everything else works on one
-            result = runs[args.command](args, None if args.command in ("serve", "publish", "inspect", "vp") and not args.building else data.resolve(args.building))
+            result = runs[args.command](args, None if (args.command in ("serve", "publish", "inspect", "vp") or getattr(args, "list", False)) and not args.building else data.resolve(args.building))
     except BldgError as e:
         show({"error": e.message, "fix": e.fix})
         sys.exit(1)

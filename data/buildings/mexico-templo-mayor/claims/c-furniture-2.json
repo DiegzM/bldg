@@ -1,0 +1,18 @@
+{
+  "id": "c-furniture-2",
+  "attribute": "stage 2.chacmool and sacrificial stone",
+  "value": "chacmool 1.20 m long, 2.32 m from the top step; stone 0.50 m high, 2.31 m from it",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "mxdesc_etapas",
+    "stage2_2015",
+    "chacmool_2015"
+  ],
+  "locator": "section on Stage II",
+  "method": null,
+  "derived_from": [],
+  "note": "Plain stand-ins. Two photos solved together put the chacmool at x 3.7, y 6.2, give or take 0.3 m, which agrees with the published distance."
+}

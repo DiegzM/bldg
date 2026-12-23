@@ -1,0 +1,25 @@
+{
+  "id": "commons_front_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Latino_Americana_Building,_Mexico_City.JPG",
+  "title": "Commons: the tower in July 2015",
+  "kind": "photo",
+  "note": "White on blue LATINO panel in place on part of the name board.",
+  "date": "2015-07-16",
+  "date_basis": "date taken, on the file page",
+  "author": "Veethika",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "97f21a8ec9b3acdf0578a01b440c308232195675fa74bfb9b407046a30d5f5fe",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434551,
+    "lon": -99.141246,
+    "heading_deg": 137,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

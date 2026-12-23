@@ -1,0 +1,16 @@
+{
+  "id": "c-tile-rows",
+  "attribute": "roof.tiles",
+  "value": "rows of round tiles 0.58 m apart, about 30 rows along the ridge",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_props"
+  ],
+  "locator": null,
+  "method": "rows counted along the 17.3 m ridge in both photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,45 @@
+{
+ "id": "roof-bow",
+ "name": "Small roof over the bow",
+ "generator": "wh_shell",
+ "params": {
+  "center": [
+   25.62,
+   2.0
+  ],
+  "rx": 3.4,
+  "ry": 3.4,
+  "rings": [
+   [
+    1,
+    16.61
+   ],
+   [
+    1,
+    16.75
+   ],
+   [
+    0.02,
+    18.4
+   ]
+  ],
+  "turn0": 180,
+  "turn1": 360,
+  "sides": 14
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-roof-old",
+  "c-south-bays",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "h3-rainbow-beams",
+  "name": "The two great bowed beams",
+  "generator": "ndj_beams",
+  "params": {
+    "items": [
+      {
+        "a": [
+          -4.455,
+          -11.58
+        ],
+        "b": [
+          -4.455,
+          11.58
+        ],
+        "z": 26.6,
+        "w": 0.95,
+        "h": 1.0,
+        "rise": 0.55
+      },
+      {
+        "a": [
+          4.455,
+          -11.58
+        ],
+        "b": [
+          4.455,
+          11.58
+        ],
+        "z": 26.6,
+        "w": 0.95,
+        "h": 1.0,
+        "rise": 0.55
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-truss",
+    "c-finish-wood",
+    "c-color-beams-inside"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-beams-inside"
+  }
+}

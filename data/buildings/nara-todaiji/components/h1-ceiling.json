@@ -1,0 +1,38 @@
+{
+  "id": "h1-ceiling",
+  "name": "Coffered ceiling",
+  "generator": "ndj_ceiling",
+  "params": {
+    "x0": -36.15,
+    "y0": -18.33,
+    "x1": 36.15,
+    "y1": 18.33,
+    "z": 28.6,
+    "cell": 2.05,
+    "bar": [
+      0.2,
+      0.22
+    ],
+    "tone": "#c9c8c0"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-inside-1",
+    "c-look-1",
+    "c-color-plaster",
+    "c-finish-wood",
+    "c-color-vermilion"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

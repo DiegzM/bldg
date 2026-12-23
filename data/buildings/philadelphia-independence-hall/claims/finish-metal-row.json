@@ -1,0 +1,15 @@
+{
+  "id": "finish-metal-row",
+  "attribute": "finish.mills_roof",
+  "value": "standing-seam-metal",
+  "valid_from": 1813,
+  "valid_to": 1896,
+  "level": "documented",
+  "sources": [
+    "stereo_1896"
+  ],
+  "locator": "seams visible on the row's roof",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

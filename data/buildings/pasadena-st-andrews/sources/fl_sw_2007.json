@@ -1,0 +1,44 @@
+{
+  "id": "fl_sw_2007",
+  "url": "https://www.flickr.com/photos/hermanau/397204529/",
+  "title": "Flickr 2007: from the south-west",
+  "kind": "photo",
+  "note": "Shows the neighbor building that hides the foot of the apse and the pale round flue without today's metal cap.",
+  "date": "2007-02-20",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "hermanau",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "18d46d85bdc2521c0831112d0cb443077f21a452fcb8e07a943c71d120da1da7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150296,
+    "lon": -118.150212,
+    "heading_deg": 64,
+    "shows": "west end, south side, tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -43.861,
+        -23.902,
+        0.3
+      ],
+      "look": [
+        19.019,
+        21.182,
+        25.168
+      ],
+      "fov": 48.351,
+      "size_px": [
+        800,
+        532
+      ],
+      "residual_px": 4.6,
+      "quality": "rough"
+    }
+  }
+}

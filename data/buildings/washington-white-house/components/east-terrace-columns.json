@@ -1,0 +1,68 @@
+{
+ "id": "east-terrace-columns",
+ "name": "East terrace, Tuscan columns",
+ "generator": "wh_columns",
+ "params": {
+  "at": [
+   [
+    63.6,
+    4.6
+   ],
+   [
+    66.58,
+    4.6
+   ],
+   [
+    69.56,
+    4.6
+   ],
+   [
+    72.54,
+    4.6
+   ],
+   [
+    75.52,
+    4.6
+   ],
+   [
+    78.5,
+    4.6
+   ],
+   [
+    81.48,
+    4.6
+   ],
+   [
+    84.46,
+    4.6
+   ],
+   [
+    87.44,
+    4.6
+   ],
+   [
+    90.42,
+    4.6
+   ]
+  ],
+  "z0": 0.05,
+  "z1": 3.11,
+  "radius": 0.225,
+  "order": "tuscan",
+  "sides": 10
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-terrace-1902",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

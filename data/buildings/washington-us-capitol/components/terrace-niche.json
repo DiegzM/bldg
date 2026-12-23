@@ -1,0 +1,54 @@
+{
+  "id": "terrace-niche",
+  "name": "Half-round wall in the front of the lower platform",
+  "generator": "uscap_rings",
+  "params": {
+    "at": [
+      -91,
+      0
+    ],
+    "a0": -90,
+    "a1": 90,
+    "n": 40,
+    "items": [
+      {
+        "line": [
+          [
+            11.6,
+            -7.388000000000001
+          ],
+          [
+            10.8,
+            -7.388000000000001
+          ],
+          [
+            10.8,
+            -7.7
+          ],
+          [
+            11.0,
+            -7.75
+          ],
+          [
+            11.0,
+            -15.8
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "claims": [
+    "c-terraces",
+    "c-terrace-levels",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

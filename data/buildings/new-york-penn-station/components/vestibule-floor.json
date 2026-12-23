@@ -1,0 +1,40 @@
+{
+  "id": "vestibule-floor",
+  "name": "Vestibule floor",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        217.6,
+        53.7,
+        -0.9,
+        238.9,
+        73.9,
+        0.02
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-levels",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-floor",
+    "c-color-floor"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-floor"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  },
+  "note": ""
+}

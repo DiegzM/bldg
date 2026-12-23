@@ -1,0 +1,25 @@
+{
+  "id": "fl_mural_2010",
+  "url": "https://www.flickr.com/photos/dougsanto/4278270521/",
+  "title": "Flickr 2010: apse painting",
+  "kind": "photo",
+  "note": "Apse painting and the painted wall above it.",
+  "date": "2010-01-12",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Doug Santo",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "c82ef00c2731ef9f95b43b12f53b90a03d48cd5e739b4ac430dc8e0bbf89c0d2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149399,
+    "heading_deg": 270,
+    "shows": "inside, apse",
+    "approximate": true
+  }
+}

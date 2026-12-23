@@ -1,0 +1,15 @@
+{
+  "id": "c-gone-middle",
+  "attribute": "waiting_room.gone",
+  "value": "walls stripped in 1965, steel cut up from December 1965",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "hatos"
+  ],
+  "locator": "folders 4 to 7",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

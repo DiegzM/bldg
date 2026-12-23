@@ -1,0 +1,18 @@
+{
+  "id": "c-buddha-ruin",
+  "attribute": "buddha.ruined",
+  "value": "after each fire the body stood without its head",
+  "valid_from": 1181,
+  "valid_to": 1570,
+  "level": "inferred",
+  "sources": [
+    "temple_history",
+    "wiki_buddha"
+  ],
+  "locator": null,
+  "method": "the texts say the head was lost and the body partly melted; drawn whole to the shoulders",
+  "derived_from": [
+    "c-buddha-years"
+  ],
+  "note": ""
+}

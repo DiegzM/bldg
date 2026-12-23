@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-limestone",
+  "attribute": "podium.finish",
+  "value": "stone",
+  "level": "documented",
+  "valid_from": -490,
+  "valid_to": null,
+  "sources": [
+    "dooge_1909"
+  ],
+  "locator": "p. 87, Peiraic limestone",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

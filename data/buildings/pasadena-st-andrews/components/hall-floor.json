@@ -1,0 +1,39 @@
+{
+  "id": "hall-floor",
+  "name": "Floor of the entrance hall",
+  "generator": "slabs",
+  "params": {
+    "items": [
+      {
+        "box": [
+          44.62,
+          0.01,
+          49.8,
+          14.8
+        ],
+        "z": [
+          1.0,
+          1.395
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-hall-painted",
+    "c-finish-marble",
+    "c-color-stone"
+  ]
+}

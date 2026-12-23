@@ -1,0 +1,50 @@
+{
+  "id": "all-saints-painting",
+  "name": "Queen of All the Saints, painted end wall",
+  "generator": "painted_panel",
+  "params": {
+    "items": [
+      {
+        "a": [
+          21.0,
+          24.54
+        ],
+        "b": [
+          24.7,
+          24.54
+        ],
+        "z": [
+          2.5,
+          6.7
+        ],
+        "colors": [
+          "#8a6a3a",
+          "#c9a35a",
+          "#5f7f98"
+        ],
+        "arch": true,
+        "figures": true,
+        "count": 8,
+        "frame": 0.12
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-all-saints",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

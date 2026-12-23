@@ -1,0 +1,226 @@
+{
+  "unknowns": {
+    "top": {
+      "start": 10.6,
+      "min": 7,
+      "max": 14
+    },
+    "terrace": {
+      "start": -0.5,
+      "min": -3,
+      "max": 1
+    },
+    "sill": {
+      "start": 0,
+      "near": [
+        0,
+        0.3
+      ],
+      "what": "doors open on the hall floor"
+    },
+    "lintel": {
+      "start": 3,
+      "min": 2,
+      "max": 6
+    },
+    "lintelS": {
+      "start": 3,
+      "min": 2,
+      "max": 6
+    }
+  },
+  "points": {
+    "buttress 53 north ledge": [
+      89.8,
+      -52.3,
+      "top"
+    ],
+    "buttress 53 south ledge": [
+      89.8,
+      -54.7,
+      "top"
+    ],
+    "buttress 53 north foot": [
+      89.8,
+      -52.3,
+      "terrace"
+    ],
+    "buttress 66 north ledge": [
+      89.8,
+      -65.5,
+      "top"
+    ],
+    "buttress 66 north foot": [
+      89.8,
+      -65.5,
+      "terrace"
+    ],
+    "buttress 80 north ledge": [
+      89.8,
+      -78.8,
+      "top"
+    ],
+    "buttress 93 north ledge": [
+      89.8,
+      -91.89999999999999,
+      "top"
+    ],
+    "buttress 93 south ledge": [
+      89.8,
+      -94.3,
+      "top"
+    ],
+    "buttress 106 north ledge": [
+      89.8,
+      -105.5,
+      "top"
+    ],
+    "buttress 106 south ledge": [
+      89.8,
+      -107.9,
+      "top"
+    ],
+    "buttress 114 north ledge": [
+      89.8,
+      -113.0,
+      "top"
+    ],
+    "Nicolas sill": [
+      88.2,
+      -46.8,
+      "sill"
+    ],
+    "Nicolas lintel": [
+      88.2,
+      -46.8,
+      "lintel"
+    ],
+    "Concepcion sill": [
+      88.2,
+      -60.2,
+      "sill"
+    ],
+    "Concepcion lintel": [
+      88.2,
+      -60.2,
+      "lintel"
+    ],
+    "Sagrario sill": [
+      88.2,
+      -86.7,
+      "sill"
+    ],
+    "Sagrario lintel": [
+      88.2,
+      -86.7,
+      "lintelS"
+    ],
+    "Jerusalen lintel": [
+      88.2,
+      -100.1,
+      "lintelS"
+    ]
+  },
+  "photos": {
+    "east_b": {
+      "size_px": [
+        1280,
+        960
+      ],
+      "fov": [
+        55,
+        59
+      ],
+      "min_z": -6,
+      "px": {
+        "buttress 53 north ledge": [
+          562,
+          150
+        ],
+        "buttress 53 south ledge": [
+          512,
+          182
+        ],
+        "buttress 53 north foot": [
+          553,
+          752
+        ],
+        "buttress 66 north ledge": [
+          337,
+          330
+        ],
+        "buttress 66 north foot": [
+          312,
+          724
+        ],
+        "buttress 80 north ledge": [
+          229,
+          426
+        ],
+        "Nicolas sill": [
+          852,
+          727
+        ],
+        "Nicolas lintel": [
+          845,
+          478
+        ],
+        "Concepcion sill": [
+          440,
+          710
+        ],
+        "Concepcion lintel": [
+          440,
+          568
+        ]
+      }
+    },
+    "east_a": {
+      "size_px": [
+        1024,
+        686
+      ],
+      "fov": [
+        46.5,
+        50
+      ],
+      "min_z": -6,
+      "px": {
+        "buttress 93 north ledge": [
+          396,
+          104
+        ],
+        "buttress 93 south ledge": [
+          348.5,
+          135
+        ],
+        "buttress 106 north ledge": [
+          196,
+          261
+        ],
+        "buttress 106 south ledge": [
+          174,
+          277
+        ],
+        "buttress 114 north ledge": [
+          137.5,
+          304
+        ],
+        "Sagrario sill": [
+          607.5,
+          577.5
+        ],
+        "Sagrario lintel": [
+          606,
+          362
+        ],
+        "Jerusalen lintel": [
+          280,
+          455
+        ]
+      }
+    }
+  },
+  "check": [],
+  "note": "Places along the wall from the map; lenses held at what the cameras wrote in the files (about 24 and 27 mm equivalent)."
+}

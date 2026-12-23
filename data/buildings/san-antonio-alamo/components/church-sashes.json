@@ -1,0 +1,326 @@
+{
+  "id": "church-sashes",
+  "name": "The Army's windows and north door",
+  "generator": "ala_sashes",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0.96,
+          4.38
+        ],
+        "b": [
+          17.25,
+          4.38
+        ],
+        "t": 1.27,
+        "openings": [
+          {
+            "at": 10.485,
+            "w": 1.2,
+            "sill": 1.15,
+            "head": 2.85,
+            "splay": 0.25,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          },
+          {
+            "at": 10.485,
+            "w": 1.2,
+            "sill": 4.55,
+            "head": 6.2,
+            "splay": 0.25,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          },
+          {
+            "at": 14.44,
+            "w": 0.95,
+            "sill": 5.65,
+            "head": 6.0,
+            "splay": 0.15,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              1
+            ],
+            "set": 0.15,
+            "lintel": 1
+          }
+        ]
+      },
+      {
+        "a": [
+          17.62,
+          22.0
+        ],
+        "b": [
+          5.04,
+          22.92
+        ],
+        "t": 0.58,
+        "openings": [
+          {
+            "at": 1.35,
+            "w": 1.3,
+            "sill": 2.6,
+            "head": 4.0,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          },
+          {
+            "at": 3.75,
+            "w": 1.0,
+            "sill": 2.6,
+            "head": 4.0,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          },
+          {
+            "at": 8.85,
+            "w": 1.05,
+            "sill": 5.4,
+            "head": 6.2,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              1
+            ],
+            "set": 0.15,
+            "lintel": 1
+          }
+        ]
+      },
+      {
+        "a": [
+          18.43,
+          0.82
+        ],
+        "b": [
+          27.43,
+          0.82
+        ],
+        "t": 1.15,
+        "openings": [
+          {
+            "at": 3.77,
+            "w": 1.2,
+            "sill": 1.15,
+            "head": 2.85,
+            "splay": 0.25,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          },
+          {
+            "at": 3.77,
+            "w": 1.2,
+            "sill": 4.55,
+            "head": 6.2,
+            "splay": 0.25,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          }
+        ]
+      },
+      {
+        "a": [
+          26.23,
+          4.36
+        ],
+        "b": [
+          32.21,
+          4.36
+        ],
+        "t": 1.25,
+        "openings": [
+          {
+            "at": 3.77,
+            "w": 0.95,
+            "sill": 5.65,
+            "head": 6.0,
+            "splay": 0.15,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              1
+            ],
+            "set": 0.15,
+            "lintel": 1
+          }
+        ]
+      },
+      {
+        "a": [
+          32.21,
+          5.6
+        ],
+        "b": [
+          32.21,
+          13.31
+        ],
+        "t": 1.26,
+        "openings": [
+          {
+            "at": 3.98,
+            "w": 1.2,
+            "sill": 1.15,
+            "head": 2.85,
+            "splay": 0.25,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          },
+          {
+            "at": 3.98,
+            "w": 1.2,
+            "sill": 4.55,
+            "head": 6.2,
+            "splay": 0.25,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          }
+        ]
+      },
+      {
+        "a": [
+          32.21,
+          14.55
+        ],
+        "b": [
+          26.23,
+          14.55
+        ],
+        "t": 1.25,
+        "openings": [
+          {
+            "at": 2.21,
+            "w": 0.95,
+            "sill": 5.65,
+            "head": 6.0,
+            "splay": 0.15,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              1
+            ],
+            "set": 0.15,
+            "lintel": 1
+          }
+        ]
+      },
+      {
+        "a": [
+          27.43,
+          18.0
+        ],
+        "b": [
+          18.43,
+          18.0
+        ],
+        "t": 1.15,
+        "openings": [
+          {
+            "at": 4.78,
+            "w": 1.4,
+            "sill": 0,
+            "head": 2.45,
+            "splay": 0.15,
+            "fill": "door",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          },
+          {
+            "at": 4.78,
+            "w": 1.2,
+            "sill": 4.3,
+            "head": 6.1,
+            "splay": 0.25,
+            "fill": "glass",
+            "rows": 5,
+            "panes": [
+              2,
+              4
+            ],
+            "set": 0.15,
+            "lintel": 1
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-army-windows",
+    "finish-wood",
+    "finish-walls",
+    "color-walls"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-old-dome",
+  "attribute": "dome.old",
+  "value": "Wooden dome covered with copper on an octagonal stone drum with sunk panels and stone steps; top about 44 m (145 ft) above the ground, crowned by a balustrade round the skylight",
+  "valid_from": 1824,
+  "valid_to": 1855,
+  "level": "documented",
+  "sources": [
+    "brown_old_complete",
+    "brown_bulfinch",
+    "allen_04",
+    "plumbe_1846"
+  ],
+  "locator": "plates 80 and 90; chapter 4, The Bulfinch Dome",
+  "method": "Profile measured in the 1846 photograph with its fitted camera: copper radius 15.2 m at z 27.7, 13.9 at 31.9, 11.6 at 36.2, 7.8 at 40.5, 5.6 at 41.8; rail top at 44.4.",
+  "derived_from": [],
+  "note": "Allen says 140 feet, Brown 145; the photographs solved together give 44.4 m to the rail."
+}

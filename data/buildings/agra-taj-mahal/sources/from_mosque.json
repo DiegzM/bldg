@@ -1,0 +1,43 @@
+{
+  "id": "from_mosque",
+  "url": "https://commons.wikimedia.org/wiki/File:A_view_of_Taj_Mahal_from_the_Mosque_adjacent.jpg",
+  "title": "View from the mosque arch: west face",
+  "kind": "photo",
+  "note": "West face straight on from inside the mosque; scaffold on the north-west chhatri",
+  "date": "2018-08-29",
+  "date_basis": "date given on the file page",
+  "author": "Ismail pengat",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.175,
+    "lon": 78.0408,
+    "heading_deg": 88,
+    "shows": "west face, three minarets",
+    "approximate": true,
+    "model": {
+      "at": [
+        -132.671,
+        16.516,
+        2.4
+      ],
+      "look": [
+        -26.346,
+        10.149,
+        50.397
+      ],
+      "fov": 54.985,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 3.9,
+      "quality": "good"
+    }
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "00a82ce712a09b86db531d5558e5a06b7ff6aacaae21754c570525a6a651c187",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

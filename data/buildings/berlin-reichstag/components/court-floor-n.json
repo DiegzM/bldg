@@ -1,0 +1,53 @@
+{
+ "id": "court-floor-n",
+ "name": "Court paving, north",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      -8.35,
+      -14.6
+     ],
+     [
+      8.35,
+      -14.6
+     ],
+     [
+      8.35,
+      14.6
+     ],
+     [
+      -8.35,
+      14.6
+     ]
+    ],
+    0.3,
+    1.05
+   ]
+  ]
+ },
+ "position": [
+  -33.65,
+  0.2,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-courts",
+  "c-built",
+  "c-finish-floor",
+  "c-color-floor"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-floor"
+ },
+ "color": {
+  "claim": "c-color-floor"
+ },
+ "note": ""
+}

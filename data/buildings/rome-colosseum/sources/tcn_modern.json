@@ -1,0 +1,15 @@
+{
+  "id": "tcn_modern",
+  "url": "https://the-colosseum.net/wp/en/modern-times/",
+  "title": "The-Colosseum.net: modern times",
+  "kind": "text",
+  "note": "Buttresses, excavations 1805 to 1940, seats of 1933, arena of 2000.",
+  "publisher": "the-colosseum.net",
+  "archive_url": null,
+  "sha256": "a03173df027d1a68bd2cb077f25d92a32b4eed4f655639b47be5d0d1733ec7b0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

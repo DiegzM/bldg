@@ -1,0 +1,17 @@
+{
+  "id": "c-frame",
+  "attribute": "frame.form",
+  "value": "riveted steel columns and beams",
+  "level": "documented",
+  "valid_from": 1950,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "zeevaert_1986",
+    "commons_steel_1951"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

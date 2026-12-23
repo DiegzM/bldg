@@ -1,0 +1,16 @@
+{
+  "id": "c-finial-old",
+  "attribute": "finial.first",
+  "value": "gold (or gold-plated) finial of 15 gaz",
+  "valid_from": 1643,
+  "valid_to": 1810,
+  "level": "documented",
+  "sources": [
+    "hodgson_1843",
+    "wp_taj"
+  ],
+  "locator": "p. 58; exterior section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

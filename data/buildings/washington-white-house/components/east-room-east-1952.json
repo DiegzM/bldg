@@ -1,0 +1,79 @@
+{
+ "id": "east-room-east-1952",
+ "name": "East Room, east side",
+ "generator": "wh_paneling",
+ "params": {
+  "a": [
+   50.15,
+   25.1
+  ],
+  "b": [
+   50.15,
+   1.0
+  ],
+  "z0": 3.878,
+  "z1": 9.55,
+  "dado": 0.86,
+  "entab": 0.7,
+  "crown": 0.4,
+  "teeth": 0.4,
+  "rail": 7.6,
+  "casing": 0.16,
+  "thick": 0.05,
+  "pilaster": [
+   0.4,
+   0.09
+  ],
+  "order": "corinthian",
+  "flutes": 4,
+  "openings": [
+   {
+    "at": 12.07,
+    "w": 1.62,
+    "sill": 3.87,
+    "head": 8.45
+   },
+   {
+    "at": 19.87,
+    "w": 2.1,
+    "sill": 3.87,
+    "head": 6.6,
+    "blank": true
+   },
+   {
+    "at": 4.4,
+    "w": 2.1,
+    "sill": 3.87,
+    "head": 6.6,
+    "blank": true
+   }
+  ],
+  "bays": [
+   0.35,
+   2.6,
+   6.1,
+   8.3,
+   10.2,
+   13.94,
+   15.8,
+   18.0,
+   21.5,
+   23.75
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1952,
+ "valid_to": null,
+ "claims": [
+  "c-state-floor-plan",
+  "c-east-room",
+  "c-color-east-room"
+ ],
+ "color": {
+  "claim": "c-color-east-room"
+ }
+}

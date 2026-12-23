@@ -1,0 +1,13 @@
+{
+  "id": "c-col-cloth",
+  "attribute": "color.cloth",
+  "value": "#e3d9c0",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Undyed linen or sail cloth.",
+  "derived_from": [],
+  "note": ""
+}

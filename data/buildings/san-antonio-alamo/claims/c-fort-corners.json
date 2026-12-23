@@ -1,0 +1,15 @@
+{
+  "id": "c-fort-corners",
+  "attribute": "fort.corner_guns",
+  "value": "raised gun platforms in the south-west and north-west corners",
+  "valid_from": 1835,
+  "valid_to": 1837,
+  "level": "documented",
+  "sources": [
+    "ivey_corners"
+  ],
+  "locator": "section Fortification",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

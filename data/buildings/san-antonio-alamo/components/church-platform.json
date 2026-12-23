@@ -1,0 +1,74 @@
+{
+  "id": "church-platform",
+  "name": "Gun platform at the altar end",
+  "generator": "ala_earth",
+  "params": {
+    "rings": [
+      {
+        "low": [
+          [
+            17.0,
+            5.62,
+            -0.2
+          ],
+          [
+            30.98,
+            5.62,
+            -0.2
+          ],
+          [
+            30.98,
+            13.34,
+            -0.2
+          ],
+          [
+            17.0,
+            13.34,
+            -0.2
+          ]
+        ],
+        "top": [
+          [
+            17.0,
+            5.62,
+            5.0
+          ],
+          [
+            30.98,
+            5.62,
+            5.0
+          ],
+          [
+            30.98,
+            13.34,
+            5.0
+          ],
+          [
+            17.0,
+            13.34,
+            5.0
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1835,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-earth"
+  },
+  "color": {
+    "claim": "color-earth"
+  },
+  "claims": [
+    "c-church-ramp",
+    "c-ramp-height",
+    "finish-earth",
+    "color-earth"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fl_rear_2009",
+  "url": "https://www.flickr.com/photos/karolfranks/3694228677/",
+  "title": "Flickr 2009: apse and tower from behind",
+  "kind": "photo",
+  "note": "Plain pale flue beside the west gable, round window with a cross grille, two small windows in the apse.",
+  "date": "2009-06-29",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Karol Franks",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "edce6db10490cab1fbfd9f93962c9288dacc8c36135d62d16168dba80b99cdbb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150629,
+    "lon": -118.150429,
+    "heading_deg": 90,
+    "shows": "west gable, apse, flue, tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -138.73,
+        35.147,
+        0.3
+      ],
+      "look": [
+        27.197,
+        4.663,
+        27.782
+      ],
+      "fov": 15.081,
+      "size_px": [
+        541,
+        799
+      ],
+      "residual_px": 5.1,
+      "quality": "rough"
+    }
+  }
+}

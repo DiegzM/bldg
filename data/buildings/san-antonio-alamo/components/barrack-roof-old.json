@@ -1,0 +1,36 @@
+{
+  "id": "barrack-roof-old",
+  "name": "Flat roof of the two-storey part",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.93,
+        1.09,
+        6.08,
+        5.23,
+        36.42,
+        6.28
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1756,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-earth"
+  },
+  "color": {
+    "claim": "color-adobe"
+  },
+  "claims": [
+    "c-convento-two-storey",
+    "finish-earth",
+    "color-adobe"
+  ]
+}

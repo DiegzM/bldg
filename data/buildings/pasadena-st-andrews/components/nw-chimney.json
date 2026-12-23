@@ -1,0 +1,68 @@
+{
+  "id": "nw-chimney",
+  "name": "Chimney of the north-west wing",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "box": [
+          7.12,
+          27.0,
+          0,
+          8.0,
+          28.1,
+          11.8
+        ]
+      },
+      {
+        "box": [
+          7.04,
+          26.92,
+          11.79,
+          8.08,
+          28.18,
+          12.0
+        ]
+      },
+      {
+        "box": [
+          6.96,
+          26.84,
+          11.99,
+          8.16,
+          28.26,
+          12.25
+        ]
+      },
+      {
+        "box": [
+          7.2,
+          27.1,
+          12.24,
+          7.9,
+          28.0,
+          12.55
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-nw-wing",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

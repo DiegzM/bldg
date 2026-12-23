@@ -1,0 +1,16 @@
+{
+  "id": "c-stairs",
+  "attribute": "stairs.outside",
+  "value": "stairs between the courts, to the Palas portal and to the Square Tower",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dop20",
+    "plan_gesamt"
+  ],
+  "locator": "drawn steps",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

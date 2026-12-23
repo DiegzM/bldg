@@ -1,0 +1,17 @@
+{
+  "id": "c-iron-dome",
+  "attribute": "dome.iron",
+  "value": "Cast-iron dome in stages: skirt, ring of 36 columns, windowed attic, ribbed shell, tholus and statue; about 87.6 to 88.8 m to the top",
+  "valid_from": 1856,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dome_section_1859",
+    "dome_scaffold",
+    "brown_extension"
+  ],
+  "locator": "written heights on the section; plates 183a to 198",
+  "method": "Radii scaled from the section with the written 180 ft 3 in and 152 ft 3 in heights as scale.",
+  "derived_from": [],
+  "note": ""
+}

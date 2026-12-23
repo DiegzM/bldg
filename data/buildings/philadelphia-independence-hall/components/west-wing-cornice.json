@@ -1,0 +1,45 @@
+{
+ "id": "west-wing-cornice",
+ "name": "West wing, cornice",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    -25.56,
+    5.53
+   ],
+   [
+    -10.98,
+    5.53
+   ],
+   [
+    -10.98,
+    14.52
+   ],
+   [
+    -25.56,
+    14.52
+   ]
+  ],
+  "z": 5.76,
+  "height": 0.64,
+  "depth": 0.46,
+  "closed": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

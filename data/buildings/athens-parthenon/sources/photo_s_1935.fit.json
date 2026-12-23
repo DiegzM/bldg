@@ -1,0 +1,96 @@
+{
+  "source": "photo_s_1935",
+  "size_px": [
+    1280,
+    975
+  ],
+  "points": [
+    {
+      "px": [
+        420.0,
+        275.0
+      ],
+      "at": [
+        46.842,
+        0.439,
+        9.085
+      ],
+      "what": "s11 top"
+    },
+    {
+      "px": [
+        306.0,
+        554.0
+      ],
+      "at": [
+        42.586,
+        0.388,
+        1.925
+      ],
+      "what": "s10 foot"
+    },
+    {
+      "px": [
+        305.0,
+        448.0
+      ],
+      "at": [
+        42.586,
+        0.388,
+        4.192
+      ],
+      "what": "s10 top"
+    },
+    {
+      "px": [
+        166.0,
+        539.0
+      ],
+      "at": [
+        38.343,
+        0.331,
+        1.925
+      ],
+      "what": "s9 foot"
+    },
+    {
+      "px": [
+        169.0,
+        350.0
+      ],
+      "at": [
+        38.343,
+        0.331,
+        5.573
+      ],
+      "what": "s9 top"
+    },
+    {
+      "px": [
+        799.0,
+        318.0
+      ],
+      "at": [
+        69.355,
+        0.107,
+        12.325
+      ],
+      "what": "arch SE"
+    },
+    {
+      "px": [
+        825.0,
+        232.0
+      ],
+      "at": [
+        70.054,
+        -0.593,
+        15.5
+      ],
+      "what": "tip SE"
+    }
+  ],
+  "min_z": -12,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/ETH-BIB-Athen%2C_Parthenon%2C_S%C3%BCdostfront%2C_von_S%C3%BCdwesten-Dia_247-08750.tif/lossy-page1-1280px-ETH-BIB-Athen%2C_Parthenon%2C_S%C3%BCdostfront%2C_von_S%C3%BCdwesten-Dia_247-08750.tif.jpg",
+  "roll": true
+}

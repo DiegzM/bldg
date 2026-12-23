@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-shingle",
+  "attribute": "finish.early_roofs",
+  "value": "wood-shingle",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_01"
+  ],
+  "locator": null,
+  "method": "The first roof was shingled.",
+  "derived_from": [],
+  "note": ""
+}

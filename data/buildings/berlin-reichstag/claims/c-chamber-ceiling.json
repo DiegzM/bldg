@@ -1,0 +1,15 @@
+{
+  "id": "c-chamber-ceiling",
+  "attribute": "chamber.1894.ceiling",
+  "value": "flat glass ceiling under the dome, about 13.5 m above the floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [
+    "nac_chamber_1933"
+  ],
+  "locator": null,
+  "method": "The photograph shows where the ceiling hung on the walls, not its height.",
+  "derived_from": [],
+  "note": ""
+}

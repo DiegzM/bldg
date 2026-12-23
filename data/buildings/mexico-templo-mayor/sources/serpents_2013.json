@@ -1,0 +1,24 @@
+{
+  "id": "serpents_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_General.JPG",
+  "title": "The west front in 2013: serpent heads at the stair foot",
+  "kind": "photo",
+  "note": "Lowest steps of Stage IVb with the heads at the balustrades.",
+  "date": "2013",
+  "date_basis": "EXIF on the page",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e2322064a6c156e8be326cdffc2c2f7625724aad9e63fb712436df97052e4371",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4348,
+    "lon": -99.1317,
+    "heading_deg": 30,
+    "shows": "IVb stair foot",
+    "approximate": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "in_2026_floor",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2026-10-15_Innenraum_Betonfundamente.jpg",
+  "title": "Inside in October 2026, floor and concrete blocks",
+  "kind": "photo",
+  "note": "Dark blue-green carpet, four blocks, a printed screen hung in front of the apse.",
+  "date": "2026-10-15",
+  "date_basis": "date on the file page",
+  "author": "Josef Moser",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e42027597a0468ed10e34ec8f577b14af3b6e12b7f05fb2dcba661b642ba203f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 124,
+    "shows": "nave floor from the west gallery",
+    "approximate": true
+  }
+}

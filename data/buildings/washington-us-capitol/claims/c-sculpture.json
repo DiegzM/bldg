@@ -1,0 +1,18 @@
+{
+  "id": "c-sculpture",
+  "attribute": "front.sculpture",
+  "value": "Pediment groups: center 1828, Senate 1863, House 1916; drawn as plain stand-ins",
+  "valid_from": 1828,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_04",
+    "allen_09",
+    "allen_11",
+    "allen_12"
+  ],
+  "locator": "chapters 4, 9, 11 and 12",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

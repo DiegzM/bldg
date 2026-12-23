@@ -1,0 +1,18 @@
+{
+  "id": "mono_west",
+  "url": "https://archive.org/download/gri_33125008638955/page/n26_w1600.jpg",
+  "title": "Monographie plate 2: west front",
+  "kind": "drawing",
+  "note": "Titled a restoration: it shows the old spire drawn in again and the statues put back.",
+  "archive_url": null,
+  "sha256": "6820694f9b834b33ee0e03a6597ec6f2684482bf4fb3fb0d711b5debf03fffa0",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1853",
+  "date_basis": "title page of the volume",
+  "author": "J.-B. Lassus and E. Viollet-le-Duc",
+  "publisher": "A. Morel; Internet Archive"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "chamber-cornice",
+ "name": "Wooden cornice of the chamber",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    14.5,
+    -2.9
+   ],
+   [
+    -14.5,
+    -2.9
+   ],
+   [
+    -14.5,
+    17.7
+   ],
+   [
+    14.5,
+    17.7
+   ]
+  ],
+  "closed": true,
+  "z": 19.9,
+  "height": 1.2,
+  "depth": 0.7,
+  "back": 0.02,
+  "parts": "cornice",
+  "teeth": 0.4
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1933,
+ "claims": [
+  "c-chamber-1894",
+  "c-opened-1894",
+  "c-fire-1933",
+  "c-finish-wood",
+  "c-color-wood"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-wood"
+ },
+ "color": {
+  "claim": "c-color-wood"
+ },
+ "note": ""
+}

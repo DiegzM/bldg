@@ -1,0 +1,145 @@
+{
+  "source": "dpc_waiting_axis",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23700/4a23713v.jpg",
+  "size_px": [
+    1024,
+    819
+  ],
+  "points": [
+    {
+      "px": [
+        218,
+        251
+      ],
+      "at": [
+        101.7,
+        49.2,
+        15.35
+      ],
+      "what": "west column, top of shaft"
+    },
+    {
+      "px": [
+        213,
+        553
+      ],
+      "at": [
+        101.7,
+        49.0,
+        0.72
+      ],
+      "what": "west column, foot of shaft"
+    },
+    {
+      "px": [
+        811,
+        245
+      ],
+      "at": [
+        128.8,
+        49.2,
+        15.35
+      ],
+      "what": "east column, top of shaft"
+    },
+    {
+      "px": [
+        815,
+        553
+      ],
+      "at": [
+        128.8,
+        49.0,
+        0.72
+      ],
+      "what": "east column, foot of shaft"
+    },
+    {
+      "px": [
+        354,
+        396
+      ],
+      "at": [
+        101.7,
+        76.4,
+        15.35
+      ],
+      "what": "2nd west column, top of shaft"
+    },
+    {
+      "px": [
+        669,
+        391
+      ],
+      "at": [
+        128.8,
+        76.4,
+        15.35
+      ],
+      "what": "2nd east column, top of shaft"
+    },
+    {
+      "px": [
+        443,
+        492
+      ],
+      "at": [
+        106.3,
+        105.9,
+        10.04
+      ],
+      "what": "Ionic screen, west column, top"
+    },
+    {
+      "px": [
+        578,
+        492
+      ],
+      "at": [
+        124.2,
+        105.9,
+        10.04
+      ],
+      "what": "Ionic screen, east column, top"
+    },
+    {
+      "px": [
+        434,
+        385
+      ],
+      "at": [
+        104.7,
+        112,
+        25.0
+      ],
+      "what": "north window, sill west"
+    },
+    {
+      "px": [
+        584,
+        385
+      ],
+      "at": [
+        125.7,
+        112,
+        25.0
+      ],
+      "what": "north window, sill east"
+    },
+    {
+      "px": [
+        509,
+        306
+      ],
+      "at": [
+        115.2,
+        112,
+        35.9
+      ],
+      "what": "north window, crown"
+    }
+  ],
+  "min_z": -5,
+  "year": 1911,
+  "level": true
+}

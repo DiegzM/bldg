@@ -1,0 +1,38 @@
+{
+  "id": "buddha-body-757",
+  "name": "The Great Buddha, gilded: body",
+  "generator": "ndj_buddha",
+  "params": {
+    "at": [
+      0,
+      0.4,
+      7.32
+    ],
+    "height": 9.6,
+    "knees": 12.1,
+    "deep": 9.6,
+    "shoulders": 8.9,
+    "neck": 1.8,
+    "faces": 9000,
+    "hand": 1.15,
+    "sleeve": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 757,
+  "valid_to": 1181,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-buddha-gilded",
+    "c-color-buddha-gilt"
+  ],
+  "replaces": "buddha-body",
+  "color": {
+    "claim": "c-color-buddha-gilt"
+  }
+}

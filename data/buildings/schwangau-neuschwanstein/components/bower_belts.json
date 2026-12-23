@@ -1,0 +1,66 @@
+{
+  "id": "bower_belts",
+  "name": "Bower: string courses",
+  "generator": "nsw_belts",
+  "params": {
+    "path": [
+      [
+        1.5,
+        -18.3
+      ],
+      [
+        10.2,
+        -18.3
+      ],
+      [
+        10.2,
+        -20.72
+      ],
+      [
+        24.3,
+        -20.72
+      ],
+      [
+        24.3,
+        -10.75
+      ],
+      [
+        1.5,
+        -10.75
+      ]
+    ],
+    "skip": [
+      5
+    ],
+    "at": [
+      [
+        4.6,
+        0.26,
+        0.12
+      ],
+      [
+        9.0,
+        0.26,
+        0.12
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

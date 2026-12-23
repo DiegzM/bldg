@@ -1,0 +1,32 @@
+{
+  "id": "sacred-heart-vault",
+  "name": "Coffered vault of the Sacred Heart Chapel",
+  "generator": "coffer_vault",
+  "params": {
+    "x0": 20.44,
+    "x1": 25.86,
+    "y0": -8.76,
+    "y1": -5.49,
+    "spring": 6.88,
+    "cells": 11,
+    "rows": 5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-sacred-heart",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

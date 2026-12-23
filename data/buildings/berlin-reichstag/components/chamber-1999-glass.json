@@ -1,0 +1,83 @@
+{
+ "id": "chamber-1999-glass",
+ "name": "Glass walls of the new chamber",
+ "generator": "brt_panelling",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     18.1,
+     -13.95
+    ],
+    "b": [
+     -18.1,
+     -13.95
+    ],
+    "gaps": [
+     [
+      10.7,
+      13.5
+     ],
+     [
+      16.7,
+      19.5
+     ],
+     [
+      22.7,
+      25.5
+     ]
+    ]
+   },
+   {
+    "a": [
+     -18.1,
+     18.4
+    ],
+    "b": [
+     18.1,
+     18.4
+    ],
+    "gaps": [
+     [
+      3.7,
+      6.5
+     ],
+     [
+      29.7,
+      32.5
+     ]
+    ]
+   }
+  ],
+  "z0": 6.405,
+  "z1": 25.55,
+  "bay": 2.2,
+  "rows": [
+   0.02,
+   0.25,
+   0.5,
+   0.75,
+   0.98
+  ],
+  "proud": 0.06,
+  "frame": 0.1
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-chamber-1999",
+  "c-reopened-1999",
+  "c-color-glass"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-glass"
+ },
+ "note": ""
+}

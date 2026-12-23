@@ -1,0 +1,18 @@
+{
+  "id": "c-attic",
+  "attribute": "roofline",
+  "value": "low blocking course with stone urns over every pier, urns to about 30.5 m; statues over the tower columns to 32 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "kick_southeast",
+    "academy_nw_1895",
+    "zuo_west_2025",
+    "dom_2025"
+  ],
+  "locator": null,
+  "method": "Read from the photographs against the measured cornice.",
+  "derived_from": [],
+  "note": ""
+}

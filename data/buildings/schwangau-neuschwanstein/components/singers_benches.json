@@ -1,0 +1,77 @@
+{
+  "id": "singers_benches",
+  "name": "Singers' Hall: benches with red cushions",
+  "generator": "nsw_benches",
+  "params": {
+    "at": [
+      [
+        -22.2,
+        -7.27,
+        19.6,
+        2.5,
+        1
+      ],
+      [
+        -16.2,
+        -7.27,
+        19.6,
+        2.5,
+        1
+      ],
+      [
+        -10.9,
+        -7.27,
+        19.6,
+        2.5,
+        1
+      ],
+      [
+        -5.6,
+        -7.27,
+        19.6,
+        2.5,
+        1
+      ],
+      [
+        -21.45,
+        2.68,
+        19.6,
+        2.2,
+        -1
+      ],
+      [
+        -15.45,
+        2.68,
+        19.6,
+        2.2,
+        -1
+      ],
+      [
+        -5.45,
+        2.68,
+        19.6,
+        2.2,
+        -1
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-timber"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-timber",
+    "c-col-timber"
+  ]
+}

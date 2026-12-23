@@ -1,0 +1,16 @@
+{
+  "id": "c-porch-inside",
+  "attribute": "porch.vaults",
+  "value": "one cross vault for each arch",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "parish_gallery",
+    "hall_vaults_2025"
+  ],
+  "locator": null,
+  "method": "follows the vaults of the hall behind",
+  "derived_from": [],
+  "note": ""
+}

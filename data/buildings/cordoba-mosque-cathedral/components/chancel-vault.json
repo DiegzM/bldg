@@ -1,0 +1,42 @@
+{
+  "id": "chancel-vault",
+  "name": "Main chapel, star vault",
+  "generator": "mqc_ribs",
+  "params": {
+    "width": 10.5,
+    "length": 12.8,
+    "z": 18.7,
+    "rise": 7.2,
+    "kind": "star",
+    "rib": [
+      0.26,
+      0.3
+    ],
+    "close": {
+      "on": "w",
+      "top": 26.4
+    }
+  },
+  "position": [
+    39.0,
+    -55.4,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-cath-vaults",
+    "c-finish-plaster",
+    "c-color-white",
+    "c-color-gold"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

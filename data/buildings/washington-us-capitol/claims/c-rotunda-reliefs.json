@@ -1,0 +1,16 @@
+{
+  "id": "c-rotunda-reliefs",
+  "attribute": "room.reliefs",
+  "value": "Four relief panels over the doors and four wreathed panels over paintings, 1820s, drawn as plain stand-ins",
+  "valid_from": 1826,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "aoc_rotunda",
+    "rotunda_2024"
+  ],
+  "locator": "page",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

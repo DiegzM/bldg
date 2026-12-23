@@ -1,0 +1,46 @@
+{
+  "id": "narthex-roof",
+  "name": "Lead roof of the narthex",
+  "generator": "hsoph_tower",
+  "params": {
+    "x0": -31.9,
+    "x1": 31.9,
+    "profile": [
+      [
+        38.95,
+        24.62
+      ],
+      [
+        49.85,
+        21.22
+      ]
+    ],
+    "part": "lead",
+    "axis": "y",
+    "mirror": [
+      -1,
+      1
+    ],
+    "over": 0.0,
+    "cap": 0.17
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-narthex",
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

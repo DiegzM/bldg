@@ -1,0 +1,19 @@
+{
+  "id": "c-baptistry",
+  "attribute": "baptistry",
+  "value": "A small baptistry with a tile roof stands on the east side near the south end; it was roofless about 1900.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_11",
+    "habs_sheet_13",
+    "habs_sheet_19",
+    "chs_725",
+    "chapel_east_2020"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

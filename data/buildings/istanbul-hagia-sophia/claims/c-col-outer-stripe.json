@@ -1,0 +1,22 @@
+{
+  "id": "c-col-outer-stripe",
+  "attribute": "color.outer walls 1849, stripes",
+  "value": "#b5583f",
+  "valid_from": 1849,
+  "valid_to": 1930,
+  "level": "inferred",
+  "sources": [
+    "photochrom_sw",
+    "abdullah_sw",
+    "sebah_301",
+    "robertson_1857",
+    "eth_1934_se",
+    "fortepan_1937",
+    "wikipedia_en",
+    "caa_nelson_1999"
+  ],
+  "locator": null,
+  "method": "red in the text and on color prints of about 1897; bands about 0.28 m high, one every 1.15 m, counted on a tower",
+  "derived_from": [],
+  "note": "On the towers, dome block, half domes, bema and apse only. Strong on photos of 1857 to about 1905, almost gone on the aerial of June 1934 and the photo of 1937. 1930 stands for any year between."
+}

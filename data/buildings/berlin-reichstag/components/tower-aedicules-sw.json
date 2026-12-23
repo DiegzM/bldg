@@ -1,0 +1,44 @@
+{
+ "id": "tower-aedicules-sw",
+ "name": "Tower window temple fronts, south-west",
+ "generator": "brt_aedicules",
+ "params": {
+  "at": [
+   [
+    0,
+    -8.0,
+    0
+   ],
+   [
+    8.0,
+    0,
+    90
+   ]
+  ],
+  "z0": 7.85,
+  "z1": 13.4,
+  "half": 1.75,
+  "r": 0.36,
+  "rise": 1.45,
+  "out": 0.95
+ },
+ "position": [
+  57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-order",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

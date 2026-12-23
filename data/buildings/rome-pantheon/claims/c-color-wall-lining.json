@@ -1,0 +1,16 @@
+{
+  "id": "c-color-wall-lining",
+  "attribute": "color.wall_lining",
+  "value": "#c9a184",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013",
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "orange-yellow wall panels between #c8b1a5 and #b79c8a, made stronger for the haze",
+  "derived_from": [],
+  "note": ""
+}

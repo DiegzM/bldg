@@ -1,0 +1,65 @@
+{
+ "id": "side-mid-pedestals-s",
+ "name": "Side pavilion pedestals, south",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    17.77,
+    -1.5,
+    5.705,
+    20.17,
+    -0.69,
+    7.79
+   ],
+   [
+    21.42,
+    -1.5,
+    5.705,
+    23.82,
+    -0.69,
+    7.79
+   ],
+   [
+    29.38,
+    -1.5,
+    5.705,
+    31.78,
+    -0.69,
+    7.79
+   ],
+   [
+    33.03,
+    -1.5,
+    5.705,
+    35.43,
+    -0.69,
+    7.79
+   ]
+  ],
+  "under": false
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-order",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

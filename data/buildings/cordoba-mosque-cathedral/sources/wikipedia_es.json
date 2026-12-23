@@ -1,0 +1,13 @@
+{
+  "id": "wikipedia_es",
+  "url": "https://es.wikipedia.org/wiki/Mezquita-catedral_de_C%C3%B3rdoba",
+  "title": "Mezquita-catedral de Córdoba (Wikipedia, Spanish)",
+  "kind": "text",
+  "status": "ok",
+  "note": "List of gates and chapels by side, dates of repairs, sizes of the extensions.",
+  "fail_count": 0,
+  "sha256": "c72262524918c92502c2dee2b319e2ddb8cfea8edf5e5f5f2e1f45036afd3ac7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

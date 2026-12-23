@@ -1,0 +1,24 @@
+{
+  "id": "fl_apse_2023",
+  "url": "https://www.flickr.com/photos/90250231n0510041136096/53231575469/",
+  "title": "Photo 2023: apse with new roof frame",
+  "kind": "photo",
+  "note": "The oak frame of the choir roof stands inside the scaffolding, the spire scaffold behind.",
+  "archive_url": null,
+  "sha256": "028f60a948874b72d4c8d9c9bebd81ce0ad6355b14a723da90823d893f4b99bd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8518,
+    "lon": 2.3521,
+    "heading_deg": 295,
+    "shows": "apse",
+    "approximate": true
+  },
+  "date": "2023",
+  "date_basis": "the page date is 2026, but the frame of the choir went up in 2023 and the upload number falls in 2023",
+  "publisher": "Flickr"
+}

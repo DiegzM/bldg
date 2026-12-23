@@ -1,0 +1,16 @@
+{
+  "id": "c-garden",
+  "attribute": "garden.size",
+  "value": "296.3 m square, central tank platform 22.7 m, basin 13.2 m, channels 4.95 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table",
+    "hodgson_1843"
+  ],
+  "locator": "table; statement A: 74 ft 7.15 in, 43 ft 2.47 in, 16 ft 3.42 in",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

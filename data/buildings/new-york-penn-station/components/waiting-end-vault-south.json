@@ -1,0 +1,39 @@
+{
+  "id": "waiting-end-vault-south",
+  "name": "Waiting room end vault, south",
+  "generator": "pnyc_barrel",
+  "params": {
+    "width": 22.68,
+    "length": 7.56,
+    "spring": 25.46,
+    "rise": 11.34,
+    "bays": 1,
+    "rows": 9,
+    "cell": 3.6,
+    "margin": [
+      0.2,
+      0.2
+    ],
+    "deep": 0.3
+  },
+  "position": [
+    115.25,
+    15.72,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-vault",
+    "c-waiting-room",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-vault"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-vault"
+  },
+  "note": ""
+}

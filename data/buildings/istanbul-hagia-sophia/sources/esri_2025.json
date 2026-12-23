@@ -1,0 +1,17 @@
+{
+  "id": "esri_2025",
+  "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/98153/152178",
+  "title": "Satellite image of 3 May 2025",
+  "kind": "photo",
+  "note": "0.46 m satellite image; leans about 0.17 m per meter of height, so roofs were moved back before measuring.",
+  "date": "2025-05-03",
+  "date_basis": "image date in the service's own metadata",
+  "publisher": "Esri, Vantor",
+  "archive_url": null,
+  "sha256": "ca4edec49ff08d84d40a668b77fbbda10a1f3c5024b676acb68d964b14ed3365",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

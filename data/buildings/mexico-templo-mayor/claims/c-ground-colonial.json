@@ -1,0 +1,17 @@
+{
+  "id": "c-ground-colonial",
+  "attribute": "street level.1522 to 1978",
+  "value": "about the level of the last plaza",
+  "valid_from": 1522,
+  "valid_to": 1978,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado",
+    "mazari_1989",
+    "bajorrelieves"
+  ],
+  "locator": "",
+  "method": "Remains of the last stages lay right under the streets. The city around has sunk since; the slope outside is drawn, not real.",
+  "derived_from": [],
+  "note": ""
+}

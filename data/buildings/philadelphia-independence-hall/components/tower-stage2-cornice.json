@@ -1,0 +1,44 @@
+{
+ "id": "tower-stage2-cornice",
+ "name": "Cornice of the second stage",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    11.38,
+    -9.07
+   ],
+   [
+    21.18,
+    -9.07
+   ],
+   [
+    21.18,
+    0.73
+   ],
+   [
+    11.38,
+    0.73
+   ]
+  ],
+  "z": 16.0,
+  "height": 0.4,
+  "depth": 0.45,
+  "closed": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

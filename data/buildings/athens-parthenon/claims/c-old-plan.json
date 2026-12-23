@@ -1,0 +1,17 @@
+{
+  "id": "c-old-plan",
+  "attribute": "older_temple.plan_m",
+  "value": "three steps, stylobate 23.51 x 66.89, planned for 6 x 16 marble columns about 1.9 thick; only the platform, steps and the first drums were up in 480 BC",
+  "level": "inferred",
+  "valid_from": -488,
+  "valid_to": -447,
+  "sources": [
+    "wp_older",
+    "dooge_1909",
+    "penrose_1888"
+  ],
+  "locator": null,
+  "method": "Hill's size as cited; D'Ooge gives Doerpfeld's older idea (8 x 19); placed in the middle of the podium; how many drums stood is a guess of two each",
+  "derived_from": [],
+  "note": ""
+}

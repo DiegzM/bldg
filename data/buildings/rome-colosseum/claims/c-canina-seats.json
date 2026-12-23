@@ -1,0 +1,16 @@
+{
+  "id": "c-canina-seats",
+  "attribute": "top_tier.rebuilt",
+  "value": "a short stretch of the top tier in the middle of the north side was rebuilt by Canina",
+  "level": "inferred",
+  "valid_from": 1852,
+  "valid_to": null,
+  "sources": [
+    "tcn_modern",
+    "alinari_5822"
+  ],
+  "locator": null,
+  "method": "The text names him; the photo shows the new rows.",
+  "derived_from": [],
+  "note": ""
+}

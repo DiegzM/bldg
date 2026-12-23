@@ -1,0 +1,44 @@
+{
+  "id": "old-south-o-entablature-1819",
+  "name": "West side and end of the south (old House) wing, entablature",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 17.0,
+    "height": 2.15,
+    "depth": 0.9,
+    "path": [
+      [
+        -18.7,
+        -24.47
+      ],
+      [
+        -18.7,
+        -53.55
+      ],
+      [
+        17.2,
+        -53.55
+      ]
+    ],
+    "closed": false,
+    "face": 0.26,
+    "back": 0.02,
+    "blocks": 1.05
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-south-wing-1807",
+    "c-color-white"
+  ],
+  "replaces": "old-south-o-entablature",
+  "color": {
+    "claim": "c-color-white"
+  }
+}

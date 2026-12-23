@@ -1,0 +1,43 @@
+{
+  "id": "aerial_2005",
+  "url": "https://commons.wikimedia.org/wiki/File:Aerials_Bavaria_20.09.2005_13-43-12.jpg",
+  "title": "Aerial photograph from the north, 2005",
+  "kind": "photo",
+  "note": "Valley side, gatehouse court side and Kemenate court side.",
+  "date": "2005-09-20",
+  "date_basis": "EXIF data of the file",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.56,
+    "lon": 10.749,
+    "heading_deg": 170,
+    "shows": "north side from the air",
+    "approximate": true,
+    "model": {
+      "at": [
+        -288.484,
+        642.917,
+        315.791
+      ],
+      "look": [
+        9.274,
+        15.166,
+        22.729
+      ],
+      "fov": 6.9,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 12.5,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "e83f908521b45da97643775d4451d1e1912e0d2d8829e2cb9bd9ecd3589b76de",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "author": "Hansueli Krapf"
+}

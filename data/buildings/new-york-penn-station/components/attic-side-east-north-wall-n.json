@@ -1,0 +1,224 @@
+{
+  "id": "attic-side-east-north-wall-n",
+  "name": "Side range attic, north: wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      217.9,
+      125.2
+    ],
+    "b": [
+      149.2,
+      125.2
+    ],
+    "z0": 14.1,
+    "z1": 18.58,
+    "t": 0.5,
+    "openings": [
+      {
+        "at": 64.425,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 59.935,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 55.445,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 50.955,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 46.465,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 41.975,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 37.485,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 32.995,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 28.505,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 24.015,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 19.525,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 15.035,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 10.545,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 6.055,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      },
+      {
+        "at": 1.565,
+        "w": 1.15,
+        "sill": 15.5,
+        "head": 17.2,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ],
+        "case": 0.0
+      }
+    ],
+    "back": false
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

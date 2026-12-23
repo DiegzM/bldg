@@ -1,0 +1,16 @@
+{
+  "id": "c-color-concrete",
+  "attribute": "color.retaining walls",
+  "value": "#a3a09a",
+  "valid_from": 1978,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "site_2024_nw",
+    "east_2013"
+  ],
+  "locator": "",
+  "method": "Middle tone of the walls in daylight.",
+  "derived_from": [],
+  "note": ""
+}

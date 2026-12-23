@@ -1,0 +1,17 @@
+{
+  "id": "c-ground-level",
+  "attribute": "ground.elevation",
+  "value": "East plaza at the foot of the center: 26.9 m above sea level (NAVD 88), about 88 ft",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "usgs_3dep",
+    "aoc_dome_numbers",
+    "ngs_points"
+  ],
+  "locator": "plaza points; 88 feet above sea level; statue point 108.7 m",
+  "method": null,
+  "derived_from": [],
+  "note": "Today's level; early drawings show the same height of steps and basement."
+}

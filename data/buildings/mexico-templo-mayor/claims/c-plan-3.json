@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-3",
+  "attribute": "stage 3.plan",
+  "value": "foot about 34 by 51 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982",
+    "panel_stages"
+  ],
+  "locator": "",
+  "method": "Read on the excavators' plan, whose 2 m grid gives 0.150 m per pixel; the Stage IVb front reads 59.85 m against 59.83 m published.",
+  "derived_from": [],
+  "note": ""
+}

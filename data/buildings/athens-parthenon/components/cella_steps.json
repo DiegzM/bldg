@@ -1,0 +1,43 @@
+{
+  "id": "cella_steps",
+  "name": "Steps of the inner building",
+  "generator": "parth_slabs",
+  "params": {
+    "items": [
+      [
+        4.84,
+        4.258,
+        1.885,
+        64.698,
+        26.632,
+        2.234
+      ],
+      [
+        5.264,
+        4.574,
+        2.234,
+        64.308,
+        26.315,
+        2.583
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -447,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-cella-steps",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

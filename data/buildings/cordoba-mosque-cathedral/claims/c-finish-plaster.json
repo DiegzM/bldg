@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-plaster",
+  "attribute": "finish.inner_walls",
+  "value": "plaster",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hall_a",
+    "south_c"
+  ],
+  "locator": null,
+  "method": "plastered surfaces over the arches on photos",
+  "derived_from": [],
+  "note": ""
+}

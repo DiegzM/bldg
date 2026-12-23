@@ -1,0 +1,32 @@
+{
+  "id": "ceil-gal-e",
+  "name": "Ceiling of the east gallery",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        80.1,
+        0.1,
+        86.65,
+        59.15
+      ]
+    ],
+    "z": 7.4,
+    "foot": 7.2,
+    "under": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-galleries",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

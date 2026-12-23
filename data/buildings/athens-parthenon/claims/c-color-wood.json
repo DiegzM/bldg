@@ -1,0 +1,13 @@
+{
+  "id": "c-color-wood",
+  "attribute": "color.wood",
+  "value": "#7a5a3c",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "aged cypress or pine, as roof timbers and doors usually look",
+  "derived_from": [],
+  "note": ""
+}

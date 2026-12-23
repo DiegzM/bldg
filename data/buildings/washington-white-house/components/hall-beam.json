@@ -1,0 +1,36 @@
+{
+ "id": "hall-beam",
+ "name": "Beam over the hall columns",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    19.3,
+    15.78
+   ],
+   [
+    32.85,
+    15.78
+   ]
+  ],
+  "z": 8.45,
+  "height": 1.48,
+  "depth": 0.12,
+  "back": 0.44
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1950,
+ "claims": [
+  "c-state-floor-plan",
+  "c-levels",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

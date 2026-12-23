@@ -1,0 +1,25 @@
+{
+  "id": "birch_1800",
+  "url": "https://commons.wikimedia.org/wiki/File:U.S._Capitol,_c._1801,_Completed_Northern_Wing_by_Thomas_Birch_(cropped).jpg",
+  "title": "Birch watercolor about 1800: north wing alone",
+  "kind": "drawing",
+  "note": "East and north sides of the finished north wing",
+  "date": "1800/1801",
+  "date_basis": "page description",
+  "author": "William Russell Birch or Thomas Birch",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ebc055eb18d54867ffd2271d3d2248bc17153dffc8c06d191422ee6fa20e2a33",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.890803,
+    "lon": -77.007792,
+    "heading_deg": 235,
+    "shows": "north wing from the north-east",
+    "approximate": true
+  }
+}

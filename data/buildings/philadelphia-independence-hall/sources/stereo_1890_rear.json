@@ -1,0 +1,24 @@
+{
+  "id": "stereo_1890_rear",
+  "url": "https://www.loc.gov/pictures/item/2005691120/",
+  "title": "Stereograph: rear of Independence Hall",
+  "kind": "photo",
+  "note": "south front with ivy and a round clock dial below the tower window",
+  "date": "1890",
+  "date_basis": "library date, about 1890",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9477,
+    "lon": -75.1503,
+    "heading_deg": 10,
+    "shows": "south front from the square",
+    "approximate": true
+  }
+}

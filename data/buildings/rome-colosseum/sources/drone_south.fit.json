@@ -1,0 +1,215 @@
+{
+  "source": "drone_south",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Foto_aerea_del_Colosseo.jpg/1280px-Foto_aerea_del_Colosseo.jpg",
+  "size_px": [
+    1280,
+    760
+  ],
+  "points": [
+    {
+      "px": [
+        942,
+        501
+      ],
+      "at": [
+        80.02,
+        -5.32,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 79"
+    },
+    {
+      "px": [
+        925,
+        506
+      ],
+      "at": [
+        79.19,
+        -10.61,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 78"
+    },
+    {
+      "px": [
+        859,
+        517
+      ],
+      "at": [
+        73.5,
+        -25.76,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 75"
+    },
+    {
+      "px": [
+        781,
+        521.7
+      ],
+      "at": [
+        63.57,
+        -39.12,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 72"
+    },
+    {
+      "px": [
+        673,
+        510
+      ],
+      "at": [
+        45.35,
+        -52.92,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 68"
+    },
+    {
+      "px": [
+        622.5,
+        501.7
+      ],
+      "at": [
+        34.76,
+        -57.83,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 66"
+    },
+    {
+      "px": [
+        576,
+        489
+      ],
+      "at": [
+        23.52,
+        -61.37,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 64"
+    },
+    {
+      "px": [
+        537.5,
+        478
+      ],
+      "at": [
+        11.86,
+        -63.49,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 62"
+    },
+    {
+      "px": [
+        503,
+        464
+      ],
+      "at": [
+        -0.0,
+        -64.2,
+        19.2
+      ],
+      "what": "ring 3, second storey arch crown, bay 60"
+    },
+    {
+      "px": [
+        854,
+        568
+      ],
+      "at": [
+        73.5,
+        -25.76,
+        7.05
+      ],
+      "what": "ring 3, ground arch crown, bay 75"
+    },
+    {
+      "px": [
+        779,
+        569.6
+      ],
+      "at": [
+        63.57,
+        -39.12,
+        7.05
+      ],
+      "what": "ring 3, ground arch crown, bay 72"
+    },
+    {
+      "px": [
+        673,
+        560
+      ],
+      "at": [
+        45.35,
+        -52.92,
+        7.05
+      ],
+      "what": "ring 3, ground arch crown, bay 68"
+    },
+    {
+      "px": [
+        624,
+        549.6
+      ],
+      "at": [
+        34.76,
+        -57.83,
+        7.05
+      ],
+      "what": "ring 3, ground arch crown, bay 66"
+    },
+    {
+      "px": [
+        578,
+        538
+      ],
+      "at": [
+        23.52,
+        -61.37,
+        7.05
+      ],
+      "what": "ring 3, ground arch crown, bay 64"
+    },
+    {
+      "px": [
+        539,
+        524
+      ],
+      "at": [
+        11.86,
+        -63.49,
+        7.05
+      ],
+      "what": "ring 3, ground arch crown, bay 62"
+    },
+    {
+      "px": [
+        505,
+        510
+      ],
+      "at": [
+        -0.0,
+        -64.2,
+        7.05
+      ],
+      "what": "ring 3, ground arch crown, bay 60"
+    },
+    {
+      "px": [
+        557,
+        254
+      ],
+      "at": [
+        -90.57,
+        17.09,
+        48.8
+      ],
+      "what": "west end of the top storey"
+    }
+  ],
+  "year": 2020
+}

@@ -1,0 +1,45 @@
+{
+ "id": "east-wing-cornice",
+ "name": "East wing, cornice",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    43.04,
+    5.53
+   ],
+   [
+    57.08,
+    5.53
+   ],
+   [
+    57.08,
+    14.52
+   ],
+   [
+    43.04,
+    14.52
+   ]
+  ],
+  "z": 5.76,
+  "height": 0.64,
+  "depth": 0.46,
+  "closed": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

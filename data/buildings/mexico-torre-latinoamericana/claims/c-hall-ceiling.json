@@ -1,0 +1,15 @@
+{
+  "id": "c-hall-ceiling",
+  "attribute": "hall.ceiling_m",
+  "value": 3.75,
+  "level": "guessed",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_entrance_2015"
+  ],
+  "locator": null,
+  "method": "under the second floor at 4.45, level with the door transom",
+  "derived_from": [],
+  "note": ""
+}

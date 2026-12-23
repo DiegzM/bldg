@@ -1,0 +1,16 @@
+{
+  "id": "dgm_2025",
+  "url": "https://gdi.berlin.de/data/dgm1/atom/DGM1_388_5818.zip",
+  "title": "Laser survey terrain model (DGM1), sheet 388/5818: ground heights",
+  "kind": "record",
+  "status": "ok",
+  "note": "1 m grid: ground at the walls 34.8 to 35.05, courts 35.95, west ramp 37.5.",
+  "date": "2025",
+  "date_basis": "year in the file name",
+  "publisher": "Geoportal Berlin",
+  "fail_count": 0,
+  "sha256": "cd89f0aa597c4f0f421b8d0bcbd64f7b5695f9c659a086ba54365e1189bf4388",
+  "content_type": "application/zip",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

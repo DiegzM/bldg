@@ -1,0 +1,17 @@
+{
+  "id": "c-color-dial",
+  "attribute": "color.dial",
+  "value": "#5f7474",
+  "level": "inferred",
+  "valid_from": 1876,
+  "valid_to": null,
+  "sources": [
+    "highsmith_2013_tower",
+    "highsmith_2013_north",
+    "highsmith_steeple",
+    "habs_photo_1962",
+    "detroit_1900",
+    "nps_clocks"
+  ],
+  "method": "Grey-green glass with gold numerals and hands in the color photos of about 1980 and 2013. The black and white photos of 1900, the 1930s and 1962 show the same face (pale in sun, dark with light numerals in shade), and the clock itself has been there since 1876, so the face is taken back to that year."
+}

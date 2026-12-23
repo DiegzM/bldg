@@ -1,0 +1,15 @@
+{
+  "id": "c-hypogeum-date",
+  "attribute": "underground.built",
+  "value": "about 90, under Domitian; rebuilt after the fire of 217",
+  "level": "documented",
+  "valid_from": 90,
+  "valid_to": null,
+  "sources": [
+    "tcn_underground"
+  ],
+  "locator": "construction phases",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,55 @@
+{
+  "id": "west_niches",
+  "name": "Statues in the buttress niches",
+  "generator": "ndame_statues",
+  "params": {
+    "items": [
+      [
+        0.33,
+        21.0,
+        5.47,
+        2.75,
+        180
+      ],
+      [
+        0.33,
+        7.4,
+        5.47,
+        2.75,
+        180
+      ],
+      [
+        0.33,
+        -7.4,
+        5.47,
+        2.75,
+        180
+      ],
+      [
+        0.33,
+        -19.8,
+        5.47,
+        2.75,
+        180
+      ]
+    ],
+    "plinth": 0.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1859,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-west-niches",
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ],
+  "note": "Plain stand-ins."
+}

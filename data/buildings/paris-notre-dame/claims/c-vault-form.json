@@ -1,0 +1,17 @@
+{
+  "id": "c-vault-form",
+  "attribute": "vaults.form",
+  "value": "six-part ribs over pairs of bays in nave and choir, four-part vaults in the aisles",
+  "level": "documented",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "columbia_descr",
+    "mono_plan",
+    "mono_long"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

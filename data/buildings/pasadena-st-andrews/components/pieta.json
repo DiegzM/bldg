@@ -1,0 +1,41 @@
+{
+  "id": "pieta",
+  "name": "Mary with the dead Christ, north aisle",
+  "generator": "statues",
+  "params": {
+    "items": [
+      {
+        "at": [
+          30.4,
+          18.95,
+          2.45
+        ],
+        "h": 1.6,
+        "face": [
+          0,
+          -1
+        ],
+        "kind": "pieta",
+        "color": "#d9d2c2"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-pieta",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

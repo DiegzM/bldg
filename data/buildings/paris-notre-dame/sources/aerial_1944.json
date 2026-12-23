@@ -1,0 +1,24 @@
+{
+  "id": "aerial_1944",
+  "url": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_de_la_Cath%C3%A9drale_Notre-Dame_de_Paris.jpg",
+  "title": "Aerial, August 1944: the island from the southwest",
+  "kind": "photo",
+  "note": "The church among its streets, with the garden where the bishop's palace stood.",
+  "archive_url": null,
+  "sha256": "eda9b9eaafd8c8704e6ecef7e4d58ac4a9da3a3d04f12a7ec7fcd5357bde405b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1944-08",
+  "date_basis": "caption",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 48.8505,
+    "lon": 2.3455,
+    "heading_deg": 60,
+    "shows": "from the southwest, in the air",
+    "approximate": true
+  }
+}

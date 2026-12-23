@@ -1,50 +1,33 @@
 {
   "id": "flue",
-  "name": "Chimney",
-  "generator": "fittings",
+  "name": "Boiler flue",
+  "generator": "flue",
   "params": {
-    "items": [
-      {
-        "tube": [
-          -0.35,
-          13.3,
-          0,
-          20.8,
-          0.4
-        ]
-      },
-      {
-        "tube": [
-          -0.35,
-          13.3,
-          20.8,
-          21.2,
-          0.5
-        ]
-      }
-    ]
+    "at": [
+      -0.75,
+      14.7
+    ],
+    "r": 0.45,
+    "z0": 5,
+    "z1": 21.4
   },
   "position": [
     0,
     0,
     0
   ],
-  "rotation_deg": 0,
   "valid_from": 1928,
-  "valid_to": null,
+  "valid_to": 2020,
   "finish": {
-    "claim": "c-finish-tower"
+    "claim": "c-finish-walls"
   },
   "color": {
-    "claim": "c-color-brick"
+    "claim": "c-color-porch"
   },
   "claims": [
     "c-built",
     "c-flue",
-    "c-flue-look",
-    "c-finish-tower",
-    "c-color-brick"
-  ],
-  "replaces": null,
-  "note": ""
+    "c-finish-walls",
+    "c-color-porch"
+  ]
 }

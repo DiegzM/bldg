@@ -1,0 +1,16 @@
+{
+  "id": "c-hip-ridges",
+  "attribute": "roof.hip_ridges",
+  "value": "corner ridges in two steps, about 1.2 m then 0.7 m high over the tiles, each ending in a demon tile with a curled horn",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2007",
+    "front_props"
+  ],
+  "locator": null,
+  "method": "measured on the overlays of the fitted cameras",
+  "derived_from": [],
+  "note": ""
+}

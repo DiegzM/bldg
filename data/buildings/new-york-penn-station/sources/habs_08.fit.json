@@ -1,0 +1,133 @@
+{
+  "source": "habs_08",
+  "size_px": [
+    1024,
+    751
+  ],
+  "points": [
+    {
+      "px": [
+        118.0,
+        317.0
+      ],
+      "at": [
+        41.49,
+        48.64,
+        6.5
+      ],
+      "what": "collar 41 49 (near face)"
+    },
+    {
+      "px": [
+        431.0,
+        429.0
+      ],
+      "at": [
+        41.1,
+        78.5,
+        6.644
+      ],
+      "what": "collar 41 78"
+    },
+    {
+      "px": [
+        317.0,
+        435.0
+      ],
+      "at": [
+        32.96,
+        78.04,
+        6.57
+      ],
+      "what": "collar 33 78 (near face)"
+    },
+    {
+      "px": [
+        212.0,
+        439.0
+      ],
+      "at": [
+        24.73,
+        78.04,
+        6.57
+      ],
+      "what": "collar 24 78 (near face)"
+    },
+    {
+      "px": [
+        550.0,
+        472.0
+      ],
+      "at": [
+        41.24,
+        103.66,
+        6.59
+      ],
+      "what": "collar 41 104 (near face)"
+    },
+    {
+      "px": [
+        463.0,
+        473.0
+      ],
+      "at": [
+        32.88,
+        103.66,
+        6.59
+      ],
+      "what": "collar 33 104 (near face)"
+    },
+    {
+      "px": [
+        728.0,
+        254.0
+      ],
+      "at": [
+        56.1,
+        104.1,
+        24.29
+      ],
+      "what": "crown north"
+    },
+    {
+      "px": [
+        644.0,
+        379.0
+      ],
+      "at": [
+        49.456,
+        104.1,
+        14.029
+      ],
+      "what": "post west"
+    },
+    {
+      "px": [
+        803.0,
+        373.0
+      ],
+      "at": [
+        62.744,
+        104.1,
+        14.029
+      ],
+      "what": "post east"
+    },
+    {
+      "px": [
+        550.0,
+        385.0
+      ],
+      "at": [
+        41.1,
+        104.1,
+        14.029
+      ],
+      "what": "beam at west column"
+    }
+  ],
+  "eye": -3.4,
+  "min_z": -5,
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119996pv.jpg",
+  "note": "Points on a post are taken on its near face."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "foundation-new-north",
+  "name": "Foundation under the new east part of the north (old Senate) wing",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        18.4,
+        24.5
+      ],
+      [
+        28.55,
+        24.5
+      ],
+      [
+        28.55,
+        53.5
+      ],
+      [
+        18.4,
+        53.5
+      ]
+    ],
+    "z0": -1.2,
+    "z1": 0.02,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-foundations",
+    "c-eastfront-1962",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

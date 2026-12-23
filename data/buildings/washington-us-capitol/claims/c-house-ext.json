@@ -1,0 +1,17 @@
+{
+  "id": "c-house-ext",
+  "attribute": "built.house_extension",
+  "value": "House wing: corner stone 1851, House in its new hall December 1857, east portico finished 1865",
+  "valid_from": 1857,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_08",
+    "allen_10",
+    "brown_extension"
+  ],
+  "locator": "chapter 8; chapter 10",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

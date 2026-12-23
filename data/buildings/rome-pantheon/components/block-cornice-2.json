@@ -1,0 +1,63 @@
+{
+  "id": "block-cornice-2",
+  "name": "Middle cornice of the block",
+  "generator": "panth_entablature",
+  "params": {
+    "runs": [
+      [
+        [
+          16.15,
+          22.50483281430902
+        ],
+        [
+          16.15,
+          32.8
+        ],
+        [
+          7.0,
+          32.8
+        ]
+      ],
+      [
+        [
+          -7.0,
+          32.8
+        ],
+        [
+          -16.15,
+          32.8
+        ],
+        [
+          -16.15,
+          22.50483281430902
+        ]
+      ]
+    ],
+    "z": 21.12,
+    "parts": [
+      [
+        "plain",
+        1.0,
+        1.0
+      ]
+    ],
+    "back": 0.4,
+    "blocks": 1.35
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-block",
+    "c-drum-levels",
+    "c-color-brick"
+  ],
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

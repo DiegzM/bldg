@@ -1,0 +1,42 @@
+{
+  "id": "skull-altar-ruin",
+  "name": "Structure B, the skull altar, as found",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -8.0,
+        40.9,
+        -1.8,
+        45.8
+      ],
+      "z0": -1.0,
+      "foot": 3.0,
+      "tiers": [
+        {
+          "h": 1.8,
+          "lean": 0
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-skull-altar",
+    "c-stage6-date",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "replaces": "skull-altar"
+}

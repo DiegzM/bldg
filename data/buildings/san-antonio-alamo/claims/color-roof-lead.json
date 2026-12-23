@@ -1,0 +1,13 @@
+{
+  "id": "color-roof-lead",
+  "attribute": "color.roof_now",
+  "value": "#a3a5a3",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Chosen for the material: aged lead.",
+  "derived_from": [],
+  "note": ""
+}

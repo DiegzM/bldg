@@ -1,0 +1,119 @@
+{
+  "source": "commons_e_2011",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rear_view_of_Hagia_Sophia.JPG/1280px-Rear_view_of_Hagia_Sophia.JPG",
+  "size_px": [
+    1280,
+    777
+  ],
+  "points": [
+    {
+      "px": [
+        663.0,
+        141.0
+      ],
+      "at": [
+        0.455,
+        0.028,
+        62.752
+      ],
+      "what": "finial tip"
+    },
+    {
+      "px": [
+        993.0,
+        308.0
+      ],
+      "at": [
+        19.37,
+        21.35,
+        41.936
+      ],
+      "what": "dome block NE corner"
+    },
+    {
+      "px": [
+        289.0,
+        325.0
+      ],
+      "at": [
+        19.359,
+        -21.285,
+        41.939
+      ],
+      "what": "dome block SE corner"
+    },
+    {
+      "px": [
+        1048.0,
+        268.0
+      ],
+      "at": [
+        -52.38,
+        35.037,
+        71.209
+      ],
+      "what": "NW tip"
+    },
+    {
+      "px": [
+        1057.0,
+        378.0
+      ],
+      "at": [
+        -50.29,
+        34.747,
+        59.104
+      ],
+      "what": "NW cone foot"
+    },
+    {
+      "px": [
+        92.0,
+        360.0
+      ],
+      "at": [
+        15.307,
+        -35.84,
+        41.1
+      ],
+      "what": "tower SE crown"
+    },
+    {
+      "px": [
+        1220.0,
+        338.0
+      ],
+      "at": [
+        15.322,
+        35.899,
+        41.095
+      ],
+      "what": "tower NE crown"
+    },
+    {
+      "px": [
+        74.0,
+        421.0
+      ],
+      "at": [
+        18.85,
+        -35.834,
+        36.03
+      ],
+      "what": "tower SE east shoulder"
+    },
+    {
+      "px": [
+        1230.0,
+        401.0
+      ],
+      "at": [
+        18.867,
+        35.895,
+        36.025
+      ],
+      "what": "tower NE east shoulder"
+    }
+  ],
+  "note": "Points on the axis of a minaret or turret are moved to its near side along the line of sight."
+}

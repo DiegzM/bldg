@@ -1,0 +1,31 @@
+{
+  "id": "south-wing-chimney",
+  "name": "Small chimney, south wing",
+  "generator": "lattice_chimney",
+  "params": {
+    "size": [
+      0.6,
+      0.6
+    ],
+    "height": 1.35
+  },
+  "position": [
+    -45.627,
+    57.856,
+    6.9
+  ],
+  "valid_from": 1920,
+  "valid_to": null,
+  "rotation_deg": -1.2,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-swing-upper",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

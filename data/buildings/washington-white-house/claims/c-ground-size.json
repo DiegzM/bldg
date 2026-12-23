@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-size",
+  "attribute": "footprint.ground_floor",
+  "value": "52.04 x 26.76 m (170 ft 8 3/4 in by 87 ft 9 1/2 in), a base wider than the walls above",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_ground_plan"
+  ],
+  "locator": "written dimensions",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-agrippa-columns",
+  "attribute": "agrippa.columns",
+  "value": "ten columns across the front at x = 20.4, 15.7, 11.1, 6.6, 2.2 and the same to the west, 1.65 thick, with bronze capitals",
+  "level": "documented",
+  "valid_from": -25,
+  "valid_to": 110,
+  "sources": [
+    "podium_1997",
+    "wiki_fr",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "the capitals were of Syracusan bronze says Pliny"
+}

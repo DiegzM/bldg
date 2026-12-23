@@ -1,0 +1,44 @@
+{
+ "id": "west-wing-porch-attic",
+ "name": "West Wing north porch, attic",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -62.6,
+    5.47
+   ],
+   [
+    -62.6,
+    9.2
+   ],
+   [
+    -73.8,
+    9.2
+   ],
+   [
+    -73.8,
+    5.47
+   ]
+  ],
+  "z": 5.31,
+  "height": 1.55,
+  "depth": 0.06,
+  "back": 0.3,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1970,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-porch",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

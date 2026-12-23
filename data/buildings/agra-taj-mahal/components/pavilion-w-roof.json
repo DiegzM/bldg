@@ -1,0 +1,48 @@
+{
+ "id": "pavilion-w-roof",
+ "name": "Garden pavilion in the middle of the west wall, roof",
+ "generator": "tajm_slab",
+ "params": {
+  "outline": [
+   [
+    -11.3,
+    -4.8
+   ],
+   [
+    11.3,
+    -4.8
+   ],
+   [
+    11.3,
+    4.8
+   ],
+   [
+    -11.3,
+    4.8
+   ]
+  ],
+  "z0": 11.8,
+  "z1": 11.95,
+  "low": true
+ },
+ "position": [
+  -148.5,
+  -203.5,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-walls",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 90,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

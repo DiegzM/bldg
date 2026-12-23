@@ -1,0 +1,17 @@
+{
+  "id": "c-tomb-plan",
+  "attribute": "tomb.plan",
+  "value": "56.9 x 56.9 m; flat sides 42.7 m, corners cut 7.1 x 7.1 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table",
+    "hodgson_1843",
+    "va_plan"
+  ],
+  "locator": "table; statement A: 186 ft 1.03 in = 56.72 m",
+  "method": "The cut (half length 21.35 m) is solved from four photographs together (solves/outside.json); the held-back photo differs by 0.4 m (median)",
+  "derived_from": [],
+  "note": ""
+}

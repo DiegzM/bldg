@@ -1,0 +1,17 @@
+{
+  "id": "c-roofs-1800",
+  "attribute": "roof.early",
+  "value": "Low hipped shingle roof hidden behind the balustrade on the north wing, with a skylight over the stair and brick chimneys; an iron roof of the same shape on the south wing",
+  "valid_from": 1800,
+  "valid_to": 1814,
+  "level": "documented",
+  "sources": [
+    "allen_01",
+    "allen_02",
+    "birch_1800"
+  ],
+  "locator": "section of the north wing; chapter 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

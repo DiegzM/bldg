@@ -1,0 +1,15 @@
+{
+  "id": "c-frame-plan",
+  "attribute": "frame.plan",
+  "value": "column lines 6 m apart, 4 by 4 in the tower, beams reaching past the columns to the glass",
+  "level": "documented",
+  "valid_from": 1950,
+  "valid_to": null,
+  "sources": [
+    "paper_1956"
+  ],
+  "locator": "Fig. 2 plans",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,31 @@
+{
+  "id": "roof-rooms-m",
+  "name": "Roof of the rooms, by the later chapel",
+  "generator": "mqc_lean_roof",
+  "params": {
+    "length": 14.7,
+    "depth": 4.97,
+    "low": 10.8,
+    "high": 12.0,
+    "over": 0.0
+  },
+  "position": [
+    10.9,
+    -111.37,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": 1697,
+  "claims": [
+    "c-roofs",
+    "c-qibla-3",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

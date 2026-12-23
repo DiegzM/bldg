@@ -1,0 +1,15 @@
+{
+  "id": "c-east-balcony",
+  "attribute": "palas.east_balcony",
+  "value": "balcony on four brackets below a three-arch door",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "court_east_gable"
+  ],
+  "locator": "middle of the gable",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

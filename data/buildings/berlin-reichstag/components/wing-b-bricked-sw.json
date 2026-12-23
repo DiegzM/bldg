@@ -1,0 +1,121 @@
+{
+ "id": "wing-b-bricked-sw",
+ "name": "Wing windows, bricked up, south-west",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0,
+     0.9
+    ],
+    "b": [
+     28.8,
+     0.9
+    ],
+    "openings": [
+     {
+      "at": 25.6,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round"
+     },
+     {
+      "at": 25.6,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "rise": 0.8
+     },
+     {
+      "at": 19.6,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round"
+     },
+     {
+      "at": 19.6,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "rise": 0.8
+     },
+     {
+      "at": 13.7,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round"
+     },
+     {
+      "at": 13.7,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "rise": 0.8
+     },
+     {
+      "at": 7.8,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round"
+     },
+     {
+      "at": 7.8,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "rise": 0.8
+     },
+     {
+      "at": 1.8,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round"
+     },
+     {
+      "at": 1.8,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "rise": 0.8
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  19.4,
+  -43.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-west-front",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

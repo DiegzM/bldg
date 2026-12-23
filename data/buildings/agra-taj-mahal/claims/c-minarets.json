@@ -1,0 +1,18 @@
+{
+  "id": "c-minarets",
+  "attribute": "minarets.size",
+  "value": "centers 47.05 m from the axes, foot 5.65 m across, galleries at 17.0, 28.0 and 40.4 m, tip 48.5 m above the terrace",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bourne_1080",
+    "from_mosque",
+    "front_long_lens",
+    "wp_koch_table"
+  ],
+  "locator": "table: 5.65 m, 43.02 m",
+  "method": "foot and height by Barraud; galleries solved from four photographs together (solves/outside.json); the held-back photo differs by 0.4 m (median). Drawn upright: the outward lean often told of was not measured from a source that states how it was found",
+  "derived_from": [],
+  "note": ""
+}

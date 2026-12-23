@@ -1,0 +1,14 @@
+{
+  "id": "c-court-furniture",
+  "attribute": "room.court_furniture",
+  "value": "raised justices' bench on the west side, three jury boxes, turned rail with two gates at X 8.06, witness stand and prisoner's dock",
+  "level": "documented",
+  "valid_from": 1968,
+  "valid_to": null,
+  "sources": [
+    "habs_09",
+    "nps_court"
+  ],
+  "locator": "first floor plan; the article's photo and its text on the 1950s and 60s work",
+  "method": "Layout read off the plan. Heights scaled in the photo from the 5.7 m wide bench: bench front 1.8 m, rail about 1 m. 1968 is the last restoration drawing set the sheet names, taken as the date it was complete."
+}

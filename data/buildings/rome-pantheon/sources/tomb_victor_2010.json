@@ -1,0 +1,25 @@
+{
+  "id": "tomb_victor_2010",
+  "url": "https://commons.wikimedia.org/wiki/File:Rome_-_Tomb_of_Victor_Emmanuel_II_(5185422445).jpg",
+  "title": "Tomb of Victor Emmanuel II, 2010",
+  "kind": "photo",
+  "note": "West round recess: black bronze plate with a shield and palms under it and an eagle over it, a tall bronze tablet below, veined white marble dado.",
+  "date": "2010-10-10",
+  "date_basis": "date on the page",
+  "author": "Dennis G. Jarvis",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "19dd24571fd79da3292ca058ea29fccecab5ab2100d7cea01ae8b38638d9a9a3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89855,
+    "lon": 12.47672,
+    "heading_deg": 266,
+    "shows": "inside: west recess",
+    "approximate": true
+  }
+}

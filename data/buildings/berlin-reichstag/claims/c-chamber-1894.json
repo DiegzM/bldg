@@ -1,0 +1,16 @@
+{
+  "id": "c-chamber-1894",
+  "attribute": "chamber.1894",
+  "value": "about 29 by 21 m, paneled in wood, president on the east side, galleries on the other three",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "kick_plan_main",
+    "loc_session"
+  ],
+  "locator": null,
+  "method": "Size and galleries from the plan, paneling from the photograph.",
+  "derived_from": [],
+  "note": ""
+}

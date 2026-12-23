@@ -1,0 +1,25 @@
+{
+  "id": "deck_cage",
+  "name": "Wire cage of the lookout",
+  "generator": "deck_cage",
+  "params": {
+    "d": 5.62,
+    "z0": 139.95,
+    "z1": 141.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-deck",
+    "c-cage",
+    "c-steel-color"
+  ]
+}

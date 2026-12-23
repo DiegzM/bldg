@@ -1,0 +1,18 @@
+{
+  "id": "c-foundations",
+  "attribute": "nave.foundations",
+  "value": "Low stone footings mark the lost nave, narthex, tower and baptistry.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "stone_church_2019_1",
+    "stone_church_2019_2",
+    "air_2026"
+  ],
+  "locator": null,
+  "method": "The nave footings show from 1812. The south part was dug out after the 1936 survey, which does not show it; 1938 is a guess. The pilaster stubs belong to the repairs finished about 2004.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+ "id": "haviland-rosette",
+ "name": "Plaster rosette",
+ "generator": "ihall_rosette",
+ "params": {
+  "x": 25.6,
+  "y": 6.78,
+  "z": 6.76,
+  "r": 2.0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1831,
+ "valid_to": 1964,
+ "claims": [
+  "c-assembly-haviland",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

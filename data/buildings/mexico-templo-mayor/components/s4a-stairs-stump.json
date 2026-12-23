@@ -1,0 +1,100 @@
+{
+  "id": "s4a-stairs-stump",
+  "name": "Stage IVa, the double stair, broken off in the 1520s",
+  "generator": "tmay_stairs",
+  "params": {
+    "body": {
+      "base": [
+        -21,
+        -28.6,
+        20.4,
+        27.8
+      ],
+      "z0": -3.6,
+      "foot": 0.3,
+      "tiers": [],
+      "stairs": {
+        "x0": -26.1,
+        "x1": -8.52,
+        "z0": -3.6,
+        "z1": 18.58,
+        "n": 85,
+        "foot": 0.3,
+        "flights": [
+          [
+            1.9,
+            14.3
+          ],
+          [
+            -17.3,
+            -4.9
+          ]
+        ],
+        "rails": [
+          [
+            14.305,
+            18.1
+          ],
+          [
+            -1.495,
+            1.895
+          ],
+          [
+            -4.895,
+            -1.505
+          ],
+          [
+            -20.6,
+            -17.305
+          ]
+        ],
+        "rail": {
+          "up": 0.4,
+          "front": 0.35,
+          "z_kink": 13.7,
+          "knot": 0.665,
+          "top": 0.02,
+          "steep": 0.18
+        }
+      }
+    },
+    "cut": {
+      "rect": [
+        -32,
+        -34,
+        26,
+        33
+      ],
+      "step": 2.0,
+      "rough": 0.3,
+      "z": -0.3,
+      "seed": 4,
+      "zones": []
+    },
+    "core": "+#7d7266"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "valid_to": 1978,
+  "claims": [
+    "c-stage4a-date",
+    "c-plan-4",
+    "c-heights",
+    "c-stairs",
+    "c-cut-heights",
+    "c-demolition",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "replaces": "s4a-stairs"
+}

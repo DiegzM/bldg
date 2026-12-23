@@ -1,0 +1,16 @@
+{
+  "id": "c-sign-south",
+  "attribute": "sign.south",
+  "value": "LATINO SEGUROS in white on blue on the south side",
+  "level": "documented",
+  "valid_from": 2016,
+  "valid_to": null,
+  "sources": [
+    "commons_seguros_2020",
+    "commons_south_drone_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "In place by February 2020; 2016 is guessed from boards being changed in 2015"
+}

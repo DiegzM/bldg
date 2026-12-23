@@ -1,0 +1,17 @@
+{
+  "id": "c-east-front",
+  "attribute": "front.east",
+  "value": "carriage porch with four giant columns, three arches and an attic to 32.55 m; wings of five bays with three rows of windows",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "kick_east",
+    "kick_plan_main",
+    "dom_2025"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The four trophies on the attic are plain stand-ins."
+}

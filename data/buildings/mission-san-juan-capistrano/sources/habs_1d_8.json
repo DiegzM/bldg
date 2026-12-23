@@ -1,0 +1,25 @@
+{
+  "id": "habs_1d_8",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_WEST_DOOR_OF_REFECTORY_-_Mission_San_Juan_Capistrano,_Padre%27s_Campanerio,_Olive_Street,_between_U.S._HABS_CAL,30-SAJUC,1D-8.tif",
+  "title": "HABS photo 1D-8: west door of the refectory",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8bb63ef47910f428997e260f1d850c5e69ddf2096c29a1dab02f44066f39dd4a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 63,
+    "shows": "arched plaster frame, plank door, brick seat",
+    "approximate": true
+  }
+}

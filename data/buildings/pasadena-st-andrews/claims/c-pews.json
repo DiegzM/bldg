@@ -1,15 +1,16 @@
 {
   "id": "c-pews",
-  "attribute": "pews.layout",
-  "value": "two blocks, middle aisle 1.8 m",
+  "attribute": "nave.pews",
+  "value": "two blocks of dark wood pews",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "socal_2024"
+    "fl_nave_2019",
+    "socal_nave_2024"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "number of rows inferred from the spacing",
   "derived_from": [],
-  "note": "The number of rows is fitted to the space"
+  "note": ""
 }

@@ -1,0 +1,17 @@
+{
+  "id": "c-seating",
+  "attribute": "seats",
+  "value": "podium for senators, three tiers of seats at about 37 degrees, wooden steps under the top colonnade",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "tcn_description",
+    "section_plain",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "The section gives the profile; almost no seat survives, so rows are a reconstruction.",
+  "derived_from": [],
+  "note": ""
+}

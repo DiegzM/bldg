@@ -1,0 +1,15 @@
+{
+  "id": "c-church-half",
+  "attribute": "church.building_site",
+  "value": "walls half way up",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Between the start about 1756 and the inventory of 1772 no record gives the height; half height is drawn.",
+  "derived_from": [
+    "c-church-begun"
+  ],
+  "note": ""
+}

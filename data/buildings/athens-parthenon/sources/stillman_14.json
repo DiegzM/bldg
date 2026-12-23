@@ -1,0 +1,25 @@
+{
+  "id": "stillman_14",
+  "url": "https://commons.wikimedia.org/wiki/File:William_James_Stillman,_The_Acropolis_of_Athens,_plate_14,_1869-1870,_NGA_135391.jpg",
+  "title": "Stillman, The Acropolis of Athens, plate 14",
+  "kind": "photo",
+  "note": "Inside looking west: wall ends stepped like stairs, west door wall, north columns 7, 8 and 9 from the west.",
+  "date": "1869/1870",
+  "date_basis": "National Gallery of Art date",
+  "author": "William James Stillman",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4c6e47e7f81840d7e9168299dbc17d6d80ee86b5a9dd5c7f1503d33a89c3a7a5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9716,
+    "lon": 23.7271,
+    "heading_deg": 257,
+    "shows": "inside, looking west",
+    "approximate": true
+  }
+}

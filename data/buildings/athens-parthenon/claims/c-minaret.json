@@ -1,0 +1,17 @@
+{
+  "id": "c-minaret",
+  "attribute": "minaret.dates",
+  "value": "the south-west stair tower carried a minaret from about 1458",
+  "level": "inferred",
+  "valid_from": 1458,
+  "valid_to": 1687,
+  "sources": [
+    "view_1670",
+    "wp_mosque",
+    "penrose_pl3"
+  ],
+  "locator": null,
+  "method": "the drawing puts the minaret where Penrose draws the tower; some scholars doubt the place",
+  "derived_from": [],
+  "note": ""
+}

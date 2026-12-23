@@ -1,0 +1,25 @@
+{
+  "id": "commons_alameda_1986",
+  "url": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico,_Alameda_Central_1986_01.jpg",
+  "title": "Commons: Alameda fountain and tower, July 1986",
+  "kind": "photo",
+  "note": "Bulb clock lit, both signs, earlier top.",
+  "date": "1986-07",
+  "date_basis": "date taken, on the file page",
+  "author": "LBM1948",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d20c3e18d94ffe670e40273450673942d897a63ce9033683ad326d4c01b56b9f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43588,
+    "lon": -99.143644,
+    "heading_deg": 125,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

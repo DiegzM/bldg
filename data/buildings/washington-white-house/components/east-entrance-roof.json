@@ -1,0 +1,57 @@
+{
+ "id": "east-entrance-roof",
+ "name": "East entrance roof",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    93.05,
+    -12.05
+   ],
+   [
+    103.05,
+    -12.05
+   ],
+   [
+    103.05,
+    -5.7
+   ],
+   [
+    108.95,
+    -5.7
+   ],
+   [
+    108.95,
+    8.1
+   ],
+   [
+    103.05,
+    8.1
+   ],
+   [
+    103.05,
+    14.45
+   ],
+   [
+    93.05,
+    14.45
+   ]
+  ],
+  "z0": 4.0,
+  "z1": 4.62
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1942,
+ "claims": [
+  "c-east-entrance-1902",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-column-ne",
+  "attribute": "porch.corner_column",
+  "value": "the front column at the east corner was lost and replaced under Urban VIII with a pink granite shaft",
+  "level": "documented",
+  "valid_from": 1626,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

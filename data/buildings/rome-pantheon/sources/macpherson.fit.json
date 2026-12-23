@@ -1,0 +1,191 @@
+{
+  "source": "macpherson",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/MacPherson%2C_Robert_-_Das_Pantheon_in_Rom_%28Zeno_Fotografie%29.jpg/1280px-MacPherson%2C_Robert_-_Das_Pantheon_in_Rom_%28Zeno_Fotografie%29.jpg",
+  "size_px": [
+    1280,
+    1023
+  ],
+  "points": [
+    {
+      "px": [
+        1088.0,
+        472.0
+      ],
+      "at": [
+        -16.01,
+        48.2,
+        15.36
+      ],
+      "what": "cap c8"
+    },
+    {
+      "px": [
+        1093.0,
+        868.0
+      ],
+      "at": [
+        -16.01,
+        48.35,
+        1.35
+      ],
+      "what": "foot c8"
+    },
+    {
+      "px": [
+        672.0,
+        236.0
+      ],
+      "at": [
+        0.0,
+        49.2,
+        26.27
+      ],
+      "what": "peak"
+    },
+    {
+      "px": [
+        243.0,
+        430.0
+      ],
+      "at": [
+        17.85,
+        49.2,
+        18.75
+      ],
+      "what": "gable corner E"
+    },
+    {
+      "px": [
+        1064.0,
+        228.0
+      ],
+      "at": [
+        -17.15,
+        33.8,
+        31.87
+      ],
+      "what": "block corner W"
+    },
+    {
+      "px": [
+        394.0,
+        262.0
+      ],
+      "at": [
+        17.15,
+        33.8,
+        31.87
+      ],
+      "what": "block corner E"
+    },
+    {
+      "px": [
+        885.0,
+        211.0
+      ],
+      "at": [
+        -8.226,
+        32.968,
+        33.8
+      ],
+      "what": "tower W inner"
+    },
+    {
+      "px": [
+        1013.0,
+        209.0
+      ],
+      "at": [
+        -14.847,
+        32.968,
+        33.8
+      ],
+      "what": "tower W outer"
+    },
+    {
+      "px": [
+        452.0,
+        236.0
+      ],
+      "at": [
+        14.847,
+        32.968,
+        33.8
+      ],
+      "what": "tower E outer"
+    },
+    {
+      "px": [
+        566.0,
+        233.0
+      ],
+      "at": [
+        8.226,
+        32.968,
+        33.8
+      ],
+      "what": "tower E inner"
+    },
+    {
+      "px": [
+        586.0,
+        232.0
+      ],
+      "at": [
+        8.226,
+        30.629,
+        33.8
+      ],
+      "what": "tower E inner rear"
+    },
+    {
+      "px": [
+        941.0,
+        33.0
+      ],
+      "at": [
+        -11.537,
+        31.798,
+        44.551
+      ],
+      "what": "tower W top"
+    },
+    {
+      "px": [
+        523.0,
+        60.0
+      ],
+      "at": [
+        11.537,
+        31.798,
+        44.551
+      ],
+      "what": "tower E top"
+    },
+    {
+      "px": [
+        868.0,
+        97.0
+      ],
+      "at": [
+        -7.526,
+        33.668,
+        39.914
+      ],
+      "what": "tower W cornice"
+    },
+    {
+      "px": [
+        437.0,
+        125.0
+      ],
+      "at": [
+        15.547,
+        33.668,
+        39.914
+      ],
+      "what": "tower E cornice"
+    }
+  ],
+  "roll": true
+}

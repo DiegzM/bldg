@@ -1,0 +1,21 @@
+{
+  "id": "stalls-s",
+  "name": "Choir stalls, south",
+  "generator": "mqc_seats",
+  "params": {
+    "length": 17.5,
+    "rows": 2,
+    "back": 4.2
+  },
+  "position": [
+    17.3,
+    -55.05,
+    0.06
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1757,
+  "valid_to": null,
+  "claims": [
+    "c-cath-fittings"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-inscription-2",
+  "attribute": "porch.inscription_small",
+  "value": "two lines of small cut letters on the beam under the big ones, about a repair in 202",
+  "level": "documented",
+  "valid_from": 202,
+  "valid_to": null,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "a smooth band is enough at this scale"
+}

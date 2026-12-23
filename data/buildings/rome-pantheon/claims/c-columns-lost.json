@@ -1,0 +1,17 @@
+{
+  "id": "c-columns-lost",
+  "attribute": "porch.columns_lost",
+  "value": "the three columns of the east side were gone from the Middle Ages, the corner one until about 1626, the two behind until about 1666",
+  "level": "inferred",
+  "valid_from": 1400,
+  "valid_to": 1666,
+  "sources": [
+    "anonymus_b_front",
+    "wiki_en",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "the articles say they were missing by the 1400s; the drawing of about 1538 shows seven front columns; the first year is a guess",
+  "derived_from": [],
+  "note": ""
+}

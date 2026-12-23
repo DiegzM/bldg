@@ -1,0 +1,30 @@
+{
+  "id": "floor_squares_nave",
+  "name": "Dark floor squares of the nave",
+  "generator": "ndame_inlay",
+  "params": {
+    "areas": [
+      [
+        24,
+        -1.1,
+        62,
+        1.1,
+        0
+      ]
+    ],
+    "size": 0.75
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1714,
+  "color": {
+    "claim": "c-color-floor-dark"
+  },
+  "claims": [
+    "c-finish-floor",
+    "c-color-floor-dark"
+  ]
+}

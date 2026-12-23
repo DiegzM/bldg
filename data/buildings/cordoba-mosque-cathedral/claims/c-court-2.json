@@ -1,0 +1,16 @@
+{
+  "id": "c-court-2",
+  "attribute": "court.second",
+  "value": "court lengthened to the north, its wall today 60.6 m from the front",
+  "valid_from": 951,
+  "valid_to": 987,
+  "level": "inferred",
+  "sources": [
+    "chapter_abd3",
+    "osm_mosque"
+  ],
+  "locator": null,
+  "method": "the texts date it; the wall is placed where it stands today",
+  "derived_from": [],
+  "note": "Whether it had galleries is disputed: a writer of the 1500s says there were none, the English encyclopedia speaks of porticoes. If drawn, they are a guess."
+}

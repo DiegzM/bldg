@@ -1,0 +1,100 @@
+{
+ "id": "sash-ground-north-1817",
+ "name": "Ground floor windows, north",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   51.64,
+   26.45
+  ],
+  "b": [
+   -0.4,
+   26.45
+  ],
+  "openings": [
+   {
+    "at": 40.72,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 11.32,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 44.82,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 7.22,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 48.92,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   },
+   {
+    "at": 3.12,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59,
+    "panes": [
+     4,
+     3
+    ],
+    "meet": 1
+   }
+  ],
+  "deep": 0.24,
+  "inside": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-windows",
+  "c-north-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

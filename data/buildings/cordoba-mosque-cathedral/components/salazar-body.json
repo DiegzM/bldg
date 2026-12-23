@@ -1,0 +1,39 @@
+{
+  "id": "salazar-body",
+  "name": "Chapel of Cardinal Salazar",
+  "generator": "mqc_drum",
+  "params": {
+    "half": 7.4,
+    "z0": 9.0,
+    "z1": 20.1,
+    "rise": 4.8,
+    "over": 0.5,
+    "band": 0.8,
+    "windows": {
+      "n": 1,
+      "w": 1.5,
+      "sill": 12.4,
+      "head": 14.9,
+      "shape": "round",
+      "plain": 1
+    },
+    "neck": {
+      "spike": 4.7
+    },
+    "roof": "#97795a"
+  },
+  "position": [
+    18.25,
+    -108.0,
+    0
+  ],
+  "valid_from": 1697,
+  "valid_to": null,
+  "claims": [
+    "c-salazar",
+    "c-color-yellow"
+  ],
+  "color": {
+    "claim": "c-color-yellow"
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "east-arcade-floor",
+ "name": "East arcade, floor and step",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     32.586,
+     9.2,
+     0,
+     43.03,
+     12.8,
+     0.455
+    ]
+   },
+   {
+    "box": [
+     32.596,
+     12.78,
+     0,
+     43.02,
+     13.15,
+     0.3
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "finish-hall-floor",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-hall-floor"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

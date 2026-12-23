@@ -1,0 +1,23 @@
+{
+  "id": "pv_chapel_2008",
+  "url": "https://palosverdesdailyphoto.blogspot.com/2008/10/st-andrews-catholic-church-pvdp-in.html",
+  "title": "Palos Verdes blog 2008: All Saints chapel",
+  "kind": "photo",
+  "note": "A domed side chapel: paintings on its dome, corners and end wall, stone walls and round arches.",
+  "date": "2008-10-28",
+  "date_basis": "date of the blog post",
+  "archive_url": null,
+  "sha256": "845c1ba828d75db0c532f6b38807194ce9327502c3dbc508b1bfa0175f6f617d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150737,
+    "lon": -118.149367,
+    "heading_deg": 0,
+    "shows": "inside, the domed north chapel",
+    "approximate": true
+  }
+}

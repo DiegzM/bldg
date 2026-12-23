@@ -1,0 +1,178 @@
+{
+ "id": "garden-tower-sw",
+ "name": "Corner tower of the garden, south-west",
+ "generator": "tajm_ring",
+ "params": {
+  "sides": 8,
+  "storeys": [
+   {
+    "r": 7.0355,
+    "z0": -10.5,
+    "z1": 5.3,
+    "arch": {
+     "w": 1.9,
+     "sill": 0.02,
+     "spring": 1.9,
+     "apex": 2.7,
+     "depth": 0.5,
+     "flat": true,
+     "m": 1,
+     "n": 6,
+     "tone": "wall",
+     "back": []
+    },
+    "frames": [
+     [
+      -2.4424,
+      0.02,
+      2.4424,
+      3.3,
+      0.1,
+      0.05,
+      0
+     ],
+     [
+      -2.4424,
+      3.5,
+      -0.05,
+      4.6,
+      0.08,
+      0.05
+     ],
+     [
+      0.05,
+      3.5,
+      2.4424,
+      4.6,
+      0.08,
+      0.05
+     ],
+     [
+      -2.3924,
+      -5.4,
+      -0.25,
+      -0.7,
+      0.09,
+      0.04
+     ],
+     [
+      0.25,
+      -5.4,
+      2.3924,
+      -0.7,
+      0.09,
+      0.04
+     ]
+    ],
+    "frame_tone": "+#d8cdbb",
+    "moldings": [
+     [
+      4.65,
+      4.95,
+      0.2
+     ]
+    ],
+    "rail": {
+     "out": 0.95,
+     "h": 0.0
+    }
+   }
+  ],
+  "top": {
+   "z": 11.6,
+   "r": 3.0,
+   "h": 4.3,
+   "spring": 2.75,
+   "apex": 3.5,
+   "w": 1.86,
+   "t": 0.22,
+   "lobes": 5,
+   "n": 6,
+   "plinth": [
+    4.75,
+    1.35
+   ],
+   "eave": {
+    "out": 1.7,
+    "drop": 0.5,
+    "t": 0.1
+   },
+   "drum": [
+    2.95,
+    0.48
+   ],
+   "dome": [
+    [
+     2.85,
+     0
+    ],
+    [
+     3.0,
+     0.4
+    ],
+    [
+     2.93,
+     0.95
+    ],
+    [
+     2.6,
+     1.6
+    ],
+    [
+     2.05,
+     2.15
+    ],
+    [
+     1.35,
+     2.6
+    ],
+    [
+     0.8,
+     2.95
+    ]
+   ],
+   "lotus": [
+    1.5,
+    2.4,
+    0.2,
+    3.3,
+    16
+   ],
+   "finial": 1.3,
+   "dome_sides": 24,
+   "scale": 1.2,
+   "dome_tone": "+#d9d0ba"
+  },
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#d8cdbb",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  }
+ },
+ "position": [
+  -148,
+  -357,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-towers",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

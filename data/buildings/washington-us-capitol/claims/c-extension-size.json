@@ -1,0 +1,16 @@
+{
+  "id": "c-extension-size",
+  "attribute": "footprint.extensions",
+  "value": "Each wing 43.5 m north to south by 72.8 m east to west (142 ft 8 in by 238 ft 10 in) without porticoes, 13.4 m (44 ft) from the old building",
+  "valid_from": 1857,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "brown_extension",
+    "osm_outline"
+  ],
+  "locator": "chapter XII, description of the approved plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

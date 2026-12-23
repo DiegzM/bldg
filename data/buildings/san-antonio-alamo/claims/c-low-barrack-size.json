@@ -1,0 +1,16 @@
+{
+  "id": "c-low-barrack-size",
+  "attribute": "low_barrack.size",
+  "value": "33.8 x 5.7 m, gate 3.35 m wide and 4.27 m high",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "everett_plan_1846",
+    "thc_low_barrack"
+  ],
+  "locator": "plan; marker text",
+  "method": "Length and depth read off Everett's plan of 1846 against the known length of the Long Barrack; gate from the marker (11 x 14 feet). Wall height about 4 varas as in the inventory of 1793.",
+  "derived_from": [],
+  "note": ""
+}

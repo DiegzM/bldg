@@ -1,0 +1,85 @@
+{
+  "id": "tower_vaults",
+  "name": "Vaults under the towers",
+  "generator": "ndame_vaults",
+  "params": {
+    "cells": [
+      [
+        [
+          6.0,
+          -7.7
+        ],
+        [
+          11.1,
+          -7.7
+        ],
+        [
+          16.8,
+          -7.7
+        ],
+        [
+          16.8,
+          -18.9
+        ],
+        [
+          11.1,
+          -18.9
+        ],
+        [
+          6.0,
+          -18.9
+        ]
+      ],
+      [
+        [
+          6.0,
+          18.9
+        ],
+        [
+          11.1,
+          18.9
+        ],
+        [
+          16.8,
+          18.9
+        ],
+        [
+          16.8,
+          7.7
+        ],
+        [
+          11.1,
+          7.7
+        ],
+        [
+          6.0,
+          7.7
+        ]
+      ]
+    ],
+    "spring": 8.0,
+    "crown": 14.3,
+    "edge": 13.8,
+    "n": 5,
+    "rib": [
+      0.34,
+      0.34
+    ],
+    "boss": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ]
+}

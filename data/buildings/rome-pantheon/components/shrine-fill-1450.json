@@ -1,0 +1,30 @@
+{
+  "id": "shrine-fill-1450",
+  "name": "Wall painting of about 1450",
+  "generator": "panth_fills",
+  "params": {
+    "r": 21.78,
+    "z": 2.2,
+    "items": [
+      {
+        "at": 292.5,
+        "kind": "painting"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1450,
+  "valid_to": null,
+  "claims": [
+    "c-shrine-figures",
+    "c-color-white-marble"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  },
+  "note": "A plain stand-in shape, not a likeness."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chacmool_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_044.jpg",
+  "title": "Chacmool in 2015: before the shrine of Tlaloc",
+  "kind": "photo",
+  "note": "Keeps black, red, white and blue paint; behind it the leaning wall and the painted pillar.",
+  "date": "2015-07-14",
+  "date_basis": "EXIF on the page",
+  "author": "Mike Peel",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "736004e911f4b9c92ed190f590385f0d1b469e3054fc50ce26f32c1f97750d18",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43493,
+    "lon": -99.13145,
+    "heading_deg": 70,
+    "shows": "chacmool and north shrine",
+    "approximate": true
+  }
+}

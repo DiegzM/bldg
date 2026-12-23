@@ -1,0 +1,68 @@
+{
+  "id": "church-inner-cornice",
+  "name": "Cornice inside transepts and sanctuary",
+  "generator": "inner_cornice",
+  "params": {
+    "top": 7.88,
+    "runs": [
+      [
+        [
+          15.2,
+          45.7
+        ],
+        [
+          9.5,
+          45.7
+        ]
+      ],
+      [
+        [
+          -0.6,
+          45.78
+        ],
+        [
+          -7.53,
+          45.78
+        ]
+      ],
+      [
+        [
+          8.78,
+          47.5
+        ],
+        [
+          8.78,
+          50.9
+        ]
+      ],
+      [
+        [
+          0.12,
+          50.9
+        ],
+        [
+          0.12,
+          47.5
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-dressed"
+  },
+  "color": {
+    "claim": "c-color-dressed"
+  },
+  "claims": [
+    "c-church-pilasters",
+    "c-finish-dressed",
+    "c-color-dressed"
+  ]
+}

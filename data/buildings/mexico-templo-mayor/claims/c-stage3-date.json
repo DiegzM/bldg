@@ -1,0 +1,15 @@
+{
+  "id": "c-stage3-date",
+  "attribute": "stage 3.built",
+  "value": "about 1431",
+  "valid_from": 1431,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mxdesc_etapas"
+  ],
+  "locator": "paragraph on this stage",
+  "method": null,
+  "derived_from": [],
+  "note": "Chronology of Eduardo Matos Moctezuma, from a 4 Reed sign on the back of the base. Other scholars shift some stages to other rulers."
+}

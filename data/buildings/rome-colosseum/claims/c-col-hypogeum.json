@@ -1,0 +1,16 @@
+{
+  "id": "c-col-hypogeum",
+  "attribute": "color.hypogeum",
+  "value": "#a08c78",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_2026_58",
+    "drone_above_2021"
+  ],
+  "locator": null,
+  "method": "Tuff and brick mixed, judged by eye from the photos.",
+  "derived_from": [],
+  "note": ""
+}

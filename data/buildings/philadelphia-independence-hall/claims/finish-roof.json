@@ -1,0 +1,16 @@
+{
+  "id": "finish-roof",
+  "attribute": "finish.roof",
+  "value": "wood-shingle",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16",
+    "habs_12"
+  ],
+  "locator": "materials list: dressed cedar shakes",
+  "method": null,
+  "derived_from": [],
+  "note": "The deck between the balustrades is flat seam copper."
+}

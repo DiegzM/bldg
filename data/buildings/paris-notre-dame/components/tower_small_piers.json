@@ -1,0 +1,40 @@
+{
+  "id": "tower_small_piers",
+  "name": "Middle piers under the towers",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        10.95,
+        -7.0
+      ],
+      [
+        10.95,
+        7.0
+      ]
+    ],
+    "r": 0.62,
+    "cap": 7.0,
+    "ring": 6,
+    "ring_r": 0.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

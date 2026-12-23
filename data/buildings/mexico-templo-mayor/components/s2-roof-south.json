@@ -1,0 +1,88 @@
+{
+  "id": "s2-roof-south",
+  "name": "Stage II, shrine of Huitzilopochtli, roof",
+  "generator": "tmay_shrine_roof",
+  "params": {
+    "rect": [
+      5.45,
+      -16.0,
+      12.25,
+      -0.7
+    ],
+    "z": 1.9,
+    "roof": {
+      "height": 4.6,
+      "lean": [
+        1.403,
+        1.183,
+        1.403,
+        1.183
+      ],
+      "over": 0.12,
+      "moldings": [
+        [
+          0.0,
+          0.14,
+          0.3
+        ],
+        [
+          0.93,
+          0.12,
+          0.3
+        ]
+      ],
+      "patches": [
+        {
+          "from": 0.1,
+          "to": 0.9,
+          "spans": [
+            [
+              0.08,
+              0.92
+            ]
+          ],
+          "color": "#a5342b"
+        }
+      ],
+      "studs": {
+        "rows": 5,
+        "count": 8,
+        "size": 0.372,
+        "color": "#ece7da",
+        "from": 0.14,
+        "to": 0.86
+      },
+      "crest": {
+        "kind": "step",
+        "w": 0.775,
+        "h": 1.1,
+        "count": 12,
+        "side_count": 4,
+        "color": "#a5342b"
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1390,
+  "valid_to": 1431,
+  "claims": [
+    "c-stage2-date",
+    "c-plan-2",
+    "c-heights",
+    "c-shrines-2",
+    "c-shrines-2-top",
+    "c-color-south",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

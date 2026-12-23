@@ -1,0 +1,31 @@
+{
+ "id": "plinth-stair-rail",
+ "name": "Parapet round the head of the stair",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 9.0,
+  "h": 0.68,
+  "posts": 2.25,
+  "kind": "panel",
+  "t": 0.14
+ },
+ "position": [
+  -4.5,
+  -48.14,
+  5.58
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

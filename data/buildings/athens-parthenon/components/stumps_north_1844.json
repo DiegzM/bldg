@@ -1,0 +1,69 @@
+{
+  "id": "stumps_north_1844",
+  "name": "North columns, partly set up",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          26.1806,
+          29.866
+        ]
+      },
+      {
+        "at": [
+          30.4753,
+          29.866
+        ],
+        "top": 4.6
+      },
+      {
+        "at": [
+          34.77,
+          29.866
+        ]
+      },
+      {
+        "at": [
+          43.3594,
+          29.866
+        ],
+        "top": 7.1
+      },
+      {
+        "at": [
+          47.6541,
+          29.866
+        ],
+        "top": 6.4
+      }
+    ],
+    "height": 10.44,
+    "lower": 1.905,
+    "upper": 1.487,
+    "echinus": 0.513,
+    "abacus": 0.35,
+    "abacus_width": 2.06,
+    "base": 1.885
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1844,
+  "valid_to": 1933,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-columns",
+    "c-colonnade",
+    "c-north-stumps",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

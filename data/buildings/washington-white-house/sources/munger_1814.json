@@ -1,0 +1,25 @@
+{
+  "id": "munger_1814",
+  "url": "https://commons.wikimedia.org/wiki/File:The_President%27s_House_by_George_Munger,_1814-1815_-_Crop.jpg",
+  "title": "Munger watercolor: burned President's House",
+  "kind": "drawing",
+  "note": "north and east fronts after the fire of August 1814: walls, parapet and chimneys standing, roof and windows gone",
+  "date": "1814/1815",
+  "date_basis": "caption",
+  "author": "George Munger",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3d1ccf6e6c8c8cdaf774ddb865129a6df6e5d3f131cea0c7999ae80fb2977f8a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8982,
+    "lon": -77.0355,
+    "heading_deg": 215,
+    "shows": "north and east fronts, burned",
+    "approximate": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-senate-ext",
+  "attribute": "built.senate_extension",
+  "value": "Senate wing: Senate in its new chamber January 1859, east portico built from 1862, north portico from August 1865",
+  "valid_from": 1859,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_09",
+    "allen_10",
+    "brown_dome_built"
+  ],
+  "locator": "chapters 9 and 10",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

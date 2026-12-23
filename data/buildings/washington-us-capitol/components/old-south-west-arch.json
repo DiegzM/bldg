@@ -1,0 +1,48 @@
+{
+  "id": "old-south-west-arch",
+  "name": "Tall round arch round the middle bay, west front of the south (old House) wing",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          -14.55
+        ],
+        "b": [
+          0,
+          14.55
+        ],
+        "openings": [
+          {
+            "at": 14.55,
+            "w": 3.9,
+            "sill": 7.35,
+            "head": 15.75,
+            "top": "round",
+            "case": 0.26,
+            "fill": false,
+            "proud": 0.08
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    -18.7,
+    -39.0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1807,
+  "valid_to": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-south-wing-1807",
+    "c-color-sandstone"
+  ],
+  "color": {
+    "claim": "c-color-sandstone"
+  }
+}

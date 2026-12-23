@@ -1,0 +1,18 @@
+{
+  "id": "mono_north",
+  "url": "https://archive.org/download/gri_33125008638955/page/n62_w1600.jpg",
+  "title": "Monographie plates 19-20: north side",
+  "kind": "drawing",
+  "note": "West half; the east half is page n61. Chapels, transept front, flying buttress piers, roof and north tower.",
+  "archive_url": null,
+  "sha256": "3efbd35e342e08f80bda93257433b64b195d194ec96deee16b1a731f1a3ada69",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1853",
+  "date_basis": "title page of the volume",
+  "author": "J.-B. Lassus and E. Viollet-le-Duc",
+  "publisher": "A. Morel; Internet Archive"
+}

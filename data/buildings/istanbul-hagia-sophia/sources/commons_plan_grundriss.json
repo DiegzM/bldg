@@ -1,0 +1,15 @@
+{
+  "id": "commons_plan_grundriss",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Grundriss.jpg",
+  "title": "Printed plan: gallery level above, ground level below",
+  "kind": "drawing",
+  "note": "Old printed plan with both levels; agrees with the other plans within 0.3 m.",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9b00e4c65d46c66f78235caa130cc5ef09629628e3cf543719b9a8d729b37cf6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

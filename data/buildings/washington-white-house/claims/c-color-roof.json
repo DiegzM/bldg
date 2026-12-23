@@ -1,0 +1,15 @@
+{
+  "id": "c-color-roof",
+  "attribute": "color.roof",
+  "value": "#6d7175",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_wing_1984"
+  ],
+  "locator": null,
+  "method": "grey slate, by eye from photos of the wings and house",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-low-barrack-gone",
+  "attribute": "low_barrack.gone",
+  "value": "1871",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "thc_low_barrack"
+  ],
+  "locator": "marker text",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

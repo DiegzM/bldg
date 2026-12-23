@@ -1,0 +1,25 @@
+{
+  "id": "panini_1734",
+  "url": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini,_Interior_of_the_Pantheon,_Rome,_c._1734,_NGA_165.jpg",
+  "title": "Panini, about 1734: inside, towards the door",
+  "kind": "drawing",
+  "note": "Painting made before the attic was redone: white and colored attic with thin red pilasters and grated windows, statues in the shrines.",
+  "date": "1734",
+  "date_basis": "date on the page",
+  "author": "Giovanni Paolo Panini",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2b00d047c80888b562c0e610af1d43b8d2d7da9fac3132f44fc3953301929592",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89838,
+    "lon": 12.47684,
+    "heading_deg": 356,
+    "shows": "inside: entrance and north side",
+    "approximate": true
+  }
+}

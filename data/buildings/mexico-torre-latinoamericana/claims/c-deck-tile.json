@@ -1,0 +1,15 @@
+{
+  "id": "c-deck-tile",
+  "attribute": "lookout.finish",
+  "value": "mosaic",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_deck_2015"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

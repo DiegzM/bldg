@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-marble",
+  "attribute": "finish.trim",
+  "value": "marble",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "white Pentelic marble for capitals, bases and beams"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rafters_2014",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_%E2%80%94_Porch_Rafters_(14808958671).jpg",
+  "title": "Porch roof from below, 2014",
+  "kind": "photo",
+  "note": "Dark timber trusses and close-set rafters under flat brick tiles.",
+  "date": "2014-06-18",
+  "date_basis": "date on the page",
+  "author": "Amphipolis",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c7a52827967c44132a871f1d6d30300e7590b2973febb377a14ebbbd905e9b65",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8989,
+    "lon": 12.4768,
+    "heading_deg": 0,
+    "shows": "porch roof from inside",
+    "approximate": true
+  }
+}

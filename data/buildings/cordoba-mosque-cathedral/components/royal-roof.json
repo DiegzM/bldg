@@ -1,0 +1,32 @@
+{
+  "id": "royal-roof",
+  "name": "Royal Chapel, roof",
+  "generator": "mqc_hip_roof",
+  "params": {
+    "x0": 4.1,
+    "y0": -78.3,
+    "x1": 18.0,
+    "y1": -68.5,
+    "z": 14.05,
+    "rise": 3.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1371,
+  "valid_to": null,
+  "claims": [
+    "c-royal-chapel",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

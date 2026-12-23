@@ -1,0 +1,41 @@
+{
+  "id": "wall_north",
+  "name": "North wall",
+  "generator": "parth_wall",
+  "params": {
+    "a": [
+      60.42,
+      26.214
+    ],
+    "b": [
+      9.01,
+      26.214
+    ],
+    "z0": 2.583,
+    "z1": 14.72,
+    "thickness": 1.167,
+    "plinth": [
+      1.2,
+      0.03
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": 590,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-cella-plan",
+    "c-church-doors",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "awning",
+  "name": "Awning, partly drawn back",
+  "generator": "colos_awning",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bays": [
+      0,
+      79
+    ],
+    "d0": -0.9,
+    "z0": 54.0,
+    "d1": 60,
+    "z1": 44,
+    "d2": 24,
+    "sag": 2.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 90,
+  "valid_to": 217,
+  "claims": [
+    "c-awning",
+    "c-fin-cloth",
+    "c-col-cloth"
+  ],
+  "finish": {
+    "claim": "c-fin-cloth"
+  },
+  "color": {
+    "claim": "c-col-cloth"
+  }
+}

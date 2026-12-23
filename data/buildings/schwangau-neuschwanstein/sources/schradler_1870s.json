@@ -1,0 +1,24 @@
+{
+  "id": "schradler_1870s",
+  "url": "https://commons.wikimedia.org/wiki/File:Schradler,_Ludwig_-_Neuschwanstein_–_Baustelle_des_Schlosses_(Zeno_Fotografie).jpg",
+  "title": "Ludwig Schradler: the Palas as a shell in scaffold",
+  "kind": "photo",
+  "note": "Gatehouse finished, Palas walls rising inside a timber scaffold, bare rock below.",
+  "date": "1875",
+  "date_basis": "\"circa 1875\" on the file page; read here as 1877 to 1879 from the height of the walls",
+  "author": "Ludwig Schradler",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5553,
+    "lon": 10.7484,
+    "heading_deg": 25,
+    "shows": "south side",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "919beb3d411ea372b855a4cb932d8705eb8086aaf37ee2220dd5394450742bd3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "bower_tower",
+  "name": "Bower: small square tower",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -1,
+        -19.8
+      ],
+      [
+        4.2,
+        -21.1
+      ],
+      [
+        5.7,
+        -15.4
+      ],
+      [
+        0.2,
+        -14.1
+      ]
+    ],
+    "z0": 0,
+    "z1": 16.5,
+    "feet": {
+      "2": 13,
+      "3": -20
+    },
+    "rows": [
+      {
+        "side": 0,
+        "z": 10.55,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "gap": 0.22,
+        "at": [
+          2.7
+        ]
+      },
+      {
+        "side": 0,
+        "z": 5.75,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "gap": 0.22,
+        "at": [
+          2.7
+        ]
+      },
+      {
+        "side": 0,
+        "z": 1.3499999999999999,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "gap": 0.22,
+        "at": [
+          2.7
+        ]
+      },
+      {
+        "side": 3,
+        "z": 10.55,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "gap": 0.22,
+        "at": [
+          3.0
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-windows-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

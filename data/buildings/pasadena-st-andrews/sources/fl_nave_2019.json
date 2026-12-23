@@ -1,0 +1,25 @@
+{
+  "id": "fl_nave_2019",
+  "url": "https://www.flickr.com/photos/pwright2007/49276295813/",
+  "title": "Flickr 2019: nave toward the altar",
+  "kind": "photo",
+  "note": "Whole nave on its axis: trusses, two rows of lights, columns, canopy.",
+  "date": "2019-12-20",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Paul Wright",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "256aa484c675388cdeb04dc63119c40538d5280a3d13fe4d4abc43eec9c96e3a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149107,
+    "heading_deg": 270,
+    "shows": "inside, nave looking west",
+    "approximate": true
+  }
+}

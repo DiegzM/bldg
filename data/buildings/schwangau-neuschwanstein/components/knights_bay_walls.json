@@ -1,0 +1,85 @@
+{
+  "id": "knights_bay_walls",
+  "name": "Knights' House: small north bay",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        30.6,
+        12.6
+      ],
+      [
+        30.6,
+        17
+      ],
+      [
+        26.02,
+        17
+      ]
+    ],
+    "closed": false,
+    "z0": -15,
+    "z1": 13.8,
+    "rows": [
+      {
+        "side": 1,
+        "z": -3.0,
+        "h": 1.7,
+        "w": 0.65,
+        "n": 1,
+        "at": [
+          1.6
+        ]
+      },
+      {
+        "side": 1,
+        "z": 1.0,
+        "h": 1.7,
+        "w": 0.65,
+        "n": 1,
+        "at": [
+          1.6
+        ]
+      },
+      {
+        "side": 1,
+        "z": 6.0,
+        "h": 1.7,
+        "w": 0.65,
+        "n": 1,
+        "at": [
+          1.6
+        ]
+      },
+      {
+        "side": 1,
+        "z": 10.6,
+        "h": 1.7,
+        "w": 0.65,
+        "n": 1,
+        "at": [
+          1.6
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-windows-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-rear-trim",
+  "attribute": "rear.trim",
+  "value": "plain brick belts and an uncarved modillion cornice",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_18",
+    "habs_01"
+  ],
+  "locator": "materials list and text",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

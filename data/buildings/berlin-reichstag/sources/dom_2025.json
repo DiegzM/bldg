@@ -1,0 +1,16 @@
+{
+  "id": "dom_2025",
+  "url": "https://gdi.berlin.de/data/dom/atom/DOM1_388_5818.zip",
+  "title": "Laser survey surface model (DOM1), sheet 388/5818: roof heights",
+  "kind": "record",
+  "status": "ok",
+  "note": "1 m grid, heights above DHHN2016: terrace 65.34, cornice 61.55, tower cornice 74.85, dome rim 89.6.",
+  "date": "2025",
+  "date_basis": "year in the file name",
+  "publisher": "Geoportal Berlin",
+  "fail_count": 0,
+  "sha256": "2966563885dc42fc034295425cb097408143c3f3ecf39daf65f58e74d0ab4d23",
+  "content_type": "application/zip",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

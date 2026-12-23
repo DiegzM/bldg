@@ -1,0 +1,42 @@
+{
+ "id": "south-portico-rail-3",
+ "name": "Iron rail, south portico",
+ "generator": "wh_rail",
+ "params": {
+  "path": [
+   [
+    28.101,
+    -7.011
+   ],
+   [
+    28.643,
+    -6.837
+   ],
+   [
+    29.173,
+    -6.629
+   ],
+   [
+    29.688,
+    -6.388
+   ],
+   [
+    30.188,
+    -6.115
+   ]
+  ],
+  "z": 3.87,
+  "height": 0.95,
+  "step": 0.17
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1824,
+ "valid_to": null,
+ "claims": [
+  "c-south-portico-size"
+ ]
+}

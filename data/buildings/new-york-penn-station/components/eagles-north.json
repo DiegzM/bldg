@@ -1,0 +1,56 @@
+{
+  "id": "eagles-north",
+  "name": "Stone eagles, north",
+  "generator": "pnyc_eagles",
+  "params": {
+    "items": [
+      [
+        -10.6,
+        0,
+        14.89,
+        2.3,
+        0
+      ],
+      [
+        -6.9,
+        0,
+        14.89,
+        2.3,
+        0
+      ],
+      [
+        6.9,
+        0,
+        14.89,
+        2.3,
+        0
+      ],
+      [
+        10.6,
+        0,
+        14.89,
+        2.3,
+        0
+      ]
+    ]
+  },
+  "position": [
+    115.5,
+    129.1,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sculpture",
+    "c-stone-date",
+    "c-gone-sculpture",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

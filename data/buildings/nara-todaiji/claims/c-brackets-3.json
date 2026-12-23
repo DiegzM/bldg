@@ -1,0 +1,17 @@
+{
+  "id": "c-brackets-3",
+  "attribute": "brackets",
+  "value": "tiers of bracket arms set into the columns, with a smaller stack in the middle of every bay",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "front_2011",
+    "front_2007",
+    "bunka_156975"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

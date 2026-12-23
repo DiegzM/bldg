@@ -1,0 +1,15 @@
+{
+  "id": "c-color-infill",
+  "attribute": "color.window_infill",
+  "value": "#b9b6ad",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "iwm_ruin_1945"
+  ],
+  "locator": null,
+  "method": "Pale plaster in a black and white photograph; the cool grey is a guess.",
+  "derived_from": [],
+  "note": ""
+}

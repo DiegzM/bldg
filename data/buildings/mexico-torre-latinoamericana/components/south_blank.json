@@ -1,0 +1,40 @@
+{
+  "id": "south_blank",
+  "name": "Blank wall toward the neighbor on the south",
+  "generator": "solid_walls",
+  "params": {
+    "runs": [
+      [
+        [
+          0.21,
+          0
+        ],
+        [
+          14.1,
+          0
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 11.24
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-render"
+  },
+  "color": {
+    "claim": "c-render-color"
+  },
+  "claims": [
+    "c-south-side",
+    "c-front-year",
+    "c-render",
+    "c-render-color"
+  ]
+}

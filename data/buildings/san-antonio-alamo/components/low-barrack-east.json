@@ -1,0 +1,64 @@
+{
+  "id": "low-barrack-east",
+  "name": "Low Barrack, east of the gate",
+  "generator": "ala_rooms",
+  "params": {
+    "length": 15.72,
+    "depth": 5.7,
+    "height": 3.6,
+    "t": 0.8,
+    "N": [
+      {
+        "at": 2.62,
+        "w": 1.15,
+        "sill": 0.05,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": 1
+      },
+      {
+        "at": 7.86,
+        "w": 1.15,
+        "sill": 0.05,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": 1
+      },
+      {
+        "at": 13.1,
+        "w": 1.15,
+        "sill": 0.05,
+        "head": 2.15,
+        "fill": "planks",
+        "lintel": 1
+      }
+    ],
+    "cross": [
+      5.2,
+      10.5
+    ],
+    "spouts": 0,
+    "parapet": 0.4
+  },
+  "position": [
+    -18.926,
+    -61.548,
+    -0.2
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1803,
+  "valid_to": 1871,
+  "finish": {
+    "claim": "finish-adobe"
+  },
+  "color": {
+    "claim": "color-adobe"
+  },
+  "claims": [
+    "c-low-barrack",
+    "c-low-barrack-size",
+    "c-low-barrack-gone",
+    "finish-adobe",
+    "color-adobe"
+  ]
+}

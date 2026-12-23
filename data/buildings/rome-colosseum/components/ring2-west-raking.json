@@ -1,0 +1,79 @@
+{
+  "id": "ring2-west-raking",
+  "name": "Raking ends, second ring",
+  "generator": "colos_spur",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "items": [
+      {
+        "u": 41.5,
+        "side": 1,
+        "d": 7.3,
+        "t": 1.7,
+        "outline": [
+          [
+            -0.02,
+            0
+          ],
+          [
+            3.3,
+            0
+          ],
+          [
+            0.7,
+            8.8
+          ],
+          [
+            -0.02,
+            8.8
+          ]
+        ]
+      },
+      {
+        "u": 40.5,
+        "side": 1,
+        "d": 7.3,
+        "t": 1.7,
+        "outline": [
+          [
+            -0.02,
+            12.62
+          ],
+          [
+            4.4,
+            12.62
+          ],
+          [
+            0.7,
+            21
+          ],
+          [
+            -0.02,
+            21
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1845,
+  "claims": [
+    "c-ring2-west",
+    "c-fin-brick",
+    "c-col-brick-stern"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick-stern"
+  }
+}

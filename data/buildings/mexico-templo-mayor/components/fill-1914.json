@@ -1,0 +1,60 @@
+{
+  "id": "fill-1914",
+  "name": "Leveling fill, opened at the south-west corner",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -57,
+        -55,
+        36,
+        79
+      ],
+      "z0": -1.4,
+      "foot": 0.6,
+      "tiers": [
+        {
+          "h": 2.85,
+          "lean": 2.5
+        }
+      ]
+    },
+    "inner": [
+      {
+        "base": [
+          -40,
+          -34,
+          -24,
+          -18
+        ],
+        "z0": -3.6,
+        "foot": 0,
+        "tiers": [
+          {
+            "h": 12
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1914,
+  "valid_to": 1978,
+  "claims": [
+    "c-fill",
+    "c-stage-1914",
+    "c-finish-fill",
+    "c-color-fill"
+  ],
+  "finish": {
+    "claim": "c-finish-fill"
+  },
+  "color": {
+    "claim": "c-color-fill"
+  },
+  "replaces": "fill-1522"
+}

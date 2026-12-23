@@ -1,0 +1,48 @@
+{
+  "id": "old-south-east-arch-1819",
+  "name": "Tall round arch round the middle bay, east front of the south (old House) wing",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          -14.55
+        ],
+        "b": [
+          0,
+          14.55
+        ],
+        "openings": [
+          {
+            "at": 14.55,
+            "w": 3.9,
+            "sill": 7.35,
+            "head": 15.75,
+            "top": "round",
+            "case": 0.26,
+            "fill": false,
+            "proud": 0.08
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    18.3,
+    -39.0,
+    0
+  ],
+  "valid_from": 1819,
+  "valid_to": 1961,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-south-wing-1807",
+    "c-color-white"
+  ],
+  "replaces": "old-south-east-arch",
+  "color": {
+    "claim": "c-color-white"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "seats-bare",
+  "name": "Bare concrete under the lost seats",
+  "generator": "colos_band",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bands": [
+      {
+        "bays": [
+          0,
+          79
+        ],
+        "line": [
+          [
+            52.0,
+            2.6
+          ],
+          [
+            46.2,
+            5.6
+          ],
+          [
+            43.4,
+            5.8
+          ],
+          [
+            43.38,
+            7.3
+          ],
+          [
+            35.6,
+            12.0
+          ],
+          [
+            30.9,
+            12.75
+          ],
+          [
+            30.9,
+            13.9
+          ],
+          [
+            17.4,
+            22.6
+          ],
+          [
+            15.6,
+            23.6
+          ]
+        ],
+        "caps": false
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 850,
+  "valid_to": 1349,
+  "claims": [
+    "c-ruin-inside",
+    "c-fin-concrete",
+    "c-col-concrete"
+  ],
+  "finish": {
+    "claim": "c-fin-concrete"
+  },
+  "color": {
+    "claim": "c-col-concrete"
+  }
+}

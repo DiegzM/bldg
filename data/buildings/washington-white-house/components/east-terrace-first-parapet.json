@@ -1,0 +1,45 @@
+{
+ "id": "east-terrace-first-parapet",
+ "name": "First east terrace, parapet",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    60.24,
+    4.33
+   ],
+   [
+    93.0,
+    4.33
+   ],
+   [
+    93.0,
+    14.46
+   ],
+   [
+    60.24,
+    14.46
+   ]
+  ],
+  "z": 3.9,
+  "height": 0.45,
+  "depth": 0.02,
+  "back": 0.24,
+  "closed": true,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1866,
+ "claims": [
+  "c-east-terrace-1807",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

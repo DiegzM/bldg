@@ -1,0 +1,17 @@
+{
+  "id": "c-stern-1807",
+  "attribute": "buttress.east",
+  "value": "plain brick buttress by Stern at the east end; the two arches next to it are walled up on all three storeys",
+  "level": "documented",
+  "valid_from": 1807,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "outside_2026_07",
+    "drone_east_2021"
+  ],
+  "locator": "Speroni",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

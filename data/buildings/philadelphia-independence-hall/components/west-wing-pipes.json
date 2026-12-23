@@ -1,0 +1,38 @@
+{
+ "id": "west-wing-pipes",
+ "name": "West wing, rain pipes",
+ "generator": "ihall_pipes",
+ "params": {
+  "a": [
+   -11.43,
+   14.52
+  ],
+  "b": [
+   -25.11,
+   14.52
+  ],
+  "at": [
+   -0.21,
+   13.89
+  ],
+  "z0": 0.1,
+  "z1": 5.75,
+  "radius": 0.055
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

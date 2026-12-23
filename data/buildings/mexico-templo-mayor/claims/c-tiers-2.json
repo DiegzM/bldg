@@ -1,0 +1,15 @@
+{
+  "id": "c-tiers-2",
+  "attribute": "stage 2.tiers",
+  "value": "two seen, more likely below",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "The upper two can be seen (the top one 2.46 m high); the rest is under the water table.",
+  "derived_from": [],
+  "note": ""
+}

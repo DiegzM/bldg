@@ -1,0 +1,42 @@
+{
+  "id": "old-north-roof-1-low",
+  "name": "First roof of the recessed bay of the north (old Senate) wing",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -18.25,
+        15.5,
+        15.850000000000001,
+        24.419999999999998,
+        19.049999999999997
+      ],
+      [
+        -14.25,
+        19.5,
+        11.8,
+        20.419999999999998,
+        20.15
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1800,
+  "valid_to": 1814,
+  "claims": [
+    "c-roofs-1800",
+    "c-north-wing-1800",
+    "c-finish-shingle",
+    "c-color-shingle"
+  ],
+  "finish": {
+    "claim": "c-finish-shingle"
+  },
+  "color": {
+    "claim": "c-color-shingle"
+  }
+}

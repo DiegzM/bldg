@@ -1,0 +1,73 @@
+{
+  "id": "wall-n0",
+  "name": "North wall of the first courtyard",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      37.9,
+      37.5
+    ],
+    "b": [
+      -38.2,
+      37.5
+    ],
+    "z0": -3,
+    "z1": 10.6,
+    "t": 1.5,
+    "buttress": [
+      {
+        "at": 73.9,
+        "w": 2,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 56.9,
+        "w": 2,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 18.9,
+        "w": 2,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 1.9,
+        "w": 2,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": [
+      {
+        "at": 37.9,
+        "w": 3.4,
+        "sill": 0,
+        "head": 5.0,
+        "shape": "horseshoe",
+        "kind": "door"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 786,
+  "valid_to": 951,
+  "claims": [
+    "c-court-1",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

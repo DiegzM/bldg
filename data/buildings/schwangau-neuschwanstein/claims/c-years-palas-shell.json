@@ -1,0 +1,16 @@
+{
+  "id": "c-years-palas-shell",
+  "attribute": "palas.shell",
+  "value": "walls rising inside a timber scaffold",
+  "valid_from": 1873,
+  "valid_to": 1880,
+  "level": "inferred",
+  "sources": [
+    "schradler_1870s",
+    "bsv_history"
+  ],
+  "locator": "whole picture",
+  "method": "The photograph of about 1875 shows the walls inside a scaffold of six stages; the heights reached in the years before and after it are spread evenly between the start (1872) and the roof (1880).",
+  "derived_from": [],
+  "note": ""
+}

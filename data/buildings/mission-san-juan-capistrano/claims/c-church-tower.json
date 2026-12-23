@@ -1,0 +1,17 @@
+{
+  "id": "c-church-tower",
+  "attribute": "tower",
+  "value": "Bell tower over the south door, said to have stood 120 feet (36.6 m) with a gilded cock on top; fell 8 December 1812.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "wikipedia",
+    "waymark"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The height is a tradition. Its base is known from the dug-out foundations. The number, height and openings of the stages above, and the dome, are guessed from other California mission towers. Engelhardt prints a later painting with three stages."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-tomb-west",
+  "attribute": "tomb.victor_emmanuel",
+  "value": "royal tomb in the round recess at 270 degrees: black bronze plate about 5 wide from 3.1 to 5.1 above the floor, a bronze shield with palm branches under it from 1.9 to 3.1, a bronze eagle 2.8 wide over it to 6.5, a bronze tablet 0.9 wide on the marble below, and a bronze candlestick with a cross, 3 high, at each side",
+  "level": "inferred",
+  "valid_from": 1885,
+  "valid_to": null,
+  "sources": [
+    "tomb_victor_2010",
+    "inside_north_2013",
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": "sizes read off the 2013 photo against the two columns 3.7 apart; the work began in 1885",
+  "derived_from": [],
+  "note": ""
+}

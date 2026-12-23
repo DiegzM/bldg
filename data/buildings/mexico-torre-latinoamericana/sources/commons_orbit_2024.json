@@ -1,0 +1,25 @@
+{
+  "id": "commons_orbit_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Vuelo_de_giro_en_torno_a_la_Torre_Latinoamericana.webm",
+  "title": "Commons: drone flight round the tower, June 2024",
+  "kind": "photo",
+  "note": "Video all round the crown, signs, dishes, clock frame and terraces; stills were studied from every side.",
+  "date": "2024-06-14",
+  "date_basis": "date taken, on the file page",
+  "author": "ProtoplasmaKid",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "92fe5b91052741570ba18bb24b4efc2d45a1e96244b7302ec08428b53a7703ae",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.432976,
+    "lon": -99.140743,
+    "heading_deg": 8,
+    "shows": "all four sides",
+    "approximate": true
+  }
+}

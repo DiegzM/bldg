@@ -1,0 +1,18 @@
+{
+  "id": "c-col-outer-plain",
+  "attribute": "color.gallery walls 1849",
+  "value": "#ddd2b8",
+  "valid_from": 1849,
+  "valid_to": 1930,
+  "level": "inferred",
+  "sources": [
+    "photochrom_sw",
+    "photochrom_e",
+    "abdullah_sw",
+    "sebah_301"
+  ],
+  "locator": null,
+  "method": "the gallery walls carry no bands on any photo of 1880 to 1905; cream tone from the color print",
+  "derived_from": [],
+  "note": ""
+}

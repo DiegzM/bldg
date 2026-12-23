@@ -1,0 +1,25 @@
+{
+  "id": "jackson_1899",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano_unrestored.jpg",
+  "title": "Jackson photo: east arcade without its roof",
+  "kind": "photo",
+  "note": "",
+  "date": "1899",
+  "date_basis": "catalog date, given as about 1899",
+  "author": "William Henry Jackson",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "23f4bcc2f5af78ba8a767f8ba0a0af8e58651f063895a6b023972ead3dd850ad",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 186,
+    "shows": "open corridor, scaling plaster on the chapel wall, brick piers, south range",
+    "approximate": true
+  }
+}

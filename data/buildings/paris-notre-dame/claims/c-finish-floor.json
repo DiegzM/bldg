@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-floor",
+  "attribute": "finish.floor",
+  "value": "marble",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "fl_ambulatory_2025",
+    "fl_nave_2025"
+  ],
+  "locator": null,
+  "method": "black and white squares show in the 2025 photos; earlier floors are not known",
+  "derived_from": [],
+  "note": ""
+}

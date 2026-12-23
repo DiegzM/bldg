@@ -1,0 +1,43 @@
+{
+  "id": "fl_nave_2012",
+  "url": "https://www.flickr.com/photos/jimrhodes_photos/7501177600/",
+  "title": "Photo 2012: nave before the fire",
+  "kind": "photo",
+  "note": "Brown, dim stone and old lamps before the cleaning.",
+  "archive_url": null,
+  "sha256": "c1a33bc6de761bd071aa65114d94a125f52c5a134ef15fa8aaca07139fe7c69f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.85318,
+    "lon": 2.34932,
+    "heading_deg": 115,
+    "shows": "nave looking east",
+    "approximate": true,
+    "model": {
+      "at": [
+        17.828,
+        3.346,
+        2.724
+      ],
+      "look": [
+        72.844,
+        0.926,
+        21.082
+      ],
+      "fov": 55.965,
+      "size_px": [
+        731,
+        1023
+      ],
+      "residual_px": 9.8,
+      "quality": "rough"
+    }
+  },
+  "date": "2012-06-13",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-ne-minaret-works",
+  "attribute": "works.north-east minaret",
+  "value": "top taken down to six stone courses below the cone, then rebuilt with steel",
+  "valid_from": 2025,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ntv_2026_stages"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Not drawn as a change of shape."
+}

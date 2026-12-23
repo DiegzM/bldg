@@ -1,0 +1,25 @@
+{
+  "id": "c-gates",
+  "attribute": "gates.list",
+  "value": "west: Deanes, San Esteban (855), San Miguel, Espíritu Santo, Palacio, San Ildefonso, Sabat; east: San Juan, Baptisterio, San Nicolás, Concepción Antigua, San José, Sagrario, Jerusalén; court: Leche, Santa Catalina, Grada Redonda, Caño Gordo, Perdón, Palmas",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_es",
+    "osm_mosque",
+    "west_c",
+    "debate_nicolas_2026",
+    "muy_almanzor_2024",
+    "east_a",
+    "east_b",
+    "east_c",
+    "east_d",
+    "east_e",
+    "east_1892"
+  ],
+  "locator": "gate lists; positions from the map",
+  "method": null,
+  "derived_from": [],
+  "note": "Horseshoe door in a square frame, a row of small blind arches above, a lattice window on each side. San Nicolás had no row of arches on the photo of 1892; the five northern east gates were completed from 1908. Sagrario and Jerusalén are plain and weathered. Heights from bldg solve east-side and west-side."
+}

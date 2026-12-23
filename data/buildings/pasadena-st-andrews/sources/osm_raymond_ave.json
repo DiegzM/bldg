@@ -5,10 +5,10 @@
   "kind": "map",
   "note": "The street the church fronts. Its segments by the church run 359.7 to 0.6 degrees, square to north.",
   "archive_url": null,
-  "sha256": "5a93670b07203f7b4ae7710c08bfb3edd24f5d5a9338efd6d456a8608bbeadac",
+  "sha256": "d3159754b21bda1ad126be474f2b4b034531bb447d7ab094ab040a292ba6c03c",
   "content_type": "text/html",
-  "retrieved_at": "2026-12-19",
-  "last_checked": "2026-12-19",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
   "status": "ok",
   "fail_count": 0
 }

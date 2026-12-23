@@ -1,0 +1,15 @@
+{
+  "id": "c-color-shade",
+  "attribute": "color.window_shades",
+  "value": "#5f8040",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nps_furnishings"
+  ],
+  "locator": null,
+  "method": "lit cloth reads #86a765, darker when not lit from behind",
+  "derived_from": [],
+  "note": ""
+}

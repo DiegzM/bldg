@@ -1,0 +1,46 @@
+{
+ "id": "fan-west-1817",
+ "name": "Fan window, west",
+ "generator": "wh_sashes",
+ "params": {
+  "a": [
+   0,
+   26.05
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "openings": [
+   {
+    "at": 13.02,
+    "w": 3.9,
+    "sill": 10.5,
+    "head": 13.3,
+    "top": "round",
+    "panes": [
+     5,
+     2
+    ],
+    "fan": 14,
+    "meet": 9
+   }
+  ],
+  "deep": 0.24,
+  "frame": 0.11
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1817,
+ "valid_to": null,
+ "claims": [
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "parapet-east-block",
+ "name": "Balustrade, east half block",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    34.027,
+    0.1
+   ],
+   [
+    51.14,
+    0.1
+   ],
+   [
+    51.14,
+    25.95
+   ],
+   [
+    33.84,
+    25.95
+   ]
+  ],
+  "z": 16.33,
+  "height": 0.99,
+  "depth": 0.02,
+  "parts": "band",
+  "back": 0.44
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-entablature",
+  "c-wall-heights",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

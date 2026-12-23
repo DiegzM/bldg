@@ -1,0 +1,51 @@
+{
+  "id": "church-roof-west",
+  "name": "Roof of the west transept",
+  "generator": "roof_terrace",
+  "params": {
+    "ring": [
+      [
+        -8.84,
+        35.6
+      ],
+      [
+        -0.95,
+        35.6
+      ],
+      [
+        -0.95,
+        47.13
+      ],
+      [
+        -8.84,
+        47.13
+      ]
+    ],
+    "holes": [
+      [
+        -3.815,
+        41.35,
+        3.3
+      ]
+    ],
+    "z": 12.67
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1862,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-domes",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

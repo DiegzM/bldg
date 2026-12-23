@@ -1,0 +1,36 @@
+{
+  "id": "villaviciosa-roof",
+  "name": "Lantern bay (Villaviciosa): lantern and roof",
+  "generator": "mqc_drum",
+  "params": {
+    "half": 3.95,
+    "z0": 10.0,
+    "z1": 13.9,
+    "rise": 2.7,
+    "finial": 1.0,
+    "windows": {
+      "n": 1,
+      "w": 0.9,
+      "sill": 11.0,
+      "head": 13.1
+    }
+  },
+  "position": [
+    0,
+    -72.98,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": 1489,
+  "claims": [
+    "c-villaviciosa",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

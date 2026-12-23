@@ -1,0 +1,45 @@
+{
+  "id": "square_tower_shaft_top",
+  "name": "Square Tower: shaft behind the arches",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        43.6,
+        7.7
+      ],
+      [
+        52.8,
+        7.7
+      ],
+      [
+        52.8,
+        16.4
+      ],
+      [
+        43.6,
+        16.4
+      ]
+    ],
+    "z0": 22.5,
+    "z1": 27.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-square-tower",
+    "c-years-square-tower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

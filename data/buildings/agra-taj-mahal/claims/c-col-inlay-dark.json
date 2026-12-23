@@ -1,0 +1,15 @@
+{
+  "id": "c-col-inlay-dark",
+  "attribute": "color.inlay_dark",
+  "value": "#3a3a38",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "se_side_2018"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: dark lines in spandrels",
+  "derived_from": [],
+  "note": ""
+}

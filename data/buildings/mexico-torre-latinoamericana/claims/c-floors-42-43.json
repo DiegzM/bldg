@@ -1,0 +1,15 @@
+{
+  "id": "c-floors-42-43",
+  "attribute": "floors_42_43.use",
+  "value": "bar and small rooms behind the leaning glass",
+  "level": "guessed",
+  "valid_from": 2006,
+  "valid_to": null,
+  "sources": [
+    "scielo_2011"
+  ],
+  "locator": null,
+  "method": "the elevator of 2006 stops on 42 and the restaurant lies just below; no plan was found",
+  "derived_from": [],
+  "note": ""
+}

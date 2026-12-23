@@ -1,0 +1,17 @@
+{
+  "id": "c-roof-old",
+  "attribute": "roof.before_1927",
+  "value": "hipped roof behind the parapet with a flat deck 30.9 x 6.2 m, eaves 48.5 x 23.4 m, eight tall chimneys",
+  "valid_from": 1800,
+  "valid_to": 1927,
+  "level": "inferred",
+  "sources": [
+    "restoration_1903",
+    "owen_1900_plan",
+    "stereo_1901_west"
+  ],
+  "locator": "plan of the roof, plate 13 (written sizes); photo of 1901",
+  "method": "outline and deck scaled from the 1902 roof plan; height of the deck (about 20.3 m) from photos",
+  "derived_from": [],
+  "note": ""
+}

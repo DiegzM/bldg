@@ -1,0 +1,59 @@
+{
+ "id": "east-wing-piers",
+ "name": "East Wing, walls between the columns",
+ "generator": "wh_rooms",
+ "params": {
+  "items": [
+   [
+    106.56,
+    -19.29,
+    0.79,
+    110.06,
+    -17.4,
+    4.62
+   ],
+   [
+    106.56,
+    -11.9,
+    0.79,
+    110.06,
+    -9.8,
+    4.62
+   ],
+   [
+    106.56,
+    12.3,
+    0.79,
+    110.06,
+    14.8,
+    4.62
+   ],
+   [
+    106.56,
+    20.0,
+    0.79,
+    110.06,
+    21.99,
+    4.62
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-wing-1942",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

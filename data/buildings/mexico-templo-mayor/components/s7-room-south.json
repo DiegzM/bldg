@@ -1,0 +1,52 @@
+{
+  "id": "s7-room-south",
+  "name": "Stage VII, south corner room",
+  "generator": "tmay_hall",
+  "params": {
+    "rect": [
+      -51.7,
+      -39.5,
+      -33,
+      -27.8
+    ],
+    "z": 2.75,
+    "height": 4.75,
+    "side": "N",
+    "opening": [
+      -46.5,
+      -38.2
+    ],
+    "piers": 2,
+    "steps": [
+      3,
+      0.35,
+      0.15
+    ],
+    "merlons": {
+      "w": 0.7,
+      "h": 0.6,
+      "step": 1.5
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1502,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage7-date",
+    "c-plan-7",
+    "c-recon-vi-vii",
+    "c-corner-rooms",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

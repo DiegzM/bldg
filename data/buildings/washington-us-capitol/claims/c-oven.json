@@ -1,0 +1,16 @@
+{
+  "id": "c-oven",
+  "attribute": "built.oven",
+  "value": "The Oven: a temporary oval brick hall for the House, 28.7 by 21.3 m (94 by 70 ft), walls a little over 5.5 m high, joined to the north wing by a covered way 44.2 m long",
+  "valid_from": 1801,
+  "valid_to": 1804,
+  "level": "documented",
+  "sources": [
+    "brown_thornton",
+    "allen_02"
+  ],
+  "locator": "chapter III, notes on the first House chamber",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

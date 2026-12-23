@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-dressed",
+  "attribute": "finish.dressed",
+  "value": "stone",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "sanctuary_2019_1"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The sheet notes a fine-grained cut stone for arches, cornices and pilasters."
+}

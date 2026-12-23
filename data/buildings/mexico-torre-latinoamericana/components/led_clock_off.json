@@ -1,0 +1,69 @@
+{
+  "id": "led_clock_off",
+  "name": "LED screens, dark",
+  "generator": "digit_clock",
+  "params": {
+    "runs": [
+      [
+        [
+          8.24,
+          8.1
+        ],
+        [
+          26.04,
+          8.1
+        ]
+      ],
+      [
+        [
+          26.04,
+          8.1
+        ],
+        [
+          26.04,
+          25.9
+        ]
+      ],
+      [
+        [
+          26.04,
+          25.9
+        ],
+        [
+          8.24,
+          25.9
+        ]
+      ],
+      [
+        [
+          8.24,
+          25.9
+        ],
+        [
+          8.24,
+          8.1
+        ]
+      ]
+    ],
+    "text": "12:37:19",
+    "z0": 125.9,
+    "z1": 129.8,
+    "lit": "#26282b"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2026,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "replaces": "led_clock",
+  "claims": [
+    "c-clock-off",
+    "c-clock-led-size",
+    "c-steel-color"
+  ]
+}

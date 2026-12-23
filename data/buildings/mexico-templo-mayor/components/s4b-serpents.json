@@ -1,0 +1,41 @@
+{
+  "id": "s4b-serpents",
+  "name": "Undulating serpent, north end, blue",
+  "generator": "tmay_serpent",
+  "params": {
+    "path": [
+      [
+        -36.8,
+        24.5,
+        -2.5
+      ],
+      [
+        -36.8,
+        17.0,
+        -2.5
+      ]
+    ],
+    "radius": 0.3,
+    "wave": 0.12,
+    "hump": 0.8,
+    "length": 2.4,
+    "head": 0.9,
+    "color": "#2f7fae",
+    "belly": "#ece7da"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "claims": [
+    "c-stage4b-date",
+    "c-serpents-4b",
+    "c-plan-4b",
+    "c-color-ocher",
+    "c-color-south",
+    "c-color-north"
+  ],
+  "valid_to": 1522
+}

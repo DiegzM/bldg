@@ -1,0 +1,25 @@
+{
+  "id": "commons_steel_2_1951",
+  "url": "https://commons.wikimedia.org/wiki/File:MCM_4_37_23_CALLE_DE_FRANCISCO_I._MADERO_c.a._1951_(31794581315).jpg",
+  "title": "Commons: Madero street about 1951 (2)",
+  "kind": "photo",
+  "note": "Second archive photo of Madero in the same years.",
+  "date": "1951",
+  "date_basis": "title says about 1951",
+  "author": "Gobierno CDMX",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9c6336ae687384e2056f0ecd223c2e224c95e7614d5fe2673da0dd5aaa5fbaf9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433906,
+    "lon": -99.139323,
+    "heading_deg": 269,
+    "shows": "Madero street",
+    "approximate": true
+  }
+}

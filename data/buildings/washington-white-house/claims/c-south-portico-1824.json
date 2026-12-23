@@ -1,0 +1,16 @@
+{
+  "id": "c-south-portico-1824",
+  "attribute": "portico.south.built",
+  "value": "1824",
+  "valid_from": 1824,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "whha_1790s",
+    "owen_1900_plan"
+  ],
+  "locator": "text; the 1900 plan writes 1823 on it",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-brick",
+  "attribute": "color.brick",
+  "value": "#a5583f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "munger_1814"
+  ],
+  "locator": null,
+  "method": "Red brick in the 1814 watercolor.",
+  "derived_from": [],
+  "note": ""
+}

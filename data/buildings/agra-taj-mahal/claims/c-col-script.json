@@ -1,0 +1,15 @@
+{
+  "id": "c-col-script",
+  "attribute": "color.script",
+  "value": "#33332f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "spandrel_2015"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: script band",
+  "derived_from": [],
+  "note": ""
+}

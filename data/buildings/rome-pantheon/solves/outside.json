@@ -1,0 +1,345 @@
+{
+ "unknowns": {
+  "gy": {
+   "start": 49.2,
+   "min": 48,
+   "max": 51
+  },
+  "gz": {
+   "start": 26.27,
+   "min": 25,
+   "max": 28
+  },
+  "ex": {
+   "start": 17.85,
+   "min": 16.7,
+   "max": 19
+  },
+  "ez": {
+   "start": 18.75,
+   "min": 17.5,
+   "max": 20
+  },
+  "bx": {
+   "start": 17.15,
+   "min": 16,
+   "max": 18.5
+  },
+  "by": {
+   "start": 33.7,
+   "min": 28,
+   "max": 37
+  },
+  "bz": {
+   "start": 31.87,
+   "min": 28.5,
+   "max": 33.5
+  }
+ },
+ "points": {
+  "front column 1 from the east, foot of the capital": [
+   16.01,
+   47.3,
+   13.69
+  ],
+  "front column 2 from the east, foot of the capital": [
+   11.47,
+   47.3,
+   13.69
+  ],
+  "front column 3 from the east, foot of the capital": [
+   6.85,
+   47.3,
+   13.69
+  ],
+  "front column 4 from the east, foot of the capital": [
+   2.39,
+   47.3,
+   13.69
+  ],
+  "front column 5 from the east, foot of the capital": [
+   -2.5,
+   47.3,
+   13.69
+  ],
+  "front column 6 from the east, foot of the capital": [
+   -6.99,
+   47.3,
+   13.69
+  ],
+  "front column 7 from the east, foot of the capital": [
+   -11.42,
+   47.3,
+   13.69
+  ],
+  "front column 8 from the east, foot of the capital": [
+   -16.01,
+   47.3,
+   13.69
+  ],
+  "gable peak": [
+   0,
+   "gy",
+   "gz"
+  ],
+  "east end of the gable cornice": [
+   "ex",
+   "gy",
+   "ez"
+  ],
+  "top corner of the block, west": [
+   "-bx",
+   "by",
+   "bz"
+  ],
+  "top corner of the block, east": [
+   "bx",
+   "by",
+   "bz"
+  ],
+  "foot of column 8": [
+   -16.01,
+   48.3,
+   1.35
+  ],
+  "foot of column 7": [
+   -11.42,
+   48.3,
+   1.35
+  ],
+  "foot of column 6": [
+   -6.99,
+   48.3,
+   1.35
+  ],
+  "foot of column 4": [
+   2.39,
+   48.3,
+   1.35
+  ],
+  "side column 2, foot of the capital": [
+   16.01,
+   42.75,
+   13.69
+  ],
+  "side column 3, foot of the capital": [
+   16.01,
+   38.2,
+   13.69
+  ],
+  "corner of the gable, west": [
+   "-ex",
+   "gy",
+   "ez"
+  ]
+ },
+ "photos": {
+  "front_2010": {
+   "size_px": [
+    1280,
+    853
+   ],
+   "roll": true,
+   "px": {
+    "front column 1 from the east, foot of the capital": [
+     118,
+     433
+    ],
+    "front column 2 from the east, foot of the capital": [
+     227,
+     435
+    ],
+    "front column 3 from the east, foot of the capital": [
+     341,
+     435
+    ],
+    "front column 4 from the east, foot of the capital": [
+     460,
+     433
+    ],
+    "front column 5 from the east, foot of the capital": [
+     592,
+     432
+    ],
+    "front column 6 from the east, foot of the capital": [
+     722,
+     430
+    ],
+    "front column 7 from the east, foot of the capital": [
+     852,
+     429
+    ],
+    "front column 8 from the east, foot of the capital": [
+     989,
+     425
+    ],
+    "gable peak": [
+     527,
+     79
+    ],
+    "east end of the gable cornice": [
+     55,
+     298
+    ],
+    "top corner of the block, west": [
+     1000,
+     90
+    ],
+    "top corner of the block, east": [
+     275,
+     132
+    ],
+    "foot of column 8": [
+     992,
+     801
+    ],
+    "foot of column 7": [
+     853,
+     801
+    ],
+    "foot of column 6": [
+     722,
+     801
+    ],
+    "foot of column 4": [
+     448,
+     799
+    ]
+   }
+  },
+  "northeast_2005": {
+   "size_px": [
+    1280,
+    853
+   ],
+   "roll": true,
+   "px": {
+    "front column 1 from the east, foot of the capital": [
+     580,
+     357
+    ],
+    "front column 2 from the east, foot of the capital": [
+     699,
+     372
+    ],
+    "front column 3 from the east, foot of the capital": [
+     809,
+     385
+    ],
+    "front column 4 from the east, foot of the capital": [
+     905,
+     398
+    ],
+    "front column 5 from the east, foot of the capital": [
+     995,
+     407
+    ],
+    "front column 6 from the east, foot of the capital": [
+     1075,
+     415
+    ],
+    "front column 7 from the east, foot of the capital": [
+     1143,
+     425
+    ],
+    "front column 8 from the east, foot of the capital": [
+     1205,
+     433
+    ],
+    "side column 2, foot of the capital": [
+     519,
+     389
+    ],
+    "side column 3, foot of the capital": [
+     473,
+     405
+    ],
+    "gable peak": [
+     960,
+     85
+    ],
+    "east end of the gable cornice": [
+     553,
+     197
+    ],
+    "corner of the gable, west": [
+     1247,
+     321
+    ],
+    "top corner of the block, east": [
+     412,
+     40
+    ]
+   }
+  },
+  "northeast_2022": {
+   "size_px": [
+    1280,
+    1031
+   ],
+   "roll": true,
+   "px": {
+    "front column 1 from the east, foot of the capital": [
+     608,
+     490
+    ],
+    "front column 2 from the east, foot of the capital": [
+     725,
+     510
+    ],
+    "front column 3 from the east, foot of the capital": [
+     829,
+     529
+    ],
+    "front column 4 from the east, foot of the capital": [
+     920,
+     543
+    ],
+    "front column 5 from the east, foot of the capital": [
+     1001,
+     554
+    ],
+    "front column 6 from the east, foot of the capital": [
+     1071,
+     567
+    ],
+    "front column 7 from the east, foot of the capital": [
+     1132,
+     578
+    ],
+    "front column 8 from the east, foot of the capital": [
+     1185,
+     587
+    ],
+    "side column 2, foot of the capital": [
+     543,
+     529
+    ],
+    "side column 3, foot of the capital": [
+     495,
+     552
+    ],
+    "gable peak": [
+     993,
+     220
+    ],
+    "east end of the gable cornice": [
+     580,
+     307
+    ],
+    "corner of the gable, west": [
+     1241,
+     487
+    ],
+    "top corner of the block, east": [
+     421,
+     171
+    ]
+   }
+  }
+ },
+ "check": [
+  "northeast_2022"
+ ],
+ "note": "Gable and block corner sizes tested against photos from the north-west and north-east. Column places from the laser plan and heights from F. Piranesi give the scale."
+}

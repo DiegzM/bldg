@@ -1,0 +1,15 @@
+{
+  "id": "c-color-gray",
+  "attribute": "organ.boxes_color",
+  "value": "#8f8f8d",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_loft_2016"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

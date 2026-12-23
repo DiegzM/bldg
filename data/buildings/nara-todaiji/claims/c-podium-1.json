@@ -1,0 +1,19 @@
+{
+  "id": "c-podium-1",
+  "attribute": "podium.old",
+  "value": "the wider halls stood on a platform about 97 by 61 m",
+  "valid_from": 752,
+  "valid_to": 1709,
+  "level": "inferred",
+  "sources": [
+    "model_hall2_front",
+    "sakurai_2004"
+  ],
+  "locator": null,
+  "method": "today's margin of 5.3 m past the outer columns, put round the wider plan; the model of the second hall shows the same kind of margin",
+  "derived_from": [
+    "c-plan-1",
+    "c-podium"
+  ],
+  "note": "Taken to have stayed under the ruins until the present hall was built."
+}

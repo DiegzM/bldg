@@ -1,0 +1,34 @@
+{
+  "id": "nave-boards",
+  "name": "Boards under the nave roof",
+  "generator": "roof",
+  "params": {
+    "type": "gable",
+    "width": 48.85,
+    "depth": 14.05,
+    "pitch_deg": 22.4,
+    "ridge": "x",
+    "overhang": 0,
+    "filled": false,
+    "thickness": 0.03
+  },
+  "position": [
+    0.72,
+    0.72,
+    19.68
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-built",
+    "c-trusses",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-towers",
+  "attribute": "towers.years",
+  "value": "two small bell towers on the ends of the block from about 1626 to 1883",
+  "level": "documented",
+  "valid_from": 1626,
+  "valid_to": 1883,
+  "sources": [
+    "wiki_en",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

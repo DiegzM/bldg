@@ -1,0 +1,24 @@
+{
+  "id": "mihrab_old",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba._La_Mezquita._El_Mihrab_Nuevo_LCCN2017660390.jpg",
+  "title": "Mihrab, about 1890",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Horseshoe door, mosaic voussoirs, carved panels.",
+  "date": "1890",
+  "date_basis": "library record",
+  "author": "Photoglob Co.",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878379,
+    "lon": -4.779364,
+    "heading_deg": 170.4,
+    "shows": "mihrab from the north-east",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "1931ffbf7ddd58eff2b5c528a446408a4653c9074166b680f8e3534cca83405f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

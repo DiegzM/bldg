@@ -1,0 +1,43 @@
+{
+  "id": "attic-corner-north-wall-s",
+  "name": "Corner pavilion attic, north: wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      218.6,
+      110.2
+    ],
+    "b": [
+      234.3,
+      110.2
+    ],
+    "z0": 14.1,
+    "z1": 19.08,
+    "t": 0.5,
+    "openings": [],
+    "back": false
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,101 @@
+{
+  "id": "west-portico-base-windows",
+  "name": "Windows and door under the west portico",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -46,
+          15.5
+        ],
+        "b": [
+          -46,
+          -15.5
+        ],
+        "openings": [
+          {
+            "at": 4.95,
+            "w": 1.55,
+            "sill": 2.0,
+            "head": 4.7,
+            "case": 0.24,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3,
+            "ledge": 0.16
+          },
+          {
+            "at": 11.0,
+            "w": 1.55,
+            "sill": 2.0,
+            "head": 4.7,
+            "case": 0.24,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3,
+            "ledge": 0.16
+          },
+          {
+            "at": 20.0,
+            "w": 1.55,
+            "sill": 2.0,
+            "head": 4.7,
+            "case": 0.24,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3,
+            "ledge": 0.16
+          },
+          {
+            "at": 26.05,
+            "w": 1.55,
+            "sill": 2.0,
+            "head": 4.7,
+            "case": 0.24,
+            "panes": [
+              2,
+              4
+            ],
+            "clear": 0.3,
+            "ledge": 0.16
+          },
+          {
+            "at": 15.5,
+            "w": 1.8,
+            "sill": 0.075,
+            "head": 4.7,
+            "case": 0.24,
+            "foot": true,
+            "door": "#5d4a38",
+            "panes": [
+              2,
+              3
+            ],
+            "clear": 0.3
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

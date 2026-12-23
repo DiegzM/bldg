@@ -1,0 +1,16 @@
+{
+  "id": "c-mezzanine-size",
+  "attribute": "mezzanine.window_m",
+  "value": "4.6 to 10.3 above the sidewalk",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_corner_2015",
+    "commons_el_rule_2019"
+  ],
+  "locator": null,
+  "method": "scaled from the solved floor lines",
+  "derived_from": [],
+  "note": ""
+}

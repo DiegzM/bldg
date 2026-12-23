@@ -1,0 +1,19 @@
+{
+  "id": "c-buttress-east",
+  "attribute": "buttresses.east",
+  "value": "one wide stone buttress north of the apse and two narrow ones south of it, tops about 20 to 22 m",
+  "valid_from": 1317,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_e_2011",
+    "osm_church",
+    "wikipedia_en",
+    "fossati_1852_eastend",
+    "photochrom_e"
+  ],
+  "locator": null,
+  "method": "placed with the solved camera of the photo, about 1 m; the year from the text on Andronicus II",
+  "derived_from": [],
+  "note": "That these are the ones of 1317 is likely, not proven."
+}

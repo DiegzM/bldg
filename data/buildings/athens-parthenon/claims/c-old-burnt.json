@@ -1,0 +1,16 @@
+{
+  "id": "c-old-burnt",
+  "attribute": "older_temple.ruin",
+  "value": "fire-marked steps and drums, left until work began in 447 BC",
+  "level": "documented",
+  "valid_from": -480,
+  "valid_to": -447,
+  "sources": [
+    "dooge_1909",
+    "wp_older"
+  ],
+  "locator": "p. 84-85",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dome-tholus-drum-2",
+  "name": "Lantern with tall windows, part 2 of 4",
+  "generator": "uscap_drum",
+  "params": {
+    "n": 12,
+    "r": 1.8,
+    "z0": 68.66,
+    "z1": 75.3,
+    "t": 0.2,
+    "opening": {
+      "w": 0.6,
+      "sill": 69.6,
+      "head": 74.6,
+      "top": "round"
+    },
+    "back": false,
+    "lit": false,
+    "case": 0,
+    "deep": 0.08,
+    "frame": 0.06,
+    "panes": [
+      1,
+      4
+    ],
+    "only": [
+      0,
+      1,
+      2
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

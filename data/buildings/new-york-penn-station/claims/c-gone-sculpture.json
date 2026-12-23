@@ -1,0 +1,16 @@
+{
+  "id": "c-gone-sculpture",
+  "attribute": "sculpture.gone",
+  "value": "Eighth Avenue 1965, Seventh Avenue July 1966",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "hatos",
+    "demolition_1966"
+  ],
+  "locator": "folder 4 and chronology",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

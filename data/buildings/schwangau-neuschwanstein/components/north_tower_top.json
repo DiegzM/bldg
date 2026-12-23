@@ -1,0 +1,88 @@
+{
+  "id": "north_tower_top",
+  "name": "North stair tower: upper shaft and crown",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -37.3,
+    "y": 11.05,
+    "sides": 20,
+    "profile": [
+      [
+        3.05,
+        40.29
+      ],
+      [
+        3.0,
+        47.6
+      ]
+    ],
+    "friezes": [
+      [
+        47.6,
+        1.9,
+        20,
+        0.72,
+        3.0
+      ]
+    ],
+    "crowns": [
+      [
+        3.8,
+        49.72,
+        1.15,
+        0.8,
+        20,
+        0.28
+      ]
+    ],
+    "floors": [
+      [
+        3.7,
+        49.7
+      ]
+    ],
+    "windows": [
+      {
+        "z": 41.3,
+        "h": 1.7,
+        "w": 0.7,
+        "angles": [
+          90,
+          -90,
+          0
+        ],
+        "r": 3.03
+      },
+      {
+        "z": 44.9,
+        "h": 1.0,
+        "w": 1.0,
+        "top": "circle",
+        "angles": [
+          60,
+          180,
+          -60
+        ],
+        "r": 3.02
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1881,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

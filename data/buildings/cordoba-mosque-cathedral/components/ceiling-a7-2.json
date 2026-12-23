@@ -1,0 +1,33 @@
+{
+  "id": "ceiling-a7-2",
+  "name": "Painted ceiling, Almanzor's last aisle, part 2",
+  "generator": "mqc_ceiling",
+  "params": {
+    "width": 4.985,
+    "length": 12.0,
+    "z": 9.6,
+    "xs": [
+      0
+    ],
+    "spacing": 0.9,
+    "beam": [
+      0.21,
+      0.27
+    ]
+  },
+  "position": [
+    81.625,
+    -41.0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": 1713,
+  "claims": [
+    "c-years-4",
+    "c-ceiling",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-brick",
+  "attribute": "color.brick",
+  "value": "#cfc3a2",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs"
+  ],
+  "locator": "ASCE p. 254 (cream-colored)",
+  "method": "Cream as named",
+  "derived_from": [],
+  "note": ""
+}

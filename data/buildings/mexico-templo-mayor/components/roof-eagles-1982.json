@@ -1,0 +1,39 @@
+{
+  "id": "roof-eagles-1982",
+  "name": "Roof over the House of the Eagles",
+  "generator": "tmay_canopy",
+  "params": {
+    "rect": [
+      -20.5,
+      50.5,
+      8,
+      76.5
+    ],
+    "z": 2.3,
+    "rise": 1.1,
+    "posts": [
+      5,
+      2
+    ],
+    "down": -1.3,
+    "beam": 0.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1982,
+  "valid_to": 2022,
+  "claims": [
+    "c-roofs",
+    "c-finish-steel",
+    "c-color-roof-green"
+  ],
+  "finish": {
+    "claim": "c-finish-steel"
+  },
+  "color": {
+    "claim": "c-color-roof-green"
+  }
+}

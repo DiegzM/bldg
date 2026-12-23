@@ -1,0 +1,38 @@
+{
+  "id": "west-turrets-s",
+  "name": "South stair head, west bay",
+  "generator": "hsoph_domed_house",
+  "params": {
+    "sides": 12,
+    "radius": 1.95,
+    "height": 3.85,
+    "dome": 1.4,
+    "windows": 1,
+    "rows": [
+      [
+        2.0,
+        3.2
+      ]
+    ],
+    "width": 0.5,
+    "every": 3
+  },
+  "position": [
+    -36,
+    -10,
+    29.3
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-halfdomes",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

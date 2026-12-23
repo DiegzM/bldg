@@ -1,0 +1,120 @@
+{
+  "source": "fl_west_2025",
+  "image": "https://live.staticflickr.com/65535/54660039469_13ce24eb69_b.jpg",
+  "size_px": [
+    713,
+    1024
+  ],
+  "points": [
+    {
+      "px": [
+        357.0,
+        144.0
+      ],
+      "at": [
+        71.1,
+        0.0,
+        94.0
+      ],
+      "what": "cock tip"
+    },
+    {
+      "px": [
+        130.0,
+        68.0
+      ],
+      "at": [
+        4.5,
+        20.9,
+        67.3
+      ],
+      "what": "N tower NW"
+    },
+    {
+      "px": [
+        291.0,
+        68.0
+      ],
+      "at": [
+        4.5,
+        6.7,
+        67.3
+      ],
+      "what": "N tower SW"
+    },
+    {
+      "px": [
+        438.0,
+        75.0
+      ],
+      "at": [
+        4.5,
+        -7.2,
+        67.3
+      ],
+      "what": "S tower NW"
+    },
+    {
+      "px": [
+        583.0,
+        75.0
+      ],
+      "at": [
+        4.5,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SW"
+    },
+    {
+      "px": [
+        362.0,
+        496.0
+      ],
+      "at": [
+        1.8,
+        0.0,
+        27.2
+      ],
+      "what": "west rose"
+    },
+    {
+      "px": [
+        361.0,
+        800.0
+      ],
+      "at": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "what": "middle sill"
+    },
+    {
+      "px": [
+        153.0,
+        33.0
+      ],
+      "at": [
+        5.5,
+        19.2,
+        70.5
+      ],
+      "what": "N cap"
+    },
+    {
+      "px": [
+        560.0,
+        38.0
+      ],
+      "at": [
+        5.5,
+        -19.1,
+        70.5
+      ],
+      "what": "S cap"
+    }
+  ],
+  "note": "Pairs at the sizes the model uses; the free answer is in solves/.",
+  "level": true
+}

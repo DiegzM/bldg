@@ -1,0 +1,17 @@
+{
+  "id": "c-dome-look",
+  "attribute": "mural.look",
+  "value": "God the Father over angels, a standing Christ between palms and saints, water below, small scenes round the arch",
+  "level": "documented",
+  "valid_from": 1930,
+  "valid_to": null,
+  "sources": [
+    "commons_mural_2008",
+    "fl_mural_2010",
+    "socal_altar_2024"
+  ],
+  "locator": null,
+  "method": "drawn as simple flat figures, not a copy of the painting",
+  "derived_from": [],
+  "note": ""
+}

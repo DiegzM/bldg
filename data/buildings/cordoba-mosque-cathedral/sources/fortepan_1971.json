@@ -1,0 +1,23 @@
+{
+  "id": "fortepan_1971",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba,_Puerta_del_puente_a_r%C3%B3mai_h%C3%ADd_fel%C5%91l,_h%C3%A1tt%C3%A9rben_a_Cordobai_Nagymecset_(Mezquita)_%C3%A9s_az_abba_%C3%A9p%C3%ADtett_g%C3%B3tikus_katedr%C3%A1lis_(1971)_Fortepan_46023.jpg",
+  "title": "From the Roman bridge, 1971",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South side in 1971: Salazar chapel, choir roof, arches of the south-west corner, as today.",
+  "date": "1971",
+  "date_basis": "file page",
+  "publisher": "Fortepan / Wikimedia Commons",
+  "view": {
+    "lat": 37.8769,
+    "lon": -4.7785,
+    "heading_deg": 332,
+    "shows": "south side from the bridge",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "11827b5c7f60eb01c36a171bd3cc036f7c2d67a7ea4f32f7398291d699c0d94d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

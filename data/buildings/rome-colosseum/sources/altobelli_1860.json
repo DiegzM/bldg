@@ -1,0 +1,25 @@
+{
+  "id": "altobelli_1860",
+  "url": "https://commons.wikimedia.org/wiki/File:Colosseum_by_Altobelli_and_Molins_1860_(01).jpg",
+  "title": "Altobelli and Molins: arena about 1860",
+  "kind": "photo",
+  "note": "Level earth arena, a tall wooden cross on steps, Stations of the Cross, Stern buttress behind.",
+  "date": "1860",
+  "date_basis": "title of the page: about 1860",
+  "author": "L. Ahrendts",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "99d8dc5a8fbdfb308f7e569f813aae79bc0c69cfa944e855a927d638927c1eb3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8903,
+    "lon": 12.4919,
+    "heading_deg": 110,
+    "shows": "inside, looking to the east entrance",
+    "approximate": true
+  }
+}

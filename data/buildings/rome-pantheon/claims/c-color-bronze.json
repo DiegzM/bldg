@@ -1,0 +1,16 @@
+{
+  "id": "c-color-bronze",
+  "attribute": "color.doors",
+  "value": "#4a4a3c",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "door_2013",
+    "inside_north_2013"
+  ],
+  "locator": null,
+  "method": "dark green-brown door leaves and grille; the lit side reads grayer",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-early-flyers",
+  "attribute": "flying_buttresses.first_form",
+  "value": "two short leaps, one over the inner aisle and one over the outer aisle, with a pier between them",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": 1245,
+  "sources": [
+    "vld_cathedrale"
+  ],
+  "locator": null,
+  "method": "described by Viollet-le-Duc from traces in the building; laser scans also speak for flying buttresses from the start",
+  "derived_from": [],
+  "note": "The choir keeps this form until 1330. Whether the choir of 1182 had them is still argued."
+}

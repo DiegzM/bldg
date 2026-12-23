@@ -1,0 +1,65 @@
+{
+ "id": "west-step-cheeks",
+ "name": "Walls beside the west steps",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    -16.0,
+    -58.6,
+    -1.6,
+    -13.5,
+    -52.02,
+    5.8,
+    "+#8f8a82"
+   ],
+   [
+    13.5,
+    -58.6,
+    -1.6,
+    16.0,
+    -52.02,
+    5.8,
+    "+#8f8a82"
+   ],
+   [
+    -16.1,
+    -58.7,
+    5.81,
+    -13.4,
+    -52.03,
+    6.2
+   ],
+   [
+    13.4,
+    -58.7,
+    5.81,
+    16.1,
+    -52.03,
+    6.2
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-steps",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

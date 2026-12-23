@@ -1,0 +1,17 @@
+{
+  "id": "c-cath-fittings",
+  "attribute": "cathedral.fittings",
+  "value": "red marble high altar begun 1618, mahogany choir stalls 1748 to 1757, two pulpits, two organs",
+  "valid_from": 1618,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_history",
+    "crossing_a",
+    "choir_old"
+  ],
+  "locator": "altar and choir stalls",
+  "method": null,
+  "derived_from": [],
+  "note": "Figures are plain stand-ins."
+}

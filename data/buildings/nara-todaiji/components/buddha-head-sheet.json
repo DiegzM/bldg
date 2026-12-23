@@ -1,0 +1,35 @@
+{
+  "id": "buddha-head-sheet",
+  "name": "Makeshift head of copper sheet",
+  "generator": "ndj_head",
+  "params": {
+    "at": [
+      0,
+      0.05,
+      15.75
+    ],
+    "height": 6.58,
+    "width": 4.75,
+    "deep": 4.7,
+    "knob": 0.17,
+    "curls": 0,
+    "plain": true,
+    "faces": 2500
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1568,
+  "valid_to": 1691,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-color-copper-sheet"
+  ],
+  "color": {
+    "claim": "c-color-copper-sheet"
+  }
+}

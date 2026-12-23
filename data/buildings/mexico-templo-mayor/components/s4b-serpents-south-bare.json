@@ -1,0 +1,46 @@
+{
+  "id": "s4b-serpents-south-bare",
+  "name": "Undulating serpent, south end, bare stone",
+  "generator": "tmay_serpent",
+  "params": {
+    "path": [
+      [
+        -36.8,
+        -27.0,
+        -2.5
+      ],
+      [
+        -36.8,
+        -20.1,
+        -2.5
+      ]
+    ],
+    "radius": 0.3,
+    "wave": 0.12,
+    "hump": 0.8,
+    "length": 2.4,
+    "head": 0.9,
+    "color": "wall",
+    "belly": null
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-stage4b-date",
+    "c-serpents-4b",
+    "c-plan-4b",
+    "c-finish-ruin",
+    "c-color-carved"
+  ],
+  "replaces": "s4b-serpents-south",
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-carved"
+  }
+}

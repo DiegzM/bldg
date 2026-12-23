@@ -1,0 +1,23 @@
+{
+  "id": "spree_1998",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_98_0257_P1190510.jpg",
+  "title": "The Reichstag from the Spree, June 1998",
+  "kind": "photo",
+  "status": "ok",
+  "note": "The new dome's steel stands; cranes round the building.",
+  "date": "1998-06",
+  "date_basis": "uploader, own photograph",
+  "author": "Robert Hösle",
+  "view": {
+    "lat": 52.5202,
+    "lon": 13.3812,
+    "heading_deg": 245,
+    "shows": "north and east fronts from the river",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "14a62201f243c4847e4123d7c84c82b734d5dcf2dc928d69ccf410467e0d2867",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

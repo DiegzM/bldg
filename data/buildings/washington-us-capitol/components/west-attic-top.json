@@ -1,0 +1,46 @@
+{
+  "id": "west-attic-top",
+  "name": "Cornice and balustrade of the raised attic",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 23.6,
+    "height": 0.7,
+    "depth": 0.45,
+    "path": [
+      [
+        -41,
+        -15.5
+      ],
+      [
+        -30,
+        -15.5
+      ],
+      [
+        -30,
+        15.5
+      ],
+      [
+        -41,
+        15.5
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1852,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-west-attic",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

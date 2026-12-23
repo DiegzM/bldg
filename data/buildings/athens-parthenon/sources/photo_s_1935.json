@@ -1,0 +1,45 @@
+{
+  "id": "photo_s_1935",
+  "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Athen,_Parthenon,_S%C3%BCdostfront,_von_S%C3%BCdwesten-Dia_247-08750.tif",
+  "title": "Photo 1935: south side",
+  "kind": "photo",
+  "note": "Hand-coloured slide after the works of 1922-33: broken south columns as today, podium courses down to the terrace.",
+  "date": "1935",
+  "date_basis": "written on the slide",
+  "author": "Leo Wehrli",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ed5db6fb1fed066a0b3f6b0aaf14e76724083ef123614c952a17520747a17a65",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9709,
+    "lon": 23.7266,
+    "heading_deg": 45,
+    "shows": "south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        13.23,
+        -23.733,
+        -1.739
+      ],
+      "look": [
+        51.826,
+        -2.797,
+        4.117
+      ],
+      "fov": 31.194,
+      "roll_deg": -1.014,
+      "size_px": [
+        1280,
+        975
+      ],
+      "residual_px": 2.0,
+      "quality": "good"
+    }
+  }
+}

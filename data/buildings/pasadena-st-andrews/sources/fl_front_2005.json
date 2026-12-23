@@ -1,0 +1,44 @@
+{
+  "id": "fl_front_2005",
+  "url": "https://www.flickr.com/photos/mister_goleta/13015602/",
+  "title": "Flickr 2005: front and tower",
+  "kind": "photo",
+  "note": "The whole front with the round chapel lantern at the left and clipped shrubs.",
+  "date": "2005-04-11",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Matthew E. Cohen",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "3db079af73c50f6380ac863471a12ef222c1bfb05a7a56b07b20e542f5b40565",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150314,
+    "lon": -118.148619,
+    "heading_deg": 307,
+    "shows": "front and tower from the south-east",
+    "approximate": true,
+    "model": {
+      "at": [
+        94.48,
+        -24.376,
+        5.02
+      ],
+      "look": [
+        51.301,
+        -0.386,
+        21.965
+      ],
+      "fov": 51.196,
+      "size_px": [
+        589,
+        800
+      ],
+      "residual_px": 5.3,
+      "quality": "rough"
+    }
+  }
+}

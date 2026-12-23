@@ -1,0 +1,39 @@
+{
+ "id": "west-lower-steps",
+ "name": "Lower west steps",
+ "generator": "brt_flight",
+ "params": {
+  "a": [
+   -21.5,
+   -68.01
+  ],
+  "b": [
+   21.5,
+   -68.01
+  ],
+  "z1": 2.6,
+  "z0": 0.0,
+  "n": 15,
+  "go": 0.5,
+  "foot": -1.6,
+  "wrap": true
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-steps",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

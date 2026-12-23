@@ -1,0 +1,16 @@
+{
+  "id": "c-color-wood-out",
+  "attribute": "color.timber_outside",
+  "value": "#3a322c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "samples #252627, #313130 and #151715 in shade, lifted to a sunlit tone",
+  "derived_from": [],
+  "note": ""
+}

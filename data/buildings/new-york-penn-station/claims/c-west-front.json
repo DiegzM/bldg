@@ -1,0 +1,15 @@
+{
+  "id": "c-west-front",
+  "attribute": "west_front.plan",
+  "value": "Eighth Avenue office range with a middle porch",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan"
+  ],
+  "locator": "plate 300",
+  "method": "Piers and porch columns read off the plan",
+  "derived_from": [],
+  "note": ""
+}

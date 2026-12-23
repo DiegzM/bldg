@@ -1,0 +1,33 @@
+{
+  "id": "ceiling-new-c-6",
+  "name": "Ceiling put back, middle aisle, part 6",
+  "generator": "mqc_ceiling",
+  "params": {
+    "width": 6.8,
+    "length": 20.45,
+    "z": 9.6,
+    "xs": [
+      0
+    ],
+    "spacing": 0.9,
+    "beam": [
+      0.21,
+      0.27
+    ]
+  },
+  "position": [
+    -3.4,
+    -99.95,
+    0
+  ],
+  "valid_from": 1910,
+  "valid_to": null,
+  "claims": [
+    "c-ceiling",
+    "c-color-wood"
+  ],
+  "replaces": "vaults-c-6",
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

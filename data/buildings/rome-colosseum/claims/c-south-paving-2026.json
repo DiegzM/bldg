@@ -1,0 +1,16 @@
+{
+  "id": "c-south-paving-2026",
+  "attribute": "south_side.paving",
+  "value": "new travertine paving and the two lost steps on the south side, with 44 low blocks where piers stood; the foundation is left open between arches LXIV and LXXI",
+  "level": "documented",
+  "valid_from": 2026,
+  "valid_to": null,
+  "sources": [
+    "boeri_sheet",
+    "park_press_2026"
+  ],
+  "locator": "whole sheet",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-gatehouse",
+  "attribute": "gatehouse",
+  "value": "Small gatehouse of about 1916 beside the entrance; flat-roofed about 1921, gabled with tiles by 2019.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "birdseye_1921",
+    "entrance_1921",
+    "street_front_2019",
+    "ceqa_2011"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "When the roof was changed is unknown; 1955 is a guess. Its wall height, 3.2 m, is read from the fitted 2019 street photo, a rough fit."
+}

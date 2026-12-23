@@ -1,0 +1,17 @@
+{
+  "id": "c-house-plan",
+  "attribute": "plan",
+  "value": "One long room, about 18.5 by 5.5 m, with the refectory to its north and a cloister on its west.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_20",
+    "habs_sheet_23",
+    "newcomb_1916"
+  ],
+  "locator": "sheet 20, plan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

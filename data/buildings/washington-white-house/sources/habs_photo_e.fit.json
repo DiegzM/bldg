@@ -1,0 +1,277 @@
+{
+  "source": "habs_photo_e",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026315pv.jpg",
+  "size_px": [
+    1024,
+    726
+  ],
+  "points": [
+    {
+      "px": [
+        113.5,
+        283
+      ],
+      "at": [
+        51.47,
+        0.49,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        254,
+        283
+      ],
+      "at": [
+        51.47,
+        5.15,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        393,
+        283
+      ],
+      "at": [
+        51.47,
+        9.63,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        601,
+        283
+      ],
+      "at": [
+        51.47,
+        16.37,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        739,
+        283
+      ],
+      "at": [
+        51.47,
+        20.82,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        876.5,
+        283
+      ],
+      "at": [
+        51.47,
+        25.28,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        189.4,
+        307.6
+      ],
+      "at": [
+        51.24,
+        2.93,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        189.4,
+        395
+      ],
+      "at": [
+        51.24,
+        2.93,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        327,
+        307.6
+      ],
+      "at": [
+        51.24,
+        7.38,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        327,
+        395
+      ],
+      "at": [
+        51.24,
+        7.38,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        667.6,
+        306.5
+      ],
+      "at": [
+        51.24,
+        18.61,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        667.6,
+        391
+      ],
+      "at": [
+        51.24,
+        18.61,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        804,
+        306.5
+      ],
+      "at": [
+        51.24,
+        22.95,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        804,
+        390.6
+      ],
+      "at": [
+        51.24,
+        22.95,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        192,
+        470
+      ],
+      "at": [
+        51.24,
+        2.93,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        327,
+        470
+      ],
+      "at": [
+        51.24,
+        7.38,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        669,
+        468
+      ],
+      "at": [
+        51.24,
+        18.61,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        669,
+        580
+      ],
+      "at": [
+        51.24,
+        18.61,
+        4.77
+      ],
+      "what": "state floor window sill"
+    },
+    {
+      "px": [
+        805,
+        468
+      ],
+      "at": [
+        51.24,
+        22.95,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        808,
+        645
+      ],
+      "at": [
+        51.64,
+        22.95,
+        2.59
+      ],
+      "what": "ground floor window head"
+    },
+    {
+      "px": [
+        808,
+        695
+      ],
+      "at": [
+        51.64,
+        22.95,
+        0.76
+      ],
+      "what": "ground floor window sill"
+    },
+    {
+      "px": [
+        903,
+        379
+      ],
+      "at": [
+        32.9,
+        30.86,
+        14.5
+      ],
+      "what": "portico inner column top"
+    }
+  ],
+  "level": true,
+  "eye": 5.6,
+  "note": "large-format camera with lens shift"
+}

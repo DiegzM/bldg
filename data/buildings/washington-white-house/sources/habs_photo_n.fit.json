@@ -1,0 +1,276 @@
+{
+  "source": "habs_photo_n",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026202pv.jpg",
+  "size_px": [
+    1024,
+    733
+  ],
+  "points": [
+    {
+      "px": [
+        197,
+        394
+      ],
+      "at": [
+        48.519999999999996,
+        26.05,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        197,
+        430
+      ],
+      "at": [
+        48.519999999999996,
+        26.05,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        252,
+        394
+      ],
+      "at": [
+        44.42,
+        26.05,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        252,
+        430
+      ],
+      "at": [
+        44.42,
+        26.05,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        306,
+        394
+      ],
+      "at": [
+        40.32,
+        26.05,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        306,
+        430
+      ],
+      "at": [
+        40.32,
+        26.05,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        360.5,
+        394
+      ],
+      "at": [
+        36.27,
+        26.05,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        360.5,
+        430
+      ],
+      "at": [
+        36.27,
+        26.05,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        647,
+        394
+      ],
+      "at": [
+        14.97,
+        26.05,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        647,
+        430
+      ],
+      "at": [
+        14.97,
+        26.05,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        702,
+        394
+      ],
+      "at": [
+        10.920000000000002,
+        26.05,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        702,
+        430
+      ],
+      "at": [
+        10.920000000000002,
+        26.05,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        756.5,
+        394
+      ],
+      "at": [
+        6.82,
+        26.05,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        756.5,
+        430
+      ],
+      "at": [
+        6.82,
+        26.05,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        197,
+        464.7
+      ],
+      "at": [
+        48.519999999999996,
+        26.05,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        252,
+        464.7
+      ],
+      "at": [
+        44.42,
+        26.05,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        306,
+        464.7
+      ],
+      "at": [
+        40.32,
+        26.05,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        389.4,
+        351
+      ],
+      "at": [
+        32.9,
+        38.28,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        467,
+        351
+      ],
+      "at": [
+        28.17,
+        38.28,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        542.4,
+        351
+      ],
+      "at": [
+        23.45,
+        38.28,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        619,
+        351
+      ],
+      "at": [
+        18.67,
+        38.28,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        160,
+        333
+      ],
+      "at": [
+        51.24,
+        26.05,
+        18.33
+      ],
+      "what": "north-east corner, balustrade top"
+    }
+  ],
+  "level": true,
+  "note": "large-format camera with lens shift: verticals parallel"
+}

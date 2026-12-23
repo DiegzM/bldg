@@ -1,0 +1,108 @@
+{
+  "id": "figures_east_side",
+  "name": "East pediment, side figures",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      69.407,
+      0.133
+    ],
+    "b": [
+      69.407,
+      30.757
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0,
+    "sima": 0,
+    "spans": [],
+    "figures": [
+      [
+        2.712,
+        "lie",
+        0.9,
+        -1
+      ],
+      [
+        27.912,
+        "lie",
+        0.9,
+        1
+      ],
+      [
+        4.312,
+        "horse",
+        1.2,
+        1
+      ],
+      [
+        26.312,
+        "horse",
+        1.2,
+        -1
+      ],
+      [
+        6.112,
+        "lie",
+        1.7,
+        -1
+      ],
+      [
+        24.512,
+        "lie",
+        1.7,
+        1
+      ],
+      [
+        7.712,
+        "seat",
+        1.75,
+        1
+      ],
+      [
+        22.912,
+        "seat",
+        1.75,
+        -1
+      ],
+      [
+        9.112,
+        "seat",
+        2.1,
+        1
+      ],
+      [
+        10.512,
+        "stand",
+        2.35,
+        1
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -432,
+  "valid_to": 1801,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment-figures",
+    "c-pediment",
+    "c-built",
+    "c-elgin",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "zeno_1853",
+  "url": "https://commons.wikimedia.org/wiki/File:Italienischer_Photograph_um_1853_-_Das_Pantheon_(Zeno_Fotografie).jpg",
+  "title": "Photo of about 1853: front from the north-west with the bell towers",
+  "kind": "photo",
+  "note": "Sharp early photo. Both towers with one open arch on each side, balustrade and small dome.",
+  "date": "1853",
+  "date_basis": "title on the page says about 1853",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ad3ab40e3ca57dd2c774fd39dde4fee55991f0774eeea5f0f27aa0ddd881362a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8994,
+    "lon": 12.47655,
+    "heading_deg": 165,
+    "shows": "front and west side with both towers",
+    "approximate": true,
+    "model": {
+      "at": [
+        -14.881,
+        106.017,
+        9.229
+      ],
+      "look": [
+        -3.904,
+        40.414,
+        15.349
+      ],
+      "fov": 43.386,
+      "roll_deg": 0.104,
+      "size_px": [
+        1280,
+        1387
+      ],
+      "residual_px": 6.6,
+      "quality": "good"
+    }
+  }
+}

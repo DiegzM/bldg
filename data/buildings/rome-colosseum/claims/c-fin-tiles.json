@@ -1,0 +1,13 @@
+{
+  "id": "c-fin-tiles",
+  "attribute": "finish.tiles",
+  "value": "clay-tile",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Usual roof of small Roman houses and of the chapel in the painting.",
+  "derived_from": [],
+  "note": ""
+}

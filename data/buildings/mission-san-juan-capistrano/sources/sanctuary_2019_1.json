@@ -1,0 +1,25 @@
+{
+  "id": "sanctuary_2019_1",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Great_Stone_Church_sanctuary,_Mission_San_Juan_Capistrano_1.jpg",
+  "title": "Sanctuary photo 1: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f4beda00aab90549a4c35ca8c8ec14c3e690cc38c6489fad7c4fb7b968bae31b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 6,
+    "shows": "sanctuary, broken crossing arches",
+    "approximate": true
+  }
+}

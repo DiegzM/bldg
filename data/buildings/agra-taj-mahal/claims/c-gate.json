@@ -1,0 +1,17 @@
+{
+  "id": "c-gate",
+  "attribute": "gate.size",
+  "value": "41.2 x 34 m; flanks 16.15, portal 20.3, small domes 24.4 m, spires 27.2 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wp_koch_table",
+    "gate_south_2014",
+    "gate_ne_2014"
+  ],
+  "locator": "table: 41.2 x 34 x 23.07 m",
+  "method": "plan from the table; heights solved from two photographs (solves/gate.json)",
+  "derived_from": [],
+  "note": ""
+}

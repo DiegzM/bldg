@@ -1,0 +1,17 @@
+{
+  "id": "c-trestles",
+  "attribute": "site.timber",
+  "value": "timber sheds, a trestle bridge to the west and platforms in the court",
+  "valid_from": 1873,
+  "valid_to": 1889,
+  "level": "inferred",
+  "sources": [
+    "schradler_1870s",
+    "johannes_1886",
+    "albert_court_1886"
+  ],
+  "locator": null,
+  "method": "Seen in photographs of three moments; first and last years are fitted between them.",
+  "derived_from": [],
+  "note": ""
+}

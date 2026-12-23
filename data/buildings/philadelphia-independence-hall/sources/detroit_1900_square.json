@@ -1,0 +1,25 @@
+{
+  "id": "detroit_1900_square",
+  "url": "https://www.loc.gov/pictures/item/2016809530/",
+  "title": "Detroit Publishing photo: garden front",
+  "kind": "photo",
+  "note": "south front and steeple",
+  "date": "1900/1910",
+  "date_basis": "library date",
+  "author": "Detroit Publishing Co.",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.948,
+    "lon": -75.1502,
+    "heading_deg": 10,
+    "shows": "south front from the square",
+    "approximate": true
+  }
+}

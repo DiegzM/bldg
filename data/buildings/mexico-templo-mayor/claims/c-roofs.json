@@ -1,0 +1,18 @@
+{
+  "id": "c-roofs",
+  "attribute": "site today.roofs of the 1980s",
+  "value": "green metal roofs on slim posts",
+  "valid_from": 1982,
+  "valid_to": 2024,
+  "level": "inferred",
+  "sources": [
+    "inah_2022_581",
+    "site_2012_ne",
+    "stage2_2015",
+    "inegi_lidar"
+  ],
+  "locator": "",
+  "method": "INAH dates them to the 1980s; drawn from 1982. Outlines from the visitor map, heights from the lidar.",
+  "derived_from": [],
+  "note": ""
+}

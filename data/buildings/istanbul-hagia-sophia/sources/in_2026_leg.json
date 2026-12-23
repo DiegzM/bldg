@@ -1,0 +1,25 @@
+{
+  "id": "in_2026_leg",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2026-10-15_Stahlst%C3%BCtze_Betonfundament.jpg",
+  "title": "Inside in October 2026: steel leg on its concrete block",
+  "kind": "photo",
+  "note": "White lattice tower 4 m square on a concrete block, tied to the next one by a truss about 21 to 24 m up; round panel between the gallery and the second cornice.",
+  "date": "2026-10-15",
+  "date_basis": "date on the file page",
+  "author": "Josef Moser",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "cbe3aa8d398375817f1c8a709ec07b181ce787799ceb7bb37c5b6dc938305f57",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 40,
+    "shows": "north-west leg of the work platform and a main pier",
+    "approximate": true
+  }
+}

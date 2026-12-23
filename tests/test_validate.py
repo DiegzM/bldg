@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from bldg.data import (BUILDING_FIELDS, CLAIM_FIELDS, COMPONENT_FIELDS, LOCATION_FIELDS, SCHEMA_VERSION, SOURCE_FIELDS, BldgError, alive, buildings, data_dir, data_hash, latest_year, load, resolved, save_records, scaffold, valid_id, write_json)  # noqa: E402
+from bldg.data import (BUILDING_FIELDS, CLAIM_FIELDS, COMPONENT_FIELDS, ELEVATION_FIELDS, GROUND_FIELDS, LANDSCAPE_FIELDS, LOCATION_FIELDS, SCHEMA_VERSION, SOURCE_FIELDS, BldgError, alive, buildings, data_dir, data_hash, latest_year, load, resolved, save_records, scaffold, valid_id, write_json)  # noqa: E402
 from bldg.links import check  # noqa: E402
 from bldg.surfaces import SURFACES  # noqa: E402
 from bldg.validate import validate  # noqa: E402
@@ -88,6 +88,13 @@ class ValidatorRules(unittest.TestCase):
         self.assertEqual(rules(d), set())
         self.assertEqual([[alive(c, y) for c in d["components"]] for y in (1924, 1925)], [[True, False], [False, True]])
 
+    def test_a_roofless_ruin_needs_its_claim(self):
+        for entry, expected in (({"valid_from": 1890, "valid_to": 1896, "claim": "c1"}, set()), ({"valid_from": 1890, "valid_to": 1896, "claim": "none"}, {"refs"}),
+                                ({"valid_from": 1896, "valid_to": 1890, "claim": "c1"}, {"building"}), ({"valid_from": 1890}, {"building"})):
+            d = sample()
+            d["building"]["interior"] = {"eye": [1, 1, 1.6], "target": [2, 2, 2], "walk": [[1, 1], [4, 4]], "roofless": [entry]}
+            self.assertEqual(rules(d), expected, entry)
+
     def test_a_building_that_is_gone_ends(self):
         self.assertEqual(latest_year([{"valid_to": 1950}, {"valid_to": 2008}]), 2007)
         self.assertGreater(latest_year([{"valid_to": 1950}, {"valid_to": None}]), 2025)
@@ -150,7 +157,8 @@ class Finish(unittest.TestCase):
 
 IDENTIFIED = dict(status_today="stands", type="church", place={"city": "Pasadena", "region": "CA", "country": "US"}, summary="A church.",
                   location={"lat": 34.150584, "lon": -118.149616, "bearing_deg": 4.5, "accuracy_m": 2, "origin": "south-west ground corner of the nave",
-                            "basis": "matched on aerial imagery", "sources": ["s1"]})
+                            "basis": "matched on aerial imagery", "sources": ["s1"],
+                            "elevation": {"height_m": 262.4, "datum": "NAVD88", "accuracy_m": 0.3, "level": "inferred", "basis": "lidar beside the walls", "sources": ["s1"]}})
 
 
 class Schema(unittest.TestCase):
@@ -186,7 +194,7 @@ class Schema(unittest.TestCase):
 
     def test_the_docs_mention_every_field(self):
         docs = {name: (Path(__file__).resolve().parents[1] / name).read_text() for name in ("docs/data-model.md", "AGENTS.md")}
-        for table in (BUILDING_FIELDS, LOCATION_FIELDS, SOURCE_FIELDS, CLAIM_FIELDS, COMPONENT_FIELDS):
+        for table in (BUILDING_FIELDS, LOCATION_FIELDS, ELEVATION_FIELDS, GROUND_FIELDS, LANDSCAPE_FIELDS, SOURCE_FIELDS, CLAIM_FIELDS, COMPONENT_FIELDS):
             for field in table:
                 for name, text in docs.items():
                     self.assertIn(field, text, f"{name} never mentions the field '{field}'")
@@ -199,7 +207,7 @@ class Identity(unittest.TestCase):
         self.assertEqual({w["rule"] for w in warnings}, {"identity", "catalog"})
 
     def test_bad_status_or_location_is_an_error(self):
-        for field, value in (("status_today", "demolished"), ("location", {"lat": "x", "lon": 1}), ("location", "Brenham")):
+        for field, value in (("status_today", "demolished"), ("location", {"lat": "x", "lon": 1}), ("location", "Pasadena")):
             data = sample()
             data["building"][field] = value
             self.assertIn("building", rules(data), (field, value))
@@ -228,15 +236,29 @@ class Identity(unittest.TestCase):
 
     def test_a_location_must_be_complete_and_exact(self):
         good = IDENTIFIED["location"]
-        for key in LOCATION_FIELDS:
+        for key in [k for k, (required, _) in LOCATION_FIELDS.items() if required]:
             self.assertIn("schema", rules(self.building(location={k: v for k, v in good.items() if k != key})), key)
-        self.assertIn("schema", rules(self.building(location={**good, "elevation": 3})))  # unknown field
+        self.assertIn("schema", rules(self.building(location={**good, "altitude": 3})))  # unknown field
         self.assertIn("building", rules(self.building(location={**good, "sources": []})))
         self.assertIn("building", rules(self.building(location={**good, "origin": " "})))
         warned = lambda **change: {w["rule"] for w in validate(self.building(location={**good, **change}))[1]}  # noqa: E731
+        self.assertEqual(warned(elevation=None), {"ground"})  # no landscape yet: a warning, never an error
         self.assertEqual(warned(lat=34.1507), {"identity"})  # 4 decimals is about 11 m
         self.assertEqual(warned(accuracy_m=12), {"identity"})
         self.assertEqual(warned(), set())
+
+    def test_the_height_and_the_ground(self):
+        place, up = IDENTIFIED["location"], IDENTIFIED["location"]["elevation"]
+        for bad in ({"height_m": "262"}, {"height_m": 9000}, {"accuracy_m": 0}, {"level": "sure"}, {"datum": ""}, {"sources": []}):
+            self.assertIn("building", rules(self.building(location={**place, "elevation": {**up, **bad}})), bad)
+        self.assertIn("refs", rules(self.building(location={**place, "elevation": {**up, "sources": ["nope"]}})))
+        self.assertIn("schema", rules(self.building(location={**place, "elevation": {"height_m": 3}})))
+        yard = {"outline": [[0, 0], [9, 0], [9, 9]], "z": 1.5, "claim": "c1"}
+        self.assertEqual(rules(self.building(ground=[yard, {"outline": "footprint", "points": [[0, 0, 1]], "keep_relief": True, "valid_from": 1888, "claim": "c1"}], landscape={"dry": 0.4})), set())
+        for bad, rule in (({"outline": [[0, 0]]}, "building"), ({"points": [[0, 0, 1]]}, "building"), ({"z": "low"}, "building"), ({"blend_m": 0}, "building"), ({"keep_relief": True}, "building"),
+                          ({"claim": "nope"}, "refs"), ({"valid_from": 1900, "valid_to": 1890}, "dates"), ({"depth": 3}, "schema")):
+            self.assertIn(rule, rules(self.building(ground=[{**yard, **bad}])), bad)
+        self.assertIn("building", rules(self.building(landscape={"height_data": ["my-own"]})))
 
     def test_search_fields(self):
         self.assertEqual({w["rule"] for w in validate(self.building(type="castle"))[1]}, {"catalog"})  # not in the list yet: a warning, not an error
@@ -261,6 +283,8 @@ class LinkRules(unittest.TestCase):
 
     def test_walls_are_not_death(self):
         for code, body, status in ((403, b"<html><title>Just a moment...</title>", "blocked"),
+                                   (202, b"", "blocked"),
+                                   (200, b"", "suspect"),
                                    (200, b"<!doctype html><title>Making sure you&#39;re not a bot!</title>", "needs_browser"),
                                    (200, b"<html><title>Page not found</title></html>", "suspect"),
                                    (200, b"<html><title>404 West Alamo Street</title>" + b"An old house. " * 9, "ok"),

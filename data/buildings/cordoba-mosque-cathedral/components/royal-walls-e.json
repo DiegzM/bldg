@@ -1,0 +1,36 @@
+{
+  "id": "royal-walls-e",
+  "name": "Royal Chapel, eastern part, walls",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      13.9,
+      -78.3
+    ],
+    "b": [
+      18.0,
+      -78.3
+    ],
+    "z0": 10.0,
+    "z1": 14.0,
+    "t": 9.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1371,
+  "valid_to": null,
+  "claims": [
+    "c-royal-chapel",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

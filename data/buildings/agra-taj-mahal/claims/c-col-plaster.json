@@ -1,0 +1,15 @@
+{
+  "id": "c-col-plaster",
+  "attribute": "color.plaster",
+  "value": "#c9b9a4",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "from_mosque"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: painted plaster",
+  "derived_from": [],
+  "note": ""
+}

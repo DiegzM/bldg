@@ -1,0 +1,16 @@
+{
+  "id": "c-stage4a-date",
+  "attribute": "stage 4a.built",
+  "value": "between 1454 and 1469",
+  "valid_from": 1454,
+  "valid_to": 1469,
+  "level": "bracketed",
+  "sources": [
+    "mxdesc_etapas",
+    "bajorrelieves"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn from 1460. Both sources give it to Moctezuma I (1440 to 1469)."
+}

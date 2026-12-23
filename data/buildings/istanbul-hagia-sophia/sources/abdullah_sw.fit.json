@@ -1,0 +1,216 @@
+{
+  "source": "abdullah_sw",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/St._Sophie_-_Abdullah_Fr%C3%A8res._LCCN2003677065.jpg",
+  "size_px": [
+    1024,
+    816
+  ],
+  "points": [
+    {
+      "px": [
+        541,
+        184
+      ],
+      "at": [
+        -0.24,
+        -0.55,
+        62.79
+      ],
+      "what": "finial tip"
+    },
+    {
+      "px": [
+        323,
+        20
+      ],
+      "at": [
+        -52.64,
+        -34.0,
+        71.23
+      ],
+      "what": "SW tip"
+    },
+    {
+      "px": [
+        323,
+        94
+      ],
+      "at": [
+        -52.95,
+        -36.28,
+        58.7
+      ],
+      "what": "SW cone foot"
+    },
+    {
+      "px": [
+        324,
+        152
+      ],
+      "at": [
+        -53.09,
+        -37.27,
+        50.56
+      ],
+      "what": "SW balcony"
+    },
+    {
+      "px": [
+        326,
+        305
+      ],
+      "at": [
+        -53.01,
+        -36.67,
+        30.88
+      ],
+      "what": "SW ring"
+    },
+    {
+      "px": [
+        200,
+        155
+      ],
+      "at": [
+        -52.83,
+        35.2,
+        71.29
+      ],
+      "what": "NW tip"
+    },
+    {
+      "px": [
+        200,
+        226
+      ],
+      "at": [
+        -53.03,
+        32.91,
+        59.12
+      ],
+      "what": "NW cone foot"
+    },
+    {
+      "px": [
+        200,
+        267
+      ],
+      "at": [
+        -53.12,
+        31.91,
+        51.06
+      ],
+      "what": "NW balcony"
+    },
+    {
+      "px": [
+        667,
+        230
+      ],
+      "at": [
+        52.94,
+        37.65,
+        71.21
+      ],
+      "what": "NE tip"
+    },
+    {
+      "px": [
+        878,
+        137
+      ],
+      "at": [
+        45.0,
+        -34.02,
+        68.08
+      ],
+      "what": "SE tip"
+    },
+    {
+      "px": [
+        883,
+        208
+      ],
+      "at": [
+        43.45,
+        -35.72,
+        54.18
+      ],
+      "what": "SE cone foot"
+    },
+    {
+      "px": [
+        884,
+        247
+      ],
+      "at": [
+        42.77,
+        -36.46,
+        47.6
+      ],
+      "what": "SE balcony"
+    },
+    {
+      "px": [
+        581,
+        256
+      ],
+      "at": [
+        -15.09,
+        -36.55,
+        41.02
+      ],
+      "what": "tower SW crown"
+    },
+    {
+      "px": [
+        751,
+        275
+      ],
+      "at": [
+        14.51,
+        -36.5,
+        41.04
+      ],
+      "what": "tower SE crown"
+    },
+    {
+      "px": [
+        562,
+        290
+      ],
+      "at": [
+        -18.63,
+        -36.55,
+        36.04
+      ],
+      "what": "tower SW west shoulder"
+    },
+    {
+      "px": [
+        769,
+        308
+      ],
+      "at": [
+        18.05,
+        -36.49,
+        36.06
+      ],
+      "what": "tower SE east shoulder"
+    },
+    {
+      "px": [
+        376,
+        320
+      ],
+      "at": [
+        -36.42,
+        -11.85,
+        34.68
+      ],
+      "what": "stair turret S"
+    }
+  ],
+  "year": 1885,
+  "note": "Points on the axis of a minaret or turret, or in a window, are moved toward the camera along the line of sight."
+}

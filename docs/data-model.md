@@ -1,14 +1,17 @@
 # Data model (schema_version 1)
 
-All data is plain JSON under `data/buildings/<building-id>/`, one file per record. Dates are integer years. `null` in `valid_to` means "still exists".
+All data is plain JSON under `data/buildings/<building-id>/`, one file per record. Dates are integer years; years before Christ are negative (`-447` shows as "447 BC"). `null` in `valid_to` means "still exists".
 
 ## Schema at a glance
 Every field a file may have. A field marked required must be there (an unknown field or a missing required one is a validator error); an optional field may be left out. `bldg describe` prints this list from the code, and the sections below explain each field.
 
 | file | required | optional |
 |---|---|---|
-| `building.json` | `schema_version`, `id`, `name`, `address`, `type`, `place`, `summary`, `status_today`, `location`, `not_confused_with`, `orientation`, `notes`, `open_questions`, `searched` | `tags`, `also_called`, `history`, `interior`, `ended`, `seen_from` |
-| `location` | `lat`, `lon`, `bearing_deg`, `accuracy_m`, `origin`, `basis`, `sources` | - |
+| `building.json` | `schema_version`, `id`, `name`, `address`, `type`, `place`, `summary`, `status_today`, `location`, `not_confused_with`, `orientation`, `notes`, `open_questions`, `searched` | `tags`, `also_called`, `history`, `interior`, `ended`, `seen_from`, `ground`, `landscape` |
+| `location` | `lat`, `lon`, `bearing_deg`, `accuracy_m`, `origin`, `basis`, `sources` | `elevation` |
+| `location.elevation` | `height_m`, `datum`, `accuracy_m`, `level`, `basis`, `sources` | - |
+| `ground`, each record | `outline`, `claim` | `z`, `points`, `keep_relief`, `blend_m`, `valid_from`, `valid_to` |
+| `landscape` | - | `height_data`, `dry`, `earthworks` |
 | `sources/<id>.json` | `id`, `url`, `title`, `kind`, `status` | `note`, `date`, `date_basis`, `author`, `publisher`, `archive_url`, `sha256`, `content_type`, `retrieved_at`, `last_checked`, `fail_count`, `view` |
 | `claims/<id>.json` | `id`, `attribute`, `value`, `level` | `valid_from`, `valid_to`, `sources`, `locator`, `method`, `derived_from`, `note` |
 | `components/<id>.json` | `id`, `name`, `generator`, `params`, `position`, `valid_from`, `claims` | `valid_to`, `rotation_deg`, `replaces`, `finish`, `color`, `feature`, `note`, `build_note`, `bevel` |
@@ -57,31 +60,61 @@ data/buildings/<building-id>/
   "notes": "free text",
   "open_questions": ["Which Sanborn sheet covers this lot?"],
   "searched": [
-    {"where": "UT Sanborn index", "query": "Brenham 1901", "result": "sheets listed, lot not yet identified", "date": "2026-12-15"}
+    {"where": "Library of Congress Sanborn maps", "query": "Pasadena 1910", "result": "sheets listed, lot not yet identified", "date": "2026-12-15"}
   ]
 }
 ```
 `status_today`: `stands`, `gone` or `unknown`. `bldg new` starts it as `unknown`, and `bldg next` asks for it before anything else.
-`type`: one word from the list: house, apartments, church, school, civic, commercial, industrial, farm, hotel, hospital, theater, station (close to OpenStreetMap's building values). To add one, add it to `BUILDING_TYPES` in `src/bldg/data.py` and to this list. A type not in the list is a warning, not an error.
+`type`: one word from the list: house, apartments, church, school, civic, commercial, industrial, farm, hotel, hospital, theater, station, temple, mosque (close to OpenStreetMap's building values). To add one, add it to `BUILDING_TYPES` in `src/bldg/data.py` and to this list. A type not in the list is a warning, not an error.
 `place`: `{"city", "region", "country"}`, all text (region is the state or province, country a short code such as `US`). Search filters on it.
 `tags` and `also_called` (optional): lists of text. Tags are free lowercase words (style, denomination, architect, era). `also_called` holds other names people use.
-`location`: `null` until the building is pinned. When set it says where the model's **origin** is on Earth, and every field is required:
+`location`: `null` until the building is pinned. When set it says where the model's **origin** is on Earth, and every field but `elevation` is required:
 - `origin`: in words, which point the model's (0, 0, 0) is. Make it a corner you can find on a plan: the south-west ground corner of the main volume (for a church, of the nave).
 - `lat`, `lon`: that point in WGS84 degrees. Write them with all the decimals you measured, **at least 6** (4 decimals is about 11 m, 6 about 0.1 m, 7 about 1 cm); fewer is a warning because the pin looks rounded.
 - `bearing_deg`: the true compass bearing of the model's +Y axis, clockwise from north, 0 up to but not including 360. A model whose +Y points north has 0.
 - `accuracy_m`: your honest error margin for the origin in meters. This is how far to trust the point, not how many digits it has. Above 5 is a warning.
 - `basis`: how you matched it, so someone else can repeat it: what was fitted to what and how well it agreed.
 - `sources`: ids of the maps, outlines or aerials it was matched on (at least one, and they must exist).
+- `elevation`: how high the model's z = 0 is above the sea. See "The ground around it" below. Without it the viewer shows a plain floor and no landscape (a warning).
 With these a viewer can put the model on a globe exactly where it stood. A pin from a search or geocoder is not a measurement of the origin: do not use one. If you cannot pin it, leave `location` null and say why in `open_questions`.
 `not_confused_with`: other buildings that share the name, a similar name, the address or the site. Empty only after you looked.
 `ended` (only for a building that is gone): one or two sentences on how we know. Every component then has a `valid_to`. If the end is only bracketed, use the first year a source shows it gone and say so in the claim.
 `searched` records negative and partial searches so nobody repeats them.
 `history` (optional): `[{"year": 1903, "text": "one sentence", "sources": ["sanborn_1903"]}]`. Dated events, also from before the building or where the model does not change. The viewer lists them and marks them on the timeline.
 `summary`: one to three plain sentences on what the building is, for the homepage box and for search. Required (a warning if missing).
-`interior` (optional, only when rooms are modeled): `{"eye": [x, y, z], "target": [x, y, z], "walk": [[x0, y0], [x1, y1]], "ceiling": z}` in model meters: where you stand, what you look at, the floor area you can move over, and how high you can go (leave `ceiling` out to stay at eye level). An optional `cut` (a model y) is the line where the cutaway first opens; without it, the south edge of `walk`. Give one when `walk` takes in a south aisle or wing, or the cutaway opens on its wall and not on the main room. It switches on the Cutaway and Inside views.
+`interior` (optional, only when rooms are modeled): `{"eye": [x, y, z], "target": [x, y, z], "walk": [[x0, y0], [x1, y1]], "ceiling": z}` in model meters: where you stand, what you look at, the floor area you can move over, and how high you can go (leave `ceiling` out to stay at eye level). An optional `cut` (a model y) is the line where the cutaway first opens; without it, the south edge of `walk`. Give one when `walk` takes in a south aisle or wing, or the cutaway opens on its wall and not on the main room. It switches on the Cutaway and Inside views. An optional `roofless`, `[{"valid_from": 1890, "valid_to": 1896, "claim": "c-chapel-roofless"}]`, names years the main room really stood open to the sky (a ruin); `bldg check --closed` leaves those years out, and the claim must show it. Never use it to get past a gap in the model.
 `seen_from` (optional): the corner the viewer opens on, such as `"south-east"`.
 
 Next to the data files a building can have `cover.jpg` (the homepage picture). It is a picture of our own model, never of a source. There are no videos. How to make it: `docs/viewer-spec.md`, "Homepage".
+
+### The ground around it
+The viewer shows the real ground within 100 km, bare earth with no other building (`docs/viewer-spec.md`, "Landscape"). `bldg landscape` makes it from open height data. The pin, the bearing and the height decide how the building meets it, so get those right first and shape the ground only for what is left.
+```json
+"location": {
+  "...": "...",
+  "elevation": {"height_m": 23.5, "datum": "Italian mean sea level (Genova 1942)", "accuracy_m": 0.5, "level": "inferred",
+                "basis": "where the number comes from, what it was compared with, and by how much they differ", "sources": ["arena_level"]}
+},
+"ground": [
+  {"outline": "footprint", "z": 0, "claim": "c-ground-street"},
+  {"outline": [[-30, -20], [90, -20], [90, 60], [-30, 60]], "points": [[-30, -20, 0.2], [90, -20, -1.4]], "blend_m": 25, "valid_from": 1748, "claim": "c-ground-yard"}
+],
+"landscape": {"height_data": ["mapterhorn"], "dry": 0.3}
+```
+- `elevation.height_m`: meters above sea level of the model's z = 0, the point `location.origin` names. Best first: a survey benchmark or a spot height on a measured plan; then national lidar read at several points beside the walls, on ground the model also has at z = 0; a 30 m world grid is only a last check. `accuracy_m` is your honest margin, `level` follows the rules of any claim, `sources` lists what you opened.
+- `elevation.datum`: which sea level. National systems differ by up to a few decimeters, and heights from a satellite receiver (the ellipsoid) by tens of meters: convert those first.
+- `ground` (optional): the ground's shape at the building where the height data is not good enough: it is too coarse, a cellar or a neighbor's cut is in it, or the ground lay lower or higher in other years. Records apply in order, each to the years it holds for. With no `ground` at all, the earth under the footprint is laid level at z = 0 and runs out gently into the terrain; `[]` leaves nature as it is.
+  - `outline`: the area, `[[x, y], ...]` in model meters, or `"footprint"` for whatever stands on the ground plus a meter.
+  - `z` for level ground, or `points` `[[x, y, z], ...]`: spot heights with a smooth surface through them. With `keep_relief: true` the points only shift the height data until it passes through them: right for a wide area with a few known heights.
+  - `blend_m`: how far outside the outline it takes to reach the terrain again. Left out, a slope of about one in six. Small values make a bank or terrace edge.
+  - `valid_from` / `valid_to`: whole years, as everywhere. `claim`: how we know, with its own level.
+  - The ground is never part of the model: no component, nothing in the GLB.
+- Within about a kilometer the height data is rounded off over 10 m: nature only, so kerbs, road cuttings, trenches and retaining walls go and hills stay. A terrace, bank or cliff that belongs to the building's site comes back as a `ground` record.
+- `landscape` (optional): `height_data`, names from `bldg landscape --list`, best first (left out: the country's best, then the world's), and `dry`, 0 green to 1 dry, the ground's tone. The tone is climate, never evidence.
+- Italy: TINITALY is a few wide triangles in the old towns, so its heights are joined with the shape of the 30 m world model there (hills and rivers come back, 14 m of houses taken off). Mexico: lidar within 3 km only.
+- `landscape.earthworks` (optional): big modern diggings and banks that would still show (a freeway cutting, a railway bank, a harbor basin within about 3 km). Each is `{what, along, width_m, sources}`, where `along` lists lines of `[lat, lon]` and the strip is `width_m` wide, or `{what, outline, sources}`. The land is stretched across the strip from its edges, so a valley that a road crosses keeps its shape. Make the strip a little wider than the digging. Natural valleys, rivers, and the works of the building's own time stay.
+- **The building always wins.** Do not draw a hole anywhere. In every year the viewer leaves the ground out wherever a standing part is at or below it: cellars, sunken floors and pits open by themselves. A pit needs a floor part: with walls only, the ground closes over it (`bldg check --ground` notes it as a lid).
+- `bldg landscape` prints how nature lies under the walls (`natural_z_under_the_walls`). Around 0 is right. Everything off by the same amount means the height or the pin is wrong, not the ground.
 
 ### Pinning the origin
 1. Get an outline of the building from a map you can cite: a county or city building footprint, an OpenStreetMap outline, or trace the roof on a dated aerial. Convert its corners to meters east and north of one reference point.
@@ -89,6 +122,7 @@ Next to the data files a building can have `cover.jpg` (the homepage picture). I
 3. Move and turn the footprint until it overlaps the outline best. A small grid search over shift and rotation is enough. The shift gives the origin's position, the rotation gives `bearing_deg`.
 4. Measure the leftover: how far the model's edges lie from the outline's. That, and how good the outline is, sets `accuracy_m`. If rotating by a degree or two barely changes the fit, take the bearing from the streets and the outline's own edges and say so in `basis`.
 5. Convert the origin back to latitude and longitude, keep every decimal, and look at the point on a map once.
+6. The terrain shows a wrong turn or shift that a map hides: a street that climbs, a terrace edge or a hillside must meet the walls where the photos show it.
 
 ## sources/<id>.json
 ```json
@@ -228,12 +262,12 @@ A photo's camera is fitted, not guessed: `bldg fit-camera <source>` reads `sourc
 
 ## What a component may contain
 Components are **parts of the building only**: structure, roof, porch, steps, foundation piers, chimneys, openings, ornament.
-Never generate or export: a ground plane, terrain, lawn, road, sidewalk, trees, shrubs, fences, vehicles, people, sky, or any display base. The ground is only the Z = 0 reference. The viewer supplies its own display floor.
+Never generate or export: a ground plane, terrain, lawn, road, sidewalk, trees, shrubs, fences, vehicles, people, sky, or any display base. The ground comes from height data and `ground` ("The ground around it") and is drawn by the viewer. Walls run down to the ground on every side, and below it on a slope: the building always cuts the ground, so a wall that goes too deep is hidden and one that ends too high floats.
 **Exception:** a component with `feature` set to `"garden"` or `"terrace"` may contain the landscaping or paving that belongs to that garden or terrace (planting beds, paving, a pergola, a planted tree that is part of the garden). It needs its own claims like any other component, and it is flagged `site` in the manifest so the viewer can show or hide it.
 Generators are marked `kind: "building"` or `kind: "site"` in code. `site` generators are only allowed on components with `feature` garden or terrace.
 
 ## Surfaces
-A surface is a small tiling texture drawn by code at build time (never downloaded). Current list: `clapboard`, `shiplap`, `board-and-batten`, `wood-shingle`, `asphalt-shingle`, `slate`, `clay-tile`, `standing-seam-metal`, `brick`, `stone`, `stucco`, `scored-stucco`, `plaster`, `concrete`, `painted-wood`, `plain-wood`, `marble`. `bldg describe` prints the current list; the code (`src/bldg/surfaces.py`) is authoritative. Each is a 512 px grey tile multiplied by the part's color, with a relief (normal) map made from the same tile; `RELIEF` sets how deep it looks. Add a surface when a material you need is missing.
+A surface is a small tiling texture drawn by code at build time (never downloaded). Current list: `clapboard`, `shiplap`, `board-and-batten`, `wood-shingle`, `asphalt-shingle`, `slate`, `clay-tile`, `standing-seam-metal`, `corrugated-metal`, `brick`, `stone`, `stucco`, `scored-stucco`, `plaster`, `concrete`, `painted-wood`, `plain-wood`, `marble`, `weathered-marble`. `bldg describe` prints the current list; the code (`src/bldg/surfaces.py`) is authoritative. Each is a 512 px grey tile multiplied by the part's color, with a relief (normal) map made from the same tile; `RELIEF` sets how deep it looks. Add a surface when a material you need is missing.
 Texture shows the **material**, the `color` claim the paint or the material's tone. A color comes from a cited color photo (`inferred`) or, with none, from the style and material (`guessed`, prior named in `method`); with no color claim the part is plain grey.
 
 ## Validator rules (code only, offline, deterministic)
@@ -254,6 +288,8 @@ Texture shows the **material**, the `color` claim the paint or the material's to
 
 12. Every file has only the fields in "Schema at a glance" and all the required ones, and `schema_version` equals the version this code reads (errors, rule `schema`).
 
+13. `location.elevation`, `ground` and `landscape` hold only their fields and all the required ones, with real numbers, a known `level`, sources and claims that exist, either `z` or `points`, and height data the code knows (errors). A missing `elevation` is a warning (rule `ground`).
+
 Errors are printed as JSON with a `fix` hint. Warnings do not block.
 
 ## Build outputs (`out/<building-id>/`, git-ignored)
@@ -264,7 +300,8 @@ Errors are printed as JSON with a `fix` hint. Warnings do not block.
   - Faces pointing opposite ways, and undersides on the ground, are ignored.
 - `out/index.json`: list of built buildings for the viewer (`id`, `name`, `type`, `place`, `status`, the `lat`/`lon` of the origin, and counts).
 - `renders/`: PNG views.
-- `data.json`: the building's data in one file (building, sources, claims, components), written by `build`. The viewer reads it and refuses a `schema_version` it does not know.
+- `landscape.glb`: the ground within 100 km, made by `bldg landscape` (heights in a GLB container, no meshes; `docs/viewer-spec.md`, "Landscape"). `bldg publish` carries it along and makes it again when the place, the `ground` or the model changed.
+- `data.json`: the building's data in one file (building, sources, claims, components), written by `build` and `landscape`. The viewer reads it and refuses a `schema_version` it does not know.
 - `.validated`: hash of the data (not of the files, so reformatting does not change it) that last passed `validate`. `build` checks it.
 
 ## Changing the schema

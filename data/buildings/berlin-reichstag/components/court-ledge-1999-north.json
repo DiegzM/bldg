@@ -1,0 +1,69 @@
+{
+ "id": "court-ledge-1999-north",
+ "name": "Ledge over the court, north",
+ "generator": "brt_floor",
+ "params": {
+  "outline": [
+   [
+    -45.69,
+    -15.59
+   ],
+   [
+    -22.01,
+    -15.59
+   ],
+   [
+    -22.01,
+    16.49
+   ],
+   [
+    -45.69,
+    16.49
+   ]
+  ],
+  "z": 26.05,
+  "thick": 0.12,
+  "holes": [
+   [
+    [
+     -41.65,
+     -14.05
+    ],
+    [
+     -25.65,
+     -14.05
+    ],
+    [
+     -25.65,
+     14.45
+    ],
+    [
+     -41.65,
+     14.45
+    ]
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-courts",
+  "c-reopened-1999",
+  "c-finish-flat",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-flat"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

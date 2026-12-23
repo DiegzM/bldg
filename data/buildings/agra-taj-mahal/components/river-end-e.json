@@ -1,0 +1,38 @@
+{
+ "id": "river-end-e",
+ "name": "River front of the terrace, end by the east tower",
+ "generator": "tajm_boxes",
+ "params": {
+  "boxes": [
+   [
+    137.99,
+    56.1,
+    -10.5,
+    141.2,
+    57.1,
+    1.0,
+    "wall",
+    "b"
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

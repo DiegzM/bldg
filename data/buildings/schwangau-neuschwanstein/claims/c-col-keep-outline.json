@@ -1,0 +1,16 @@
+{
+  "id": "c-col-keep-outline",
+  "attribute": "color.keep_outline",
+  "value": "#a89f94",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "board_plan",
+    "dop20"
+  ],
+  "locator": null,
+  "method": "A darker band in the paving, so that the outline can be seen; the exact tone is not known.",
+  "derived_from": [],
+  "note": ""
+}

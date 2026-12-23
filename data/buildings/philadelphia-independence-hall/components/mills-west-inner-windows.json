@@ -1,0 +1,136 @@
+{
+ "id": "mills-west-inner-windows",
+ "name": "Mills row west, inner part, windows",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   -0.03,
+   13.564
+  ],
+  "b": [
+   -9.5,
+   13.564
+  ],
+  "openings": [
+   {
+    "at": 1.595,
+    "w": 0.95,
+    "sill": 0.5,
+    "head": 3.5,
+    "panes": [
+     2,
+     4
+    ]
+   },
+   {
+    "at": 3.545,
+    "w": 0.95,
+    "sill": 0.5,
+    "head": 3.5,
+    "panes": [
+     2,
+     4
+    ]
+   },
+   {
+    "at": 5.995,
+    "w": 0.95,
+    "sill": 0.5,
+    "head": 3.5,
+    "panes": [
+     2,
+     4
+    ]
+   },
+   {
+    "at": 7.945,
+    "w": 0.95,
+    "sill": 0.5,
+    "head": 3.5,
+    "panes": [
+     2,
+     4
+    ]
+   },
+   {
+    "at": 1.7,
+    "w": 0.86,
+    "sill": 5.9,
+    "head": 7.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 2.57,
+    "w": 0.86,
+    "sill": 5.9,
+    "head": 7.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 3.44,
+    "w": 0.86,
+    "sill": 5.9,
+    "head": 7.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 6.1,
+    "w": 0.86,
+    "sill": 5.9,
+    "head": 7.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 6.97,
+    "w": 0.86,
+    "sill": 5.9,
+    "head": 7.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 7.84,
+    "w": 0.86,
+    "sill": 5.9,
+    "head": 7.75,
+    "panes": [
+     3,
+     4
+    ]
+   }
+  ],
+  "deep": 0.08,
+  "frame": 0.08,
+  "bar": 0.026
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

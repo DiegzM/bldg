@@ -1,0 +1,36 @@
+{
+ "id": "mills-east-outer-skylight-dome",
+ "name": "Mills row east, outer part, roof of the skylight",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 52.376,
+  "y": 6.782,
+  "stages": [
+   {
+    "kind": "roof",
+    "n": 10,
+    "mat": "trim",
+    "r0": 1.84,
+    "r1": 0.1,
+    "z0": 13.24,
+    "z1": 15.0,
+    "curve": "dome",
+    "steps": 7
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1860,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-skylights",
+  "finish-metal-row"
+ ],
+ "finish": {
+  "claim": "finish-metal-row"
+ }
+}

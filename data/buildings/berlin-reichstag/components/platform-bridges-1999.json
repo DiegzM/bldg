@@ -1,0 +1,71 @@
+{
+ "id": "platform-bridges-1999",
+ "name": "Bridges from the ramps to the platform",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      -5.8043,
+      6.3063
+     ],
+     [
+      -9.5579,
+      9.456
+     ],
+     [
+      -10.9721,
+      7.7707
+     ],
+     [
+      -7.2184,
+      4.621
+     ]
+    ],
+    46.8,
+    47.09
+   ],
+   [
+    [
+     [
+      5.8043,
+      -6.3063
+     ],
+     [
+      9.5579,
+      -9.456
+     ],
+     [
+      10.9721,
+      -7.7707
+     ],
+     [
+      7.2184,
+      -4.621
+     ]
+    ],
+    46.8,
+    47.09
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-ramps",
+  "c-reopened-1999",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-oriel",
+  "attribute": "palas.king_oriel",
+  "value": "bay window of three lights over a wide balcony slab on corbels, white stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bridge_2025",
+    "johannes_1886"
+  ],
+  "locator": "south bay of the Palas",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

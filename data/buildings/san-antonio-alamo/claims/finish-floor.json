@@ -1,0 +1,15 @@
+{
+  "id": "finish-floor",
+  "attribute": "finish.floor",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_record_convent"
+  ],
+  "locator": null,
+  "method": "Flagstones as in the convent and in photos of the church inside.",
+  "derived_from": [],
+  "note": ""
+}

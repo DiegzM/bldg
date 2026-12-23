@@ -1,0 +1,18 @@
+{
+  "id": "c-chapel-pieta",
+  "attribute": "arena_side.chapel",
+  "value": "the chapel of Santa Maria della Pieta: a small plastered house with a tiled roof and a bell gable beside the east entrance, on its north side; moved after 1827 into the third corridor",
+  "level": "inferred",
+  "valid_from": 1517,
+  "valid_to": 1827,
+  "sources": [
+    "park_christian",
+    "turismo_pieta",
+    "eckersberg_1815",
+    "piranesi_1776"
+  ],
+  "locator": null,
+  "method": "Park page: built in 1517 near the east entrance arch, moved after 1827. Shape from the painting of 1815 to 1816; the moved chapel stands inside an arch and is not drawn.",
+  "derived_from": [],
+  "note": ""
+}

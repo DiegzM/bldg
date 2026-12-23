@@ -1,0 +1,38 @@
+{
+  "id": "throne_rail_west",
+  "name": "Throne Hall: gallery parapet, west side",
+  "generator": "nsw_hall_rail",
+  "params": {
+    "a": [
+      3.15,
+      3.3
+    ],
+    "b": [
+      3.15,
+      15.45
+    ],
+    "z": 19.605,
+    "h": 0.9,
+    "n": 6
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-fin-marble",
+    "c-col-marble"
+  ],
+  "rotation_deg": 11.38
+}

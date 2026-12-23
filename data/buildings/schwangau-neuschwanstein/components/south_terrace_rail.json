@@ -1,0 +1,40 @@
+{
+  "id": "south_terrace_rail",
+  "name": "South terrace: stone railing",
+  "generator": "nsw_parapet",
+  "params": {
+    "path": [
+      [
+        -26.9,
+        -13.25
+      ],
+      [
+        -4.95,
+        -13.25
+      ]
+    ],
+    "closed": false,
+    "z": -0.89,
+    "wall_h": 0.95,
+    "merlon_h": 0,
+    "thick": 0.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

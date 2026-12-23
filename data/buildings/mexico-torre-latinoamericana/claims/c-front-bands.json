@@ -1,0 +1,17 @@
+{
+  "id": "c-front-bands",
+  "attribute": "fronts.bands_m",
+  "value": "each storey: thin ledge, blue glass strip 0.02-0.55, window 0.55-2.3, ribbed aluminum 2.3-3.15",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_detail_1_2013",
+    "commons_detail_2_2013",
+    "commons_south_drone_2024"
+  ],
+  "locator": null,
+  "method": "proportions read from close photos and scaled to the storey height",
+  "derived_from": [],
+  "note": ""
+}

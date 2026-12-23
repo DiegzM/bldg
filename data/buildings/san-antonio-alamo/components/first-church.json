@@ -1,0 +1,109 @@
+{
+  "id": "first-church",
+  "name": "First stone church",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0.2,
+          14.3
+        ],
+        "b": [
+          0.2,
+          4.7
+        ],
+        "t": 0.9,
+        "z0": -0.8,
+        "top": {
+          "z": 5.0,
+          "rough": 0.12,
+          "seed": 1
+        },
+        "openings": [
+          {
+            "at": 4.8,
+            "w": 1.8,
+            "sill": -0.3,
+            "head": 2.8,
+            "top": "round"
+          }
+        ]
+      },
+      {
+        "a": [
+          1.09,
+          4.7
+        ],
+        "b": [
+          26,
+          4.7
+        ],
+        "t": 0.9,
+        "z0": -0.8,
+        "top": {
+          "z": 5.0,
+          "rough": 0.12,
+          "seed": 2
+        },
+        "openings": []
+      },
+      {
+        "a": [
+          26,
+          5.59
+        ],
+        "b": [
+          26,
+          13.41
+        ],
+        "t": 0.9,
+        "z0": -0.8,
+        "top": {
+          "z": 5.0,
+          "rough": 0.12,
+          "seed": 3
+        },
+        "openings": []
+      },
+      {
+        "a": [
+          26,
+          14.3
+        ],
+        "b": [
+          1.09,
+          14.3
+        ],
+        "t": 0.9,
+        "z0": -0.8,
+        "top": {
+          "z": 5.0,
+          "rough": 0.12,
+          "seed": 4
+        },
+        "openings": []
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1744,
+  "valid_to": 1756,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-first-church",
+    "c-first-church-shape",
+    "finish-walls",
+    "color-walls"
+  ],
+  "note": "No picture or plan is known: a plain hall as wide as the present nave."
+}

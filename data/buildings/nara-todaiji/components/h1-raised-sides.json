@@ -1,0 +1,88 @@
+{
+  "id": "h1-raised-sides",
+  "name": "Ends of the raised roof",
+  "generator": "ndj_cheeks",
+  "params": {
+    "upper": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        31.3,
+        34.4
+      ],
+      "top": [
+        31.3,
+        18.58
+      ],
+      "z": [
+        19.0,
+        24.3
+      ],
+      "sag": 0.22,
+      "corner": [
+        0.8,
+        7,
+        2.2
+      ],
+      "out": 0.0
+    },
+    "lower": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        51.96,
+        34.14
+      ],
+      "top": [
+        36.4,
+        18.58
+      ],
+      "z": [
+        17.1,
+        23.6
+      ],
+      "sag": 0.22,
+      "corner": [
+        1.4,
+        11,
+        2.2
+      ],
+      "out": 0.6,
+      "gap": [
+        -29.9,
+        29.9
+      ]
+    },
+    "x": [
+      -29.95,
+      29.95
+    ],
+    "y0": -25.4,
+    "drop": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-levels-1",
+    "c-eaves-1",
+    "c-years-1",
+    "c-finish-wood",
+    "c-color-vermilion"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

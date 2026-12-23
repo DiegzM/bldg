@@ -1,0 +1,16 @@
+{
+  "id": "c-roofless-1965",
+  "attribute": "waiting_room.open",
+  "value": "bare steel, no roof or walls, in 1965",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hatos",
+    "mcgrath"
+  ],
+  "locator": "folders 4 to 6",
+  "method": "Brick walls were off by July 1965 and the frame stood until winter; the whole year is shown so",
+  "derived_from": [],
+  "note": ""
+}

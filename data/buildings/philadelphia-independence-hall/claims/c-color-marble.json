@@ -1,0 +1,15 @@
+{
+  "id": "c-color-marble",
+  "attribute": "color.marble",
+  "value": "#c6c6c8",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "highsmith_north"
+  ],
+  "locator": null,
+  "method": "marble panels and belts read #a2a7c0 to #a4aacc in blue light, made neutral and a little lighter",
+  "derived_from": [],
+  "note": ""
+}

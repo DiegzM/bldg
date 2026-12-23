@@ -1,0 +1,78 @@
+{
+  "id": "apse",
+  "name": "Apse of the church",
+  "generator": "parth_apse",
+  "params": {
+    "x": 58.95,
+    "y": 15.4445,
+    "radius": 3.25,
+    "outer": [
+      [
+        58.8,
+        9.0
+      ],
+      [
+        60.7,
+        9.0
+      ],
+      [
+        63.9,
+        12.4
+      ],
+      [
+        63.9,
+        18.2
+      ],
+      [
+        60.7,
+        21.7
+      ],
+      [
+        58.8,
+        21.7
+      ]
+    ],
+    "z0": 2.583,
+    "spring": 8.7,
+    "top": 12.6,
+    "windows": [
+      [
+        0,
+        1.1,
+        5.6,
+        8.4
+      ],
+      [
+        -42,
+        0.8,
+        5.6,
+        8.0
+      ],
+      [
+        42,
+        0.8,
+        5.6,
+        8.0
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 590,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-apse",
+    "c-church",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

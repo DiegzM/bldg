@@ -1,0 +1,60 @@
+{
+ "id": "east-attic-shields",
+ "name": "Shields on the east attic",
+ "generator": "brt_shields",
+ "params": {
+  "items": [
+   [
+    -12.2,
+    -48.42,
+    29.5,
+    2.2,
+    4.6,
+    0
+   ],
+   [
+    -4.05,
+    -48.42,
+    29.5,
+    2.2,
+    4.6,
+    0
+   ],
+   [
+    4.05,
+    -48.42,
+    29.5,
+    2.2,
+    4.6,
+    0
+   ],
+   [
+    12.2,
+    -48.42,
+    29.5,
+    2.2,
+    4.6,
+    0
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1894,
+ "valid_to": 1961,
+ "claims": [
+  "c-east-front",
+  "c-opened-1894",
+  "c-rebuilt-1960s",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "Plain bosses in place of the carved trophies."
+}

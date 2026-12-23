@@ -1,0 +1,38 @@
+{
+ "id": "inscription-panel",
+ "name": "Stone panel of the inscription",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    -8.2,
+    -50.98,
+    23.72,
+    8.2,
+    -50.8,
+    24.9
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1916,
+ "valid_to": null,
+ "claims": [
+  "c-inscription",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

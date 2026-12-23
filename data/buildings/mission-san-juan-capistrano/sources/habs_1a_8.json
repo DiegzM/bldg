@@ -1,0 +1,25 @@
+{
+  "id": "habs_1a_8",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_STONE_CHURCH,_NAVE_AND_EAST_TRANSEPT_-_Mission_San_Juan_Capistrano,_Stone_Church,_Olive_Street,_HABS_CAL,30-SAJUC,1A-8.tif",
+  "title": "HABS photo 1A-8: stone church, nave and east transept",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "aa0ffa7f6323ad1a98969c5b9a6adbd49dac00486c007b5fc50cec8bde34d1d0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 131,
+    "shows": "from the roof edge: east nave bay and transept end wall",
+    "approximate": true
+  }
+}

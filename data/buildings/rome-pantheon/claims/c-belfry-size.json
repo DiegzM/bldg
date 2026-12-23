@@ -1,0 +1,16 @@
+{
+  "id": "c-belfry-size",
+  "attribute": "belfry.size",
+  "value": "brick bell tower given in 1270, in the middle over the ridge of the porch roof against the block, about 5.8 square, rising to about 40 above the floor, two open stories with three round arches on each side",
+  "level": "inferred",
+  "valid_from": 1270,
+  "valid_to": 1626,
+  "sources": [
+    "anonymus_b_front",
+    "corpus_cosmatorum"
+  ],
+  "locator": null,
+  "method": "the year is documented; the size is compared with the column spacing in the drawing of about 1538, where the top is cut off by the sheet",
+  "derived_from": [],
+  "note": ""
+}

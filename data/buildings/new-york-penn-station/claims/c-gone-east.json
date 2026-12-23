@@ -1,0 +1,16 @@
+{
+  "id": "c-gone-east",
+  "attribute": "front.gone",
+  "value": "last front stones gone by late November 1966",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "hatos",
+    "wiki_station"
+  ],
+  "locator": "folders 8 to 10; \"except the Seventh Avenue entrance\" in mid 1966",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,41 @@
+{
+  "id": "rotunda-masonry",
+  "name": "Round lining inside the old eight-sided drum while the iron went up",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            15.5,
+            25.9
+          ],
+          [
+            14.66,
+            25.9
+          ],
+          [
+            14.66,
+            20.5
+          ]
+        ]
+      }
+    ],
+    "n": 72
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1856,
+  "valid_to": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-brick"
+  ],
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "east-arcade-stair-1736",
+ "name": "East arcade, open stair",
+ "generator": "ihall_stair",
+ "params": {
+  "flights": [
+   {
+    "at": [
+     37.24,
+     11.0,
+     0.455
+    ],
+    "dir": "E",
+    "n": 9,
+    "rise": 0.1709,
+    "go": 0.28,
+    "w": 1.1,
+    "rails": "L"
+   },
+   {
+    "at": [
+     40.76,
+     11.0,
+     1.993
+    ],
+    "dir": "E",
+    "n": 8,
+    "rise": 0.1709,
+    "go": 0.28,
+    "w": 1.1,
+    "rails": "L"
+   }
+  ],
+  "landings": [
+   [
+    39.76,
+    9.85,
+    40.76,
+    11.0,
+    1.993
+   ]
+  ],
+  "soffit": 0.12
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1736,
+ "valid_to": 1812,
+ "claims": [
+  "c-wings-first",
+  "c-wings-first-look",
+  "c-east-wing-size",
+  "c-wing-heights",
+  "c-color-wood"
+ ],
+ "color": {
+  "claim": "c-color-wood"
+ }
+}

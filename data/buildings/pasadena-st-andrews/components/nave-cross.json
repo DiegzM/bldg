@@ -1,0 +1,64 @@
+{
+  "id": "nave-cross",
+  "name": "Stone cross on the front gable",
+  "generator": "slabs",
+  "params": {
+    "items": [
+      {
+        "box": [
+          50.25,
+          7.6,
+          50.55,
+          7.9
+        ],
+        "z": [
+          22.8,
+          24.3
+        ]
+      },
+      {
+        "box": [
+          50.27,
+          7.2,
+          50.53,
+          8.3
+        ],
+        "z": [
+          23.55,
+          23.83
+        ]
+      },
+      {
+        "box": [
+          50.05,
+          7.4,
+          50.75,
+          8.1
+        ],
+        "z": [
+          22.55,
+          22.95
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-trim"
+  },
+  "color": {
+    "claim": "c-color-trim"
+  },
+  "claims": [
+    "c-built",
+    "c-front-look",
+    "c-finish-trim",
+    "c-color-trim"
+  ]
+}

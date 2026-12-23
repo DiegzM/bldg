@@ -1,0 +1,35 @@
+{
+  "id": "rooms-south-floor",
+  "name": "Upper floor behind the mihrab",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        -36.75,
+        -111.45,
+        36.75,
+        -107.85
+      ]
+    ],
+    "z": 7.0,
+    "foot": 6.7
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-qibla-3",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

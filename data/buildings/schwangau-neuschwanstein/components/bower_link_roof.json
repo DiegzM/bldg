@@ -1,0 +1,56 @@
+{
+  "id": "bower_link_roof",
+  "name": "Link between Bower and Palas: roof",
+  "generator": "nsw_roof",
+  "params": {
+    "plan": [
+      [
+        -4.8,
+        -15.5
+      ],
+      [
+        1.48,
+        -15.5
+      ],
+      [
+        1.48,
+        -10.8
+      ],
+      [
+        -4.8,
+        -10.8
+      ]
+    ],
+    "ridge": [
+      [
+        -2.2,
+        -13.1
+      ],
+      [
+        1.48,
+        -13.1
+      ]
+    ],
+    "z": 9.6,
+    "top": 11.5,
+    "over": 0.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-roof",
+    "c-col-roof"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-towers",
+  "attribute": "terrace.towers",
+  "value": "octagonal corner towers, three storeys, tip about 21.2 m above the terrace",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mosque_1976",
+    "guesthouse_north_2016",
+    "va_section",
+    "osm_taj"
+  ],
+  "locator": null,
+  "method": "read off two fitted cameras (21.2 and 22.1); the section gives 22.6",
+  "derived_from": [],
+  "note": ""
+}

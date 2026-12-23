@@ -1,0 +1,18 @@
+{
+  "id": "c-museum-38",
+  "attribute": "floor_38.use",
+  "value": "site museum with a model of the tower and a clock cabinet",
+  "level": "documented",
+  "valid_from": 2006,
+  "valid_to": null,
+  "sources": [
+    "commons_museum_2008",
+    "commons_museum_model_2008",
+    "commons_clock_works_2015",
+    "excelsior_2022"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The arrangement of the cases is guessed"
+}

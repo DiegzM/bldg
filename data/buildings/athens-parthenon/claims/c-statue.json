@@ -1,0 +1,15 @@
+{
+  "id": "c-statue",
+  "attribute": "statue.height_m",
+  "value": 11.5,
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "wp_athena"
+  ],
+  "locator": "after Pliny, 26 cubits with the base",
+  "method": "the statue is lost: the figure is a plain stand-in after small ancient copies, helmet, shield 4.8 across at her left, Nike 2 high on her right hand",
+  "derived_from": [],
+  "note": ""
+}

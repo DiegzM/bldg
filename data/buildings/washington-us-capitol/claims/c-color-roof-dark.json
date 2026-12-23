@@ -1,0 +1,16 @@
+{
+  "id": "c-color-roof-dark",
+  "attribute": "color.roofs_old",
+  "value": "#7d7a6c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "attic_1861",
+    "brown_extension"
+  ],
+  "locator": null,
+  "method": "New copper weathers brown before it turns green; photographs before 1900 show dark roofs.",
+  "derived_from": [],
+  "note": ""
+}

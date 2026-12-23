@@ -1,0 +1,16 @@
+{
+  "id": "c-entrance",
+  "attribute": "entrance.size",
+  "value": "passage 7.86 wide behind the door with a barrel vault, crown 17.9 above the floor; door wall 26.6 to 28.8 from the center",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_plan",
+    "fpir_long"
+  ],
+  "locator": "35:2 palmi wide on plate II; section on plate X",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

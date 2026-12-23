@@ -1,0 +1,15 @@
+{
+  "id": "c-color-stone",
+  "attribute": "chapels.color",
+  "value": "#cbb999",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

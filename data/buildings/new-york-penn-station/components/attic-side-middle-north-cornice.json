@@ -1,0 +1,54 @@
+{
+  "id": "attic-side-middle-north-cornice",
+  "name": "Side range attic, north: cornice",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 17.9,
+    "height": 0.7,
+    "depth": 0.55,
+    "path": [
+      [
+        133.6,
+        111.9
+      ],
+      [
+        149.0,
+        111.9
+      ],
+      [
+        149.0,
+        125.2
+      ],
+      [
+        133.6,
+        125.2
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

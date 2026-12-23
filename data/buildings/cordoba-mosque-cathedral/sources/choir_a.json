@@ -1,0 +1,24 @@
+{
+  "id": "choir_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Mezquita-Catedral_de_C%C3%B3rdoba_(54246032801).jpg",
+  "title": "Crossing dome from below, 2025",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Oval dome with ribs, star vaults of transept and main chapel, large windows.",
+  "date": "2025-01-04",
+  "date_basis": "photo data on the file page",
+  "author": "Daquella manera",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878851,
+    "lon": -4.779374,
+    "heading_deg": 19.4,
+    "shows": "vaults of the crossing",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "6d91d5957f9c08a0afd97577be94e1a45d973d79d0733ad2a4ddf9ded86875e2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

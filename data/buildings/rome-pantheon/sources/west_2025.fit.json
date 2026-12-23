@@ -1,0 +1,118 @@
+{
+ "source": "west_2025",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/L06_990_Pantheon%2C_Westseite.jpg/1280px-L06_990_Pantheon%2C_Westseite.jpg",
+ "size_px": [
+  1280,
+  981
+ ],
+ "points": [
+  {
+   "px": [
+    693,
+    333
+   ],
+   "at": [
+    -19.76,
+    -19.76,
+    24.75
+   ],
+   "what": "slit window at 225 degrees, middle"
+  },
+  {
+   "px": [
+    451,
+    320
+   ],
+   "at": [
+    -25.04,
+    -12.43,
+    24.75
+   ],
+   "what": "slit window at about 244 degrees, middle"
+  },
+  {
+   "px": [
+    208,
+    373
+   ],
+   "at": [
+    -27.95,
+    -0.0,
+    24.75
+   ],
+   "what": "slit window at 270 degrees, middle"
+  },
+  {
+   "px": [
+    694,
+    354
+   ],
+   "at": [
+    -20.47,
+    -20.47,
+    23.4
+   ],
+   "what": "middle cornice at 225 degrees, top edge"
+  },
+  {
+   "px": [
+    449,
+    352
+   ],
+   "at": [
+    -25.93,
+    -12.87,
+    23.4
+   ],
+   "what": "middle cornice at about 244 degrees, top edge"
+  },
+  {
+   "px": [
+    208,
+    395
+   ],
+   "at": [
+    -28.95,
+    -0.0,
+    23.4
+   ],
+   "what": "middle cornice at 270 degrees, top edge"
+  },
+  {
+   "px": [
+    85,
+    677
+   ],
+   "at": [
+    -16.6,
+    47.0,
+    13.69
+   ],
+   "what": "front column 8, foot of the capital"
+  },
+  {
+   "px": [
+    107,
+    673
+   ],
+   "at": [
+    -16.7,
+    42.6,
+    13.69
+   ],
+   "what": "side column 2, foot of the capital"
+  },
+  {
+   "px": [
+    128,
+    672
+   ],
+   "at": [
+    -16.7,
+    38.0,
+    13.69
+   ],
+   "what": "side column 3, foot of the capital"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "east-room-mantel-old-4",
+ "name": "Old East Room mantel 4",
+ "generator": "wh_fireplace",
+ "params": {
+  "a": [
+   50.165,
+   25.1
+  ],
+  "b": [
+   50.165,
+   1.0
+  ],
+  "at": 4.4,
+  "z0": 3.892,
+  "w": 1.2,
+  "h": 1.05,
+  "wide": 1.9,
+  "tall": 1.35,
+  "marble": "#2f2e2c"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1829,
+ "valid_to": 1873,
+ "claims": [
+  "c-east-room-old",
+  "c-state-floor-plan",
+  "c-mantels-old",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

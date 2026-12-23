@@ -1,0 +1,76 @@
+{
+ "id": "cenotaph-shah-jahan",
+ "name": "Cenotaph of Shah Jahan",
+ "generator": "tajm_cenotaph",
+ "params": {
+  "steps": [
+   [
+    2.35,
+    3.9,
+    0,
+    0.6
+   ],
+   [
+    1.5,
+    3.2,
+    0.6,
+    0.84
+   ],
+   [
+    1.25,
+    2.95,
+    0.84,
+    1.06
+   ],
+   [
+    1.0,
+    2.7,
+    1.06,
+    1.26
+   ],
+   [
+    0.8,
+    2.5,
+    1.26,
+    1.76
+   ],
+   [
+    0.12,
+    0.6,
+    1.76,
+    1.85
+   ]
+  ],
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  }
+ },
+ "position": [
+  -2.55,
+  0,
+  6.45
+ ],
+ "valid_from": 1666,
+ "valid_to": null,
+ "claims": [
+  "c-cenotaphs",
+  "c-sj-1666",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

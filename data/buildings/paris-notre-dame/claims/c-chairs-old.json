@@ -1,0 +1,16 @@
+{
+  "id": "c-chairs-old",
+  "attribute": "nave.chairs_before",
+  "value": "rows of wooden chairs on both sides of a middle path",
+  "level": "documented",
+  "valid_from": 1859,
+  "valid_to": 2019,
+  "sources": [
+    "loc_nave_1890",
+    "loc_nave"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

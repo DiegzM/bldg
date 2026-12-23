@@ -1,0 +1,17 @@
+{
+  "id": "c-north-front",
+  "attribute": "front.north",
+  "value": "front of eleven horseshoe arches on pink columns, set before the old one in 958, corbels and a tile strip above",
+  "valid_from": 958,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_abd3",
+    "ext_core",
+    "roof_e"
+  ],
+  "locator": "facade paragraph; photos of the court front",
+  "method": null,
+  "derived_from": [],
+  "note": "Most arches east of the Palmas door are walled up today, the west ones have dark lattices."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "h3-upper-rows-new-se",
+  "name": "Rows of round tiles, upper roof",
+  "generator": "ndj_tilerows",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        31.08,
+        27.81
+      ],
+      "top": [
+        8.65,
+        0
+      ],
+      "z": [
+        29.1,
+        45.75
+      ],
+      "sag": 0.36,
+      "corner": [
+        1.7,
+        13,
+        2.2
+      ],
+      "out": 0.7
+    },
+    "spacing": 0.58,
+    "sides": "SE",
+    "rows": 6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1913,
+  "valid_to": null,
+  "claims": [
+    "c-roof-3",
+    "c-eaves-3",
+    "c-levels-3",
+    "c-tile-rows",
+    "c-color-tiles"
+  ],
+  "replaces": "h3-upper-rows-old-se",
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

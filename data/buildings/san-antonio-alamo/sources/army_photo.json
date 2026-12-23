@@ -1,0 +1,24 @@
+{
+  "id": "army_photo",
+  "url": "https://archive.org/details/messageofgoverno00texa/page/n77",
+  "title": "Church and barrack in Army years",
+  "kind": "photo",
+  "note": "south end of the Long Barrack with its gable roof, the stair, the church front",
+  "date": "1850/1877",
+  "date_basis": "between the Army repair and the store; not dated on the page",
+  "publisher": "Internet Archive",
+  "archive_url": null,
+  "sha256": "c7c1d1aa3d506f2f217abff916f088d6c6ee3f7794c355d39578b8b233a396b2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.42555,
+    "lon": -98.48655,
+    "heading_deg": 20,
+    "shows": "church front and south end of the Long Barrack",
+    "approximate": true
+  }
+}

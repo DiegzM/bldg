@@ -1,0 +1,49 @@
+{
+  "id": "core_low",
+  "name": "Elevator and stair core, basements to floor 13",
+  "generator": "service_core",
+  "params": {
+    "x0": 8.0,
+    "y0": 7.7,
+    "x1": 25.5,
+    "y1": 13.45,
+    "z0": -7.95,
+    "z1": 42.55,
+    "levels": [
+      0,
+      4.45,
+      7.85,
+      11.3,
+      14.44,
+      17.58,
+      20.72,
+      23.86,
+      27.0,
+      30.18,
+      33.36,
+      36.54,
+      39.72,
+      42.9
+    ],
+    "shafts": 7
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "claims": [
+    "c-core",
+    "c-elevators",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

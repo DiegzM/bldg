@@ -1,0 +1,18 @@
+{
+  "id": "c-lanterns",
+  "attribute": "roofs.lanterns",
+  "value": "small square roof lanterns with tile caps, one near each end of an aisle, as wide as the aisle",
+  "valid_from": 1713,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "arq256_cathedral",
+    "roof_d",
+    "roof_a",
+    "pnoa_ortho"
+  ],
+  "locator": "part on the baroque roofs; roof photos",
+  "method": null,
+  "derived_from": [],
+  "note": "Left today over Almanzor’s aisles; elsewhere they went with the vaults."
+}

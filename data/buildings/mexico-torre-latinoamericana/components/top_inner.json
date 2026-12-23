@@ -1,0 +1,29 @@
+{
+  "id": "top_inner",
+  "name": "Set-back wall of floor 42",
+  "generator": "crown_storey",
+  "params": {
+    "d": 6.4,
+    "z0": 132.65,
+    "z1": 135.6,
+    "sill": 0.4,
+    "head": 2.3,
+    "bays": 4,
+    "ledge": 0.02
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": 2006,
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-taper-open",
+    "c-front-year",
+    "c-aluminum-color"
+  ]
+}

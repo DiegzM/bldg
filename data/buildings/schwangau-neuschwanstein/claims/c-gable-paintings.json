@@ -1,0 +1,16 @@
+{
+  "id": "c-gable-paintings",
+  "attribute": "palas.gable_paintings",
+  "value": "two painted scenes on the east gable: St George and the Virgin Mary",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "court_east_gable",
+    "dewiki"
+  ],
+  "locator": "both sides of the upper windows",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as plain fields of color, not as pictures."
+}

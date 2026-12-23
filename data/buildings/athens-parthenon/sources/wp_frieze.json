@@ -1,0 +1,15 @@
+{
+  "id": "wp_frieze",
+  "url": "https://en.wikipedia.org/wiki/Parthenon_Frieze",
+  "title": "Wikipedia: Parthenon Frieze",
+  "kind": "text",
+  "note": "160 m carved band round the inner building, dates and relief.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "862fd36937aa981a9a90e2394bdcb4606e991aa243a863138cf90ddd31c7a27d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-church-lantern",
+  "attribute": "sanctuary.lantern",
+  "value": "A lantern stood over the sanctuary dome in 1850.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "powell_1850"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Its size is guessed from the sketch. Gone by the photos of the 1880s; the fall of the transept domes in the 1860s is taken as its end."
+}

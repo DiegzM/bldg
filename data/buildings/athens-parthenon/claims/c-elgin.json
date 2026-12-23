@@ -1,0 +1,15 @@
+{
+  "id": "c-elgin",
+  "attribute": "sculpture.removed",
+  "value": "Elgin's agents took 15 metopes, about 75 m of the inner frieze and 21 pediment figures",
+  "level": "documented",
+  "valid_from": 1801,
+  "valid_to": null,
+  "sources": [
+    "wp_elgin"
+  ],
+  "locator": "\"The marbles acquired by Elgin\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

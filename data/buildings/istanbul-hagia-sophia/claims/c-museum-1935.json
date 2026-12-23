@@ -1,0 +1,16 @@
+{
+  "id": "c-museum-1935",
+  "attribute": "became a museum",
+  "value": "1935",
+  "valid_from": 1935,
+  "valid_to": 2020,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "duppel_2009"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

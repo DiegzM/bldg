@@ -1,0 +1,69 @@
+{
+ "id": "tank-square-e",
+ "name": "Marked square in the paving, east",
+ "generator": "tajm_boxes",
+ "params": {
+  "boxes": [
+   [
+    72,
+    -10,
+    -0.1,
+    92,
+    -9.5,
+    0.012,
+    "wall",
+    "bsewn"
+   ],
+   [
+    72,
+    9.5,
+    -0.1,
+    92,
+    10,
+    0.012,
+    "wall",
+    "bsewn"
+   ],
+   [
+    72,
+    -9.5,
+    -0.1,
+    72.5,
+    9.5,
+    0.012,
+    "wall",
+    "bsewn"
+   ],
+   [
+    91.5,
+    -9.5,
+    -0.1,
+    92,
+    9.5,
+    0.012,
+    "wall",
+    "bsewn"
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-mosque",
+  "c-mosque",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

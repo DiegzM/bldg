@@ -1,0 +1,13 @@
+{
+  "id": "c-fin-wood",
+  "attribute": "finish.woodwork",
+  "value": "plain-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "doors and furniture of this kind are wood",
+  "derived_from": [],
+  "note": ""
+}

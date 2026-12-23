@@ -1,0 +1,52 @@
+{
+  "id": "corner-side-shields-north",
+  "name": "Corner pavilion, north carved shields (plain blocks)",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        14.55,
+        -0.11,
+        8.65,
+        16.05,
+        0.01,
+        10.15
+      ],
+      [
+        10.55,
+        -0.11,
+        8.65,
+        12.05,
+        0.01,
+        10.15
+      ],
+      [
+        6.55,
+        -0.11,
+        8.65,
+        8.05,
+        0.01,
+        10.15
+      ]
+    ]
+  },
+  "position": [
+    236.3,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

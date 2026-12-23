@@ -1,0 +1,30 @@
+{
+ "id": "east-room-mirror-4",
+ "name": "East Room mirror 4",
+ "generator": "wh_mirror",
+ "params": {
+  "a": [
+   50.15,
+   25.1
+  ],
+  "b": [
+   50.15,
+   1.0
+  ],
+  "at": 4.4,
+  "z0": 5.45,
+  "w": 1.57,
+  "h": 2.2
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1950,
+ "claims": [
+  "c-state-floor-plan",
+  "c-east-room"
+ ]
+}

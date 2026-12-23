@@ -1,0 +1,67 @@
+{
+  "id": "small-arches-south",
+  "name": "Small steel arches, south",
+  "generator": "pnyc_arches",
+  "params": {
+    "runs": [
+      [
+        24.4,
+        23.5,
+        32.7,
+        23.5
+      ],
+      [
+        32.7,
+        23.5,
+        41.1,
+        23.5
+      ],
+      [
+        41.1,
+        23.5,
+        49.5,
+        23.5
+      ],
+      [
+        49.5,
+        23.5,
+        62.8,
+        23.5
+      ],
+      [
+        62.8,
+        23.5,
+        71.1,
+        23.5
+      ],
+      [
+        71.1,
+        23.5,
+        79.3,
+        23.5
+      ]
+    ],
+    "spring": 7.1,
+    "rise": 3.85
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1966,
+  "claims": [
+    "c-concourse-steel",
+    "c-concourse-heights",
+    "c-steel-date",
+    "c-roofless-1965",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

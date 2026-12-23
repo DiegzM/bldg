@@ -1,0 +1,63 @@
+{
+  "id": "h1-lower-tiles-e",
+  "name": "Lower roof, east",
+  "generator": "ndj_tiles",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        51.96,
+        34.14
+      ],
+      "top": [
+        36.4,
+        18.58
+      ],
+      "z": [
+        17.1,
+        23.6
+      ],
+      "sag": 0.22,
+      "corner": [
+        1.4,
+        11,
+        2.2
+      ],
+      "out": 0.6,
+      "gap": [
+        -29.9,
+        29.9
+      ]
+    },
+    "sides": "E",
+    "rows": 7,
+    "spacing": 0.58,
+    "course": 0.45,
+    "cols": 28,
+    "thick": 0.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-levels-1",
+    "c-eaves-1",
+    "c-years-1",
+    "c-finish-tiles",
+    "c-color-tiles"
+  ],
+  "finish": {
+    "claim": "c-finish-tiles"
+  },
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

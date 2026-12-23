@@ -1,0 +1,107 @@
+{
+  "id": "sacristy_roofs",
+  "name": "Sacristy roofs",
+  "generator": "ndame_lead_roofs",
+  "params": {
+    "items": [
+      {
+        "from": [
+          100.95,
+          -47.5
+        ],
+        "to": [
+          100.95,
+          -42.5
+        ],
+        "half": 5.3,
+        "z": 11.4,
+        "ridge": 18.5,
+        "run": 5.35
+      },
+      {
+        "from": [
+          92.95,
+          -42.4
+        ],
+        "to": [
+          92.95,
+          -37.8
+        ],
+        "half": 3.1,
+        "z": 9.4,
+        "ridge": 11.0,
+        "run": 3.1
+      },
+      {
+        "from": [
+          108.55,
+          -42.85
+        ],
+        "to": [
+          108.55,
+          -37.35
+        ],
+        "half": 2.65,
+        "z": 9.4,
+        "ridge": 11.0,
+        "run": 2.65
+      },
+      {
+        "from": [
+          84.5,
+          -35.3
+        ],
+        "to": [
+          84.5,
+          -24.4
+        ],
+        "half": 2.8,
+        "z": 7.3,
+        "ridge": 9.8
+      },
+      {
+        "from": [
+          104.0,
+          -37.5
+        ],
+        "to": [
+          104.0,
+          -24.4
+        ],
+        "half": 2.3,
+        "z": 7.3,
+        "ridge": 9.4
+      },
+      {
+        "from": [
+          86.9,
+          -34.1
+        ],
+        "to": [
+          102.1,
+          -34.1
+        ],
+        "half": 1.8,
+        "z": 6.3,
+        "ridge": 7.9
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1850,
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  },
+  "claims": [
+    "c-sacristy",
+    "c-finish-roof",
+    "c-color-roof"
+  ]
+}

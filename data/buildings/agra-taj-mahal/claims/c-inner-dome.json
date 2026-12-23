@@ -1,0 +1,16 @@
+{
+  "id": "c-inner-dome",
+  "attribute": "dome.inner",
+  "value": "springs 24.4 m, crown 31.8 m above the terrace, radius 8.86 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "va_section",
+    "hodgson_1843"
+  ],
+  "locator": "32 guz from floor to crown (about 25.7 m)",
+  "method": "scaled off the section, crown 25.0 m over the floor; the chronicle's 32 gaz gives 25.7",
+  "derived_from": [],
+  "note": ""
+}

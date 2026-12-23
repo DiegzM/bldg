@@ -1,0 +1,42 @@
+{
+  "id": "crossing_piers_west",
+  "name": "West piers of the crossing",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        63.3,
+        -7.05
+      ],
+      [
+        63.3,
+        7.05
+      ]
+    ],
+    "r": 1.15,
+    "cap": 25.6,
+    "ring": 12,
+    "ring_r": 0.16,
+    "abacus": 1.2,
+    "base": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-transept",
+    "c-heights",
+    "c-nave-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

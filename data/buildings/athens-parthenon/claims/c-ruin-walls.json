@@ -1,0 +1,18 @@
+{
+  "id": "c-ruin-walls",
+  "attribute": "ruin.walls",
+  "value": "west room walls stood to nearly full height, the north wall to about x 28 and the south wall to about x 30, both stepped down; cross wall, most of the east wall and the long walls beyond gone",
+  "level": "documented",
+  "valid_from": 1687,
+  "valid_to": 1844,
+  "sources": [
+    "stuart_plan",
+    "penrose_pl3",
+    "skene_1838",
+    "dodwell_inside"
+  ],
+  "locator": "plan and inside views",
+  "method": null,
+  "derived_from": [],
+  "note": "x is counted in meters from the west edge of the top step"
+}

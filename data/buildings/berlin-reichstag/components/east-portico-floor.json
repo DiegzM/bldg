@@ -1,0 +1,53 @@
+{
+ "id": "east-portico-floor",
+ "name": "Carriage portico drive",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      -14.8,
+      -47.3
+     ],
+     [
+      14.8,
+      -47.3
+     ],
+     [
+      14.8,
+      -41.3
+     ],
+     [
+      -14.8,
+      -41.3
+     ]
+    ],
+    -1.6,
+    0.9
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-finish-floor",
+  "c-color-floor"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-floor"
+ },
+ "color": {
+  "claim": "c-color-floor"
+ },
+ "note": ""
+}

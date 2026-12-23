@@ -1,0 +1,100 @@
+{
+  "id": "south-wing-upper",
+  "name": "South wing upper storey",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 10.95,
+    "depth": 6.35,
+    "height": 6.2,
+    "base": 4.7,
+    "walls": [
+      0.6,
+      0.6,
+      0.6,
+      0.6
+    ],
+    "S": [
+      {
+        "at": 2.8,
+        "w": 0.8,
+        "sill": 4.85,
+        "head": 5.75,
+        "fill": "glass",
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 4.2,
+        "w": 0.4,
+        "sill": 4.85,
+        "head": 5.45,
+        "fill": "glass",
+        "panes": [
+          1,
+          1
+        ]
+      },
+      {
+        "at": 7.8,
+        "w": 0.8,
+        "sill": 4.85,
+        "head": 5.75,
+        "fill": "glass",
+        "panes": [
+          2,
+          2
+        ]
+      }
+    ],
+    "N": [
+      {
+        "at": 8.5,
+        "w": 0.8,
+        "sill": 4.85,
+        "head": 6.05,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 3.0,
+        "w": 0.85,
+        "sill": 4.8,
+        "head": 6.1,
+        "fill": "glass",
+        "panes": [
+          2,
+          4
+        ]
+      }
+    ],
+    "floor": 4.75,
+    "ceiling": 6.1,
+    "beams": 0,
+    "lining": "#f1ead9"
+  },
+  "position": [
+    -44.995,
+    54.642,
+    0
+  ],
+  "valid_from": 1794,
+  "valid_to": null,
+  "rotation_deg": -1.2,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-swing-built",
+    "c-swing-upper",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

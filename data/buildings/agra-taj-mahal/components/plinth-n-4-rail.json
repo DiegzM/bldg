@@ -1,0 +1,33 @@
+{
+ "id": "plinth-n-4-rail",
+ "name": "Marble plinth, north face, part 4, parapet",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 10.86,
+  "h": 0.68,
+  "posts": 2.715,
+  "kind": "panel",
+  "t": 0.16
+ },
+ "position": [
+  10.86,
+  47.76,
+  5.58
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-arch-shape",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "rotation_deg": 180,
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

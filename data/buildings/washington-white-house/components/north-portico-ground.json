@@ -1,0 +1,61 @@
+{
+ "id": "north-portico-ground",
+ "name": "Raised drive under the portico",
+ "generator": "wh_slab",
+ "params": {
+  "outline": [
+   [
+    13.1,
+    26.46
+   ],
+   [
+    38.3,
+    26.46
+   ],
+   [
+    38.3,
+    32.4
+   ],
+   [
+    34.6,
+    34.2
+   ],
+   [
+    34.0,
+    39.0
+   ],
+   [
+    17.6,
+    39.0
+   ],
+   [
+    17.0,
+    34.2
+   ],
+   [
+    13.1,
+    32.4
+   ]
+  ],
+  "z0": 0,
+  "z1": 2.8
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-finish-walls",
+  "c-color-paving"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-paving"
+ }
+}

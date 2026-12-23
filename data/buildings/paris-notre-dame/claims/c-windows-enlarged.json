@@ -1,0 +1,15 @@
+{
+  "id": "c-windows-enlarged",
+  "attribute": "high_windows.enlarged",
+  "value": "about 1230",
+  "level": "documented",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": "Shown from the stage year 1245."
+}

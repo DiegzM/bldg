@@ -1,0 +1,60 @@
+{
+ "id": "west-wing-plinth",
+ "name": "West Wing, plinth",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -83.9,
+    -24.0
+   ],
+   [
+    -52.5,
+    -24.0
+   ],
+   [
+    -52.5,
+    5.4
+   ],
+   [
+    -83.9,
+    5.4
+   ],
+   [
+    -83.9,
+    -10.4
+   ],
+   [
+    -84.05,
+    -10.4
+   ],
+   [
+    -84.05,
+    -15.2
+   ],
+   [
+    -83.9,
+    -15.2
+   ]
+  ],
+  "closed": true,
+  "z": 0.003,
+  "height": 0.55,
+  "depth": 0.05,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "west-wing-north-heads",
+ "name": "West wing, arches north",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   -11.43,
+   14.52
+  ],
+  "b": [
+   -25.11,
+   14.52
+  ],
+  "heads": [
+   {
+    "at": 10.257,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 7.982,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 5.739,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 3.465,
+    "w": 0.97,
+    "sill": 0.95,
+    "head": 2.67,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 12.624,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 10.257,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 7.982,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 5.739,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 3.465,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 1.118,
+    "w": 0.97,
+    "sill": 3.8,
+    "head": 5.46,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 12.624,
+    "w": 1.36,
+    "sill": 0.23,
+    "head": 2.67,
+    "arch": 0.26,
+    "key_w": 0.17
+   },
+   {
+    "at": 1.118,
+    "w": 1.36,
+    "sill": 0.23,
+    "head": 2.67,
+    "arch": 0.26,
+    "key_w": 0.17
+   }
+  ],
+  "stone": "#d9d6cb",
+  "proud": 0.015
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

@@ -1,0 +1,226 @@
+{
+  "id": "barrack-sashes-army",
+  "name": "The Army's doors and windows",
+  "generator": "ala_sashes",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          58.25
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "t": 0.95,
+        "openings": [
+          {
+            "at": 8.965,
+            "w": 1.83,
+            "sill": 0.02,
+            "head": 2.4,
+            "top": "flat",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 20.805,
+            "w": 1.85,
+            "sill": 0.02,
+            "head": 2.4,
+            "top": "flat",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 28.995,
+            "w": 1.21,
+            "sill": 0.02,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 36.06,
+            "w": 2.14,
+            "sill": 0.02,
+            "head": 2.4,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 41.475,
+            "w": 1.17,
+            "sill": 0.02,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 44.685,
+            "w": 2.13,
+            "sill": 0.02,
+            "head": 2.4,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 47.785,
+            "w": 1.15,
+            "sill": 0.02,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 53.695,
+            "w": 2.13,
+            "sill": 0.02,
+            "head": 2.4,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "door",
+            "set": 0.3,
+            "rows": 3
+          },
+          {
+            "at": 8.965,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 20.805,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 28.995,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 36.06,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 41.475,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 44.685,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 47.785,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          },
+          {
+            "at": 53.695,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.25,
+            "panes": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1913,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-convento-army",
+    "finish-wood",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

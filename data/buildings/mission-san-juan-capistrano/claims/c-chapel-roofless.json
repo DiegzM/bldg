@@ -1,0 +1,17 @@
+{
+  "id": "c-chapel-roofless",
+  "attribute": "roof.ruin",
+  "value": "The chapel roof had fallen and its poles lay on the walls, until the Landmarks Club roofed it again with old tiles; a photo of about 1896 shows the roof.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_chapel",
+    "engelhardt_1922",
+    "plaza_1896"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The start is unknown; 1890 is a guess."
+}

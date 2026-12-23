@@ -1,0 +1,55 @@
+{
+ "id": "west-wing-floors",
+ "name": "West wing, floors",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     -25.13,
+     5.96,
+     0.05,
+     -11.41,
+     14.09,
+     0.22
+    ]
+   },
+   {
+    "box": [
+     -25.13,
+     5.96,
+     3.1,
+     -11.41,
+     14.09,
+     3.36
+    ]
+   },
+   {
+    "box": [
+     -25.13,
+     5.96,
+     5.7,
+     -11.41,
+     14.09,
+     5.9
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-interior"
+ ],
+ "finish": {
+  "claim": "finish-interior"
+ }
+}

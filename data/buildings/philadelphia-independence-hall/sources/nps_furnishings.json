@@ -1,0 +1,17 @@
+{
+  "id": "nps_furnishings",
+  "url": "https://www.nps.gov/articles/000/assembly-room-furnishings.htm",
+  "title": "Park Service article: Assembly Room furnishings",
+  "kind": "text",
+  "note": "platform with table and chair, two semi-circular rows of tables with green cloths, Windsor chairs, screens, glass chandelier; photo of the room",
+  "date": "2023-02-06",
+  "date_basis": "page footer",
+  "publisher": "National Park Service",
+  "archive_url": null,
+  "sha256": "4fe26bea44e7833bf296a02814af86a2de9a0a4062d3d4510b8b58b4fa88829f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

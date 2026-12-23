@@ -1,0 +1,16 @@
+{
+  "id": "finish-walls",
+  "attribute": "finish.walls",
+  "value": "rubble-stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_03",
+    "habs_16"
+  ],
+  "locator": "notes: rubble limestone",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

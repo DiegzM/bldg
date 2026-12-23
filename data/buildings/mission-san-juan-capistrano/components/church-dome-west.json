@@ -1,0 +1,50 @@
+{
+  "id": "church-dome-west",
+  "name": "Dome of the west transept",
+  "generator": "sail_vault",
+  "params": {
+    "ring": [
+      [
+        -7.53,
+        36.95
+      ],
+      [
+        -0.1,
+        36.95
+      ],
+      [
+        -0.1,
+        45.75
+      ],
+      [
+        -7.53,
+        45.75
+      ]
+    ],
+    "center": [
+      -3.815,
+      41.35
+    ],
+    "spring": 7.9,
+    "flat": 0.92,
+    "thickness": 0.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1862,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-domes",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

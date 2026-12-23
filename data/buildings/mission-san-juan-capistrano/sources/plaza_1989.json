@@ -1,0 +1,25 @@
+{
+  "id": "plaza_1989",
+  "url": "https://commons.wikimedia.org/wiki/File:Misi%C3%B3n_de_san_Juan_Capistrano,_panor%C3%A1mica_1.jpg",
+  "title": "Front fountain photo: 1989",
+  "kind": "photo",
+  "note": "",
+  "date": "1989-09",
+  "date_basis": "date in the photo file",
+  "author": "LBM1948",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c4997160fdb8b4cd371f6b594ac3594e69dd496f74921f59f7e86aa297002398",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 40,
+    "shows": "front fountain, statue on a curved pedestal, bell wall, church ruin",
+    "approximate": true
+  }
+}

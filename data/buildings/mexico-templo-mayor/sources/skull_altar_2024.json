@@ -1,0 +1,25 @@
+{
+  "id": "skull_altar_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Tzompantli_(Building_B)_-_Templo_Mayor_-_Mexico_2024.jpg",
+  "title": "Skull altar in 2024: side with rows of stone skulls",
+  "kind": "photo",
+  "note": "Low block under 2 m with rows of stucco skulls in a frame, broken top.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "6466a9c7ec835fe4c29fdcacb61cfdda36e571cea5264793fe7fe79c85ca7849",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43537,
+    "lon": -99.1314,
+    "heading_deg": 200,
+    "shows": "skull altar",
+    "approximate": true
+  }
+}

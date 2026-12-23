@@ -1,0 +1,63 @@
+{
+ "id": "west-wing-cornice",
+ "name": "West Wing, cornice",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -83.9,
+    -24.0
+   ],
+   [
+    -52.5,
+    -24.0
+   ],
+   [
+    -52.5,
+    5.4
+   ],
+   [
+    -83.9,
+    5.4
+   ],
+   [
+    -83.9,
+    -10.4
+   ],
+   [
+    -84.05,
+    -10.4
+   ],
+   [
+    -84.05,
+    -15.2
+   ],
+   [
+    -83.9,
+    -15.2
+   ]
+  ],
+  "z": 6.815,
+  "height": 0.6,
+  "depth": 0.45,
+  "closed": true,
+  "parts": "cornice",
+  "back": 0.05,
+  "blocks": 0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1934,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-1934",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ },
+ "replaces": "west-wing-1909-cornice"
+}

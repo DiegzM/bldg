@@ -1,0 +1,44 @@
+{
+  "id": "commons_w_2011",
+  "url": "https://commons.wikimedia.org/wiki/File:Side_view_of_Hagia_Sophia.JPG",
+  "title": "West front close up, 2011",
+  "kind": "photo",
+  "note": "Great west window, gallery windows, two flying buttresses, bare brick.",
+  "date": "2011-09-14",
+  "date_basis": "EXIF date on the file page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "3e803d710136cb5749e53d57a6c443a146dc332ac53a156ed1b165bb47ee383a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0089,
+    "lon": 28.9789,
+    "heading_deg": 115,
+    "shows": "west gallery, flying buttresses, stair turret",
+    "approximate": true,
+    "model": {
+      "at": [
+        -91.364,
+        17.173,
+        11.886
+      ],
+      "look": [
+        -35.623,
+        4.745,
+        25.319
+      ],
+      "fov": 55.727,
+      "size_px": [
+        1280,
+        1829
+      ],
+      "residual_px": 20.3,
+      "quality": "rough"
+    }
+  }
+}

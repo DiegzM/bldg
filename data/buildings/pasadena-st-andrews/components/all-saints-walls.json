@@ -1,0 +1,75 @@
+{
+  "id": "all-saints-walls",
+  "name": "All Saints Chapel, inside walls",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          20.7,
+          20.22
+        ],
+        "b": [
+          20.7,
+          24.53
+        ],
+        "t": 0.43,
+        "top": 6.95,
+        "z0": 1.405,
+        "openings": [
+          {
+            "at": 2.14,
+            "w": 0.92,
+            "sill": 5.44,
+            "head": 6.36,
+            "top": "full",
+            "fill": "open"
+          }
+        ]
+      },
+      {
+        "a": [
+          25.0,
+          24.53
+        ],
+        "b": [
+          25.0,
+          20.22
+        ],
+        "t": 0.43,
+        "top": 6.95,
+        "z0": 1.405,
+        "openings": [
+          {
+            "at": 2.17,
+            "w": 0.92,
+            "sill": 5.44,
+            "head": 6.36,
+            "top": "full",
+            "fill": "open"
+          }
+        ]
+      }
+    ],
+    "lining": null
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-built",
+    "c-all-saints",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

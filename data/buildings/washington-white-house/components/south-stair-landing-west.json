@@ -1,0 +1,35 @@
+{
+ "id": "south-stair-landing-west",
+ "name": "Stair landing, south-west",
+ "generator": "wh_bowstair",
+ "params": {
+  "center": [
+   25.62,
+   1.64
+  ],
+  "r0": 11.75,
+  "r1": 14.45,
+  "turn0": 233,
+  "turn1": 217,
+  "z0": 2.699,
+  "z1": 2.702,
+  "n": 3,
+  "rail": 1.0,
+  "solid": false,
+  "under": 2.7
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1824,
+ "valid_to": null,
+ "claims": [
+  "c-south-portico-size",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

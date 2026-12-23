@@ -1,0 +1,15 @@
+{
+  "id": "c-metopes-south-lost",
+  "attribute": "metopes.south_lost",
+  "value": "south 13 to 21 lost in 1687; 2-9 and 26-32 taken 1801-05 and 10 in 1788; south 1 and 12 stayed",
+  "level": "documented",
+  "valid_from": 1687,
+  "valid_to": null,
+  "sources": [
+    "wp_metopes"
+  ],
+  "locator": "South metopes, notes on Elgin (counted from the west)",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

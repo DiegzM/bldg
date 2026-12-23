@@ -1,0 +1,16 @@
+{
+  "id": "c-front-bays",
+  "attribute": "front.bays",
+  "value": "nine bays: eight windows and a middle door, openings 1.84 m wide",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09",
+    "habs_16"
+  ],
+  "locator": "dimension string under the north front",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

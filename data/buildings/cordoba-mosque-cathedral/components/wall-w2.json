@@ -1,0 +1,59 @@
+{
+  "id": "wall-w2",
+  "name": "West wall of 833",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -38.2,
+      -41.6
+    ],
+    "b": [
+      -38.2,
+      -67.6
+    ],
+    "z0": -6,
+    "z1": 10.6,
+    "t": 1.5,
+    "buttress": [
+      {
+        "at": 1.8,
+        "w": 3.6,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 14.0,
+        "w": 2.1,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 10.31,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 833,
+  "valid_to": null,
+  "claims": [
+    "c-years-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

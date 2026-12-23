@@ -1,0 +1,53 @@
+{
+ "id": "lantern-pinnacles",
+ "name": "Pinnacles of the lantern",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    -3.35,
+    -3.35,
+    63.58,
+    2.9
+   ],
+   [
+    -3.35,
+    3.35,
+    63.58,
+    2.9
+   ],
+   [
+    3.35,
+    -3.35,
+    63.58,
+    2.9
+   ],
+   [
+    3.35,
+    3.35,
+    63.58,
+    2.9
+   ]
+  ],
+  "kind": "spire"
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-lantern-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

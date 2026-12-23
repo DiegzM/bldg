@@ -1,0 +1,17 @@
+{
+  "id": "c-chapel-places",
+  "attribute": "chapels.places",
+  "value": "three blocks on the south side, two on the north",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_sw_2024",
+    "lidar_2016",
+    "air_1938"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

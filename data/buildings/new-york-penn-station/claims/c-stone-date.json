@@ -1,0 +1,17 @@
+{
+  "id": "c-stone-date",
+  "attribute": "stone.set",
+  "value": "front begun 1908, all walls up by May 1909",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bain_1908_front",
+    "bain_1909",
+    "asce_gibbs"
+  ],
+  "locator": "captions; ASCE p. 253 (13 months)",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

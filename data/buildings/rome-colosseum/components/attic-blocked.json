@@ -1,0 +1,103 @@
+{
+  "id": "attic-blocked",
+  "name": "Walled-up windows of the attic, east end",
+  "generator": "colos_spur",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "items": [
+      {
+        "u": 4,
+        "side": 1,
+        "d": 0.3,
+        "t": 1.4,
+        "outline": [
+          [
+            -0.71,
+            34.59
+          ],
+          [
+            0.71,
+            34.59
+          ],
+          [
+            0.71,
+            35.91
+          ],
+          [
+            -0.71,
+            35.91
+          ]
+        ]
+      },
+      {
+        "u": 5,
+        "side": 1,
+        "d": 0.3,
+        "t": 1.4,
+        "outline": [
+          [
+            -0.96,
+            38.99
+          ],
+          [
+            0.96,
+            38.99
+          ],
+          [
+            0.96,
+            41.71
+          ],
+          [
+            -0.96,
+            41.71
+          ]
+        ]
+      },
+      {
+        "u": 7,
+        "side": 1,
+        "d": 0.3,
+        "t": 1.4,
+        "outline": [
+          [
+            -0.96,
+            38.99
+          ],
+          [
+            0.96,
+            38.99
+          ],
+          [
+            0.96,
+            41.71
+          ],
+          [
+            -0.96,
+            41.71
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1807,
+  "claims": [
+    "c-stern-1807",
+    "c-fin-brick",
+    "c-col-brick-stern"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick-stern"
+  }
+}

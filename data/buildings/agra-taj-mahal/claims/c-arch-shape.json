@@ -1,0 +1,15 @@
+{
+  "id": "c-arch-shape",
+  "attribute": "arch.shape",
+  "value": "four-centered pointed arch",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_long_lens"
+  ],
+  "locator": null,
+  "method": "curve fitted by the builder to a frontal photo: haunch arcs of 0.65 x half width through 54.5 degrees, then flat arcs to the point; rise scaled to the solved heights",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-plan",
+  "attribute": "plan.sizes",
+  "value": "church 78 by 72 m outside without the narthexes, dome square 31 m",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_plan_mw",
+    "commons_plan_140",
+    "commons_plan_grundriss",
+    "duppel_2009"
+  ],
+  "locator": null,
+  "method": "measured on three plans that agree within 0.3 m; lengths east to west checked on the survey section",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-rebuilt-1960s",
+  "attribute": "dates.rebuilding",
+  "value": "works under Paul Baumgarten from 1961 to 1973; outside finished by May 1964",
+  "valid_from": 1961,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bt_baumgarten",
+    "nodome_1964"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

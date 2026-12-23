@@ -1,0 +1,95 @@
+{
+  "id": "compound-court-walls",
+  "name": "Outer walls of the two courts",
+  "generator": "ala_curtain",
+  "params": {
+    "path": [
+      [
+        11.601,
+        40.159
+      ],
+      [
+        45.973,
+        38.778
+      ],
+      [
+        43.788,
+        -15.628
+      ]
+    ],
+    "thickness": 0.9,
+    "height": 1.8,
+    "rough": 0.08,
+    "seed": 307,
+    "base": [
+      [
+        0.0,
+        -0.15
+      ],
+      [
+        8.6,
+        0.1
+      ],
+      [
+        17.2,
+        0.2
+      ],
+      [
+        25.8,
+        0.2
+      ],
+      [
+        34.4,
+        0.2
+      ],
+      [
+        42.18,
+        0.3
+      ],
+      [
+        49.96,
+        0.35
+      ],
+      [
+        57.74,
+        0.4
+      ],
+      [
+        65.51,
+        0.4
+      ],
+      [
+        73.29,
+        0.4
+      ],
+      [
+        81.07,
+        0.4
+      ],
+      [
+        88.85,
+        0.3
+      ]
+    ],
+    "z0": -1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1758,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-adobe"
+  },
+  "color": {
+    "claim": "color-adobe"
+  },
+  "claims": [
+    "c-courtyards",
+    "c-fort-gone",
+    "finish-adobe",
+    "color-adobe"
+  ]
+}

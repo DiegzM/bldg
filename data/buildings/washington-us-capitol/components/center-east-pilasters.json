@@ -1,0 +1,57 @@
+{
+  "id": "center-east-pilasters",
+  "name": "Pilasters behind the east portico",
+  "generator": "uscap_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          16.2,
+          -25.4
+        ],
+        "b": [
+          16.2,
+          25.4
+        ],
+        "at": [
+          1.2,
+          4.5,
+          7.7,
+          11.0,
+          14.3,
+          17.2,
+          20.4,
+          30.4,
+          33.6,
+          36.5,
+          39.8,
+          43.1,
+          46.3,
+          49.6
+        ]
+      }
+    ],
+    "z0": 7.550000000000001,
+    "z1": 17.02,
+    "width": 0.85,
+    "out": 0.22,
+    "foot": 1.15,
+    "fine": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1961,
+  "claims": [
+    "c-center-1826",
+    "c-old-size",
+    "c-old-portico",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

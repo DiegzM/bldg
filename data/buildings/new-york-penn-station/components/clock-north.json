@@ -1,0 +1,39 @@
+{
+  "id": "clock-north",
+  "name": "Clock group, 33rd Street",
+  "generator": "pnyc_clock",
+  "params": {
+    "r": 1.1,
+    "z": 17.55,
+    "figure": 3.3,
+    "gap": 0.75,
+    "base": [
+      10.6,
+      1.2,
+      0.75
+    ],
+    "hour": [
+      10,
+      50
+    ]
+  },
+  "position": [
+    115.5,
+    128.9,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sculpture",
+    "c-stone-date",
+    "c-gone-sculpture",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

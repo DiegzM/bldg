@@ -1,0 +1,54 @@
+{
+ "id": "hall-arch-infill",
+ "name": "Arches of the court room, closed",
+ "generator": "ihall_infill",
+ "params": {
+  "a": [
+   13.3,
+   0.62
+  ],
+  "b": [
+   13.3,
+   12.94
+  ],
+  "openings": [
+   {
+    "at": 3.17,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round"
+   },
+   {
+    "at": 6.2,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round"
+   },
+   {
+    "at": 9.24,
+    "w": 2.05,
+    "sill": 0.78,
+    "head": 5.5,
+    "top": "round"
+   }
+  ],
+  "deep": 0.05,
+  "t": 0.2
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1789,
+ "valid_to": 1898,
+ "claims": [
+  "c-court-arches",
+  "finish-interior"
+ ],
+ "finish": {
+  "claim": "finish-interior"
+ }
+}

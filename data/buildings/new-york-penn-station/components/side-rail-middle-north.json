@@ -1,0 +1,47 @@
+{
+  "id": "side-rail-middle-north",
+  "name": "Side range, north: balustrade",
+  "generator": "pnyc_balustrade",
+  "params": {
+    "z": 14.9,
+    "height": 1.65,
+    "path": [
+      [
+        148.8,
+        127.05
+      ],
+      [
+        131.5,
+        127.05
+      ]
+    ],
+    "posts": 4.4,
+    "step": 0.52,
+    "post": 0.85,
+    "thick": 0.4
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-order",
+    "c-sides",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

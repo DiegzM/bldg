@@ -1,0 +1,75 @@
+{
+  "id": "ring2-north",
+  "name": "Second ring, north part",
+  "generator": "colos_ring",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 7.1,
+    "depth": 2.0,
+    "pilaster": [
+      0.9,
+      0.18
+    ],
+    "storeys": [
+      {
+        "bays": [
+          1,
+          36
+        ],
+        "z0": 0,
+        "z1": 12.6,
+        "r": 2.0,
+        "spring": 4.95,
+        "impost": true,
+        "top": false
+      },
+      {
+        "bays": [
+          1,
+          36
+        ],
+        "z0": 12.6,
+        "z1": 24.2,
+        "r": 2.0,
+        "spring": 17.1,
+        "impost": true,
+        "top": true
+      },
+      {
+        "bays": [
+          14,
+          27
+        ],
+        "z0": 24.2,
+        "z1": 33.98,
+        "r": 2.0,
+        "spring": 28.65,
+        "impost": true,
+        "top": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "claims": [
+    "c-rings",
+    "c-plan",
+    "c-standing-ranges",
+    "c-fin-travertine",
+    "c-col-travertine-old"
+  ],
+  "finish": {
+    "claim": "c-fin-travertine"
+  },
+  "color": {
+    "claim": "c-col-travertine-old"
+  }
+}

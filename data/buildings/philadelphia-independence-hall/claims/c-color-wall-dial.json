@@ -1,0 +1,12 @@
+{
+  "id": "c-color-wall-dial",
+  "attribute": "color.wall_dial",
+  "value": "#3a3438",
+  "level": "inferred",
+  "valid_from": 1973,
+  "valid_to": null,
+  "sources": [
+    "habs_photo_west"
+  ],
+  "method": "The only close color view has lost its blue and turned red; the dial is clearly much darker than the white hood, with gold numerals. A dark neutral is used. The same is taken for the dials of 1753 to 1828."
+}

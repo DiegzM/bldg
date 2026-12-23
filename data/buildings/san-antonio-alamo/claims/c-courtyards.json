@@ -1,0 +1,16 @@
+{
+  "id": "c-courtyards",
+  "attribute": "convento.courtyards",
+  "value": "two walled yards east of the convento",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "everett_plan_1846",
+    "habs_record"
+  ],
+  "locator": "plan",
+  "method": "Dotted on the plan as already gone in 1846. Height is a guess.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,37 @@
+{
+  "id": "wing-army-coping",
+  "name": "Light planks along the wall",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        10.75,
+        -0.06,
+        4.745,
+        31.9,
+        1.17,
+        5.0
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-court-wall-1850",
+    "c-convento-army",
+    "finish-wood",
+    "color-store"
+  ]
+}

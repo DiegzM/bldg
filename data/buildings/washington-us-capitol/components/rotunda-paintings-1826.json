@@ -1,0 +1,48 @@
+{
+  "id": "rotunda-paintings-1826",
+  "name": "Four large paintings of the Revolution, as plain stand-ins",
+  "generator": "uscap_paintings",
+  "params": {
+    "r": 14.63,
+    "items": [
+      {
+        "deg": 119.0,
+        "w": 5.9,
+        "sill": 8.0,
+        "head": 12.0
+      },
+      {
+        "deg": 151.0,
+        "w": 5.9,
+        "sill": 8.0,
+        "head": 12.0
+      },
+      {
+        "deg": 209.0,
+        "w": 5.9,
+        "sill": 8.0,
+        "head": 12.0
+      },
+      {
+        "deg": 241.0,
+        "w": 5.9,
+        "sill": 8.0,
+        "head": 12.0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1826,
+  "claims": [
+    "c-rotunda-paintings",
+    "c-rotunda",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

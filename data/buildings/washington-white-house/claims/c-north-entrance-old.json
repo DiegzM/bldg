@@ -1,0 +1,16 @@
+{
+  "id": "c-north-entrance-old",
+  "attribute": "entrance.north.old",
+  "value": "wooden bridge over the areaway in 1803; a stone platform and steps by 1814",
+  "valid_from": 1800,
+  "valid_to": 1830,
+  "level": "documented",
+  "sources": [
+    "latrobe_1803_plan",
+    "munger_1814"
+  ],
+  "locator": "plan labels a wooden platform; the watercolor shows a walled stone approach",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

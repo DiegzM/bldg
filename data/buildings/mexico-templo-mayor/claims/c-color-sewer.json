@@ -1,0 +1,15 @@
+{
+  "id": "c-color-sewer",
+  "attribute": "color.sewer brick",
+  "value": "#8a5a48",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "sewer_panel_2012"
+  ],
+  "locator": "",
+  "method": "The brick behind the panel.",
+  "derived_from": [],
+  "note": ""
+}

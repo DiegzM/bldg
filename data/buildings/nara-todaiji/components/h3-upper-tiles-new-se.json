@@ -1,0 +1,59 @@
+{
+  "id": "h3-upper-tiles-new-se",
+  "name": "Upper roof (south, east)",
+  "generator": "ndj_tiles",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        31.08,
+        27.81
+      ],
+      "top": [
+        8.65,
+        0
+      ],
+      "z": [
+        29.1,
+        45.75
+      ],
+      "sag": 0.36,
+      "corner": [
+        1.7,
+        13,
+        2.2
+      ],
+      "out": 0.7
+    },
+    "rows": 14,
+    "spacing": 0.58,
+    "course": 0.45,
+    "cols": 28,
+    "thick": 0.2,
+    "sides": "SE"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1913,
+  "valid_to": null,
+  "claims": [
+    "c-roof-3",
+    "c-eaves-3",
+    "c-levels-3",
+    "c-finish-tiles",
+    "c-color-tiles"
+  ],
+  "replaces": "h3-upper-tiles-old-se",
+  "finish": {
+    "claim": "c-finish-tiles"
+  },
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

@@ -1,17 +1,17 @@
 {
   "id": "c-garden",
-  "attribute": "north garden.exists",
-  "value": "yes",
+  "attribute": "garden",
+  "value": "garden with paths and large trees",
+  "level": "documented",
   "valid_from": 1938,
   "valid_to": 2011,
-  "level": "documented",
   "sources": [
     "air_1938",
-    "nrhp_1983",
+    "air_1944",
     "air_2010"
   ],
-  "locator": "paths and trees north of the nave in 1938; \"the garden between the two buildings\" in 1983; large trees in May 2010",
-  "method": null,
+  "locator": null,
+  "method": "tree places approximate; ground at the height the laser scan gives",
   "derived_from": [],
-  "note": "First seen in 1938. It may be as old as the church"
+  "note": ""
 }

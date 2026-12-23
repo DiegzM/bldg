@@ -1,0 +1,24 @@
+{
+  "id": "crossing_a",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_Mosque-Cathedral_at_Crossing.jpg",
+  "title": "Crossing and main chapel, 2018",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Altarpiece, two pulpits, star vault; mosque arches kept under the transept’s end walls.",
+  "date": "2018-04-14",
+  "date_basis": "photo data on the file page",
+  "author": "Steve McCluskey",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.87883,
+    "lon": -4.779489,
+    "heading_deg": 60.6,
+    "shows": "main chapel from the choir",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "4c3b7cde969b2ba686f32dadbc9bee87c88e64151e081e6644a0596c7ec99b2a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "commons_san_felipe_2025",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_San_Felipe_de_Jesus_Cdmx.jpg",
+  "title": "Commons: San Felipe church and tower, February 2025",
+  "kind": "photo",
+  "note": "From the east on Madero: east and north sides.",
+  "date": "2025-02-13",
+  "date_basis": "date taken, on the file page",
+  "author": "YoelResidente",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "75546bab0653c50551db39dca020b5822f8db849c6576b9ebd33b6e00bf8b4a8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433932,
+    "lon": -99.139512,
+    "heading_deg": 268,
+    "shows": "east and north sides",
+    "approximate": true,
+    "model": {
+      "at": [
+        113.831,
+        40.474,
+        0.3
+      ],
+      "look": [
+        29.412,
+        -15.726,
+        48.275
+      ],
+      "fov": 65.465,
+      "size_px": [
+        1280,
+        1700
+      ],
+      "residual_px": 2.5,
+      "quality": "good"
+    }
+  }
+}

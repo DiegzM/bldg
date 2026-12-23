@@ -1,0 +1,29 @@
+{
+ "id": "garden-rail-e1",
+ "name": "Red railing of the terrace, part e1",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 30.855000000000004,
+  "h": 1.0,
+  "posts": 2.5
+ },
+ "position": [
+  17.0,
+  -55.6,
+  0.02
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

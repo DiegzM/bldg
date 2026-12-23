@@ -1,0 +1,31 @@
+{
+  "id": "baptistery-dome",
+  "name": "Baptistery, dome",
+  "generator": "hsoph_domed_house",
+  "params": {
+    "sides": 16,
+    "radius": 6.1,
+    "height": 0.4,
+    "dome": 4.6,
+    "part": "lead"
+  },
+  "position": [
+    -28,
+    -55.6,
+    11.5
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-baptistery",
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "temple_page",
+  "url": "https://www.todaiji.or.jp/information/daibutsuden/",
+  "title": "Todai-ji's own page: sizes of hall and Buddha",
+  "kind": "text",
+  "note": "Hall 57.012 east-west, 50.480 north-south, 48.742 high; Buddha 14.98 with face 5.33, eyes 1.02, ears 2.54, pedestal 3.05; halls 1 and 2 had 11 bays.",
+  "publisher": "Todai-ji",
+  "archive_url": null,
+  "sha256": "0d49719a93df346d431b3a96be572ffa413241e1e68401c86c127ecfb942dd8a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

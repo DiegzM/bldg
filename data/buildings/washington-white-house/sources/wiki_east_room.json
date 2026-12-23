@@ -1,0 +1,15 @@
+{
+  "id": "wiki_east_room",
+  "url": "https://en.wikipedia.org/wiki/East_Room",
+  "title": "Wikipedia: East Room",
+  "kind": "text",
+  "note": "decoration by date: 1829, 1873, 1902, 1952",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "a849bb061efbeab427437ebcde0155bd2592db8e428ecd3cb5e1bc01f858e1c3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

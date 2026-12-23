@@ -1,0 +1,24 @@
+{
+  "id": "west_wing_1934_works",
+  "url": "https://commons.wikimedia.org/wiki/File:West-wing-1934-construction.jpg",
+  "title": "West Wing under reconstruction",
+  "kind": "photo",
+  "note": "steel of the set-back upper storey and the ground of the new east part",
+  "date": "1934",
+  "date_basis": "caption",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "23f41cbf347df669699d1693e41f5384d2b6b9d5a4982f28d0fdc45d02dd66b0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.897,
+    "lon": -77.0386,
+    "heading_deg": 55,
+    "shows": "West Wing under construction",
+    "approximate": true
+  }
+}

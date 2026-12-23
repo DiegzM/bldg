@@ -1,0 +1,15 @@
+{
+  "id": "c-tower-heads-old",
+  "attribute": "tops of the buttress towers before 1849",
+  "value": "small pitched roofs with plain gables on the outer blocks",
+  "valid_from": 537,
+  "valid_to": 1849,
+  "level": "inferred",
+  "sources": [
+    "fossati_1852_before_out"
+  ],
+  "locator": null,
+  "method": "seen on a drawing made before 1847; taken as true for earlier years, for lack of any other witness",
+  "derived_from": [],
+  "note": ""
+}

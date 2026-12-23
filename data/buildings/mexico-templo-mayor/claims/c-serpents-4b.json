@@ -1,0 +1,18 @@
+{
+  "id": "c-serpents-4b",
+  "attribute": "stage 4b.serpents and braziers",
+  "value": "two undulating serpents 7 m long along the west edge, a middle head, heads at the stairs and sides, eight braziers",
+  "valid_from": 1469,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "coatepantli",
+    "monte_sagrado",
+    "serpent_n_2024",
+    "serpent_s_2024"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Plain stand-ins in the measured places."
+}

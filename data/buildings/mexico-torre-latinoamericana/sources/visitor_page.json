@@ -1,0 +1,15 @@
+{
+  "id": "visitor_page",
+  "url": "https://mexicocity.cdmx.gob.mx/venues/torre-latinoamericana/",
+  "title": "Mexico City visitor page: Torre Latinoamericana",
+  "kind": "text",
+  "note": "Address and what visitors find.",
+  "publisher": "Mexico City government",
+  "archive_url": null,
+  "sha256": "cd767b78ecfa66112baae057f226b57732f9da49241d60f7d45ee5445ff2f044",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

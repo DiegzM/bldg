@@ -1,0 +1,24 @@
+{
+  "id": "choir_old",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba._El_Coro_del_la_C%C3%A0tedral_LCCN2017660391.jpg",
+  "title": "Choir, about 1890",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Carved stalls, bishop’s seat, organs, white stucco end wall with pictures.",
+  "date": "1890",
+  "date_basis": "library record",
+  "author": "Photoglob Co.",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878857,
+    "lon": -4.77943,
+    "heading_deg": 240.6,
+    "shows": "choir looking west",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "b2728ef95a964148eea80df0a5b2653315079e3b55af2a61c3c7cd11c60d54e2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

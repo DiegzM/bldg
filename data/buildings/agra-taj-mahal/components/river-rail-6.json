@@ -1,0 +1,30 @@
+{
+ "id": "river-rail-6",
+ "name": "Railing of the terrace on the river side, part 6",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 27.6,
+  "h": 1.0,
+  "posts": 2.76
+ },
+ "position": [
+  0.0,
+  56.6,
+  0.02
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 180,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

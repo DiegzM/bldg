@@ -1,0 +1,46 @@
+{
+  "id": "singers_floor",
+  "name": "Singers' Hall: wooden floor",
+  "generator": "nsw_deck",
+  "params": {
+    "plan": [
+      [
+        -28.24,
+        -7.34
+      ],
+      [
+        -1.16,
+        -7.34
+      ],
+      [
+        -1.16,
+        6.64
+      ],
+      [
+        -28.24,
+        6.64
+      ]
+    ],
+    "z": 19.6,
+    "thick": 0.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-singers-floor"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-timber",
+    "c-col-singers-floor"
+  ]
+}

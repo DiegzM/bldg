@@ -1,0 +1,16 @@
+{
+  "id": "c-dome-repaired",
+  "attribute": "dates.dome_repaired",
+  "value": "the dome's glass is whole again from 1934",
+  "valid_from": 1934,
+  "valid_to": 1945,
+  "level": "inferred",
+  "sources": [
+    "nac_chamber_1933",
+    "bt_geschichte"
+  ],
+  "locator": null,
+  "method": "The Bundestag's history says the dome was repaired and the chamber was not. Pictures of 1936 show it whole; the year 1934 is taken from the course of the work.",
+  "derived_from": [],
+  "note": ""
+}

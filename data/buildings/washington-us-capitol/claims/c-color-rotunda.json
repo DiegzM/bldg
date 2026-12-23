@@ -1,0 +1,15 @@
+{
+  "id": "c-color-rotunda",
+  "attribute": "color.rotunda_walls",
+  "value": "#bcb9b2",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "rotunda_2024"
+  ],
+  "locator": null,
+  "method": "Cool grey-buff sandstone blocks with streaks in the photograph of 2024.",
+  "derived_from": [],
+  "note": ""
+}

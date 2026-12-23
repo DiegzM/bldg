@@ -1,0 +1,35 @@
+{
+  "id": "west-portico-ante-s",
+  "name": "Wall between the west portico and the front",
+  "generator": "uscap_boxes",
+  "params": {
+    "items": [
+      [
+        -44.0,
+        -15.35,
+        6.4,
+        -41.2,
+        -14.55,
+        17.036
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

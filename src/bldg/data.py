@@ -24,7 +24,7 @@ LEVELS = {
 SOURCE_KINDS = ("record", "map", "photo", "drawing", "text", "rights")
 BUILDING_STATUSES = ("stands", "gone", "unknown")  # status_today in building.json
 # A starting list for `type`, close to OpenStreetMap's building values. To add one, add it here and in docs/data-model.md.
-BUILDING_TYPES = ("house", "apartments", "church", "school", "civic", "commercial", "industrial", "farm", "hotel", "hospital", "theater", "station")
+BUILDING_TYPES = ("house", "apartments", "church", "school", "civic", "commercial", "industrial", "farm", "hotel", "hospital", "theater", "station", "temple", "mosque")
 SOURCE_STATUSES = ("unchecked", "ok", "suspect", "dead", "blocked", "needs_browser")
 
 SCHEMA_VERSION = 1  # change it when a field is renamed, removed or changes meaning; docs/data-model.md, "Changing the schema"
@@ -52,6 +52,8 @@ BUILDING_FIELDS = {
     "interior": (False, "{eye, target, walk, ceiling, cut} in model meters; switches on the Cutaway and Inside views"),
     "ended": (False, "only for a gone building: how we know it is gone"),
     "seen_from": (False, "the corner the viewer opens on, such as south-east"),
+    "ground": (False, "the ground's shape at the building, by year, where the height data is not good enough: a list (see the ground fields)"),
+    "landscape": (False, "which height data the landscape is made from and its tone (see the landscape fields); left out, the country's best is used"),
 }
 LOCATION_FIELDS = {
     "lat": (True, "latitude of the model origin, WGS84 degrees, at least 6 decimals"),
@@ -61,6 +63,29 @@ LOCATION_FIELDS = {
     "origin": (True, "in words, which point the model's (0, 0, 0) is, e.g. the south-west ground corner of the nave"),
     "basis": (True, "how it was matched, so someone else can repeat it"),
     "sources": (True, "ids of the maps or aerials it was matched on; at least one"),
+    "elevation": (False, "how high the model's z = 0 is above the sea (see the elevation fields); without it the viewer shows no landscape"),
+}
+ELEVATION_FIELDS = {  # location.elevation
+    "height_m": (True, "height of the model's z = 0 above sea level, in meters"),
+    "datum": (True, "which sea level: NAVD88, NGF-IGN69, EGM2008, the national one ..."),
+    "accuracy_m": (True, "your honest error margin for that height, in meters"),
+    "level": (True, "documented, bracketed, inferred or guessed"),
+    "basis": (True, "where the number comes from and what it was compared with"),
+    "sources": (True, "ids of the surveys, plans or height data; at least one"),
+}
+GROUND_FIELDS = {  # one record of `ground`
+    "outline": (True, "[[x, y], ...] in model meters, or \"footprint\": the place the record holds for"),
+    "claim": (True, "id of the claim that says how the ground lay here and how we know"),
+    "z": (False, "level ground at this height (model z)"),
+    "points": (False, "[[x, y, z], ...]: spot heights, joined by flat slopes; give z or points"),
+    "keep_relief": (False, "true: shift the height data so it passes through the points, and keep its shape between them"),
+    "blend_m": (False, "how far outside the outline the ground runs back to the height data; left out, a gentle slope"),
+    "valid_from": (False, "first year it lay so; left out, always"), "valid_to": (False, "first year it no longer did; null if still"),
+}
+LANDSCAPE_FIELDS = {
+    "height_data": (False, "names of height data, best first (bldg landscape --list)"),
+    "dry": (False, "0 green to 1 dry: the ground's tone, a matter of climate and never evidence"),
+    "earthworks": (False, "big modern diggings and banks to take out: a list of {what, along, width_m, sources} or {what, outline, sources}"),
 }
 SOURCE_FIELDS = {
     "id": (True, "file name without .json"), "url": (True, "http(s) link to the page or file"),

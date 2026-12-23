@@ -1,0 +1,88 @@
+{
+  "id": "dome-stair",
+  "name": "Stairs up the dome",
+  "generator": "panth_dome_stair",
+  "params": {
+    "at": [
+      135,
+      225
+    ],
+    "outline": [
+      [
+        25.0,
+        33.0
+      ],
+      [
+        23.7,
+        33.95
+      ],
+      [
+        22.7,
+        34.75
+      ],
+      [
+        21.6,
+        35.55
+      ],
+      [
+        20.5,
+        36.45
+      ],
+      [
+        19.4,
+        37.3
+      ],
+      [
+        18.2,
+        38.7
+      ],
+      [
+        16.4,
+        39.0
+      ],
+      [
+        15.134,
+        40.156
+      ],
+      [
+        13.787,
+        41.216
+      ],
+      [
+        12.366,
+        42.174
+      ],
+      [
+        10.879,
+        43.026
+      ],
+      [
+        9.333,
+        43.767
+      ],
+      [
+        7.737,
+        44.393
+      ],
+      [
+        6.1,
+        44.9
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 735,
+  "valid_to": null,
+  "claims": [
+    "c-dome-stair",
+    "c-color-lead"
+  ],
+  "color": {
+    "claim": "c-color-lead"
+  },
+  "build_note": "south-east side, read off F. Piranesi's plan of the dome"
+}

@@ -1,0 +1,120 @@
+{
+ "source": "west_1992",
+ "size_px": [
+  1280,
+  871
+ ],
+ "points": [
+  {
+   "px": [
+    395.0,
+    389.0
+   ],
+   "at": [
+    -64.59,
+    -44.53,
+    39.61
+   ],
+   "what": "NW cornice corner"
+  },
+  {
+   "px": [
+    465.0,
+    389.0
+   ],
+   "at": [
+    -48.37,
+    -44.54,
+    39.61
+   ],
+   "what": "NW cornice south"
+  },
+  {
+   "px": [
+    847.0,
+    398.0
+   ],
+   "at": [
+    48.15,
+    -44.51,
+    39.61
+   ],
+   "what": "SW cornice north"
+  },
+  {
+   "px": [
+    920.0,
+    395.0
+   ],
+   "at": [
+    64.38,
+    -44.49,
+    39.61
+   ],
+   "what": "SW cornice corner"
+  },
+  {
+   "px": [
+    593.0,
+    377.0
+   ],
+   "at": [
+    -16.54,
+    -43.59,
+    43.6
+   ],
+   "what": "pinnacle N"
+  },
+  {
+   "px": [
+    725.0,
+    378.0
+   ],
+   "at": [
+    16.31,
+    -43.58,
+    43.6
+   ],
+   "what": "pinnacle S"
+  },
+  {
+   "px": [
+    669.0,
+    420.0
+   ],
+   "at": [
+    -0.12,
+    -54.09,
+    33.42
+   ],
+   "what": "pediment tip"
+  },
+  {
+   "px": [
+    485.0,
+    413.0
+   ],
+   "at": [
+    -48.39,
+    24.96,
+    39.64
+   ],
+   "what": "NE cornice south"
+  },
+  {
+   "px": [
+    803.0,
+    417.0
+   ],
+   "at": [
+    48.2,
+    24.98,
+    39.64
+   ],
+   "what": "SE cornice N"
+  }
+ ],
+ "eye": 1.7,
+ "note": "Each point stands 1.6 m in front of the axis or edge it names, on the line of sight, so that it lies outside the model's surface.",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Front_View_of_Reichstag_Building_1992.jpg/1280px-Front_View_of_Reichstag_Building_1992.jpg"
+}

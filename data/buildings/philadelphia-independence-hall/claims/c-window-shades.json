@@ -1,0 +1,15 @@
+{
+  "id": "c-window-shades",
+  "attribute": "room.assembly_shades",
+  "value": "green cloth shades gathered at the top third of each window",
+  "valid_from": 1965,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "nps_furnishings"
+  ],
+  "locator": "photo at the top of the article",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

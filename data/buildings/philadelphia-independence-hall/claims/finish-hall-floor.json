@@ -1,0 +1,15 @@
+{
+  "id": "finish-hall-floor",
+  "attribute": "finish.hall_floor",
+  "value": "brick",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09"
+  ],
+  "locator": "plan shows herringbone brick",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

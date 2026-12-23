@@ -1,0 +1,363 @@
+{
+  "id": "attic-side-east-north-windows",
+  "name": "Side range attic, north: windows",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          149.2,
+          111.9
+        ],
+        "b": [
+          217.9,
+          111.9
+        ],
+        "openings": [
+          {
+            "at": 6.8,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 12.2,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 17.6,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 23.0,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 28.4,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 33.8,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 39.2,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 44.6,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 50.0,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 55.4,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 60.8,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          }
+        ]
+      },
+      {
+        "a": [
+          217.9,
+          125.2
+        ],
+        "b": [
+          149.2,
+          125.2
+        ],
+        "openings": [
+          {
+            "at": 64.425,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 59.935,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 55.445,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 50.955,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 46.465,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 41.975,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 37.485,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 32.995,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 28.505,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 24.015,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 19.525,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 15.035,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 10.545,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 6.055,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          },
+          {
+            "at": 1.565,
+            "w": 1.15,
+            "sill": 15.5,
+            "head": 17.2,
+            "top": "flat",
+            "panes": [
+              1,
+              2
+            ],
+            "case": 0.0
+          }
+        ]
+      }
+    ],
+    "deep": 0.25,
+    "tone": "#4a4a45",
+    "frame": 0.09
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-arcade"
+  ],
+  "replaces": null,
+  "note": ""
+}

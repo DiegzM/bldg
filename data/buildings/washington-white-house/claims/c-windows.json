@@ -1,0 +1,17 @@
+{
+  "id": "c-windows",
+  "attribute": "windows",
+  "value": "state floor 1.46 m wide sashes in stone frames with hoods on scroll brackets; second floor 1.40 m with eared frames; ground floor 1.45 m with blocked stone jambs",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_windows",
+    "habs_ground_windows",
+    "habs_north_east_half"
+  ],
+  "locator": "details and elevation",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

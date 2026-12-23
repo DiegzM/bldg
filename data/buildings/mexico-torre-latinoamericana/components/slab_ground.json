@@ -1,0 +1,54 @@
+{
+  "id": "slab_ground",
+  "name": "Ground floor",
+  "generator": "floor_slabs",
+  "params": {
+    "plates": [
+      [
+        3.79,
+        0.15,
+        33.4,
+        33.35,
+        [
+          0.0
+        ]
+      ],
+      [
+        0.15,
+        0.15,
+        3.8,
+        14.05,
+        [
+          0.0
+        ]
+      ],
+      [
+        0.15,
+        19.35,
+        3.8,
+        33.35,
+        [
+          0.0
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1950,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-ground-floor",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

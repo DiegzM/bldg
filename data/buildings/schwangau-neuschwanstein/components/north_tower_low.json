@@ -1,0 +1,84 @@
+{
+  "id": "north_tower_low",
+  "name": "North stair tower: lower shaft",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -37.3,
+    "y": 11.05,
+    "sides": 8,
+    "turn": 22.5,
+    "profile": [
+      [
+        5.25,
+        0
+      ],
+      [
+        5.09,
+        14.3
+      ]
+    ],
+    "windows": [
+      {
+        "z": 2.4,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "angles": [
+          90
+        ],
+        "r": 5.09,
+        "frame": [
+          0.16,
+          0.08
+        ]
+      },
+      {
+        "z": 7.4,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "angles": [
+          90
+        ],
+        "r": 5.09,
+        "frame": [
+          0.16,
+          0.08
+        ]
+      },
+      {
+        "z": 11.6,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 1,
+        "angles": [
+          90
+        ],
+        "r": 5.09,
+        "frame": [
+          0.16,
+          0.08
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "north_tower_start"
+}

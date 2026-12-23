@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_courtyard_1936",
+  "url": "https://www.loc.gov/pictures/item/tx0035.photos.154908p/",
+  "title": "Courtyard, 1936",
+  "kind": "photo",
+  "note": "the rebuilt arcade from inside the court",
+  "date": "1936-04-09",
+  "date_basis": "caption",
+  "author": "Arthur W. Stewart, Historic American Buildings Survey",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.4261,
+    "lon": -98.4862,
+    "heading_deg": 280,
+    "shows": "arcade from the east",
+    "approximate": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-games-end",
+  "attribute": "use.games_end",
+  "value": "last gladiators 404 to 437, last animal hunts 519 and 523; by then the top colonnade had been taken down",
+  "level": "documented",
+  "valid_from": 523,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "tcn_chronology",
+    "tcn_middle"
+  ],
+  "locator": "6th century",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

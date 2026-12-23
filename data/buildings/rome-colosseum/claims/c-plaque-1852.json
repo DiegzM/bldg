@@ -1,0 +1,16 @@
+{
+  "id": "c-plaque-1852",
+  "attribute": "ring_2.plaque",
+  "value": "white marble panel with a cross and the name of Pius IX on the west end of ring 2",
+  "level": "documented",
+  "valid_from": 1852,
+  "valid_to": null,
+  "sources": [
+    "outside_2026_17",
+    "outside_2026_20"
+  ],
+  "locator": "middle of the picture",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

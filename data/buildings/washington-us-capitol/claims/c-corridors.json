@@ -1,0 +1,15 @@
+{
+  "id": "c-corridors",
+  "attribute": "corridors.size",
+  "value": "Joining corridors 17.3 m wide with their outside colonnades (56 ft 8 in), four columns a side",
+  "valid_from": 1857,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "brown_extension"
+  ],
+  "locator": "chapter XII; plate 179",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

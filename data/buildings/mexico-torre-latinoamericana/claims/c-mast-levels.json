@@ -1,0 +1,16 @@
+{
+  "id": "c-mast-levels",
+  "attribute": "mast.levels_m",
+  "value": "legs join at 146.2, cage to 165.97, pole to 181.33",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "commons_south_drone_2024"
+  ],
+  "locator": null,
+  "method": "165.97 and 181.33 are printed in the paper; the joint is measured in photos",
+  "derived_from": [],
+  "note": ""
+}

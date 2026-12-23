@@ -1,0 +1,16 @@
+{
+  "id": "c-fort-gone",
+  "attribute": "fort.demolished",
+  "value": "1836",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "sanchez_navarro_1836",
+    "habs_record"
+  ],
+  "locator": "title block; page 7",
+  "method": null,
+  "derived_from": [],
+  "note": "Destroyed by the Mexican army on 22 May 1836. The model works in whole years: 1836 shows the fort of the siege, 1837 the ruin."
+}

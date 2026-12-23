@@ -1,0 +1,25 @@
+{
+  "id": "chapel-pulpit",
+  "name": "Pulpit",
+  "generator": "pulpit",
+  "params": {},
+  "position": [
+    -20.46,
+    97.274,
+    0.09
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-pulpit"
+  },
+  "claims": [
+    "c-pulpit",
+    "c-finish-wood",
+    "c-color-pulpit"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c-color-mud",
+  "attribute": "color.first shrine walls",
+  "value": "#a58d6d",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": "",
+  "method": "Mud over reeds, the plain building of the region.",
+  "derived_from": [],
+  "note": ""
+}

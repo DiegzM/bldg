@@ -1,0 +1,42 @@
+{
+  "id": "late_gables",
+  "name": "Gables of the clay roof",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      64.18,
+      4.72
+    ],
+    "b": [
+      64.18,
+      26.17
+    ],
+    "z0": 15.02,
+    "rise": 2.62,
+    "slope": 0.2446,
+    "wall_at": 0.02,
+    "wall_thickness": 0.8,
+    "projection": 0,
+    "cornice": 0,
+    "sima": 0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 360,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-late-roof",
+    "c-fire",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

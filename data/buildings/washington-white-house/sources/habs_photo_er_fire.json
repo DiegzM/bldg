@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_er_fire",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026463pv.jpg",
+  "title": "HABS photo DC-37-312: East Room, fireplace",
+  "kind": "photo",
+  "note": "mantel, mirror and pilasters",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "ea9d231f5eb6cb751eda39db77ee35a80471da8fdd2d5bbb5fa89d04b49cfdcc",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8977,
+    "lon": -77.0361,
+    "heading_deg": 90,
+    "shows": "East Room mantel",
+    "approximate": true
+  }
+}

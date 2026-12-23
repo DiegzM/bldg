@@ -1,0 +1,56 @@
+{
+  "id": "arcade-west-gallery-back",
+  "name": "Arches of the west gallery, back",
+  "generator": "hsoph_arcade",
+  "params": {
+    "z0": 13.76,
+    "height": 6.04,
+    "top": 21.95,
+    "bays": 3,
+    "stops": [
+      0,
+      3.98,
+      7.98,
+      11.96
+    ],
+    "radius": 0.225,
+    "thickness": 0.5,
+    "rise": 1.9,
+    "shafts": [
+      "#4a5d4c"
+    ],
+    "sides": 10,
+    "strips": 5,
+    "runs": [
+      [
+        [
+          -38.88,
+          5.98
+        ],
+        [
+          -38.88,
+          -5.98
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-loge-empress",
+    "c-col-verde",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-east-brick-color",
+  "attribute": "east_wall.color",
+  "value": "#96664f",
+  "level": "inferred",
+  "valid_from": 1953,
+  "valid_to": null,
+  "sources": [
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

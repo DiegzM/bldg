@@ -1,0 +1,47 @@
+{
+ "id": "steeple-belfry",
+ "name": "Belfry",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 8,
+    "r": 2.32,
+    "z0": 31.86,
+    "z1": 36.74,
+    "t": 0.16,
+    "arch": [
+     1.0,
+     32.45,
+     35.6
+    ],
+    "cornice": [
+     0.54,
+     0.42
+    ],
+    "pilaster": [
+     0.3,
+     0.07
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

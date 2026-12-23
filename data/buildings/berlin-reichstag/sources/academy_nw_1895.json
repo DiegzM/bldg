@@ -1,0 +1,43 @@
+{
+  "id": "academy_nw_1895",
+  "url": "https://commons.wikimedia.org/wiki/File:Academy_Architecture_1895_Deutsches_Reichstagsgeb%C3%A4ude_Berlin_Geheimrath_Prof_Paul_Wallot_Architect_Dresden_002.jpg",
+  "title": "Academy Architecture 1895: the whole building from the north-west",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Scaffolding still round the west portico; shows the three visible corner towers, dome, north front in shade.",
+  "date": "1894",
+  "date_basis": "printed 1895, the west stairs are still being built",
+  "author": "Paul Wallot (architect)",
+  "publisher": "Academy Architecture and Annual Architectural Review 1895",
+  "view": {
+    "lat": 52.519813,
+    "lon": 13.37385,
+    "heading_deg": 130.3,
+    "shows": "west and north fronts from the north-west, from a raised window",
+    "approximate": true,
+    "model": {
+      "at": [
+        -135.437,
+        -152.499,
+        19.097
+      ],
+      "look": [
+        -33.186,
+        -31.804,
+        30.757
+      ],
+      "fov": 28.446,
+      "size_px": [
+        1280,
+        799
+      ],
+      "residual_px": 8.2,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "1628d43b7ec60f7c81113465fce4366395326d580f8ef4611ba170bae48a3f73",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

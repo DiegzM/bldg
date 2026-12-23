@@ -1,0 +1,16 @@
+{
+  "id": "c-ornament-corners",
+  "attribute": "roof.ornaments",
+  "value": "leaf ornaments at the three points of each pediment and at the ends of the cover tiles",
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "ysma_leaflet",
+    "dooge_1909"
+  ],
+  "locator": null,
+  "method": "both name them; the shapes are the usual palmettes",
+  "derived_from": [],
+  "note": ""
+}

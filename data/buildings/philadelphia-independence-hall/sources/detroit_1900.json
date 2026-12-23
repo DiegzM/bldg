@@ -1,0 +1,48 @@
+{
+  "id": "detroit_1900",
+  "url": "https://www.loc.gov/pictures/item/2016796243/",
+  "title": "Detroit Publishing photo: north front and east end",
+  "kind": "photo",
+  "note": "rebuilt arcade and east wing with one chimney, east round window, no Mills row",
+  "date": "1900",
+  "date_basis": "copyright line on the negative",
+  "author": "Detroit Publishing Co.",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9491,
+    "lon": -75.149,
+    "heading_deg": 235,
+    "shows": "north front and east end from Chestnut Street",
+    "approximate": true,
+    "model": {
+      "at": [
+        73.892,
+        41.336,
+        1.582
+      ],
+      "look": [
+        21.909,
+        6.656,
+        1.582
+      ],
+      "fov": 51.506,
+      "shift": [
+        0.0,
+        0.2746
+      ],
+      "size_px": [
+        1024,
+        818
+      ],
+      "residual_px": 3.6,
+      "quality": "good"
+    }
+  }
+}

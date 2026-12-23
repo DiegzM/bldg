@@ -1,0 +1,15 @@
+{
+  "id": "c-loft-lamps-back",
+  "attribute": "loft.lamps.replaced",
+  "value": 2024,
+  "level": "documented",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [
+    "outlook_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-west-gable",
+  "attribute": "nave.west_gable",
+  "value": "round window with a cross grille between molded cornices",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "fl_rear_2009",
+    "fl_rear_2017"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

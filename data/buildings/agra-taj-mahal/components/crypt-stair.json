@@ -1,0 +1,35 @@
+{
+ "id": "crypt-stair",
+ "name": "Stair down to the lower tomb chamber",
+ "generator": "tajm_steps",
+ "params": {
+  "x0": -0.64,
+  "x1": 0.64,
+  "y0": -16.9,
+  "y1": -6.4,
+  "z0": 0.6,
+  "z1": 6.4,
+  "n": 28,
+  "rise_to": "S",
+  "sides": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-crypt",
+  "c-years-tomb",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-ground",
+  "attribute": "ground.streets",
+  "value": "level court; streets fall from about 1.5 m above the hall floor on the north to 5 to 6.5 m below it on the south",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "ign_mdt5",
+    "south_a",
+    "west_old"
+  ],
+  "locator": null,
+  "method": "5 m terrain model averaged over 16 m and taken against the hall floor; today’s ground used for every year",
+  "derived_from": [],
+  "note": ""
+}

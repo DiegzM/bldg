@@ -1,0 +1,15 @@
+{
+  "id": "tcn_description",
+  "url": "https://the-colosseum.net/wp/en/description/",
+  "title": "The-Colosseum.net: description",
+  "kind": "text",
+  "note": "Orders, windows in every second bay, bronze shields, arches XXIII to LIV standing.",
+  "publisher": "the-colosseum.net",
+  "archive_url": null,
+  "sha256": "9f50ef7f073114fea5031e94f7e0bf2cc476d06f532b2fe6bbb3268137d65108",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

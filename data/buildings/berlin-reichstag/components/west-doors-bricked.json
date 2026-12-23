@@ -1,0 +1,66 @@
+{
+ "id": "west-doors-bricked",
+ "name": "West entrance, bricked up",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.2,
+     -44.4
+    ],
+    "b": [
+     19.2,
+     -44.4
+    ],
+    "openings": [
+     {
+      "at": 13.45,
+      "w": 3.5,
+      "sill": 6.41,
+      "head": 20.0,
+      "top": "flat"
+     },
+     {
+      "at": 19.2,
+      "w": 3.5,
+      "sill": 6.41,
+      "head": 20.0,
+      "top": "flat"
+     },
+     {
+      "at": 24.95,
+      "w": 3.5,
+      "sill": 6.41,
+      "head": 20.0,
+      "top": "flat"
+     }
+    ]
+   }
+  ],
+  "deep": 0.6
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-west-portico",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "godard_1855_apse",
+  "url": "https://commons.wikimedia.org/wiki/File:Ext%C3%A8rieur_de_St_Sophie_C%C3%B4t%C3%A9_de_l%27Abside_-_Godard_-_Faultrier_Victor_-_1857.jpg",
+  "title": "Outside of Hagia Sophia, the apse side, lithograph dated 1855",
+  "kind": "drawing",
+  "note": "Printed line drawing after Fossati: apse with its top ring of small arched windows, half dome with fins, great lattice windows of the gallery ends with a half-round window below, three battered buttresses, stripes on towers.",
+  "date": "1855",
+  "date_basis": "date printed on the sheet; published 1857",
+  "author": "Victor Godard-Faultrier, after Fossati",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a56494f0712017cb93507a733946ac1cd90d7d058799ec7f7cc41f26624d4ab0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0088,
+    "lon": 28.9812,
+    "heading_deg": 280,
+    "shows": "east side",
+    "approximate": true
+  }
+}

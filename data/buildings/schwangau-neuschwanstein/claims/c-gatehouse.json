@@ -1,0 +1,17 @@
+{
+  "id": "c-gatehouse",
+  "attribute": "gatehouse.size",
+  "value": "31 by 8 m between two round turrets, middle block ridge 13.9 m above the upper court",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lod2_2026",
+    "plan_gesamt",
+    "loc_photochrom"
+  ],
+  "locator": null,
+  "method": "Roof edges and corners taken from the laser roofs of the survey model; heights it leaves out solved from four photographs together (solves/outside.json).",
+  "derived_from": [],
+  "note": ""
+}

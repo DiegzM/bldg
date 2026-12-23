@@ -1,0 +1,19 @@
+{
+  "id": "c-yard",
+  "attribute": "yard",
+  "value": "painted wall, stone gate posts with urns, iron gate, beams between the chapels",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_sw_2024",
+    "socal_street_sw_2024",
+    "chrid_2017",
+    "fl_detail_2009",
+    "lidar_2016"
+  ],
+  "locator": null,
+  "method": "height and line from the laser scan (3.4 above the pavement); the wall is drawn from 1928; its first year is not known",
+  "derived_from": [],
+  "note": ""
+}

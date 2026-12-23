@@ -1,0 +1,15 @@
+{
+  "id": "c-color-bronze",
+  "attribute": "color.bronze",
+  "value": "#4c4a40",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "zuo_west_2025"
+  ],
+  "locator": null,
+  "method": "Dark bronze letters.",
+  "derived_from": [],
+  "note": ""
+}

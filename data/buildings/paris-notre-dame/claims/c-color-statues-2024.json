@@ -1,0 +1,13 @@
+{
+  "id": "c-color-statues-2024",
+  "attribute": "color.statues",
+  "value": "#5a4636",
+  "level": "guessed",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "the restored copper statues are brown rather than green; tone taken from common patinated copper",
+  "derived_from": [],
+  "note": ""
+}

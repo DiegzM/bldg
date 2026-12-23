@@ -1,0 +1,16 @@
+{
+  "id": "c-rose-west",
+  "attribute": "west_front.rose",
+  "value": "round window of 9.7 m, about 1220 to 1225",
+  "level": "documented",
+  "valid_from": 1220,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia",
+    "friends_layout"
+  ],
+  "locator": "list of sizes",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,64 @@
+{
+ "id": "tower-figure-blocks-se",
+ "name": "Pedestals of the tower figures, south-east",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    -5.95,
+    -10.9,
+    26.63,
+    -3.95,
+    -8.9,
+    27.75
+   ],
+   [
+    3.95,
+    -10.9,
+    26.63,
+    5.95,
+    -8.9,
+    27.75
+   ],
+   [
+    8.9,
+    -5.95,
+    26.63,
+    10.9,
+    -3.95,
+    27.75
+   ],
+   [
+    8.9,
+    3.95,
+    26.63,
+    10.9,
+    5.95,
+    27.75
+   ]
+  ],
+  "under": false
+ },
+ "position": [
+  57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

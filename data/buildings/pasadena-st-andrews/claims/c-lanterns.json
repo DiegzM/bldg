@@ -1,0 +1,17 @@
+{
+  "id": "c-lanterns",
+  "attribute": "chapels.lanterns",
+  "value": "round domed lanterns with crosses on the two smaller south chapels",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_sw_2024",
+    "fl_front_2005",
+    "fl_sw_2007"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

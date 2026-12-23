@@ -1,0 +1,90 @@
+{
+  "id": "nave_flyers_first_west",
+  "name": "First flying arches of the nave",
+  "generator": "ndame_buttresses",
+  "params": {
+    "items": [
+      [
+        22.3,
+        -8.05,
+        -90
+      ],
+      [
+        28.1,
+        -8.05,
+        -90
+      ],
+      [
+        22.3,
+        8.05,
+        90
+      ],
+      [
+        28.1,
+        8.05,
+        90
+      ]
+    ],
+    "t": 0.9,
+    "pier": [
+      [
+        4.65,
+        11.0
+      ],
+      [
+        5.55,
+        11.0
+      ],
+      [
+        5.55,
+        21.6
+      ],
+      [
+        4.65,
+        22.3
+      ]
+    ],
+    "flyers": [
+      {
+        "u0": 0,
+        "z0": 27.4,
+        "u1": 4.75,
+        "z1": 20.4,
+        "top0": 29.0,
+        "top1": 21.9,
+        "t": 0.55,
+        "n": 6
+      },
+      {
+        "u0": 5.45,
+        "z0": 17.6,
+        "u1": 10.5,
+        "z1": 12.6,
+        "top0": 19.0,
+        "top1": 15.0,
+        "t": 0.55,
+        "n": 6
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "valid_to": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-early-flyers",
+    "c-plan-nave",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

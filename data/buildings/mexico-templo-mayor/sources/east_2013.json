@@ -1,0 +1,25 @@
+{
+  "id": "east_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_Panoramica_espectacular.JPG",
+  "title": "East patio in 2013: from the museum side",
+  "kind": "photo",
+  "note": "Paving, low walls and pits east of the pyramid, retaining wall behind.",
+  "date": "2013-09-21",
+  "date_basis": "EXIF on the page",
+  "author": "Ulises Rubin",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5bc4940a971386120046ecda6c976c3690e8f1251d6868aaa7fe44ad86269445",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.435,
+    "lon": -99.1309,
+    "heading_deg": 190,
+    "shows": "east patio",
+    "approximate": true
+  }
+}

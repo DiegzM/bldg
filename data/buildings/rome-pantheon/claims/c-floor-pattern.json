@@ -1,0 +1,19 @@
+{
+  "id": "c-floor-pattern",
+  "attribute": "floor.pattern",
+  "value": "grid of squares 2.95 wide on a pitch of 3.97, bands of white veined marble about 1.0 wide between them, parallel to the porch; chessboard of yellow squares holding a disc 2.2 to 2.4 across, gray granite or porphyry, and porphyry squares holding a white veined square 2.1 wide; a smaller disc 1.97 across in the very middle. Discs are gray granite and porphyry by turns: counting fields i to the east and j to the north from the middle one, a disc is porphyry when (i - j)/2 is even and granite when it is odd",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_plan",
+    "floor_2013",
+    "inside_north_2013",
+    "inside_south_2008",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "sizes written on F. Piranesi plate II (13.2 palmi for a square, 9 to 11 for a disc); the disc rule was read off three photos that look different ways and holds in all of them",
+  "derived_from": [],
+  "note": "repaired many times on the ancient pattern"
+}

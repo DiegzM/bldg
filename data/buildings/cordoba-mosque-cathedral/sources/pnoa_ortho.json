@@ -1,0 +1,16 @@
+{
+  "id": "pnoa_ortho",
+  "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.1.1",
+  "title": "PNOA orthophoto of Spain, newest picture",
+  "kind": "map",
+  "status": "ok",
+  "note": "Roofs, crossing, tower and court from above at about 0.15 m.",
+  "publisher": "Instituto Geográfico Nacional",
+  "date": "2021/2026",
+  "date_basis": "newest flight in the service; no date is printed on the picture",
+  "fail_count": 0,
+  "sha256": "8bd7de7a9c227d36aeec37f5ee234a68db8d9537c5a7ac4b9f6d9e504f4c9ec3",
+  "content_type": "other",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-color-granite-pink",
+  "attribute": "color.columns_pink",
+  "value": "#987f73",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "front_2010",
+    "northeast_2022",
+    "northeast_2005"
+  ],
+  "locator": null,
+  "method": "pinker shafts #877f7c, #8e6a51 and #9d9893",
+  "derived_from": [],
+  "note": ""
+}

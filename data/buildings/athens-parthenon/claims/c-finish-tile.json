@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-tile",
+  "attribute": "late_roof.finish",
+  "value": "clay-tile",
+  "level": "inferred",
+  "valid_from": 267,
+  "valid_to": 1687,
+  "sources": [
+    "ysma_leaflet",
+    "view_1670"
+  ],
+  "locator": null,
+  "method": "the repair was poor and light; clay on timber is the usual late Roman roof, and the drawing of 1670 shows a pitched roof",
+  "derived_from": [],
+  "note": ""
+}

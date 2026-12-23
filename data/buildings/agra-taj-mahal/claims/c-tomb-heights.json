@@ -1,0 +1,18 @@
+{
+  "id": "c-tomb-heights",
+  "attribute": "tomb.heights",
+  "value": "floor 6.45, roof 27.1 to 28.0, flank parapet 29.0, portal parapet 33.95, spires 34.35 and 39.45 m above the terrace",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bourne_1080",
+    "from_mosque",
+    "front_long_lens",
+    "va_section"
+  ],
+  "locator": null,
+  "method": "solved from four photographs together (solves/outside.json); the held-back photo differs by 0.4 m (median); roof from the section",
+  "derived_from": [],
+  "note": ""
+}

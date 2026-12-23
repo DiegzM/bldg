@@ -1,0 +1,85 @@
+{
+  "id": "columns_west",
+  "name": "West columns",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          1.023,
+          1.023
+        ],
+        "scale": 1.02
+      },
+      {
+        "at": [
+          1.023,
+          4.709
+        ]
+      },
+      {
+        "at": [
+          1.023,
+          9.0032
+        ]
+      },
+      {
+        "at": [
+          1.023,
+          13.2974
+        ]
+      },
+      {
+        "at": [
+          1.023,
+          17.5916
+        ]
+      },
+      {
+        "at": [
+          1.023,
+          21.8858
+        ]
+      },
+      {
+        "at": [
+          1.023,
+          26.18
+        ]
+      },
+      {
+        "at": [
+          1.023,
+          29.866
+        ],
+        "scale": 1.02
+      }
+    ],
+    "height": 10.44,
+    "lower": 1.905,
+    "upper": 1.487,
+    "echinus": 0.513,
+    "abacus": 0.35,
+    "abacus_width": 2.06,
+    "base": 1.885
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-columns",
+    "c-colonnade",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

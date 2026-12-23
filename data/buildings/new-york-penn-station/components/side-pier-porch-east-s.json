@@ -1,0 +1,42 @@
+{
+  "id": "side-pier-porch-east-s",
+  "name": "Wall beside the porch, south",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      6.3,
+      0
+    ],
+    "openings": [],
+    "z0": -3.55,
+    "z1": 11.545,
+    "t": 1.3
+  },
+  "position": [
+    128.4,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sides",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

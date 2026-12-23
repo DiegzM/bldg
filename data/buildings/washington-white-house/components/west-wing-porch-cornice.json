@@ -1,0 +1,43 @@
+{
+ "id": "west-wing-porch-cornice",
+ "name": "West Wing north porch, entablature",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    -61.8,
+    5.41
+   ],
+   [
+    -61.8,
+    10.0
+   ],
+   [
+    -74.6,
+    10.0
+   ],
+   [
+    -74.6,
+    5.41
+   ]
+  ],
+  "z": 4.6,
+  "height": 0.75,
+  "depth": 0.42,
+  "back": 0.2
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1970,
+ "valid_to": null,
+ "claims": [
+  "c-west-wing-porch",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

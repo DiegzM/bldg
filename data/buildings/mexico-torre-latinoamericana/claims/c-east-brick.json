@@ -1,0 +1,15 @@
+{
+  "id": "c-east-brick",
+  "attribute": "east_wall.finish",
+  "value": "brick",
+  "level": "documented",
+  "valid_from": 1953,
+  "valid_to": null,
+  "sources": [
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

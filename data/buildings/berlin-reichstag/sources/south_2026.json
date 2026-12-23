@@ -1,0 +1,23 @@
+{
+  "id": "south_2026",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude,_Blick_von_der_Eberstra%C3%9Fe_(1).jpg",
+  "title": "Reichstag building seen from Ebertstraße, 22 March 2026",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South-east tower, dome behind; the building's present state.",
+  "date": "2026-03-22",
+  "date_basis": "EXIF",
+  "author": "Aagnverglaser",
+  "view": {
+    "lat": 52.5166,
+    "lon": 13.3773,
+    "heading_deg": 345,
+    "shows": "south-east tower and dome",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "5bd066fd4981fb5841e5328dfedcc59163e40919c9c315822789fbeeb89c4798",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

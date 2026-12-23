@@ -1,0 +1,39 @@
+{
+  "id": "old-south-lantern-1901",
+  "name": "Lantern on the dome of the south (old House) wing",
+  "generator": "uscap_drum",
+  "params": {
+    "n": 12,
+    "r": 3.3,
+    "z0": 25.4,
+    "z1": 28.75,
+    "t": 0.3,
+    "opening": {
+      "w": 1.0,
+      "sill": 26.35,
+      "head": 28.3
+    },
+    "back": false,
+    "case": 0,
+    "lit": false,
+    "deep": 0.12,
+    "panes": [
+      2,
+      3
+    ]
+  },
+  "position": [
+    0,
+    -38.6,
+    -1.9
+  ],
+  "valid_from": 1901,
+  "claims": [
+    "c-small-domes-1901",
+    "c-color-white"
+  ],
+  "replaces": "old-south-lantern",
+  "color": {
+    "claim": "c-color-white"
+  }
+}

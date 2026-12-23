@@ -1,0 +1,19 @@
+{
+  "id": "c-reredos",
+  "attribute": "altarpiece",
+  "value": "Gilded altarpiece about 5.5 m wide and 6.9 m high: two rows of three arched niches between twisted columns, brought from Spain and set up here in the 1920s.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "oc_catholic_retablo",
+    "habs_1b_7",
+    "habs_1b_8",
+    "serra_altar_2019",
+    "serra_nave_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The article gives 18 by 22.5 feet and 52 angels. The angels are left out, and the figures are plain shapes."
+}

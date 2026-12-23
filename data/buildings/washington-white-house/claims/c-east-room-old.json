@@ -1,0 +1,16 @@
+{
+  "id": "c-east-room-old",
+  "attribute": "east_room.before_1902",
+  "value": "unfinished until 1829; then three ceiling medallions, three chandeliers and black marble mantels, two of the east windows blocked for fireplaces; new white and gold paneling, beams and columns in 1873",
+  "valid_from": 1800,
+  "valid_to": 1902,
+  "level": "documented",
+  "sources": [
+    "latrobe_1803_plan",
+    "wiki_east_room"
+  ],
+  "locator": "plan note that the room is unfinished; sections on 1829 and 1873",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

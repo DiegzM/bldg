@@ -1,0 +1,19 @@
+{
+  "id": "c-west-wing-1934",
+  "attribute": "west_wing.third",
+  "value": "Oval Office moved to the south-east corner, a new part on the east with a colonnade, a set-back upper storey",
+  "valid_from": 1934,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_site",
+    "whha_1900s",
+    "west_wing_1984",
+    "west_wing_2007",
+    "west_wing_plan_2007"
+  ],
+  "locator": "outline; text on 1934; photos; published diagram",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

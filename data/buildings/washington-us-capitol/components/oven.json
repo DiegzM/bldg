@@ -1,0 +1,59 @@
+{
+  "id": "oven",
+  "name": "The elliptical brick hall called the Oven",
+  "generator": "uscap_oval",
+  "params": {
+    "rx": 14.3,
+    "ry": 10.65,
+    "z0": 0,
+    "z1": 6.2,
+    "t": 0.6,
+    "bays": 16,
+    "openings": {
+      "w": 1.4,
+      "sill": 1.2,
+      "head": 4.4,
+      "top": "round"
+    },
+    "skip": [
+      3,
+      11
+    ],
+    "slopes": [
+      [
+        0.25,
+        6.15
+      ],
+      [
+        -1.0,
+        8.8
+      ],
+      [
+        -4.3,
+        10.3
+      ],
+      [
+        -8.9,
+        11.1
+      ]
+    ]
+  },
+  "position": [
+    0,
+    -35.5,
+    0
+  ],
+  "valid_from": 1801,
+  "valid_to": 1804,
+  "claims": [
+    "c-oven",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

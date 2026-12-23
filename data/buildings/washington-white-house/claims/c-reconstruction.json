@@ -1,0 +1,16 @@
+{
+  "id": "c-reconstruction",
+  "attribute": "interior.rebuilt",
+  "value": "inside taken out from December 1949 and rebuilt on a steel frame, reopened March 1952; outer walls and third floor kept",
+  "valid_from": 1950,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_reconstruction",
+    "whha_changing"
+  ],
+  "locator": "dates of the works",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

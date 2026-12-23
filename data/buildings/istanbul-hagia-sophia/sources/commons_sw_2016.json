@@ -1,0 +1,44 @@
+{
+  "id": "commons_sw_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_SW_side_in_2016_1421.jpg",
+  "title": "South-west side in 2016, from the square",
+  "kind": "photo",
+  "note": "Pink render, red side wall, baptistery, tomb of Selim II in front.",
+  "date": "2016-12-11",
+  "date_basis": "EXIF date on the file page",
+  "author": "Dosseman",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "91da67c47f5391db367193dd07060997814bf0081be15034e8a5eaaa7c7836f1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0067,
+    "lon": 28.9793,
+    "heading_deg": 25,
+    "shows": "south side from the square",
+    "approximate": true,
+    "model": {
+      "at": [
+        -37.581,
+        -143.84,
+        0.743
+      ],
+      "look": [
+        -11.015,
+        -14.251,
+        24.69
+      ],
+      "fov": 55.964,
+      "size_px": [
+        1280,
+        852
+      ],
+      "residual_px": 2.6,
+      "quality": "good"
+    }
+  }
+}

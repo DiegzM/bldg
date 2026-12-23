@@ -1,0 +1,44 @@
+{
+  "id": "commons_corner_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:La_Torre_Latinoamericana_(17514023094).jpg",
+  "title": "Commons: the corner, May 2015",
+  "kind": "photo",
+  "note": "Street view of the corner with the street clock.",
+  "date": "2015-05-24",
+  "date_basis": "date taken, on the file page",
+  "author": "Erwin Verbruggen from Amsterdam, The Netherlands",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "be77329c179ac2ea2e4c8b6e846f1e0c105b0a3b81a79913a36d6b88361ce814",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434854,
+    "lon": -99.141595,
+    "heading_deg": 136,
+    "shows": "north and west fronts",
+    "approximate": true,
+    "model": {
+      "at": [
+        -101.189,
+        108.563,
+        1.6
+      ],
+      "look": [
+        9.794,
+        27.904,
+        65.623
+      ],
+      "fov": 52.113,
+      "size_px": [
+        1280,
+        1920
+      ],
+      "residual_px": 2.9,
+      "quality": "good"
+    }
+  }
+}

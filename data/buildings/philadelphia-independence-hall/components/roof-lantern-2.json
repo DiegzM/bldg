@@ -1,0 +1,28 @@
+{
+ "id": "roof-lantern-2",
+ "name": "Glazed lantern on the roof, 2",
+ "generator": "ihall_glazed_box",
+ "params": {
+  "x0": 17.5,
+  "x1": 19.9,
+  "y0": 4.2,
+  "y1": 6.6,
+  "z0": 15.0,
+  "z1": 17.6,
+  "foot": 1.1
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": 1860,
+ "claims": [
+  "c-roof-lanterns",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

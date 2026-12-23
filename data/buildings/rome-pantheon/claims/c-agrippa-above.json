@@ -1,0 +1,16 @@
+{
+  "id": "c-agrippa-above",
+  "attribute": "agrippa.superstructure",
+  "value": "cross-wide temple about 43 by 20 under one gabled roof with ten columns in front, and a round walled court behind it",
+  "level": "inferred",
+  "valid_from": -25,
+  "valid_to": 110,
+  "sources": [
+    "heene_2004",
+    "wiki_fr"
+  ],
+  "locator": null,
+  "method": "form after the sketch of Heene and the 19.82 m depth Beltrami measured; column height about 13.5 from a thickness of 1.65 and the usual ratio of 1 to 8 or so",
+  "derived_from": [],
+  "note": ""
+}

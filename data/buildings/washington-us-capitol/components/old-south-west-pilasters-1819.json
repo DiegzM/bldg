@@ -1,0 +1,52 @@
+{
+  "id": "old-south-west-pilasters-1819",
+  "name": "Pilasters on the west front of the south (old House) wing",
+  "generator": "uscap_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          -14.55
+        ],
+        "b": [
+          0,
+          14.55
+        ],
+        "at": [
+          0.8,
+          2.3,
+          7.15,
+          11.8,
+          17.3,
+          21.95,
+          26.8,
+          28.3
+        ]
+      }
+    ],
+    "z0": 7.550000000000001,
+    "z1": 17.02,
+    "width": 0.85,
+    "out": 0.22,
+    "foot": 1.15,
+    "fine": true
+  },
+  "position": [
+    -18.7,
+    -39.0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-south-wing-1807",
+    "c-color-white"
+  ],
+  "replaces": "old-south-west-pilasters",
+  "color": {
+    "claim": "c-color-white"
+  }
+}

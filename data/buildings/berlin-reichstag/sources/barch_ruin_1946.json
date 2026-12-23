@@ -1,0 +1,23 @@
+{
+  "id": "barch_ruin_1946",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-V00397,_Berlin,_zerst%C3%B6rter_Reichstag.jpg",
+  "title": "The ruin in July 1946",
+  "kind": "photo",
+  "status": "ok",
+  "note": "West front with the bare dome ribs and towers without figures.",
+  "date": "1946-07",
+  "date_basis": "caption",
+  "publisher": "Bundesarchiv",
+  "view": {
+    "lat": 52.518,
+    "lon": 13.3728,
+    "heading_deg": 75,
+    "shows": "west front",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "f42249cf7f9f0c02312cfd2d6f55cc0eca62080e29ea1ec2f350fdbc0b29b6b5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

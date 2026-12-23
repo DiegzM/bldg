@@ -1,0 +1,46 @@
+{
+  "id": "south-arcade",
+  "name": "South corridor, front",
+  "generator": "arcade",
+  "params": {
+    "piers": [
+      -1.73,
+      2.4,
+      6.37,
+      10.75,
+      14.77,
+      18.88,
+      22.97,
+      27.1,
+      31.3,
+      35.1,
+      39.75
+    ],
+    "spring": 2.6,
+    "crown": 3.68,
+    "top": 4.7,
+    "size": 0.56,
+    "roof": 2.9,
+    "roof_rise": 0.3
+  },
+  "position": [
+    -65.962,
+    51.651,
+    0
+  ],
+  "valid_from": 1801,
+  "valid_to": null,
+  "rotation_deg": -1.2,
+  "finish": {
+    "claim": "c-finish-arcade"
+  },
+  "color": {
+    "claim": "c-color-arcade"
+  },
+  "claims": [
+    "c-arcades",
+    "c-arcade-size",
+    "c-finish-arcade",
+    "c-color-arcade"
+  ]
+}

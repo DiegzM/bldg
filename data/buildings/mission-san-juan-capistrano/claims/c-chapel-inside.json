@@ -1,0 +1,17 @@
+{
+  "id": "c-chapel-inside",
+  "attribute": "interior",
+  "value": "Whitewashed adobe walls, dark beams on carved brackets, tile floor, a round-topped niche in each side wall.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_14",
+    "habs_1b_6",
+    "serra_nave_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The beams were painted green with stencils in 2014; the year of that painting is unknown, so it is drawn from 1922. Garlands and stencils on the walls are not drawn."
+}

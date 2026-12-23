@@ -1,0 +1,16 @@
+{
+  "id": "c-shaft-gone",
+  "attribute": "east_shaft.after",
+  "value": "cut down to a gray machine room on the ninth-floor terrace",
+  "level": "documented",
+  "valid_from": 2003,
+  "valid_to": null,
+  "sources": [
+    "commons_east_aerial_2016",
+    "commons_madero_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

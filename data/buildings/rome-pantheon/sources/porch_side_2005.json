@@ -1,0 +1,25 @@
+{
+  "id": "porch_side_2005",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_porch_from_side_(19674145).jpg",
+  "title": "Porch from the west, 2005",
+  "kind": "photo",
+  "note": "West side of the porch: three columns, tiled eaves, broken cornice, upper gable of the block.",
+  "date": "2005-06-11",
+  "date_basis": "date on the page",
+  "author": "Anthony Majanlahti",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "90e909e15cb431cfc312a3c50708b38427593d388cd26b1eb1873b7a1033ea9c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.899,
+    "lon": 12.4762,
+    "heading_deg": 60,
+    "shows": "west side of the porch",
+    "approximate": true
+  }
+}

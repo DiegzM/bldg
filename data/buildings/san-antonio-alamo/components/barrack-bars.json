@@ -1,0 +1,178 @@
+{
+  "id": "barrack-bars",
+  "name": "Wooden window bars",
+  "generator": "ala_sashes",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          58.25
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "t": 0.95,
+        "openings": [
+          {
+            "at": 8.965,
+            "w": 1.83,
+            "sill": 1.05,
+            "head": 2.4,
+            "top": "flat",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 6
+          },
+          {
+            "at": 20.805,
+            "w": 1.85,
+            "sill": 1.05,
+            "head": 2.4,
+            "top": "flat",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 6
+          },
+          {
+            "at": 28.995,
+            "w": 1.21,
+            "sill": 1.05,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 4
+          },
+          {
+            "at": 36.06,
+            "w": 2.14,
+            "sill": 1.05,
+            "head": 2.4,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 7
+          },
+          {
+            "at": 41.475,
+            "w": 1.17,
+            "sill": 1.05,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 4
+          },
+          {
+            "at": 44.685,
+            "w": 2.13,
+            "sill": 1.05,
+            "head": 2.4,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 7
+          },
+          {
+            "at": 47.785,
+            "w": 1.15,
+            "sill": 1.05,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 4
+          },
+          {
+            "at": 53.695,
+            "w": 2.13,
+            "sill": 1.05,
+            "head": 2.4,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 7
+          }
+        ]
+      },
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          6.07,
+          0
+        ],
+        "t": 1.11,
+        "openings": [
+          {
+            "at": 2.04,
+            "w": 1.18,
+            "sill": 1.05,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "a": [
+          6.07,
+          58.25
+        ],
+        "b": [
+          0.94,
+          58.25
+        ],
+        "t": 0.86,
+        "openings": [
+          {
+            "at": 2.97,
+            "w": 1.2,
+            "sill": 1.05,
+            "head": 1.95,
+            "top": "arch",
+            "rise": 0.42,
+            "fill": "bars",
+            "set": 0.35,
+            "count": 4
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1913,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-convento-plan",
+    "finish-wood",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

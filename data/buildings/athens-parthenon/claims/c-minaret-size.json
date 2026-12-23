@@ -1,0 +1,15 @@
+{
+  "id": "c-minaret-size",
+  "attribute": "minaret.size_m",
+  "value": "shaft about 1.9 thick with one balcony about 27 and top about 39 above the top step",
+  "level": "inferred",
+  "valid_from": 1458,
+  "valid_to": 1687,
+  "sources": [
+    "view_1670"
+  ],
+  "locator": null,
+  "method": "scaled against the west front in the drawing, to about 5 m",
+  "derived_from": [],
+  "note": ""
+}

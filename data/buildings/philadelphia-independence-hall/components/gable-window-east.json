@@ -1,0 +1,45 @@
+{
+ "id": "gable-window-east",
+ "name": "Round gable window, east",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   32.576,
+   0
+  ],
+  "b": [
+   32.576,
+   13.564
+  ],
+  "openings": [
+   {
+    "at": 6.75,
+    "w": 1.0,
+    "sill": 13.28,
+    "head": 14.28,
+    "top": "full",
+    "panes": [
+     4,
+     10
+    ]
+   }
+  ],
+  "deep": 0.12,
+  "frame": 0.06,
+  "bar": 0.03
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-gable-windows",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

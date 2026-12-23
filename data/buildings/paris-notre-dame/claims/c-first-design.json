@@ -1,0 +1,15 @@
+{
+  "id": "c-first-design",
+  "attribute": "high_walls.first_design",
+  "value": "small high windows with a round opening below them into the gallery roof, four levels in all",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": 1245,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": null,
+  "method": "the text gives the enlargement of the windows about 1230; the shape follows the bays Viollet-le-Duc put back beside the crossing",
+  "derived_from": [],
+  "note": ""
+}

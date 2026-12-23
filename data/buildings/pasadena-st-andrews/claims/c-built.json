@@ -2,16 +2,17 @@
   "id": "c-built",
   "attribute": "built",
   "value": "1927-1928",
+  "level": "bracketed",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "bracketed",
   "sources": [
     "post_1927",
     "wikipedia",
-    "parish_history"
+    "parish_history",
+    "katney_1928"
   ],
   "locator": "1927 article: foundations being poured; first Mass in May 1928",
   "method": null,
   "derived_from": [],
-  "note": "The cornerstone says 1927. The model starts in 1928, when the church opened"
+  "note": "The cornerstone says 1927. The model shows the church from 1928, when it opened with the inside unfinished"
 }

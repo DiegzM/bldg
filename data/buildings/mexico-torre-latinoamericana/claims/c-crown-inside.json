@@ -1,0 +1,16 @@
+{
+  "id": "c-crown-inside",
+  "attribute": "crown.core",
+  "value": "two elevators and a stair to the top floors",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "scielo_2011",
+    "commons_elevator_2009"
+  ],
+  "locator": null,
+  "method": "an elevator from 37 to 42 is recorded; its place is guessed",
+  "derived_from": [],
+  "note": ""
+}

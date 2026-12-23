@@ -1,0 +1,17 @@
+{
+  "id": "c-clock-case",
+  "attribute": "clock.west_case",
+  "value": "tall case clock with a dial in a carved hood on a rusticated stone shaft, rebuilt 1973",
+  "valid_from": 1973,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_19",
+    "stretch_wiki",
+    "ushistory_birch22"
+  ],
+  "locator": "west elevation; replica of summer 1973",
+  "method": null,
+  "derived_from": [],
+  "note": "HABS dates the restoration 1971; the clock itself went up in 1973."
+}

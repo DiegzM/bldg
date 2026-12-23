@@ -1,0 +1,17 @@
+{
+  "id": "c-front-closed",
+  "attribute": "front.closed",
+  "value": "the court arches east of the Palmas door closed with plain walls",
+  "valid_from": 1700,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "chapter_court",
+    "roof_e",
+    "roof_a"
+  ],
+  "locator": null,
+  "method": "the chapter says the open front began to be closed when chapels were built after the conquest; photos show it closed; the year 1700 is a guess",
+  "derived_from": [],
+  "note": ""
+}

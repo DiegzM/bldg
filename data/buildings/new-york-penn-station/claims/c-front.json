@@ -1,0 +1,17 @@
+{
+  "id": "c-front",
+  "attribute": "front.heights",
+  "value": "cornice 14.2, parapet 16.6, attic 18.6, middle pavilion 22.2 m above the sidewalk",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_front_detail",
+    "mono_elev",
+    "asce_steel"
+  ],
+  "locator": "plates 309 and 301; ASCE p. 188 (76 ft at the pavilions, 66 ft elsewhere, above the curb)",
+  "method": "Scaled from the drawings; agrees with the written heights within 1 m, since the curb lies lower",
+  "derived_from": [],
+  "note": ""
+}

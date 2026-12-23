@@ -1,0 +1,33 @@
+{
+ "id": "tower-flagpole-1996-nw",
+ "name": "Flagpole, north-west",
+ "generator": "brt_poles",
+ "params": {
+  "items": [
+   [
+    0,
+    0,
+    39.85,
+    53.0
+   ]
+  ]
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1996,
+ "valid_to": null,
+ "claims": [
+  "c-tower-crowns",
+  "c-wrapped-1995",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

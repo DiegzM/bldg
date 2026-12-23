@@ -1,0 +1,29 @@
+{
+  "id": "merlons-q2-4",
+  "name": "Battlements, south wall of 833",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 1.0
+  },
+  "position": [
+    26.775,
+    -67.6,
+    10.24
+  ],
+  "valid_from": 833,
+  "valid_to": 962,
+  "claims": [
+    "c-years-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

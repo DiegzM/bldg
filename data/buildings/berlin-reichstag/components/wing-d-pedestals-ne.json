@@ -1,0 +1,65 @@
+{
+ "id": "wing-d-pedestals-ne",
+ "name": "Pedestals of the order, north-east",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    21.55,
+    -0.36,
+    5.705,
+    23.65,
+    0.91,
+    7.79
+   ],
+   [
+    15.55,
+    -0.36,
+    5.705,
+    17.65,
+    0.91,
+    7.79
+   ],
+   [
+    9.55,
+    -0.36,
+    5.705,
+    11.65,
+    0.91,
+    7.79
+   ],
+   [
+    3.65,
+    -0.36,
+    5.705,
+    5.75,
+    0.91,
+    7.79
+   ]
+  ],
+  "under": false
+ },
+ "position": [
+  -19.4,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-order",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ambo",
+  "name": "Great pulpit",
+  "generator": "hsoph_ambo",
+  "params": {
+    "x": 9.5,
+    "radius": 2.1,
+    "height": 2.8,
+    "stair": 3.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 562,
+  "valid_to": 1453,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-church-fittings",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

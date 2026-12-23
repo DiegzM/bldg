@@ -1,0 +1,17 @@
+{
+  "id": "c-waiting-room",
+  "attribute": "waiting_room.plan",
+  "value": "99 m long between the end walls, eight great columns, three bays",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "mono_section",
+    "asce_steel"
+  ],
+  "locator": "plates 300, 302; ASCE p. 194",
+  "method": "Column centers from the plan and the written spacings of the section",
+  "derived_from": [],
+  "note": ""
+}

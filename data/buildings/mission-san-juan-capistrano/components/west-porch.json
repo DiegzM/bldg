@@ -1,0 +1,31 @@
+{
+  "id": "west-porch",
+  "name": "West wing corridor",
+  "generator": "post_porch",
+  "params": {
+    "length": 61.2,
+    "depth": 3.0,
+    "height": 3.35,
+    "rise": 0.45,
+    "posts": 17
+  },
+  "position": [
+    -88.18,
+    60.65,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "rotation_deg": 90.94,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-west-now",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

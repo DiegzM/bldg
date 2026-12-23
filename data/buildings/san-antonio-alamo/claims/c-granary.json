@@ -1,0 +1,16 @@
+{
+  "id": "c-granary",
+  "attribute": "granary.built",
+  "value": "stone hall at the north end, built by 1745, a church for a time and then the granary",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "northwall_report",
+    "habs_record"
+  ],
+  "locator": "inventory of 1793: 30 x 5 varas, 7 varas high",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

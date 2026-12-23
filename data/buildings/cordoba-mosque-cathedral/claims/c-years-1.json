@@ -1,0 +1,16 @@
+{
+  "id": "c-years-1",
+  "attribute": "mosque.first_hall_built",
+  "value": "first mosque, eleven aisles by twelve bays, built 785 to 788 under Abd al-Rahman I",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "wikipedia_es"
+  ],
+  "locator": "history section",
+  "method": null,
+  "derived_from": [],
+  "note": "Texts give 785-786 for the start and 786-788 for the end."
+}

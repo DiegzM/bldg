@@ -1,0 +1,45 @@
+{
+  "id": "macpherson",
+  "url": "https://commons.wikimedia.org/wiki/File:MacPherson,_Robert_-_Das_Pantheon_in_Rom_(Zeno_Fotografie).jpg",
+  "title": "Robert MacPherson: front with the bell towers",
+  "kind": "photo",
+  "note": "Front from the north-west in morning shade, before 1883.",
+  "date": "1850/1872",
+  "date_basis": "the towers stand; MacPherson died in 1872",
+  "author": "Robert MacPherson",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "fb61916a85a4d7980d167598a69f09aa3c53e05f2c62af3c3e4dcf7a7f3accce",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89945,
+    "lon": 12.4765,
+    "heading_deg": 162,
+    "shows": "front and west side with both towers",
+    "approximate": true,
+    "model": {
+      "at": [
+        -10.194,
+        107.237,
+        1.053
+      ],
+      "look": [
+        3.702,
+        34.728,
+        17.881
+      ],
+      "fov": 36.755,
+      "roll_deg": 1.228,
+      "size_px": [
+        1280,
+        1023
+      ],
+      "residual_px": 7.5,
+      "quality": "rough"
+    }
+  }
+}

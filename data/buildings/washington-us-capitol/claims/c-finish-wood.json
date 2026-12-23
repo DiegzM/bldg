@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-wood",
+  "attribute": "finish.boards",
+  "value": "plain-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_02",
+    "brown_latrobe"
+  ],
+  "locator": null,
+  "method": "Rough boards.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,38 @@
+{
+  "id": "h3-ceiling",
+  "name": "Lattice ceiling",
+  "generator": "ndj_ceiling",
+  "params": {
+    "x0": -21.6,
+    "y0": -18.33,
+    "x1": 21.6,
+    "y1": 18.33,
+    "z": 30.0,
+    "cell": 2.88,
+    "fine": 0.48,
+    "bar": [
+      0.26,
+      0.3
+    ],
+    "tone": "#c9c8c0"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-ceiling-3",
+    "c-color-plaster",
+    "c-finish-wood",
+    "c-color-red-inside"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-red-inside"
+  }
+}

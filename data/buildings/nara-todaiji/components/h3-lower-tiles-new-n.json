@@ -1,0 +1,71 @@
+{
+  "id": "h3-lower-tiles-new-n",
+  "name": "Lower roof, back",
+  "generator": "ndj_tiles",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        37.31,
+        34.04
+      ],
+      "top": [
+        21.85,
+        18.58
+      ],
+      "z": [
+        15.8,
+        22.8
+      ],
+      "sag": 0.25,
+      "corner": [
+        1.3,
+        13,
+        2.2
+      ],
+      "out": 0.6,
+      "gap": [
+        -5.0,
+        5.0
+      ],
+      "kara": {
+        "at": 0,
+        "w": 17.5,
+        "z": 19.5,
+        "rise": 3.8,
+        "flat": 0.8,
+        "full": 1.3
+      }
+    },
+    "sides": "N",
+    "rows": 8,
+    "spacing": 0.58,
+    "course": 0.45,
+    "cols": 28,
+    "thick": 0.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1913,
+  "valid_to": null,
+  "claims": [
+    "c-roof-3",
+    "c-eaves-3",
+    "c-levels-3",
+    "c-finish-tiles",
+    "c-color-tiles"
+  ],
+  "replaces": "h3-lower-tiles-old-n",
+  "finish": {
+    "claim": "c-finish-tiles"
+  },
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

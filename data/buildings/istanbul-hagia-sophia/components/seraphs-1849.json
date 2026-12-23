@@ -1,0 +1,47 @@
+{
+  "id": "seraphs-1849",
+  "name": "Winged angels",
+  "generator": "hsoph_seraphs",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "z": 36.0,
+    "corners": [
+      135,
+      225,
+      315
+    ],
+    "faces": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-mosaic"
+  },
+  "claims": [
+    "c-seraphs",
+    "c-fossati",
+    "c-fin-mosaic"
+  ]
+}

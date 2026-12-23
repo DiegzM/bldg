@@ -1,0 +1,15 @@
+{
+  "id": "c-windows-gate",
+  "attribute": "gatehouse.windows",
+  "value": "paired round-arched windows with white dressings, small ones below",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "loc_photochrom"
+  ],
+  "locator": "gate front",
+  "method": "Read off the fitted photograph.",
+  "derived_from": [],
+  "note": ""
+}

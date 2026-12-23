@@ -1,0 +1,17 @@
+{
+  "id": "c-south-portico-size",
+  "attribute": "portico.south",
+  "value": "half-round, six Ionic columns on a circle of 8.85 m radius, over a rusticated arcade, with two curved stairs",
+  "valid_from": 1824,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_first_plan",
+    "habs_south_east",
+    "habs_south_portico"
+  ],
+  "locator": "plan; radius from a circle through the column centers",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

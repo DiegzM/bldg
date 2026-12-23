@@ -1,0 +1,80 @@
+{
+  "id": "h1-raised-brackets",
+  "name": "Three-step brackets, raised roof",
+  "generator": "ndj_brackets",
+  "params": {
+    "z": 17.181,
+    "tiers": 3,
+    "step": 1.15,
+    "rise": 0.92,
+    "arm": [
+      0.34,
+      0.5
+    ],
+    "block": [
+      0.62,
+      0.36
+    ],
+    "root": 0.0,
+    "start": 0.5,
+    "cross": 2.8,
+    "every": 1,
+    "big": 1.15,
+    "sets": [
+      [
+        -29.4,
+        -25.24,
+        270
+      ],
+      [
+        -21.68,
+        -25.24,
+        270
+      ],
+      [
+        -13.07,
+        -25.24,
+        270
+      ],
+      [
+        -4.455,
+        -25.24,
+        270
+      ],
+      [
+        4.455,
+        -25.24,
+        270
+      ],
+      [
+        13.07,
+        -25.24,
+        270
+      ],
+      [
+        21.68,
+        -25.24,
+        270
+      ],
+      [
+        29.4,
+        -25.24,
+        270
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-color-vermilion"
+  ],
+  "color": {
+    "claim": "c-color-vermilion"
+  }
+}

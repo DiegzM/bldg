@@ -1,0 +1,16 @@
+{
+  "id": "c-floor-level",
+  "attribute": "floor.height_m",
+  "value": 1.3,
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "wiki_it",
+    "wiki_fr"
+  ],
+  "locator": "Il pronao; Le pronaos",
+  "method": null,
+  "derived_from": [],
+  "note": "1.32 m in one article, 1.30 m in the other"
+}

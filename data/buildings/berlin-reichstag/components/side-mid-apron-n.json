@@ -1,0 +1,40 @@
+{
+ "id": "side-mid-apron-n",
+ "name": "Stone apron under the great arch, north",
+ "generator": "brt_boxes",
+ "params": {
+  "items": [
+   [
+    25.01,
+    -0.55,
+    5.71,
+    28.19,
+    0.4,
+    8.195
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1888,
+ "valid_to": 1961,
+ "claims": [
+  "c-south-front",
+  "c-built",
+  "c-rebuilt-1960s",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

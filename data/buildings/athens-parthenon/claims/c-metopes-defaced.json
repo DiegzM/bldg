@@ -1,0 +1,16 @@
+{
+  "id": "c-metopes-defaced",
+  "attribute": "metopes.defaced",
+  "value": "east, west and most north panels hacked smooth in the church era; the south side spared",
+  "level": "documented",
+  "valid_from": 590,
+  "valid_to": null,
+  "sources": [
+    "wp_metopes",
+    "wp_church"
+  ],
+  "locator": "date uncertain",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

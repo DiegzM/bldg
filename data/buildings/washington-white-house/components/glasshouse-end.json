@@ -1,0 +1,56 @@
+{
+ "id": "glasshouse-end",
+ "name": "Glasshouse, half-round end",
+ "generator": "wh_shell",
+ "params": {
+  "center": [
+   -33.5,
+   -5.5
+  ],
+  "rx": 3.4,
+  "ry": 3.45,
+  "rings": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1.5
+   ],
+   [
+    0.93,
+    2.35
+   ],
+   [
+    0.75,
+    3.1
+   ],
+   [
+    0.42,
+    3.62
+   ],
+   [
+    0.05,
+    3.8
+   ]
+  ],
+  "turn0": -90,
+  "turn1": 90,
+  "sides": 10
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1880,
+ "valid_to": 1902,
+ "claims": [
+  "c-glasshouses",
+  "c-color-glasshouse"
+ ],
+ "color": {
+  "claim": "c-color-glasshouse"
+ }
+}

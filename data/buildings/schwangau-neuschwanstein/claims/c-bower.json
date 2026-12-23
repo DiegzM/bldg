@@ -1,0 +1,16 @@
+{
+  "id": "c-bower",
+  "attribute": "bower.size",
+  "value": "24 by 14 m, ridge 16.9 m above the upper court, polygonal bay to the gorge",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "lod2_2026",
+    "plan_gesamt"
+  ],
+  "locator": null,
+  "method": "Roof edges and corners taken from the laser roofs of the survey model; heights it leaves out solved from four photographs together (solves/outside.json).",
+  "derived_from": [],
+  "note": ""
+}

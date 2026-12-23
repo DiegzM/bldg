@@ -1,0 +1,44 @@
+{
+  "id": "west_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:%2772_Hours_before_the_2013_U.S._Presidential_Inauguration%27_--_West_Front_U.S._Capitol_Washington_(DC)_Noon_January_18,_2013_(8393764798).jpg",
+  "title": "West front 2013: middle part",
+  "kind": "photo",
+  "note": "West portico with flags, court between the stairs, small lanterns",
+  "date": "2013-01-18",
+  "date_basis": "page data",
+  "author": "Ron Cogswell",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "04633a369177e0d12dbb64a87140368acf037efe6c48e1d369c620fb4687f79b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889812,
+    "lon": -77.012062,
+    "heading_deg": 90,
+    "shows": "west center",
+    "approximate": true,
+    "model": {
+      "at": [
+        -328.766,
+        -24.35,
+        -23.5
+      ],
+      "look": [
+        -40.304,
+        -1.896,
+        9.389
+      ],
+      "fov": 11.284,
+      "size_px": [
+        1280,
+        872
+      ],
+      "residual_px": 4.3,
+      "quality": "good"
+    }
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "id": "athens-parthenon",
+  "name": "Parthenon",
+  "address": "Acropolis, Athens",
+  "type": "temple",
+  "place": {
+    "city": "Athens",
+    "region": "Attica",
+    "country": "GR"
+  },
+  "summary": "The great marble temple of Athena on the Acropolis, built 447-432 BC. It later served as a church and a mosque, was blown apart in 1687, and has been put back together piece by piece since the 1840s.",
+  "status_today": "stands",
+  "location": {
+    "lat": 37.971297,
+    "lon": 23.726272,
+    "bearing_deg": 347.0,
+    "accuracy_m": 2,
+    "origin": "the south-west corner of the top step (stylobate): model (0, 0, 0)",
+    "basis": "The four-cornered OpenStreetMap outline (way 910010406) measures 72.68 x 33.78 m; the lowest step drawn from Penrose's survey is 72.58 x 33.93 m, so the outline is that step. The two were laid center on center; the long side runs toward bearing 77.06. Checked again on satellite imagery: the plateau stands about 8 m off there, temple and citadel walls together, while the theater at the foot of the hill fits; that is the lean of the picture on high ground, not an error of the pin.",
+    "sources": [
+      "osm_parthenon",
+      "penrose_pl3"
+    ],
+    "elevation": {
+      "height_m": 155.33,
+      "datum": "sea level of the 1906 survey plan (Piraeus)",
+      "accuracy_m": 0.5,
+      "level": "documented",
+      "basis": "The survey plan of the great dig writes 157.20 to 157.24 m on the corners of the top step, which lies at z 1.885 in the model; the two steps below give the same within 0.02 m. The 30 m world terrain models reach 156 m here, which agrees within their error.",
+      "sources": [
+        "kawerau_plan"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Older Parthenon",
+      "address": "same podium, Acropolis, Athens",
+      "why": "the unfinished marble temple burnt in 480 BC; it stood on the same podium and is shown here only for the years before 447 BC"
+    },
+    {
+      "name": "Old Temple of Athena",
+      "address": "Acropolis, just north of the Parthenon",
+      "why": "the 6th-century BC temple whose footings lie between the Parthenon and the Erechtheion"
+    },
+    {
+      "name": "Temple of Hephaestus (Theseion)",
+      "address": "Agora, Athens",
+      "why": "the smaller, better kept Doric temple below the hill, with 6 x 13 columns"
+    },
+    {
+      "name": "Parthenon, Nashville",
+      "address": "Centennial Park, Nashville, Tennessee",
+      "why": "a full-size concrete copy; many photos of a complete Parthenon show it"
+    }
+  ],
+  "orientation": "the front faces east (bearing 77). Model axes: +X runs east along the length, +Y to the north side; the origin is the south-west corner of the top step; height 0 is the ground at the west front, the top step is at 1.885",
+  "notes": "Heights are counted from the ground at the west front. The podium shows more courses on the south and west, where the rock falls away. Fallen blocks are drawn only as a plausible scatter for 1687-1844; the many loose blocks round the temple in later photos are left out. All sculpture is plain stand-ins.",
+  "open_questions": [
+    "When did the great fire happen, and when was the inner building roofed again? Drawn as 267 and 360; the texts give a range from the 3rd to the 5th century.",
+    "How large was the small mosque inside the ruin? Known only from drawings that disagree by 1 to 2 m; drawn 11 x 15.8 m. A dig plan or a measured plan before 1843 would settle it.",
+    "How high were the bell tower and the minaret? Only one small drawing of 1670 shows the minaret; both heights are scaled from it.",
+    "How many windows did the church have, and where? The texts say they cut through the carved frieze; four on each side is a guess.",
+    "What did the inside look like as a church and a mosque? No picture is known; fittings follow the texts and are plain.",
+    "How were the ceilings and the light of the east room arranged in antiquity? Drawn as a closed wooden ceiling; two windows in the east wall, argued for since the 1980s, are not drawn because no source opened here documents them.",
+    "How bright were the painted parts? Blue triglyphs and red grounds are recorded, the exact tones are a guess.",
+    "How far had the older temple risen in 480 BC? Drawn as steps and two or three drums on each column place.",
+    "How much of the side walls has been rebuilt since 2010? No open photo shows the inside after 2021.",
+    "Exact heights of the 4th and 5th east porch columns since 2004: read from one distant photo."
+  ],
+  "searched": [
+    {
+      "where": "Heidelberg University Library, Internet Archive",
+      "query": "Penrose, Principles of Athenian Architecture",
+      "result": "edition of 1888 with plan, sections and written sizes; base for almost all sizes",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Internet Archive",
+      "query": "D'Ooge, The Acropolis of Athens",
+      "result": "history of the temple, church and mosque",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons, Strasbourg University set",
+      "query": "Parthenon",
+      "result": "seven photos of 1858-1895 from the corners and inside",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Inside the Parthenon",
+      "result": "views of 1819, 1820, 1838, about 1860, 1935, 1967, 2013 and 2021",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Parthenon by side and by year",
+      "result": "photos of 1923, 1935, 1976, 1978 and 2019-2025",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Parthenon aerial, drone",
+      "result": "no usable picture from the air; one view from Mount Lycabettus",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Ottoman mosque in the Parthenon",
+      "result": "drawings of 1751, 1819-1838; no plan",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "ysma.gr (Acropolis Restoration Service)",
+      "query": "Parthenon restoration programmes",
+      "result": "the site refuses automated access; an official leaflet was read instead",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikipedia in English",
+      "query": "Parthenon, Older Parthenon, metopes, frieze, pediments, Athena Parthenos, church, mosque, Elgin, Balanos",
+      "result": "dates, counts of sculpture and references",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "OpenStreetMap",
+      "query": "way 910010406",
+      "result": "outline of the lowest step, used for the location",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "the web",
+      "query": "inside views before 1800",
+      "result": "none except plans; the church and mosque interiors were never drawn in a source found here",
+      "date": "2026-12-22"
+    }
+  ],
+  "tags": [
+    "temple",
+    "doric",
+    "classical",
+    "athena",
+    "church",
+    "mosque",
+    "ruin",
+    "museum",
+    "marble",
+    "acropolis",
+    "iktinos",
+    "kallikrates",
+    "phidias"
+  ],
+  "also_called": [
+    "Temple of Athena Parthenos",
+    "Hekatompedos",
+    "Panagia Atheniotissa",
+    "Παρθενώνας"
+  ],
+  "seen_from": "north-west",
+  "interior": {
+    "eye": [
+      54,
+      15.44,
+      4.2
+    ],
+    "target": [
+      37,
+      15.44,
+      7
+    ],
+    "walk": [
+      [
+        31.6,
+        10.7
+      ],
+      [
+        56.2,
+        20.2
+      ]
+    ],
+    "ceiling": 14.3,
+    "roofless": [
+      {
+        "valid_from": -488,
+        "valid_to": -438,
+        "claim": "c-built"
+      },
+      {
+        "valid_from": 267,
+        "valid_to": 360,
+        "claim": "c-roofless"
+      },
+      {
+        "valid_from": 1687,
+        "valid_to": 2100,
+        "claim": "c-roofless"
+      }
+    ]
+  },
+  "history": [
+    {
+      "year": -490,
+      "text": "After Marathon the Athenians start a marble temple on a tall limestone podium.",
+      "sources": [
+        "wp_older"
+      ]
+    },
+    {
+      "year": -480,
+      "text": "The Persians burn the unfinished temple.",
+      "sources": [
+        "wp_older"
+      ]
+    },
+    {
+      "year": -447,
+      "text": "Work starts on the Parthenon under Iktinos and Kallikrates, with Phidias over the sculpture.",
+      "sources": [
+        "wp_parthenon"
+      ]
+    },
+    {
+      "year": -438,
+      "text": "The gold and ivory Athena is dedicated.",
+      "sources": [
+        "wp_athena"
+      ]
+    },
+    {
+      "year": -432,
+      "text": "The last pediment figures are finished.",
+      "sources": [
+        "wp_parthenon"
+      ]
+    },
+    {
+      "year": 267,
+      "text": "About this time a great fire destroys the roof and the inside; the exact year is not known.",
+      "sources": [
+        "ysma_leaflet"
+      ]
+    },
+    {
+      "year": 590,
+      "text": "By about this time the temple is a church, entered from the west, with an apse in the old front.",
+      "sources": [
+        "wp_church"
+      ]
+    },
+    {
+      "year": 1206,
+      "text": "It becomes the Latin cathedral of Athens.",
+      "sources": [
+        "wp_church"
+      ]
+    },
+    {
+      "year": 1458,
+      "text": "The Ottomans take Athens; soon after, the church becomes a mosque.",
+      "sources": [
+        "wp_parthenon"
+      ]
+    },
+    {
+      "year": 1687,
+      "text": "A Venetian shell sets off the gunpowder stored inside; the middle of the building is blown out.",
+      "sources": [
+        "ysma_leaflet"
+      ]
+    },
+    {
+      "year": 1801,
+      "text": "Lord Elgin's agents start removing sculpture.",
+      "sources": [
+        "wp_elgin"
+      ]
+    },
+    {
+      "year": 1842,
+      "text": "Clearing and first repairs; the small mosque is taken down about now.",
+      "sources": [
+        "dooge_1909"
+      ]
+    },
+    {
+      "year": 1898,
+      "text": "Nikolaos Balanos begins repairs after the earthquake of 1894.",
+      "sources": [
+        "wp_balanos"
+      ]
+    },
+    {
+      "year": 1933,
+      "text": "The north colonnade stands again.",
+      "sources": [
+        "mallouchou"
+      ]
+    },
+    {
+      "year": 1983,
+      "text": "The present restoration begins, taking out rusting iron clamps.",
+      "sources": [
+        "ysma_leaflet"
+      ]
+    },
+    {
+      "year": 2010,
+      "text": "The north colonnade is finished again with new marble pieces.",
+      "sources": [
+        "ysma_leaflet"
+      ]
+    }
+  ],
+  "ground": [
+    {
+      "outline": [
+        [
+          -100,
+          80
+        ],
+        [
+          -98,
+          100
+        ],
+        [
+          -62,
+          106
+        ],
+        [
+          -35,
+          108
+        ],
+        [
+          -33,
+          117
+        ],
+        [
+          0,
+          111
+        ],
+        [
+          34,
+          109
+        ],
+        [
+          42,
+          98
+        ],
+        [
+          62,
+          98
+        ],
+        [
+          80,
+          94
+        ],
+        [
+          87,
+          81
+        ],
+        [
+          100,
+          67
+        ],
+        [
+          124,
+          59
+        ],
+        [
+          127,
+          51
+        ],
+        [
+          136,
+          41
+        ],
+        [
+          152,
+          34
+        ],
+        [
+          166,
+          28
+        ],
+        [
+          166,
+          0
+        ],
+        [
+          177,
+          -42
+        ],
+        [
+          160,
+          -42
+        ],
+        [
+          100,
+          -37
+        ],
+        [
+          40,
+          -30
+        ],
+        [
+          16,
+          -27
+        ],
+        [
+          0,
+          -20
+        ],
+        [
+          -20,
+          -8
+        ],
+        [
+          -60,
+          15
+        ],
+        [
+          -100,
+          40
+        ],
+        [
+          -119,
+          48
+        ],
+        [
+          -116,
+          57
+        ]
+      ],
+      "points": [
+        [
+          72.3,
+          34,
+          0.05
+        ],
+        [
+          31.3,
+          34,
+          -0.13
+        ],
+        [
+          10,
+          35,
+          -1.2
+        ],
+        [
+          -3,
+          34,
+          -2.0
+        ],
+        [
+          -3.5,
+          17,
+          -0.4
+        ],
+        [
+          -10,
+          12,
+          -1.65
+        ],
+        [
+          -11.5,
+          34,
+          -2.1
+        ],
+        [
+          76.5,
+          15,
+          -2.5
+        ],
+        [
+          -16,
+          23,
+          -3.77
+        ],
+        [
+          -16,
+          12,
+          -4.0
+        ],
+        [
+          -33,
+          47,
+          -4.7
+        ],
+        [
+          -35,
+          34,
+          -3.95
+        ],
+        [
+          -34,
+          20,
+          -4.6
+        ],
+        [
+          -4,
+          -4,
+          -1.7
+        ],
+        [
+          35,
+          -5,
+          -1.9
+        ],
+        [
+          76,
+          -5,
+          -2.6
+        ],
+        [
+          31.5,
+          -12,
+          -3.0
+        ],
+        [
+          35.6,
+          -23.7,
+          -3.8
+        ],
+        [
+          -10,
+          -8,
+          -4.0
+        ],
+        [
+          95,
+          45,
+          -0.6
+        ],
+        [
+          125,
+          45,
+          -2.5
+        ],
+        [
+          160,
+          25,
+          -3.8
+        ],
+        [
+          165,
+          -5,
+          -5
+        ],
+        [
+          110,
+          5,
+          -3.5
+        ],
+        [
+          150,
+          -35,
+          -5.5
+        ],
+        [
+          95,
+          -30,
+          -4.8
+        ],
+        [
+          60,
+          62,
+          -2
+        ],
+        [
+          60,
+          92,
+          -6
+        ],
+        [
+          30,
+          60,
+          -3
+        ],
+        [
+          25,
+          100,
+          -6.8
+        ],
+        [
+          -20,
+          110,
+          -8.5
+        ],
+        [
+          -60,
+          100,
+          -10
+        ],
+        [
+          -60,
+          60,
+          -7
+        ],
+        [
+          -90,
+          75,
+          -11
+        ],
+        [
+          -112,
+          52,
+          -13
+        ],
+        [
+          -60,
+          22,
+          -7
+        ]
+      ],
+      "blend_m": 18,
+      "claim": "c-ground-plateau"
+    }
+  ],
+  "landscape": {
+    "dry": 0.8
+  }
+}

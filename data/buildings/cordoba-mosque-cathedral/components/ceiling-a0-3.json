@@ -1,0 +1,33 @@
+{
+  "id": "ceiling-a0-3",
+  "name": "Painted ceiling, Almanzor's first aisle, part 3",
+  "generator": "mqc_ceiling",
+  "params": {
+    "width": 5.285,
+    "length": 17.0,
+    "z": 9.6,
+    "xs": [
+      0
+    ],
+    "spacing": 0.9,
+    "beam": [
+      0.21,
+      0.27
+    ]
+  },
+  "position": [
+    38.19,
+    -58.0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": 1523,
+  "claims": [
+    "c-years-4",
+    "c-ceiling",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

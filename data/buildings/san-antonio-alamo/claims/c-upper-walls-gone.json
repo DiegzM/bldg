@@ -1,0 +1,15 @@
+{
+  "id": "c-upper-walls-gone",
+  "attribute": "long_barrack.upper_walls_removed",
+  "value": "1913",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_record"
+  ],
+  "locator": "page 12",
+  "method": "The text puts the removal of the upper walls after the lawsuit that followed the works of 1912.",
+  "derived_from": [],
+  "note": ""
+}

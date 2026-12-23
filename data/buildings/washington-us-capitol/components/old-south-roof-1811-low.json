@@ -1,0 +1,42 @@
+{
+  "id": "old-south-roof-1811-low",
+  "name": "Roof of the finished recessed bay of the south wing",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -18.25,
+        -24.419999999999998,
+        15.850000000000001,
+        -15.5,
+        19.049999999999997
+      ],
+      [
+        -14.25,
+        -20.419999999999998,
+        11.8,
+        -19.5,
+        20.15
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1811,
+  "valid_to": 1814,
+  "claims": [
+    "c-roofs-1800",
+    "c-south-wing-1807",
+    "c-finish-roof",
+    "c-color-roof-dark"
+  ],
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof-dark"
+  }
+}

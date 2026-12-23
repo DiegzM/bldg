@@ -1,0 +1,17 @@
+{
+  "id": "c-shrine-figures",
+  "attribute": "shrines.contents",
+  "value": "by angle from the door: 22.5 painting (1638); 67.5 statue (about 1700); 112.5 statue (1524) over the tomb of Raphael; 157.5 statue (1727); 202.5 statue (1725); 247.5 statue group (about 1700); 292.5 wall painting (about 1450); 337.5 painting (1686)",
+  "level": "documented",
+  "valid_from": 1450,
+  "valid_to": null,
+  "sources": [
+    "wiki_en",
+    "panorama_2008",
+    "inside_north_2013"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Plain stand-in shapes. The two years about 1700 are guesses. Panini shows statues in the four shrines nearest the door in 1734, against the dates of the paintings"
+}

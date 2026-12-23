@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_front_1961",
+  "url": "https://www.loc.gov/pictures/item/tx0035.photos.154917p/",
+  "title": "Church front, 1961",
+  "kind": "photo",
+  "note": "straight view",
+  "date": "1961-07",
+  "date_basis": "caption",
+  "author": "W. Eugene George Jr., Historic American Buildings Survey",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.42565,
+    "lon": -98.4867,
+    "heading_deg": 99,
+    "shows": "west front",
+    "approximate": true
+  }
+}

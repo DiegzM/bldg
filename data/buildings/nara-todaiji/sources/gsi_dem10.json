@@ -1,0 +1,16 @@
+{
+  "id": "gsi_dem10",
+  "url": "https://cyberjapandata.gsi.go.jp/xyz/dem/14/14374/6506.txt",
+  "title": "GSI 10 m heights from map contours",
+  "kind": "map",
+  "note": "Older grid made from the contours of the 1:25,000 map, used only as a second check.",
+  "author": "Geospatial Information Authority of Japan",
+  "publisher": "GSI",
+  "archive_url": null,
+  "sha256": "395daf490a28e614d42ce2a002df7c0a49e15eb8dcde73cb447d74149faa40b7",
+  "content_type": "other",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-mosque-fittings",
+  "attribute": "mosque.fittings",
+  "value": "prayer niche in the apse and a stepped pulpit beside it",
+  "level": "inferred",
+  "valid_from": 1458,
+  "valid_to": 1687,
+  "sources": [
+    "wp_parthenon",
+    "wp_mosque"
+  ],
+  "locator": null,
+  "method": "the apse became the prayer niche by Wikipedia; the exact place of the pulpit is unknown",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-dining",
+  "attribute": "color.dining_rooms",
+  "value": "#a06c45",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mcgrath",
+    "mono_restaurant"
+  ],
+  "locator": "McGrath, color picture of the stripped dining room",
+  "method": "Warm red-brown read by eye from an old color slide",
+  "derived_from": [],
+  "note": ""
+}

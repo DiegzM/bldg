@@ -1,0 +1,47 @@
+{
+  "id": "south_terrace",
+  "name": "South terrace",
+  "generator": "nsw_deck",
+  "params": {
+    "plan": [
+      [
+        -26.9,
+        -13.3
+      ],
+      [
+        -4.9,
+        -13.3
+      ],
+      [
+        -4.9,
+        -8.37
+      ],
+      [
+        -26.9,
+        -8.37
+      ]
+    ],
+    "z": -0.9,
+    "thick": 14,
+    "mat": "wall"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-foot"
+  },
+  "claims": [
+    "c-palas",
+    "c-years-palas",
+    "c-levels",
+    "c-fin-limestone",
+    "c-col-foot"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "lantern-bell",
+ "name": "Bell roof of the lantern",
+ "generator": "brt_turret",
+ "params": {
+  "hx": 2.4,
+  "hy": 2.4,
+  "levels": [
+   [
+    1,
+    65.99
+   ],
+   [
+    0.82,
+    66.7
+   ],
+   [
+    0.62,
+    67.8
+   ],
+   [
+    0.44,
+    69.0
+   ],
+   [
+    0.34,
+    70.0
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-lantern-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

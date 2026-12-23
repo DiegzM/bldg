@@ -1,0 +1,35 @@
+{
+  "id": "vaults-a1-5",
+  "name": "Plaster vaults, Almanzor's aisles 2, 3, part 5",
+  "generator": "mqc_groins",
+  "params": {
+    "width": 5.15,
+    "length": 12.5,
+    "n": 4,
+    "z": 8.05,
+    "rise": 1.35,
+    "xs": [
+      0,
+      6.15
+    ]
+  },
+  "position": [
+    44.525,
+    -79.5,
+    0
+  ],
+  "valid_from": 1713,
+  "valid_to": null,
+  "claims": [
+    "c-vaults-1713",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "replaces": "ceiling-a1-5",
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

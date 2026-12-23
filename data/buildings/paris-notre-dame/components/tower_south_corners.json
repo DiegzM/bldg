@@ -1,0 +1,37 @@
+{
+  "id": "tower_south_corners",
+  "name": "South tower: corner buttresses",
+  "generator": "ndame_tower_corners",
+  "params": {
+    "box": [
+      3.2,
+      -21.8,
+      18.2,
+      -5.9
+    ],
+    "size": 3.3,
+    "z0": 35.782,
+    "z1": 59.475,
+    "pins": 3.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-towers-form",
+    "c-towers-size",
+    "c-towers-built",
+    "c-plan-west",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

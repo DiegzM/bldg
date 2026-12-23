@@ -1,0 +1,25 @@
+{
+  "id": "stone_church_2019_3",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Great_Stone_Church,_Mission_San_Juan_Capistrano_3.jpg",
+  "title": "Stone church photo 3: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f65ff1a704e1ad7e3550d313b06976429fb31e462a27bb8e902706bbf27b3bcb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 4,
+    "shows": "both last nave bays and the sanctuary",
+    "approximate": true
+  }
+}

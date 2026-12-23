@@ -1,0 +1,13 @@
+{
+  "id": "c-color-brick",
+  "attribute": "color.brick",
+  "value": "#9a6a50",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Usual Berlin brick.",
+  "derived_from": [],
+  "note": ""
+}

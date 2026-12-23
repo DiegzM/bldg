@@ -1,0 +1,81 @@
+{
+ "id": "hall-dome",
+ "name": "Inner dome",
+ "generator": "tajm_vault",
+ "params": {
+  "knots": [
+   [
+    8.84,
+    24.39
+   ],
+   [
+    8.75,
+    25.6
+   ],
+   [
+    8.2,
+    27.2
+   ],
+   [
+    7.2,
+    28.75
+   ],
+   [
+    5.6,
+    30.15
+   ],
+   [
+    3.6,
+    31.15
+   ],
+   [
+    1.6,
+    31.65
+   ],
+   [
+    0.02,
+    31.8
+   ]
+  ],
+  "sides": 48,
+  "steps": 2,
+  "net": 11,
+  "sun": [
+   1.5,
+   16,
+   "#9a4a36"
+  ],
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  }
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-tomb",
+  "c-inner-dome",
+  "c-col-inlay-red",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

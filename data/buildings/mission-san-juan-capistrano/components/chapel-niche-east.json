@@ -1,0 +1,29 @@
+{
+  "id": "chapel-niche-east",
+  "name": "Nave niche, east",
+  "generator": "wall_niche",
+  "params": {
+    "side": "E",
+    "y": 1.45,
+    "x": 25.58
+  },
+  "position": [
+    -15.273,
+    69.396,
+    0
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-chapel-inside",
+    "c-finish-plaster",
+    "c-color-inside"
+  ]
+}

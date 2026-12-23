@@ -1,0 +1,16 @@
+{
+  "id": "c-gone-arcade",
+  "attribute": "arcade.gone",
+  "value": "by June 1966",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "demolition_1966",
+    "hatos"
+  ],
+  "locator": "sky behind the portico",
+  "method": "The photograph of 25 June 1966 looks through the portico into new steel where the arcade stood",
+  "derived_from": [],
+  "note": ""
+}

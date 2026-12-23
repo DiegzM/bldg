@@ -1,0 +1,64 @@
+{
+  "id": "corner-side-plinths-north",
+  "name": "Corner pavilion, north pilaster plinths",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        16.3,
+        -0.78,
+        -3.55,
+        18.28,
+        0.01,
+        0.945
+      ],
+      [
+        12.3,
+        -0.78,
+        -3.55,
+        14.3,
+        0.01,
+        0.945
+      ],
+      [
+        8.3,
+        -0.78,
+        -3.55,
+        10.3,
+        0.01,
+        0.945
+      ],
+      [
+        4.1,
+        -0.78,
+        -3.55,
+        6.1,
+        0.01,
+        0.945
+      ]
+    ]
+  },
+  "position": [
+    236.3,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

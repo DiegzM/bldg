@@ -1,0 +1,67 @@
+{
+ "id": "drive-south",
+ "name": "Carriage ramp, south",
+ "generator": "brt_drive",
+ "params": {
+  "path": [
+   [
+    21.52,
+    -63.3
+   ],
+   [
+    29,
+    -63.6
+   ],
+   [
+    37,
+    -64.8
+   ],
+   [
+    44,
+    -66.7
+   ],
+   [
+    51,
+    -69.4
+   ],
+   [
+    58,
+    -73.0
+   ]
+  ],
+  "wide": 6.6,
+  "zs": [
+   2.6,
+   2.1,
+   1.6,
+   1.1,
+   0.6,
+   0.04
+  ],
+  "foot": -1.6,
+  "parapet": 0.8,
+  "both": true
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-steps",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

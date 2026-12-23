@@ -1,0 +1,54 @@
+{
+ "id": "west-landing",
+ "name": "Carriage drive before the steps",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      -21.5,
+      -68.0
+     ],
+     [
+      21.5,
+      -68.0
+     ],
+     [
+      21.5,
+      -58.72
+     ],
+     [
+      -21.5,
+      -58.72
+     ]
+    ],
+    -1.6,
+    2.6
+   ]
+  ],
+  "top": "#8d8a83"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-steps",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

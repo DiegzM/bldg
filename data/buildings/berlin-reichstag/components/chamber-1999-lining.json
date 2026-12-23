@@ -1,0 +1,90 @@
+{
+ "id": "chamber-1999-lining",
+ "name": "Stone panels of the new chamber",
+ "generator": "brt_panelling",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -18.2,
+     -13.95
+    ],
+    "b": [
+     -18.2,
+     18.4
+    ],
+    "gaps": [
+     [
+      4.75,
+      7.55
+     ],
+     [
+      14.75,
+      17.55
+     ],
+     [
+      24.75,
+      27.55
+     ]
+    ]
+   },
+   {
+    "a": [
+     18.2,
+     18.4
+    ],
+    "b": [
+     18.2,
+     -13.95
+    ],
+    "gaps": [
+     [
+      4.75,
+      7.55
+     ],
+     [
+      14.75,
+      17.55
+     ],
+     [
+      24.75,
+      27.55
+     ]
+    ]
+   }
+  ],
+  "z0": 6.405,
+  "z1": 25.55,
+  "bay": 1.9,
+  "rows": [
+   0.02,
+   0.3,
+   0.6,
+   0.98
+  ],
+  "proud": 0.03,
+  "frame": 0.08
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-chamber-1999",
+  "c-reopened-1999",
+  "c-finish-plaster",
+  "c-color-plaster"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "commons_e_2011",
+  "url": "https://commons.wikimedia.org/wiki/File:Rear_view_of_Hagia_Sophia.JPG",
+  "title": "East end from the street, 2011",
+  "kind": "photo",
+  "note": "Apse and east half dome with five windows and stepped fins, big three-light windows at the east ends of the galleries, grey stone buttresses beside the apse.",
+  "date": "2011-09-14",
+  "date_basis": "EXIF date on the file page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "1927e1a5cff820f075050cd1f02b4ea53f9a2892cbd2e34e8ae4e9e083dbb347",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0078,
+    "lon": 28.9818,
+    "heading_deg": 304,
+    "shows": "apse, east half dome, both east towers",
+    "approximate": true,
+    "model": {
+      "at": [
+        137.859,
+        8.992,
+        0.3
+      ],
+      "look": [
+        -0.17,
+        -1.402,
+        43.426
+      ],
+      "fov": 21.634,
+      "size_px": [
+        1280,
+        777
+      ],
+      "residual_px": 6.0,
+      "quality": "rough"
+    }
+  }
+}

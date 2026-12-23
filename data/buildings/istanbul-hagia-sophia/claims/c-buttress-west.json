@@ -1,0 +1,18 @@
+{
+  "id": "c-buttress-west",
+  "attribute": "west flying buttresses",
+  "value": "four flying buttresses against the west gallery",
+  "valid_from": 1230,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "polimi_thesis",
+    "esri_2025",
+    "osm_church",
+    "duppel_2009"
+  ],
+  "locator": "section on flying buttresses",
+  "method": "dated there to the Latin years of the 13th century or possibly 1317; drawn from the middle of the Latin years",
+  "derived_from": [],
+  "note": "Wikipedia calls them Byzantine work and not of the Crusaders. Places from the map and satellite image."
+}

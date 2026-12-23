@@ -1,0 +1,68 @@
+{
+  "id": "led_clock",
+  "name": "LED screens with the time",
+  "generator": "digit_clock",
+  "params": {
+    "runs": [
+      [
+        [
+          8.24,
+          8.1
+        ],
+        [
+          26.04,
+          8.1
+        ]
+      ],
+      [
+        [
+          26.04,
+          8.1
+        ],
+        [
+          26.04,
+          25.9
+        ]
+      ],
+      [
+        [
+          26.04,
+          25.9
+        ],
+        [
+          8.24,
+          25.9
+        ]
+      ],
+      [
+        [
+          8.24,
+          25.9
+        ],
+        [
+          8.24,
+          8.1
+        ]
+      ]
+    ],
+    "text": "12:37:19",
+    "z0": 125.9,
+    "z1": 129.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2017,
+  "valid_to": 2026,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-clock-led",
+    "c-clock-led-size",
+    "c-clock-off",
+    "c-steel-color"
+  ]
+}

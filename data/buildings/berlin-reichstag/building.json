@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "id": "berlin-reichstag",
+  "name": "Reichstag building",
+  "address": "Platz der Republik 1, 11011 Berlin, Germany",
+  "type": "civic",
+  "place": {
+    "city": "Berlin",
+    "region": "Berlin",
+    "country": "DE"
+  },
+  "summary": "Germany's parliament house, built 1884 to 1894 by Paul Wallot with a dome of iron and glass over the chamber. Burnt in 1933, fought over in 1945 and rebuilt without a dome in the 1960s, it was wrapped by Christo and Jeanne-Claude in 1995 and reopened in 1999 with Norman Foster's walk-in glass dome.",
+  "status_today": "stands",
+  "location": {
+    "lat": 52.51859575053259,
+    "lon": 13.376100834471334,
+    "bearing_deg": 90.04,
+    "accuracy_m": 0.3,
+    "origin": "the middle of the building's outline, also the middle of the 1999 dome: model (0, 0, 0)",
+    "basis": "The official outline (land register, the same as OpenStreetMap to 0.1 m) gives the middle and the direction: its long edges lie within 0.05 degrees of true north. The dome of 1999 is centered 0.1 to 0.3 m from that point in the register and in the orthophoto of 2024. The plan of 1898 fits the same outline to about 0.5 m.",
+    "sources": [
+      "alkis_2026",
+      "osm_outline",
+      "dop_2024",
+      "kick_plan_main"
+    ],
+    "elevation": {
+      "height_m": 34.9,
+      "datum": "DHHN2016 (German height reference, NHN)",
+      "accuracy_m": 0.15,
+      "level": "documented",
+      "basis": "Laser terrain model of 2025: 34.85 m along the west side, 34.95 south, 35.0 to 35.05 east. A surface model made from air photographs in 2026, a separate survey, gives 34.80, 34.94 and 35.00 at the same places.",
+      "sources": [
+        "dgm_2025",
+        "bdom_2026"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Reichstagspräsidentenpalais",
+      "address": "Friedrich-Ebert-Platz 2, Berlin",
+      "why": "the palace of the Reichstag's president, across the street to the east, also by Paul Wallot"
+    },
+    {
+      "name": "Kroll Opera House",
+      "address": "west side of the Platz der Republik (then Königsplatz), Berlin",
+      "why": "the opera where the Reichstag met after the fire of 1933; gone"
+    },
+    {
+      "name": "Leipziger Straße 4, provisional Reichstag",
+      "address": "Leipziger Straße 4, Berlin",
+      "why": "seat of the Reichstag from 1871 to 1894"
+    },
+    {
+      "name": "Bundeshaus",
+      "address": "Bonn",
+      "why": "seat of the Bundestag until 1999"
+    }
+  ],
+  "orientation": "main front faces west, to the Platz der Republik",
+  "notes": "Drawn: the outside in every era, the chamber of each era in plain form, the roof terrace and the dome of 1999. Left out on purpose: today's security arrangements and the tunnels to neighboring offices. All figures and carved groups are plain stand-ins. The soldiers' writing of 1945 is told in the history, not drawn.",
+  "open_questions": [
+    "When were the windows bricked up? Seen from June 1945; 1943 is a guess. By 1962 most were open holes.",
+    "How high did the glass ceiling of the old chamber hang? No section through the chamber was found.",
+    "What did the old zero of the dome drawing of 1897 stand for? It is taken as the ground outside.",
+    "In which year between 1961 and 1964 did the tower parapets come off?",
+    "How did Baumgarten's roof over the chamber look? Only its edge shows in photographs.",
+    "The heights of the giant order rest on photographs and are good to about half a meter.",
+    "What wood and what colors did the old chamber have? No color source was found.",
+    "When were the low walls in the arches of the east portico taken out? They stand in the photograph of the 1890s; 1961 is a guess.",
+    "How wide was the old lantern? The section of 1897 puts the corner columns 3.35 m from the middle; the photograph of 1895 looks about a fifth narrower. The drawing was followed.",
+    "Was any of the old dome gilded? The photographs show ribs and lantern as dark as the rest; only the crown is drawn gilt, as a guess."
+  ],
+  "searched": [
+    {
+      "where": "Wikimedia Commons",
+      "query": "plans, sections and photographs by era",
+      "result": "floor plans of 1898, dome section of 1897, photographs of every era",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Internet Archive",
+      "query": "Zeitschrift für Bauwesen 1897, Berlin und seine Bauten 1896",
+      "result": "dome plates and text found; the volume of Berlin und seine Bauten there is the first, without the Reichstag",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Paderborn University Library, Handbuch der Architektur (Parlamentshäuser, 1900)",
+      "query": "section through the building",
+      "result": "the site refuses automated access; not used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "web archive of the Bundestag",
+      "query": "chronicle of the rebuilding",
+      "result": "bot check; not used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "fosterandpartners.com",
+      "query": "project page",
+      "result": "refused automated access; not used",
+      "date": "2026-12-22"
+    }
+  ],
+  "tags": [
+    "parliament",
+    "neo-renaissance",
+    "glass dome",
+    "paul wallot",
+    "norman foster",
+    "christo and jeanne-claude"
+  ],
+  "also_called": [
+    "Reichstagsgebäude",
+    "Deutscher Bundestag, Plenarbereich Reichstagsgebäude",
+    "Wallotbau"
+  ],
+  "ground": [
+    {
+      "outline": [
+        [
+          -74,
+          -79
+        ],
+        [
+          74,
+          -79
+        ],
+        [
+          74,
+          56
+        ],
+        [
+          -74,
+          56
+        ]
+      ],
+      "points": [
+        [
+          -74,
+          -79,
+          -0.15
+        ],
+        [
+          0,
+          -79,
+          -0.1
+        ],
+        [
+          74,
+          -79,
+          -0.2
+        ],
+        [
+          -74,
+          0,
+          0.0
+        ],
+        [
+          74,
+          0,
+          0.05
+        ],
+        [
+          -74,
+          56,
+          -0.02
+        ],
+        [
+          0,
+          56,
+          0.12
+        ],
+        [
+          74,
+          56,
+          -0.02
+        ]
+      ],
+      "blend_m": 12,
+      "claim": "c-ground-street"
+    }
+  ],
+  "seen_from": "south-west",
+  "interior": {
+    "eye": [
+      0,
+      -1.5,
+      8.0
+    ],
+    "target": [
+      0,
+      17,
+      10
+    ],
+    "walk": [
+      [
+        -13.5,
+        -2.2
+      ],
+      [
+        13.5,
+        17.5
+      ]
+    ],
+    "ceiling": 17,
+    "roofless": [
+      {
+        "valid_from": 1885,
+        "valid_to": 1894,
+        "claim": "c-roofless"
+      },
+      {
+        "valid_from": 1933,
+        "valid_to": 1934,
+        "claim": "c-roofless"
+      },
+      {
+        "valid_from": 1945,
+        "valid_to": 1961,
+        "claim": "c-roofless"
+      },
+      {
+        "valid_from": 1996,
+        "valid_to": 1999,
+        "claim": "c-roofless"
+      }
+    ]
+  },
+  "history": [
+    {
+      "year": 1882,
+      "text": "Paul Wallot and Friedrich von Thiersch win first prizes in the second competition.",
+      "sources": [
+        "wiki_de"
+      ]
+    },
+    {
+      "year": 1884,
+      "text": "Foundation stone laid on 9 June.",
+      "sources": [
+        "wiki_de"
+      ]
+    },
+    {
+      "year": 1890,
+      "text": "The iron dome is put up over the chamber, after a change of plan had first placed it over the west hall.",
+      "sources": [
+        "zfb_text_1897"
+      ]
+    },
+    {
+      "year": 1894,
+      "text": "The building is finished on 5 December.",
+      "sources": [
+        "wiki_de"
+      ]
+    },
+    {
+      "year": 1916,
+      "text": "The inscription \"Dem deutschen Volke\" goes up over the west portico just before Christmas.",
+      "sources": [
+        "wiki_de",
+        "bt_beschreibung"
+      ]
+    },
+    {
+      "year": 1918,
+      "text": "On 9 November Philipp Scheidemann proclaims the republic from a window.",
+      "sources": [
+        "bt_geschichte"
+      ]
+    },
+    {
+      "year": 1933,
+      "text": "The fire of 27 February destroys the chamber. The dome is repaired, the chamber is not.",
+      "sources": [
+        "bt_geschichte",
+        "nac_chamber_1933"
+      ]
+    },
+    {
+      "year": 1945,
+      "text": "Fighting from 30 April to 2 May leaves a ruin. Soviet soldiers write their names on the walls; some of the writing is kept inside today.",
+      "sources": [
+        "bt_orte",
+        "iwm_ruin_1945"
+      ]
+    },
+    {
+      "year": 1954,
+      "text": "The remains of the dome are blown up on 22 November.",
+      "sources": [
+        "wiki_de"
+      ]
+    },
+    {
+      "year": 1961,
+      "text": "Paul Baumgarten begins the rebuilding, without a dome and with much of the ornament cut away.",
+      "sources": [
+        "bt_baumgarten"
+      ]
+    },
+    {
+      "year": 1973,
+      "text": "The rebuilt house is handed over.",
+      "sources": [
+        "bt_baumgarten"
+      ]
+    },
+    {
+      "year": 1990,
+      "text": "The all-German Bundestag meets here on 4 October, the day after reunification.",
+      "sources": [
+        "wiki_de"
+      ]
+    },
+    {
+      "year": 1995,
+      "text": "Christo and Jeanne-Claude wrap the building from 24 June to 7 July. The model, which counts in whole years, shows the wrapping for all of 1995.",
+      "sources": [
+        "wiki_de",
+        "bt_exhibition"
+      ]
+    },
+    {
+      "year": 1999,
+      "text": "Norman Foster's rebuilding opens on 19 April with a glass dome for visitors.",
+      "sources": [
+        "bt_geschichte"
+      ]
+    },
+    {
+      "year": 2026,
+      "text": "A provisional entrance building for visitors opens beside the Platz der Republik on 30 November; it stands apart from the house and is not drawn.",
+      "sources": [
+        "bt_aktuelles"
+      ]
+    }
+  ]
+}

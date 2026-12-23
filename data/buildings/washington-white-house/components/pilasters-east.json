@@ -1,0 +1,47 @@
+{
+ "id": "pilasters-east",
+ "name": "Ionic pilasters, east",
+ "generator": "wh_pilasters",
+ "params": {
+  "a": [
+   51.24,
+   0
+  ],
+  "b": [
+   51.24,
+   26.05
+  ],
+  "at": [
+   0.49,
+   5.15,
+   9.63,
+   16.37,
+   20.82,
+   25.28
+  ],
+  "width": 0.97,
+  "z0": 4.68,
+  "z1": 14.51,
+  "out": 0.23,
+  "pedestal": [
+   1.25,
+   0.36,
+   3.87
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-order",
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

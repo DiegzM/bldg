@@ -1,0 +1,15 @@
+{
+  "id": "c-buddha-size",
+  "attribute": "buddha.size",
+  "value": "14.98 m high on a seat 3.05 m high; face 5.33 m, ears 2.54 m, eyes 1.02 m",
+  "valid_from": 749,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "temple_page"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as a plain simplified figure with these overall sizes, not a portrait."
+}

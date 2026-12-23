@@ -1,0 +1,18 @@
+{
+  "id": "c-north-stumps",
+  "attribute": "north.columns_1844",
+  "value": "from the 1840s to 1922, without beams: columns 7 and 9 from the west whole, 8 at 4.6, 11 at 7.1, 12 at 6.4; 10, 13 and 14 gone",
+  "level": "inferred",
+  "valid_from": 1844,
+  "valid_to": 1922,
+  "sources": [
+    "photo_n_1870",
+    "photo_ne_1880",
+    "photo_nw_1858",
+    "photo_se_1858"
+  ],
+  "locator": null,
+  "method": "solved from three photos together (solves/north-columns.json), spread about 0.2; the held-back photo checks the measured sizes to 0.1",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-mosaic",
+  "attribute": "finish.vaults",
+  "value": "mosaic",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": "Architecture",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,22 @@
+{
+  "id": "altar_2024",
+  "name": "Bronze altar of 2024",
+  "generator": "ndame_bowl_altar",
+  "params": {
+    "w": 2.6,
+    "h": 1.0
+  },
+  "position": [
+    82.4,
+    0,
+    0.6
+  ],
+  "valid_from": 2024,
+  "color": {
+    "claim": "c-color-bronze"
+  },
+  "claims": [
+    "c-altar-2024",
+    "c-color-bronze"
+  ]
+}

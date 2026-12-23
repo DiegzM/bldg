@@ -1,0 +1,24 @@
+{
+  "id": "scaffold_1943",
+  "url": "https://commons.wikimedia.org/wiki/File:Protective_scaffolding_over_the_Taj_Mahal,_Agra,_India,_c._1943_(3687753113).jpg",
+  "title": "Dome scaffold, about 1943",
+  "kind": "photo",
+  "note": "Bamboo scaffold round the whole dome, seen from the garden",
+  "date": "1942/1944",
+  "date_basis": "caption \"c. 1943\"; the scaffold went up in 1942",
+  "author": "John Atherton",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1737,
+    "lon": 78.0421,
+    "heading_deg": 0,
+    "shows": "south face with the dome scaffold",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "dddfeae0929ac45b5135974976a0bc00f326fee5177f861f7cfd891b952b5075",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

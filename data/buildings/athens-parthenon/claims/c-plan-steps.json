@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-steps",
+  "attribute": "steps.plan_m",
+  "value": "top step 69.54 long, 30.89 wide; three marble steps project 1.52 in all, two treads of 0.71 and a small edge",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl4"
+  ],
+  "locator": "p. 11: front 101.341 ft, flank 228.141 ft; stylobate projection 4.985 ft",
+  "method": "feet turned into meters (0.3048)",
+  "derived_from": [],
+  "note": ""
+}

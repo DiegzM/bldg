@@ -1,0 +1,63 @@
+{
+ "id": "north-portico-columns",
+ "name": "Ionic columns, north portico",
+ "generator": "wh_columns",
+ "params": {
+  "at": [
+   [
+    18.67,
+    38.28
+   ],
+   [
+    23.45,
+    38.28
+   ],
+   [
+    28.17,
+    38.28
+   ],
+   [
+    32.9,
+    38.28
+   ],
+   [
+    18.67,
+    30.86
+   ],
+   [
+    18.67,
+    33.78
+   ],
+   [
+    32.9,
+    30.86
+   ],
+   [
+    32.9,
+    33.78
+   ]
+  ],
+  "z0": 4.68,
+  "z1": 14.51,
+  "radius": 0.485,
+  "stand": [
+   0.645,
+   2.79
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-order",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

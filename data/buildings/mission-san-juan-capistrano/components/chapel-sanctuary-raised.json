@@ -1,0 +1,176 @@
+{
+  "id": "chapel-sanctuary-raised",
+  "name": "Serra chapel, raised sanctuary",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 14.1,
+    "depth": 8.18,
+    "height": 7.72,
+    "walls": [
+      1.32,
+      1.24,
+      0.6,
+      1.17
+    ],
+    "S": [
+      {
+        "at": 10.314,
+        "w": 1.0,
+        "sill": 1.52,
+        "head": 2.77,
+        "fill": "bars",
+        "splay": 0.12,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 4.142,
+        "w": 1.05,
+        "sill": 2.8,
+        "head": 4.32,
+        "fill": "bars",
+        "splay": 0.14,
+        "panes": [
+          5,
+          5
+        ]
+      },
+      {
+        "at": 9.315,
+        "w": 0.95,
+        "sill": 5.1,
+        "head": 6.32,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ],
+        "lintel": true
+      },
+      {
+        "at": 12.485,
+        "w": 0.95,
+        "sill": 5.1,
+        "head": 6.32,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ],
+        "lintel": true
+      }
+    ],
+    "N": [
+      {
+        "at": 9.668,
+        "w": 1.03,
+        "sill": 0,
+        "head": 2.0,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ],
+        "splay": 0.2,
+        "frame": [
+          0.28,
+          0.06,
+          "#efe9dc"
+        ]
+      },
+      {
+        "at": 3.798,
+        "w": 1.03,
+        "sill": 0,
+        "head": 2.2,
+        "fill": "door",
+        "panels": [
+          4,
+          5
+        ],
+        "splay": 0.24,
+        "frame": [
+          0.28,
+          0.06,
+          "#efe9dc"
+        ],
+        "hood": [
+          0.32,
+          0.15,
+          "#efe9dc"
+        ]
+      },
+      {
+        "at": 9.68,
+        "w": 0.95,
+        "sill": 5.1,
+        "head": 6.32,
+        "fill": "glass",
+        "panes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "E": [
+      {
+        "at": 5.5,
+        "w": 0.95,
+        "sill": 4.25,
+        "head": 6.3,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ]
+      }
+    ],
+    "cross": [
+      {
+        "x": 7.077,
+        "t": 0.61,
+        "openings": [
+          {
+            "at": 4.05,
+            "w": 1.19,
+            "sill": 0,
+            "head": 2.7,
+            "fill": "planks",
+            "top": "round"
+          }
+        ]
+      }
+    ],
+    "open_sides": "W",
+    "floor": 0.54,
+    "ceiling": 7.29,
+    "beams": 1.5,
+    "beam_color": "#56603f",
+    "corbels": true,
+    "lining": "#e8d8b4",
+    "floor_color": "#a5644a"
+  },
+  "position": [
+    -13.993,
+    99.929,
+    0
+  ],
+  "valid_from": 1922,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-ochre"
+  },
+  "replaces": "chapel-sanctuary-low",
+  "claims": [
+    "c-chapel-raised",
+    "c-chapel-plan",
+    "c-finish-plaster",
+    "c-color-ochre"
+  ]
+}

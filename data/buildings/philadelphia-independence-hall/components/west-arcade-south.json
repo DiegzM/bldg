@@ -1,0 +1,61 @@
+{
+ "id": "west-arcade-south",
+ "name": "West arcade, south arches",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   -11.01,
+   9.37
+  ],
+  "b": [
+   0.03,
+   9.37
+  ],
+  "z0": 0,
+  "z1": 6.0,
+  "t": 0.44,
+  "openings": [
+   {
+    "at": 8.82,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round"
+   },
+   {
+    "at": 5.53,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round"
+   },
+   {
+    "at": 2.25,
+    "w": 2.42,
+    "sill": 0.0,
+    "head": 5.3,
+    "top": "round"
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

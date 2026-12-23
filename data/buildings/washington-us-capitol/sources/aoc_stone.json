@@ -1,0 +1,15 @@
+{
+  "id": "aoc_stone",
+  "url": "https://www.aoc.gov/stone/capitol",
+  "title": "Architect of the Capitol: stone preservation",
+  "kind": "text",
+  "note": "Phases of the stone repair 2014 to 2028; the east front phase began in summer 2026",
+  "publisher": "Architect of the Capitol",
+  "archive_url": null,
+  "sha256": "7236d0092c1cf56dc849db8045e9816361cea9d51552f16b44ad4e1e8f220ed1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

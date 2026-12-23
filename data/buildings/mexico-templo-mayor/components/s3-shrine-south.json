@@ -1,0 +1,103 @@
+{
+  "id": "s3-shrine-south",
+  "name": "Stage III, shrine of Huitzilopochtli",
+  "generator": "tmay_shrine",
+  "params": {
+    "rect": [
+      5.74,
+      -11.74,
+      13.3,
+      -2.38
+    ],
+    "z": 9.8,
+    "wall": 3.185,
+    "thickness": 0.6,
+    "door": [
+      -8.86,
+      -5.26,
+      2.166
+    ],
+    "batter": {
+      "out": 0.3,
+      "height": 1.02
+    },
+    "bench": {
+      "depth": 1.4,
+      "height": 0.45
+    },
+    "roof": {
+      "height": 4.975,
+      "lean": [
+        1.53,
+        1.29,
+        1.53,
+        1.29
+      ],
+      "over": 0.12,
+      "moldings": [
+        [
+          0.0,
+          0.14,
+          0.3
+        ],
+        [
+          0.93,
+          0.12,
+          0.3
+        ]
+      ],
+      "patches": [
+        {
+          "from": 0.1,
+          "to": 0.9,
+          "spans": [
+            [
+              0.08,
+              0.92
+            ]
+          ],
+          "color": "#a5342b"
+        }
+      ],
+      "studs": {
+        "rows": 5,
+        "count": 8,
+        "size": 0.372,
+        "color": "#ece7da",
+        "from": 0.14,
+        "to": 0.86
+      },
+      "crest": {
+        "kind": "step",
+        "w": 0.775,
+        "h": 1.2,
+        "count": 7,
+        "side_count": 5,
+        "color": "#a5342b"
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1431,
+  "valid_to": 1454,
+  "claims": [
+    "c-stage3-date",
+    "c-plan-3",
+    "c-heights",
+    "c-shrines-mid",
+    "c-shrines-replaced",
+    "c-color-south",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-church-plan",
+  "attribute": "church.plan",
+  "value": "church 32.2 m long and 19.2 m wide at the front, cross-shaped, one nave",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_02"
+  ],
+  "locator": "written feet and inches on the sheet",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

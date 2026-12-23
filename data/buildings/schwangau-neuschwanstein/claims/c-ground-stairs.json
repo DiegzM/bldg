@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-stairs",
+  "attribute": "ground.stairs",
+  "value": "slope between the courts beside the Square Tower, 0.8 to -7 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dgm1_2025",
+    "dop20"
+  ],
+  "locator": null,
+  "method": "The stairs are smoothed into a slope in the laser terrain.",
+  "derived_from": [],
+  "note": ""
+}

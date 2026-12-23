@@ -1,0 +1,17 @@
+{
+  "id": "c-flat-roof",
+  "attribute": "roof.without_dome",
+  "value": "flat roof without a dome",
+  "valid_from": 1961,
+  "valid_to": 1995,
+  "level": "documented",
+  "sources": [
+    "nodome_1964",
+    "west_1982",
+    "bt_baumgarten"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

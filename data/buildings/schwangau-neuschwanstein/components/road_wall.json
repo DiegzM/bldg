@@ -1,0 +1,92 @@
+{
+  "id": "road_wall",
+  "name": "Buttressed retaining wall of the approach road",
+  "generator": "nsw_retaining_wall",
+  "params": {
+    "path": [
+      [
+        79.6,
+        -5.7
+      ],
+      [
+        84.6,
+        -4.6
+      ],
+      [
+        88.9,
+        -1.9
+      ],
+      [
+        91.8,
+        3.2
+      ],
+      [
+        92.6,
+        11
+      ],
+      [
+        90.7,
+        17.2
+      ],
+      [
+        86.3,
+        21.8
+      ],
+      [
+        76.1,
+        25.3
+      ],
+      [
+        65.3,
+        27.6
+      ],
+      [
+        54.7,
+        30.3
+      ]
+    ],
+    "tops": [
+      -7.4,
+      -7.3,
+      -7.4,
+      -7.8,
+      -8.8,
+      -9.3,
+      -9.6,
+      -10.5,
+      -11.7,
+      -12.8
+    ],
+    "feet": [
+      -15,
+      -19,
+      -23,
+      -26,
+      -29,
+      -35,
+      -32,
+      -21,
+      -18,
+      -18
+    ],
+    "step": 4.0,
+    "batter": 0.09
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1869,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-road-wall"
+  },
+  "claims": [
+    "c-road-wall",
+    "c-fin-limestone",
+    "c-col-road-wall"
+  ]
+}

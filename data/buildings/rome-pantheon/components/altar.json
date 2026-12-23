@@ -1,0 +1,34 @@
+{
+  "id": "altar",
+  "name": "High altar",
+  "generator": "panth_altar",
+  "params": {
+    "y": -21.3,
+    "width": 4.0,
+    "steps": 3,
+    "rise": 0.15,
+    "gradine": 2.486,
+    "cross": 2.9,
+    "candles": 6,
+    "candle": 2.165,
+    "spread": 4.2,
+    "color": "#ddd8cc",
+    "inlay": "#c5a283"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1711,
+  "valid_to": null,
+  "claims": [
+    "c-altar",
+    "c-color-white-marble",
+    "c-color-yellow"
+  ],
+  "replaces": "altar-early",
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

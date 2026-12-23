@@ -1,0 +1,74 @@
+{
+  "id": "tower-shaft",
+  "name": "Bell tower, lower part",
+  "generator": "mqc_tower",
+  "params": {
+    "tiers": [
+      {
+        "half": 5.2,
+        "z0": -3,
+        "z1": 21.2,
+        "openings": [
+          {
+            "at": 0,
+            "w": 1.4,
+            "sill": 8,
+            "head": 10.6,
+            "kind": "window"
+          },
+          {
+            "at": 0,
+            "w": 1.5,
+            "sill": 15.0,
+            "head": 17.6,
+            "kind": "window"
+          }
+        ],
+        "band": [
+          [
+            12.2,
+            0.4,
+            0.2
+          ]
+        ],
+        "cornice": {
+          "h": 0.9,
+          "out": 0.35
+        },
+        "blocks": 14,
+        "rail": {
+          "h": 1.2,
+          "ball": 0
+        }
+      }
+    ],
+    "spikes": [
+      [
+        5.21,
+        5.21,
+        0.6,
+        22.67,
+        27.0
+      ]
+    ]
+  },
+  "position": [
+    -6.85,
+    55.65,
+    0
+  ],
+  "valid_from": 1593,
+  "valid_to": null,
+  "claims": [
+    "c-tower",
+    "c-tower-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

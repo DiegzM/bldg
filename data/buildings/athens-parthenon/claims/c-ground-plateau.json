@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-plateau",
+  "attribute": "ground.plateau_height_m",
+  "value": "the rest of the plateau falls from the temple to about z -5 in the east, -8 in the north and -11 at the Propylaia, then drops steeply at the citadel wall",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "kawerau_plan",
+    "osm_acropolis"
+  ],
+  "locator": "",
+  "method": "outline from the mapped cliff lines; heights away from the measured plan are worked out from the 30 m terrain model and the known falls, good to a few meters",
+  "derived_from": [],
+  "note": ""
+}

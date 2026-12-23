@@ -1,0 +1,188 @@
+{
+  "id": "porch-arches",
+  "name": "Front porch with five arches",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          53.2,
+          -2.95
+        ],
+        "b": [
+          53.2,
+          19.3
+        ],
+        "t": 0.6,
+        "top": 10.92,
+        "z0": 0,
+        "openings": [
+          {
+            "at": 2.2,
+            "w": 2.85,
+            "sill": 1.38,
+            "head": 6.18,
+            "fill": "gate",
+            "set": 0.42
+          },
+          {
+            "at": 6.45,
+            "w": 2.85,
+            "sill": 1.38,
+            "head": 6.18,
+            "fill": "gate",
+            "set": 0.42
+          },
+          {
+            "at": 10.7,
+            "w": 2.85,
+            "sill": 1.38,
+            "head": 6.18,
+            "fill": "gate",
+            "set": 0.42
+          },
+          {
+            "at": 14.95,
+            "w": 2.85,
+            "sill": 1.38,
+            "head": 6.18,
+            "fill": "gate",
+            "set": 0.42
+          },
+          {
+            "at": 19.2,
+            "w": 2.85,
+            "sill": 1.38,
+            "head": 6.18,
+            "fill": "gate",
+            "set": 0.42
+          },
+          {
+            "at": 2.2,
+            "w": 0.75,
+            "sill": 7.8,
+            "head": 9.43,
+            "grid": [
+              2,
+              5
+            ],
+            "set": 0.2,
+            "frame": [
+              0.1,
+              0.04
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 6.45,
+            "w": 0.75,
+            "sill": 7.8,
+            "head": 9.43,
+            "grid": [
+              2,
+              5
+            ],
+            "set": 0.2,
+            "frame": [
+              0.1,
+              0.04
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 10.7,
+            "w": 0.75,
+            "sill": 7.8,
+            "head": 9.43,
+            "grid": [
+              2,
+              5
+            ],
+            "set": 0.2,
+            "frame": [
+              0.1,
+              0.04
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 14.95,
+            "w": 0.75,
+            "sill": 7.8,
+            "head": 9.43,
+            "grid": [
+              2,
+              5
+            ],
+            "set": 0.2,
+            "frame": [
+              0.1,
+              0.04
+            ],
+            "sillstone": true
+          },
+          {
+            "at": 19.2,
+            "w": 0.75,
+            "sill": 7.8,
+            "head": 9.43,
+            "grid": [
+              2,
+              5
+            ],
+            "set": 0.2,
+            "frame": [
+              0.1,
+              0.04
+            ],
+            "sillstone": true
+          }
+        ]
+      },
+      {
+        "a": [
+          52.59,
+          19.3
+        ],
+        "b": [
+          50.31,
+          19.3
+        ],
+        "t": 0.4,
+        "top": [
+          [
+            0,
+            11.0
+          ],
+          [
+            2.28,
+            12.0
+          ]
+        ],
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#dccdb2"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-porch"
+  },
+  "color": {
+    "claim": "c-color-porch"
+  },
+  "claims": [
+    "c-built",
+    "c-porch-size",
+    "c-porch-look",
+    "c-finish-porch",
+    "c-color-porch"
+  ]
+}

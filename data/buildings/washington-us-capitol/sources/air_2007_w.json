@@ -1,0 +1,44 @@
+{
+  "id": "air_2007_w",
+  "url": "https://commons.wikimedia.org/wiki/File:Aerial_view,_United_States_Capitol_building_04492v.jpg",
+  "title": "Aerial 2007 from the west",
+  "kind": "photo",
+  "note": "The whole west side square on from above",
+  "date": "2007-04-30",
+  "date_basis": "page description",
+  "author": "Carol M. Highsmith",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "94a5d591a60e69b284a315f96fbbaaeedb9492c8a5c6a41f92d262b14faa8fb8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889812,
+    "lon": -77.015063,
+    "heading_deg": 90,
+    "shows": "from above, west",
+    "approximate": true,
+    "model": {
+      "at": [
+        -2075.356,
+        -41.868,
+        328.049
+      ],
+      "look": [
+        -28.986,
+        -10.983,
+        41.593
+      ],
+      "fov": 7.297,
+      "size_px": [
+        1024,
+        699
+      ],
+      "residual_px": 2.8,
+      "quality": "rough"
+    }
+  }
+}

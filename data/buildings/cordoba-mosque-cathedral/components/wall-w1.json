@@ -1,0 +1,71 @@
+{
+  "id": "wall-w1",
+  "name": "West wall of 786",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      -38.2,
+      0
+    ],
+    "b": [
+      -38.2,
+      -41.6
+    ],
+    "z0": -6,
+    "z1": 10.6,
+    "t": 1.5,
+    "buttress": [
+      {
+        "at": 2.4,
+        "w": 3.3,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 15.5,
+        "w": 2.1,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 27.2,
+        "w": 2.3,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 37.3,
+        "w": 2.8,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 10.31,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 786,
+  "valid_to": null,
+  "claims": [
+    "c-years-1",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "outside_2026_23",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_23.jpg",
+  "title": "Colosseum in September 2026: south side, rebuilt arches",
+  "kind": "photo",
+  "note": "Brick arches on travertine springers with a plaque of Gregory XVI, year 14.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "173010a239d7fc5a92e30a4164fddb922131709ce9b33849c3118ff0c32ff618",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8889,
+    "lon": 12.492,
+    "heading_deg": 10,
+    "shows": "south side, rebuilt arches",
+    "approximate": true
+  }
+}

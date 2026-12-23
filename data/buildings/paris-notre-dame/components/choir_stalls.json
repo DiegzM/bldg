@@ -1,0 +1,45 @@
+{
+  "id": "choir_stalls",
+  "name": "Carved oak choir stalls",
+  "generator": "ndame_stalls",
+  "params": {
+    "runs": [
+      [
+        [
+          86.2,
+          -5.8
+        ],
+        [
+          102.6,
+          -5.8
+        ]
+      ],
+      [
+        [
+          102.6,
+          5.8
+        ],
+        [
+          86.2,
+          5.8
+        ]
+      ]
+    ],
+    "z": 0.6,
+    "h": 4.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1714,
+  "color": {
+    "claim": "c-color-stalls"
+  },
+  "claims": [
+    "c-stalls",
+    "c-plan-choir",
+    "c-color-stalls"
+  ]
+}

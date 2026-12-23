@@ -1,0 +1,25 @@
+{
+  "id": "commons_alameda_2014",
+  "url": "https://commons.wikimedia.org/wiki/File:Latinoamericana_(108534747).jpeg",
+  "title": "Commons: from the west, November 2014",
+  "kind": "photo",
+  "note": "Whole tower.",
+  "date": "2014-11-16",
+  "date_basis": "date taken, on the file page",
+  "author": "Octavio Alonso Maya Castro",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "796c7777cf29fce4e7e820e21eb28ec11b43ce827ed66f06d9856178280a92b0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.435164,
+    "lon": -99.142405,
+    "heading_deg": 127,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

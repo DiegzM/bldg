@@ -1,0 +1,29 @@
+{
+  "id": "church-415-roof",
+  "name": "Second church, roofs",
+  "generator": "hsoph_basilica",
+  "params": {
+    "x0": -63.9,
+    "x1": 35,
+    "half": 26,
+    "nave": 9,
+    "low": 10,
+    "high": 18,
+    "rise": 5,
+    "part": "roof"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 415,
+  "valid_to": 532,
+  "finish": {
+    "claim": "c-fin-wood"
+  },
+  "claims": [
+    "c-second-church",
+    "c-fin-wood"
+  ]
+}

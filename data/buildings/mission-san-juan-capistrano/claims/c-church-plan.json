@@ -1,0 +1,18 @@
+{
+  "id": "c-church-plan",
+  "attribute": "plan",
+  "value": "Cross-shaped stone church: tower at the south door, narthex with a baptistry on its east, a nave of two domed bays, crossing, two transepts, a six-sided sanctuary and a sacristy on the north-west. Drawn about 57 m long and 25 m across the transepts.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "newcomb_1916",
+    "osm_church",
+    "air_2026"
+  ],
+  "locator": "sheet 2, ground floor plan",
+  "method": null,
+  "derived_from": [],
+  "note": "The sheet gives two nave bays; an earlier reading here of three was wrong. Seven domes then are sanctuary, crossing, two transepts, two nave bays and narthex."
+}

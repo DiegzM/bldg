@@ -1,0 +1,15 @@
+{
+  "id": "c-loft-lamps",
+  "attribute": "loft.lamps.lost",
+  "value": 1971,
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": 1971,
+  "sources": [
+    "outlook_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Four light pillars fell in the 1971 earthquake; no photo of the first ones was found, so they are drawn like the new ones"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-lobbies",
+  "attribute": "rooms.lobbies",
+  "value": "round hall of 18 m west of the chamber, long lobbies on both sides, east stair hall",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "kick_plan_main"
+  ],
+  "locator": "room names on the plan",
+  "method": "Plan sizes are exact; heights and wall treatment are worked out from the storeys.",
+  "derived_from": [],
+  "note": ""
+}

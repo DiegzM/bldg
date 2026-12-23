@@ -1,0 +1,34 @@
+{
+  "id": "organ",
+  "name": "Great organ",
+  "generator": "ndame_organ",
+  "params": {
+    "a": [
+      11.0,
+      -5.6
+    ],
+    "b": [
+      11.0,
+      5.6
+    ],
+    "z": 16.9,
+    "h": 10.6,
+    "d": 1.6,
+    "towers": 5,
+    "loft": 0.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1733,
+  "color": {
+    "claim": "c-color-stalls"
+  },
+  "claims": [
+    "c-organ",
+    "c-west-gallery",
+    "c-color-stalls"
+  ]
+}

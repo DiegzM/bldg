@@ -1,0 +1,43 @@
+{
+  "id": "from_river_lacma",
+  "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_-_from_the_River_LACMA_M.90.24.42.jpg",
+  "title": "East face, 19th century",
+  "kind": "photo",
+  "note": "The mount says \"From the River\"; the fitted camera stands in the east court, south-east of the tomb. Plinth doors and pierced screens are clear",
+  "date": "1865/1890",
+  "date_basis": "albumen print in the museum catalog",
+  "author": "Samuel Bourne (England, 1834-1912)",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.174497,
+    "lon": 78.043558,
+    "heading_deg": 289,
+    "shows": "east and south faces",
+    "approximate": true,
+    "model": {
+      "at": [
+        142.725,
+        -56.168,
+        0.676
+      ],
+      "look": [
+        9.029,
+        -11.095,
+        27.239
+      ],
+      "fov": 34.226,
+      "size_px": [
+        1280,
+        1059
+      ],
+      "residual_px": 8.1,
+      "quality": "rough"
+    }
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "8b815695bf56c49b5f88903337cf377117f5676f474c328f967de1b133c36203",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

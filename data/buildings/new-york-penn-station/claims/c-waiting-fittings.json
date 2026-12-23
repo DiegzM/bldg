@@ -1,0 +1,18 @@
+{
+  "id": "c-waiting-fittings",
+  "attribute": "waiting_room.fittings",
+  "value": "marble booths, lamp standards, stairs 12.1 and 5.5 m wide",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "mono_waiting",
+    "mono_room_detail",
+    "asce_gibbs"
+  ],
+  "locator": "plates 300, 306, 310; ASCE p. 249 (stair 40 ft wide)",
+  "method": "Places from the plan, heights from the photograph",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-stripped-1995",
+  "attribute": "dates.stripped",
+  "value": "fittings of the 1960s torn out from the end of July 1995; rebuilding to 1999",
+  "valid_from": 1995,
+  "valid_to": 1999,
+  "level": "documented",
+  "sources": [
+    "wiki_de",
+    "bt_exhibition",
+    "spree_1996",
+    "site_1998"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

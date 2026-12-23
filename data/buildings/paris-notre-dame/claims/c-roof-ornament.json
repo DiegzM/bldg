@@ -1,0 +1,19 @@
+{
+  "id": "c-roof-ornament",
+  "attribute": "roof.ornament",
+  "value": "a pierced lead crest along the ridges and small lead dormers on the roof slopes",
+  "level": "inferred",
+  "valid_from": 1859,
+  "valid_to": null,
+  "sources": [
+    "loc_south",
+    "loc_southwest",
+    "fl_apse_2013",
+    "quinet_1855",
+    "aerial_1955_sw"
+  ],
+  "locator": null,
+  "method": "on photos from about 1860 to 2013, not on the photo of about 1855, where the ridge is bare",
+  "derived_from": [],
+  "note": "Plate 56-57 of 1853 shows a bare ridge, so the crest is taken as part of the works that ended with the spire. Lost in 2019, made again in 2024."
+}

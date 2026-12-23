@@ -1,0 +1,16 @@
+{
+  "id": "c-old-date",
+  "attribute": "older_temple.dates",
+  "value": "begun after 490 BC, burnt unfinished by the Persians in 480 BC",
+  "level": "inferred",
+  "valid_from": -490,
+  "valid_to": -447,
+  "sources": [
+    "wp_parthenon",
+    "dooge_1909"
+  ],
+  "locator": null,
+  "method": "marks of fire on its steps and drums, drums reused in the north wall; the exact start is argued over",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-floor",
+  "attribute": "floor.finish",
+  "value": "marble",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016",
+    "fl_door_2019"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,88 @@
+{
+  "id": "nave_cornice_west",
+  "name": "Cornice of the nave",
+  "generator": "ndame_moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            16.2,
+            -8.1
+          ],
+          [
+            28.1,
+            -8.1
+          ]
+        ],
+        "z": 32.6,
+        "out": 0.35,
+        "h": 0.5
+      },
+      {
+        "path": [
+          [
+            16.2,
+            -8.1
+          ],
+          [
+            28.1,
+            -8.1
+          ]
+        ],
+        "z": 33.4,
+        "out": 0.6,
+        "h": 0.7
+      },
+      {
+        "path": [
+          [
+            28.1,
+            8.1
+          ],
+          [
+            16.2,
+            8.1
+          ]
+        ],
+        "z": 32.6,
+        "out": 0.35,
+        "h": 0.5
+      },
+      {
+        "path": [
+          [
+            28.1,
+            8.1
+          ],
+          [
+            16.2,
+            8.1
+          ]
+        ],
+        "z": 33.4,
+        "out": 0.6,
+        "h": 0.7
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

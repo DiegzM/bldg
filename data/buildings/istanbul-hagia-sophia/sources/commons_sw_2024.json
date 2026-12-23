@@ -1,0 +1,44 @@
+{
+  "id": "commons_sw_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_from_Northwest,_2024.jpg",
+  "title": "South-west side in 2024",
+  "kind": "photo",
+  "note": "Titled north-west by its author, but the south side shows. Towers, red side wall, brick ramp and west minaret; scaffold round the finial.",
+  "date": "2024-08-10",
+  "date_basis": "EXIF date on the file page",
+  "author": "Julian Lupyan",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e19c9515a420041304e2cc09c20754f505fe4c9e506a72d05187c1b6f55d2f85",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0072,
+    "lon": 28.9792,
+    "heading_deg": 40,
+    "shows": "south side with two buttress towers, south-west and brick minarets",
+    "approximate": true,
+    "model": {
+      "at": [
+        -78.51,
+        -149.149,
+        1.009
+      ],
+      "look": [
+        -11.184,
+        -30.576,
+        46.675
+      ],
+      "fov": 27.272,
+      "size_px": [
+        1280,
+        884
+      ],
+      "residual_px": 5.7,
+      "quality": "good"
+    }
+  }
+}

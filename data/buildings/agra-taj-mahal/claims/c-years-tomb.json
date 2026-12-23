@@ -1,0 +1,15 @@
+{
+  "id": "c-years-tomb",
+  "attribute": "tomb built",
+  "value": "1632 to 1643",
+  "valid_from": 1643,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table"
+  ],
+  "locator": "construction section",
+  "method": null,
+  "derived_from": [],
+  "note": "signed south arch inside dated 1638/39; complete at the twelfth anniversary, 1643"
+}

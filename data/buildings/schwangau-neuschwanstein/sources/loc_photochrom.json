@@ -1,0 +1,43 @@
+{
+  "id": "loc_photochrom",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_LOC_print.jpg",
+  "title": "Photochrom: the castle from the north-east",
+  "kind": "photo",
+  "note": "Square Tower and gatehouse finished; brick and stone colors as printed.",
+  "date": "1890/1905",
+  "date_basis": "date of the Library of Congress photochrom series",
+  "author": "Detroit Publishing Co.",
+  "publisher": "Library of Congress, via Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5586,
+    "lon": 10.7528,
+    "heading_deg": 245,
+    "shows": "gate side",
+    "approximate": true,
+    "model": {
+      "at": [
+        305.702,
+        -27.936,
+        5.336
+      ],
+      "look": [
+        16.053,
+        -23.215,
+        -0.316
+      ],
+      "fov": 31.858,
+      "size_px": [
+        1280,
+        908
+      ],
+      "residual_px": 3.3,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "5aa38a34f842d87672995543ccc3b9e6758f3fb6df254093e18361382819f006",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

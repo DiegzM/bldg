@@ -1,0 +1,16 @@
+{
+  "id": "c-shell-roofless",
+  "attribute": "interior.roofless",
+  "value": "open to the sky between the fire and the rebuilding",
+  "valid_from": 1814,
+  "valid_to": 1817,
+  "level": "documented",
+  "sources": [
+    "munger_1814",
+    "whha_1790s"
+  ],
+  "locator": "watercolor: sky through the upper windows; text",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

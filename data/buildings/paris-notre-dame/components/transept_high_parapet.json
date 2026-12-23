@@ -1,0 +1,88 @@
+{
+  "id": "transept_high_parapet",
+  "name": "Parapet below the transept roof",
+  "generator": "ndame_balustrades",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            62.2,
+            -8.5
+          ],
+          [
+            62.2,
+            -18.9
+          ]
+        ],
+        "z": 34.08,
+        "h": 1.4,
+        "pitch": 1.5,
+        "t": 0.2
+      },
+      {
+        "path": [
+          [
+            80.0,
+            -18.9
+          ],
+          [
+            80.0,
+            -8.5
+          ]
+        ],
+        "z": 34.08,
+        "h": 1.4,
+        "pitch": 1.5,
+        "t": 0.2
+      },
+      {
+        "path": [
+          [
+            62.2,
+            18.9
+          ],
+          [
+            62.2,
+            8.5
+          ]
+        ],
+        "z": 34.08,
+        "h": 1.4,
+        "pitch": 1.5,
+        "t": 0.2
+      },
+      {
+        "path": [
+          [
+            80.0,
+            8.5
+          ],
+          [
+            80.0,
+            18.9
+          ]
+        ],
+        "z": 34.08,
+        "h": 1.4,
+        "pitch": 1.5,
+        "t": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-transept",
+    "c-heights",
+    "c-nave-built",
+    "c-color-stone"
+  ]
+}

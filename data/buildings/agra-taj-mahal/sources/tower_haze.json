@@ -1,0 +1,24 @@
+{
+  "id": "tower_haze",
+  "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Mosque_(23194271756).jpg",
+  "title": "River terrace tower",
+  "kind": "photo",
+  "note": "Three storeys of a sandstone corner tower and its marble dome",
+  "date": "2015-11-14",
+  "date_basis": "date on the file page",
+  "author": "Gary Todd from Xinzheng, China",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1746,
+    "lon": 78.041,
+    "heading_deg": 250,
+    "shows": "south-west terrace tower",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "af95604db8b54556eee4761f860613a9614b30c077421c36db8507eaaacaa38d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

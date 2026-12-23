@@ -1,0 +1,95 @@
+{
+  "id": "porch-4",
+  "name": "Arched porch",
+  "generator": "ala_rooms",
+  "params": {
+    "length": 22.66,
+    "depth": 2.69,
+    "height": 3.3,
+    "t": 0.55,
+    "S": [
+      {
+        "at": 2.27,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      },
+      {
+        "at": 6.81,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      },
+      {
+        "at": 11.35,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      },
+      {
+        "at": 15.89,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      },
+      {
+        "at": 20.43,
+        "w": 2.3,
+        "sill": 0.0,
+        "head": 2.5,
+        "top": "arch",
+        "rise": 0.6
+      }
+    ],
+    "skip": "N",
+    "roof": true,
+    "parapet": 0.3,
+    "rough": 0,
+    "spouts": 3.2,
+    "W": [
+      {
+        "at": 1.5,
+        "w": 1.1,
+        "sill": 0.05,
+        "head": 2.1
+      }
+    ],
+    "E": [
+      {
+        "at": 1.5,
+        "w": 1.1,
+        "sill": 0.05,
+        "head": 2.1
+      }
+    ]
+  },
+  "position": [
+    -49.36,
+    35.92,
+    -0.4
+  ],
+  "rotation_deg": 90.0,
+  "valid_from": 1758,
+  "valid_to": 1837,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-west-rooms",
+    "c-west-rooms-place",
+    "c-westwall-size",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

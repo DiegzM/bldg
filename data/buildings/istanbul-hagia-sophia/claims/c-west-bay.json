@@ -1,0 +1,17 @@
+{
+  "id": "c-west-bay",
+  "attribute": "outside of the west window",
+  "value": "one great half-round lattice between two columns, 14.4 m wide; brick arch rising to 32.3 m over a flat wall top at 29.4 m",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_w_2009",
+    "commons_w_2011",
+    "fossati_1852_west"
+  ],
+  "locator": null,
+  "method": "measured on the photo of 2009 with its fitted camera",
+  "derived_from": [],
+  "note": ""
+}

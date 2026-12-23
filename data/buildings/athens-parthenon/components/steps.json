@@ -1,0 +1,68 @@
+{
+  "id": "steps",
+  "name": "Three marble steps",
+  "generator": "parth_steps",
+  "params": {
+    "x0": 0,
+    "y0": 0,
+    "x1": 69.54,
+    "y1": 30.89,
+    "steps": [
+      [
+        0,
+        1.332,
+        1.885
+      ],
+      [
+        0.71,
+        0.816,
+        1.332
+      ],
+      [
+        1.42,
+        0.45,
+        0.816
+      ],
+      [
+        1.52,
+        0.3,
+        0.45
+      ]
+    ],
+    "half_steps": [
+      [
+        "E",
+        13.2,
+        17.7,
+        0.35,
+        2
+      ],
+      [
+        "W",
+        13.2,
+        17.7,
+        0.35,
+        2
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -447,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-plan-steps",
+    "c-step-heights",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-small-mosque-look",
+  "attribute": "small_mosque.look",
+  "value": "one tiled dome on a drum, porch of three pointed arches on re-used columns with three small domes, plastered walls with a low row of arched windows",
+  "level": "documented",
+  "valid_from": 1710,
+  "valid_to": 1843,
+  "sources": [
+    "peytier_1830s",
+    "rorbye_1835",
+    "stuart_1751"
+  ],
+  "locator": "the views",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

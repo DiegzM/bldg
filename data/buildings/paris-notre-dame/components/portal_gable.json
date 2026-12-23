@@ -1,0 +1,40 @@
+{
+  "id": "portal_gable",
+  "name": "Gable over the north portal",
+  "generator": "ndame_gables",
+  "params": {
+    "items": [
+      {
+        "a": [
+          1.1,
+          19.8
+        ],
+        "b": [
+          1.1,
+          8.6
+        ],
+        "z": 8.385,
+        "h": 6.045,
+        "t": 0.25,
+        "bare": true,
+        "edge": 0.25,
+        "crockets": 9
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ]
+}

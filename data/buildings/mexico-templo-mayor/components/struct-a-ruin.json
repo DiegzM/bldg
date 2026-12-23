@@ -1,0 +1,42 @@
+{
+  "id": "struct-a-ruin",
+  "name": "Structure A, a low altar, as found",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -23.6,
+        40.1,
+        -15.3,
+        45.7
+      ],
+      "z0": -1.0,
+      "foot": 3.0,
+      "tiers": [
+        {
+          "h": 1.6,
+          "lean": 0.25
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-structure-a",
+    "c-stage6-date",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "replaces": "struct-a"
+}

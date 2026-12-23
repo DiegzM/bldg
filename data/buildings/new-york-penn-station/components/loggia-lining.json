@@ -1,0 +1,48 @@
+{
+  "id": "loggia-lining",
+  "name": "Loggia: stone beside the great arch",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        133.42,
+        57.02,
+        0.0,
+        133.5,
+        57.74,
+        16.0
+      ],
+      [
+        133.42,
+        69.86,
+        0.0,
+        133.5,
+        70.58,
+        16.0
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

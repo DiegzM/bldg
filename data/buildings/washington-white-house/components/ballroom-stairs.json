@@ -1,0 +1,33 @@
+{
+ "id": "ballroom-stairs",
+ "name": "Ballroom works, broad stairs",
+ "generator": "wh_steps",
+ "params": {
+  "a": [
+   90,
+   -35.02
+  ],
+  "b": [
+   90,
+   -59.98
+  ],
+  "z0": 0,
+  "z1": 4.0,
+  "n": 14,
+  "go": 0.3
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 2026,
+ "valid_to": null,
+ "claims": [
+  "c-ballroom-2026",
+  "c-color-concrete"
+ ],
+ "color": {
+  "claim": "c-color-concrete"
+ }
+}

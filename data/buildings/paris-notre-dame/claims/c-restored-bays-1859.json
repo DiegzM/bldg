@@ -1,0 +1,16 @@
+{
+  "id": "c-restored-bays-1859",
+  "attribute": "bays.first_design_rebuilt",
+  "value": "small high window over a round opening, in the bays next to the crossing",
+  "level": "inferred",
+  "valid_from": 1859,
+  "valid_to": null,
+  "sources": [
+    "fl_crossing_2025",
+    "loc_buttresses"
+  ],
+  "locator": null,
+  "method": "the round openings show in the photos; plate 56 of 1853 does not have them, so they came later in the restoration",
+  "derived_from": [],
+  "note": ""
+}

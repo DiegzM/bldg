@@ -1,0 +1,45 @@
+{
+  "id": "photo_ne_2025",
+  "url": "https://commons.wikimedia.org/wiki/File:Parthenon_in_May_2025.jpg",
+  "title": "Photo 2025: north-east corner",
+  "kind": "photo",
+  "note": "North colonnade with white patches of new marble, cornice blocks standing singly, both pediment corners.",
+  "date": "2025-05-26",
+  "date_basis": "photo data",
+  "author": "Maksimsokolov",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0c41f0ca4d0403394370c6e6e127c5fdc8abd2c9f2f5a782bec26452d4a407b4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97195,
+    "lon": 23.72735,
+    "heading_deg": 232,
+    "shows": "east front and north side",
+    "approximate": true,
+    "model": {
+      "at": [
+        84.619,
+        57.794,
+        1.369
+      ],
+      "look": [
+        57.319,
+        25.219,
+        11.224
+      ],
+      "fov": 37.505,
+      "roll_deg": -1.188,
+      "size_px": [
+        1280,
+        823
+      ],
+      "residual_px": 5.1,
+      "quality": "good"
+    }
+  }
+}

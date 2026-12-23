@@ -1,0 +1,17 @@
+{
+  "id": "c-roofs",
+  "attribute": "roofs.hall",
+  "value": "a tiled gable roof along each aisle with a gutter over each arcade",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "pnoa_ortho",
+    "mae_section_1873",
+    "osm_mosque"
+  ],
+  "locator": "roofs from above",
+  "method": null,
+  "derived_from": [],
+  "note": "Seen today and in 1873; taken as the form from the start."
+}

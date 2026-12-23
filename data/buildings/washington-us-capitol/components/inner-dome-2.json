@@ -1,0 +1,77 @@
+{
+  "id": "inner-dome-2",
+  "name": "Coffered inner dome of iron, part 2 of 4",
+  "generator": "uscap_coffers",
+  "params": {
+    "line": [
+      [
+        13.9,
+        39.1
+      ],
+      [
+        13.85,
+        40.6
+      ],
+      [
+        13.6,
+        42.6
+      ],
+      [
+        13.2,
+        44.6
+      ],
+      [
+        12.6,
+        46.6
+      ],
+      [
+        11.8,
+        48.6
+      ],
+      [
+        10.9,
+        50.2
+      ],
+      [
+        9.9,
+        51.6
+      ]
+    ],
+    "rows": 5,
+    "n": 36,
+    "first": 0,
+    "deep": 0.32,
+    "rib": 0.62,
+    "steps": 2,
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1864,
+  "claims": [
+    "c-inner-dome",
+    "c-iron-dome",
+    "c-finish-plaster",
+    "c-color-rotunda-dome"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-rotunda-dome"
+  }
+}

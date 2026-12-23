@@ -1,0 +1,25 @@
+{
+  "id": "fortepan_1937",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia._Fortepan_76187.jpg",
+  "title": "Hagia Sophia from the south-west, 1937",
+  "kind": "photo",
+  "note": "South side and west half dome. The painted stripes are almost gone, only faint stone-like courses are left; round-arched niches at the foot of the west half dome; flat roof of the south-west exedra.",
+  "date": "1937",
+  "date_basis": "caption of the archive",
+  "author": "Fortepan 76187",
+  "publisher": "Fortepan, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c174c94f397055aade315442ae6d3367076035404b85dede120fccf3b6d081bf",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0072,
+    "lon": 28.9785,
+    "heading_deg": 50,
+    "shows": "south-west side",
+    "approximate": true
+  }
+}

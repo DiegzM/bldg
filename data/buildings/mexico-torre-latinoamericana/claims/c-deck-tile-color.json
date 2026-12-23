@@ -1,0 +1,15 @@
+{
+  "id": "c-deck-tile-color",
+  "attribute": "lookout.color",
+  "value": "#8fa3ad",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_deck_2015"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

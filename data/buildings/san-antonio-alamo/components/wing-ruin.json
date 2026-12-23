@@ -1,0 +1,114 @@
+{
+  "id": "wing-ruin",
+  "name": "South wall of the court, unbroken",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          10.57,
+          0
+        ],
+        "b": [
+          32.0,
+          0
+        ],
+        "t": 1.11,
+        "z0": -1.0,
+        "top": {
+          "z": [
+            [
+              0,
+              4.6
+            ],
+            [
+              4,
+              4.2
+            ],
+            [
+              7.6,
+              3.7
+            ],
+            [
+              11.3,
+              3.9
+            ],
+            [
+              21.4,
+              4.55
+            ]
+          ],
+          "rough": 0.12,
+          "seed": 241
+        },
+        "openings": [
+          {
+            "at": 7.5,
+            "w": 1.0,
+            "sill": -0.3,
+            "head": 2.1
+          },
+          {
+            "at": 2.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 5.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 10.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 13.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 16.6,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          },
+          {
+            "at": 19.4,
+            "w": 1.05,
+            "sill": 4.0,
+            "head": 5.5
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1758,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-compound-built",
+    "c-convento-plan",
+    "c-convento-heights",
+    "c-convento-two-storey",
+    "c-ruin-convento",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "side-pediment-s",
+ "name": "Side pediment, south",
+ "generator": "brt_pediment",
+ "params": {
+  "a": [
+   20.72,
+   -1.35
+  ],
+  "b": [
+   32.48,
+   -1.35
+  ],
+  "z": 27.35,
+  "depth": 3.0,
+  "rise": 4.3,
+  "cornice": 0.7,
+  "out": 0.8,
+  "sunk": 0.6,
+  "figures": 5,
+  "seed": 3,
+  "roof": "#7b8a80"
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "Figures are plain stand-ins: size and place are right, likeness is not claimed."
+}

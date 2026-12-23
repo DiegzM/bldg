@@ -1,0 +1,45 @@
+{
+  "id": "old-north-o-parapet-1819",
+  "name": "West side and end of the north (old Senate) wing, parapet with balustrade",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        17.2,
+        53.55
+      ],
+      [
+        -18.7,
+        53.55
+      ],
+      [
+        -18.7,
+        24.47
+      ]
+    ],
+    "closed": false,
+    "posts": 3.2,
+    "step": 0.6,
+    "thick": 0.36,
+    "solid": []
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-color-white"
+  ],
+  "replaces": "old-north-o-parapet",
+  "color": {
+    "claim": "c-color-white"
+  }
+}

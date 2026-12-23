@@ -1,0 +1,45 @@
+{
+ "id": "parapet-west-block",
+ "name": "Balustrade, west half block",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    17.4,
+    25.95
+   ],
+   [
+    0.1,
+    25.95
+   ],
+   [
+    0.1,
+    0.1
+   ],
+   [
+    17.213,
+    0.1
+   ]
+  ],
+  "z": 16.33,
+  "height": 0.99,
+  "depth": 0.02,
+  "parts": "band",
+  "back": 0.44
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-entablature",
+  "c-wall-heights",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

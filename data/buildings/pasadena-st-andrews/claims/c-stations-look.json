@@ -1,0 +1,16 @@
+{
+  "id": "c-stations-look",
+  "attribute": "stations.look",
+  "value": "a run of figures on gold over every column, patterned border above",
+  "level": "documented",
+  "valid_from": 1935,
+  "valid_to": null,
+  "sources": [
+    "socal_nave_2024",
+    "fl_nave_2019"
+  ],
+  "locator": null,
+  "method": "drawn as simple groups of figures, not a copy of the paintings",
+  "derived_from": [],
+  "note": ""
+}

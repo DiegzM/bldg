@@ -1,0 +1,17 @@
+{
+  "id": "ign_ortho",
+  "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+  "title": "IGN: aerial orthophoto (layer HR.ORTHOIMAGERY.ORTHOPHOTOS)",
+  "kind": "photo",
+  "note": "Shows the church during the repairs, with cranes and scaffolding.",
+  "date": "2021/2024",
+  "date_basis": "roof frames open, scaffolding and cranes standing",
+  "publisher": "IGN France",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

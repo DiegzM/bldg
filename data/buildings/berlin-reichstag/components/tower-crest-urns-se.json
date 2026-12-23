@@ -1,0 +1,77 @@
+{
+ "id": "tower-crest-urns-se",
+ "name": "Ornaments on the tower edge, south-east",
+ "generator": "brt_finials",
+ "params": {
+  "items": [
+   [
+    -2.31,
+    -7,
+    43.18,
+    1.0
+   ],
+   [
+    -2.31,
+    7,
+    43.18,
+    1.0
+   ],
+   [
+    2.31,
+    -7,
+    43.18,
+    1.0
+   ],
+   [
+    2.31,
+    7,
+    43.18,
+    1.0
+   ],
+   [
+    -7,
+    -2.31,
+    43.18,
+    1.0
+   ],
+   [
+    7,
+    -2.31,
+    43.18,
+    1.0
+   ],
+   [
+    -7,
+    2.31,
+    43.18,
+    1.0
+   ],
+   [
+    7,
+    2.31,
+    43.18,
+    1.0
+   ]
+  ],
+  "kind": "ball"
+ },
+ "position": [
+  57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1894,
+ "valid_to": 1961,
+ "claims": [
+  "c-tower-crowns",
+  "c-opened-1894",
+  "c-rebuilt-1960s",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

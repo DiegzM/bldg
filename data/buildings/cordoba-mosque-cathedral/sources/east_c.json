@@ -1,0 +1,24 @@
+{
+  "id": "east_c",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba_Capital_-_258_(30409820040).jpg",
+  "title": "Gate of the Sagrario, 2015",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Door arch, two lattice windows and small blind arches in plain, weathered stone.",
+  "date": "2015-11-03",
+  "date_basis": "photo data on the file page",
+  "author": "Luis Rogelio HM",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878898,
+    "lon": -4.778466,
+    "heading_deg": 240.6,
+    "shows": "Sagrario gate",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "4a09898ed357aea6b7d8e0b400af5bb295c6e359aa073ad586ee947e9331e0c6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "patio_old",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba._La_Mezquita._Patio_de_los_Naranjos_LCCN2017660370.jpg",
+  "title": "Court and tower, about 1890",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Open gallery arches on columns with bases, orange trees, tower.",
+  "date": "1890",
+  "date_basis": "library record",
+  "author": "Photoglob Co.",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879492,
+    "lon": -4.779282,
+    "heading_deg": 273.5,
+    "shows": "tower through the gallery",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "562d2dc7f9cca3941b0c8109542fc5f6738799eebad83e90c320ae35aff52641",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

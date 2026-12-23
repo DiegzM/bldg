@@ -1,0 +1,15 @@
+{
+  "id": "c-main-width",
+  "attribute": "main.width_m",
+  "value": 32.576,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_09"
+  ],
+  "locator": "written 106'-10 1/2\" along the north front",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

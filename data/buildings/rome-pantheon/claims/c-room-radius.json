@@ -1,0 +1,17 @@
+{
+  "id": "c-room-radius",
+  "attribute": "rotunda.inner_radius_m",
+  "value": 21.78,
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "fletcher_2019",
+    "durm_1905"
+  ],
+  "locator": "diameter 43.56 m from the laser scan",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

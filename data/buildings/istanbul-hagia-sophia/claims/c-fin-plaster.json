@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-plaster",
+  "attribute": "finish.plaster",
+  "value": "plaster",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009",
+    "wikipedia_en"
+  ],
+  "locator": "section 1.2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

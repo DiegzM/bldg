@@ -1,0 +1,52 @@
+{
+ "id": "tower-band-1961-nw",
+ "name": "Low tower parapet, north-west",
+ "generator": "brt_walls",
+ "params": {
+  "path": [
+   [
+    -7.2,
+    -7.2
+   ],
+   [
+    7.2,
+    -7.2
+   ],
+   [
+    7.2,
+    7.2
+   ],
+   [
+    -7.2,
+    7.2
+   ]
+  ],
+  "closed": true,
+  "z0": 39.85,
+  "z1": 41.3,
+  "t": 0.7,
+  "openings": {}
+ },
+ "position": [
+  -57.1,
+  -35.5,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-rebuilt-1960s",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

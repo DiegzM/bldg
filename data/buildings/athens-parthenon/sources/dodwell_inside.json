@@ -1,0 +1,25 @@
+{
+  "id": "dodwell_inside",
+  "url": "https://commons.wikimedia.org/wiki/File:Inside_view_of_the_Parthenon_-_Dodwell_Edward_-_1819.jpg",
+  "title": "Dodwell 1819: inside view looking west",
+  "kind": "drawing",
+  "note": "West door wall with flat lintel and a broken brick stump above, mosque porch arches at the left, north column with part of its entablature.",
+  "date": "1819",
+  "date_basis": "engraved: published June 1, 1819 (drawn 1805)",
+  "author": "Simone Pomardi for Edward Dodwell",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "43d7fd63687be8d7978c26ba604552cc8d35379e086055faecc8db8ac360d2a6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97155,
+    "lon": 23.72695,
+    "heading_deg": 257,
+    "shows": "inside, looking west",
+    "approximate": true
+  }
+}

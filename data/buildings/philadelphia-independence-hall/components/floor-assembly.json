@@ -1,0 +1,38 @@
+{
+ "id": "floor-assembly",
+ "name": "Assembly Room floor",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     19.2,
+     0.59,
+     0.4,
+     31.6,
+     12.98,
+     0.78
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-floor-heights",
+  "c-assembly-room",
+  "finish-floor",
+  "c-color-floor"
+ ],
+ "finish": {
+  "claim": "finish-floor"
+ },
+ "color": {
+  "claim": "c-color-floor"
+ }
+}

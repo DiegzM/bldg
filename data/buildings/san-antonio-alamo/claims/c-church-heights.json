@@ -1,0 +1,17 @@
+{
+  "id": "c-church-heights",
+  "attribute": "church.heights",
+  "value": "tower stumps 6.95 m, nave eaves 7.13 m, transept eaves 7.35 m, roof crown 8.93 m, gable top 10.19 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_03",
+    "habs_04",
+    "habs_07"
+  ],
+  "locator": "spot heights and scale of the sheets",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

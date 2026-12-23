@@ -1,0 +1,63 @@
+{
+  "id": "corner-portico-north",
+  "name": "North corner portico",
+  "generator": "pnyc_columns",
+  "params": {
+    "at": [
+      [
+        3.7,
+        -6.95
+      ],
+      [
+        3.7,
+        -2.65
+      ],
+      [
+        3.7,
+        2.65
+      ],
+      [
+        3.7,
+        6.95
+      ],
+      [
+        0,
+        -2.65
+      ],
+      [
+        0,
+        2.65
+      ]
+    ],
+    "z0": -3.5,
+    "z1": 11.55,
+    "radius": 0.685,
+    "top": 0.876,
+    "block": 4.45,
+    "sides": 16
+  },
+  "position": [
+    233.9,
+    119.15,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-order",
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

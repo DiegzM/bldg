@@ -1,0 +1,25 @@
+{
+  "id": "photo_in_1860",
+  "url": "https://commons.wikimedia.org/wiki/File:Ru%C3%AFne_van_het_Parthenon_op_de_Akropolis_in_Athene_Interieur_du_Parth%C3%A9non_%C3%A0_Athen%C3%A8s_(titel_op_object),_RP-F-F12419_cropped.jpg",
+  "title": "Photo about 1860: north-west part inside",
+  "kind": "photo",
+  "note": "West door wall, north wall ending in steps of small re-used blocks, one whole north column and a stump.",
+  "date": "1857/1863",
+  "date_basis": "Rijksmuseum estimate",
+  "author": "unknown",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9d7e9249b4ca68715db583d1b3091f97efd456000aceaf2ef0b5bbba532169c2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9715,
+    "lon": 23.7268,
+    "heading_deg": 300,
+    "shows": "inside, looking north-west",
+    "approximate": true
+  }
+}

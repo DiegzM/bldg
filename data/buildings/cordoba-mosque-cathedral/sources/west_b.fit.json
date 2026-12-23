@@ -1,0 +1,172 @@
+{
+  "source": "west_b",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Cordoba-Mezquita_Fassade_gm07.jpg/1280px-Cordoba-Mezquita_Fassade_gm07.jpg",
+  "size_px": [
+    1280,
+    960
+  ],
+  "points": [
+    {
+      "px": [
+        850.0,
+        10.0
+      ],
+      "at": [
+        -39.72,
+        -95.45,
+        10.9
+      ],
+      "what": "buttress 94 south edge top"
+    },
+    {
+      "px": [
+        868.0,
+        598.0
+      ],
+      "at": [
+        -39.72,
+        -95.45,
+        0.35
+      ],
+      "what": "buttress 94 south edge foot"
+    },
+    {
+      "px": [
+        550.0,
+        190.0
+      ],
+      "at": [
+        -39.72,
+        -82.9,
+        10.9
+      ],
+      "what": "buttress 81 south edge top"
+    },
+    {
+      "px": [
+        555.0,
+        625.0
+      ],
+      "at": [
+        -39.72,
+        -82.9,
+        0.35
+      ],
+      "what": "buttress 81 south edge foot"
+    },
+    {
+      "px": [
+        388.0,
+        295.0
+      ],
+      "at": [
+        -39.72,
+        -70.0,
+        10.9
+      ],
+      "what": "buttress 68 south edge top"
+    },
+    {
+      "px": [
+        388.0,
+        640.0
+      ],
+      "at": [
+        -39.72,
+        -70.0,
+        0.35
+      ],
+      "what": "buttress 68 south edge foot"
+    },
+    {
+      "px": [
+        1132.0,
+        570.0
+      ],
+      "at": [
+        -38.4,
+        -100.4,
+        0.35
+      ],
+      "what": "Ildefonso sill"
+    },
+    {
+      "px": [
+        486.0,
+        622.0
+      ],
+      "at": [
+        -38.4,
+        -75.0,
+        0.35
+      ],
+      "what": "Espiritu sill"
+    },
+    {
+      "px": [
+        1120.0,
+        215.0
+      ],
+      "at": [
+        -38.4,
+        -100.4,
+        5.5
+      ],
+      "what": "Ildefonso arch top"
+    },
+    {
+      "px": [
+        480.0,
+        440.0
+      ],
+      "at": [
+        -38.4,
+        -75.0,
+        5.5
+      ],
+      "what": "Espiritu arch top"
+    },
+    {
+      "px": [
+        294.4,
+        190.0
+      ],
+      "at": [
+        -6.8,
+        55.55,
+        57.5
+      ],
+      "what": "saint top"
+    },
+    {
+      "px": [
+        294.5,
+        224.0
+      ],
+      "at": [
+        -6.8,
+        56.35,
+        53.0
+      ],
+      "what": "lantern cornice"
+    },
+    {
+      "px": [
+        320.0,
+        278.0
+      ],
+      "at": [
+        -4.05,
+        53.6,
+        46.0
+      ],
+      "what": "clock cornice south-east"
+    }
+  ],
+  "min_z": -6,
+  "fov": [
+    34.4,
+    35.9
+  ],
+  "note": "Ledge points at 10.9 m, near the solved height; the model has 10.6 m, inside the error. The feet are read where the terrace edge cuts them off, a little above the floor. The lens is held at what the camera wrote (41 mm equivalent)."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c-fin-sand",
+  "attribute": "finish.sand",
+  "value": "stucco",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [],
+  "locator": null,
+  "method": "Sand and trodden earth; the plainest fine texture is the closest one in the list.",
+  "derived_from": [],
+  "note": ""
+}

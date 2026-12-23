@@ -1,0 +1,44 @@
+{
+  "id": "aerial_2023",
+  "url": "https://commons.wikimedia.org/wiki/File:Aerial_perspective_of_T%C5%8Ddai-ji_Buddhist_Temple.jpg",
+  "title": "Hall and cloister from the air, 2023",
+  "kind": "photo",
+  "note": "Drone view from the south: both roofs, green copper gable, platform and steps, cloister joining at the front corners.",
+  "date": "2023-06-01",
+  "date_basis": "EXIF",
+  "author": "Bob Tan",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "610ffaf607d40ec68b01c5feb593971c2a9da2de96d43527f7fc222c9d08ee48",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.6868,
+    "lon": 135.8398,
+    "heading_deg": 0,
+    "shows": "from the air, south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -1.256,
+        -284.548,
+        101.879
+      ],
+      "look": [
+        -2.648,
+        -25.722,
+        1.493
+      ],
+      "fov": 40.119,
+      "size_px": [
+        1280,
+        720
+      ],
+      "residual_px": 1.5,
+      "quality": "rough"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "source": "fl_southwest",
+  "image": "https://live.staticflickr.com/65535/52236971837_5dbd5858c8_b.jpg",
+  "size_px": [
+    948,
+    635
+  ],
+  "points": [
+    {
+      "px": [
+        632.0,
+        60.0
+      ],
+      "at": [
+        71.1,
+        0.0,
+        94.0
+      ],
+      "what": "cock tip"
+    },
+    {
+      "px": [
+        632.0,
+        93.0
+      ],
+      "at": [
+        71.1,
+        0.0,
+        89.4
+      ],
+      "what": "spire ball"
+    },
+    {
+      "px": [
+        270.0,
+        44.0
+      ],
+      "at": [
+        5.5,
+        -19.1,
+        70.5
+      ],
+      "what": "S cap"
+    },
+    {
+      "px": [
+        357.0,
+        83.0
+      ],
+      "at": [
+        16.9,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SE"
+    },
+    {
+      "px": [
+        829.0,
+        361.0
+      ],
+      "at": [
+        111.0,
+        0.0,
+        44.6
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        690.0,
+        252.0
+      ],
+      "at": [
+        63.4,
+        -25.0,
+        51.6
+      ],
+      "what": "SW pinnacle"
+    },
+    {
+      "px": [
+        776.0,
+        268.0
+      ],
+      "at": [
+        79.2,
+        -25.0,
+        51.6
+      ],
+      "what": "SE pinnacle"
+    },
+    {
+      "px": [
+        741.0,
+        290.0
+      ],
+      "at": [
+        71.3,
+        -25.6,
+        46.0
+      ],
+      "what": "south gable apex"
+    },
+    {
+      "px": [
+        748.0,
+        424.0
+      ],
+      "at": [
+        71.3,
+        -26.3,
+        25.9
+      ],
+      "what": "south rose"
+    },
+    {
+      "px": [
+        744.0,
+        333.0
+      ],
+      "at": [
+        71.3,
+        -26.1,
+        38.7
+      ],
+      "what": "south gable rose"
+    }
+  ],
+  "note": "Pairs at the sizes the model uses; the free answer is in solves/."
+}

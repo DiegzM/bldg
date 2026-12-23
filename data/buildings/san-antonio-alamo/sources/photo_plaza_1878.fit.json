@@ -1,0 +1,131 @@
+{
+  "source": "photo_plaza_1878",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Alamo_Plaza,_by_Doerr_%26_Jacobson.jpg/1280px-Alamo_Plaza,_by_Doerr_%26_Jacobson.jpg",
+  "size_px": [
+    1280,
+    670
+  ],
+  "points": [
+    {
+      "px": [
+        408,
+        346
+      ],
+      "at": [
+        30,
+        -30.37,
+        10.19
+      ],
+      "what": "gable top"
+    },
+    {
+      "px": [
+        393,
+        362
+      ],
+      "at": [
+        30,
+        -20.81,
+        6.9
+      ],
+      "what": "north tower corner top"
+    },
+    {
+      "px": [
+        427,
+        362
+      ],
+      "at": [
+        30,
+        -40,
+        6.95
+      ],
+      "what": "south tower front corner top"
+    },
+    {
+      "px": [
+        427,
+        398
+      ],
+      "at": [
+        30,
+        -40,
+        -0.1
+      ],
+      "what": "south tower front corner foot"
+    },
+    {
+      "px": [
+        453,
+        361
+      ],
+      "at": [
+        35.58,
+        -40,
+        6.9
+      ],
+      "what": "south tower rear corner top"
+    },
+    {
+      "px": [
+        454,
+        397
+      ],
+      "at": [
+        35.58,
+        -40,
+        -0.1
+      ],
+      "what": "south tower rear corner foot"
+    },
+    {
+      "px": [
+        257,
+        364
+      ],
+      "at": [
+        0.5,
+        -19.49,
+        6.3
+      ],
+      "what": "gallery corner eave"
+    },
+    {
+      "px": [
+        257,
+        395
+      ],
+      "at": [
+        0.5,
+        -19.49,
+        -0.3
+      ],
+      "what": "gallery corner foot"
+    },
+    {
+      "px": [
+        201,
+        360
+      ],
+      "at": [
+        2.94,
+        41.26,
+        6.3
+      ],
+      "what": "gallery far end eave"
+    },
+    {
+      "px": [
+        201,
+        380
+      ],
+      "at": [
+        2.94,
+        41.26,
+        -0.2
+      ],
+      "what": "gallery far end foot"
+    }
+  ],
+  "year": 1880
+}

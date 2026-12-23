@@ -1,0 +1,25 @@
+{
+  "id": "front_kudo",
+  "url": "https://commons.wikimedia.org/wiki/File:Todaiji_Daibutsuden_by_Kudo_Risaburo_(Irie_Taikichi_Memorial_Museum_of_Photography_Nara_City).jpeg",
+  "title": "Front with first scaffolds, about 1903: Kudo Risaburo",
+  "kind": "photo",
+  "note": "Pointed roof over the curved gable; scaffolding rising at the east end; props under the eaves.",
+  "date": "1903/1906",
+  "date_basis": "page says about 1903; the scaffold belongs to the start of the repair",
+  "author": "Kudo Risaburo",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "cd43e79bafd3918facc8587c702613125821d5f21e493086da52530207191bac",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.6873,
+    "lon": 135.8398,
+    "heading_deg": 0,
+    "shows": "south front",
+    "approximate": true
+  }
+}

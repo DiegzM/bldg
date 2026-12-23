@@ -1,0 +1,13 @@
+{
+  "id": "wikipedia_en",
+  "url": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba",
+  "title": "Mosque–Cathedral of Córdoba (Wikipedia, English)",
+  "kind": "text",
+  "status": "ok",
+  "note": "Dates of each phase, the minaret of 951, the tower, the dispute about the earlier church, the fire of 2025.",
+  "fail_count": 0,
+  "sha256": "f6ca3df47f0d4626500dabd51a2a09ce29fdbdbc8d754e6dbb48d828b7f5908c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

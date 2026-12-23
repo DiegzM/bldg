@@ -1,0 +1,25 @@
+{
+  "id": "alinari_5821",
+  "url": "https://commons.wikimedia.org/wiki/File:Colis%C3%A9e_ou_Amphith%C3%A9%C3%A2tre_Flavien_avec_de_nouvelles_fouilles_-_1_-_(It.I.A.a.99)_-_(It.I.A.a.99).jpg",
+  "title": "Alinari 5821: new excavations, looking west",
+  "kind": "photo",
+  "note": "East half of the arena dug out with an iron railing; west half still earth.",
+  "date": "1875/1890",
+  "date_basis": "after the digging of 1874 to 1875",
+  "author": "Fratelli Alinari",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "78c0c3daafa8caa1beb2a6ee68e189403e35c267b4c03430530bf6ddb40622be",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89,
+    "lon": 12.4929,
+    "heading_deg": 290,
+    "shows": "inside, looking west",
+    "approximate": true
+  }
+}

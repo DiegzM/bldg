@@ -1,0 +1,16 @@
+{
+  "id": "c-tower-brick",
+  "attribute": "tower.brick",
+  "value": "brick-faced stone stair tower begun 1750, 10.42 m wide and 9.45 m out from the south wall",
+  "valid_from": 1753,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_01",
+    "habs_09"
+  ],
+  "locator": "written 34'-2 1/8\" and 31'-0 1/4\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

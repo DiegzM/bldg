@@ -1,0 +1,24 @@
+{
+  "id": "river_old",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_(1856)_Charles_Clifford.jpg",
+  "title": "View over the river, 1856",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Oldest photo found of the whole south side: three tiers of arches at the west end, Salazar chapel, choir, crossing and tower as today.",
+  "date": "1856",
+  "date_basis": "file page",
+  "author": "Charles Clifford",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.875719,
+    "lon": -4.775546,
+    "heading_deg": 314.8,
+    "shows": "south side from across the river",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "fd562af386cefefa5fd530ffddf30e30c978bd076a84abcefd1a153a72b60666",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

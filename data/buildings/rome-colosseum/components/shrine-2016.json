@@ -1,0 +1,32 @@
+{
+  "id": "shrine-2016",
+  "name": "Rebuilt Station of the Cross",
+  "generator": "colos_tabernacle",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "u": 24.4,
+    "d": 50.95,
+    "z": -0.56
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2016,
+  "claims": [
+    "c-shrine-rebuilt",
+    "c-fin-travertine",
+    "c-col-travertine-clean"
+  ],
+  "finish": {
+    "claim": "c-fin-travertine"
+  },
+  "color": {
+    "claim": "c-col-travertine-clean"
+  }
+}

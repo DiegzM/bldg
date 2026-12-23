@@ -1,0 +1,54 @@
+{
+  "id": "offices_high",
+  "name": "Offices on floors 14 to 35",
+  "generator": "office_floors",
+  "params": {
+    "x0": 6.74,
+    "y0": 14,
+    "x1": 27.54,
+    "y1": 27.4,
+    "corridor": 15.6,
+    "levels": [
+      42.94,
+      46.104,
+      49.308,
+      52.512,
+      55.716,
+      58.92,
+      62.124,
+      65.328,
+      68.532,
+      71.736,
+      74.94,
+      78.144,
+      81.348,
+      84.552,
+      87.756,
+      90.96,
+      94.164,
+      97.368,
+      100.572,
+      103.776,
+      106.98,
+      110.184
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "claims": [
+    "c-offices",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

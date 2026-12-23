@@ -1,0 +1,85 @@
+{
+  "id": "small-arches-west",
+  "name": "Small steel arches, west",
+  "generator": "pnyc_arches",
+  "params": {
+    "runs": [
+      [
+        24.4,
+        23.5,
+        24.4,
+        32.03
+      ],
+      [
+        24.4,
+        32.03,
+        24.4,
+        40.57
+      ],
+      [
+        24.4,
+        40.57,
+        24.4,
+        49.1
+      ],
+      [
+        24.4,
+        49.1,
+        24.4,
+        58.9
+      ],
+      [
+        24.4,
+        58.9,
+        24.4,
+        68.7
+      ],
+      [
+        24.4,
+        68.7,
+        24.4,
+        78.5
+      ],
+      [
+        24.4,
+        78.5,
+        24.4,
+        87.03
+      ],
+      [
+        24.4,
+        87.03,
+        24.4,
+        95.57
+      ],
+      [
+        24.4,
+        95.57,
+        24.4,
+        104.1
+      ]
+    ],
+    "spring": 7.1,
+    "rise": 3.85
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1966,
+  "claims": [
+    "c-concourse-steel",
+    "c-concourse-heights",
+    "c-steel-date",
+    "c-roofless-1965",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

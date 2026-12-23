@@ -1,0 +1,17 @@
+{
+  "id": "c-skeuophylakion",
+  "attribute": "round treasury",
+  "value": "round building at the north-east corner, 15 m across",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_plan_mw",
+    "osm_church",
+    "duppel_2009"
+  ],
+  "locator": "fig 8.8",
+  "method": "plan, map and section compared; they differ by up to 2.5 m in place",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "s4b-frogs",
+  "name": "Two frogs (stand-ins)",
+  "generator": "tmay_figures",
+  "params": {
+    "items": [
+      {
+        "kind": "frog",
+        "at": [
+          -38.25,
+          7.9,
+          -2.46
+        ],
+        "size": 0.5,
+        "turn": 180,
+        "color": "#2f7fae",
+        "tone": "#c08a35"
+      },
+      {
+        "kind": "frog",
+        "at": [
+          -38.25,
+          10.6,
+          -2.46
+        ],
+        "size": 0.5,
+        "turn": 180,
+        "color": "#2f7fae",
+        "tone": "#c08a35"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "claims": [
+    "c-frogs",
+    "c-stage4b-date",
+    "c-color-north",
+    "c-color-ocher"
+  ],
+  "valid_to": 1522
+}

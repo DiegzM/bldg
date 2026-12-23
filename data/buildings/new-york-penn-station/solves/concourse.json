@@ -1,0 +1,280 @@
+{
+  "unknowns": {
+    "collar": {
+      "start": 7,
+      "near": [
+        7.15,
+        0.15
+      ],
+      "what": "collar where the lower lattice column ends"
+    },
+    "crown": {
+      "start": 21,
+      "min": 14,
+      "max": 30,
+      "what": "underside of the glazed end arch at its top"
+    },
+    "half": {
+      "start": 6.8,
+      "what": "half the distance of the two posts of the north stairs"
+    },
+    "beam": {
+      "start": 11,
+      "what": "top of the girder below the end glazing"
+    }
+  },
+  "points": {
+    "foot 71 49": [
+      71.1,
+      49.1,
+      -5.03
+    ],
+    "foot 71 78": [
+      71.1,
+      78.5,
+      -5.03
+    ],
+    "foot 71 104": [
+      71.1,
+      104.1,
+      -5.03
+    ],
+    "foot 79 49": [
+      79.0,
+      49.1,
+      -5.03
+    ],
+    "foot 79 78": [
+      79.0,
+      78.5,
+      -5.03
+    ],
+    "collar 71 49": [
+      71.1,
+      49.1,
+      "collar"
+    ],
+    "collar 71 78": [
+      71.1,
+      78.5,
+      "collar"
+    ],
+    "collar 41 78": [
+      41.1,
+      78.5,
+      "collar"
+    ],
+    "collar 41 49": [
+      41.1,
+      49.1,
+      "collar"
+    ],
+    "collar 33 78": [
+      32.7,
+      78.5,
+      "collar"
+    ],
+    "collar 24 78": [
+      24.4,
+      78.5,
+      "collar"
+    ],
+    "collar 41 104": [
+      41.1,
+      104.1,
+      "collar"
+    ],
+    "collar 71 104": [
+      71.1,
+      104.1,
+      "collar"
+    ],
+    "collar 33 104": [
+      32.7,
+      104.1,
+      "collar"
+    ],
+    "crown north": [
+      56.1,
+      104.1,
+      "crown"
+    ],
+    "beam at west column": [
+      41.1,
+      104.1,
+      "beam"
+    ],
+    "beam at east column": [
+      71.1,
+      104.1,
+      "beam"
+    ],
+    "post west": [
+      "56.1 - half",
+      104.1,
+      "beam"
+    ],
+    "post east": [
+      "56.1 + half",
+      104.1,
+      "beam"
+    ],
+    "beam 33": [
+      32.7,
+      104.1,
+      "beam"
+    ]
+  },
+  "photos": {
+    "dpc_concourse": {
+      "eye": -3.4,
+      "min_z": -5,
+      "size_px": [
+        1024,
+        825
+      ],
+      "px": {
+        "foot 71 49": [
+          792,
+          616
+        ],
+        "foot 71 78": [
+          471,
+          608
+        ],
+        "foot 71 104": [
+          357,
+          602
+        ],
+        "foot 79 49": [
+          881,
+          612
+        ],
+        "foot 79 78": [
+          547,
+          607
+        ],
+        "collar 71 49": [
+          790,
+          368
+        ],
+        "collar 71 78": [
+          470,
+          469
+        ],
+        "crown north": [
+          216,
+          329
+        ],
+        "post west": [
+          143,
+          409
+        ],
+        "post east": [
+          283,
+          437
+        ],
+        "beam at east column": [
+          357,
+          447
+        ]
+      }
+    },
+    "habs_08": {
+      "eye": -3.4,
+      "min_z": -5,
+      "size_px": [
+        1024,
+        751
+      ],
+      "px": {
+        "collar 41 49": [
+          118,
+          317
+        ],
+        "collar 41 78": [
+          431,
+          429
+        ],
+        "collar 33 78": [
+          317,
+          435
+        ],
+        "collar 24 78": [
+          212,
+          439
+        ],
+        "collar 41 104": [
+          550,
+          472
+        ],
+        "collar 33 104": [
+          463,
+          473
+        ],
+        "crown north": [
+          728,
+          254
+        ],
+        "post west": [
+          644,
+          379
+        ],
+        "post east": [
+          803,
+          373
+        ],
+        "beam at west column": [
+          550,
+          385
+        ]
+      }
+    },
+    "habs_09": {
+      "size_px": [
+        726,
+        1024
+      ],
+      "px": {
+        "collar 41 78": [
+          146,
+          571
+        ],
+        "collar 71 78": [
+          582,
+          573
+        ],
+        "collar 41 104": [
+          207,
+          594
+        ],
+        "collar 71 104": [
+          521,
+          595
+        ],
+        "collar 33 104": [
+          117,
+          594
+        ],
+        "post west": [
+          293.5,
+          511
+        ],
+        "post east": [
+          432.5,
+          511
+        ],
+        "beam at west column": [
+          207,
+          511
+        ],
+        "beam at east column": [
+          521,
+          511
+        ]
+      }
+    }
+  },
+  "check": [],
+  "note": "Plan positions of the columns come from plate 300, floor level from plate 302. The heights were unknown."
+}

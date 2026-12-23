@@ -1,0 +1,25 @@
+{
+  "id": "frog_altar_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:Initial_steps_-_Templo_Mayor_-_Mexico_2024.jpg",
+  "title": "Altar of the frogs in 2024",
+  "kind": "photo",
+  "note": "A block in the platform stair with a frog on each front corner.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "ed588ef0c74bb03e27836716a0b871c953e0702e63e1c21501514e19e027c4f6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43503,
+    "lon": -99.13181,
+    "heading_deg": 90,
+    "shows": "altar of the frogs",
+    "approximate": true
+  }
+}

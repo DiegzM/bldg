@@ -1,0 +1,58 @@
+{
+  "id": "nave-west-piers",
+  "name": "Piers at the west end of the arches",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0.7,
+          0
+        ],
+        "b": [
+          2.61,
+          0
+        ],
+        "t": 0.7,
+        "top": 19.46,
+        "z0": 0,
+        "openings": []
+      },
+      {
+        "a": [
+          2.61,
+          15.5
+        ],
+        "b": [
+          0.7,
+          15.5
+        ],
+        "t": 0.7,
+        "top": 19.46,
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-nave-size",
+    "c-columns-place",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

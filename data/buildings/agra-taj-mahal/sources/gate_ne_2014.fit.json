@@ -1,0 +1,250 @@
+{
+ "source": "gate_ne_2014",
+ "size_px": [
+  1280,
+  851
+ ],
+ "points": [
+  {
+   "px": [
+    505.0,
+    55.0
+   ],
+   "at": [
+    9.051,
+    -351.6,
+    27.234
+   ],
+   "what": "N portal spire tip E"
+  },
+  {
+   "px": [
+    864.0,
+    110.0
+   ],
+   "at": [
+    -9.051,
+    -351.6,
+    27.234
+   ],
+   "what": "N portal spire tip W"
+  },
+  {
+   "px": [
+    515.0,
+    214.0
+   ],
+   "at": [
+    9.051,
+    -351.6,
+    20.312
+   ],
+   "what": "N portal parapet E"
+  },
+  {
+   "px": [
+    866.0,
+    252.0
+   ],
+   "at": [
+    -9.051,
+    -351.6,
+    20.312
+   ],
+   "what": "N portal parapet W"
+  },
+  {
+   "px": [
+    500.0,
+    306.0
+   ],
+   "at": [
+    9.051,
+    -351.6,
+    16.138
+   ],
+   "what": "N flank parapet E"
+  },
+  {
+   "px": [
+    880.0,
+    343.0
+   ],
+   "at": [
+    -9.051,
+    -351.6,
+    16.138
+   ],
+   "what": "N flank parapet W"
+  },
+  {
+   "px": [
+    703.0,
+    338.0
+   ],
+   "at": [
+    0.0,
+    -351.6,
+    15.301
+   ],
+   "what": "N arch apex"
+  },
+  {
+   "px": [
+    581.0,
+    693.0
+   ],
+   "at": [
+    6.183,
+    -351.6,
+    0.1
+   ],
+   "what": "N arch foot E"
+  },
+  {
+   "px": [
+    836.0,
+    688.0
+   ],
+   "at": [
+    -6.183,
+    -351.6,
+    0.1
+   ],
+   "what": "N arch foot W"
+  },
+  {
+   "px": [
+    430.0,
+    375.0
+   ],
+   "at": [
+    12.403,
+    -351.6,
+    12.713
+   ],
+   "what": "N niche upper apex E"
+  },
+  {
+   "px": [
+    938.0,
+    411.0
+   ],
+   "at": [
+    -12.403,
+    -351.6,
+    12.713
+   ],
+   "what": "N niche upper apex W"
+  },
+  {
+   "px": [
+    430.0,
+    552.0
+   ],
+   "at": [
+    12.403,
+    -351.6,
+    5.626
+   ],
+   "what": "N niche lower apex E"
+  },
+  {
+   "px": [
+    947.0,
+    565.0
+   ],
+   "at": [
+    -12.403,
+    -351.6,
+    5.626
+   ],
+   "what": "N niche lower apex W"
+  },
+  {
+   "px": [
+    428.0,
+    505.0
+   ],
+   "at": [
+    12.403,
+    -351.6,
+    7.562
+   ],
+   "what": "N niche upper sill E"
+  },
+  {
+   "px": [
+    940.0,
+    528.0
+   ],
+   "at": [
+    -12.403,
+    -351.6,
+    7.562
+   ],
+   "what": "N niche upper sill W"
+  },
+  {
+   "px": [
+    291.0,
+    80.0
+   ],
+   "at": [
+    18.279,
+    -352.669,
+    25.032
+   ],
+   "what": "NE kiosk tip"
+  },
+  {
+   "px": [
+    1016.0,
+    185.0
+   ],
+   "at": [
+    -18.279,
+    -352.669,
+    25.032
+   ],
+   "what": "NW kiosk tip"
+  },
+  {
+   "px": [
+    180.0,
+    268.0
+   ],
+   "at": [
+    18.279,
+    -384.531,
+    25.032
+   ],
+   "what": "SE kiosk tip"
+  },
+  {
+   "px": [
+    508.0,
+    693.0
+   ],
+   "at": [
+    9.051,
+    -351.6,
+    0.0
+   ],
+   "what": "N portal foot E"
+  },
+  {
+   "px": [
+    890.0,
+    690.0
+   ],
+   "at": [
+    -9.051,
+    -351.6,
+    0.0
+   ],
+   "what": "N portal foot W"
+  }
+ ],
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Main_Gateway_-_North-eastern_View_-_Taj_Mahal_Complex_-_Agra_2014-05-14_3954.JPG/1280px-Main_Gateway_-_North-eastern_View_-_Taj_Mahal_Complex_-_Agra_2014-05-14_3954.JPG"
+}

@@ -8,9 +8,9 @@
   "sha256": null,
   "content_type": null,
   "retrieved_at": null,
-  "last_checked": "2026-12-16",
-  "status": "suspect",
-  "fail_count": 2,
+  "last_checked": "2026-12-21",
+  "status": "blocked",
+  "fail_count": 0,
   "view": {
     "lat": 34.150328,
     "lon": -118.148817,

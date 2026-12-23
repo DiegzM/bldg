@@ -1,0 +1,122 @@
+{
+  "source": "stage2_2015",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        540.0,
+        450.0
+      ],
+      "at": [
+        1.728,
+        -1.9,
+        -1.3
+      ],
+      "what": "top step at the south flight"
+    },
+    {
+      "px": [
+        800.0,
+        395.0
+      ],
+      "at": [
+        5.25,
+        -3.1,
+        -0.859
+      ],
+      "what": "south shrine, north block, south foot"
+    },
+    {
+      "px": [
+        655.0,
+        397.0
+      ],
+      "at": [
+        5.25,
+        -0.5,
+        -0.859
+      ],
+      "what": "south shrine, north block, north foot"
+    },
+    {
+      "px": [
+        635.0,
+        395.0
+      ],
+      "at": [
+        5.25,
+        0.05,
+        -0.859
+      ],
+      "what": "north shrine, south block, south foot"
+    },
+    {
+      "px": [
+        530.0,
+        390.0
+      ],
+      "at": [
+        5.25,
+        2.422,
+        -0.859
+      ],
+      "what": "north shrine, south block, north foot"
+    },
+    {
+      "px": [
+        303.0,
+        398.0
+      ],
+      "at": [
+        5.25,
+        14.9,
+        -1.518
+      ],
+      "what": "north shrine, north block, north foot"
+    },
+    {
+      "px": [
+        347.0,
+        393.0
+      ],
+      "at": [
+        5.25,
+        12.5,
+        -1.518
+      ],
+      "what": "north shrine, north block, south foot"
+    },
+    {
+      "px": [
+        173.0,
+        430.0
+      ],
+      "at": [
+        1.728,
+        13.6,
+        -1.959
+      ],
+      "what": "top step, north end"
+    },
+    {
+      "px": [
+        370.0,
+        408.0
+      ],
+      "at": [
+        3.663,
+        6.154,
+        -1.3
+      ],
+      "what": "chacmool, foot"
+    }
+  ],
+  "fov": [
+    44,
+    56
+  ],
+  "min_z": -4
+}

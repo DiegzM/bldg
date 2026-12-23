@@ -1,0 +1,15 @@
+{
+  "id": "c-clock-case-sizes",
+  "attribute": "clock.west_sizes",
+  "value": "base 2.56 m wide to 2.97 m, shaft 2.06 m wide to 10.6 m, hood 3.48 m wide to 15.8 m, dial 2.5 m across",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_19"
+  ],
+  "locator": "scaled from the west elevation, 3/16 inch to the foot",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

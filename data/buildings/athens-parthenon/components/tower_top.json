@@ -1,0 +1,63 @@
+{
+  "id": "tower_top",
+  "name": "Bell tower above the roof",
+  "generator": "parth_tower",
+  "params": {
+    "x0": 7.05,
+    "y0": 6.43,
+    "x1": 10.27,
+    "y1": 10.17,
+    "z0": 14.58,
+    "z1": 21.5,
+    "openings": [
+      [
+        "S",
+        1.6,
+        0.9,
+        18.2,
+        20.4
+      ],
+      [
+        "W",
+        1.9,
+        0.9,
+        18.2,
+        20.4
+      ],
+      [
+        "N",
+        1.6,
+        0.9,
+        18.2,
+        20.4
+      ],
+      [
+        "E",
+        1.9,
+        0.9,
+        18.2,
+        20.4
+      ]
+    ],
+    "roof": 1.6,
+    "cornice": 0.12
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1205,
+  "valid_to": 1460,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-tower",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

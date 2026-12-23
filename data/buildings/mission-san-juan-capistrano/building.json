@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "id": "mission-san-juan-capistrano",
+  "name": "Mission San Juan Capistrano",
+  "address": "26801 Ortega Highway, San Juan Capistrano, CA",
+  "type": "church",
+  "place": {
+    "city": "San Juan Capistrano",
+    "region": "CA",
+    "country": "US"
+  },
+  "summary": "A Spanish mission founded in 1776: the ruin of a great domed stone church that fell in the earthquake of 1812, the older adobe Serra chapel that is still in use, and ranges of workshops and corridors around a patio.",
+  "status_today": "stands",
+  "location": {
+    "lat": 33.5020118,
+    "lon": -117.6622065,
+    "bearing_deg": 4.3,
+    "accuracy_m": 2,
+    "origin": "south-west corner of the dug-out base of the bell tower: model (0, 0, 0), at the floor of the stone church",
+    "basis": "The measured plan of the stone church laid over the OpenStreetMap outline and the 2026 aerial (stated accuracy 5 m or better); the church axis runs 4.3 degrees east of north, and the south range, north wing and barracks fall within about 1 m. Checked again on two aerials with fitted lean: Esri leaves 0.2 m west and 0.5 m south, the USGS NAIP picture 0.7 m west and 0.5 m north.",
+    "sources": [
+      "osm_church",
+      "osm_south",
+      "air_2026",
+      "habs_sheet_02",
+      "lidar_3dep"
+    ],
+    "elevation": {
+      "height_m": 38.3,
+      "datum": "NAVD 88 (North American Vertical Datum of 1988)",
+      "accuracy_m": 0.2,
+      "level": "documented",
+      "basis": "Lidar bare earth inside the roofless nave, which the laser sees from above, reads 38.2 to 38.4 m over its whole length. Only this one height source was found.",
+      "sources": [
+        "lidar_3dep"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Mission San Juan Capistrano (Texas)",
+      "address": "San Antonio, TX",
+      "why": "a mission of the same name, HABS TX-321"
+    },
+    {
+      "name": "Mission Basilica San Juan Capistrano",
+      "address": "31520 Camino Capistrano, San Juan Capistrano, CA",
+      "why": "the parish church finished in 1986 next door, modeled on the lost stone church"
+    },
+    {
+      "name": "Mission Vieja (first site)",
+      "address": "inland, San Juan Creek",
+      "why": "where the mission stood before it moved here about 1778"
+    }
+  ],
+  "orientation": "the stone church runs south to north, its tower door at the south and altar at the north; the patio lies to its west behind the Serra chapel. Model axes: +Y along the stone church toward the altar (4.3 degrees east of north), +X to the right of it; z 0 is the floor of the stone church. The site is drawn flat",
+  "notes": "Founded 1 November 1776, moved here about 1778. The stone church was built 1797-1806 and stood six years; the earthquake of 8 December 1812 threw down the tower and nave and killed about 40 people. The mission was taken from the church in 1833-34, sold in 1845, given back in 1865. The Landmarks Club saved roofs and walls from 1895; Father St. John O'Sullivan, who came in 1910, restored the Serra chapel in 1922-25. Sizes come from the measured drawings of 1936-37 for the stone church, chapel, padres' house and south wing. The north, west and barracks ranges follow a plan of 1916, ruins and aerials, so their doors and windows are partly guessed.",
+  "open_questions": [
+    "How did the bell tower look above its base? Only its place, a tradition of 120 feet and a gilded cock are known; the stages, openings and dome are guessed.",
+    "Exact years are missing for: the loss of the patio corridor roofs, the fall of the transept domes (1860s), the ruin of the north and west ranges, and both court fountains. Each is drawn at a guessed year.",
+    "Sheet 20 of the 1936 survey puts the shoulder of the false front at 6.27 m; three photos of 1900-01 put it at 5.8 to 5.9 m. The photos are followed. One measurement on site would settle it.",
+    "22 of the 40 survey sheets (3-8, 10, 12, 21, 22, 24, 25, 27, 33, 35-40) are not on Wikimedia Commons, and sheet 28 came through empty; the Library of Congress site refused automated access. They should hold the stone church heights and the barracks.",
+    "When was the west wing rebuilt, and what does its front look like today? No straight view or dated account was found (1955 and the openings are guessed).",
+    "What roof does the barracks have now? The latest close view found is of 1936 (shakes).",
+    "What stood at the street gate between the 1920s and 2012? Drawn as a simple arch (guessed).",
+    "When was the two-storey building at the north-east corner built, and what is inside it and the school? Not on the 1936 plan; drawn from an aerial and one photo.",
+    "Where exactly was the hospital of 1814 and its chapel of 1817? Not drawn: no plan or ruin was matched to them.",
+    "Which statues stood in the nine niches of the stone church? Drawn empty."
+  ],
+  "searched": [
+    "Wikimedia Commons (about 220 files listed, about 95 opened)",
+    "HABS CA-331 drawings and photos (Library of Congress site refused; copies on Commons used)",
+    "Engelhardt 1922 and O'Sullivan 1912 (Internet Archive)",
+    "National Register form 71000170",
+    "California landmark 200 (Office of Historic Preservation)",
+    "PCAD",
+    "Wikipedia",
+    "San Juan Capistrano Historical Society",
+    "Mission Basilica parish history",
+    "Waymarking",
+    "Orange County Catholic",
+    "California Missions Foundation",
+    "CEQAnet filing 2011051042",
+    "UC San Diego postcards",
+    "OpenStreetMap",
+    "Esri Wayback aerials 2023 and 2026",
+    "missionsjc.com (refused)",
+    "Calisphere (empty page)",
+    "Gap searches: bell tower appearance, fountain years, west wing rebuilding, school belfry (no new source)"
+  ],
+  "interior": {
+    "eye": [-19.2, 75.97, 1.7],
+    "target": [-17.92, 106.54, 3.2],
+    "walk": [
+      [-20.5, 76.5],
+      [-17.2, 98.5]
+    ],
+    "ceiling": 5.2,
+    "roofless": [
+      {
+        "valid_from": 1890,
+        "valid_to": 1896,
+        "claim": "c-chapel-roofless"
+      }
+    ]
+  },
+  "also_called": [
+    "The Great Stone Church",
+    "Serra Chapel",
+    "Mission of the Swallows"
+  ],
+  "tags": [
+    "mission",
+    "ruin",
+    "adobe",
+    "stone",
+    "earthquake"
+  ],
+  "history": [
+    {
+      "year": 1776,
+      "text": "The mission is founded on All Saints' Day, 1 November.",
+      "sources": [
+        "engelhardt_1922",
+        "wikipedia"
+      ]
+    },
+    {
+      "year": 1797,
+      "text": "Work starts on the great stone church under the mason Isidro Aguilar.",
+      "sources": [
+        "engelhardt_1922"
+      ]
+    },
+    {
+      "year": 1806,
+      "text": "The stone church is blessed on 7 September.",
+      "sources": [
+        "engelhardt_1922"
+      ]
+    },
+    {
+      "year": 1812,
+      "text": "An earthquake on 8 December brings down the nave and the bell tower during a service.",
+      "sources": [
+        "engelhardt_1922",
+        "wikipedia"
+      ]
+    },
+    {
+      "year": 1833,
+      "text": "The Mexican government takes over the mission.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "year": 1845,
+      "text": "The mission buildings are sold; John Forster and James McKinley hold the deed.",
+      "sources": [
+        "engelhardt_1922"
+      ]
+    },
+    {
+      "year": 1865,
+      "text": "The United States gives the mission back to the Catholic Church.",
+      "sources": [
+        "wikipedia",
+        "engelhardt_1922"
+      ]
+    },
+    {
+      "year": 1896,
+      "text": "The Landmarks Club, led by Charles Lummis, has put tile roofs back on the main buildings by about this year.",
+      "sources": [
+        "engelhardt_1922",
+        "plaza_1896"
+      ]
+    },
+    {
+      "year": 1910,
+      "text": "Father St. John O'Sullivan arrives and goes on with the repairs.",
+      "sources": [
+        "engelhardt_1922",
+        "wikipedia"
+      ]
+    },
+    {
+      "year": 1922,
+      "text": "The Serra chapel is repaired, and its north end is raised for the gilded altarpiece.",
+      "sources": [
+        "osullivan_wiki",
+        "oc_catholic_retablo"
+      ]
+    },
+    {
+      "year": 1928,
+      "text": "A school is built along the north side of the patio.",
+      "sources": [
+        "parish_history"
+      ]
+    },
+    {
+      "year": 2012,
+      "text": "A new street gate, ticket hall and store are built.",
+      "sources": [
+        "ceqa_2011"
+      ]
+    }
+  ],
+  "seen_from": "south-west",
+  "ground": [
+    {
+      "outline": "footprint",
+      "z": 0,
+      "claim": "c-ground-level"
+    }
+  ],
+  "landscape": {
+    "dry": 0.65,
+    "earthworks": [
+      {
+        "what": "San Diego Freeway, on a bank and in cuts",
+        "along": [
+          [
+            [33.52595, -117.66849],
+            [33.52459, -117.66762],
+            [33.50477, -117.6592],
+            [33.50274, -117.65866],
+            [33.50142, -117.65852],
+            [33.49834, -117.65874]
+          ]
+        ],
+        "width_m": 120,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "its ramps",
+        "along": [
+          [
+            [33.52595, -117.66849],
+            [33.52459, -117.66762],
+            [33.50513, -117.65933],
+            [33.50001, -117.65867],
+            [33.49834, -117.65874]
+          ],
+          [
+            [33.50276, -117.65757],
+            [33.50295, -117.65797],
+            [33.50551, -117.65899]
+          ],
+          [
+            [33.51763, -117.66415],
+            [33.52075, -117.66505],
+            [33.52327, -117.66654]
+          ],
+          [
+            [33.49876, -117.65824],
+            [33.50104, -117.65785],
+            [33.5021, -117.65712],
+            [33.50285, -117.65727]
+          ],
+          [
+            [33.50285, -117.65727],
+            [33.50218, -117.65726],
+            [33.50191, -117.65768],
+            [33.50212, -117.65807],
+            [33.50287, -117.65825]
+          ],
+          [
+            [33.52245, -117.66706],
+            [33.52063, -117.66683],
+            [33.51904, -117.66565]
+          ],
+          [
+            [33.50093, -117.65822],
+            [33.50204, -117.65829]
+          ]
+        ],
+        "width_m": 60,
+        "sources": [
+          "osm_earthworks"
+        ]
+      }
+    ]
+  }
+}

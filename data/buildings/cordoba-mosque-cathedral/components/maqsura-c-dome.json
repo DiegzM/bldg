@@ -1,0 +1,26 @@
+{
+  "id": "maqsura-c-dome",
+  "name": "Bay before the mihrab: ribbed dome",
+  "generator": "mqc_rib_dome",
+  "params": {
+    "half": 2.92,
+    "spring": 11.6,
+    "rise": 2.1,
+    "windows": 1.4,
+    "skip": 3,
+    "cup": 1.0,
+    "z0": 9.0,
+    "turn": 22.5
+  },
+  "position": [
+    0,
+    -103.125,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-maqsura",
+    "c-color-gold"
+  ]
+}

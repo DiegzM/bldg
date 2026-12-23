@@ -1,0 +1,17 @@
+{
+  "id": "c-pews",
+  "attribute": "room.pews",
+  "value": "two groups of dark wooden benches facing the altar, each four rows 5.5 long between y = -9 and -16, with a passage 3 wide in the middle",
+  "level": "inferred",
+  "valid_from": 1950,
+  "valid_to": null,
+  "sources": [
+    "altar_2013",
+    "inside_south_2008",
+    "panorama_2008"
+  ],
+  "locator": null,
+  "method": "counted and placed roughly from two photos of 2008; the start year is a guess",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,55 @@
+{
+  "id": "maqsura-side-e11",
+  "name": "Crossing arches of the maqsura, line E11",
+  "generator": "mqc_crossing_arches",
+  "params": {
+    "spans": [
+      0,
+      3.175,
+      6.35
+    ],
+    "t": 0.5,
+    "spring": 3.95,
+    "r": 0.78,
+    "ring": 0.36,
+    "high": {
+      "spring": 6.6,
+      "ring": 0.42,
+      "pier": 0.5
+    },
+    "top": 10.3,
+    "shaft": [
+      0.2,
+      0.185,
+      2.9
+    ],
+    "cap": {
+      "h": 0.6,
+      "w": 0.33,
+      "slab": 0.3,
+      "slab_w": 0.36,
+      "tone": "#d8cfb9"
+    },
+    "wall_t": 1.05,
+    "red": "#ad5a42",
+    "cream": "#dccbb2"
+  },
+  "position": [
+    10.785,
+    -106.3,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-maqsura",
+    "c-years-3",
+    "c-color-plaster",
+    "c-color-red",
+    "c-color-cream"
+  ],
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

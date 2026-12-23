@@ -1,0 +1,92 @@
+{
+  "id": "dome-cage-floors",
+  "name": "Floors of the scaffold round the lantern",
+  "generator": "uscap_boxes",
+  "params": {
+    "items": [
+      [
+        -4.4,
+        -4.4,
+        70.88,
+        4.4,
+        -3.3,
+        71.1
+      ],
+      [
+        -4.4,
+        3.3,
+        70.88,
+        4.4,
+        4.4,
+        71.1
+      ],
+      [
+        -4.4,
+        -3.3,
+        70.88,
+        -3.3,
+        3.3,
+        71.1
+      ],
+      [
+        3.3,
+        -3.3,
+        70.88,
+        4.4,
+        3.3,
+        71.1
+      ],
+      [
+        -4.4,
+        -4.4,
+        80.88,
+        4.4,
+        -3.3,
+        81.1
+      ],
+      [
+        -4.4,
+        3.3,
+        80.88,
+        4.4,
+        4.4,
+        81.1
+      ],
+      [
+        -4.4,
+        -3.3,
+        80.88,
+        -3.3,
+        3.3,
+        81.1
+      ],
+      [
+        3.3,
+        -3.3,
+        80.88,
+        4.4,
+        3.3,
+        81.1
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "valid_to": 1864,
+  "claims": [
+    "c-dome-scaffold",
+    "c-dome-iron-built",
+    "c-finish-wood",
+    "c-color-wood"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

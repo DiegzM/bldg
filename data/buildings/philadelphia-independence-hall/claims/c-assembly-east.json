@@ -1,0 +1,15 @@
+{
+  "id": "c-assembly-east",
+  "attribute": "room.assembly_east_wall",
+  "value": "two marble-trimmed fireplaces, four fluted Ionic pilasters, the speaker's frame with shell frieze and broken pediment",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_29"
+  ],
+  "locator": "east wall",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

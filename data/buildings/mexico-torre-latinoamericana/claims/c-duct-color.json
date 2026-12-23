@@ -1,0 +1,15 @@
+{
+  "id": "c-duct-color",
+  "attribute": "east_duct.color",
+  "value": "#a5aaab",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c-conservatory-1868",
+  "attribute": "conservatory.second",
+  "value": "iron-framed conservatory with wood sash on the terrace after the fire of 1867, with a taller pavilion beside the house; removed in 1902",
+  "valid_from": 1868,
+  "valid_to": 1902,
+  "level": "inferred",
+  "sources": [
+    "whha_landscapes",
+    "photochrom_1898",
+    "stereo_1901_west",
+    "whha_flowers",
+    "restoration_1903"
+  ],
+  "locator": "entry for 1867; photos of 1898 and 1901; photos of its removal in 1902",
+  "method": "seen in photos; the finishing year 1868 is reasoned from the fire of 1867, and the west end, outside every photo found, from the one before it",
+  "derived_from": [],
+  "note": ""
+}

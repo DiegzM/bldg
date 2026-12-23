@@ -1,0 +1,19 @@
+{
+  "id": "c-adobe-rebuild",
+  "attribute": "nave.adobe",
+  "value": "Adobe walls on the old nave footings, left from a failed try to rebuild the church in the 1860s.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "chs_727",
+    "chs_5864",
+    "pillsbury_1907",
+    "habs_1a_6"
+  ],
+  "locator": "sheet 2, notes",
+  "method": null,
+  "derived_from": [],
+  "note": "The sheet dates the try to 1860-70."
+}

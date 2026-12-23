@@ -1,0 +1,41 @@
+{
+ "id": "tower-stage3-north-door",
+ "name": "Door to the roof",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   20.330000000000002,
+   0.78
+  ],
+  "b": [
+   12.23,
+   0.78
+  ],
+  "at": 4.05,
+  "w": 1.7,
+  "sill": 16.8,
+  "head": 20.0,
+  "deep": 0.1,
+  "frame": 0.12,
+  "leaves": 2,
+  "transom": 1.6,
+  "panels": [
+   1.0
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

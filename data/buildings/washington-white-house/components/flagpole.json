@@ -1,0 +1,23 @@
+{
+ "id": "flagpole",
+ "name": "Flagpole and flag",
+ "generator": "wh_flagstaff",
+ "params": {
+  "x": 25.4,
+  "y": 14.8,
+  "z0": 20.0,
+  "z1": 32.5,
+  "r": 0.175,
+  "flag": 3.0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1927,
+ "valid_to": null,
+ "claims": [
+  "c-roof-today"
+ ]
+}

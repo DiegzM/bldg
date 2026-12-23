@@ -1,0 +1,33 @@
+{
+  "id": "front-canopy",
+  "name": "Gabled canopy over the middle arch",
+  "generator": "front_canopy",
+  "params": {
+    "x": 53.22,
+    "y": 7.75,
+    "floor": 1.4,
+    "spring": 5.55,
+    "crown": 7.8,
+    "eave": 8.31,
+    "peak": 9.57
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-porch"
+  },
+  "color": {
+    "claim": "c-color-porch"
+  },
+  "claims": [
+    "c-built",
+    "c-canopy-porch",
+    "c-finish-porch",
+    "c-color-porch"
+  ]
+}

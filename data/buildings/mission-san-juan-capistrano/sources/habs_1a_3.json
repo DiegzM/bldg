@@ -1,0 +1,25 @@
+{
+  "id": "habs_1a_3",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_STONE_CHURCH,_ROOF_OVER_SANCTUARY,_LOOKING_NORTH._-_Mission_San_Juan_Capistrano,_Stone_Church,_Olive_HABS_CAL,30-SAJUC,1A-3.tif",
+  "title": "HABS photo 1A-3: roof over the sanctuary",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2e8cea9a8c3ceecc930d82d45343caa616c604ce7b3bfa206f35dea3fe0cb353",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 336,
+    "shows": "vault top, chapel with its bell cote, small chimney",
+    "approximate": true
+  }
+}

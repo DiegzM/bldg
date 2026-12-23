@@ -1,0 +1,58 @@
+{
+  "id": "bower_tower_belts",
+  "name": "Bower: string courses of the small tower",
+  "generator": "nsw_belts",
+  "params": {
+    "path": [
+      [
+        -1,
+        -19.8
+      ],
+      [
+        4.2,
+        -21.1
+      ],
+      [
+        5.7,
+        -15.4
+      ],
+      [
+        0.2,
+        -14.1
+      ]
+    ],
+    "skip": [
+      2
+    ],
+    "at": [
+      [
+        4.6,
+        0.26,
+        0.12
+      ],
+      [
+        9.0,
+        0.26,
+        0.12
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

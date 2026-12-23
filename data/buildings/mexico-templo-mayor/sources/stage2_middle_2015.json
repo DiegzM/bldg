@@ -1,0 +1,44 @@
+{
+  "id": "stage2_middle_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_049.jpg",
+  "title": "Stage II in 2015: the gap between the two shrines",
+  "kind": "photo",
+  "note": "Two leaning wall blocks with a slit between them, painted pillar, middle balustrades.",
+  "date": "2015-07-14",
+  "date_basis": "EXIF on the page",
+  "author": "Mike Peel",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c6289965c625c0aaa89549644d6695607c4ca056a81612f8f04fe2a19eaa0a5d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43491,
+    "lon": -99.1315,
+    "heading_deg": 95,
+    "shows": "middle of Stage II",
+    "approximate": true,
+    "model": {
+      "at": [
+        -6.428,
+        -0.139,
+        1.803
+      ],
+      "look": [
+        3.781,
+        0.443,
+        -1.787
+      ],
+      "fov": 40.0,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 5.5,
+      "quality": "rough"
+    }
+  }
+}

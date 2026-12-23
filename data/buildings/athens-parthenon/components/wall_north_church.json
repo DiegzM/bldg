@@ -1,0 +1,55 @@
+{
+  "id": "wall_north_church",
+  "name": "North wall with side door",
+  "generator": "parth_wall",
+  "params": {
+    "a": [
+      60.42,
+      26.214
+    ],
+    "b": [
+      9.01,
+      26.214
+    ],
+    "z0": 2.583,
+    "z1": 14.72,
+    "thickness": 1.167,
+    "plinth": [
+      1.2,
+      0.03
+    ],
+    "openings": [
+      {
+        "at": [
+          37.02,
+          38.62
+        ],
+        "z": [
+          2.583,
+          6.2
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 590,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-cella-plan",
+    "c-church-doors",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "wall_north"
+}

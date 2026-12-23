@@ -1,0 +1,16 @@
+{
+  "id": "c-raft",
+  "attribute": "raft.form",
+  "value": "hollow concrete box about 13.5 deep that floats part of the weight",
+  "level": "documented",
+  "valid_from": 1949,
+  "valid_to": null,
+  "sources": [
+    "paper_1956",
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

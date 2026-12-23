@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-wood",
+  "attribute": "finish.wood",
+  "value": "plain-wood",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "tcn_description"
+  ],
+  "locator": null,
+  "method": "Wooden arena floor and top steps in the texts.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-dig-1935",
+  "attribute": "porch of 415.dug out",
+  "value": "excavated by Schneider from 1935, left open west of the church",
+  "valid_from": 1935,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": "History",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

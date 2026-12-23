@@ -1,0 +1,16 @@
+{
+  "id": "c-apse-mosaic",
+  "attribute": "apse.half_dome",
+  "value": "half dome covered in gold with crosses and blue-ground octagons between small coffers",
+  "level": "inferred",
+  "valid_from": 1930,
+  "valid_to": null,
+  "sources": [
+    "mosaic_2012",
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "seen in the photos of 2008 to 2013, not in 1908",
+  "derived_from": [],
+  "note": "The half dome is still dark in the photo printed in 1908 and in the view of 1790, so the gold belongs to a later year; 1930, the time of the other repairs, is a guess"
+}

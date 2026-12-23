@@ -1,0 +1,44 @@
+{
+  "id": "street_front_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Mission_San_Juan_Capistrano_from_Camino_Capistrano.jpg",
+  "title": "Street front photo: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "03c692529a132981f16dd8e6e8ac3ba7f5ba915c8ef622f36a5b34db106b8036",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 29,
+    "shows": "gatehouse, 2012 gate, store with stone piers",
+    "approximate": true,
+    "model": {
+      "at": [
+        -58.015,
+        -26.522,
+        2.723
+      ],
+      "look": [
+        -43.228,
+        1.673,
+        4.215
+      ],
+      "fov": 28.548,
+      "size_px": [
+        1920,
+        868
+      ],
+      "residual_px": 11.7,
+      "quality": "rough"
+    }
+  }
+}

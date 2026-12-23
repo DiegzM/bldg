@@ -1,0 +1,16 @@
+{
+  "id": "c-mosque-1453",
+  "attribute": "became a mosque",
+  "value": "1453",
+  "valid_from": 1453,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "duppel_2009"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-south",
+  "attribute": "ground.south_terrace_height_m",
+  "value": "along the south side the filled terrace lies at z -1.8 by the temple and falls to -3.8 at the citadel wall",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "kawerau_plan"
+  ],
+  "locator": "",
+  "method": "tops of the old retaining walls (152.30 and 151.53 m) that held the filling; the plan itself shows the pit dug to the rock in the 1880s, since filled again",
+  "derived_from": [],
+  "note": ""
+}

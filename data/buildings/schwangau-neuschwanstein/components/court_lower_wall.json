@@ -1,0 +1,61 @@
+{
+  "id": "court_lower_wall",
+  "name": "Lower courtyard: south parapet",
+  "generator": "nsw_parapet",
+  "params": {
+    "path": [
+      [
+        47.7,
+        -25.0
+      ],
+      [
+        56.6,
+        -25.3
+      ],
+      [
+        60.2,
+        -26.7
+      ],
+      [
+        64.8,
+        -25.2
+      ],
+      [
+        68.7,
+        -25.9
+      ],
+      [
+        71.7,
+        -25.1
+      ],
+      [
+        73.3,
+        -21.9
+      ]
+    ],
+    "closed": false,
+    "z": -16,
+    "wall_h": 9.8,
+    "merlon_h": 0,
+    "thick": 0.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-foot"
+  },
+  "claims": [
+    "c-courts",
+    "c-levels",
+    "c-courts-year",
+    "c-fin-limestone",
+    "c-col-foot"
+  ]
+}

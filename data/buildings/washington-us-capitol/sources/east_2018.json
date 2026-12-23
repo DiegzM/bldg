@@ -1,0 +1,44 @@
+{
+  "id": "east_2018",
+  "url": "https://commons.wikimedia.org/wiki/File:2018-03-26_%E2%80%93_United_States_Capitol_East_Front,_viewed_from_the_east_%E2%80%93_Washington,_D.C.,_United_States.jpg",
+  "title": "East front 2018: straight on",
+  "kind": "photo",
+  "note": "East front seen square on from the plaza",
+  "date": "2018-03-26",
+  "date_basis": "page data",
+  "author": "Beethoven (Wikimedia user)",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "380b27bf55cfa253d802950e64923aafec7b57207de99dd06a6098f5998824a9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889812,
+    "lon": -77.006984,
+    "heading_deg": 270,
+    "shows": "east front",
+    "approximate": true,
+    "model": {
+      "at": [
+        124.761,
+        3.01,
+        8.471
+      ],
+      "look": [
+        32.894,
+        1.606,
+        24.261
+      ],
+      "fov": 57.345,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 1.8,
+      "quality": "rough"
+    }
+  }
+}

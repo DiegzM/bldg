@@ -1,0 +1,130 @@
+{
+ "source": "school_2019",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2019_Mission_San_Juan_Capistrano_courtyard_and_bell_tower_1.jpg/1920px-2019_Mission_San_Juan_Capistrano_courtyard_and_bell_tower_1.jpg",
+ "size_px": [
+  1920,
+  1440
+ ],
+ "points": [
+  {
+   "px": [
+    330.2,
+    445.4
+   ],
+   "at": [
+    -53.365,
+    136.636,
+    8.74
+   ],
+   "what": "raised roof ridge, west end"
+  },
+  {
+   "px": [
+    865.3,
+    487.7
+   ],
+   "at": [
+    -39.272,
+    136.205,
+    8.74
+   ],
+   "what": "raised roof ridge, east end"
+  },
+  {
+   "px": [
+    751.4,
+    313.6
+   ],
+   "at": [
+    -43.229,
+    131.123,
+    12.25
+   ],
+   "what": "bell tower gable top"
+  },
+  {
+   "px": [
+    738.6,
+    407.0
+   ],
+   "at": [
+    -43.587,
+    131.184,
+    9.82
+   ],
+   "what": "bell opening sill left"
+  },
+  {
+   "px": [
+    768.0,
+    407.0
+   ],
+   "at": [
+    -42.867,
+    131.162,
+    9.82
+   ],
+   "what": "bell opening sill right"
+  },
+  {
+   "px": [
+    752.6,
+    343.0
+   ],
+   "at": [
+    -43.227,
+    131.173,
+    11.55
+   ],
+   "what": "bell opening head"
+  },
+  {
+   "px": [
+    371.2,
+    512.0
+   ],
+   "at": [
+    -53.221,
+    131.529,
+    6.95
+   ],
+   "what": "raised part, south-west corner top"
+  },
+  {
+   "px": [
+    1158.4,
+    657.9
+   ],
+   "at": [
+    -32.365,
+    127.46,
+    3.65
+   ],
+   "what": "north arcade arch 15 crown"
+  },
+  {
+   "px": [
+    1314.6,
+    657.9
+   ],
+   "at": [
+    -28.507,
+    127.342,
+    3.65
+   ],
+   "what": "north arcade arch 16 crown"
+  },
+  {
+   "px": [
+    1441.3,
+    657.9
+   ],
+   "at": [
+    -24.649,
+    127.224,
+    3.65
+   ],
+   "what": "north arcade arch 17 crown"
+  }
+ ]
+}

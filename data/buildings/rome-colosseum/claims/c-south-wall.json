@@ -1,0 +1,17 @@
+{
+  "id": "c-south-wall",
+  "attribute": "south_side.wall",
+  "value": "what is seen on the south is the third ring: two storeys of arches without columns and a plain brick wall with square windows above",
+  "level": "inferred",
+  "valid_from": 1349,
+  "valid_to": null,
+  "sources": [
+    "drone_south",
+    "outside_2026_27",
+    "escurialensis"
+  ],
+  "locator": null,
+  "method": "The rings 1 and 2 are missing there; the wall falls on the line of ring 3 in the plan and the map.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,191 @@
+{
+ "id": "wing-a-frames-nw",
+ "name": "Wing window frames, north-west",
+ "generator": "brt_sashes",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0,
+     0.9
+    ],
+    "b": [
+     28.8,
+     0.9
+    ],
+    "openings": [
+     {
+      "at": 3.2,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round",
+      "case": 0.38,
+      "panes": [
+       3,
+       4
+      ],
+      "fill": false
+     },
+     {
+      "at": 3.2,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "case": 0.26,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.8,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 9.2,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round",
+      "case": 0.38,
+      "panes": [
+       3,
+       4
+      ],
+      "fill": false
+     },
+     {
+      "at": 9.2,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "case": 0.26,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.8,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 15.1,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round",
+      "case": 0.38,
+      "panes": [
+       3,
+       4
+      ],
+      "fill": false
+     },
+     {
+      "at": 15.1,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "case": 0.26,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.8,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 21.0,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round",
+      "case": 0.38,
+      "panes": [
+       3,
+       4
+      ],
+      "fill": false
+     },
+     {
+      "at": 21.0,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "case": 0.26,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.8,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     },
+     {
+      "at": 27.0,
+      "w": 2.9,
+      "sill": 7.9,
+      "head": 14.0,
+      "top": "round",
+      "case": 0.38,
+      "panes": [
+       3,
+       4
+      ],
+      "fill": false
+     },
+     {
+      "at": 27.0,
+      "w": 2.0,
+      "sill": 17.3,
+      "head": 20.7,
+      "top": "flat",
+      "case": 0.26,
+      "hood": "tri",
+      "shelf": 0.13,
+      "frieze": 0.1,
+      "rise": 0.8,
+      "panes": [
+       2,
+       2
+      ],
+      "fill": false
+     }
+    ]
+   }
+  ],
+  "out": 0.38,
+  "proud": 0.1
+ },
+ "position": [
+  -48.2,
+  -43.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-west-front",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pulpit",
+  "name": "Preacher's chair",
+  "generator": "hsoph_pulpit",
+  "params": {
+    "x": 0,
+    "y": 13.7,
+    "floor": 2.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1590,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-minbar",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

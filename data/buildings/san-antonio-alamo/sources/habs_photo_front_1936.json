@@ -1,0 +1,44 @@
+{
+  "id": "habs_photo_front_1936",
+  "url": "https://www.loc.gov/pictures/item/tx0035.photos.154906p/",
+  "title": "Church front, 1936",
+  "kind": "photo",
+  "note": "from the south-west; the arched garden walk at the right was new and is not modeled",
+  "date": "1936-04-08",
+  "date_basis": "caption",
+  "author": "Arthur W. Stewart, Historic American Buildings Survey",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 29.42555,
+    "lon": -98.4865,
+    "heading_deg": 70,
+    "shows": "west front and south tower side",
+    "approximate": true,
+    "model": {
+      "at": [
+        9.64,
+        -48.759,
+        0.549
+      ],
+      "look": [
+        31.57,
+        -33.749,
+        5.409
+      ],
+      "fov": 33.114,
+      "size_px": [
+        1024,
+        741
+      ],
+      "residual_px": 8.2,
+      "quality": "rough"
+    }
+  }
+}

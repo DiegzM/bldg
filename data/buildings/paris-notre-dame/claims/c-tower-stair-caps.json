@@ -1,0 +1,18 @@
+{
+  "id": "c-tower-stair-caps",
+  "attribute": "towers.stair_caps",
+  "value": "a small eight-sided stair head with a stone cone at the outer west corner of each tower, tip about 70.5 m",
+  "level": "inferred",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "loc_baldus_west",
+    "loc_southwest",
+    "loc_baldus_apse",
+    "fl_west_2025"
+  ],
+  "locator": null,
+  "method": "read in four photos; the tip stands about 3.3 m over the parapet",
+  "derived_from": [],
+  "note": "The first year is taken as that of the towers."
+}

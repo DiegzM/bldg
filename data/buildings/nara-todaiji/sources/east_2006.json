@@ -1,0 +1,44 @@
+{
+  "id": "east_2006",
+  "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA_-_panoramio_(1).jpg",
+  "title": "East side from the slope, 2006",
+  "kind": "photo",
+  "note": "East side in sun: door in the middle bay, white boards beside it, dark lattice window next; red paint left on the columns; bracket tiers of both storeys.",
+  "date": "2006-11-30",
+  "date_basis": "page",
+  "author": "alonfloc",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5bbc3146e491caad5f3263f46ec2753e80b39ce51e4f7473aeea7eb9f5ae540f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.68893,
+    "lon": 135.84123,
+    "heading_deg": 275,
+    "shows": "east side",
+    "approximate": true,
+    "model": {
+      "at": [
+        97.951,
+        -25.416,
+        14.984
+      ],
+      "look": [
+        22.246,
+        -6.395,
+        15.958
+      ],
+      "fov": 45.457,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 9.1,
+      "quality": "rough"
+    }
+  }
+}

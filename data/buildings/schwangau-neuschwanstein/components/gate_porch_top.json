@@ -1,0 +1,50 @@
+{
+  "id": "gate_porch_top",
+  "name": "Gatehouse: top of the porch",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          76.55,
+          -5.15,
+          3.4
+        ],
+        [
+          77.75,
+          -5.15,
+          3.4
+        ],
+        [
+          77.75,
+          2.65,
+          3.4
+        ],
+        [
+          76.55,
+          2.65,
+          3.4
+        ]
+      ]
+    ],
+    "mat": "wall"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-gate-stone"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-fin-limestone",
+    "c-col-gate-stone"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chancel-buttress",
+  "name": "Sloped base under the west sanctuary pilaster",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "taper": [
+          -1.55,
+          45.0,
+          0,
+          1.7,
+          47.6,
+          1.38,
+          0.32
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1896,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-stone-pale"
+  },
+  "claims": [
+    "c-pilaster-base",
+    "c-finish-plaster",
+    "c-color-stone-pale"
+  ]
+}

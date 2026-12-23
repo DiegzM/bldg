@@ -1,0 +1,43 @@
+{
+  "id": "bourne_1080",
+  "url": "https://commons.wikimedia.org/wiki/File:KITLV_91973_-_Samuel_Bourne_-_Taj_Mahal_at_Agra_in_India_-_Around_1860.tif",
+  "title": "Bourne 1080: the tomb from the south-east",
+  "kind": "photo",
+  "note": "East face straight on, south face at an angle, two southern minarets, open eastern court, mosque behind",
+  "date": "1863/1870",
+  "date_basis": "catalog gives \"around 1860\"; Bourne worked in India from 1863 to 1870",
+  "author": "Samuel Bourne",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.17465,
+    "lon": 78.0432,
+    "heading_deg": 310,
+    "shows": "east and south faces, south-east minaret",
+    "approximate": true,
+    "model": {
+      "at": [
+        147.637,
+        -59.61,
+        12.27
+      ],
+      "look": [
+        14.209,
+        -13.941,
+        25.708
+      ],
+      "fov": 31.41,
+      "size_px": [
+        1280,
+        1035
+      ],
+      "residual_px": 3.6,
+      "quality": "good"
+    }
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "5448fd345548db8a609b347e57d17ea4715192729adba2f9e4ae1454fd5d7200",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

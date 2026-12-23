@@ -1,0 +1,44 @@
+{
+  "id": "church-buttresses",
+  "name": "South buttresses",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        8.78,
+        3.5,
+        -1,
+        9.9,
+        4.4,
+        6.2
+      ],
+      [
+        12.95,
+        3.5,
+        -1,
+        14.1,
+        4.4,
+        6.05
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1772,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-plan",
+    "c-church-1772",
+    "finish-walls",
+    "color-walls"
+  ]
+}

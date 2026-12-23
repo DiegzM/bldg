@@ -1,0 +1,88 @@
+{
+  "id": "half-dome-e-562",
+  "name": "East half dome, inside",
+  "generator": "hsoph_half_dome",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "end": "E",
+    "foot": 35.4,
+    "windows": [
+      [
+        -50,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        -25,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        0,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        25,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        50,
+        32.2,
+        34.1,
+        1.1
+      ]
+    ],
+    "lead": 0.45,
+    "top": 40.45,
+    "thickness": 0.3,
+    "ring": [
+      12.6,
+      36.4,
+      38.0
+    ],
+    "part": "inner"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 562,
+  "valid_to": 1346,
+  "finish": {
+    "claim": "c-fin-mosaic"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-halfdomes",
+    "c-dome-558-fall",
+    "c-east-1346",
+    "c-fin-mosaic",
+    "c-col-gold"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-aquarium",
+  "attribute": "floor_38.old_use",
+  "value": "aquarium",
+  "level": "documented",
+  "valid_from": 1960,
+  "valid_to": 2006,
+  "sources": [
+    "scielo_2011",
+    "wikipedia_es"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The opening year (drawn at 1960) and the tanks are guessed"
+}

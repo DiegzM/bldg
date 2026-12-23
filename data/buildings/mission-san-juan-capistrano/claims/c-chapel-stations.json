@@ -1,0 +1,16 @@
+{
+  "id": "c-chapel-stations",
+  "attribute": "interior.stations",
+  "value": "Framed Stations of the Cross hang along both nave walls.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1b_6",
+    "serra_nave_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "There are fourteen by custom; the exact places are guessed."
+}

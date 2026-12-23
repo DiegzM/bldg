@@ -1,0 +1,20 @@
+{
+  "id": "c-tower-heights",
+  "attribute": "tower.heights",
+  "value": "main cornice at 21.2 m, bell balcony 32.1 m, balcony over the bells 39.3 m, clock storey to 46.0 m, round lantern to 53 m, dome to 55.4 m, statue to 57.7 m; bell storey about 8 m wide, clock storey about 5.4 m",
+  "valid_from": 1593,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "tower_b",
+    "river_a",
+    "river_c",
+    "plan_1741",
+    "chapter_tower",
+    "west_b"
+  ],
+  "locator": null,
+  "method": "points read in seven photos solved together with bldg solve outside; two held-back photos agree within 0.2 and 0.4 m (median); widths of the upper storeys measured on tower_b with its fitted camera and checked on west_b",
+  "derived_from": [],
+  "note": "The chapter says 54 m, which fits the top without the statue. The painted plan of 1741 says 70 and a half varas, about 59 m, which fits the statue."
+}

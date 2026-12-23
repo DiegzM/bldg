@@ -1,0 +1,37 @@
+{
+  "id": "old-dome-glass",
+  "name": "Glass over the eye of the first dome",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            4.75,
+            42.38
+          ],
+          [
+            2.5,
+            43.1
+          ],
+          [
+            0.02,
+            43.4
+          ]
+        ],
+        "tone": "#5f6d70"
+      }
+    ],
+    "n": 24
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1856,
+  "claims": [
+    "c-old-dome"
+  ]
+}

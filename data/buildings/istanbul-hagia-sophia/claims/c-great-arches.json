@@ -1,0 +1,15 @@
+{
+  "id": "c-great-arches",
+  "attribute": "great arches.sizes",
+  "value": "north and south 4.5 by 1.6 m under a second ring; west 4.0 by 2.8 m; east 3.5 by 1.6 m",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009"
+  ],
+  "locator": "section 5.3.2",
+  "method": null,
+  "derived_from": [],
+  "note": "Width by depth of ring. The west arch is of 994, the east one of 1354."
+}

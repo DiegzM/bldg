@@ -1,0 +1,62 @@
+{
+  "id": "foundation-old-south",
+  "name": "Foundation under the south (old House) wing",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -18.25,
+        -24.5
+      ],
+      [
+        -18.65,
+        -24.5
+      ],
+      [
+        -18.65,
+        -53.5
+      ],
+      [
+        18.25,
+        -53.5
+      ],
+      [
+        18.25,
+        -24.5
+      ],
+      [
+        16.25,
+        -24.5
+      ],
+      [
+        16.25,
+        -15.2
+      ],
+      [
+        -18.25,
+        -15.2
+      ]
+    ],
+    "z0": -5.2,
+    "z1": 0.012,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1807,
+  "claims": [
+    "c-foundations",
+    "c-south-wing-1807",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

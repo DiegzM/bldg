@@ -1,0 +1,18 @@
+{
+  "id": "c-cath-plan",
+  "attribute": "cathedral.plan",
+  "value": "choir nave 13.5 m wide inside, crossing on X 23.5 to 39, main chapel east of it, flying buttresses over the aisles",
+  "valid_from": 1523,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mae_plan_1868",
+    "commons_plan_toledano",
+    "osm_mosque",
+    "pnoa_ortho"
+  ],
+  "locator": null,
+  "method": "plans scaled to the map and laid on the orthophoto; about 0.5 m",
+  "derived_from": [],
+  "note": ""
+}

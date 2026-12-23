@@ -1,0 +1,63 @@
+{
+  "id": "store-parapet",
+  "name": "Store: false battlements",
+  "generator": "ala_parapet",
+  "params": {
+    "path": [
+      [
+        -2.65,
+        58.35
+      ],
+      [
+        -2.65,
+        -2.65
+      ],
+      [
+        26.55,
+        -2.65
+      ]
+    ],
+    "z0": 6.37,
+    "z1": 8.3,
+    "pediments": [
+      {
+        "at": 29.125,
+        "w": 5.4,
+        "z0": 8.2,
+        "z1": 9.7,
+        "out": 0.05,
+        "pole": 0.7
+      },
+      {
+        "at": 81.9,
+        "w": 2.7,
+        "z0": 6.4,
+        "z1": 10.0,
+        "body": 2.4,
+        "out": 0.6,
+        "pole": 1.6
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-grenet-store",
+    "c-store-size",
+    "c-store-gone",
+    "finish-wood",
+    "color-store"
+  ]
+}

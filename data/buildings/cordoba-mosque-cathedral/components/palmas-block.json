@@ -1,0 +1,36 @@
+{
+  "id": "palmas-block",
+  "name": "Gate of the Palms, upper block",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        -4.38,
+        -2.6,
+        4.38,
+        0.0
+      ]
+    ],
+    "z0": 9.72,
+    "z1": 13.28
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1533,
+  "valid_to": null,
+  "claims": [
+    "c-gates",
+    "c-palmas",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

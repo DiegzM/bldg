@@ -1,0 +1,15 @@
+{
+  "id": "c-old-stone",
+  "attribute": "old_offices.finish",
+  "value": "stone",
+  "level": "inferred",
+  "valid_from": 1937,
+  "valid_to": 1948,
+  "sources": [
+    "zeevaert_1986"
+  ],
+  "locator": null,
+  "method": "read from a black and white photo",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-chimneys",
+  "attribute": "palas.chimneys",
+  "value": "stone chimneys rising at the eaves, with short pipes on top",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "aerial_nw",
+    "johannes_1886"
+  ],
+  "locator": "roof",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

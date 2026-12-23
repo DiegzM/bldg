@@ -1,0 +1,25 @@
+{
+  "id": "habs_1a_5",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_STONE_CHURCH,_SOUTHEAST_CORNER_EXTERIOR_OF_EAST_TRANSEPT_-_Mission_San_Juan_Capistrano,_Stone_Church_HABS_CAL,30-SAJUC,1A-5.tif",
+  "title": "HABS photo 1A-5: south-east corner of the east transept",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e49e79281b23350cdee780ec9c0a460fa437dbefc1b8f35516def3fc3e590c39",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 322,
+    "shows": "rubble wall, cut corner stones, measuring pole",
+    "approximate": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "c-roof-size",
+  "attribute": "roof.size",
+  "value": "ridge 44 m, wall tops 35 m above the nave floor, the same over nave, choir and transept; the ridge ends about 111 m from the west front",
+  "level": "inferred",
+  "valid_from": 1245,
+  "valid_to": null,
+  "sources": [
+    "mono_apse_section",
+    "mono_long",
+    "friends_layout",
+    "loc_south",
+    "loc_abside_1900",
+    "loc_color_1950"
+  ],
+  "locator": null,
+  "method": "Heights: 30 old feet above the vault on plate 44, checked on the long section (45 m) and in photos (45.2 m with the lead crest). East end: the 1853 section, drawn before the works on the roof, puts it at 109.6 m; seven photos solved together say 111.5 m, give or take 0.5, and holding 109.3 m makes every photo from the southeast fit worse, the held-back one too (1.09 m median error, not 0.86). The photos show what was built; 111 m is within reach of both.",
+  "derived_from": [],
+  "note": ""
+}

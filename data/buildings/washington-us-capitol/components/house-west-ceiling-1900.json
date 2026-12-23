@@ -1,0 +1,47 @@
+{
+  "id": "house-west-ceiling-1900",
+  "name": "Ceiling and roof of the west portico of the House extension",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -0.2,
+        -15.5
+      ],
+      [
+        3.0999999999999988,
+        -15.5
+      ],
+      [
+        3.0999999999999988,
+        15.5
+      ],
+      [
+        -0.2,
+        15.5
+      ]
+    ],
+    "z0": 17.35,
+    "z1": 19.25
+  },
+  "position": [
+    -36.2,
+    -88.7,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1900,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": "house-west-ceiling",
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  }
+}

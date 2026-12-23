@@ -1,0 +1,15 @@
+{
+  "id": "c-rebuilt-1817",
+  "attribute": "rebuilt",
+  "value": "rebuilt by Hoban to the same design, lived in again from autumn 1817",
+  "valid_from": 1817,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "whha_1790s"
+  ],
+  "locator": "text on 1814-1817",
+  "method": null,
+  "derived_from": [],
+  "note": "The east and west walls and most of the north wall were taken down to the basement and rebuilt with much of the old carved stone."
+}

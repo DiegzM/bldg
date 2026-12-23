@@ -1,0 +1,13 @@
+{
+  "id": "c-color-copper-sheet",
+  "attribute": "color.copper_sheet",
+  "value": "#5f6a5c",
+  "valid_from": 1568,
+  "valid_to": 1691,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "weathered copper sheet: dull brown-green",
+  "derived_from": [],
+  "note": ""
+}

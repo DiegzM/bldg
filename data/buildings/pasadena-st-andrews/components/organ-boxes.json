@@ -1,0 +1,75 @@
+{
+  "id": "organ-boxes",
+  "name": "Tall gray organ boxes in the loft",
+  "generator": "slabs",
+  "params": {
+    "items": [
+      {
+        "box": [
+          47.4,
+          0.75,
+          49.55,
+          2.35
+        ],
+        "z": [
+          7.59,
+          12.6
+        ]
+      },
+      {
+        "box": [
+          47.4,
+          13.15,
+          49.55,
+          14.75
+        ],
+        "z": [
+          7.59,
+          12.6
+        ]
+      },
+      {
+        "box": [
+          47.3,
+          0.73,
+          49.57,
+          2.45
+        ],
+        "z": [
+          12.59,
+          12.75
+        ]
+      },
+      {
+        "box": [
+          47.3,
+          13.05,
+          49.57,
+          14.77
+        ],
+        "z": [
+          12.59,
+          12.75
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1970,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "color": {
+    "claim": "c-color-gray"
+  },
+  "claims": [
+    "c-organ",
+    "c-finish-inside",
+    "c-color-gray"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-living",
+  "attribute": "finish.walls",
+  "value": "stucco",
+  "valid_from": 1390,
+  "valid_to": 1522,
+  "level": "documented",
+  "sources": [
+    "materiales_ecn"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Lime plaster on fronts, stairs and floors."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "great-stair",
+  "name": "Great stair from the arcade",
+  "generator": "pnyc_steps",
+  "params": {
+    "width": 10.9,
+    "z0": -5.03,
+    "z1": 0.0,
+    "go": 0.33,
+    "n": 30,
+    "cheek": 0.55,
+    "cheek_top": 0.75
+  },
+  "position": [
+    134.2,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-fittings",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

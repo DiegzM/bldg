@@ -1,0 +1,18 @@
+{
+  "id": "c-ramp-height",
+  "attribute": "church.platform_height_m",
+  "value": 5.0,
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_record",
+    "habs_04"
+  ],
+  "locator": "page 7; dotted line",
+  "method": "The platform reached the top of the back wall; guns firing over a wall stand about 0.85 m below its top, and the old chancel wall ends near 5.9 m.",
+  "derived_from": [
+    "c-church-ramp"
+  ],
+  "note": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "singers_corridor_ceiling",
+  "name": "Singers' Hall: ceiling of the corridor",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -28.25,
+          3.0,
+          23.7
+        ],
+        [
+          -1.15,
+          3.0,
+          23.7
+        ],
+        [
+          -1.15,
+          6.65,
+          23.7
+        ],
+        [
+          -28.25,
+          6.65,
+          23.7
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-timber"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-timber",
+    "c-col-timber"
+  ]
+}

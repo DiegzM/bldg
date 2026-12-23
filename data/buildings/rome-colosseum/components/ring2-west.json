@@ -1,0 +1,65 @@
+{
+  "id": "ring2-west",
+  "name": "Second ring, brick west end",
+  "generator": "colos_ring",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 7.1,
+    "depth": 2.0,
+    "pilaster": [
+      0.9,
+      0.18
+    ],
+    "own": [
+      false,
+      true
+    ],
+    "storeys": [
+      {
+        "bays": [
+          37,
+          41
+        ],
+        "z0": 0,
+        "z1": 12.6,
+        "r": 2.0,
+        "spring": 4.95,
+        "impost": true,
+        "top": true
+      },
+      {
+        "bays": [
+          37,
+          40
+        ],
+        "z0": 12.6,
+        "z1": 24.6,
+        "r": 2.0,
+        "spring": 17.1,
+        "impost": true,
+        "top": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1845,
+  "claims": [
+    "c-ring2-west",
+    "c-fin-brick",
+    "c-col-brick-stern"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick-stern"
+  }
+}

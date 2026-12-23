@@ -1,0 +1,62 @@
+{
+  "id": "senate-end-pilasters",
+  "name": "Pilasters on the outer end of the Senate extension",
+  "generator": "uscap_pilasters",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          -36.4,
+          0
+        ],
+        "b": [
+          36.4,
+          0
+        ],
+        "at": [
+          0.6,
+          2.1,
+          6.4,
+          10.4,
+          14.4,
+          18.4,
+          22.4,
+          26.4,
+          30.4,
+          34.4,
+          38.4,
+          42.4,
+          46.4,
+          50.4,
+          54.4,
+          58.4,
+          62.4,
+          66.4,
+          70.7,
+          72.2
+        ]
+      }
+    ],
+    "z0": 7.550000000000001,
+    "z1": 17.02,
+    "width": 0.85,
+    "out": 0.22,
+    "foot": 1.15,
+    "fine": false
+  },
+  "position": [
+    0.2,
+    110.45,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1859,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

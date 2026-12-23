@@ -1,15 +1,15 @@
 {
   "id": "c-foundations",
-  "attribute": "foundation.built",
-  "value": 1927,
-  "valid_from": 1927,
-  "valid_to": null,
+  "attribute": "foundations.poured",
+  "value": "1927",
   "level": "documented",
+  "valid_from": 1927,
+  "valid_to": 1928,
   "sources": [
     "post_1927"
   ],
-  "locator": "article text",
+  "locator": null,
   "method": null,
   "derived_from": [],
-  "note": ""
+  "note": "The size of the 1927 concrete is the size of the finished church; the trenches are not shown"
 }

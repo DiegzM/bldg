@@ -1,0 +1,36 @@
+{
+  "id": "terrace-e",
+  "name": "Stone terrace along the east gates",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        88.1,
+        -113.7,
+        91.7,
+        -39.95
+      ]
+    ],
+    "z0": -8,
+    "z1": -0.55
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1500,
+  "valid_to": null,
+  "claims": [
+    "c-terrace-east",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "replaces": "steps-e-old",
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

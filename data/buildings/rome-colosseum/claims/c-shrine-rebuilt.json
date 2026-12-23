@@ -1,0 +1,17 @@
+{
+  "id": "c-shrine-rebuilt",
+  "attribute": "arena_side.shrine",
+  "value": "one shrine of the Stations of the Cross rebuilt from its old travertine on the north edge of the arena, about 2.5 m wide and 4.5 m high, with a curved pediment",
+  "level": "inferred",
+  "valid_from": 2016,
+  "valid_to": null,
+  "sources": [
+    "park_christian",
+    "inside_2026_54",
+    "inside_2026_58"
+  ],
+  "locator": null,
+  "method": "The page gives 2017 in the text and 2016 in a caption. Place (bay 24) and size read from two fitted photos and a person beside it.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,42 @@
+{
+  "id": "aisle-frames",
+  "name": "Stone frames in the aisles",
+  "generator": "stone_frame",
+  "params": {
+    "items": [
+      {
+        "at": [
+          30.4,
+          19.48
+        ],
+        "face": "S",
+        "w": 3.4,
+        "z": 1.4,
+        "top": 6.3,
+        "panel": "#7d6248",
+        "niche": [
+          1.7,
+          0.1
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-pieta",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

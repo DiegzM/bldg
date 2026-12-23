@@ -1,0 +1,150 @@
+{
+ "id": "west-terrace-end-windows",
+ "name": "Old west end of the terrace, windows",
+ "generator": "wh_sashes",
+ "params": {
+  "path": [
+   [
+    -59.7,
+    7.4
+   ],
+   [
+    -41.92,
+    7.4
+   ],
+   [
+    -41.92,
+    14.4
+   ],
+   [
+    -59.7,
+    14.4
+   ],
+   [
+    -59.7,
+    7.4
+   ]
+  ],
+  "openings": [
+   {
+    "at": 26.262,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "panes": [
+     1,
+     1
+    ],
+    "top": "round",
+    "fan": 3
+   },
+   {
+    "at": 29.225,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "panes": [
+     1,
+     1
+    ],
+    "top": "round",
+    "fan": 3
+   },
+   {
+    "at": 32.188,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "panes": [
+     1,
+     1
+    ],
+    "top": "round",
+    "fan": 3
+   },
+   {
+    "at": 35.152,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "panes": [
+     1,
+     1
+    ],
+    "top": "round",
+    "fan": 3
+   },
+   {
+    "at": 38.115,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "panes": [
+     1,
+     1
+    ],
+    "top": "round",
+    "fan": 3
+   },
+   {
+    "at": 41.078,
+    "w": 2.0,
+    "sill": 1.3,
+    "head": 2.4,
+    "panes": [
+     1,
+     1
+    ],
+    "top": "round",
+    "fan": 3
+   },
+   {
+    "at": 2.963,
+    "w": 1.0,
+    "sill": 0.06,
+    "head": 2.5,
+    "panes": [
+     2,
+     4
+    ]
+   },
+   {
+    "at": 8.89,
+    "w": 1.0,
+    "sill": 0.06,
+    "head": 2.5,
+    "panes": [
+     2,
+     4
+    ]
+   },
+   {
+    "at": 14.817,
+    "w": 1.0,
+    "sill": 0.06,
+    "head": 2.5,
+    "panes": [
+     2,
+     4
+    ]
+   }
+  ],
+  "deep": 0.1,
+  "frame": 0.07,
+  "inside": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1902,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

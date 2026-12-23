@@ -1,0 +1,132 @@
+{
+  "source": "west_c",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cordoue_-_Mosqu%C3%A9e_-_Fa%C3%A7ade_1.JPG/1280px-Cordoue_-_Mosqu%C3%A9e_-_Fa%C3%A7ade_1.JPG",
+  "size_px": [
+    1280,
+    900
+  ],
+  "points": [
+    {
+      "px": [
+        718.0,
+        238.0
+      ],
+      "at": [
+        -39.72,
+        -95.45,
+        10.9
+      ],
+      "what": "buttress 94 south edge top"
+    },
+    {
+      "px": [
+        720.0,
+        822.0
+      ],
+      "at": [
+        -39.72,
+        -95.45,
+        0.05
+      ],
+      "what": "buttress 94 south edge foot"
+    },
+    {
+      "px": [
+        368.0,
+        385.0
+      ],
+      "at": [
+        -39.72,
+        -82.9,
+        10.9
+      ],
+      "what": "buttress 81 south edge top"
+    },
+    {
+      "px": [
+        370.0,
+        836.0
+      ],
+      "at": [
+        -39.72,
+        -82.9,
+        0.05
+      ],
+      "what": "buttress 81 south edge foot"
+    },
+    {
+      "px": [
+        152.0,
+        487.0
+      ],
+      "at": [
+        -39.72,
+        -70.0,
+        10.9
+      ],
+      "what": "buttress 68 south edge top"
+    },
+    {
+      "px": [
+        152.0,
+        845.0
+      ],
+      "at": [
+        -39.72,
+        -70.0,
+        0.05
+      ],
+      "what": "buttress 68 south edge foot"
+    },
+    {
+      "px": [
+        992.0,
+        797.0
+      ],
+      "at": [
+        -38.4,
+        -100.4,
+        0.05
+      ],
+      "what": "Ildefonso sill"
+    },
+    {
+      "px": [
+        268.0,
+        831.0
+      ],
+      "at": [
+        -38.4,
+        -75.0,
+        0.05
+      ],
+      "what": "Espiritu sill"
+    },
+    {
+      "px": [
+        985.0,
+        482.0
+      ],
+      "at": [
+        -38.4,
+        -100.4,
+        5.5
+      ],
+      "what": "Ildefonso arch top"
+    },
+    {
+      "px": [
+        263.0,
+        642.0
+      ],
+      "at": [
+        -38.4,
+        -75.0,
+        5.5
+      ],
+      "what": "Espiritu arch top"
+    }
+  ],
+  "min_z": -6,
+  "note": "Ledge points at 10.9 m, near the solved height; the model has 10.6 m, inside the error. The feet are read where the terrace edge cuts them off, a little above the floor."
+}

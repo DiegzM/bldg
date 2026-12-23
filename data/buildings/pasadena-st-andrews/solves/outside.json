@@ -1,0 +1,1541 @@
+{
+ "unknowns": {
+  "tcx": {
+   "start": 49.35,
+   "near": [
+    49.35,
+    0.12
+   ]
+  },
+  "tcy": {
+   "start": -5.7,
+   "near": [
+    -5.7,
+    0.12
+   ]
+  },
+  "te": {
+   "start": 4.2,
+   "near": [
+    4.2,
+    0.1
+   ]
+  },
+  "th": 3.7,
+  "tp": {
+   "start": 0.35,
+   "min": 0,
+   "max": 0.8
+  },
+  "ez": {
+   "start": 45.3,
+   "near": [
+    45.35,
+    0.08
+   ],
+   "what": "laser scan, roof edge"
+  },
+  "t1": 14,
+  "t2": 18.5,
+  "t3": 23.5,
+  "t4": 28.5,
+  "t5": 34,
+  "t6": 40,
+  "cross": 51,
+  "tfoot": {
+   "start": 0.1,
+   "near": [
+    0.1,
+    0.15
+   ],
+   "what": "laser scan"
+  },
+  "w1": 5.9,
+  "w2": 12.8,
+  "w3": 19.7,
+  "w4": 26.6,
+  "w5": 33.5,
+  "w6": 40.4,
+  "csill": 13.6,
+  "chead": 17.6,
+  "fsill": 14,
+  "fhead": 18,
+  "fy": 7.75,
+  "fs": 3.6,
+  "e1": {
+   "start": 8.1,
+   "near": [
+    8.1,
+    0.12
+   ],
+   "what": "laser scan"
+  },
+  "e2": {
+   "start": 9.7,
+   "near": [
+    9.7,
+    0.12
+   ],
+   "what": "laser scan"
+  },
+  "e3": {
+   "start": 8.1,
+   "near": [
+    8.1,
+    0.12
+   ],
+   "what": "laser scan"
+  },
+  "pe": {
+   "start": 7.3,
+   "near": [
+    7.3,
+    0.12
+   ],
+   "what": "laser scan"
+  },
+  "xw": {
+   "start": -0.35,
+   "near": [
+    -0.35,
+    0.15
+   ]
+  },
+  "xe": {
+   "start": 50.8,
+   "near": [
+    50.8,
+    0.2
+   ]
+  },
+  "nx": {
+   "start": 53.2,
+   "near": [
+    53.2,
+    0.15
+   ],
+   "what": "laser scan"
+  },
+  "ac": 5.5,
+  "ay5": 16.5,
+  "as_": 4.1,
+  "usill": 7.5,
+  "uhead": 8.8,
+  "nesill": 5,
+  "nehead": 8,
+  "ney": {
+   "start": 22,
+   "min": 18,
+   "max": 25
+  },
+  "nez": {
+   "start": 13.9,
+   "near": [
+    13.9,
+    0.15
+   ],
+   "what": "laser scan"
+  },
+  "nefoot": {
+   "start": 1.5,
+   "near": [
+    1.5,
+    0.15
+   ],
+   "what": "laser scan"
+  },
+  "o1": 7,
+  "o2": 7.4,
+  "o3": 7,
+  "l1": 12.5,
+  "l3": 12.5,
+  "pc": 6,
+  "px": 38,
+  "ps": 2.7
+ },
+ "points": {
+  "tower eave SE": [
+   "tcx + te",
+   "tcy - te",
+   "ez"
+  ],
+  "tower ledge 1 SE": [
+   "tcx + th + tp",
+   "tcy - th - tp",
+   "t1"
+  ],
+  "tower ledge 2 SE": [
+   "tcx + th + tp",
+   "tcy - th - tp",
+   "t2"
+  ],
+  "tower ledge 3 SE": [
+   "tcx + th + tp",
+   "tcy - th - tp",
+   "t3"
+  ],
+  "tower ledge 4 SE": [
+   "tcx + th + tp",
+   "tcy - th - tp",
+   "t4"
+  ],
+  "tower ledge 5 SE": [
+   "tcx + th + tp",
+   "tcy - th - tp",
+   "t5"
+  ],
+  "tower ledge 6 SE": [
+   "tcx + th + tp",
+   "tcy - th - tp",
+   "t6"
+  ],
+  "tower eave SW": [
+   "tcx - te",
+   "tcy - te",
+   "ez"
+  ],
+  "tower ledge 1 SW": [
+   "tcx - th - tp",
+   "tcy - th - tp",
+   "t1"
+  ],
+  "tower ledge 2 SW": [
+   "tcx - th - tp",
+   "tcy - th - tp",
+   "t2"
+  ],
+  "tower ledge 3 SW": [
+   "tcx - th - tp",
+   "tcy - th - tp",
+   "t3"
+  ],
+  "tower ledge 4 SW": [
+   "tcx - th - tp",
+   "tcy - th - tp",
+   "t4"
+  ],
+  "tower ledge 5 SW": [
+   "tcx - th - tp",
+   "tcy - th - tp",
+   "t5"
+  ],
+  "tower ledge 6 SW": [
+   "tcx - th - tp",
+   "tcy - th - tp",
+   "t6"
+  ],
+  "tower eave NE": [
+   "tcx + te",
+   "tcy + te",
+   "ez"
+  ],
+  "tower ledge 1 NE": [
+   "tcx + th + tp",
+   "tcy + th + tp",
+   "t1"
+  ],
+  "tower ledge 2 NE": [
+   "tcx + th + tp",
+   "tcy + th + tp",
+   "t2"
+  ],
+  "tower ledge 3 NE": [
+   "tcx + th + tp",
+   "tcy + th + tp",
+   "t3"
+  ],
+  "tower ledge 4 NE": [
+   "tcx + th + tp",
+   "tcy + th + tp",
+   "t4"
+  ],
+  "tower ledge 5 NE": [
+   "tcx + th + tp",
+   "tcy + th + tp",
+   "t5"
+  ],
+  "tower ledge 6 NE": [
+   "tcx + th + tp",
+   "tcy + th + tp",
+   "t6"
+  ],
+  "tower eave NW": [
+   "tcx - te",
+   "tcy + te",
+   "ez"
+  ],
+  "tower ledge 1 NW": [
+   "tcx - th - tp",
+   "tcy + th + tp",
+   "t1"
+  ],
+  "tower ledge 2 NW": [
+   "tcx - th - tp",
+   "tcy + th + tp",
+   "t2"
+  ],
+  "tower ledge 3 NW": [
+   "tcx - th - tp",
+   "tcy + th + tp",
+   "t3"
+  ],
+  "tower ledge 4 NW": [
+   "tcx - th - tp",
+   "tcy + th + tp",
+   "t4"
+  ],
+  "tower ledge 5 NW": [
+   "tcx - th - tp",
+   "tcy + th + tp",
+   "t5"
+  ],
+  "tower ledge 6 NW": [
+   "tcx - th - tp",
+   "tcy + th + tp",
+   "t6"
+  ],
+  "tower cross": [
+   "tcx",
+   "tcy",
+   "cross"
+  ],
+  "tower foot SE": [
+   "tcx + th",
+   "tcy - th",
+   "tfoot"
+  ],
+  "nave eave SW": [
+   "xw",
+   -0.45,
+   19.4
+  ],
+  "nave ridge W": [
+   "xw",
+   7.8,
+   22.75
+  ],
+  "nave eave NE": [
+   "xe",
+   15.95,
+   19.45
+  ],
+  "nave eave SE": [
+   "xe",
+   -0.45,
+   19.3
+  ],
+  "nave ridge E": [
+   "xe",
+   7.8,
+   22.6
+  ],
+  "high window 1 head": [
+   "w1",
+   0,
+   "chead"
+  ],
+  "high window 1 sill": [
+   "w1",
+   0,
+   "csill"
+  ],
+  "high window 2 head": [
+   "w2",
+   0,
+   "chead"
+  ],
+  "high window 2 sill": [
+   "w2",
+   0,
+   "csill"
+  ],
+  "high window 3 head": [
+   "w3",
+   0,
+   "chead"
+  ],
+  "high window 3 sill": [
+   "w3",
+   0,
+   "csill"
+  ],
+  "high window 4 head": [
+   "w4",
+   0,
+   "chead"
+  ],
+  "high window 4 sill": [
+   "w4",
+   0,
+   "csill"
+  ],
+  "high window 5 head": [
+   "w5",
+   0,
+   "chead"
+  ],
+  "high window 5 sill": [
+   "w5",
+   0,
+   "csill"
+  ],
+  "high window 6 head": [
+   "w6",
+   0,
+   "chead"
+  ],
+  "high window 6 sill": [
+   "w6",
+   0,
+   "csill"
+  ],
+  "front window S head": [
+   50.3,
+   "fy - fs",
+   "fhead"
+  ],
+  "front window S sill": [
+   50.3,
+   "fy - fs",
+   "fsill"
+  ],
+  "front window mid head": [
+   50.3,
+   "fy",
+   "fhead"
+  ],
+  "front window mid sill": [
+   50.3,
+   "fy",
+   "fsill"
+  ],
+  "front window N head": [
+   50.3,
+   "fy + fs",
+   "fhead"
+  ],
+  "front window N sill": [
+   50.3,
+   "fy + fs",
+   "fsill"
+  ],
+  "arch 1 crown": [
+   "nx",
+   "ay5 - 4*as_",
+   "ac"
+  ],
+  "small window 1 head": [
+   "nx",
+   "ay5 - 4*as_",
+   "uhead"
+  ],
+  "small window 1 sill": [
+   "nx",
+   "ay5 - 4*as_",
+   "usill"
+  ],
+  "arch 2 crown": [
+   "nx",
+   "ay5 - 3*as_",
+   "ac"
+  ],
+  "small window 2 head": [
+   "nx",
+   "ay5 - 3*as_",
+   "uhead"
+  ],
+  "small window 2 sill": [
+   "nx",
+   "ay5 - 3*as_",
+   "usill"
+  ],
+  "arch 4 crown": [
+   "nx",
+   "ay5 - 1*as_",
+   "ac"
+  ],
+  "small window 4 head": [
+   "nx",
+   "ay5 - 1*as_",
+   "uhead"
+  ],
+  "small window 4 sill": [
+   "nx",
+   "ay5 - 1*as_",
+   "usill"
+  ],
+  "arch 5 crown": [
+   "nx",
+   "ay5 - 0*as_",
+   "ac"
+  ],
+  "small window 5 head": [
+   "nx",
+   "ay5 - 0*as_",
+   "uhead"
+  ],
+  "small window 5 sill": [
+   "nx",
+   "ay5 - 0*as_",
+   "usill"
+  ],
+  "NE window head": [
+   52.3,
+   "ney",
+   "nehead"
+  ],
+  "NE window sill": [
+   52.3,
+   "ney",
+   "nesill"
+  ],
+  "NE ridge N": [
+   48.6,
+   25.7,
+   "nez"
+  ],
+  "NE foot": [
+   52.3,
+   25.4,
+   "nefoot"
+  ],
+  "chapel 1 eave SW": [
+   10.1,
+   -9.2,
+   "e1"
+  ],
+  "chapel 1 eave SE": [
+   16.0,
+   -9.2,
+   "e1"
+  ],
+  "chapel 1 round window": [
+   13.05,
+   -8.799999999999999,
+   "o1"
+  ],
+  "chapel 2 eave SW": [
+   19,
+   -9.5,
+   "e2"
+  ],
+  "chapel 2 eave SE": [
+   27.3,
+   -9.5,
+   "e2"
+  ],
+  "chapel 2 round window": [
+   23.15,
+   -9.1,
+   "o2"
+  ],
+  "chapel 3 eave SW": [
+   30.2,
+   -9.1,
+   "e3"
+  ],
+  "chapel 3 eave SE": [
+   36.2,
+   -9.1,
+   "e3"
+  ],
+  "chapel 3 round window": [
+   33.2,
+   -8.7,
+   "o3"
+  ],
+  "lantern 1 top": [
+   13.05,
+   -6.5,
+   "l1"
+  ],
+  "lantern 3 top": [
+   33.2,
+   -6.5,
+   "l3"
+  ],
+  "porch arch 1 crown": [
+   "px + 0*ps",
+   -7.4,
+   "pc"
+  ],
+  "porch arch 2 crown": [
+   "px + 1*ps",
+   -7.4,
+   "pc"
+  ],
+  "porch arch 3 crown": [
+   "px + 2*ps",
+   -7.4,
+   "pc"
+  ],
+  "porch eave W": [
+   36.5,
+   -7.75,
+   "pe"
+  ]
+ },
+ "photos": {
+  "socal_se_2024": {
+   "size_px": [
+    1200,
+    900
+   ],
+   "px": {
+    "tower eave SE": [
+     660,
+     102
+    ],
+    "tower eave SW": [
+     554,
+     131
+    ],
+    "tower eave NE": [
+     719,
+     144
+    ],
+    "tower cross": [
+     638,
+     51
+    ],
+    "tower foot SE": [
+     659,
+     838
+    ],
+    "tower ledge 1 SE": [
+     660,
+     635
+    ],
+    "tower ledge 2 SE": [
+     660,
+     561
+    ],
+    "tower ledge 3 SE": [
+     660,
+     483
+    ],
+    "tower ledge 4 SE": [
+     659,
+     403
+    ],
+    "tower ledge 5 SE": [
+     657,
+     314.5
+    ],
+    "tower ledge 6 SE": [
+     657,
+     217
+    ],
+    "tower ledge 1 SW": [
+     568,
+     623
+    ],
+    "tower ledge 2 SW": [
+     562,
+     553
+    ],
+    "tower ledge 3 SW": [
+     566,
+     482
+    ],
+    "tower ledge 4 SW": [
+     564,
+     404
+    ],
+    "tower ledge 5 SW": [
+     564,
+     323
+    ],
+    "tower ledge 6 SW": [
+     563,
+     233
+    ],
+    "tower ledge 1 NE": [
+     711,
+     617
+    ],
+    "tower ledge 2 NE": [
+     712,
+     548
+    ],
+    "tower ledge 3 NE": [
+     711,
+     479
+    ],
+    "tower ledge 4 NE": [
+     711,
+     404
+    ],
+    "tower ledge 5 NE": [
+     711,
+     325
+    ],
+    "tower ledge 6 NE": [
+     711,
+     240
+    ],
+    "nave eave SW": [
+     261,
+     500
+    ],
+    "nave ridge W": [
+     320,
+     466
+    ],
+    "high window 1 head": [
+     307,
+     520
+    ],
+    "high window 1 sill": [
+     305.5,
+     562
+    ],
+    "high window 2 head": [
+     354,
+     522.5
+    ],
+    "high window 2 sill": [
+     352.5,
+     566
+    ],
+    "high window 3 head": [
+     404.5,
+     525
+    ],
+    "high window 3 sill": [
+     403,
+     570.5
+    ],
+    "high window 4 head": [
+     460,
+     528
+    ],
+    "high window 4 sill": [
+     458,
+     575.5
+    ],
+    "high window 5 head": [
+     521,
+     532
+    ],
+    "high window 5 sill": [
+     520,
+     581.5
+    ],
+    "chapel 1 eave SW": [
+     240,
+     640
+    ],
+    "chapel 1 eave SE": [
+     286,
+     648
+    ],
+    "chapel 2 eave SW": [
+     304,
+     634
+    ],
+    "chapel 2 eave SE": [
+     374,
+     647
+    ],
+    "chapel 3 eave SW": [
+     408,
+     668
+    ],
+    "chapel 3 eave SE": [
+     467,
+     683
+    ],
+    "chapel 1 round window": [
+     265,
+     654
+    ],
+    "chapel 2 round window": [
+     343,
+     660
+    ],
+    "chapel 3 round window": [
+     440,
+     686
+    ],
+    "lantern 1 top": [
+     290,
+     586
+    ],
+    "lantern 3 top": [
+     462,
+     606
+    ],
+    "porch arch 1 crown": [
+     491,
+     700
+    ],
+    "porch arch 2 crown": [
+     525,
+     707
+    ],
+    "porch eave W": [
+     474,
+     688
+    ]
+   },
+   "min_z": 0.5,
+   "level": true
+  },
+  "socal_sw_2024": {
+   "size_px": [
+    1200,
+    967
+   ],
+   "px": {
+    "tower eave SW": [
+     1003,
+     117
+    ],
+    "tower eave NW": [
+     914,
+     130
+    ],
+    "tower eave SE": [
+     1069,
+     123
+    ],
+    "tower cross": [
+     991,
+     57
+    ],
+    "tower ledge 1 SW": [
+     1002,
+     527
+    ],
+    "tower ledge 2 SW": [
+     1002,
+     473
+    ],
+    "tower ledge 3 SW": [
+     1002,
+     413
+    ],
+    "tower ledge 4 SW": [
+     1002,
+     347
+    ],
+    "tower ledge 5 SW": [
+     1002,
+     280
+    ],
+    "tower ledge 6 SW": [
+     1003,
+     206
+    ],
+    "tower ledge 1 SE": [
+     1055,
+     521
+    ],
+    "tower ledge 2 SE": [
+     1058,
+     466
+    ],
+    "tower ledge 3 SE": [
+     1059,
+     407
+    ],
+    "tower ledge 4 SE": [
+     1058,
+     345
+    ],
+    "tower ledge 5 SE": [
+     1059,
+     276
+    ],
+    "tower ledge 6 SE": [
+     1060,
+     203
+    ],
+    "tower ledge 2 NW": [
+     921,
+     463
+    ],
+    "tower ledge 3 NW": [
+     921,
+     405
+    ],
+    "tower ledge 4 NW": [
+     922,
+     349
+    ],
+    "tower ledge 5 NW": [
+     921,
+     279
+    ],
+    "tower ledge 6 NW": [
+     921,
+     209
+    ],
+    "nave eave SW": [
+     409,
+     488
+    ],
+    "nave ridge W": [
+     353,
+     421
+    ],
+    "high window 1 head": [
+     498,
+     502
+    ],
+    "high window 1 sill": [
+     497,
+     564.5
+    ],
+    "high window 2 head": [
+     584,
+     492
+    ],
+    "high window 2 sill": [
+     583,
+     551
+    ],
+    "high window 3 head": [
+     660,
+     483
+    ],
+    "high window 3 sill": [
+     659,
+     539
+    ],
+    "high window 4 head": [
+     729,
+     475
+    ],
+    "high window 4 sill": [
+     729,
+     528
+    ],
+    "high window 5 head": [
+     790,
+     468
+    ],
+    "high window 5 sill": [
+     790,
+     519
+    ],
+    "high window 6 head": [
+     847,
+     461
+    ],
+    "high window 6 sill": [
+     847,
+     509.5
+    ],
+    "chapel 1 eave SW": [
+     649,
+     681
+    ],
+    "chapel 1 eave SE": [
+     721,
+     663
+    ],
+    "chapel 2 eave SW": [
+     763.5,
+     631
+    ],
+    "chapel 2 eave SE": [
+     846,
+     614
+    ],
+    "chapel 3 eave SW": [
+     873,
+     623
+    ],
+    "chapel 1 round window": [
+     684,
+     687
+    ],
+    "chapel 2 round window": [
+     804,
+     645
+    ],
+    "chapel 3 round window": [
+     899,
+     629
+    ],
+    "lantern 1 top": [
+     655,
+     588
+    ],
+    "lantern 3 top": [
+     868,
+     545
+    ],
+    "porch arch 2 crown": [
+     947,
+     617
+    ],
+    "porch arch 3 crown": [
+     971,
+     610
+    ]
+   },
+   "min_z": 0.5,
+   "level": true
+  },
+  "socal_ne_2024": {
+   "size_px": [
+    1200,
+    854
+   ],
+   "px": {
+    "tower eave NE": [
+     378,
+     88
+    ],
+    "tower eave SE": [
+     290,
+     158
+    ],
+    "tower eave NW": [
+     488,
+     177
+    ],
+    "tower ledge 2 NE": [
+     381,
+     513
+    ],
+    "tower ledge 3 NE": [
+     381,
+     443
+    ],
+    "tower ledge 4 NE": [
+     381,
+     373
+    ],
+    "tower ledge 5 NE": [
+     381,
+     290
+    ],
+    "tower ledge 6 NE": [
+     381,
+     205
+    ],
+    "tower ledge 1 SE": [
+     303,
+     592
+    ],
+    "tower ledge 2 SE": [
+     301,
+     531
+    ],
+    "tower ledge 3 SE": [
+     301,
+     468
+    ],
+    "tower ledge 4 SE": [
+     302,
+     403
+    ],
+    "tower ledge 5 SE": [
+     302,
+     329
+    ],
+    "tower ledge 6 SE": [
+     302,
+     248
+    ],
+    "tower ledge 4 NW": [
+     478,
+     410
+    ],
+    "tower ledge 5 NW": [
+     478,
+     340
+    ],
+    "tower ledge 6 NW": [
+     478,
+     263
+    ],
+    "tower foot SE": [
+     306,
+     757
+    ],
+    "nave eave NE": [
+     699,
+     412
+    ],
+    "nave ridge E": [
+     551,
+     399
+    ],
+    "nave eave SE": [
+     442,
+     486
+    ],
+    "front window S head": [
+     499,
+     500
+    ],
+    "front window mid head": [
+     561,
+     484.5
+    ],
+    "front window N head": [
+     630,
+     469
+    ],
+    "front window mid sill": [
+     559,
+     554
+    ],
+    "front window N sill": [
+     629,
+     543
+    ],
+    "arch 1 crown": [
+     388,
+     680
+    ],
+    "arch 4 crown": [
+     594,
+     664
+    ],
+    "arch 5 crown": [
+     681,
+     659
+    ],
+    "small window 1 head": [
+     387,
+     627
+    ],
+    "small window 1 sill": [
+     387,
+     652
+    ],
+    "small window 4 head": [
+     590,
+     603
+    ],
+    "small window 4 sill": [
+     590,
+     634.5
+    ],
+    "small window 5 head": [
+     681,
+     593
+    ],
+    "small window 5 sill": [
+     681,
+     627
+    ],
+    "NE window head": [
+     823,
+     575
+    ],
+    "NE window sill": [
+     823,
+     642
+    ],
+    "NE ridge N": [
+     966,
+     480
+    ],
+    "NE foot": [
+     934,
+     766
+    ]
+   },
+   "min_z": 0.5,
+   "level": true,
+   "stretch": true
+  },
+  "socal_street_sw_2024": {
+   "size_px": [
+    1200,
+    860
+   ],
+   "px": {
+    "tower eave SW": [
+     953,
+     199
+    ],
+    "tower eave NW": [
+     846,
+     250
+    ],
+    "tower eave SE": [
+     985,
+     247
+    ],
+    "tower cross": [
+     914,
+     188
+    ],
+    "tower ledge 1 SW": [
+     952,
+     570
+    ],
+    "tower ledge 2 SW": [
+     951,
+     517
+    ],
+    "tower ledge 3 SW": [
+     950,
+     465
+    ],
+    "tower ledge 4 SW": [
+     949,
+     408
+    ],
+    "tower ledge 5 SW": [
+     948,
+     350
+    ],
+    "tower ledge 6 SW": [
+     947,
+     284
+    ],
+    "tower ledge 1 SE": [
+     981,
+     580
+    ],
+    "tower ledge 2 SE": [
+     981,
+     533
+    ],
+    "tower ledge 3 SE": [
+     981,
+     482
+    ],
+    "tower ledge 4 SE": [
+     979,
+     431
+    ],
+    "tower ledge 5 SE": [
+     979,
+     374
+    ],
+    "tower ledge 6 SE": [
+     978,
+     315
+    ],
+    "tower ledge 2 NW": [
+     858,
+     535
+    ],
+    "tower ledge 3 NW": [
+     857,
+     485
+    ],
+    "tower ledge 4 NW": [
+     853,
+     434
+    ],
+    "tower ledge 5 NW": [
+     853,
+     378
+    ],
+    "tower ledge 6 NW": [
+     853,
+     318
+    ],
+    "nave eave SW": [
+     331,
+     330
+    ],
+    "nave ridge W": [
+     250,
+     328
+    ],
+    "high window 1 head": [
+     456,
+     417
+    ],
+    "high window 2 head": [
+     556,
+     451
+    ],
+    "high window 3 head": [
+     633,
+     478
+    ],
+    "high window 4 head": [
+     694.5,
+     499
+    ],
+    "high window 5 head": [
+     747,
+     516
+    ],
+    "high window 6 head": [
+     790.5,
+     531
+    ],
+    "chapel 1 eave SW": [
+     670,
+     570
+    ],
+    "chapel 1 eave SE": [
+     746,
+     583
+    ],
+    "chapel 2 eave SW": [
+     782.5,
+     561
+    ],
+    "chapel 1 round window": [
+     705,
+     595
+    ],
+    "chapel 2 round window": [
+     815,
+     600
+    ]
+   },
+   "min_z": 0.5,
+   "level": true,
+   "stretch": true
+  },
+  "fl_front_2005": {
+   "size_px": [
+    589,
+    800
+   ],
+   "px": {
+    "tower eave SE": [
+     176,
+     32.5
+    ],
+    "tower eave SW": [
+     133,
+     101
+    ],
+    "tower eave NE": [
+     284,
+     69
+    ],
+    "tower cross": [
+     209.5,
+     24
+    ],
+    "tower ledge 1 SE": [
+     157,
+     532
+    ],
+    "tower ledge 2 SE": [
+     161,
+     445
+    ],
+    "tower ledge 3 SE": [
+     164,
+     363
+    ],
+    "tower ledge 4 SE": [
+     168,
+     283
+    ],
+    "tower ledge 5 SE": [
+     171.5,
+     202
+    ],
+    "tower ledge 6 SE": [
+     175,
+     121
+    ],
+    "tower ledge 1 NE": [
+     273,
+     542
+    ],
+    "tower ledge 2 NE": [
+     280,
+     462
+    ],
+    "tower ledge 3 NE": [
+     279,
+     384
+    ],
+    "tower ledge 4 NE": [
+     277.6,
+     302
+    ],
+    "tower ledge 5 NE": [
+     277,
+     226
+    ],
+    "tower ledge 6 NE": [
+     276,
+     147
+    ],
+    "front window S head": [
+     345,
+     483
+    ],
+    "front window S sill": [
+     344,
+     549.5
+    ],
+    "front window mid head": [
+     396,
+     490
+    ],
+    "front window mid sill": [
+     396,
+     554
+    ],
+    "front window N head": [
+     444,
+     496
+    ],
+    "front window N sill": [
+     445,
+     558
+    ],
+    "nave ridge E": [
+     396,
+     411
+    ],
+    "nave eave NE": [
+     491,
+     476
+    ],
+    "nave eave SE": [
+     298,
+     444
+    ],
+    "arch 1 crown": [
+     308.6,
+     660
+    ],
+    "arch 2 crown": [
+     376,
+     661
+    ],
+    "arch 4 crown": [
+     494,
+     663
+    ],
+    "arch 5 crown": [
+     543,
+     663
+    ],
+    "small window 1 head": [
+     308.6,
+     603
+    ],
+    "small window 1 sill": [
+     308.6,
+     633
+    ],
+    "small window 4 head": [
+     488.6,
+     612
+    ],
+    "small window 4 sill": [
+     488.6,
+     639
+    ],
+    "small window 5 head": [
+     539,
+     614
+    ],
+    "small window 5 sill": [
+     539,
+     639
+    ]
+   },
+   "min_z": 0.5
+  },
+  "fl_chestnut_2007": {
+   "size_px": [
+    696,
+    800
+   ],
+   "px": {
+    "tower eave SE": [
+     535,
+     125
+    ],
+    "tower eave SW": [
+     431,
+     151
+    ],
+    "tower eave NE": [
+     567.5,
+     180
+    ],
+    "tower cross": [
+     497,
+     101
+    ],
+    "tower ledge 2 SE": [
+     547,
+     510
+    ],
+    "tower ledge 3 SE": [
+     545,
+     438
+    ],
+    "tower ledge 4 SE": [
+     542.5,
+     367
+    ],
+    "tower ledge 5 SE": [
+     540,
+     292
+    ],
+    "tower ledge 6 SE": [
+     537.5,
+     212.5
+    ],
+    "tower ledge 2 SW": [
+     444,
+     522
+    ],
+    "tower ledge 3 SW": [
+     442,
+     451
+    ],
+    "tower ledge 4 SW": [
+     442,
+     378
+    ],
+    "tower ledge 5 SW": [
+     440,
+     304
+    ],
+    "tower ledge 6 SW": [
+     439.6,
+     230
+    ],
+    "nave eave SW": [
+     29,
+     566
+    ],
+    "high window 6 head": [
+     429,
+     554
+    ],
+    "high window 5 head": [
+     351,
+     560.5
+    ],
+    "high window 4 head": [
+     277,
+     566.7
+    ],
+    "high window 3 head": [
+     208,
+     571.7
+    ],
+    "high window 2 head": [
+     144.6,
+     576
+    ]
+   },
+   "min_z": 0.5
+  }
+ },
+ "check": [
+  "fl_front_2005",
+  "fl_chestnut_2007"
+ ],
+ "note": "Plan known from the 2016 laser scan and the county outline; heights and window places solved from four 2024 photos; two photos of 2005 and 2007 held back. z = 0 is the pavement at the foot of the tower."
+}

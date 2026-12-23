@@ -1,0 +1,38 @@
+{
+  "id": "doors_west_late",
+  "name": "West doors in the lining",
+  "generator": "parth_doors",
+  "params": {
+    "a": [
+      11.4,
+      17.3895
+    ],
+    "b": [
+      11.4,
+      13.4995
+    ],
+    "z0": 2.583,
+    "z1": 10.578,
+    "rows": 4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 360,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-doors",
+    "c-door-lining",
+    "c-finish-wood",
+    "c-color-wood"
+  ],
+  "replaces": "doors_west"
+}

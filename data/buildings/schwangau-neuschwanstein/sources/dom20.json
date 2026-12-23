@@ -1,0 +1,17 @@
+{
+  "id": "dom20",
+  "url": "https://download1.bayernwolke.de/a/dom20/DOM/32631_5268_20_DOM.tif",
+  "title": "DOM20: surface model from aerial photographs, tile 631/5268",
+  "kind": "record",
+  "note": "Heights worked out from pictures, independent of the laser terrain.",
+  "date": "2024-07-31",
+  "date_basis": "flight date in the file header",
+  "author": "Bayerische Vermessungsverwaltung",
+  "publisher": "geodaten.bayern.de",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "ce585e29ed79f5d79446aed0c3193bf7727d9d0d02c61b8fdb51a142bf702981",
+  "content_type": "image/tiff",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

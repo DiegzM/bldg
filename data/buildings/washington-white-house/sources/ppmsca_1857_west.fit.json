@@ -1,0 +1,311 @@
+{
+  "source": "ppmsca_1857_west",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31900/31988v.jpg",
+  "size_px": [
+    1024,
+    621
+  ],
+  "points": [
+    {
+      "px": [
+        642,
+        304.4
+      ],
+      "at": [
+        2.67,
+        0,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        642,
+        333
+      ],
+      "at": [
+        2.67,
+        0,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        682.5,
+        302.5
+      ],
+      "at": [
+        6.65,
+        0,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        682.5,
+        331
+      ],
+      "at": [
+        6.65,
+        0,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        723,
+        300.6
+      ],
+      "at": [
+        10.82,
+        0,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        723,
+        330
+      ],
+      "at": [
+        10.82,
+        0,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        765.6,
+        298.8
+      ],
+      "at": [
+        14.95,
+        0,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        765.6,
+        329.4
+      ],
+      "at": [
+        14.95,
+        0,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        641,
+        357.5
+      ],
+      "at": [
+        2.67,
+        0,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        641,
+        395
+      ],
+      "at": [
+        2.67,
+        0,
+        4.77
+      ],
+      "what": "state floor window sill"
+    },
+    {
+      "px": [
+        682,
+        357
+      ],
+      "at": [
+        6.65,
+        0,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        682,
+        395.6
+      ],
+      "at": [
+        6.65,
+        0,
+        4.77
+      ],
+      "what": "state floor window sill"
+    },
+    {
+      "px": [
+        723,
+        356.5
+      ],
+      "at": [
+        10.82,
+        0,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        723,
+        394.4
+      ],
+      "at": [
+        10.82,
+        0,
+        4.77
+      ],
+      "what": "state floor window sill"
+    },
+    {
+      "px": [
+        765.6,
+        355.6
+      ],
+      "at": [
+        14.95,
+        0,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        765.6,
+        394
+      ],
+      "at": [
+        14.95,
+        0,
+        4.77
+      ],
+      "what": "state floor window sill"
+    },
+    {
+      "px": [
+        615.6,
+        258
+      ],
+      "at": [
+        0,
+        0,
+        18.33
+      ],
+      "what": "south-west corner, balustrade top"
+    },
+    {
+      "px": [
+        765.6,
+        227
+      ],
+      "at": [
+        13.06,
+        5.35,
+        21.5
+      ],
+      "what": "chimney top, south row"
+    },
+    {
+      "px": [
+        843.8,
+        222
+      ],
+      "at": [
+        20.7,
+        5.35,
+        21.5
+      ],
+      "what": "chimney top, south row"
+    },
+    {
+      "px": [
+        948,
+        216
+      ],
+      "at": [
+        30.1,
+        5.35,
+        21.5
+      ],
+      "what": "chimney top, south row"
+    },
+    {
+      "px": [
+        811,
+        279.4
+      ],
+      "at": [
+        20.263,
+        -6.011,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        845,
+        276
+      ],
+      "at": [
+        23.758,
+        -7.512,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        888,
+        273.8
+      ],
+      "at": [
+        27.482,
+        -7.512,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        932,
+        275
+      ],
+      "at": [
+        30.977,
+        -6.011,
+        14.5
+      ],
+      "what": "portico column top"
+    },
+    {
+      "px": [
+        966,
+        279
+      ],
+      "at": [
+        33.584,
+        -3.24,
+        14.5
+      ],
+      "what": "portico column top"
+    }
+  ],
+  "roll": true
+}

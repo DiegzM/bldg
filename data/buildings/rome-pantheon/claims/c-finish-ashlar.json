@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-ashlar",
+  "attribute": "finish.stonework",
+  "value": "stone",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "fpir_long",
+    "anonymus_b_porch"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

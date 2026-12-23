@@ -1,0 +1,49 @@
+{
+  "id": "front_north",
+  "name": "Madero front, floors 4 to 8",
+  "generator": "curtain_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          33.55,
+          33.5
+        ],
+        [
+          0,
+          33.5
+        ]
+      ]
+    ],
+    "floors": [
+      11.3,
+      14.44,
+      17.58,
+      20.72,
+      23.86
+    ],
+    "height": 3.14,
+    "pane": 1.312
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-front",
+    "c-front-bands",
+    "c-base-size",
+    "c-front-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

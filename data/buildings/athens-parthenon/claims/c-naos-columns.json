@@ -1,0 +1,16 @@
+{
+  "id": "c-naos-columns",
+  "attribute": "naos.columns",
+  "value": "two-storey Doric row on three sides of the east room, 23 columns; lower ones 1.114 thick with 16 flutes, 2.606 apart",
+  "level": "documented",
+  "valid_from": -438,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl4"
+  ],
+  "locator": "p. 9-10: 3.656 ft; traces on the floor",
+  "method": "",
+  "derived_from": [],
+  "note": ""
+}

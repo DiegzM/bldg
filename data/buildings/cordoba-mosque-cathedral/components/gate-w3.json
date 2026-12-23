@@ -1,0 +1,65 @@
+{
+  "id": "gate-w3",
+  "name": "Gate of San Ildefonso",
+  "generator": "mqc_gate",
+  "params": {
+    "w": 8.65,
+    "door": {
+      "w": 1.75,
+      "h": 2.9
+    },
+    "z0": 0.0,
+    "arch": {
+      "spring": 2.95,
+      "r": 1.05,
+      "ring": 0.9,
+      "n": 21,
+      "drop": 22,
+      "up": 0.687
+    },
+    "alfiz": 0.5,
+    "side": {
+      "at": 3.55,
+      "w": 0.7,
+      "sill": 3.8,
+      "head": 5.5
+    },
+    "upper": {
+      "z": 6.88,
+      "h": 2.25,
+      "n": 6,
+      "w": 4.6,
+      "col": 0.6
+    },
+    "stripe": {
+      "w": 4.8,
+      "z": 9.36,
+      "h": 0.72
+    },
+    "red": "#8c5142",
+    "cream": "#bfa580",
+    "panel": "+#96604a",
+    "carve": "+#a8895f"
+  },
+  "position": [
+    -38.2,
+    -100.5,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-years-3",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-red"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

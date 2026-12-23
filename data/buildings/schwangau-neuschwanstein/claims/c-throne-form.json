@@ -1,0 +1,18 @@
+{
+  "id": "c-throne-form",
+  "attribute": "throne_hall.form",
+  "value": "two storeys of columns on three sides, apse to the north without a throne, star dome",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "throne_loc",
+    "throne_1900",
+    "plan_third",
+    "bsv_throne"
+  ],
+  "locator": null,
+  "method": "Counts from the two photographs, places from the plan of the third floor, height from the stated 13 m.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-color-marble",
+  "attribute": "color.marble",
+  "value": "#c2ad95",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "photo_sw_2025a",
+    "photo_sw_2025b",
+    "photo_se_2022"
+  ],
+  "locator": null,
+  "method": "median of sunless and sunlit column shafts in three photos: aged Pentelic marble, honey to pale brown",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "photo_sw_2025b",
+  "url": "https://commons.wikimedia.org/wiki/File:1026_Parthenon_of_the_Acropolis_of_Athens_Photo_by_Giles_Laurent.jpg",
+  "title": "Photo 2025: west front",
+  "kind": "photo",
+  "note": "West front and porch seen from below the terrace wall.",
+  "date": "2025-10-06",
+  "date_basis": "photo data",
+  "author": "Giles Laurent",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "64fdd39f2a649b3de68be2bccd94d6823dd9fb39ed1ad4d02aad0d5fff3f6c35",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97115,
+    "lon": 23.7259,
+    "heading_deg": 62,
+    "shows": "west front",
+    "approximate": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "lantern-platform",
+ "name": "Platform of the lantern",
+ "generator": "brt_turret",
+ "params": {
+  "hx": 3.2,
+  "hy": 3.2,
+  "levels": [
+   [
+    1.0,
+    57.0
+   ],
+   [
+    1.0,
+    58.05
+   ],
+   [
+    1.14,
+    58.25
+   ],
+   [
+    1.2,
+    58.64
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1890,
+ "valid_to": 1954,
+ "claims": [
+  "c-lantern-1894",
+  "c-dome-1894",
+  "c-dome-removed",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

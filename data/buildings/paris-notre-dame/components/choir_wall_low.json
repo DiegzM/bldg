@@ -1,0 +1,116 @@
+{
+  "id": "choir_wall_low",
+  "name": "Choir arcade and gallery arches",
+  "generator": "ndame_bays",
+  "params": {
+    "path": [
+      [
+        78.9,
+        -7.15
+      ],
+      [
+        86.7,
+        -7.15
+      ],
+      [
+        92.2,
+        -7.15
+      ],
+      [
+        97.8,
+        -7.15
+      ],
+      [
+        103.3,
+        -7.15
+      ],
+      [
+        108.9,
+        -7.15
+      ],
+      [
+        113.599,
+        -6.301
+      ],
+      [
+        116.675,
+        -2.556
+      ],
+      [
+        116.675,
+        2.556
+      ],
+      [
+        113.599,
+        6.301
+      ],
+      [
+        108.9,
+        7.15
+      ],
+      [
+        103.3,
+        7.15
+      ],
+      [
+        97.8,
+        7.15
+      ],
+      [
+        92.2,
+        7.15
+      ],
+      [
+        86.7,
+        7.15
+      ],
+      [
+        78.9,
+        7.15
+      ]
+    ],
+    "t": 1.3,
+    "z0": 7.0,
+    "z1": 20.4,
+    "openings": [
+      {
+        "f": 0.68,
+        "sill": 7.0,
+        "spring": 7.0,
+        "head": 10.4
+      },
+      {
+        "f": 0.68,
+        "sill": 12.2,
+        "spring": 15.9,
+        "head": 18.8,
+        "set": 0.3,
+        "sub": {
+          "n": 2,
+          "spring": 15.3,
+          "bar": 0.24
+        }
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1182,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-choir",
+    "c-heights",
+    "c-choir-built",
+    "c-glass-tones",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

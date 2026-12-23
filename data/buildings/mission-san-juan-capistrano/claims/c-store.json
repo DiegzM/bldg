@@ -1,0 +1,17 @@
+{
+  "id": "c-store",
+  "attribute": "store",
+  "value": "Ticket hall, inner arch and mission store built 2012-13 along the street, with stone piers and a trellis in front.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "ceqa_2011",
+    "street_front_2019",
+    "air_2026"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Rooms inside are not known."
+}

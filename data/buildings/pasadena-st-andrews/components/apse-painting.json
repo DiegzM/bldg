@@ -1,0 +1,36 @@
+{
+  "id": "apse-painting",
+  "name": "Painting of the half dome",
+  "generator": "apse_painting",
+  "params": {
+    "center": [
+      0.02,
+      7.75
+    ],
+    "radii": [
+      5.08,
+      5.48
+    ],
+    "spring": 11.7,
+    "rise": 5.45
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stencil"
+  },
+  "color": {
+    "claim": "c-color-mural"
+  },
+  "claims": [
+    "c-dome-1930",
+    "c-dome-look",
+    "c-finish-stencil",
+    "c-color-mural"
+  ]
+}

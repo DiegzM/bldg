@@ -1,0 +1,17 @@
+{
+  "id": "c-lantern",
+  "attribute": "lantern",
+  "value": "octagonal bronze lantern of the 8th century on the axis before the steps, about 4.6 m high",
+  "valid_from": 752,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "temple_page",
+    "front_props",
+    "front_2011"
+  ],
+  "locator": null,
+  "method": "age and shape from the temple; height scaled on the front photos",
+  "derived_from": [],
+  "note": ""
+}

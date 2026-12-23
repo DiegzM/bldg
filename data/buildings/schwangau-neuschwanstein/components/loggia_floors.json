@@ -1,0 +1,64 @@
+{
+  "id": "loggia_floors",
+  "name": "West loggia: floors and roof edge",
+  "generator": "nsw_belts",
+  "params": {
+    "path": [
+      [
+        -56.894,
+        -0.027
+      ],
+      [
+        -58.461,
+        -0.349
+      ],
+      [
+        -56.269,
+        -11.027
+      ],
+      [
+        -54.702,
+        -10.705
+      ]
+    ],
+    "closed": false,
+    "skip": [
+      3
+    ],
+    "at": [
+      [
+        7.95,
+        0.7,
+        0.12
+      ],
+      [
+        13.45,
+        0.7,
+        0.12
+      ],
+      [
+        18.5,
+        0.4,
+        0.3
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-loggia"
+  },
+  "claims": [
+    "c-balcony",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-loggia"
+  ]
+}

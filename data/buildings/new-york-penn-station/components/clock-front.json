@@ -1,0 +1,39 @@
+{
+  "id": "clock-front",
+  "name": "Clock group, Seventh Avenue",
+  "generator": "pnyc_clock",
+  "params": {
+    "r": 1.1,
+    "z": 17.55,
+    "figure": 3.3,
+    "gap": 0.75,
+    "base": [
+      10.6,
+      1.2,
+      0.75
+    ],
+    "hour": [
+      10,
+      50
+    ]
+  },
+  "position": [
+    236.75,
+    63.8,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-sculpture",
+    "c-stone-date",
+    "c-gone-sculpture",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

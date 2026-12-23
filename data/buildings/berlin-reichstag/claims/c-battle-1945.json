@@ -1,0 +1,16 @@
+{
+  "id": "c-battle-1945",
+  "attribute": "dates.battle",
+  "value": "fighting for the building 30 April to 2 May 1945",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bt_orte",
+    "wiki_de"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

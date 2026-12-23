@@ -1,0 +1,25 @@
+{
+  "id": "munger_1814",
+  "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_1814c.jpg",
+  "title": "Munger drawing 1814: the burned Capitol",
+  "kind": "drawing",
+  "note": "Both wings burned out with walls and balustrades standing; raw brick toward the middle",
+  "date": "1814",
+  "date_basis": "page description",
+  "author": "George Munger",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9d148e29b6be2a651b98e0f2ed2ec5e2bffe5f4a20974a7f314eae21506da9d8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.888821,
+    "lon": -77.007676,
+    "heading_deg": 315,
+    "shows": "both wings from the south-east",
+    "approximate": true
+  }
+}

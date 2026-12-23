@@ -1,0 +1,32 @@
+{
+ "id": "plinth-s-gap-rail-e",
+ "name": "Parapet beside the stair block, east",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 1.76,
+  "h": 0.68,
+  "posts": 2.715,
+  "kind": "panel",
+  "t": 0.16
+ },
+ "position": [
+  9.1,
+  -47.76,
+  5.58
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-platform",
+  "c-arch-shape",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

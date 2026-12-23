@@ -1,0 +1,16 @@
+{
+  "id": "c-assembly-furniture",
+  "attribute": "room.assembly_furniture",
+  "value": "large chair and table on the platform, two curved rows of tables with green cloths, Windsor chairs, folding screens, glass chandelier",
+  "valid_from": 1965,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "nps_furnishings",
+    "habs_09"
+  ],
+  "locator": "second and third paragraphs",
+  "method": null,
+  "derived_from": [],
+  "note": "The arrangement is the Park Service's best guess at 1776 and 1787. The speaker's chair is drawn plain, without its carved sun."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "palas_stair_bay_high",
+  "name": "North stair bay: upper walls",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        -9.7,
+        7.2
+      ],
+      [
+        -9.7,
+        14.1
+      ],
+      [
+        -16.4,
+        14.1
+      ],
+      [
+        -16.4,
+        8.4
+      ]
+    ],
+    "closed": false,
+    "skip": [],
+    "z0": 14.3,
+    "z1": 25.3,
+    "rows": [
+      {
+        "side": 1,
+        "z": 17.8,
+        "h": 2.4,
+        "w": 1.1,
+        "n": 1,
+        "at": [
+          3.5
+        ],
+        "frame": [
+          0.35,
+          0.12
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-palas",
+    "c-windows-palas",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ],
+  "replaces": "palas_stair_bay_shell"
+}

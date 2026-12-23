@@ -1,0 +1,25 @@
+{
+  "id": "cupola_1862",
+  "url": "https://commons.wikimedia.org/wiki/File:Cupola_Work_on_Dome_(9271963576).jpg",
+  "title": "November 1862: ribs of the shell",
+  "kind": "photo",
+  "note": "Curved ribs of the shell rising; second column of the Senate portico being set",
+  "date": "1862-11-28",
+  "date_basis": "page description and Allen, chapter 9",
+  "author": "Architect of the Capitol",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "457c9312694b7f491d6b4bacb96b4a5ae63e453c0557bcd08dfe239a802509aa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.891073,
+    "lon": -77.007907,
+    "heading_deg": 225,
+    "shows": "Senate portico and dome",
+    "approximate": true
+  }
+}

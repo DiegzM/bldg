@@ -1,0 +1,15 @@
+{
+  "id": "c-lamp",
+  "attribute": "lamp.present",
+  "value": "bronze lamp hung over the graves on 16 February 1908",
+  "valid_from": 1908,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "lamp_tribune"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

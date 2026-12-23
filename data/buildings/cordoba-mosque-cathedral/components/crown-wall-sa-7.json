@@ -1,0 +1,30 @@
+{
+  "id": "crown-wall-sa-7",
+  "name": "Battlements on a buttress, almanzor's south wall",
+  "generator": "mqc_crown",
+  "params": {
+    "w": 8.4,
+    "d": 1.5,
+    "n": 8,
+    "h": 0.95
+  },
+  "position": [
+    78.1,
+    -113.8,
+    11.2
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

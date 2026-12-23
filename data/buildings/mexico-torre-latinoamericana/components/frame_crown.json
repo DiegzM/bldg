@@ -1,0 +1,45 @@
+{
+  "id": "frame_crown",
+  "name": "Steel frame, floors 38 to 41",
+  "generator": "steel_frame",
+  "params": {
+    "xs": [
+      11.2,
+      14.14,
+      20.14,
+      23.08
+    ],
+    "ys": [
+      11.05,
+      14.0,
+      20.0,
+      22.95
+    ],
+    "levels": [
+      123.0,
+      126.2,
+      129.4,
+      132.6
+    ],
+    "foot": 119.6,
+    "size": 0.3,
+    "beam": 0.36,
+    "reach": 1.94
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1951,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-frame",
+    "c-crown-size",
+    "c-frame-1951",
+    "c-steel-color"
+  ]
+}

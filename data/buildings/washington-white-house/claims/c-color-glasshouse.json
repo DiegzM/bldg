@@ -1,0 +1,15 @@
+{
+  "id": "c-color-glasshouse",
+  "attribute": "color.glasshouse",
+  "value": "#e4e6e0",
+  "valid_from": 1857,
+  "valid_to": 1902,
+  "level": "inferred",
+  "sources": [
+    "photochrom_1898"
+  ],
+  "locator": null,
+  "method": "white painted frames in the photos",
+  "derived_from": [],
+  "note": ""
+}

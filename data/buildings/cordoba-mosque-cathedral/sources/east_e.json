@@ -1,0 +1,24 @@
+{
+  "id": "east_e",
+  "url": "https://commons.wikimedia.org/wiki/File:Puerta_de_Jerusal%C3%A9n_-_Mezquita_de_C%C3%B3rdoba.jpg",
+  "title": "Gate of Jerusalén, 2011",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Pale voussoirs, two lattice windows, weathered wall, no square frame.",
+  "date": "2011-07-04",
+  "date_basis": "file page",
+  "author": "Américo Toledano",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.878793,
+    "lon": -4.778391,
+    "heading_deg": 240.6,
+    "shows": "Jerusalén gate",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "332ebb5c584e68bbe79dce226ce2df120d34600bf9503c4f664c9bd9456222a7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

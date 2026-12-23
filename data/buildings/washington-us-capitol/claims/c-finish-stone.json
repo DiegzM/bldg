@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-stone",
+  "attribute": "finish.old_walls",
+  "value": "stone",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_12",
+    "allen_04"
+  ],
+  "locator": null,
+  "method": "The old walls are Aquia Creek sandstone, painted; the smooth stone surface is the nearest.",
+  "derived_from": [],
+  "note": ""
+}

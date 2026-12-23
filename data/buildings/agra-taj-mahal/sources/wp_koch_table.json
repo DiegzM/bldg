@@ -1,0 +1,14 @@
+{
+  "id": "wp_koch_table",
+  "url": "https://en.wikipedia.org/wiki/Origins_and_architecture_of_the_Taj_Mahal",
+  "title": "Origins and architecture of the Taj Mahal: table of Koch and Barraud's sizes",
+  "kind": "text",
+  "note": "Metric survey by R. A. Barraud in Koch 2006, pp. 258-259, as tabulated here; the book itself was not opened",
+  "publisher": "Wikipedia",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "f21858142674c5e28b163c598a1ca739458c9f5b5be867b86ab2e4530068f811",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

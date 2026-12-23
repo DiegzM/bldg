@@ -1,0 +1,33 @@
+{
+  "id": "gutter-old-east-3",
+  "name": "Gutter over the old east wall",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        36.95,
+        -111.35,
+        37.95,
+        -68.51
+      ]
+    ],
+    "z0": 10.2,
+    "z1": 10.36,
+    "body": "#7d7364"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-roofs",
+    "c-east-wall-old",
+    "c-color-lead"
+  ],
+  "color": {
+    "claim": "c-color-lead"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-sash",
+  "attribute": "color.sash",
+  "value": "#4a3a2c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "kick_east"
+  ],
+  "locator": null,
+  "method": "Dark frames.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,23 @@
+{
+  "id": "kollhoff_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:Berlin_Reichstag_vom_Kollhoff-Tower_(S01_0846).jpg",
+  "title": "The Reichstag from the Kollhoff Tower, 24 May 2019",
+  "kind": "photo",
+  "status": "ok",
+  "note": "From far south and above.",
+  "date": "2019-05-24",
+  "date_basis": "EXIF",
+  "author": "Michael.F.H.Barth",
+  "view": {
+    "lat": 52.5095,
+    "lon": 13.3757,
+    "heading_deg": 3,
+    "shows": "south front and dome from a high roof",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "56d8165c5518a4a75054d7b7e29cb217d234a604ca55b31101e5a07bf4a635e0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

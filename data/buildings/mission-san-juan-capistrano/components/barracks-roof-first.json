@@ -1,0 +1,35 @@
+{
+  "id": "barracks-roof-first",
+  "name": "Barracks, first tile roof",
+  "generator": "tile_roof",
+  "params": {
+    "length": 33.0,
+    "span": 7.5,
+    "rise": 1.45,
+    "eave": 0.5,
+    "rake": [
+      0.05,
+      0.3
+    ]
+  },
+  "position": [
+    -66.35,
+    14.95,
+    4.09
+  ],
+  "valid_from": 1796,
+  "valid_to": 1885,
+  "rotation_deg": 96.7,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-barracks",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

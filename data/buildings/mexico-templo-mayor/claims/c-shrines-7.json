@@ -1,0 +1,18 @@
+{
+  "id": "c-shrines-7",
+  "attribute": "stage 7.shrines",
+  "value": "single steep roofs; north 13.2 m and south 16.1 m with their crests",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado",
+    "museum_model"
+  ],
+  "locator": "",
+  "method": "Scaled off figs. 77 and 131: lower walls 4.9 m, one trapezoid roof each, the south one higher. Drawn by the authors from codices. Nothing of these shrines survives.",
+  "derived_from": [
+    "c-recon-vi-vii"
+  ],
+  "note": ""
+}

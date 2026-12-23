@@ -1,0 +1,44 @@
+{
+  "id": "commons_northwest_2011",
+  "url": "https://commons.wikimedia.org/wiki/File:Latinoamericana_-_panoramio_(1).jpg",
+  "title": "Commons: from the north-west, March 2011",
+  "kind": "photo",
+  "note": "Street view with the whole height, before the LED clock.",
+  "date": "2011-03-27",
+  "date_basis": "date taken, on the file page",
+  "author": "Wiper México",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "98141824c908770edb5d2fe5e49c2691ea73153b4559ac5f02143b4c51fb479f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434806,
+    "lon": -99.141583,
+    "heading_deg": 135,
+    "shows": "north and west fronts",
+    "approximate": true,
+    "model": {
+      "at": [
+        -98.699,
+        102.678,
+        1.6
+      ],
+      "look": [
+        5.837,
+        17.468,
+        74.645
+      ],
+      "fov": 47.03,
+      "size_px": [
+        1280,
+        1912
+      ],
+      "residual_px": 4.2,
+      "quality": "good"
+    }
+  }
+}

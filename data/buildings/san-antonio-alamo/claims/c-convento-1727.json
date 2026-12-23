@@ -1,0 +1,15 @@
+{
+  "id": "c-convento-1727",
+  "attribute": "convento.first",
+  "value": "three rooms and a gallery of stone and adobe in 1727",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record_convent"
+  ],
+  "locator": "item 3",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

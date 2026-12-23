@@ -1,0 +1,31 @@
+{
+ "id": "west-terrace-end-block",
+ "name": "Closed end block of the old terrace",
+ "generator": "wh_rooms",
+ "params": {
+  "items": [
+   [
+    -59.69,
+    4.46,
+    0.0,
+    -56.0,
+    7.42,
+    3.12
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": 1902,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

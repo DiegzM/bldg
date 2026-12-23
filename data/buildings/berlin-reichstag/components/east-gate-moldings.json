@@ -1,0 +1,70 @@
+{
+ "id": "east-gate-moldings",
+ "name": "Carriage arch moldings",
+ "generator": "brt_sashes",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -14.9,
+     -48.1
+    ],
+    "b": [
+     14.9,
+     -48.1
+    ],
+    "openings": [
+     {
+      "at": 6.78,
+      "w": 5.2,
+      "sill": 7.8,
+      "head": 17.145,
+      "top": "round",
+      "case": 0.4,
+      "foot": true,
+      "fill": false
+     },
+     {
+      "at": 14.9,
+      "w": 5.2,
+      "sill": 7.8,
+      "head": 17.145,
+      "top": "round",
+      "case": 0.4,
+      "foot": true,
+      "fill": false
+     },
+     {
+      "at": 23.02,
+      "w": 5.2,
+      "sill": 7.8,
+      "head": 17.145,
+      "top": "round",
+      "case": 0.4,
+      "foot": true,
+      "fill": false
+     }
+    ]
+   }
+  ],
+  "proud": 0.15
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

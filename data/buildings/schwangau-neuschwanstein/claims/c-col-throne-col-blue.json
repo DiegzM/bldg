@@ -1,0 +1,15 @@
+{
+  "id": "c-col-throne-col-blue",
+  "attribute": "color.throne_hall_upper_columns",
+  "value": "#33577f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "throne_loc"
+  ],
+  "locator": null,
+  "method": "Read off the hand-colored print; the tones are those of the printer. The upper columns imitate lapis lazuli.",
+  "derived_from": [],
+  "note": ""
+}

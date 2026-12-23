@@ -1,0 +1,57 @@
+{
+  "id": "sewer-open",
+  "name": "Brick sewer of 1900, opened by the dig",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "rect": [
+          15.2,
+          -16.5,
+          50,
+          -14.5
+        ],
+        "z0": -3.95,
+        "z1": -3.55
+      },
+      {
+        "rect": [
+          15.2,
+          -16.5,
+          50,
+          -16.15
+        ],
+        "z0": -3.56,
+        "z1": -1.0
+      },
+      {
+        "rect": [
+          15.2,
+          -14.85,
+          50,
+          -14.5
+        ],
+        "z0": -3.56,
+        "z1": -1.0
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "claims": [
+    "c-sewer-1900",
+    "c-finish-brick",
+    "c-color-sewer"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-sewer"
+  },
+  "replaces": "sewer"
+}

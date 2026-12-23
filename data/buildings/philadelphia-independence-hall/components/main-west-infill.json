@@ -1,0 +1,50 @@
+{
+ "id": "main-west-infill",
+ "name": "West windows, bricked up",
+ "generator": "ihall_infill",
+ "params": {
+  "a": [
+   0,
+   13.564
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "openings": [
+   {
+    "at": 4.984,
+    "w": 1.6,
+    "sill": 3.2,
+    "head": 5.77
+   },
+   {
+    "at": 8.624,
+    "w": 1.6,
+    "sill": 3.2,
+    "head": 5.77
+   }
+  ],
+  "deep": 0.012,
+  "t": 0.3
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1812,
+ "valid_to": 1898,
+ "claims": [
+  "c-court-windows",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ },
+ "replaces": "main-west-windows-first"
+}

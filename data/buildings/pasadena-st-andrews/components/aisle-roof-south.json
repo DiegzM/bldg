@@ -1,0 +1,33 @@
+{
+  "id": "aisle-roof-south",
+  "name": "South aisle roof",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 45.5,
+    "depth": 5.5,
+    "pitch_deg": 22,
+    "high": "N",
+    "overhang": 0.35,
+    "filled": false
+  },
+  "position": [
+    0,
+    -5.5,
+    10.24
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-aisle-size",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

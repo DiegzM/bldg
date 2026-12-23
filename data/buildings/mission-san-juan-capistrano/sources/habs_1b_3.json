@@ -1,0 +1,25 @@
+{
+  "id": "habs_1b_3",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_EXTERIOR_OF_SERRA%27S_CHURCH_NORTH-WEST_CORNER_-_Mission_San_Juan_Capistrano,_Serra%27s_Church,_Olive_HABS_CAL,30-SAJUC,1B-3.tif",
+  "title": "HABS photo 1B-3: Serra chapel, north-west corner",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "cfd09a3c8e09dbfea3359549eaa426d1c768281d923f844ee0dc3d69ad522645",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 144,
+    "shows": "raised sanctuary, tall arched window, balcony rail",
+    "approximate": true
+  }
+}

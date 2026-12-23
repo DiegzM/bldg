@@ -1,0 +1,120 @@
+{
+  "source": "loc_baldus_west",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10900/3c10905v.jpg",
+  "size_px": [
+    821,
+    1024
+  ],
+  "points": [
+    {
+      "px": [
+        452.0,
+        103.0
+      ],
+      "at": [
+        71.1,
+        0.0,
+        89.4
+      ],
+      "what": "spire ball"
+    },
+    {
+      "px": [
+        205.0,
+        113.0
+      ],
+      "at": [
+        4.5,
+        20.9,
+        67.3
+      ],
+      "what": "N tower NW"
+    },
+    {
+      "px": [
+        356.0,
+        113.0
+      ],
+      "at": [
+        4.5,
+        6.7,
+        67.3
+      ],
+      "what": "N tower SW"
+    },
+    {
+      "px": [
+        492.0,
+        115.0
+      ],
+      "at": [
+        4.5,
+        -7.2,
+        67.3
+      ],
+      "what": "S tower NW"
+    },
+    {
+      "px": [
+        633.0,
+        115.0
+      ],
+      "at": [
+        4.5,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SW"
+    },
+    {
+      "px": [
+        422.0,
+        513.0
+      ],
+      "at": [
+        1.8,
+        0.0,
+        27.2
+      ],
+      "what": "west rose"
+    },
+    {
+      "px": [
+        420.0,
+        801.0
+      ],
+      "at": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "what": "middle sill"
+    },
+    {
+      "px": [
+        231.0,
+        77.0
+      ],
+      "at": [
+        5.5,
+        19.2,
+        70.5
+      ],
+      "what": "N cap"
+    },
+    {
+      "px": [
+        611.0,
+        77.0
+      ],
+      "at": [
+        5.5,
+        -19.1,
+        70.5
+      ],
+      "what": "S cap"
+    }
+  ],
+  "note": "Pairs at the sizes the model uses; the free answer is in solves/.",
+  "level": true
+}

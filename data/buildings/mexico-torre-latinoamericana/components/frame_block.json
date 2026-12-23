@@ -1,0 +1,48 @@
+{
+  "id": "frame_block",
+  "name": "Steel frame, floors 9 to 13",
+  "generator": "steel_frame",
+  "params": {
+    "xs": [
+      4.1,
+      8.14,
+      14.14,
+      20.14,
+      26.14,
+      29.55
+    ],
+    "ys": [
+      4.5,
+      8.0,
+      14.0,
+      20.0,
+      26.0,
+      29.4
+    ],
+    "levels": [
+      30.18,
+      33.36,
+      36.54,
+      39.72,
+      42.9
+    ],
+    "foot": 26.8,
+    "size": 0.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1951,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-frame",
+    "c-frame-plan",
+    "c-frame-1951",
+    "c-steel-color"
+  ]
+}

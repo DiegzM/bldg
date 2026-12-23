@@ -1,0 +1,49 @@
+{
+  "id": "dome-block-arches-now",
+  "name": "Deep side arches outside",
+  "generator": "hsoph_arch_soffit",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "y0": 17.9,
+    "y1": 21.4,
+    "grow": 0.3,
+    "z0": 22.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-tympanum"
+  },
+  "claims": [
+    "c-great-arches",
+    "c-fossati",
+    "c-fin-render",
+    "c-col-tympanum"
+  ],
+  "replaces": "dome-block-arches"
+}

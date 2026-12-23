@@ -1,0 +1,171 @@
+{
+  "id": "drive-inner-wall-east-windows-south",
+  "name": "Inner wall of the drive: grilles, south",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          69.0,
+          0
+        ],
+        "openings": [
+          {
+            "at": 17.945,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 22.435,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 26.925,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 31.415,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 35.905,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 40.395,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 44.885,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 49.375,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 53.865,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 58.355,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 62.845,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          },
+          {
+            "at": 67.335,
+            "w": 1.5,
+            "sill": 0.2,
+            "head": 3.8,
+            "top": "flat",
+            "panes": [
+              3,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.3,
+    "tone": "#4a4a45",
+    "bar": 0.07
+  },
+  "position": [
+    149.0,
+    15.05,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-drives",
+    "c-stone-date",
+    "c-gone-arcade"
+  ],
+  "replaces": null,
+  "note": ""
+}

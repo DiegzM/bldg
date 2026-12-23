@@ -1,0 +1,37 @@
+{
+  "id": "ashes-1567",
+  "name": "Burned timbers",
+  "generator": "ndj_debris",
+  "params": {
+    "x0": -42,
+    "y0": -25,
+    "x1": 42,
+    "y1": 25,
+    "z": 2.0,
+    "beams": 26,
+    "length": 8,
+    "seed": 4,
+    "keep": [
+      [
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1567,
+  "valid_to": 1568,
+  "claims": [
+    "c-burned",
+    "c-years-2",
+    "c-color-char"
+  ],
+  "color": {
+    "claim": "c-color-char"
+  }
+}

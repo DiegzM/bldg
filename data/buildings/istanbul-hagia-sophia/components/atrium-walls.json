@@ -1,0 +1,97 @@
+{
+  "id": "atrium-walls",
+  "name": "Atrium, outer walls",
+  "generator": "hsoph_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          -55.45,
+          31.5
+        ],
+        [
+          -96.8,
+          31.5
+        ]
+      ],
+      [
+        [
+          -96.8,
+          31.48
+        ],
+        [
+          -96.8,
+          -31.48
+        ]
+      ],
+      [
+        [
+          -96.8,
+          -31.5
+        ],
+        [
+          -55.45,
+          -31.5
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 8.0,
+    "thickness": 1.0,
+    "rows": [
+      {
+        "run": 1,
+        "at": [
+          31.48
+        ],
+        "sill": 0,
+        "head": 4.6,
+        "width": 3.0,
+        "kind": "open"
+      },
+      {
+        "run": 0,
+        "at": [
+          8,
+          20.6,
+          33
+        ],
+        "sill": 0,
+        "head": 4.2,
+        "width": 2.6,
+        "kind": "open"
+      },
+      {
+        "run": 2,
+        "at": [
+          8.3,
+          20.7,
+          33.3
+        ],
+        "sill": 0,
+        "head": 4.2,
+        "width": 2.6,
+        "kind": "open"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": 1873,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-atrium",
+    "c-atrium-gone",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-level",
+  "attribute": "ground.level",
+  "value": "the ranges are drawn on one level, that of the stone church floor; the real ground falls to the south-west by about 1.5 m, so earth is added there",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "lidar_3dep"
+  ],
+  "locator": "",
+  "method": "floor heights of the ranges were not found",
+  "derived_from": [],
+  "note": ""
+}

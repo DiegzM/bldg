@@ -1,0 +1,38 @@
+{
+  "id": "church-threshold",
+  "name": "Door sill of the church",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.006,
+        8.691,
+        -0.65,
+        0.55,
+        10.699,
+        -0.006
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1756,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "note": "Drawn so that each doorway has a floor: the ground lay about 0.3 m below the floors before 1889.",
+  "claims": [
+    "c-church-begun",
+    "c-church-plan",
+    "c-church-half",
+    "finish-walls",
+    "color-walls"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-old-size",
+  "attribute": "footprint.old_building",
+  "value": "Front 107.1 m long (351 ft 4 in); each wing 38.4 m by about 37.5 m; center with a west projection 51.8 m wide",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "brown_extension",
+    "brown_old_complete",
+    "brown_thornton"
+  ],
+  "locator": "chapter VI opening paragraphs; plate 167",
+  "method": "Read off the 1852 plan with the Rotunda (96 ft) as scale; the plan then gives the written front length.",
+  "derived_from": [],
+  "note": "Brown writes 131 ft 6 in for the depth of the wings; his own plate and Hoban's 121 ft 6 in agree on about 37 m, which is used."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "west-arcade",
+  "name": "West corridor",
+  "generator": "arcade",
+  "params": {
+    "piers": [
+      1.5,
+      5.4,
+      9.3,
+      13.2,
+      17.1,
+      21.0,
+      24.9,
+      28.8,
+      32.7,
+      36.6,
+      40.5,
+      44.4,
+      48.3,
+      52.2,
+      56.1,
+      60.0
+    ],
+    "spring": 2.45,
+    "crown": 3.65,
+    "top": 4.4,
+    "size": 0.58,
+    "roof": 2.45,
+    "roof_rise": 0.25
+  },
+  "position": [
+    -88.2,
+    60.649,
+    0
+  ],
+  "valid_from": 1805,
+  "valid_to": 1860,
+  "rotation_deg": 90.94,
+  "finish": {
+    "claim": "c-finish-arcade"
+  },
+  "color": {
+    "claim": "c-color-arcade"
+  },
+  "claims": [
+    "c-arcades",
+    "c-west-wing",
+    "c-finish-arcade",
+    "c-color-arcade"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "engelhardt_barracks",
+  "url": "https://commons.wikimedia.org/wiki/File:Long_building_unroofed_San_Juan_Capistrano.jpg",
+  "title": "Engelhardt picture: long building unroofed",
+  "kind": "photo",
+  "note": "The arches seen in views of 1900 are gone here.",
+  "date": "before 1922",
+  "date_basis": "printed in a book of 1922",
+  "author": "Zephyrin Engelhardt, San Juan Capistrano Mission",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0db1b7b76ce5e6b4a5c14980606fdbcc5075594c6b34f55c356ee530784d7b14",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 2,
+    "shows": "piers of the front arcade without arches, kitchen chimney",
+    "approximate": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "house-west-sides",
+  "name": "Sides of the west portico basement of the House extension",
+  "generator": "uscap_boxes",
+  "params": {
+    "items": [
+      [
+        0.1,
+        -17.3,
+        0,
+        3.1,
+        -16.400000000000002,
+        6.04
+      ],
+      [
+        0.1,
+        16.400000000000002,
+        0,
+        3.1,
+        17.3,
+        6.04
+      ]
+    ]
+  },
+  "position": [
+    -36.2,
+    -88.7,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1867,
+  "claims": [
+    "c-extension-size",
+    "c-house-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

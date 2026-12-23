@@ -1,0 +1,124 @@
+{
+  "id": "arcade-lunettes-north",
+  "name": "Arcade windows, north",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          68.55,
+          0
+        ],
+        "openings": [
+          {
+            "at": 63.6715,
+            "w": 6.5,
+            "sill": 11.45,
+            "head": 14.7,
+            "top": "half",
+            "n": 12,
+            "panes": [
+              7,
+              4
+            ]
+          },
+          {
+            "at": 54.1145,
+            "w": 6.5,
+            "sill": 11.45,
+            "head": 14.7,
+            "top": "half",
+            "n": 12,
+            "panes": [
+              7,
+              4
+            ]
+          },
+          {
+            "at": 44.5575,
+            "w": 6.5,
+            "sill": 11.45,
+            "head": 14.7,
+            "top": "half",
+            "n": 12,
+            "panes": [
+              7,
+              4
+            ]
+          },
+          {
+            "at": 35.0005,
+            "w": 6.5,
+            "sill": 11.45,
+            "head": 14.7,
+            "top": "half",
+            "n": 12,
+            "panes": [
+              7,
+              4
+            ]
+          },
+          {
+            "at": 25.4435,
+            "w": 6.5,
+            "sill": 11.45,
+            "head": 14.7,
+            "top": "half",
+            "n": 12,
+            "panes": [
+              7,
+              4
+            ]
+          },
+          {
+            "at": 15.8865,
+            "w": 6.5,
+            "sill": 11.45,
+            "head": 14.7,
+            "top": "half",
+            "n": 12,
+            "panes": [
+              7,
+              4
+            ]
+          },
+          {
+            "at": 6.3295,
+            "w": 6.5,
+            "sill": 11.45,
+            "head": 14.7,
+            "top": "half",
+            "n": 12,
+            "panes": [
+              7,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.35,
+    "frame": 0.15,
+    "glass": "~#dfe3dc",
+    "tone": "#4a4a45"
+  },
+  "position": [
+    149.05,
+    70.6,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-arcade"
+  ],
+  "replaces": null,
+  "note": ""
+}

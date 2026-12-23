@@ -1,0 +1,33 @@
+{
+  "id": "roof-north-link",
+  "name": "Low roof between the nave and the north-east block",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 5.66,
+    "depth": 1.48,
+    "pitch_deg": 22,
+    "high": "S",
+    "overhang": 0,
+    "filled": false
+  },
+  "position": [
+    44.61,
+    15.5,
+    11.6
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-ne-block",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

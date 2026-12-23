@@ -1,0 +1,15 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.floor",
+  "value": "#c9bda3",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_waiting"
+  ],
+  "locator": "plate 306",
+  "method": "Pale in black and white next to the walls; warm tone assumed",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,42 @@
+{
+  "id": "new-north-e-entablature",
+  "name": "New east side of the north (old Senate) wing, entablature",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 17.0,
+    "height": 2.15,
+    "depth": 0.9,
+    "path": [
+      [
+        28.6,
+        24.475
+      ],
+      [
+        28.6,
+        53.562
+      ],
+      [
+        17.23,
+        53.562
+      ]
+    ],
+    "closed": false,
+    "face": 0.26,
+    "back": 0.02,
+    "blocks": 1.05
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-eastfront-1962",
+    "c-color-marble"
+  ],
+  "replaces": "old-north-e-entablature-1819",
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

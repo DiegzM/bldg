@@ -1,0 +1,17 @@
+{
+  "id": "c-dome-stair",
+  "attribute": "dome.outer_stair",
+  "value": "two narrow stairs climb the lead cap of the dome to the oculus, about a quarter turn apart",
+  "level": "documented",
+  "valid_from": 735,
+  "valid_to": null,
+  "sources": [
+    "aerial_1970",
+    "gianicolo_2012",
+    "fpir_dome"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "start year taken from the lead; the plan of 1790 shows the stair"
+}

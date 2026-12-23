@@ -1,0 +1,25 @@
+{
+  "id": "fl_street_2023",
+  "url": "https://www.flickr.com/photos/robb_wilson/53354147101/",
+  "title": "Flickr 2023: up Raymond Avenue",
+  "kind": "photo",
+  "note": "The street rises to the north past the tower.",
+  "date": "2023-11-19",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Robb Wilson",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "698a77337c244380914f988222080cdb946fa45df795142e00ad837de12d306c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.149592,
+    "lon": -118.148987,
+    "heading_deg": 357,
+    "shows": "tower and street from the south",
+    "approximate": true
+  }
+}

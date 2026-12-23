@@ -1,0 +1,18 @@
+{
+  "id": "c-piles",
+  "attribute": "piles.count",
+  "value": "361 concrete point-bearing piles",
+  "level": "documented",
+  "valid_from": 1949,
+  "valid_to": null,
+  "sources": [
+    "wikipedia_es",
+    "chilango_70",
+    "excelsior_2022",
+    "universal_2002"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn in a 19 by 19 grid, which gives 361; the real spacing was not found"
+}

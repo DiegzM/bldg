@@ -1,0 +1,16 @@
+{
+  "id": "c-front-windows",
+  "attribute": "front.windows",
+  "value": "three tall round-headed windows, three small round vents in the gable",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_front_high_2024",
+    "fl_front_2005"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

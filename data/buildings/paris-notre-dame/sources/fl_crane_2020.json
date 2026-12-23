@@ -1,0 +1,24 @@
+{
+  "id": "fl_crane_2020",
+  "url": "https://www.flickr.com/photos/wfxue/49758360012/",
+  "title": "Photo 2020: towers and crane from up the river",
+  "kind": "photo",
+  "note": "No roof and no spire; tower crane and scaffolding.",
+  "archive_url": null,
+  "sha256": "bd4ffead10e3f9031ee8a2800b854500aea101c57b34d7f8e821036cb04a9a22",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8493,
+    "lon": 2.3565,
+    "heading_deg": 310,
+    "shows": "from the east, far",
+    "approximate": true
+  },
+  "date": "2020-03-14",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

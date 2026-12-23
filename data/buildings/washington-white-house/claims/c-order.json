@@ -1,0 +1,15 @@
+{
+  "id": "c-order",
+  "attribute": "order",
+  "value": "Ionic columns and pilasters 9.82 m high on 0.79 m pedestals, shaft 0.97 m across at the foot, plinth 1.29 m square",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_orders"
+  ],
+  "locator": "written sizes on the sections and plans",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

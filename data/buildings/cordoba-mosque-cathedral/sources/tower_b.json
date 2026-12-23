@@ -1,0 +1,47 @@
+{
+  "id": "tower_b",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba_Cathedral_2024_-_Patio_with_tower.jpg",
+  "title": "Court with the bell tower, 2024",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Tower storeys, Puerta del Perdón and the galleries from the court.",
+  "date": "2024-04-12",
+  "date_basis": "photo data on the file page",
+  "author": "Fernando",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879563,
+    "lon": -4.779332,
+    "heading_deg": 268.5,
+    "shows": "bell tower from the court",
+    "approximate": true,
+    "model": {
+      "at": [
+        83.179,
+        47.059,
+        1.465
+      ],
+      "look": [
+        30.027,
+        46.897,
+        1.465
+      ],
+      "fov": 85.386,
+      "shift": [
+        0.0,
+        0.0647
+      ],
+      "size_px": [
+        1280,
+        1600
+      ],
+      "residual_px": 4.9,
+      "quality": "good"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "8192b7658f000009e5ac2b9abf7d10a4615e9c1b6afc4ff1567e6a8db3ba7111",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

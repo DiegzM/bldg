@@ -1,0 +1,25 @@
+{
+  "id": "inside_2026_58",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Interior_of_the_Colosseum_58.jpg",
+  "title": "Colosseum in September 2026: east half and hypogeum",
+  "kind": "photo",
+  "note": "Hypogeum walls, platform, rebuilt slopes and the Stern buttress from behind.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page of the same set",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "695846f1bbddb71122450448a03427307d559ee230bd1cb4d9d0b37455baaa08",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8902,
+    "lon": 12.4915,
+    "heading_deg": 100,
+    "shows": "east half and hypogeum",
+    "approximate": true
+  }
+}

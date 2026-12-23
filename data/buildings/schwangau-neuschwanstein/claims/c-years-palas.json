@@ -1,0 +1,16 @@
+{
+  "id": "c-years-palas",
+  "attribute": "palas.built",
+  "value": "begun September 1872, topping-out 29 January 1880, lived in from 1884",
+  "valid_from": 1872,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_history",
+    "dewiki"
+  ],
+  "locator": "Building history",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

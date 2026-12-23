@@ -1,0 +1,72 @@
+{
+ "id": "court-fittings",
+ "name": "Bench, jury boxes, witness stand and dock of the court",
+ "generator": "ihall_court",
+ "params": {
+  "z": 0.78,
+  "boxes": [
+   [
+    5.0,
+    0.97,
+    8.0,
+    3.57,
+    "E"
+   ],
+   [
+    5.2,
+    10.0,
+    8.0,
+    12.6,
+    "E"
+   ],
+   [
+    2.05,
+    9.62,
+    4.57,
+    12.1,
+    "N"
+   ]
+  ],
+  "bench": [
+   1.03,
+   3.87,
+   2.65,
+   9.5,
+   0.9,
+   1.82
+  ],
+  "picture": [
+   1.05,
+   6.76,
+   5.0,
+   1.5
+  ],
+  "stand": [
+   2.72,
+   2.87,
+   3.9,
+   3.99,
+   1.5
+  ],
+  "dock": [
+   6.0,
+   8.0,
+   1.1,
+   1.2
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1968,
+ "valid_to": null,
+ "claims": [
+  "c-court-furniture",
+  "c-color-court"
+ ],
+ "color": {
+  "claim": "c-color-court"
+ }
+}

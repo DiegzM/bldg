@@ -1,0 +1,59 @@
+{
+  "id": "square_tower_foot",
+  "name": "Square Tower: foot",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        43.6,
+        7.7
+      ],
+      [
+        52.8,
+        7.7
+      ],
+      [
+        52.8,
+        16.4
+      ],
+      [
+        43.6,
+        16.4
+      ]
+    ],
+    "z0": -15,
+    "z1": 0,
+    "rows": [
+      {
+        "side": 1,
+        "z": -4.2,
+        "h": 1.6,
+        "w": 0.5,
+        "n": 2,
+        "gap": 0.18,
+        "at": [
+          4.35
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-square-tower",
+    "c-years-square-tower",
+    "c-windows-tower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

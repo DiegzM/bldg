@@ -1,0 +1,15 @@
+{
+  "id": "c-court-windows",
+  "attribute": "room.court_windows",
+  "value": "the two west windows of the court room were bricked up in 1812 for the new offices and opened again by 1898",
+  "valid_from": 1812,
+  "valid_to": 1898,
+  "level": "documented",
+  "sources": [
+    "nps_court"
+  ],
+  "locator": "paragraph on 19th century changes",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

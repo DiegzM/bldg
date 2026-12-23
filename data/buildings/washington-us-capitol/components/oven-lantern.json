@@ -1,0 +1,32 @@
+{
+  "id": "oven-lantern",
+  "name": "Wooden lantern on the Oven",
+  "generator": "uscap_face4",
+  "params": {
+    "x0": -1.5,
+    "y0": -37,
+    "x1": 1.5,
+    "y1": -34,
+    "z0": 10.9,
+    "z1": 12.0,
+    "t": 0.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1803,
+  "valid_to": 1804,
+  "claims": [
+    "c-oven",
+    "c-finish-wood",
+    "c-color-wood"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

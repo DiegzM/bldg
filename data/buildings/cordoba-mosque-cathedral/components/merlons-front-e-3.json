@@ -1,0 +1,29 @@
+{
+  "id": "merlons-front-e-3",
+  "name": "Battlements over the court front, east",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 0.7
+  },
+  "position": [
+    10.575,
+    0.0,
+    9.7
+  ],
+  "rotation_deg": 180,
+  "valid_from": 958,
+  "valid_to": null,
+  "claims": [
+    "c-north-front",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-col-paving",
+  "attribute": "color.paving",
+  "value": "#8c6a56",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "guesthouse_2019"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: sunlit terrace paving, darkened to match in the viewer",
+  "derived_from": [],
+  "note": ""
+}

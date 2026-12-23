@@ -1,0 +1,35 @@
+{
+  "id": "all-saints-dome",
+  "name": "Painted dome of the All Saints Chapel",
+  "generator": "round_dome",
+  "params": {
+    "center": [
+      22.85,
+      22.36
+    ],
+    "half": 2.16,
+    "spring": 4.8,
+    "drum": 6.85,
+    "rise": 1.55,
+    "paint": "#6f7f8e",
+    "dome": "#4d6485"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-all-saints",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

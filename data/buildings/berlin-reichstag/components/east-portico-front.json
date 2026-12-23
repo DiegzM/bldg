@@ -1,0 +1,163 @@
+{
+ "id": "east-portico-front",
+ "name": "Carriage portico front",
+ "generator": "brt_wall",
+ "params": {
+  "a": [
+   -14.9,
+   -48.1
+  ],
+  "b": [
+   14.9,
+   -48.1
+  ],
+  "z0": -1.6,
+  "z1": 26.55,
+  "t": 1.5,
+  "openings": [
+   {
+    "at": 6.78,
+    "w": 5.2,
+    "sill": -1.0,
+    "head": 17.145,
+    "top": "round"
+   },
+   {
+    "at": 14.9,
+    "w": 5.2,
+    "sill": -1.0,
+    "head": 17.145,
+    "top": "round"
+   },
+   {
+    "at": 23.02,
+    "w": 5.2,
+    "sill": -1.0,
+    "head": 17.145,
+    "top": "round"
+   },
+   {
+    "at": 5.03,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 6.78,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 8.53,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 13.15,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 14.9,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 16.65,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 21.27,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 23.02,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   },
+   {
+    "at": 24.77,
+    "w": 1.15,
+    "sill": 18.93,
+    "head": 21.66,
+    "top": "flat",
+    "panes": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

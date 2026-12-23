@@ -1,0 +1,16 @@
+{
+  "id": "c-dishes",
+  "attribute": "dishes.form",
+  "value": "white radio dishes on a pipe rack round floor 38",
+  "level": "documented",
+  "valid_from": 2003,
+  "valid_to": null,
+  "sources": [
+    "commons_orbit_2024",
+    "commons_east_aerial_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The number and places vary by year; the pattern is typical, not exact. First year guessed"
+}

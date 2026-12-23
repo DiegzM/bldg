@@ -1,0 +1,48 @@
+{
+  "id": "wall-n4",
+  "name": "North wall by the minaret",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      7,
+      60.6
+    ],
+    "b": [
+      -2.4,
+      60.6
+    ],
+    "z0": -3,
+    "z1": 10.6,
+    "t": 1.5,
+    "buttress": [],
+    "openings": [
+      {
+        "at": 4,
+        "w": 3.4,
+        "sill": 0,
+        "head": 5.2,
+        "shape": "horseshoe",
+        "kind": "door"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 951,
+  "valid_to": 1377,
+  "claims": [
+    "c-court-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

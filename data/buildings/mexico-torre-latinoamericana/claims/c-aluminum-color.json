@@ -1,0 +1,16 @@
+{
+  "id": "c-aluminum-color",
+  "attribute": "aluminum.color",
+  "value": "#a4aaad",
+  "level": "inferred",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_detail_1_2013",
+    "commons_south_drone_2024"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

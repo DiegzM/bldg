@@ -1,0 +1,24 @@
+{
+  "id": "east_1892",
+  "url": "https://commons.wikimedia.org/wiki/File:002_Cordova_-_die_Moschee,_Portal_an_der_Nordseite.jpg",
+  "title": "East gate before its restoration, 1892",
+  "kind": "photo",
+  "status": "ok",
+  "note": "San Nicolás gate: ring, square frame and side windows, plain plaster above where the arches of 1908 are now.",
+  "date": "1892",
+  "date_basis": "file page: plate published 1892",
+  "author": "Constantin Uhde",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879248,
+    "lon": -4.778716,
+    "heading_deg": 217.9,
+    "shows": "San Nicolás gate",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "9bc187d72d5b5c5363de27827c73e6a3392bc0314fa85d6d7f8920423566940f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

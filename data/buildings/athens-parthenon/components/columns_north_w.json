@@ -1,0 +1,65 @@
+{
+  "id": "columns_north_w",
+  "name": "North columns, west part",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          4.707,
+          29.866
+        ]
+      },
+      {
+        "at": [
+          9.0017,
+          29.866
+        ]
+      },
+      {
+        "at": [
+          13.2964,
+          29.866
+        ]
+      },
+      {
+        "at": [
+          17.5911,
+          29.866
+        ]
+      },
+      {
+        "at": [
+          21.8859,
+          29.866
+        ]
+      }
+    ],
+    "height": 10.44,
+    "lower": 1.905,
+    "upper": 1.487,
+    "echinus": 0.513,
+    "abacus": 0.35,
+    "abacus_width": 2.06,
+    "base": 1.885
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-columns",
+    "c-colonnade",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

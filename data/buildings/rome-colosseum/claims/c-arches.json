@@ -1,0 +1,15 @@
+{
+  "id": "c-arches",
+  "attribute": "front.arches",
+  "value": "arches 4.20 m wide, 7.05 m high on the ground floor, 6.45 m above",
+  "level": "documented",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "tcn_general"
+  ],
+  "locator": "arches and bays",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

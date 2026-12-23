@@ -1,0 +1,93 @@
+{
+  "id": "half-dome-e-drum-now",
+  "name": "East half dome, window wall",
+  "generator": "hsoph_half_dome",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "end": "E",
+    "foot": 35.4,
+    "windows": [
+      [
+        -50,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        -25,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        0,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        25,
+        32.2,
+        34.1,
+        1.1
+      ],
+      [
+        50,
+        32.2,
+        34.1,
+        1.1
+      ]
+    ],
+    "lead": 0.45,
+    "part": "drum",
+    "fins": [
+      -62,
+      -37.5,
+      -12.5,
+      12.5,
+      37.5,
+      62
+    ],
+    "ring": [
+      12.6,
+      36.4,
+      38.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-now"
+  },
+  "claims": [
+    "c-halfdomes",
+    "c-fin-render",
+    "c-col-outer-now"
+  ],
+  "replaces": "half-dome-e-drum-1849"
+}

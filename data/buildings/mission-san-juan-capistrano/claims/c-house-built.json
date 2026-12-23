@@ -1,0 +1,15 @@
+{
+  "id": "c-house-built",
+  "attribute": "construction",
+  "value": "The padres' house with its large sala was finished in 1798.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922"
+  ],
+  "locator": "report for 1798",
+  "method": "The report names an old building renewed and a sala of 11 by 6 varas added; the book places them at the end of the east wing.",
+  "derived_from": [],
+  "note": ""
+}

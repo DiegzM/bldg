@@ -1,0 +1,15 @@
+{
+  "id": "c-col-finial",
+  "attribute": "color.finial",
+  "value": "#6b5a3c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "se_side_2018"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: finial, dulled gilding",
+  "derived_from": [],
+  "note": ""
+}

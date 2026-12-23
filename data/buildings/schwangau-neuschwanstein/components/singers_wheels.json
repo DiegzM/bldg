@@ -1,0 +1,49 @@
+{
+  "id": "singers_wheels",
+  "name": "Singers' Hall: gilt wheel chandeliers",
+  "generator": "nsw_wheel_lights",
+  "params": {
+    "at": [
+      [
+        -22.4,
+        -2.3,
+        24.0
+      ],
+      [
+        -16.4,
+        -2.3,
+        24.0
+      ],
+      [
+        -10.4,
+        -2.3,
+        24.0
+      ],
+      [
+        -4.4,
+        -2.3,
+        24.0
+      ]
+    ],
+    "r": 1.2,
+    "tiers": 2,
+    "gap": 0.75,
+    "hang": 2.95,
+    "candles": 20
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-col-gold"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-hall",
+  "attribute": "hall.size",
+  "value": "octagon 17.72 m across, two storeys of eight arches",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "hodgson_1843",
+    "va_plan",
+    "va_section"
+  ],
+  "locator": "statement A: 58 ft 1.70 in",
+  "method": "storey heights scaled off the section",
+  "derived_from": [],
+  "note": ""
+}

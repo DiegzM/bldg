@@ -1,0 +1,13 @@
+{
+  "id": "c-color-living",
+  "attribute": "color.stucco",
+  "value": "#ece7da",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": "",
+  "method": "The tone of lime plaster. No source tells how much of the tiers was painted.",
+  "derived_from": [],
+  "note": ""
+}

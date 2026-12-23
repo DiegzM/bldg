@@ -1,0 +1,57 @@
+{
+  "id": "square_tower_crown",
+  "name": "Square Tower: overhanging top on large round arches",
+  "generator": "nsw_machicolation",
+  "params": {
+    "path": [
+      [
+        43.6,
+        7.7
+      ],
+      [
+        52.8,
+        7.7
+      ],
+      [
+        52.8,
+        16.4
+      ],
+      [
+        43.6,
+        16.4
+      ]
+    ],
+    "z": 21.6,
+    "height": 5.4,
+    "counts": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "out": 0.95,
+    "leg": 0.55,
+    "spring": 0.68,
+    "slab": 0.4,
+    "round_": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-square-tower",
+    "c-years-square-tower",
+    "c-tower-corbels",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

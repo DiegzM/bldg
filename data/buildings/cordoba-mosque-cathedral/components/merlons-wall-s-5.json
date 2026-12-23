@@ -1,0 +1,30 @@
+{
+  "id": "merlons-wall-s-5",
+  "name": "Battlements, south wall",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 1.0
+  },
+  "position": [
+    30.3,
+    -113.8,
+    11.2
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-qibla-3",
+    "c-years-3",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

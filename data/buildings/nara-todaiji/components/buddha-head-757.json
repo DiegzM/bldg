@@ -1,0 +1,35 @@
+{
+  "id": "buddha-head-757",
+  "name": "Head of the first casting, gilded",
+  "generator": "ndj_head",
+  "params": {
+    "at": [
+      0,
+      0.05,
+      15.75
+    ],
+    "height": 6.58,
+    "width": 4.75,
+    "deep": 4.7,
+    "knob": 0.17,
+    "curls": 9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 757,
+  "valid_to": 1181,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-buddha-gilded",
+    "c-color-buddha-gilt"
+  ],
+  "replaces": "buddha-head-749",
+  "color": {
+    "claim": "c-color-buddha-gilt"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-apse-rooms",
+  "attribute": "apse.rooms",
+  "value": "low rooms under one lean-to roof round the apse, a smaller room at the south-west",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_sw_2024",
+    "lidar_2016",
+    "air_1944"
+  ],
+  "locator": null,
+  "method": "sizes from the laser scan; doors and windows on the hidden west side are drawn like the ones that show",
+  "derived_from": [],
+  "note": ""
+}

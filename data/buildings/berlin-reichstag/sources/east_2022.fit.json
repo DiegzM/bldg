@@ -1,0 +1,216 @@
+{
+ "source": "east_2022",
+ "size_px": [
+  1280,
+  960
+ ],
+ "points": [
+  {
+   "px": [
+    549,
+    353
+   ],
+   "at": [
+    -12.2,
+    50.2,
+    22.9
+   ],
+   "what": "portico column N cap"
+  },
+  {
+   "px": [
+    550,
+    619
+   ],
+   "at": [
+    -12.2,
+    50.2,
+    7.8
+   ],
+   "what": "foot"
+  },
+  {
+   "px": [
+    445,
+    383
+   ],
+   "at": [
+    -4.05,
+    50.2,
+    22.9
+   ],
+   "what": "portico column 3 cap"
+  },
+  {
+   "px": [
+    441,
+    631
+   ],
+   "at": [
+    -4.05,
+    50.2,
+    7.8
+   ],
+   "what": "foot"
+  },
+  {
+   "px": [
+    358,
+    410
+   ],
+   "at": [
+    4.05,
+    50.2,
+    22.9
+   ],
+   "what": "portico column 2 cap"
+  },
+  {
+   "px": [
+    350,
+    643
+   ],
+   "at": [
+    4.05,
+    50.2,
+    7.8
+   ],
+   "what": "foot"
+  },
+  {
+   "px": [
+    281,
+    435
+   ],
+   "at": [
+    12.2,
+    50.2,
+    22.9
+   ],
+   "what": "portico column S cap"
+  },
+  {
+   "px": [
+    270,
+    653
+   ],
+   "at": [
+    12.2,
+    50.2,
+    7.8
+   ],
+   "what": "foot"
+  },
+  {
+   "px": [
+    141,
+    367
+   ],
+   "at": [
+    48.5,
+    43.6,
+    39.85
+   ],
+   "what": "SE tower cornice near"
+  },
+  {
+   "px": [
+    55,
+    393
+   ],
+   "at": [
+    65.6,
+    43.6,
+    39.85
+   ],
+   "what": "SE tower cornice S end"
+  },
+  {
+   "px": [
+    267,
+    397
+   ],
+   "at": [
+    48.5,
+    26.4,
+    39.85
+   ],
+   "what": "SE tower cornice back"
+  },
+  {
+   "px": [
+    80,
+    523
+   ],
+   "at": [
+    51.5,
+    46.4,
+    22.9
+   ],
+   "what": "SE tower E column cap"
+  },
+  {
+   "px": [
+    30,
+    537
+   ],
+   "at": [
+    61.3,
+    46.4,
+    22.9
+   ],
+   "what": "SE tower second E column cap"
+  },
+  {
+   "px": [
+    813,
+    347
+   ],
+   "at": [
+    -24.1,
+    43.8,
+    22.9
+   ],
+   "what": "pilaster 24 cap"
+  },
+  {
+   "px": [
+    917,
+    320
+   ],
+   "at": [
+    -30,
+    43.8,
+    22.9
+   ],
+   "what": "pilaster 30 cap"
+  },
+  {
+   "px": [
+    1030,
+    289
+   ],
+   "at": [
+    -36,
+    43.8,
+    22.9
+   ],
+   "what": "pilaster 36 cap"
+  },
+  {
+   "px": [
+    1163,
+    273
+   ],
+   "at": [
+    -42,
+    43.8,
+    22.9
+   ],
+   "what": "pilaster 42 cap"
+  }
+ ],
+ "note": "Column points lie on the front of the shaft or capital.",
+ "eye": 1.7,
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Reichstag_Ostfassade.jpg/1280px-Reichstag_Ostfassade.jpg"
+}

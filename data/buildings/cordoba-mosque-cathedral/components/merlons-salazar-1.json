@@ -1,0 +1,29 @@
+{
+  "id": "merlons-salazar-1",
+  "name": "Battlements before the chapel of Cardinal Salazar",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 5,
+    "h": 1.0
+  },
+  "position": [
+    10.25,
+    -115.55,
+    11.2
+  ],
+  "valid_from": 1697,
+  "valid_to": null,
+  "claims": [
+    "c-salazar",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

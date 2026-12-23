@@ -1,0 +1,17 @@
+{
+  "id": "plan_third",
+  "url": "https://commons.wikimedia.org/wiki/File:NeuschwansteinGrundriss.PNG",
+  "title": "Plan of the third floor of the Palas",
+  "kind": "drawing",
+  "note": "Redrawn plan with 13 rooms named.",
+  "date": "2010-01",
+  "date_basis": "file page",
+  "author": "PodracerHH",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "3c7a5c05353f98e3c6400f95093d2f2068a6e696333e6f005f530eb2afcd416a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-ring3-old-window",
+  "attribute": "ring_3.upper_wall",
+  "value": "above the second storey: travertine to about z 24.5 with a round-headed window in every third or fourth bay, then brick to about z 29.7 with square windows, about half of them open and the others blocked",
+  "level": "inferred",
+  "valid_from": 1349,
+  "valid_to": null,
+  "sources": [
+    "outside_2026_12",
+    "outside_2026_24",
+    "inside_2026_45",
+    "section_plain"
+  ],
+  "locator": null,
+  "method": "Seen from both sides; heights read with four fitted cameras (29.2 to 30.1 m); the section has the same wall at 31 m when whole.",
+  "derived_from": [],
+  "note": ""
+}

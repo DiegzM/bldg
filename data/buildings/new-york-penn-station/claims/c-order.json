@@ -1,0 +1,16 @@
+{
+  "id": "c-order",
+  "attribute": "order.size",
+  "value": "Roman Doric columns 10.65 m high, 1.37 m thick at the foot",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_front_detail",
+    "asce_gibbs"
+  ],
+  "locator": "plate 309; ASCE p. 254 (granite drums 4 ft 6 in thick)",
+  "method": "Heights scaled from plate 309; diameter is written",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone",
+  "attribute": "color.podium",
+  "value": "#a5a298",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "middle of samples #ae9e8e and #a6917c",
+  "derived_from": [],
+  "note": ""
+}

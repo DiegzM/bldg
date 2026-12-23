@@ -1,0 +1,35 @@
+{
+  "id": "roof-a0-6",
+  "name": "Roof, Almanzor's first aisle, part 6",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "width": 5.945,
+    "length": 31.9,
+    "rise": 1.85,
+    "eave": 0.05,
+    "z": 10.3,
+    "xs": [
+      0
+    ],
+    "gable": "#dcbd84"
+  },
+  "position": [
+    37.86,
+    -111.4,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

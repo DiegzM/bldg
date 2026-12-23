@@ -1,0 +1,46 @@
+{
+  "id": "new-north-end",
+  "name": "End of the new east part of the north (old Senate) wing",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      28.6,
+      53.565
+    ],
+    "b": [
+      18.6,
+      53.565
+    ],
+    "z0": 0,
+    "z1": 19.13,
+    "t": 0.9,
+    "openings": [],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      6.0,
+      0.4,
+      0.12
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-eastfront-1962",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

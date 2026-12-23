@@ -1,0 +1,24 @@
+{
+  "id": "from_north_2023",
+  "url": "https://commons.wikimedia.org/wiki/File:Dumb_Neuschwanstein_2024_Summer_September.jpg",
+  "title": "The castle in its valley from the north-east, 2023",
+  "kind": "photo",
+  "note": "The title says 2024, the file data 29 October 2023. Shows the ridge, the Alpsee and the gorge.",
+  "date": "2023-10-29",
+  "date_basis": "EXIF data of the file",
+  "author": "Emilrex",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.568833,
+    "lon": 10.771703,
+    "heading_deg": 235,
+    "shows": "the hill and the valley",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "b4e277663125abed349f980d34ca5c8725d877e038bc002a56b02dfb83d8aae0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

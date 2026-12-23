@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-level",
+  "attribute": "ground.level",
+  "value": "level with the nave floor all round",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "gedtm30"
+  ],
+  "locator": "",
+  "method": "the doors on every side open near the floor level; the 30 m terrain model rises about 5 m to the north-east and falls 2 m to the south-west, but cannot tell the yards from the building",
+  "derived_from": [],
+  "note": ""
+}

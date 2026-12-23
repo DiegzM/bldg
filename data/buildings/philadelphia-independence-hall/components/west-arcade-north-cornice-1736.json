@@ -1,0 +1,37 @@
+{
+ "id": "west-arcade-north-cornice-1736",
+ "name": "West arcade, north cornice",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    0.03,
+    12.59
+   ],
+   [
+    -11.01,
+    12.59
+   ]
+  ],
+  "z": 5.76,
+  "height": 0.6,
+  "depth": 0.42
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1736,
+ "valid_to": 1812,
+ "claims": [
+  "c-wings-first",
+  "c-wings-first-look",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c-burned",
+  "attribute": "site.burned",
+  "value": "bare platform with the statue after the fires of 1181 and 1567",
+  "valid_from": 1181,
+  "valid_to": 1709,
+  "level": "inferred",
+  "sources": [
+    "temple_history",
+    "temple_edo"
+  ],
+  "locator": null,
+  "method": "the hall burned down and the Buddha stood in the rain; no picture of the ruin is known",
+  "derived_from": [
+    "c-years-1",
+    "c-years-2"
+  ],
+  "note": ""
+}

@@ -1,0 +1,68 @@
+{
+  "id": "attic-north",
+  "name": "Attic, north part",
+  "generator": "colos_attic",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bays": [
+      4,
+      36
+    ],
+    "z0": 34.3,
+    "z1": 48.5,
+    "depth": 2.0,
+    "foot": 3.9,
+    "ent": 2.2,
+    "out": 0.9,
+    "pilaster": [
+      0.95,
+      0.25
+    ],
+    "window": [
+      0.95,
+      2.7
+    ],
+    "sill": 39.0,
+    "first": 1,
+    "low_window": [
+      0.7,
+      34.6,
+      1.3
+    ],
+    "brackets": {
+      "z": 42.8,
+      "per": 3,
+      "size": 0.8,
+      "out": 0.75
+    },
+    "course": [
+      42.0,
+      0.35
+    ],
+    "block": 0.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 90,
+  "valid_to": 1349,
+  "claims": [
+    "c-attic",
+    "c-attic-date",
+    "c-standing-ranges",
+    "c-fin-travertine",
+    "c-col-travertine-new"
+  ],
+  "finish": {
+    "claim": "c-fin-travertine"
+  },
+  "color": {
+    "claim": "c-col-travertine-new"
+  }
+}

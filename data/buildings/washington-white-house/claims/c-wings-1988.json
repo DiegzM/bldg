@@ -1,0 +1,15 @@
+{
+  "id": "c-wings-1988",
+  "attribute": "wings.outline",
+  "value": "West Wing about 42 x 29 m, East Wing about 41 x 18 m, joined to the house by low terraces",
+  "valid_from": 1942,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_site"
+  ],
+  "locator": "outlines on the site plan, 1 inch to 40 feet",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

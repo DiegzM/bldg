@@ -1,0 +1,13 @@
+{
+  "id": "c-color-dial-first",
+  "attribute": "color.dial_first",
+  "value": "#4b4540",
+  "level": "inferred",
+  "valid_from": 1828,
+  "valid_to": 1876,
+  "sources": [
+    "nps_clocks",
+    "daguerreotype_1847"
+  ],
+  "method": "The Park Service says the clock of 1828 had four copper dials; in the 1847 view they are darker than the white wood. A dark brown copper is used, numerals pale."
+}

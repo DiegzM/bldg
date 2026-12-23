@@ -1,0 +1,19 @@
+{
+  "id": "c-minaret-ne",
+  "attribute": "minaret.north-east",
+  "value": "stone, by Bayezid II; tip about 71 m above the nave floor",
+  "valid_from": 1500,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "lethaby_1894",
+    "karar_2026",
+    "commons_w_2009",
+    "commons_s_2005"
+  ],
+  "locator": "Minarets",
+  "method": "height solved from two photos, about 1 m",
+  "derived_from": [],
+  "note": "Lethaby gives it to Selim II (1566-74), and Gyllius around 1550 saw only one stone minaret. The name of the builder and the year are disputed."
+}

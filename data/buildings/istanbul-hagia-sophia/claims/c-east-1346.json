@@ -1,0 +1,16 @@
+{
+  "id": "c-east-1346",
+  "attribute": "east arch.fall and rebuilding",
+  "value": "fell 19 May 1346, rebuilt by 1354 by Astras and Peralta",
+  "valid_from": 1346,
+  "valid_to": 1354,
+  "level": "documented",
+  "sources": [
+    "duppel_2009",
+    "wikipedia_en"
+  ],
+  "locator": "section 1.2",
+  "method": null,
+  "derived_from": [],
+  "note": "East arch, east half dome and the east part of the dome."
+}

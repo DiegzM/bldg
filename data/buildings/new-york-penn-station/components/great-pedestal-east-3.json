@@ -1,0 +1,40 @@
+{
+  "id": "great-pedestal-east-3",
+  "name": "Pedestal wall, east 3",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        -2.57,
+        -1.5,
+        -5.1,
+        -1.2,
+        1.5,
+        -0.3
+      ]
+    ]
+  },
+  "position": [
+    128.8,
+    77.35,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-order",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

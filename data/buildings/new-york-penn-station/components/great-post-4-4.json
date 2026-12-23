@@ -1,0 +1,42 @@
+{
+  "id": "great-post-4-4",
+  "name": "Lattice column 4-4",
+  "generator": "pnyc_posts",
+  "params": {
+    "at": [
+      [
+        0,
+        0
+      ]
+    ],
+    "z0": -5.03,
+    "z1": 9.9,
+    "foot": 1.1,
+    "head": 0.9,
+    "size": [
+      0.91,
+      0.91
+    ],
+    "panel": 1.0,
+    "bar": 0.1
+  },
+  "position": [
+    71.1,
+    104.1,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1966,
+  "claims": [
+    "c-concourse-steel",
+    "c-steel-date",
+    "c-roofless-1965",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

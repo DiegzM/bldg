@@ -1,0 +1,25 @@
+{
+  "id": "maynard_1876",
+  "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_San_Juan_Capistrano_(1876).jpg",
+  "title": "Maynard painting: ruins of San Juan Capistrano",
+  "kind": "photo",
+  "note": "A painting: read for what stood, not for sizes.",
+  "date": "1876",
+  "date_basis": "catalog date",
+  "author": "Lemuel Maynard",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "d34979996fbaf1edb498e6f24a5ce9ae6330dfb270eb6851801780718dec18f5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 19,
+    "shows": "stone church ruin with rubble in the nave, bell wall",
+    "approximate": true
+  }
+}

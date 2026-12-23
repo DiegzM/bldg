@@ -1,0 +1,48 @@
+{
+  "id": "house-roof-1950",
+  "name": "Plain low hipped roof of the House extension",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -35.900000000000006,
+        -21.45,
+        36.300000000000004,
+        21.45,
+        19.099999999999998
+      ],
+      [
+        -35.300000000000004,
+        -20.85,
+        35.7,
+        20.85,
+        20.0
+      ],
+      [
+        -15.2,
+        0,
+        15.6,
+        0,
+        22.8
+      ]
+    ]
+  },
+  "position": [
+    0,
+    -88.7,
+    0
+  ],
+  "valid_from": 1950,
+  "claims": [
+    "c-wing-roofs-1950",
+    "c-finish-roof",
+    "c-color-roof"
+  ],
+  "replaces": "house-roof-1900",
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof"
+  }
+}

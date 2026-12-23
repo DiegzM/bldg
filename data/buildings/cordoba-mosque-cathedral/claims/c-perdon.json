@@ -1,0 +1,16 @@
+{
+  "id": "c-perdon",
+  "attribute": "gate.perdon",
+  "value": "main gate beside the tower, outer arch and frame of 1377, changed in 1650 and in the 1700s",
+  "valid_from": 1377,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_es",
+    "perdon_1874"
+  ],
+  "locator": "gates of the north side",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

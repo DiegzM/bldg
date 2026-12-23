@@ -1,0 +1,25 @@
+{
+  "id": "tomb_umberto_2010",
+  "url": "https://commons.wikimedia.org/wiki/File:Rome_-_Tomb_of_Umberto_I_of_Italy_(5185425751).jpg",
+  "title": "Tomb of Umberto I, 2010",
+  "kind": "photo",
+  "note": "East round recess: porphyry altar with lion heads and a crown on a cushion, honey-colored alabaster slab on the wall behind, dark bronze garland frieze over it. Columns white to cream with gray-purple veins.",
+  "date": "2010-10-10",
+  "date_basis": "date on the page",
+  "author": "Dennis G. Jarvis",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4e28a54c11da3099ae9e461db17f030b01da7e16306657703d9a15860e7dc23a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89855,
+    "lon": 12.47695,
+    "heading_deg": 86,
+    "shows": "inside: east recess",
+    "approximate": true
+  }
+}

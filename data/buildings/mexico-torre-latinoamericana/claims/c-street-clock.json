@@ -1,0 +1,16 @@
+{
+  "id": "c-street-clock",
+  "attribute": "street_clock.form",
+  "value": "square clock hung on the corner at the fourth floor",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "ttu_general_view",
+    "commons_corner_2015"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Seen from the 1970s-80s to 2019; the first year is guessed"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "main-south-cornice",
+ "name": "South cornice",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    0,
+    0.35
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    32.576,
+    0
+   ],
+   [
+    32.576,
+    0.35
+   ]
+  ],
+  "z": 11.9,
+  "height": 0.8,
+  "depth": 0.6,
+  "blocks": 0.68,
+  "teeth": 0.17
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-rear-trim",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

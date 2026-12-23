@@ -1,0 +1,74 @@
+{
+  "id": "h3-lower-ridges-new",
+  "name": "Ridges of the lower roof",
+  "generator": "ndj_ridges",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        37.31,
+        34.04
+      ],
+      "top": [
+        21.85,
+        18.58
+      ],
+      "z": [
+        15.8,
+        22.8
+      ],
+      "sag": 0.25,
+      "corner": [
+        1.3,
+        13,
+        2.2
+      ],
+      "out": 0.6,
+      "gap": [
+        -5.0,
+        5.0
+      ],
+      "kara": {
+        "at": 0,
+        "w": 17.5,
+        "z": 19.5,
+        "rise": 3.8,
+        "flat": 0.8,
+        "full": 1.3
+      }
+    },
+    "hip": [
+      0.76,
+      0.8,
+      1.3,
+      4.6,
+      1.45,
+      1.0
+    ],
+    "top": [
+      0.45,
+      0.45
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1913,
+  "valid_to": null,
+  "claims": [
+    "c-roof-3",
+    "c-eaves-3",
+    "c-levels-3",
+    "c-hip-ridges",
+    "c-color-tiles"
+  ],
+  "replaces": "h3-lower-ridges-old",
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

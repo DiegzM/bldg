@@ -1,0 +1,16 @@
+{
+  "id": "c-open-sky",
+  "attribute": "buddha.open_air",
+  "value": "the Buddha had no roof over it while the halls were lost",
+  "valid_from": 749,
+  "valid_to": 1709,
+  "level": "documented",
+  "sources": [
+    "temple_edo",
+    "wiki_buddha"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Before 752, in 1181 to 1195, right after 1567 and from 1610 to 1709."
+}

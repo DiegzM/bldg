@@ -1,0 +1,18 @@
+{
+  "id": "c-valadier-1826",
+  "attribute": "buttress.west",
+  "value": "Valadier rebuilt the west end in brick with travertine bases and capitals: three, two and one arch from the ground up",
+  "level": "inferred",
+  "valid_from": 1826,
+  "valid_to": null,
+  "sources": [
+    "tcn_modern",
+    "wiki_it",
+    "outside_2026_18",
+    "outside_2026_20"
+  ],
+  "locator": null,
+  "method": "Date from the texts (begun 1823, finished 1826); arches counted in the photos: bays 37 to 39 on the ground, 37 and 38 above, 37 on top; the top storey ends at bay 36.6.",
+  "derived_from": [],
+  "note": ""
+}

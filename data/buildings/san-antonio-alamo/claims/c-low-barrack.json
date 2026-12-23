@@ -1,0 +1,15 @@
+{
+  "id": "c-low-barrack",
+  "attribute": "low_barrack.built",
+  "value": "1803",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "thc_low_barrack"
+  ],
+  "locator": "marker text",
+  "method": null,
+  "derived_from": [],
+  "note": "One storey on both sides of the main gate."
+}

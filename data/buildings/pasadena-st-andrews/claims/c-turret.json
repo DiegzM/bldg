@@ -1,0 +1,16 @@
+{
+  "id": "c-turret",
+  "attribute": "aisles.south_turret",
+  "value": "half-round turret 2.0 out from the end of the south aisle",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_sw_2024",
+    "lidar_2016"
+  ],
+  "locator": null,
+  "method": "taken as the back of the niche of the Mary altar, which stands at the same place inside",
+  "derived_from": [],
+  "note": ""
+}

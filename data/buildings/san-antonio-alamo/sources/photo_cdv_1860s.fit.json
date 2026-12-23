@@ -1,0 +1,191 @@
+{
+  "source": "photo_cdv_1860s",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Alamo_CDV_c1860s.jpg/1280px-The_Alamo_CDV_c1860s.jpg",
+  "size_px": [
+    1280,
+    808
+  ],
+  "points": [
+    {
+      "px": [
+        808,
+        408
+      ],
+      "at": [
+        30,
+        -40,
+        6.95
+      ],
+      "what": "south tower front corner top"
+    },
+    {
+      "px": [
+        858,
+        425
+      ],
+      "at": [
+        35.58,
+        -40,
+        6.95
+      ],
+      "what": "south tower rear corner top"
+    },
+    {
+      "px": [
+        306,
+        452
+      ],
+      "at": [
+        30,
+        -20.81,
+        6.9
+      ],
+      "what": "north tower corner top"
+    },
+    {
+      "px": [
+        543,
+        335
+      ],
+      "at": [
+        30,
+        -30.37,
+        10.19
+      ],
+      "what": "gable top"
+    },
+    {
+      "px": [
+        679,
+        396
+      ],
+      "at": [
+        30,
+        -35.37,
+        7.82
+      ],
+      "what": "shoulder south"
+    },
+    {
+      "px": [
+        413,
+        418
+      ],
+      "at": [
+        30,
+        -25.37,
+        7.82
+      ],
+      "what": "shoulder north"
+    },
+    {
+      "px": [
+        513,
+        640
+      ],
+      "at": [
+        30,
+        -29.3,
+        0
+      ],
+      "what": "door foot left"
+    },
+    {
+      "px": [
+        564,
+        640
+      ],
+      "at": [
+        30,
+        -31.31,
+        0
+      ],
+      "what": "door foot right"
+    },
+    {
+      "px": [
+        714,
+        527
+      ],
+      "at": [
+        30,
+        -36.7,
+        3.3
+      ],
+      "what": "lower window top left"
+    },
+    {
+      "px": [
+        736,
+        557
+      ],
+      "at": [
+        30,
+        -37.46,
+        2.35
+      ],
+      "what": "lower window bottom right"
+    },
+    {
+      "px": [
+        520,
+        442
+      ],
+      "at": [
+        30,
+        -29.8,
+        6.7
+      ],
+      "what": "middle window top left"
+    },
+    {
+      "px": [
+        546,
+        487
+      ],
+      "at": [
+        30,
+        -30.82,
+        5.15
+      ],
+      "what": "middle window bottom right"
+    },
+    {
+      "px": [
+        705,
+        435
+      ],
+      "at": [
+        30,
+        -36.7,
+        6.6
+      ],
+      "what": "upper window top left"
+    },
+    {
+      "px": [
+        724,
+        476
+      ],
+      "at": [
+        30,
+        -37.46,
+        5.3
+      ],
+      "what": "upper window bottom right"
+    },
+    {
+      "px": [
+        810,
+        648
+      ],
+      "at": [
+        30,
+        -40,
+        -0.1
+      ],
+      "what": "corner foot"
+    }
+  ],
+  "year": 1865
+}

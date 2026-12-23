@@ -1,0 +1,65 @@
+{
+  "id": "nave_wall_low_west_south",
+  "name": "Nave arcade and gallery, south",
+  "generator": "ndame_bays",
+  "params": {
+    "path": [
+      [
+        16.2,
+        -7.5
+      ],
+      [
+        22.3,
+        -7.5
+      ],
+      [
+        28.1,
+        -7.5
+      ]
+    ],
+    "t": 1.2,
+    "z0": 7.0,
+    "z1": 20.4,
+    "openings": [
+      {
+        "f": 0.68,
+        "sill": 7.0,
+        "spring": 7.0,
+        "head": 10.4
+      },
+      {
+        "f": 0.7,
+        "sill": 12.2,
+        "spring": 15.9,
+        "head": 18.8,
+        "set": 0.3,
+        "sub": {
+          "n": 3,
+          "spring": 15.4,
+          "rise": 0.9,
+          "bar": 0.2
+        }
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-west-built",
+    "c-glass-tones",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

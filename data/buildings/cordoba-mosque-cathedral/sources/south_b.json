@@ -1,0 +1,24 @@
+{
+  "id": "south_b",
+  "url": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_(Spain)_in_May_2026.jpg",
+  "title": "South-west corner from the square, 2026",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Three tiers of arches with balconies, painted shields, merlons; the dome roofs behind.",
+  "date": "2026-05-12",
+  "date_basis": "file page",
+  "author": "Jorge Franganillo",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.87744,
+    "lon": -4.779452,
+    "heading_deg": 5.3,
+    "shows": "west part of the south wall",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "8735b3976b6d42fb0debf1b87e58a0aed2b24dc550699b15a7c65013fc45f6bd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

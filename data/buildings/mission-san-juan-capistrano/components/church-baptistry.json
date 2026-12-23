@@ -1,0 +1,74 @@
+{
+  "id": "church-baptistry",
+  "name": "Baptistry of the stone church",
+  "generator": "stone_walls",
+  "params": {
+    "lining": "#d0bb92",
+    "runs": [
+      {
+        "a": [
+          10.24,
+          8.6
+        ],
+        "b": [
+          15.3,
+          8.6
+        ],
+        "t": 1.0,
+        "top": 5.2
+      },
+      {
+        "a": [
+          15.3,
+          8.62
+        ],
+        "b": [
+          15.3,
+          14.98
+        ],
+        "t": 1.0,
+        "top": 5.2,
+        "openings": [
+          {
+            "at": 3.2,
+            "w": 0.9,
+            "sill": 2.4,
+            "head": 3.6,
+            "fill": "bars",
+            "splay": 0.25
+          }
+        ]
+      },
+      {
+        "a": [
+          15.3,
+          15.0
+        ],
+        "b": [
+          10.24,
+          15.0
+        ],
+        "t": 1.0,
+        "top": 5.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-baptistry",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-col-tufa",
+  "attribute": "color.tufa",
+  "value": "#a98f74",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_above_2021"
+  ],
+  "locator": null,
+  "method": "sampled from the photo in sunlight, median of a patch; photos differ with the light",
+  "derived_from": [],
+  "note": ""
+}

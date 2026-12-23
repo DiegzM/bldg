@@ -1,0 +1,46 @@
+{
+  "id": "royal-walls",
+  "name": "Royal Chapel, upper walls",
+  "generator": "mqc_tower",
+  "params": {
+    "tiers": [
+      {
+        "half": 4.9,
+        "z0": 10.0,
+        "z1": 14.0,
+        "openings": [
+          {
+            "at": 0,
+            "w": 1.2,
+            "sill": 11.4,
+            "head": 13.3,
+            "shape": "lobed",
+            "kind": "window"
+          }
+        ],
+        "cornice": {
+          "h": 0.4,
+          "out": 0.2
+        }
+      }
+    ]
+  },
+  "position": [
+    9.0,
+    -73.4,
+    0
+  ],
+  "valid_from": 1371,
+  "valid_to": null,
+  "claims": [
+    "c-royal-chapel",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

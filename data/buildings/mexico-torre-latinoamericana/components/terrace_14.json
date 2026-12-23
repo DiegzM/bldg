@@ -1,0 +1,39 @@
+{
+  "id": "terrace_14",
+  "name": "Tiled terrace on the fourteenth floor",
+  "generator": "floor_slabs",
+  "params": {
+    "plates": [
+      [
+        3.65,
+        4.05,
+        29.95,
+        29.85,
+        [
+          42.9
+        ]
+      ]
+    ],
+    "top": "#9a4c36"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-slabs",
+    "c-slab-year",
+    "c-terraces",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

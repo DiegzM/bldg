@@ -1,0 +1,41 @@
+{
+  "id": "turret-ne",
+  "name": "Tower head, north-east",
+  "generator": "hsoph_turret",
+  "params": {
+    "x0": 12.5,
+    "x1": 17.4,
+    "y0": 30.95,
+    "y1": 36.45,
+    "z0": 36.2,
+    "spring": 38.65,
+    "mirror": [
+      1,
+      1
+    ],
+    "pitched": [
+      39.0,
+      40.4
+    ],
+    "part": "wall"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": 1849,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-early"
+  },
+  "claims": [
+    "c-buttress-towers",
+    "c-tower-heads-old",
+    "c-fin-render",
+    "c-col-outer-early"
+  ]
+}

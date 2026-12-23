@@ -1,0 +1,17 @@
+{
+  "id": "c-pit-date",
+  "attribute": "pit.dug",
+  "value": "from 1904, open by 1906",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "hatos",
+    "wiki_station",
+    "asce_steel"
+  ],
+  "locator": "chronology in the finding aid; contract of June 1904",
+  "method": "Digging ran for years; the model shows the pit from 1906",
+  "derived_from": [],
+  "note": ""
+}

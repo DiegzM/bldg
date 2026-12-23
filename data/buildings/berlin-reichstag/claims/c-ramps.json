@@ -1,0 +1,16 @@
+{
+  "id": "c-ramps",
+  "attribute": "dome.ramps",
+  "value": "two spiral ramps, 1.8 m wide, about 230 m long each, up to a platform 40.7 m above the main floor",
+  "valid_from": 1999,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wiki_de",
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The source calls the slope 8 degrees; length and rise give about 8 percent, which is drawn."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "loggia_arches_2",
+  "name": "West loggia: arches of the upper floor",
+  "generator": "nsw_arcade",
+  "params": {
+    "a": [
+      -58.441,
+      -0.345
+    ],
+    "b": [
+      -56.25,
+      -11.023
+    ],
+    "z": 14.12,
+    "count": 5,
+    "height": 3.6,
+    "top": 18.52,
+    "pier": 0.42,
+    "thick": 0.4,
+    "rail": 0.95
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-loggia"
+  },
+  "claims": [
+    "c-balcony",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-loggia"
+  ]
+}

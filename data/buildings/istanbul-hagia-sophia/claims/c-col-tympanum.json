@@ -1,0 +1,17 @@
+{
+  "id": "c-col-tympanum",
+  "attribute": "color.side walls under the arches",
+  "value": "#8c3a2b",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_sw_2016",
+    "commons_sw_2024",
+    "photochrom_sw"
+  ],
+  "locator": null,
+  "method": "read by eye from daylight photos, lit and shaded parts averaged",
+  "derived_from": [],
+  "note": "Already red-brown on the color print of about 1897."
+}

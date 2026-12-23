@@ -1,0 +1,44 @@
+{
+  "id": "drone_north2_2021",
+  "url": "https://commons.wikimedia.org/wiki/File:Rom_Colosseum_Sept_2021_7.jpg",
+  "title": "Drone view over the north wall",
+  "kind": "photo",
+  "note": "Inside of the south half: two arcades of ring 3, brick wall above, radial walls, terrace over corridor 3.",
+  "date": "2021-09-06",
+  "date_basis": "date on the page",
+  "author": "Kasa Fue",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9a2b1ecbffe080308eed572262c3e2bc4cfb2650a2279957c36e57faaea783b4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8918,
+    "lon": 12.4929,
+    "heading_deg": 195,
+    "shows": "inside, south half",
+    "approximate": true,
+    "model": {
+      "at": [
+        -56.617,
+        214.582,
+        215.11
+      ],
+      "look": [
+        -8.215,
+        51.214,
+        44.17
+      ],
+      "fov": 31.106,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 4.8,
+      "quality": "rough"
+    }
+  }
+}

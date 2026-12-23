@@ -1,0 +1,16 @@
+{
+  "id": "c-col-brick-stern",
+  "attribute": "color.brick_stern",
+  "value": "#b8a18d",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "drone_south",
+    "outside_2026_09"
+  ],
+  "locator": null,
+  "method": "Sampled in sunlight as #b6886c; the photo is warm, so a duller, lighter tone is used.",
+  "derived_from": [],
+  "note": ""
+}

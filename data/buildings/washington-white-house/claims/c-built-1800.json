@@ -1,0 +1,16 @@
+{
+  "id": "c-built-1800",
+  "attribute": "built",
+  "value": "1792-1800, first lived in November 1800",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record",
+    "whha_1790s"
+  ],
+  "locator": "catalog dates; architecture page",
+  "method": null,
+  "derived_from": [],
+  "note": "The catalog gives 1792-1810 for the first building; it was occupied, unfinished inside, from 1800."
+}

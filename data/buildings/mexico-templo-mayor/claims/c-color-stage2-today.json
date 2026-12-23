@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stage2-today",
+  "attribute": "color.stage 2 walls today",
+  "value": "#a39a8e",
+  "valid_from": 1522,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "stage2_middle_2015",
+    "chacmool_2015"
+  ],
+  "locator": "",
+  "method": "Plaster in the shade of the roof.",
+  "derived_from": [],
+  "note": ""
+}

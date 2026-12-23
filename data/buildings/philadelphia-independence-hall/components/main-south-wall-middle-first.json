@@ -1,0 +1,66 @@
+{
+ "id": "main-south-wall-middle-first",
+ "name": "South front, middle, before the tower",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   11.6,
+   0
+  ],
+  "b": [
+   20.96,
+   0
+  ],
+  "z0": 0,
+  "z1": 12.3,
+  "t": 0.62,
+  "openings": [
+   {
+    "at": 4.68,
+    "w": 1.8,
+    "sill": 0.755,
+    "head": 4.6,
+    "floor": true
+   },
+   {
+    "at": 4.68,
+    "w": 1.5,
+    "sill": 6.6,
+    "head": 10.5,
+    "top": "round"
+   },
+   {
+    "at": 1.52,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37
+   },
+   {
+    "at": 7.82,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37
+   }
+  ],
+  "inside": "#e6e1d3"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": 1753,
+ "claims": [
+  "c-rear-before-tower",
+  "c-main-built",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

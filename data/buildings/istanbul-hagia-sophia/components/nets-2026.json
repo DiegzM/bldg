@@ -1,0 +1,57 @@
+{
+  "id": "nets-2026",
+  "name": "Green nets on the scaffolds",
+  "generator": "hsoph_nets",
+  "params": {
+    "boxes": [
+      [
+        -19.9,
+        -37.6,
+        -10.0,
+        -21.75,
+        24.6,
+        42.2,
+        "SEWT"
+      ],
+      [
+        10.0,
+        -37.6,
+        19.9,
+        -21.75,
+        24.6,
+        42.2,
+        "SEWT"
+      ],
+      [
+        -9.9,
+        -23.6,
+        9.9,
+        -22.0,
+        25.6,
+        42.2,
+        "ST"
+      ]
+    ],
+    "drum": [
+      20.0,
+      42.75,
+      47.9,
+      180,
+      360
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2026,
+  "valid_to": null,
+  "color": {
+    "claim": "c-col-net"
+  },
+  "claims": [
+    "c-nets-2026",
+    "c-col-net"
+  ]
+}

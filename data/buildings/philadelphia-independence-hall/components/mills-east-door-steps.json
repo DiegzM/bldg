@@ -1,0 +1,79 @@
+{
+ "id": "mills-east-door-steps",
+ "name": "Mills row east, door steps",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     34.526,
+     13.544,
+     0,
+     35.826,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     38.926,
+     13.544,
+     0,
+     40.226,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     43.926,
+     13.544,
+     0,
+     45.226,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     49.126,
+     13.544,
+     0,
+     50.426,
+     14.114,
+     0.3
+    ]
+   },
+   {
+    "box": [
+     54.326,
+     13.544,
+     0,
+     55.626,
+     14.114,
+     0.3
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "finish-quoins",
+  "c-color-quoins"
+ ],
+ "finish": {
+  "claim": "finish-quoins"
+ },
+ "color": {
+  "claim": "c-color-quoins"
+ }
+}

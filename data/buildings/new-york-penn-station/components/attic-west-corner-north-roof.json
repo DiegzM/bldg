@@ -1,0 +1,50 @@
+{
+  "id": "attic-west-corner-north-roof",
+  "name": "Eighth Avenue corner attic, north: roof",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        2.0,
+        111.4
+      ],
+      [
+        16.2,
+        111.4
+      ],
+      [
+        16.2,
+        125.6
+      ],
+      [
+        2.0,
+        125.6
+      ]
+    ],
+    "z": 19.27,
+    "thick": 0.2
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-flat",
+    "c-color-flat"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-flat"
+  },
+  "color": {
+    "claim": "c-color-flat"
+  },
+  "note": ""
+}

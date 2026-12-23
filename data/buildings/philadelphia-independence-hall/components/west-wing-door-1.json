@@ -1,0 +1,43 @@
+{
+ "id": "west-wing-door-1",
+ "name": "West wing, door 1",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   -11.43,
+   14.52
+  ],
+  "b": [
+   -25.11,
+   14.52
+  ],
+  "at": 12.624,
+  "w": 1.36,
+  "sill": 0.23,
+  "head": 2.67,
+  "deep": 0.1,
+  "frame": 0.11,
+  "panels": [
+   0.27,
+   0.13,
+   0.38,
+   0.22
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1898,
+ "valid_to": null,
+ "claims": [
+  "c-wings-rebuilt",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

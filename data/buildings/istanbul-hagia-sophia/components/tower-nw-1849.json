@@ -1,0 +1,84 @@
+{
+  "id": "tower-nw-1849",
+  "name": "Buttress tower, north-west",
+  "generator": "hsoph_tower",
+  "params": {
+    "x0": 11.2,
+    "x1": 18.7,
+    "profile": [
+      [
+        21.3,
+        40.7
+      ],
+      [
+        26.2,
+        40.7
+      ],
+      [
+        26.2,
+        38.3
+      ],
+      [
+        30.9,
+        38.3
+      ],
+      [
+        30.9,
+        36.1
+      ],
+      [
+        36.5,
+        36.1
+      ]
+    ],
+    "z0": 21.0,
+    "mirror": [
+      -1,
+      1
+    ],
+    "recess": [
+      21.7,
+      25.9,
+      25.5,
+      38.0,
+      1.2,
+      "+#8c3a2b"
+    ],
+    "openings": [
+      [
+        "x",
+        33.5,
+        32.6,
+        34.3,
+        0.7
+      ],
+      [
+        "x",
+        28.5,
+        33.0,
+        34.6,
+        0.7
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": 1930,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-fossati"
+  },
+  "claims": [
+    "c-buttress-towers",
+    "c-fossati",
+    "c-fin-render",
+    "c-col-outer-fossati"
+  ],
+  "replaces": "tower-nw"
+}

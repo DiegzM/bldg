@@ -1,0 +1,31 @@
+{
+  "id": "crown-wall-e-4",
+  "name": "Battlements on a buttress, east wall",
+  "generator": "mqc_crown",
+  "params": {
+    "w": 2.4,
+    "d": 1.5,
+    "n": 2,
+    "h": 0.95
+  },
+  "position": [
+    88.2,
+    -53.5,
+    11.4
+  ],
+  "rotation_deg": 90,
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

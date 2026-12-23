@@ -1,0 +1,15 @@
+{
+  "id": "c-color-limestone",
+  "attribute": "color.limestone",
+  "value": "#a08e76",
+  "level": "inferred",
+  "valid_from": -490,
+  "valid_to": null,
+  "sources": [
+    "photo_sw_2025b"
+  ],
+  "locator": null,
+  "method": "podium and terrace blocks in the photo",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-dome",
+  "attribute": "color.dome",
+  "value": "#5d665f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "academy_nw_1895"
+  ],
+  "locator": null,
+  "method": "Black and white pictures only: painted iron and copper, weathered.",
+  "derived_from": [],
+  "note": ""
+}

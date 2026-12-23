@@ -1,0 +1,35 @@
+{
+  "id": "rectory-roof",
+  "name": "Roof of the north-east building",
+  "generator": "tile_roof",
+  "params": {
+    "gable_color": "#d3ab66",
+    "length": 26.5,
+    "span": 10.6,
+    "rise": 1.95,
+    "eave": 0.8,
+    "rake": [
+      0.5,
+      0.5
+    ]
+  },
+  "position": [
+    -10.2,
+    114.8,
+    6.29
+  ],
+  "valid_from": 1950,
+  "valid_to": null,
+  "rotation_deg": 92,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-rectory",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

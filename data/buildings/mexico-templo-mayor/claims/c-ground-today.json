@@ -1,0 +1,15 @@
+{
+  "id": "c-ground-today",
+  "attribute": "street level.today",
+  "value": "2230.8 m above the sea on the west, 2229.5 to 2229.9 m north and east",
+  "valid_from": 1978,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "inegi_lidar"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "1.2 to 2.5 m below the model's zero."
+}

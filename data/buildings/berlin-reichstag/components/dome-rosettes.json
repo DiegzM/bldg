@@ -1,0 +1,89 @@
+{
+ "id": "dome-rosettes",
+ "name": "Ornamented strips down the middle of each side",
+ "generator": "brt_dome",
+ "params": {
+  "line": [
+   [
+    17.4,
+    15.628,
+    38.55
+   ],
+   [
+    15.8,
+    14.193,
+    42.25
+   ],
+   [
+    13.2,
+    11.861,
+    47.05
+   ],
+   [
+    11.4,
+    10.246,
+    49.65
+   ],
+   [
+    9.6,
+    8.632,
+    51.65
+   ],
+   [
+    7.5,
+    6.748,
+    53.55
+   ],
+   [
+    5.6,
+    5.044,
+    55.05
+   ],
+   [
+    3.9,
+    3.519,
+    57.25
+   ],
+   [
+    2.9,
+    2.622,
+    58.35
+   ]
+  ],
+  "ribs": [
+   [
+    -0.45,
+    0,
+    0.45
+   ],
+   [
+    -0.45,
+    0,
+    0.45
+   ]
+  ],
+  "hoops": [],
+  "cap": 99,
+  "wide": 0.24,
+  "deep": 0.3
+ },
+ "position": [
+  0.0,
+  2.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-dome-1894",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-dome"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-dome"
+ },
+ "note": ""
+}

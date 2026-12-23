@@ -1,0 +1,49 @@
+{
+  "id": "bower_strip_top",
+  "name": "Bower: top of the low strip",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          24.32,
+          -20.75,
+          7.75
+        ],
+        [
+          25.55,
+          -20.75,
+          7.65
+        ],
+        [
+          25.55,
+          -14.25,
+          7.65
+        ],
+        [
+          24.32,
+          -14.25,
+          7.75
+        ]
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-fin-roof",
+    "c-col-roof"
+  ]
+}

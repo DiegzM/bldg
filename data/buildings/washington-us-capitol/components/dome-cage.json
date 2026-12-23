@@ -1,0 +1,29 @@
+{
+  "id": "dome-cage",
+  "name": "Scaffold round the lantern, below the statue",
+  "generator": "uscap_tower",
+  "params": {
+    "x": 0,
+    "y": 0,
+    "half": 3.9,
+    "z0": 61.0,
+    "z1": 81.0,
+    "levels": 2,
+    "size": 0.24
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "valid_to": 1864,
+  "claims": [
+    "c-dome-scaffold",
+    "c-dome-iron-built",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

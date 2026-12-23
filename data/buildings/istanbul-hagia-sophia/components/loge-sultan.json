@@ -1,0 +1,34 @@
+{
+  "id": "loge-sultan",
+  "name": "Sultan's loge",
+  "generator": "hsoph_royal_loge",
+  "params": {
+    "x": 19.0,
+    "y": 9.8,
+    "radius": 3.4,
+    "floor": 3.2,
+    "top": 6.0,
+    "bridge": [
+      22.6,
+      17.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-loge-sultan",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

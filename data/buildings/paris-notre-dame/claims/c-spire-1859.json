@@ -1,0 +1,15 @@
+{
+  "id": "c-spire-1859",
+  "attribute": "spire.height_m",
+  "value": 96,
+  "level": "documented",
+  "valid_from": 1859,
+  "valid_to": 2019,
+  "sources": [
+    "fr_wikipedia"
+  ],
+  "locator": "list of sizes",
+  "method": null,
+  "derived_from": [],
+  "note": "Counted from the ground. The old square lay about 2 m under the nave floor, so the tip is about 94 m over the floor; the photos solved together give 93.5 m, give or take 0.7."
+}

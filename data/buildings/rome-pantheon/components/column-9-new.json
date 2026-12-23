@@ -1,0 +1,42 @@
+{
+  "id": "column-9-new",
+  "name": "Porch column 9 (1666)",
+  "generator": "panth_columns",
+  "params": {
+    "height": 14.07,
+    "radius": 0.74,
+    "top_radius": 0.655,
+    "base": 0.73,
+    "capital": 1.67,
+    "at": [
+      [
+        16.01,
+        42.75,
+        0
+      ]
+    ],
+    "trim": "#d0c9bc"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1666,
+  "valid_to": null,
+  "claims": [
+    "c-columns-east",
+    "c-porch-plan",
+    "c-porch-order",
+    "c-porch-granite",
+    "c-finish-granite",
+    "c-color-granite-pink",
+    "c-color-white-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite-pink"
+  }
+}

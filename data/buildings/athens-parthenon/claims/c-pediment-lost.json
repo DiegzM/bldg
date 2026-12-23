@@ -1,0 +1,19 @@
+{
+  "id": "c-pediment-lost",
+  "attribute": "pediments.lost",
+  "value": "middle of the east group gone from the church era; the middle of the west group fell in 1687-88; most of the rest taken 1801-05; two worn figures stayed in the west until 1977",
+  "level": "inferred",
+  "valid_from": 590,
+  "valid_to": null,
+  "sources": [
+    "wp_elgin",
+    "dooge_1909",
+    "stuart_1751",
+    "robertson_1850s",
+    "ysma_leaflet"
+  ],
+  "locator": null,
+  "method": "put together from the views of 1751 and the 1850s and the histories",
+  "derived_from": [],
+  "note": ""
+}

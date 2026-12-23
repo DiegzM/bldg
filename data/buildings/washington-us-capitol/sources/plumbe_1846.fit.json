@@ -1,0 +1,250 @@
+{
+  "source": "plumbe_1846",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Capitol_photo_1846_plumbe.jpg",
+  "size_px": [
+    700,
+    544
+  ],
+  "points": [
+    {
+      "px": [
+        82.0,
+        250.0
+      ],
+      "at": [
+        18.55,
+        -53.8,
+        21.25
+      ],
+      "what": "south wing, south-east top corner"
+    },
+    {
+      "px": [
+        624.8,
+        251.2
+      ],
+      "at": [
+        18.55,
+        53.8,
+        21.25
+      ],
+      "what": "north wing, north-east top corner"
+    },
+    {
+      "px": [
+        80.0,
+        350.0
+      ],
+      "at": [
+        18.55,
+        -53.8,
+        0.1
+      ],
+      "what": "south wing, south-east foot"
+    },
+    {
+      "px": [
+        352.8,
+        235.2
+      ],
+      "at": [
+        26.85,
+        0.0,
+        24.1
+      ],
+      "what": "apex of the pediment"
+    },
+    {
+      "px": [
+        353.2,
+        142.0
+      ],
+      "at": [
+        0,
+        0,
+        44.4
+      ],
+      "what": "top of the rail on the dome"
+    },
+    {
+      "px": [
+        294.0,
+        272.0
+      ],
+      "at": [
+        26.45,
+        -11.4,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        310.8,
+        272.0
+      ],
+      "at": [
+        26.45,
+        -8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        327.6,
+        272.0
+      ],
+      "at": [
+        26.45,
+        -5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        344.4,
+        272.0
+      ],
+      "at": [
+        26.45,
+        -1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        361.6,
+        272.0
+      ],
+      "at": [
+        26.45,
+        1.7,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        378.4,
+        272.0
+      ],
+      "at": [
+        26.45,
+        5,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        395.6,
+        272.0
+      ],
+      "at": [
+        26.45,
+        8.2,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        412.0,
+        272.0
+      ],
+      "at": [
+        26.45,
+        11.4,
+        16.9
+      ],
+      "what": "cap of a front column"
+    },
+    {
+      "px": [
+        244.8,
+        272.8
+      ],
+      "at": [
+        23.15,
+        -20.9,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        261.2,
+        272.8
+      ],
+      "at": [
+        23.15,
+        -17.7,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        277.6,
+        272.8
+      ],
+      "at": [
+        23.15,
+        -14.4,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        428.0,
+        272.8
+      ],
+      "at": [
+        23.15,
+        14.4,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        444.4,
+        272.8
+      ],
+      "at": [
+        23.15,
+        17.7,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        460.8,
+        272.8
+      ],
+      "at": [
+        23.15,
+        20.9,
+        16.9
+      ],
+      "what": "cap of a side column"
+    },
+    {
+      "px": [
+        477.2,
+        272.8
+      ],
+      "at": [
+        23.15,
+        24.2,
+        16.9
+      ],
+      "what": "cap of a side column"
+    }
+  ]
+}

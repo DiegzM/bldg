@@ -1,0 +1,18 @@
+{
+  "id": "c-attic-roman",
+  "attribute": "attic.roman",
+  "value": "fourteen windows, one over each recess and shrine except above the door and the apse, 1.9 wide and 3.1 high from 15.25 above the floor, each in a molded frame; between two windows four thin pilasters 0.40 wide, at 3.9 and 8.7 degrees from each window, from 15.1 to 20.2; colored marble panels between",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": 1753,
+  "sources": [
+    "desgodetz_cross",
+    "desgodetz_long",
+    "fpir_cross",
+    "fpir_order"
+  ],
+  "locator": "plates VI and VII of 1682; plates XI and XII of 1790",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

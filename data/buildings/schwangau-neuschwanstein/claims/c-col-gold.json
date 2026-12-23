@@ -1,0 +1,16 @@
+{
+  "id": "c-col-gold",
+  "attribute": "color.gilding",
+  "value": "#c9a24a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "throne_loc",
+    "singers_loc"
+  ],
+  "locator": null,
+  "method": "Read off the hand-colored print; the tones are those of the printer.",
+  "derived_from": [],
+  "note": ""
+}

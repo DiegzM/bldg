@@ -1,0 +1,25 @@
+{
+  "id": "fl_nave_2010",
+  "url": "https://www.flickr.com/photos/dougsanto/8618399701/",
+  "title": "Flickr 2010: the nave",
+  "kind": "photo",
+  "note": "Nave before the tabernacle came back behind the altar.",
+  "date": "2010-01-12",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Doug Santo",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "b2e478d75fac7482ee2a3d101fb5b2316b07f5593f61c097f0b4b8cee4801931",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149182,
+    "heading_deg": 270,
+    "shows": "inside, nave looking west",
+    "approximate": true
+  }
+}

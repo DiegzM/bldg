@@ -1,0 +1,34 @@
+{
+  "id": "sign_name_south",
+  "name": "LATINOAMERICANA on the south",
+  "generator": "roof_sign",
+  "params": {
+    "runs": [
+      [
+        [
+          6.64,
+          6.5
+        ],
+        [
+          27.64,
+          6.5
+        ]
+      ]
+    ],
+    "text": "LATINOAMERICANA",
+    "z0": 119.98,
+    "z1": 122.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1968,
+  "valid_to": 2016,
+  "claims": [
+    "c-sign-name",
+    "c-sign-year",
+    "c-sign-south"
+  ]
+}

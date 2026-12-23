@@ -1,0 +1,42 @@
+{
+  "id": "old-south-roof-1",
+  "name": "First roof of the south (old House) wing, low and hidden behind the parapet",
+  "generator": "uscap_roof",
+  "params": {
+    "rings": [
+      [
+        -18.25,
+        -52.9,
+        17.85,
+        -24.45,
+        19.049999999999997
+      ],
+      [
+        -9.25,
+        -44.0,
+        8.850000000000001,
+        -33.45,
+        21.5
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1807,
+  "valid_to": 1814,
+  "claims": [
+    "c-roofs-1800",
+    "c-south-wing-1807",
+    "c-finish-roof",
+    "c-color-roof-dark"
+  ],
+  "finish": {
+    "claim": "c-finish-roof"
+  },
+  "color": {
+    "claim": "c-color-roof-dark"
+  }
+}

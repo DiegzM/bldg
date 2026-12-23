@@ -1,0 +1,17 @@
+{
+  "id": "c-heights",
+  "attribute": "interior.heights",
+  "value": "arcade arches 10.4 m, gallery floor 11.2 m, high windows from 20.4 m, main vault 33.4 m",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "mono_apse_section",
+    "mono_long",
+    "friends_layout"
+  ],
+  "locator": null,
+  "method": "plate 44 gives 34 ft 1 in, 62 ft 1 in and 104 ft in old feet (0.3248 m); the rest scaled between them; a modern list gives 33 m for the vault",
+  "derived_from": [],
+  "note": ""
+}

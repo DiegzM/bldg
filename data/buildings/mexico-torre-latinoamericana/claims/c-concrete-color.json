@@ -1,0 +1,15 @@
+{
+  "id": "c-concrete-color",
+  "attribute": "concrete.color",
+  "value": "#a9a69f",
+  "level": "inferred",
+  "valid_from": 1949,
+  "valid_to": null,
+  "sources": [
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

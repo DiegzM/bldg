@@ -1,0 +1,120 @@
+{
+  "id": "side-offices-plinth-s",
+  "name": "Office wing wall: plinth, south",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      -0.72
+    ],
+    "b": [
+      48.1,
+      -0.72
+    ],
+    "z0": -3.55,
+    "z1": 0.945,
+    "t": 0.73,
+    "openings": [
+      {
+        "at": 2.25,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 6.61,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 10.97,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 15.33,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 19.69,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 24.05,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 28.41,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 32.77,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 37.13,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 41.49,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      },
+      {
+        "at": 45.85,
+        "w": 1.7,
+        "sill": -1.7,
+        "head": -0.4,
+        "top": "flat"
+      }
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sides",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

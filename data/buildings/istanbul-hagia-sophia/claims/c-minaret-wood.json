@@ -1,0 +1,15 @@
+{
+  "id": "c-minaret-wood",
+  "attribute": "minaret.first",
+  "value": "a small wooden minaret over the south-west stair turret, before 1481",
+  "valid_from": 1453,
+  "valid_to": 1577,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": "sections Mosque and Minarets",
+  "method": null,
+  "derived_from": [],
+  "note": "Its look is not known. The year it went is guessed."
+}

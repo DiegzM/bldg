@@ -1,0 +1,16 @@
+{
+  "id": "c-halo",
+  "attribute": "buddha.halo",
+  "value": "first halo 771; the present gilded wooden one, with small seated figures, belongs to the 1709 hall",
+  "valid_from": 771,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wiki_buddha",
+    "front_2011"
+  ],
+  "locator": null,
+  "method": "the first date is in the text; the present halo is taken as made for the present hall",
+  "derived_from": [],
+  "note": ""
+}

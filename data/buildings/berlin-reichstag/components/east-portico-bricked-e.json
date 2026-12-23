@@ -1,0 +1,109 @@
+{
+ "id": "east-portico-bricked-e",
+ "name": "Carriage portico windows, bricked up, upper windows",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -14.9,
+     -48.1
+    ],
+    "b": [
+     14.9,
+     -48.1
+    ],
+    "openings": [
+     {
+      "at": 5.03,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 6.78,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 8.53,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 13.15,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 14.9,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 16.65,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 21.27,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 23.02,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     },
+     {
+      "at": 24.77,
+      "w": 1.15,
+      "sill": 18.93,
+      "head": 21.66,
+      "top": "flat"
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-east-front",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

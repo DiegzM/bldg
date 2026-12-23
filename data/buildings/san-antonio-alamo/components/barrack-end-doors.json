@@ -1,0 +1,68 @@
+{
+  "id": "barrack-end-doors",
+  "name": "Doors and shutters of the south end",
+  "generator": "ala_sashes",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          10.58,
+          0
+        ],
+        "t": 0.6,
+        "openings": [
+          {
+            "at": 7.01,
+            "w": 0.95,
+            "sill": 3.3,
+            "head": 5.35,
+            "fill": "planks",
+            "set": 0.12
+          },
+          {
+            "at": 2.9,
+            "w": 1.05,
+            "sill": 4.15,
+            "head": 5.75,
+            "fill": "glass",
+            "set": 0.15
+          },
+          {
+            "at": 7.7,
+            "w": 1.2,
+            "sill": 0.02,
+            "head": 2.4,
+            "fill": "planks",
+            "set": 0.3
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-army-barrack-end",
+    "c-convento-army",
+    "c-convento-army-size",
+    "finish-wood",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

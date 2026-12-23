@@ -1,0 +1,17 @@
+{
+  "id": "c-arch-rings",
+  "attribute": "rotunda.arch_rings",
+  "value": "white marble molded ring about 0.75 wide round the arch of the apse and 0.7 round the arch of the entrance, on the face of the attic",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "mosaic_2012",
+    "inside_north_2013",
+    "inside_south_2008"
+  ],
+  "locator": null,
+  "method": "width read against the arch, 9.3 wide",
+  "derived_from": [],
+  "note": ""
+}

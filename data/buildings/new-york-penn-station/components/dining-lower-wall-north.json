@@ -1,0 +1,40 @@
+{
+  "id": "dining-lower-wall-north",
+  "name": "Wall of the dining range, north",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        146.6,
+        72.0,
+        -14.5,
+        147.58,
+        111.4,
+        5.49
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-dining",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  },
+  "note": ""
+}

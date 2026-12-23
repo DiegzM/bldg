@@ -1,0 +1,39 @@
+{
+  "id": "drive-ceiling-east-south",
+  "name": "Drive ceiling, south",
+  "generator": "pnyc_beams",
+  "params": {
+    "x0": 149.05,
+    "y0": 1.32,
+    "x1": 217.95,
+    "y1": 15.03,
+    "z": 12.9,
+    "nx": 15,
+    "ny": 3,
+    "wide": 1.0,
+    "drop": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-drives",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

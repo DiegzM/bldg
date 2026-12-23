@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-stage2-today",
+  "attribute": "finish.stage 2 walls today",
+  "value": "stucco",
+  "valid_from": 1522,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "stage2_middle_2015",
+    "chacmool_2015"
+  ],
+  "locator": "",
+  "method": "The leaning wall blocks and floors of Stage II keep a smooth gray-tan plaster.",
+  "derived_from": [],
+  "note": ""
+}

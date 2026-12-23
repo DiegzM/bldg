@@ -1,0 +1,37 @@
+{
+  "id": "dome-temporary-roof",
+  "name": "Temporary wooden roof over the Rotunda",
+  "generator": "uscap_shell",
+  "params": {
+    "line": [
+      [
+        15.2,
+        25.92
+      ],
+      [
+        3.0,
+        30.0
+      ]
+    ],
+    "n": 36
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1856,
+  "valid_to": 1864,
+  "claims": [
+    "c-temporary-roof",
+    "c-dome-iron-built",
+    "c-finish-wood",
+    "c-color-wood"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

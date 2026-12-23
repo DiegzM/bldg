@@ -1,0 +1,70 @@
+{
+  "id": "edge_14",
+  "name": "Parapet of the fourteenth-floor terrace",
+  "generator": "terrace_edge",
+  "params": {
+    "runs": [
+      [
+        [
+          3.5,
+          3.9
+        ],
+        [
+          30.1,
+          3.9
+        ]
+      ],
+      [
+        [
+          30.1,
+          3.9
+        ],
+        [
+          30.1,
+          30.0
+        ]
+      ],
+      [
+        [
+          30.1,
+          30.0
+        ],
+        [
+          3.5,
+          30.0
+        ]
+      ],
+      [
+        [
+          3.5,
+          30.0
+        ],
+        [
+          3.5,
+          3.9
+        ]
+      ]
+    ],
+    "z": 42.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-front-bands",
+    "c-terraces",
+    "c-front-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

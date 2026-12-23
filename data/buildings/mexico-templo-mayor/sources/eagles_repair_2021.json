@@ -1,0 +1,25 @@
+{
+  "id": "eagles_repair_2021",
+  "url": "https://commons.wikimedia.org/wiki/File:Reparaci%C3%B3n_y_restauraci%C3%B3n_de_la_zona_arqueol%C3%B3gica_del_Templo_Mayor_01.jpg",
+  "title": "House of the Eagles in December 2021: roof work",
+  "kind": "photo",
+  "note": "New dark red beams and scaffolds over the ruin; walls boxed in wood; the street kerb beside it.",
+  "date": "2021-12-28",
+  "date_basis": "EXIF on the page",
+  "author": "Luis Alvaz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "882e0cd8b964771954c882f6f63d5b051379bb57940c94c2eaa6b68207266857",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43565,
+    "lon": -99.1314,
+    "heading_deg": 190,
+    "shows": "House of the Eagles from Justo Sierra street",
+    "approximate": true
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "front-shop-wall-north",
+  "name": "Wall behind the colonnade, north",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      29.9,
+      0
+    ],
+    "z0": -3.55,
+    "z1": 11.545,
+    "t": 1.0,
+    "openings": [
+      {
+        "at": 1.55,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 4.9,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 8.25,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 11.6,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 14.95,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 18.3,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 21.65,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 25.0,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 28.35,
+        "w": 2.2,
+        "sill": 0.95,
+        "head": 7.9,
+        "top": "flat",
+        "panes": [
+          2,
+          4
+        ],
+        "foot": true
+      },
+      {
+        "at": 1.55,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 4.9,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 8.25,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 11.6,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 14.95,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 18.3,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 21.65,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 25.0,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      },
+      {
+        "at": 28.35,
+        "w": 1.5,
+        "sill": 9.2,
+        "head": 10.95,
+        "top": "flat",
+        "panes": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "position": [
+    229.6,
+    79.3,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

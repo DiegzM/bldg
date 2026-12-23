@@ -1,0 +1,16 @@
+{
+  "id": "c-dig-1978",
+  "attribute": "dig of 1978",
+  "value": "pyramid uncovered from 1978 to 1982",
+  "valid_from": 1978,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "inah_2023_84"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Begun after the Coyolxauhqui stone was met on 21 February 1978. The block of houses over it was pulled down. Drawn as open from 1978; work took four years."
+}

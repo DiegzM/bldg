@@ -1,0 +1,40 @@
+{
+  "id": "house-arcade",
+  "name": "Padres' house cloister",
+  "generator": "arcade",
+  "params": {
+    "piers": [
+      0.0,
+      3.6,
+      7.46,
+      10.9,
+      14.62
+    ],
+    "spring": 2.2,
+    "crown": 3.6,
+    "top": 4.6,
+    "size": 0.58,
+    "roof": 2.2,
+    "roof_rise": 0.35
+  },
+  "position": [
+    -26.368,
+    51.105,
+    0
+  ],
+  "valid_from": 1802,
+  "valid_to": null,
+  "rotation_deg": -92.4,
+  "finish": {
+    "claim": "c-finish-arcade"
+  },
+  "color": {
+    "claim": "c-color-arcade"
+  },
+  "claims": [
+    "c-arcades",
+    "c-arcade-size",
+    "c-finish-arcade",
+    "c-color-arcade"
+  ]
+}

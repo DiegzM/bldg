@@ -1,0 +1,62 @@
+{
+  "id": "corner-side-panels-north",
+  "name": "Corner pavilion, north panels",
+  "generator": "pnyc_panels",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          18.3,
+          0
+        ],
+        "items": [
+          [
+            13.8,
+            16.8,
+            8.2,
+            10.6
+          ],
+          [
+            9.8,
+            12.8,
+            8.2,
+            10.6
+          ],
+          [
+            5.8,
+            8.8,
+            8.2,
+            10.6
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    236.3,
+    127.6,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-front-plan",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

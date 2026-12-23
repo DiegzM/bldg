@@ -1,0 +1,15 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.floor",
+  "value": "#c9c2b4",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": "Pale stone.",
+  "derived_from": [],
+  "note": ""
+}

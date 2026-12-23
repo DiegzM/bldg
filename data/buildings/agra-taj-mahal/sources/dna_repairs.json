@@ -1,0 +1,14 @@
+{
+  "id": "dna_repairs",
+  "url": "https://www.dnaindia.com/technology/report-taj-mahal-s-history-of-repair-and-restoration-1107916",
+  "title": "DNA: history of repair and restoration",
+  "kind": "text",
+  "note": "1652 letter of Aurangzeb, first Taj committee under Minto, Curzon, work of the ASI",
+  "publisher": "DNA India",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "2b409c29b3453f522ad3c050000f313b50cf7c2e0a4829131045697dd71895fb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

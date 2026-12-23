@@ -1,0 +1,16 @@
+{
+  "id": "c-rails",
+  "attribute": "terraces.rails",
+  "value": "low metal railings on the parapets",
+  "level": "inferred",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_orbit_2024",
+    "commons_east_aerial_2016"
+  ],
+  "locator": null,
+  "method": "present in 2016-2024, taken as original",
+  "derived_from": [],
+  "note": ""
+}

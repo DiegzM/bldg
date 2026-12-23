@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-porch",
+  "attribute": "porch.finish",
+  "value": "scored-stucco",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "commons_front_2008"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

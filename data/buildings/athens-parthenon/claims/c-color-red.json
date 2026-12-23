@@ -1,0 +1,15 @@
+{
+  "id": "c-color-red",
+  "attribute": "color.paint_red",
+  "value": "#9c3b2e",
+  "level": "guessed",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "penrose_1888"
+  ],
+  "locator": "plates 22-23",
+  "method": "red as on Penrose's colour plates",
+  "derived_from": [],
+  "note": ""
+}

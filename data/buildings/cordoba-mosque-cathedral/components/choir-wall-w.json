@@ -1,0 +1,92 @@
+{
+  "id": "choir-wall-w",
+  "name": "Choir, west front",
+  "generator": "mqc_wall",
+  "params": {
+    "inner": "#e9e2d2",
+    "a": [
+      -4.52,
+      -40.01
+    ],
+    "b": [
+      -4.52,
+      -57.99
+    ],
+    "z0": -0.5,
+    "z1": 26.5,
+    "t": 1.5,
+    "peak": [
+      9.0,
+      33.35
+    ],
+    "openings": [
+      {
+        "at": 9.0,
+        "w": 5.0,
+        "sill": -0.4,
+        "head": 7.4,
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 3.6,
+        "w": 1.6,
+        "sill": -0.1,
+        "head": 3.4,
+        "shape": "flat",
+        "kind": "door"
+      },
+      {
+        "at": 14.4,
+        "w": 1.6,
+        "sill": -0.1,
+        "head": 3.4,
+        "shape": "flat",
+        "kind": "door"
+      },
+      {
+        "at": 9.0,
+        "w": 3.0,
+        "sill": 17.6,
+        "head": 23.5,
+        "kind": "window",
+        "n": 10,
+        "bars": 4
+      },
+      {
+        "at": 9.0,
+        "w": 1.0,
+        "sill": 30.4,
+        "head": 31.8,
+        "kind": "blind"
+      }
+    ],
+    "bands": [
+      {
+        "z": 25.9,
+        "h": 0.58,
+        "out": 0.3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-dig-1874",
+  "attribute": "digging.1874",
+  "value": "the east half of the arena was dug out in 1874 and 1875; the west half stayed covered with earth until 1938",
+  "level": "inferred",
+  "valid_from": 1874,
+  "valid_to": 1938,
+  "sources": [
+    "tcn_modern",
+    "alinari_5821",
+    "alinari_5820",
+    "alinari_5822"
+  ],
+  "locator": null,
+  "method": "The text says about half; the photos show the pit on the east side, with a curved trench on the north edge.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-years-gatehouse",
+  "attribute": "gatehouse.built",
+  "value": "1869 to 1873, topping-out on 11 June 1872",
+  "valid_from": 1872,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_history",
+    "dewiki"
+  ],
+  "locator": "Building history",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

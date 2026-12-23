@@ -1,0 +1,52 @@
+{
+ "id": "main-base-west",
+ "name": "Water table, west",
+ "generator": "ihall_plinth",
+ "params": {
+  "a": [
+   0,
+   13.564
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "z0": 0,
+  "z1": 1.4,
+  "out": 0.06,
+  "t": 0.09,
+  "gaps": [
+   [
+    5.484,
+    8.064
+   ],
+   [
+    10.604000000000001,
+    11.824
+   ]
+  ],
+  "cap": [
+   0.09,
+   0.004
+  ],
+  "stone": "wall"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-rear-trim",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

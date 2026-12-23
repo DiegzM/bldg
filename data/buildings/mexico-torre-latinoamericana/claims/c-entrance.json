@@ -1,0 +1,16 @@
+{
+  "id": "c-entrance",
+  "attribute": "entrance.form",
+  "value": "recessed glass doors under a tall window, in the notch on the avenue",
+  "level": "documented",
+  "valid_from": 1956,
+  "valid_to": null,
+  "sources": [
+    "commons_entrance_2015",
+    "paper_1956"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The lettering of the building name over the doors is a plain stand-in"
+}

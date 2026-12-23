@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-stencil",
+  "attribute": "paintings.finish",
+  "value": "stencil",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "commons_mural_2008",
+    "hall_vaults_2025"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

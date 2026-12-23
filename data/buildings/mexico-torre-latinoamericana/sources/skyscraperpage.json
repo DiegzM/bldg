@@ -1,0 +1,14 @@
+{
+  "id": "skyscraperpage",
+  "url": "https://skyscraperpage.com/b1115",
+  "title": "SkyscraperPage: Torre Latinoamericana",
+  "kind": "record",
+  "note": "Heights and floor counts.",
+  "archive_url": null,
+  "sha256": "862121990846d447c1159c121e7aa948bdc9e1c2a2f99c9d641574983c17039f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0
+}

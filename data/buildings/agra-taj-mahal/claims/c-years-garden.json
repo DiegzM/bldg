@@ -1,0 +1,16 @@
+{
+  "id": "c-years-garden",
+  "attribute": "garden laid out",
+  "value": "by 1643",
+  "valid_from": 1643,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table",
+    "hodgson_1843"
+  ],
+  "locator": "construction section",
+  "method": null,
+  "derived_from": [],
+  "note": "in the description made at the twelfth urs"
+}

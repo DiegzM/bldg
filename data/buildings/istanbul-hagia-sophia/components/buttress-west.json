@@ -1,0 +1,32 @@
+{
+  "id": "buttress-west",
+  "name": "Flying buttresses on the west",
+  "generator": "hsoph_flyers",
+  "params": {
+    "at": [
+      -11.0,
+      -3.7,
+      3.7,
+      11.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1230,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-buttress-west",
+    "c-buttress-places",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "s7-platform",
+  "name": "Stage VII, the low platform",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "outline": [
+          [
+            -53.3,
+            -39.8
+          ],
+          [
+            31.2,
+            -39.8
+          ],
+          [
+            31.2,
+            37.4
+          ],
+          [
+            -53.3,
+            37.4
+          ],
+          [
+            -53.3,
+            21.7
+          ],
+          [
+            -50.6,
+            21.7
+          ],
+          [
+            -50.6,
+            -23.1
+          ],
+          [
+            -53.3,
+            -23.1
+          ]
+        ],
+        "z0": -1.2,
+        "z1": 2.3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1502,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage7-date",
+    "c-plan-7",
+    "c-recon-vi-vii",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-steeple-1828",
+  "attribute": "steeple.strickland",
+  "value": "wooden steeple by William Strickland, 1828",
+  "valid_from": 1828,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_01"
+  ],
+  "locator": "paragraph 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

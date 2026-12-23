@@ -1,0 +1,48 @@
+{
+  "id": "socal_sw_2024",
+  "url": "https://socallandmarks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/StA03.jpg",
+  "title": "SoCal Landmarks 2024: drone view from the south-west",
+  "kind": "photo",
+  "note": "Best single view of the apse, the low rooms round it, the south chapels and the walled yard. From the page socallandmarks.com/index.php/2024/11/10/st-andrew-church/.",
+  "date": "2024",
+  "date_basis": "copyright line on the picture; page posted 10 Nov 2024",
+  "author": "John Bare",
+  "publisher": "SoCal Landmarks",
+  "archive_url": null,
+  "sha256": "43bfa104aeda38081722ef4d675d04d8bc73b1d4167be1f166aac8a0447e7e79",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150088,
+    "lon": -118.150028,
+    "heading_deg": 45,
+    "shows": "apse, south side, tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -26.584,
+        -54.868,
+        28.105
+      ],
+      "look": [
+        18.141,
+        6.068,
+        28.105
+      ],
+      "fov": 50.566,
+      "shift": [
+        0.0,
+        -0.1538
+      ],
+      "size_px": [
+        1200,
+        967
+      ],
+      "residual_px": 3.7,
+      "quality": "good"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c-ceiling-3",
+  "attribute": "ceiling",
+  "value": "flat lattice ceilings of red bars with white fields between, high over the Buddha, lower over the aisles",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "buddha_front_2023",
+    "buddha_side_1935"
+  ],
+  "locator": null,
+  "method": "seen in the photos; the height of about 30 m is judged from the upper eaves and the halo",
+  "derived_from": [
+    "c-levels-3"
+  ],
+  "note": ""
+}

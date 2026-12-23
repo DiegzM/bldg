@@ -1,0 +1,42 @@
+{
+ "id": "side-eagles-n",
+ "name": "Eagles on the pylons, north",
+ "generator": "brt_birds",
+ "params": {
+  "items": [
+   [
+    19.22,
+    -0.4,
+    34.13,
+    2.5,
+    0
+   ],
+   [
+    33.98,
+    -0.4,
+    34.13,
+    2.5,
+    0
+   ]
+  ]
+ },
+ "position": [
+  -64.9,
+  26.6,
+  0.0
+ ],
+ "rotation_deg": 270,
+ "valid_from": 1894,
+ "valid_to": 1945,
+ "claims": [
+  "c-eagles",
+  "c-opened-1894",
+  "c-battle-1945",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "Figures are plain stand-ins: size and place are right, likeness is not claimed."
+}

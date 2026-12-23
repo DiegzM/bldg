@@ -1,0 +1,44 @@
+{
+  "id": "alinari_5819",
+  "url": "https://commons.wikimedia.org/wiki/File:Colis%C3%A9e_ou_Amphith%C3%A9%C3%A2tre_Flavien_-_1_-_(It.I.A.a.98)_-_(It.I.A.a.98).jpg",
+  "title": "Alinari 5819: north-west side",
+  "kind": "photo",
+  "note": "Outer wall and Valadier end.",
+  "date": "1870/1890",
+  "date_basis": "plate number and the state of the square",
+  "author": "Fratelli Alinari",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f9e0f21dfda3cfa5b5ddd0b14da7e2bd8a45a24045f36349497fe0e9262559e0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8911,
+    "lon": 12.4901,
+    "heading_deg": 125,
+    "shows": "north-west side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -173.974,
+        41.885,
+        8.916
+      ],
+      "look": [
+        -83.797,
+        22.166,
+        20.203
+      ],
+      "fov": 49.901,
+      "size_px": [
+        1280,
+        1011
+      ],
+      "residual_px": 3.2,
+      "quality": "rough"
+    }
+  }
+}

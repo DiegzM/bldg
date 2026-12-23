@@ -1,0 +1,17 @@
+{
+  "id": "c-wrapped-1995",
+  "attribute": "wrapping",
+  "value": "the whole building wrapped in silver fabric with blue ropes, 24 June to 7 July 1995",
+  "valid_from": 1995,
+  "valid_to": 1996,
+  "level": "documented",
+  "sources": [
+    "wiki_de",
+    "wrap_roof_1995",
+    "bt_exhibition"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "It stood for two weeks only. The model counts in whole years, so it is shown for 1995."
+}

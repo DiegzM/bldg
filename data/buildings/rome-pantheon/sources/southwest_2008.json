@@ -1,0 +1,25 @@
+{
+  "id": "southwest_2008",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_SW.jpg",
+  "title": "South-west side, 2008",
+  "kind": "photo",
+  "note": "Drum and the end wall of the rear rooms from the south-west.",
+  "date": "2008-04-21",
+  "date_basis": "date on the page",
+  "author": "Wknight94",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "930c2f2025f02e65d33d349825cee92786e637129f7ba48006f876c0996caa86",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8983,
+    "lon": 12.4764,
+    "heading_deg": 40,
+    "shows": "south-west side",
+    "approximate": true
+  }
+}

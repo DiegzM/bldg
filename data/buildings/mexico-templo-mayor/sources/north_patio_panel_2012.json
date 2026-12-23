@@ -1,0 +1,25 @@
+{
+  "id": "north_patio_panel_2012",
+  "url": "https://commons.wikimedia.org/wiki/File:North_Patio,_Aztec_Great_Temple_(9779327096).jpg",
+  "title": "Site panel: the north patio",
+  "kind": "photo",
+  "note": "Structures A, B and C stood by about 1500 (Stage VI); A has two stairs; the inner rooms of the House of the Eagles date from 1481 to 1486.",
+  "date": "2012-07-05",
+  "date_basis": "EXIF on the page",
+  "author": "Gary Todd",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "66ae169104c35da09dbad3fffff53429c2d2f514c140b0199f00189fa47a4c7a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4353,
+    "lon": -99.1316,
+    "heading_deg": 60,
+    "shows": "panel with a drawing of the north patio",
+    "approximate": true
+  }
+}

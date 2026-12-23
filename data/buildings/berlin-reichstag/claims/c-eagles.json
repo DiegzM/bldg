@@ -1,0 +1,17 @@
+{
+  "id": "c-eagles",
+  "attribute": "sculpture.eagles",
+  "value": "an eagle with open wings on each of the two blocks beside the north and south pediments",
+  "valid_from": 1894,
+  "valid_to": 1945,
+  "level": "documented",
+  "sources": [
+    "academy_se_1895",
+    "kick_southeast",
+    "pragher_1936"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

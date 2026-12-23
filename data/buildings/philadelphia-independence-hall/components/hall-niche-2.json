@@ -1,0 +1,39 @@
+{
+ "id": "hall-niche-2",
+ "name": "Framed panel in the blind arch, 2",
+ "generator": "ihall_doorcase",
+ "params": {
+  "a": [
+   19.2,
+   12.94
+  ],
+  "b": [
+   19.2,
+   0.62
+  ],
+  "at": 9.15,
+  "w": 0.86,
+  "z0": 2.05,
+  "h": 2.2,
+  "out": 0.16,
+  "pilaster": 0.13,
+  "entab": 0.27,
+  "pediment": 0.4,
+  "arch": true,
+  "cone": 0.25
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

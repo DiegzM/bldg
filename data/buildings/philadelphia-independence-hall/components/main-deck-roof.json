@@ -1,0 +1,35 @@
+{
+ "id": "main-deck-roof",
+ "name": "Copper deck roof",
+ "generator": "ihall_roof",
+ "params": {
+  "x0": 1.0,
+  "x1": 31.576,
+  "y0": 3.95,
+  "y1": 9.61,
+  "eave": 15.16,
+  "deck": 15.84,
+  "y2": 6.78,
+  "y3": 6.78,
+  "over": 0.02,
+  "thick": 0.1,
+  "ends": [
+   -0.015,
+   -0.015
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-main-roof",
+  "finish-deck"
+ ],
+ "finish": {
+  "claim": "finish-deck"
+ }
+}

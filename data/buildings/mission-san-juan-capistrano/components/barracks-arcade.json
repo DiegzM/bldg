@@ -1,0 +1,44 @@
+{
+  "id": "barracks-arcade",
+  "name": "Barracks corridor",
+  "generator": "arcade",
+  "params": {
+    "piers": [
+      0.3,
+      4.05,
+      7.8,
+      11.55,
+      15.3,
+      19.05,
+      22.8,
+      26.55,
+      30.3
+    ],
+    "spring": 2.5,
+    "crown": 3.6,
+    "top": 4.3,
+    "size": 0.6,
+    "roof": 2.05,
+    "roof_rise": 0.2
+  },
+  "position": [
+    -63.818,
+    15.852,
+    0
+  ],
+  "valid_from": 1802,
+  "valid_to": 1885,
+  "rotation_deg": 96.7,
+  "finish": {
+    "claim": "c-finish-arcade"
+  },
+  "color": {
+    "claim": "c-color-arcade"
+  },
+  "claims": [
+    "c-barracks-corridor",
+    "c-arcade-size",
+    "c-finish-arcade",
+    "c-color-arcade"
+  ]
+}

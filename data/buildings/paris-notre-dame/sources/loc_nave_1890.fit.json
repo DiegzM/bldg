@@ -1,0 +1,84 @@
+{
+  "source": "loc_nave_1890",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/05100/05187v.jpg",
+  "size_px": [
+    770,
+    1024
+  ],
+  "points": [
+    {
+      "px": [
+        72.0,
+        393.0
+      ],
+      "at": [
+        38.95,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 4"
+    },
+    {
+      "px": [
+        138.0,
+        442.0
+      ],
+      "at": [
+        44.65,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 5"
+    },
+    {
+      "px": [
+        187.0,
+        474.0
+      ],
+      "at": [
+        50.25,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 6"
+    },
+    {
+      "px": [
+        217.0,
+        495.0
+      ],
+      "at": [
+        55.95,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 7"
+    },
+    {
+      "px": [
+        386.0,
+        357.0
+      ],
+      "at": [
+        116.4,
+        0.0,
+        28.4
+      ],
+      "what": "apse eye"
+    },
+    {
+      "px": [
+        386.0,
+        431.0
+      ],
+      "at": [
+        116.4,
+        0.0,
+        21.0
+      ],
+      "what": "apse sill"
+    }
+  ],
+  "note": "Pairs at the sizes the model uses; the free answer is in solves/.",
+  "level": true
+}

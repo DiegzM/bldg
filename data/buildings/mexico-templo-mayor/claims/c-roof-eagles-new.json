@@ -1,0 +1,15 @@
+{
+  "id": "c-roof-eagles-new",
+  "attribute": "site today.new roof of the House of the Eagles",
+  "value": "after the hail of 28 April 2021, new in 2022",
+  "valid_from": 2022,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "inah_2022_581"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "The ruin stood under rescue covers in 2021 and 2022; drawn without a roof in those months."
+}

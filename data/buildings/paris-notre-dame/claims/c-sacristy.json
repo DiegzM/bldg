@@ -1,0 +1,19 @@
+{
+  "id": "c-sacristy",
+  "attribute": "sacristy.form",
+  "value": "tall hall with a hipped roof, one large gabled window on each free side and corner pinnacles, lower side blocks with low hipped roofs behind balustrades, joined to the choir by two wings, built 1845 to 1850",
+  "level": "inferred",
+  "valid_from": 1850,
+  "valid_to": null,
+  "sources": [
+    "mono_sacristy",
+    "osm_outline",
+    "aerial_1955_sw",
+    "aerial_1955_se",
+    "quinet_1855"
+  ],
+  "locator": null,
+  "method": "outline from the map and plate 80; roofs and windows from the aerials of 1955; heights estimated against the choir chapels on the same photos",
+  "derived_from": [],
+  "note": ""
+}

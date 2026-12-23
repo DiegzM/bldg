@@ -1,0 +1,57 @@
+{
+  "id": "senate-east-return-n",
+  "name": "Side of the east portico basement of the Senate extension",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      3.549999999999996,
+      21.4
+    ],
+    "b": [
+      0.05,
+      21.4
+    ],
+    "z0": 0,
+    "z1": 6.04,
+    "t": 0.9,
+    "openings": [
+      {
+        "at": 1.75,
+        "w": 1.7,
+        "sill": 0.02,
+        "head": 4.6,
+        "top": "seg",
+        "rise": 0.4
+      }
+    ],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      5.65,
+      0.38,
+      0.12
+    ],
+    "back": true
+  },
+  "position": [
+    36.6,
+    88.7,
+    0
+  ],
+  "valid_from": 1859,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

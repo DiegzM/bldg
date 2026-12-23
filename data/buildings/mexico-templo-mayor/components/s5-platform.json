@@ -1,0 +1,43 @@
+{
+  "id": "s5-platform",
+  "name": "Stage V, the low platform",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -42.5,
+        -34.1,
+        25.5,
+        33.4
+      ],
+      "z0": -2.4,
+      "foot": 1.2,
+      "tiers": [
+        {
+          "h": 1.0,
+          "lean": 0.2
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1481,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage5-date",
+    "c-plan-5",
+    "c-heights",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

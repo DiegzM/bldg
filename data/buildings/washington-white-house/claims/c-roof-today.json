@@ -1,0 +1,17 @@
+{
+  "id": "c-roof-today",
+  "attribute": "roof.today",
+  "value": "third floor set back behind the balustrade under a low hipped roof, eaves about 18.8 m, top 20.70 m; eight chimneys in two rows and four at the ends",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_site",
+    "habs_north_east_half",
+    "habs_west_north"
+  ],
+  "locator": "roof plan and elevations",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

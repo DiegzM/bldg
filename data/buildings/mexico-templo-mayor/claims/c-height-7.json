@@ -1,0 +1,17 @@
+{
+  "id": "c-height-7",
+  "attribute": "stage 7.height",
+  "value": "pyramid 26.8 m on a 2.3 m platform, summit 29.1 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "monte_sagrado"
+  ],
+  "locator": "",
+  "method": "Scaled off fig. 77. The engineers put the last summit at 30.8 m above the same floor, 1.7 m more.",
+  "derived_from": [
+    "c-recon-vi-vii"
+  ],
+  "note": ""
+}

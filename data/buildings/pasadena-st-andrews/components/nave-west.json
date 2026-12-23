@@ -1,0 +1,83 @@
+{
+  "id": "nave-west",
+  "name": "West gable with the arch to the apse",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          15.5
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "t": 0.7,
+        "top": [
+          [
+            0,
+            19.46
+          ],
+          [
+            7.75,
+            22.6
+          ],
+          [
+            15.5,
+            19.46
+          ]
+        ],
+        "z0": 0,
+        "openings": [
+          {
+            "at": 7.75,
+            "w": 11.0,
+            "sill": 0,
+            "head": 17.2,
+            "fill": "open"
+          },
+          {
+            "at": 7.75,
+            "w": 1.15,
+            "sill": 19.72,
+            "head": 20.87,
+            "top": "full",
+            "fill": "lattice",
+            "grid": [
+              4,
+              4
+            ],
+            "frame": [
+              0.13,
+              0.08
+            ],
+            "set": 0.2
+          }
+        ]
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-nave-size",
+    "c-apse-size",
+    "c-west-gable",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

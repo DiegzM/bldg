@@ -1,0 +1,49 @@
+{
+  "id": "gallery-roof-n",
+  "name": "Lead over the north gallery",
+  "generator": "hsoph_tower",
+  "params": {
+    "x0": -11.15,
+    "x1": 11.15,
+    "profile": [
+      [
+        17.95,
+        26.6
+      ],
+      [
+        32.0,
+        24.1
+      ],
+      [
+        36.35,
+        21.45
+      ]
+    ],
+    "z0": 21.4,
+    "part": "lead",
+    "mirror": [
+      1,
+      1
+    ],
+    "over": 0.0,
+    "cap": 0.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

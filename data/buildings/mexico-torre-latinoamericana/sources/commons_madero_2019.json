@@ -1,0 +1,25 @@
+{
+  "id": "commons_madero_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:Torre_Latinoamericana_desde_Calle_Madero,_Ciudad_de_M%C3%A9xico.jpg",
+  "title": "Commons: the tower from Madero, September 2019",
+  "kind": "photo",
+  "note": "East and north sides.",
+  "date": "2019-09-30",
+  "date_basis": "date taken, on the file page",
+  "author": "Juan Carlos Fonseca Mata",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9c771c3861b888078da698532d7eb720407e0726b09ad39b3bdf744862b13912",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433983,
+    "lon": -99.139889,
+    "heading_deg": 262,
+    "shows": "east and north sides",
+    "approximate": true
+  }
+}

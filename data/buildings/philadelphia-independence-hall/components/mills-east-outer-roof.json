@@ -1,0 +1,37 @@
+{
+ "id": "mills-east-outer-roof",
+ "name": "Mills row east, outer part, roof",
+ "generator": "ihall_roof",
+ "params": {
+  "x0": 42.076,
+  "x1": 57.576,
+  "y0": -0.32,
+  "y1": 13.884,
+  "eave": 9.4,
+  "deck": 11.75,
+  "y2": 6.782,
+  "y3": 6.782,
+  "over": 0,
+  "thick": 0.08,
+  "ends": [
+   0,
+   -0.12
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "finish-metal-row"
+ ],
+ "finish": {
+  "claim": "finish-metal-row"
+ }
+}

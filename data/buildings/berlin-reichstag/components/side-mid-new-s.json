@@ -1,0 +1,87 @@
+{
+ "id": "side-mid-new-s",
+ "name": "Side pavilion windows, south",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     17.62,
+     -0.7
+    ],
+    "b": [
+     35.58,
+     -0.7
+    ],
+    "openings": [
+     {
+      "at": 8.98,
+      "w": 3.2,
+      "sill": 8.2,
+      "head": 15.36,
+      "top": "round",
+      "panes": [
+       2,
+       1
+      ]
+     },
+     {
+      "at": 7.48,
+      "w": 0.95,
+      "sill": 17.7,
+      "head": 21.0,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 8.98,
+      "w": 0.95,
+      "sill": 17.7,
+      "head": 21.0,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     },
+     {
+      "at": 10.48,
+      "w": 0.95,
+      "sill": 17.7,
+      "head": 21.0,
+      "top": "flat",
+      "panes": [
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim",
+  "bar": 0.07,
+  "glass": "#39464a"
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1961,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-rebuilt-1960s",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

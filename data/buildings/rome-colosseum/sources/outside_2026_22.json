@@ -1,0 +1,25 @@
+{
+  "id": "outside_2026_22",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_22.jpg",
+  "title": "Colosseum in September 2026: south side, end of the old wall",
+  "kind": "photo",
+  "note": "Old wall with brick top ends in a slope; the rebuilt arches of Gregory XVI beside it are lower.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "037d00bb2b27d0c6370cf0d8466b039385af698190dc3998be53f3e47cb4191c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8892,
+    "lon": 12.4912,
+    "heading_deg": 30,
+    "shows": "south side, end of the old wall",
+    "approximate": true
+  }
+}

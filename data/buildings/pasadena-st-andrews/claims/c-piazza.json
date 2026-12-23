@@ -1,16 +1,18 @@
 {
   "id": "c-piazza",
-  "attribute": "piazza.built",
+  "attribute": "piazza",
   "value": "2010-2016",
+  "level": "bracketed",
   "valid_from": 2011,
   "valid_to": null,
-  "level": "bracketed",
   "sources": [
     "air_2010",
-    "parish_piazza"
+    "maitai_piazza_2016",
+    "parish_piazza",
+    "air_2025"
   ],
-  "locator": "tree garden on the picture of 8 May 2010; piazza photos on the parish site by November 2016",
+  "locator": null,
   "method": null,
   "derived_from": [],
-  "note": "The model uses the earliest possible year"
+  "note": "Paved court with two fountains, olive trees and cypresses; drawn from 2011"
 }

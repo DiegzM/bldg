@@ -1,0 +1,16 @@
+{
+  "id": "c-color-roof-green",
+  "attribute": "color.roofs of the 1980s",
+  "value": "#5f8f78",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "stage2_2015",
+    "site_2012_ne"
+  ],
+  "locator": "",
+  "method": "Green sheets in the photos of 2012 and 2015.",
+  "derived_from": [],
+  "note": ""
+}

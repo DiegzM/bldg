@@ -1,0 +1,44 @@
+{
+  "id": "abdullah_sw",
+  "url": "https://commons.wikimedia.org/wiki/File:St._Sophie_-_Abdullah_Fr%C3%A8res._LCCN2003677065.jpg",
+  "title": "South-west side by Abdullah Frères",
+  "kind": "photo",
+  "note": "Bands on towers and dome block, all four minarets, tombs in front.",
+  "date": "1880/1893",
+  "date_basis": "collection dates in the Library of Congress record",
+  "author": "Abdullah Frères",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7e6f03c83c3d354cf557d609d19a8f940238d5589a5c87c54e3e61d4508545a0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0068,
+    "lon": 28.9789,
+    "heading_deg": 20,
+    "shows": "south-west side from the square",
+    "approximate": true,
+    "model": {
+      "at": [
+        -101.91,
+        -185.179,
+        0.3
+      ],
+      "look": [
+        -13.313,
+        -12.121,
+        22.032
+      ],
+      "fov": 36.629,
+      "size_px": [
+        1024,
+        816
+      ],
+      "residual_px": 6.6,
+      "quality": "rough"
+    }
+  }
+}

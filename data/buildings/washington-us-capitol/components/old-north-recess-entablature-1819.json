@@ -1,0 +1,37 @@
+{
+  "id": "old-north-recess-entablature-1819",
+  "name": "Entablature of the recessed bay of the north (old Senate) wing",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 17.0,
+    "height": 2.15,
+    "depth": 0.9,
+    "a": [
+      16.3,
+      15.17
+    ],
+    "b": [
+      16.3,
+      24.43
+    ],
+    "face": 0.26,
+    "blocks": 1.05
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1819,
+  "valid_to": 1824,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-color-white"
+  ],
+  "replaces": "old-north-recess-entablature",
+  "color": {
+    "claim": "c-color-white"
+  }
+}

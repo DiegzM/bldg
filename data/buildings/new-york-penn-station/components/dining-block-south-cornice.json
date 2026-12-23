@@ -1,0 +1,54 @@
+{
+  "id": "dining-block-south-cornice",
+  "name": "Block over the dining room: cornice",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 17.9,
+    "height": 0.7,
+    "depth": 0.55,
+    "path": [
+      [
+        133.5,
+        16.2
+      ],
+      [
+        147.6,
+        16.2
+      ],
+      [
+        147.6,
+        55.6
+      ],
+      [
+        133.5,
+        55.6
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-dining",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

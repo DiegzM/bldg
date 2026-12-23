@@ -1,0 +1,15 @@
+{
+  "id": "c-color-walls",
+  "attribute": "color.walls",
+  "value": "#e9e7df",
+  "valid_from": 1817,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_north"
+  ],
+  "locator": null,
+  "method": "painted white; tone set for sunlit white paint, to be sampled from a color photo",
+  "derived_from": [],
+  "note": ""
+}

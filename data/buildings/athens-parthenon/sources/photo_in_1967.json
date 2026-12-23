@@ -1,0 +1,25 @@
+{
+  "id": "photo_in_1967",
+  "url": "https://commons.wikimedia.org/wiki/File:Athens_-_Parthenon_Interior.jpg",
+  "title": "Photo 1967: north side from inside",
+  "kind": "photo",
+  "note": "Stepped end of the north wall, north colonnade with its architrave and only a few blocks above.",
+  "date": "1967-06-06",
+  "date_basis": "date on the page",
+  "author": "roger4336",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "407ebc11c2795aa53c79da0fa42fe4595bfde649f99918cbbe697000ab245d42",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9713,
+    "lon": 23.7265,
+    "heading_deg": 45,
+    "shows": "inside, looking north-east",
+    "approximate": true
+  }
+}

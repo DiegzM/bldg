@@ -1,0 +1,60 @@
+{
+  "id": "h2-upper-tiles-nw",
+  "name": "Upper roof (north, west)",
+  "generator": "ndj_tiles",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        52.46,
+        34.64
+      ],
+      "top": [
+        13.6,
+        0
+      ],
+      "z": [
+        22.4,
+        46.5
+      ],
+      "sag": 0.12,
+      "corner": [
+        0.4,
+        10,
+        2.2
+      ],
+      "out": 0.2
+    },
+    "rows": 12,
+    "spacing": 0.58,
+    "course": 0.45,
+    "cols": 28,
+    "thick": 0.2,
+    "sides": "SE"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1195,
+  "valid_to": 1567,
+  "claims": [
+    "c-look-2",
+    "c-levels-2",
+    "c-eaves-2",
+    "c-years-2",
+    "c-finish-tiles",
+    "c-color-tiles"
+  ],
+  "finish": {
+    "claim": "c-finish-tiles"
+  },
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

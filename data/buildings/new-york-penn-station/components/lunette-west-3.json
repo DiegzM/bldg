@@ -1,0 +1,49 @@
+{
+  "id": "lunette-west-3",
+  "name": "Great window, west 3",
+  "generator": "pnyc_lunette",
+  "params": {
+    "deep": 0.95,
+    "inside": 2.1,
+    "w": 21.0,
+    "sill": 25.46,
+    "head": 35.96,
+    "mullions": [
+      -6.3,
+      -2.1,
+      2.1,
+      6.3
+    ],
+    "mull": 1.0,
+    "bars": [
+      20,
+      10
+    ],
+    "ring": 1.4,
+    "key": 1.9,
+    "room": "+#d6c29c"
+  },
+  "position": [
+    97.0,
+    90.9,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-lunettes",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

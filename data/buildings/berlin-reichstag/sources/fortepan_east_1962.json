@@ -1,0 +1,23 @@
+{
+  "id": "fortepan_east_1962",
+  "url": "https://commons.wikimedia.org/wiki/File:Kelet-Berlin,_Friedrich_Ebert_Platz_(ekkor_Clara_Zetkin_Strasse_torkolata_a_Berlini_Faln%C3%A1l),_a_túloldalon_a_Reichstag._Fortepan_58482.jpg",
+  "title": "The Reichstag seen over the Berlin Wall, 1962",
+  "kind": "photo",
+  "status": "ok",
+  "note": "East portico with the bare iron frames of the two riders; tower parapets already low.",
+  "date": "1962",
+  "date_basis": "archive caption",
+  "author": "Fortepan 58482",
+  "view": {
+    "lat": 52.5184,
+    "lon": 13.3777,
+    "heading_deg": 290,
+    "shows": "east front, middle and north part",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "c7b3394e926dd91f63b26eab036208602b73fb64d2d8cdd957983fa7956f667e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

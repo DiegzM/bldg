@@ -1,0 +1,36 @@
+{
+  "id": "senate-corridor-new-parapet",
+  "name": "New east parapet of the corridor to the Senate extension",
+  "generator": "uscap_balustrade",
+  "params": {
+    "z": 20.15,
+    "height": 1.0,
+    "course": 1.0,
+    "path": [
+      [
+        8.33,
+        -6.08
+      ],
+      [
+        8.33,
+        6.08
+      ]
+    ],
+    "posts": 3.2
+  },
+  "position": [
+    14.2,
+    60.25,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-corridor-east-1960",
+    "c-corridors",
+    "c-color-marble"
+  ],
+  "replaces": "senate-corridor-east-parapet",
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

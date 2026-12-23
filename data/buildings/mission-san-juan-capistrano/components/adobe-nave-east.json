@@ -1,0 +1,65 @@
+{
+  "id": "adobe-nave-east",
+  "name": "Adobe wall of the 1860s, east side",
+  "generator": "wall_line",
+  "params": {
+    "rough": 0.14,
+    "length": 10.1,
+    "top": [
+      [
+        0,
+        5.2
+      ],
+      [
+        0.5,
+        5.9
+      ],
+      [
+        1.4,
+        6.3
+      ],
+      [
+        4,
+        6.5
+      ],
+      [
+        7,
+        6.9
+      ],
+      [
+        10.1,
+        7.2
+      ]
+    ],
+    "thickness": 1.66,
+    "base": 0.5,
+    "openings": [
+      {
+        "at": 4.1,
+        "w": 1.8,
+        "sill": 1.9,
+        "head": 4.2,
+        "lintel": true
+      }
+    ]
+  },
+  "position": [
+    10.27,
+    16.25,
+    0
+  ],
+  "valid_from": 1862,
+  "valid_to": 1990,
+  "rotation_deg": 90,
+  "finish": {
+    "claim": "c-finish-adobe"
+  },
+  "color": {
+    "claim": "c-color-adobe"
+  },
+  "claims": [
+    "c-adobe-rebuild",
+    "c-finish-adobe",
+    "c-color-adobe"
+  ]
+}

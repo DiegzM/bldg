@@ -1,0 +1,13 @@
+{
+  "id": "c-finish-thatch",
+  "attribute": "finish.thatch",
+  "value": "wood-shingle",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": "",
+  "method": "A first shrine of simple materials would have thatch; the nearest surface in the kit is used.",
+  "derived_from": [],
+  "note": ""
+}

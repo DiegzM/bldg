@@ -1,0 +1,25 @@
+{
+  "id": "habs_10",
+  "url": "https://www.loc.gov/resource/hhh.ny0411.photos/?sp=10",
+  "title": "HABS photo 10: concourse over the open well",
+  "kind": "photo",
+  "note": "Lattice columns from close by, levels below",
+  "date": "1962",
+  "date_basis": "survey photographs of the station of 1962",
+  "author": "Historic American Buildings Survey, Cervin Robinson",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 40.7504,
+    "lon": -73.9942,
+    "heading_deg": 100,
+    "shows": "concourse",
+    "approximate": true
+  }
+}

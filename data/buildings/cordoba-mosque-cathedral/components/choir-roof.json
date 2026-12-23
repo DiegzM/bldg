@@ -1,0 +1,38 @@
+{
+  "id": "choir-roof",
+  "name": "Choir, tile roof",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "width": 18.9,
+    "length": 28.2,
+    "rise": 6.95,
+    "z": 26.55,
+    "eave": 0.0,
+    "ends": [
+      false,
+      false
+    ]
+  },
+  "position": [
+    -4.75,
+    -39.55,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-choir-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-choir-tile"
+  }
+}

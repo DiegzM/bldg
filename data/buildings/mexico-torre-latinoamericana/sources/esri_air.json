@@ -1,0 +1,15 @@
+{
+  "id": "esri_air",
+  "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+  "title": "Esri World Imagery",
+  "kind": "photo",
+  "note": "Aerial used to check the outline and the roof terraces.",
+  "publisher": "Esri",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-21",
+  "status": "needs_browser",
+  "fail_count": 0
+}

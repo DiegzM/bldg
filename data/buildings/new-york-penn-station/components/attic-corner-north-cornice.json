@@ -1,0 +1,54 @@
+{
+  "id": "attic-corner-north-cornice",
+  "name": "Corner pavilion attic, north: cornice",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 18.4,
+    "height": 0.7,
+    "depth": 0.55,
+    "path": [
+      [
+        218.6,
+        110.2
+      ],
+      [
+        234.3,
+        110.2
+      ],
+      [
+        234.3,
+        126.0
+      ],
+      [
+        218.6,
+        126.0
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1967,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-roof",
+  "attribute": "color.roof",
+  "value": "#8f979b",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "fl_southwest",
+    "fl_apse_2013"
+  ],
+  "locator": null,
+  "method": "weathered lead in sun reads #a7afb4 on the photo from the southwest; taken a little darker so that it looks so in full light",
+  "derived_from": [],
+  "note": ""
+}

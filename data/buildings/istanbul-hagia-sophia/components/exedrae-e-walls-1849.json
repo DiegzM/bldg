@@ -1,0 +1,83 @@
+{
+  "id": "exedrae-e-walls-1849",
+  "name": "East corner half domes, walls",
+  "generator": "hsoph_conch",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "end": "E",
+    "windows": [
+      [
+        -56,
+        24.2,
+        26.6,
+        1.7
+      ],
+      [
+        -28,
+        24.2,
+        26.6,
+        1.7
+      ],
+      [
+        0,
+        24.2,
+        26.6,
+        1.7
+      ],
+      [
+        28,
+        24.2,
+        26.6,
+        1.7
+      ],
+      [
+        56,
+        24.2,
+        26.6,
+        1.7
+      ]
+    ],
+    "foot": 27.55,
+    "lead": 0.6,
+    "top": 30.25,
+    "part": "drum",
+    "base": -2.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": 1930,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-plain"
+  },
+  "claims": [
+    "c-exedrae",
+    "c-fossati",
+    "c-fin-render",
+    "c-col-outer-plain"
+  ],
+  "replaces": "exedrae-e-walls"
+}

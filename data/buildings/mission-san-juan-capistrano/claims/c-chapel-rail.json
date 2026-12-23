@@ -1,0 +1,17 @@
+{
+  "id": "c-chapel-rail",
+  "attribute": "altar_rail",
+  "value": "A thin iron rail with a gate stands before the altar steps.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1b_7",
+    "habs_1b_8",
+    "serra_altar_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

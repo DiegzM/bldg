@@ -1,0 +1,52 @@
+{
+  "id": "porch_beams_west",
+  "name": "Beams of the west porch",
+  "generator": "parth_slabs",
+  "params": {
+    "items": [
+      [
+        5.413,
+        4.675,
+        12.663,
+        6.913,
+        26.214,
+        14.72
+      ],
+      [
+        6.913,
+        4.675,
+        12.663,
+        9.01,
+        5.98,
+        14.72
+      ],
+      [
+        6.913,
+        24.909,
+        12.663,
+        9.01,
+        26.214,
+        14.72
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-porch-entablature",
+    "c-porch-columns",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

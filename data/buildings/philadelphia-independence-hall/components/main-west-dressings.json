@@ -1,0 +1,73 @@
+{
+ "id": "main-west-dressings",
+ "name": "Brick belt and arches, west",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   0,
+   13.564
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "belts": [
+   [
+    0.6,
+    5.7,
+    6.05,
+    0.3,
+    0.03
+   ],
+   [
+    7.85,
+    13.564,
+    6.05,
+    0.3,
+    0.03
+   ]
+  ],
+  "heads": [
+   {
+    "at": 4.984,
+    "w": 1.6,
+    "sill": 3.2,
+    "head": 5.92,
+    "top": "seg",
+    "rise": 0.15,
+    "arch": 0.12,
+    "key": false
+   },
+   {
+    "at": 8.624,
+    "w": 1.6,
+    "sill": 3.2,
+    "head": 5.92,
+    "top": "seg",
+    "rise": 0.15,
+    "arch": 0.12,
+    "key": false
+   }
+  ],
+  "stone": "wall"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-rear-trim",
+  "c-main-depth",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

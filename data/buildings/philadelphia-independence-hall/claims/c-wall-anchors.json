@@ -1,0 +1,15 @@
+{
+  "id": "c-wall-anchors",
+  "attribute": "gable.wall_anchors",
+  "value": "two S-shaped iron wall anchors high on each gable",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_17",
+    "habs_19",
+    "habs_photo_fifth",
+    "stereo_1896"
+  ],
+  "locator": "both end elevations, beside the foot of the chimneys"
+}

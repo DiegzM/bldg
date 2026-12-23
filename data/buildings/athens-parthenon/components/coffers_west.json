@@ -1,0 +1,33 @@
+{
+  "id": "coffers_west",
+  "name": "Marble ceiling, west walk",
+  "generator": "parth_coffers",
+  "params": {
+    "x0": 1.9,
+    "y0": 4.68,
+    "x1": 5.42,
+    "y1": 26.21,
+    "z": 15.0,
+    "nx": 4,
+    "ny": 22
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -438,
+  "valid_to": 267,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-ceiling-peristyle",
+    "c-entablature",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "main-roof",
+ "name": "Main roof",
+ "generator": "ihall_roof",
+ "params": {
+  "x0": 1.0,
+  "x1": 31.576,
+  "y0": -0.64,
+  "y1": 14.204,
+  "eave": 12.66,
+  "deck": 15.06,
+  "y2": 3.95,
+  "y3": 9.61,
+  "over": 0,
+  "thick": 0.13,
+  "ends": [
+   0,
+   0
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-main-roof",
+  "finish-roof",
+  "c-color-shingle"
+ ],
+ "finish": {
+  "claim": "finish-roof"
+ },
+ "color": {
+  "claim": "c-color-shingle"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "finish-steeple",
+  "attribute": "finish.steeple",
+  "value": "painted-wood",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16",
+    "habs_13"
+  ],
+  "locator": "materials list: wood siding and trim",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

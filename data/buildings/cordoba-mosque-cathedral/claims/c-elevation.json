@@ -1,0 +1,16 @@
+{
+  "id": "c-elevation",
+  "attribute": "ground.floor_height",
+  "value": "hall floor about 104.7 m above the sea",
+  "valid_from": 786,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "zenodo_patio_2012",
+    "ign_mdt5"
+  ],
+  "locator": null,
+  "method": "the surveyed gallery floor beside the hall is at 104.6 m and the hall is entered from the court almost level; the terrain model says 105 m, 0.3 m more",
+  "derived_from": [],
+  "note": ""
+}

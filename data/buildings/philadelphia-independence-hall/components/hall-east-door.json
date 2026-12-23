@@ -1,0 +1,43 @@
+{
+ "id": "hall-east-door",
+ "name": "Door to the Assembly Room",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   19.2,
+   12.94
+  ],
+  "b": [
+   19.2,
+   0.62
+  ],
+  "at": 6.15,
+  "w": 1.43,
+  "sill": 0.78,
+  "head": 3.71,
+  "deep": 0.2,
+  "frame": 0.08,
+  "panels": [
+   0.27,
+   0.13,
+   0.38,
+   0.22
+  ],
+  "open": 0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-assembly-west",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

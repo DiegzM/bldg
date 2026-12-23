@@ -1,0 +1,70 @@
+{
+ "id": "hall-dome",
+ "name": "Central hall dome",
+ "generator": "brt_rings",
+ "params": {
+  "items": [
+   {
+    "line": [
+     [
+      8.95,
+      21.3
+     ],
+     [
+      8.6,
+      22.7
+     ],
+     [
+      7.6,
+      24.1
+     ],
+     [
+      5.8,
+      25.1
+     ],
+     [
+      3.2,
+      25.6
+     ]
+    ]
+   },
+   {
+    "line": [
+     [
+      3.2,
+      25.6
+     ],
+     [
+      0.01,
+      25.6
+     ]
+    ],
+    "tone": "~#e4dfcc"
+   }
+  ],
+  "n": 40
+ },
+ "position": [
+  0.0,
+  -23.6,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1933,
+ "claims": [
+  "c-lobbies",
+  "c-opened-1894",
+  "c-fire-1933",
+  "c-finish-plaster",
+  "c-color-plaster"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-plaster"
+ },
+ "note": ""
+}

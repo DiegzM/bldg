@@ -1,0 +1,143 @@
+{
+  "source": "aerial_1955_sw",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cath%C3%A9drale_Notre-Dame_de_Paris-_vue_a%C3%A9rienne_2_Archives_nationales_20130290-10.jpg",
+  "size_px": [
+    969,
+    731
+  ],
+  "points": [
+    {
+      "px": [
+        234.7,
+        143
+      ],
+      "at": [
+        5.5,
+        -19.1,
+        70.5
+      ],
+      "what": "S cap"
+    },
+    {
+      "px": [
+        102.4,
+        133.4
+      ],
+      "at": [
+        5.5,
+        19.2,
+        70.5
+      ],
+      "what": "N cap"
+    },
+    {
+      "px": [
+        305.4,
+        158.5
+      ],
+      "at": [
+        16.9,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SE"
+    },
+    {
+      "px": [
+        192,
+        168
+      ],
+      "at": [
+        4.5,
+        -7.2,
+        67.3
+      ],
+      "what": "S tower NW"
+    },
+    {
+      "px": [
+        563.4,
+        226.2
+      ],
+      "at": [
+        71.3,
+        -25.6,
+        46
+      ],
+      "what": "south gable apex"
+    },
+    {
+      "px": [
+        533,
+        220
+      ],
+      "at": [
+        63.4,
+        -25,
+        51.6
+      ],
+      "what": "SW pinnacle"
+    },
+    {
+      "px": [
+        583.9,
+        210.7
+      ],
+      "at": [
+        79.2,
+        -25,
+        51.6
+      ],
+      "what": "SE pinnacle"
+    },
+    {
+      "px": [
+        586.6,
+        188.3
+      ],
+      "at": [
+        111,
+        0,
+        44.6
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        569,
+        326.8
+      ],
+      "at": [
+        71.3,
+        -26.3,
+        25.9
+      ],
+      "what": "south rose"
+    },
+    {
+      "px": [
+        566.5,
+        261.8
+      ],
+      "at": [
+        71.3,
+        -26.1,
+        38.7
+      ],
+      "what": "south gable rose"
+    },
+    {
+      "px": [
+        469.4,
+        284
+      ],
+      "at": [
+        62.3,
+        -8.6,
+        35.5
+      ],
+      "what": "nave and transept parapet corner"
+    }
+  ],
+  "note": "Read on the picture at the size it is served."
+}

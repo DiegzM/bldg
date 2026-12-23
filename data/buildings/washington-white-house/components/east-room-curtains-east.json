@@ -1,0 +1,39 @@
+{
+ "id": "east-room-curtains-east",
+ "name": "East Room curtains, east",
+ "generator": "wh_curtains",
+ "params": {
+  "a": [
+   50.15,
+   25.1
+  ],
+  "b": [
+   50.15,
+   1.0
+  ],
+  "items": [
+   {
+    "at": 12.07,
+    "w": 2.2,
+    "side": 1.1
+   }
+  ],
+  "z0": 3.9,
+  "z1": 8.62,
+  "away": 0.135
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1950,
+ "claims": [
+  "c-east-room",
+  "c-color-curtains"
+ ],
+ "color": {
+  "claim": "c-color-curtains"
+ }
+}

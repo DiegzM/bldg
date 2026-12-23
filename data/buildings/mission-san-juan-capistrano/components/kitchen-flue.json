@@ -1,0 +1,25 @@
+{
+  "id": "kitchen-flue",
+  "name": "Kitchen flue and chimney",
+  "generator": "kitchen_flue",
+  "params": {},
+  "position": [
+    -61.091,
+    54.979,
+    0
+  ],
+  "valid_from": 1796,
+  "valid_to": null,
+  "rotation_deg": -1.2,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-kitchen",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

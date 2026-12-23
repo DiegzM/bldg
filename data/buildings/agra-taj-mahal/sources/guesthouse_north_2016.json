@@ -1,0 +1,43 @@
+{
+  "id": "guesthouse_north_2016",
+  "url": "https://commons.wikimedia.org/wiki/File:Agra_03-2016_03_view_from_Mehtab_Bagh.jpg",
+  "title": "Guest house and river tower, March 2016",
+  "kind": "photo",
+  "note": "North side of the guest house, its front at an angle, the north-east terrace tower and the river wall down to the ground",
+  "date": "2016-03-19",
+  "date_basis": "camera date",
+  "author": "A.Savin",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 27.178389,
+    "lon": 78.04275,
+    "heading_deg": 167,
+    "shows": "north and west sides of the guest house, terrace tower, river wall",
+    "approximate": true,
+    "model": {
+      "at": [
+        43.331,
+        369.694,
+        0.3
+      ],
+      "look": [
+        139.742,
+        5.754,
+        17.615
+      ],
+      "fov": 9.6,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 6.9,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "4378fbdf9bb923705cea3ae3481348fd9f26e0bbe014f6d306b2522482a728d2",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "engelhardt_chapel",
+  "url": "https://commons.wikimedia.org/wiki/File:Serra%27s_church_before_restoration_San_Juan_Capistrano.jpg",
+  "title": "Engelhardt picture: Serra chapel before its repair",
+  "kind": "photo",
+  "note": "",
+  "date": "before 1922",
+  "date_basis": "printed in a book of 1922; shows the fallen roof of the 1890s",
+  "author": "Zephyrin Engelhardt, San Juan Capistrano Mission",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a9287272eca5d554a47d96bed9d483c82976785946b06df76315ff568eb32771",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 151,
+    "shows": "roof poles fallen on the walls",
+    "approximate": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-yard-lean-to",
+  "attribute": "yard.lean_to",
+  "value": "low rooms with a tiled lean-to and an arched porch by the south-west door",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_sw_2024",
+    "socal_street_sw_2024",
+    "lidar_2016"
+  ],
+  "locator": null,
+  "method": "sizes from the laser scan; the use of the rooms is not known",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,30 @@
+{
+  "id": "merlons-wall-w3c-1",
+  "name": "Battlements, west wall of 962, higher corner block",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 2,
+    "h": 1.0
+  },
+  "position": [
+    -38.2,
+    -111.35,
+    11.2
+  ],
+  "rotation_deg": 270,
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-years-3",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

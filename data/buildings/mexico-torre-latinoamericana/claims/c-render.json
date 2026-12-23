@@ -1,0 +1,16 @@
+{
+  "id": "c-render",
+  "attribute": "plain_walls.finish",
+  "value": "stucco",
+  "level": "inferred",
+  "valid_from": 1953,
+  "valid_to": null,
+  "sources": [
+    "commons_el_rule_court_2024",
+    "ttu_36122"
+  ],
+  "locator": null,
+  "method": "read from photos",
+  "derived_from": [],
+  "note": ""
+}

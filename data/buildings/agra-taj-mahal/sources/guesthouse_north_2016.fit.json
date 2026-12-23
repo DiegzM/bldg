@@ -1,0 +1,119 @@
+{
+ "source": "guesthouse_north_2016",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Agra_03-2016_03_view_from_Mehtab_Bagh.jpg/1280px-Agra_03-2016_03_view_from_Mehtab_Bagh.jpg",
+ "size_px": [
+  1280,
+  853
+ ],
+ "points": [
+  {
+   "px": [
+    605.4,
+    106.7
+   ],
+   "at": [
+    144.0,
+    0,
+    42.9
+   ],
+   "what": "main dome tip"
+  },
+  {
+   "px": [
+    549.2,
+    172.1
+   ],
+   "at": [
+    144.0,
+    16.57,
+    35.8
+   ],
+   "what": "north dome tip"
+  },
+  {
+   "px": [
+    715.0,
+    232.5
+   ],
+   "at": [
+    128.3,
+    27.36,
+    29.3
+   ],
+   "what": "front north kiosk tip"
+  },
+  {
+   "px": [
+    426.7,
+    243.3
+   ],
+   "at": [
+    149.3,
+    27.36,
+    29.3
+   ],
+   "what": "back north kiosk tip"
+  },
+  {
+   "px": [
+    880.0,
+    299.6
+   ],
+   "at": [
+    128.3,
+    -27.36,
+    29.3
+   ],
+   "what": "front south kiosk tip"
+  },
+  {
+   "px": [
+    777.5,
+    262.9
+   ],
+   "at": [
+    128.05,
+    11.1,
+    29.2
+   ],
+   "what": "portal spire N"
+  },
+  {
+   "px": [
+    843.3,
+    288.8
+   ],
+   "at": [
+    128.05,
+    -11.1,
+    29.2
+   ],
+   "what": "portal spire S"
+  },
+  {
+   "px": [
+    745.8,
+    289.2
+   ],
+   "at": [
+    128.35000000000002,
+    20.8,
+    26.1
+   ],
+   "what": "outer spire N"
+  },
+  {
+   "px": [
+    868.8,
+    335.8
+   ],
+   "at": [
+    128.35000000000002,
+    -20.8,
+    26.1
+   ],
+   "what": "outer spire S"
+  }
+ ],
+ "fov": 9.6
+}

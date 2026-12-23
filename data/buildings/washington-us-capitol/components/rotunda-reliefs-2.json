@@ -1,0 +1,38 @@
+{
+  "id": "rotunda-reliefs-2",
+  "name": "Carved panels above the paintings, as plain stand-ins, part 2 of 4",
+  "generator": "uscap_reliefs",
+  "params": {
+    "r": 14.63,
+    "items": [
+      {
+        "deg": 29.0,
+        "w": 4.6,
+        "sill": 13.2,
+        "head": 15.5
+      },
+      {
+        "deg": 61.0,
+        "w": 4.6,
+        "sill": 13.2,
+        "head": 15.5
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1824,
+  "claims": [
+    "c-rotunda-wall",
+    "c-rotunda",
+    "c-rotunda-reliefs",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

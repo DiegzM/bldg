@@ -1,0 +1,30 @@
+{
+  "id": "skeuophylakion-roof",
+  "name": "Round treasury, dome",
+  "generator": "hsoph_domed_house",
+  "params": {
+    "sides": 24,
+    "radius": 7.55,
+    "height": 15.6,
+    "dome": 4.6,
+    "part": "lead"
+  },
+  "position": [
+    30.5,
+    50,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-skeuophylakion",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "prr_booklet",
+  "url": "https://archive.org/details/pennsylvaniastat00penn",
+  "title": "Pennsylvania Station in New York City: opening booklet of the railroad",
+  "kind": "text",
+  "note": "Sizes, levels and use of each room as described at the opening",
+  "date": "1910",
+  "date_basis": "copyright line in the booklet",
+  "author": "Pennsylvania Railroad",
+  "publisher": "Library of Congress; Internet Archive",
+  "archive_url": null,
+  "sha256": "97b16e5e124ecc53ad62e81f438a00915cd7b29e89df9a443b043c248b797a5b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,33 @@
+{
+ "id": "steeple-bell",
+ "name": "Bell",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "bell",
+    "r": 0.8,
+    "z0": 33.3,
+    "z1": 34.9,
+    "beam": 2.2
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1828,
+ "valid_to": null,
+ "claims": [
+  "c-steeple-1828",
+  "c-steeple-sizes",
+  "c-color-metal"
+ ],
+ "color": {
+  "claim": "c-color-metal"
+ }
+}

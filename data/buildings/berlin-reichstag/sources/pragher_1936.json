@@ -1,0 +1,43 @@
+{
+  "id": "pragher_1936",
+  "url": "https://commons.wikimedia.org/wiki/File:Berlin-_Hindenburgerplatz_mit_Reichstag_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._008899.jpeg",
+  "title": "Berlin: Hindenburgplatz with the Reichstag, 3 August 1936",
+  "kind": "photo",
+  "status": "ok",
+  "note": "South and east sides with the repaired dome.",
+  "date": "1936-08-03",
+  "date_basis": "archive caption",
+  "author": "Willy Pragher",
+  "publisher": "Staatsarchiv Freiburg",
+  "view": {
+    "lat": 52.51527,
+    "lon": 13.37785,
+    "heading_deg": 341.4,
+    "shows": "south front and dome",
+    "approximate": true,
+    "model": {
+      "at": [
+        370.056,
+        118.482,
+        3.919
+      ],
+      "look": [
+        35.852,
+        6.266,
+        6.689
+      ],
+      "fov": 16.279,
+      "size_px": [
+        1280,
+        905
+      ],
+      "residual_px": 7.4,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "c5d7d272d83391ae58964e266fba3cad9ed3b87244073bf5a6d4a57837240fa6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "nave_aisle_plain_west",
+  "name": "Aisle columns, plain",
+  "generator": "ndame_piers",
+  "params": {
+    "points": [
+      [
+        22.3,
+        -13.1
+      ],
+      [
+        22.3,
+        13.1
+      ]
+    ],
+    "r": 0.55,
+    "cap": 7.0,
+    "sides": 9,
+    "bell": 0.75,
+    "ring": 0,
+    "ring_r": 0.09,
+    "abacus": 1.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

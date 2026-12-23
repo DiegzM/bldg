@@ -1,0 +1,17 @@
+{
+  "id": "c-tower-heads-1849",
+  "attribute": "tops of the buttress towers from 1849",
+  "value": "round tops with a rosette on the outer blocks",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "fossati_1852_before_out",
+    "fossati_1852_east",
+    "photochrom_sw"
+  ],
+  "locator": null,
+  "method": "absent on the drawing from before the repairs, there on those after",
+  "derived_from": [],
+  "note": ""
+}

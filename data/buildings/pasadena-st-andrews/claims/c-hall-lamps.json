@@ -1,0 +1,16 @@
+{
+  "id": "c-hall-lamps",
+  "attribute": "hall.lamps",
+  "value": "hanging lanterns; marble holy water basins",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "yelp_hall",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

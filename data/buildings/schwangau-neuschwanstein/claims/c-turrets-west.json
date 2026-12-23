@@ -1,0 +1,16 @@
+{
+  "id": "c-turrets-west",
+  "attribute": "corner_turrets.west",
+  "value": "slim turrets on the west gable corners, tip about 33 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "johannes_1886",
+    "aerial_nw"
+  ],
+  "locator": "left edge of the Palas",
+  "method": "Read off the fitted photographs; good to about 1 m.",
+  "derived_from": [],
+  "note": ""
+}

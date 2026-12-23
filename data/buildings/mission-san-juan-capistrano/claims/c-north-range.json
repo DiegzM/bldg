@@ -1,0 +1,18 @@
+{
+  "id": "c-north-range",
+  "attribute": "north_range",
+  "value": "The north side of the patio was a range of workrooms behind a corridor.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "survey_1854",
+    "newcomb_1916",
+    "chs_722"
+  ],
+  "locator": null,
+  "method": "The plan of 1916 and the walls left in 1900 give the length and depth; doors and windows are guessed from the south range.",
+  "derived_from": [],
+  "note": ""
+}

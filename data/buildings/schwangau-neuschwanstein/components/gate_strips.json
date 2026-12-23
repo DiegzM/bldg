@@ -1,0 +1,67 @@
+{
+  "id": "gate_strips",
+  "name": "Gatehouse: white corner strips and bands",
+  "generator": "nsw_blocks",
+  "params": {
+    "boxes": [
+      [
+        76.36,
+        -8.42,
+        -12,
+        76.52,
+        -7.72,
+        8.88
+      ],
+      [
+        76.36,
+        -4.6,
+        -12,
+        76.52,
+        -3.8999999999999995,
+        8.88
+      ],
+      [
+        76.36,
+        1.32,
+        -12,
+        76.52,
+        2.02,
+        8.88
+      ],
+      [
+        76.36,
+        5.12,
+        -12,
+        76.52,
+        5.82,
+        8.88
+      ],
+      [
+        75.96,
+        -8.45,
+        -0.35,
+        76.62,
+        -8.0,
+        -0.05
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-gate-stone"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-fin-limestone",
+    "c-col-gate-stone"
+  ]
+}

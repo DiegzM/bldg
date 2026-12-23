@@ -1,0 +1,17 @@
+{
+  "id": "c-aisle-size",
+  "attribute": "aisles.size_m",
+  "value": "outer walls 5.5 south and 4.7 north of the nave walls, roofs from 12.5 down to 10.2",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "lidar_2016",
+    "socal_se_2024",
+    "maitai_piazza_2016"
+  ],
+  "locator": null,
+  "method": "solved from four 2024 photos together with the 2016 laser scan (solves/outside.json); two older photos held back agree within a median 0.3 m",
+  "derived_from": [],
+  "note": ""
+}

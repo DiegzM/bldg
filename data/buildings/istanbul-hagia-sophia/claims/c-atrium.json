@@ -1,0 +1,17 @@
+{
+  "id": "c-atrium",
+  "attribute": "atrium.sizes",
+  "value": "court 47.6 by 32.5 m with porticoes on three sides",
+  "valid_from": 537,
+  "valid_to": 1873,
+  "level": "inferred",
+  "sources": [
+    "commons_plan_mw",
+    "commons_plan_140",
+    "sahin_2024"
+  ],
+  "locator": null,
+  "method": "measured on the plan's scale bar, about 0.5 m",
+  "derived_from": [],
+  "note": "Court size as dug in 1935; piers and pairs of columns."
+}

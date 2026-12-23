@@ -1,0 +1,54 @@
+{
+  "id": "eagles-steps",
+  "name": "House of the Eagles, west stair",
+  "generator": "tmay_stairs",
+  "params": {
+    "body": {
+      "base": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "z0": 0,
+      "tiers": [],
+      "stairs": {
+        "x0": -24.9,
+        "x1": -21.8,
+        "z0": -1.0,
+        "z1": 0.4,
+        "n": 6,
+        "foot": 3.0,
+        "flights": [
+          [
+            58.31,
+            67.39
+          ]
+        ],
+        "rail": {
+          "up": 0.3,
+          "front": 0.3
+        }
+      }
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "valid_to": 1522,
+  "claims": [
+    "c-eagles",
+    "c-stage4b-date",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

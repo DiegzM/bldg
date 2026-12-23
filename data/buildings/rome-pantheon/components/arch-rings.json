@@ -1,0 +1,47 @@
+{
+  "id": "arch-rings",
+  "name": "Marble rings of the two great arches",
+  "generator": "panth_arches",
+  "params": {
+    "r": 21.78,
+    "inward": true,
+    "proud": 0.27,
+    "segments": 20,
+    "items": [
+      {
+        "at": 180,
+        "w": 9.3,
+        "z": 13.23,
+        "ring": 0.75
+      },
+      {
+        "at": 0,
+        "w": 7.82,
+        "z": 13.107,
+        "ring": 0.7,
+        "leg": 0.863
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-apse",
+    "c-entrance",
+    "c-arch-rings",
+    "c-finish-marble",
+    "c-color-white-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

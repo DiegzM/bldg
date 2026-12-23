@@ -1,0 +1,42 @@
+{
+  "id": "eagles-base-ruin",
+  "name": "House of the Eagles, platform, as found",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -22,
+        51.8,
+        8.9,
+        77
+      ],
+      "z0": -1.0,
+      "foot": 3.5,
+      "tiers": [
+        {
+          "h": 1.4,
+          "lean": 0.2
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "claims": [
+    "c-eagles",
+    "c-stage4b-date",
+    "c-finish-ruin",
+    "c-color-ruin"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-ruin"
+  },
+  "replaces": "eagles-base"
+}

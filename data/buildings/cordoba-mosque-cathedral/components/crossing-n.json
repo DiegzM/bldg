@@ -1,0 +1,52 @@
+{
+  "id": "crossing-n",
+  "name": "Crossing, north arch",
+  "generator": "mqc_wall",
+  "params": {
+    "inner": "#e9e2d2",
+    "a": [
+      38.97,
+      -40.4
+    ],
+    "b": [
+      24.62,
+      -40.4
+    ],
+    "z0": -0.5,
+    "z1": 26.9,
+    "t": 1.5,
+    "openings": [
+      {
+        "at": 7.175,
+        "w": 11.4,
+        "sill": -0.4,
+        "head": 25.8,
+        "kind": "open",
+        "n": 16,
+        "shape": "round"
+      }
+    ],
+    "ends": true,
+    "top": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-color-white-marble",
+  "attribute": "color.trim",
+  "value": "#d0c9bc",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "front_2010",
+    "northeast_2005",
+    "northeast_2022"
+  ],
+  "locator": null,
+  "method": "gable face #cdcecf in 2010, warmed for the yellow-gray weathering seen in 2022",
+  "derived_from": [],
+  "note": ""
+}

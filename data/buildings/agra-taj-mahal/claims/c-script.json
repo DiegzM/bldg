@@ -1,0 +1,15 @@
+{
+  "id": "c-script",
+  "attribute": "inscriptions",
+  "value": "bands of verses of the Koran in thuluth script, black stone inlaid in white marble, larger toward the top",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wp_koch_table"
+  ],
+  "locator": "calligraphy section",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

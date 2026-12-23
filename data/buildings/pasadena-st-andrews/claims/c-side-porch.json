@@ -1,0 +1,17 @@
+{
+  "id": "c-side-porch",
+  "attribute": "side_porch",
+  "value": "three arches, tiled lean-to roof, steps with iron rails",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_se_2024",
+    "commons_se_2016",
+    "socal_street_sw_2024"
+  ],
+  "locator": null,
+  "method": "sizes solved from four 2024 photos together with the 2016 laser scan (solves/outside.json); two older photos held back agree within a median 0.3 m",
+  "derived_from": [],
+  "note": "A tile picture hangs by its door; it is left out"
+}

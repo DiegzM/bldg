@@ -1,0 +1,216 @@
+{
+  "source": "highsmith_2013_south",
+  "size_px": [
+    683,
+    1024
+  ],
+  "points": [
+    {
+      "px": [
+        373.3,
+        438.0
+      ],
+      "at": [
+        16.28,
+        -7.64,
+        26.12
+      ],
+      "what": "dial s"
+    },
+    {
+      "px": [
+        380.7,
+        82.0
+      ],
+      "at": [
+        16.28,
+        -4.17,
+        48.107
+      ],
+      "what": "ball"
+    },
+    {
+      "px": [
+        380.7,
+        24.0
+      ],
+      "at": [
+        16.28,
+        -4.17,
+        51.175
+      ],
+      "what": "vane tip"
+    },
+    {
+      "px": [
+        286.7,
+        374.7
+      ],
+      "at": [
+        12.302,
+        -8.148,
+        29.05
+      ],
+      "what": "clock cornice sw"
+    },
+    {
+      "px": [
+        464.7,
+        371.3
+      ],
+      "at": [
+        20.258,
+        -8.148,
+        29.05
+      ],
+      "what": "clock cornice se"
+    },
+    {
+      "px": [
+        251.3,
+        513.3
+      ],
+      "at": [
+        10.931,
+        -9.519,
+        21.2
+      ],
+      "what": "brick cornice sw"
+    },
+    {
+      "px": [
+        498.7,
+        512.0
+      ],
+      "at": [
+        21.629,
+        -9.519,
+        21.2
+      ],
+      "what": "brick cornice se"
+    },
+    {
+      "px": [
+        227.3,
+        694.7
+      ],
+      "at": [
+        10.47,
+        -10.05,
+        12.5
+      ],
+      "what": "tower cornice sw"
+    },
+    {
+      "px": [
+        515.3,
+        694.7
+      ],
+      "at": [
+        22.09,
+        -10.05,
+        12.5
+      ],
+      "what": "tower cornice se"
+    },
+    {
+      "px": [
+        111.3,
+        773.3
+      ],
+      "at": [
+        1.67,
+        0.0,
+        11.37
+      ],
+      "what": "s2-1w top"
+    },
+    {
+      "px": [
+        637.3,
+        775.3
+      ],
+      "at": [
+        30.9,
+        0.0,
+        11.37
+      ],
+      "what": "s2-9e top"
+    },
+    {
+      "px": [
+        109.3,
+        877.3
+      ],
+      "at": [
+        1.67,
+        0.0,
+        5.1
+      ],
+      "what": "s1-1w top"
+    },
+    {
+      "px": [
+        635.3,
+        883.3
+      ],
+      "at": [
+        30.9,
+        0.0,
+        5.1
+      ],
+      "what": "s1-9e top"
+    },
+    {
+      "px": [
+        244.0,
+        962.0
+      ],
+      "at": [
+        11.07,
+        -9.45,
+        0.36
+      ],
+      "what": "tower foot sw"
+    },
+    {
+      "px": [
+        370.7,
+        654.0
+      ],
+      "at": [
+        16.28,
+        -9.07,
+        14.75
+      ],
+      "what": "round s"
+    },
+    {
+      "px": [
+        114.0,
+        673.3
+      ],
+      "at": [
+        0.15,
+        3.99,
+        18.784
+      ],
+      "what": "chimney w outer s"
+    },
+    {
+      "px": [
+        642.0,
+        674.7
+      ],
+      "at": [
+        32.43,
+        3.99,
+        18.784
+      ],
+      "what": "chimney e outer s"
+    }
+  ],
+  "level": true,
+  "image": "https://tile.loc.gov/storage-services/service/pnp/highsm/56700/56733v.jpg",
+  "note": "The picture is squeezed upright to about 91% by its perspective editing: allowing one upright scale brings the misfit from 12.5 to 4.4 px with an eye 1.7 m up. The tool has no such scale, so the camera stays rough."
+}

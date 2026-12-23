@@ -1,0 +1,53 @@
+{
+  "id": "dome-block-now",
+  "name": "Square block under the dome",
+  "generator": "hsoph_base_block",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "half_y": 21.4,
+    "z0": 21.0,
+    "top": 41.6,
+    "x0": -19.7,
+    "x1": 18.9,
+    "arch_out": 0.3,
+    "rings": 0.9,
+    "west": "+#a58d7f"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1930,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-now"
+  },
+  "claims": [
+    "c-great-arches",
+    "c-levels",
+    "c-fin-render",
+    "c-col-outer-now"
+  ],
+  "replaces": "dome-block-1849"
+}

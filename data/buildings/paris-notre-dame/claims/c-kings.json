@@ -1,0 +1,19 @@
+{
+  "id": "c-kings",
+  "attribute": "kings.statues",
+  "value": "28 statues, pulled down in 1793 and carved anew during the restoration",
+  "level": "documented",
+  "valid_from": 1220,
+  "valid_to": null,
+  "sources": [
+    "fr_wikipedia",
+    "en_wikipedia",
+    "bisson_west",
+    "loc_baldus_west",
+    "dag_1841"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The daguerreotype of 1841 shows the gallery empty."
+}

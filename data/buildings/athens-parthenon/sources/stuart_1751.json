@@ -1,0 +1,25 @@
+{
+  "id": "stuart_1751",
+  "url": "https://commons.wikimedia.org/wiki/File:The_eastern_side_of_the_Parthenon,_1751.jpg",
+  "title": "View 1751: east front with houses and the mosque",
+  "kind": "drawing",
+  "note": "Coloured print after Stuart. All eight east columns, both ends of the pediment with figures and a small arched niche, the mosque behind, houses in front.",
+  "date": "1751",
+  "date_basis": "caption of the print",
+  "author": "James Stuart and Nicholas Revett",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "22249648b9207355066d6e95f2a3882ffcac8fae772e1cf0e15ecbd0731db9fb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97165,
+    "lon": 23.72785,
+    "heading_deg": 262,
+    "shows": "east front, mosque and houses",
+    "approximate": true
+  }
+}

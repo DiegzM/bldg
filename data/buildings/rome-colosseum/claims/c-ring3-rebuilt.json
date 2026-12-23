@@ -1,0 +1,20 @@
+{
+  "id": "c-ring3-rebuilt",
+  "attribute": "ring_3.rebuilt",
+  "value": "a stretch of ring 3 on the south was rebuilt with brick arches on travertine springers, two storeys, no brick wall on top; its plaque names Gregory XVI, year 14 (1844 to 1845)",
+  "level": "inferred",
+  "valid_from": 1845,
+  "valid_to": null,
+  "sources": [
+    "outside_2026_22",
+    "outside_2026_23",
+    "alinari_5817",
+    "drone_south",
+    "piranesi_1776",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "Plaque read in the photo; the 1776 view shows a gap in ring 3 on the south. Bays 53 to 59, read with the fitted cameras. The text names Salvi and the side toward Via di San Gregorio.",
+  "derived_from": [],
+  "note": ""
+}

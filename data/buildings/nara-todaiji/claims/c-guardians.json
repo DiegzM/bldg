@@ -1,0 +1,15 @@
+{
+  "id": "c-guardians",
+  "attribute": "guardians",
+  "value": "two standing guardian kings of brown wood on rocks in the back corners, about 6 m high",
+  "valid_from": 1709,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "guardian_2023"
+  ],
+  "locator": null,
+  "method": "one of the two seen in the photo, height judged against the columns; the other drawn as its mirror; their date was not found",
+  "derived_from": [],
+  "note": "Plain stand-ins."
+}

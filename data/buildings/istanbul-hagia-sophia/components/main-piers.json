@@ -1,0 +1,101 @@
+{
+  "id": "main-piers",
+  "name": "Four main piers",
+  "generator": "hsoph_piers",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "blocks": [
+      [
+        [
+          [
+            10.9,
+            16.0
+          ],
+          [
+            15.5,
+            16.0
+          ],
+          [
+            15.5,
+            15.0
+          ],
+          [
+            20.9,
+            15.0
+          ],
+          [
+            22.15,
+            18.4
+          ],
+          [
+            18.6,
+            21.35
+          ],
+          [
+            18.6,
+            22.9
+          ],
+          [
+            16.9,
+            22.9
+          ],
+          [
+            16.9,
+            21.35
+          ],
+          [
+            12.7,
+            21.35
+          ],
+          [
+            12.7,
+            22.9
+          ],
+          [
+            10.9,
+            22.9
+          ]
+        ],
+        0,
+        24.12,
+        "all"
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble-wall"
+  },
+  "color": {
+    "claim": "c-col-marble-wall"
+  },
+  "claims": [
+    "c-piers",
+    "c-plan",
+    "c-fin-marble-wall",
+    "c-col-marble-wall"
+  ]
+}

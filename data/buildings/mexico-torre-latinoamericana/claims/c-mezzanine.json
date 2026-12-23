@@ -1,0 +1,16 @@
+{
+  "id": "c-mezzanine",
+  "attribute": "mezzanine.form",
+  "value": "tall windows two panes high over the shops, for the public rooms of the insurer and a bank",
+  "level": "documented",
+  "valid_from": 1955,
+  "valid_to": null,
+  "sources": [
+    "commons_corner_2015",
+    "commons_el_rule_2019"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,45 @@
+{
+  "id": "rotunda-masonry-1863",
+  "name": "Round masonry wall of the Rotunda above the roofs, under the iron base",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            16.4,
+            18.65
+          ],
+          [
+            16.4,
+            25.9
+          ],
+          [
+            14.66,
+            25.9
+          ],
+          [
+            14.66,
+            20.5
+          ]
+        ]
+      }
+    ],
+    "n": 72
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-skirt",
+    "c-color-brick"
+  ],
+  "replaces": "rotunda-masonry",
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

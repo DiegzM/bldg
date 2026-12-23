@@ -1,0 +1,16 @@
+{
+  "id": "c-ruin-convento",
+  "attribute": "long_barrack.ruin",
+  "value": "south 16 m still two storeys, then one storey, north hall one tall storey",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "blake_1845",
+    "everett_plan_1846"
+  ],
+  "locator": "picture",
+  "method": "Lengths and heights read off Blake's sketch against the known length of the building.",
+  "derived_from": [],
+  "note": ""
+}

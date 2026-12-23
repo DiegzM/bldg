@@ -1,0 +1,17 @@
+{
+  "id": "c-porch-gable",
+  "attribute": "porch.gable",
+  "value": "gable from 17.45 at the eaves to 24.97 at the peak, both above the floor; 35.7 wide at the cornice edge, which stands 1.2 out from the beam",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_front",
+    "fpir_long",
+    "desgodetz_front"
+  ],
+  "locator": "111:9 palmi to the peak",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

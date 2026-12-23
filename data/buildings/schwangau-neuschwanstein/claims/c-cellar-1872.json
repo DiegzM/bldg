@@ -1,0 +1,15 @@
+{
+  "id": "c-cellar-1872",
+  "attribute": "palas.first_stages",
+  "value": "cellar finished 1872, up to the first floor by 1876",
+  "valid_from": 1872,
+  "valid_to": 1876,
+  "level": "documented",
+  "sources": [
+    "enwiki"
+  ],
+  "locator": "Construction",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

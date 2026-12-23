@@ -1,0 +1,16 @@
+{
+  "id": "c-statue",
+  "attribute": "statue",
+  "value": "A robed figure with a child stands on a curved pedestal before the west transept.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1d_1",
+    "plaza_1989"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Known as the Serra statue. In place by 1936; 1920 is a guess. The plaque is blank here."
+}

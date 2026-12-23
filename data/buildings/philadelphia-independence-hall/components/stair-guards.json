@@ -1,0 +1,39 @@
+{
+ "id": "stair-guards",
+ "name": "Rails of the landings",
+ "generator": "ihall_guard",
+ "params": {
+  "runs": [
+   [
+    13.93,
+    -6.66,
+    18.63,
+    -6.66,
+    4.1
+   ],
+   [
+    15.16,
+    -1.84,
+    20.4,
+    -1.84,
+    7.24
+   ]
+  ],
+  "height": 0.95
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-stair-hall",
+  "c-stair-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

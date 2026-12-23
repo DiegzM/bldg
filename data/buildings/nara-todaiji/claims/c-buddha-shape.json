@@ -1,0 +1,19 @@
+{
+  "id": "c-buddha-shape",
+  "attribute": "buddha.shape",
+  "value": "plain simplified seated figure, right hand raised, left on the knee, about 12 m across the knees, on a round seat of 28 petals",
+  "valid_from": 749,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "buddha_front_2023",
+    "buddha_side_1935",
+    "wiki_buddha"
+  ],
+  "locator": null,
+  "method": "proportions from the photos against the temple's sizes; a stand-in, not a portrait",
+  "derived_from": [
+    "c-buddha-size"
+  ],
+  "note": ""
+}

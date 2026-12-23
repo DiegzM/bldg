@@ -1,0 +1,16 @@
+{
+  "id": "c-pulpits",
+  "attribute": "sanctuary.pulpits",
+  "value": "white marble with a round cross",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_nave_2024",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

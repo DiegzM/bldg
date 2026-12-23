@@ -1,0 +1,65 @@
+{
+  "id": "rail_42",
+  "name": "Railing over floor 41",
+  "generator": "roof_rail",
+  "params": {
+    "runs": [
+      [
+        [
+          8.76,
+          8.62
+        ],
+        [
+          25.52,
+          8.62
+        ]
+      ],
+      [
+        [
+          25.52,
+          8.62
+        ],
+        [
+          25.52,
+          25.38
+        ]
+      ],
+      [
+        [
+          25.52,
+          25.38
+        ],
+        [
+          8.76,
+          25.38
+        ]
+      ],
+      [
+        [
+          8.76,
+          25.38
+        ],
+        [
+          8.76,
+          8.62
+        ]
+      ]
+    ],
+    "z": 132.6,
+    "height": 0.5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-rails",
+    "c-steel-color"
+  ]
+}

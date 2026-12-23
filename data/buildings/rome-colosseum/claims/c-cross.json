@@ -1,0 +1,18 @@
+{
+  "id": "c-cross",
+  "attribute": "arena.cross",
+  "value": "a wooden cross more than 4 m tall stood on steps in the middle of the arena",
+  "level": "documented",
+  "valid_from": 1750,
+  "valid_to": 1874,
+  "sources": [
+    "park_christian",
+    "altobelli_1860",
+    "alinari_5823",
+    "piranesi_1776"
+  ],
+  "locator": "1750, 1874",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

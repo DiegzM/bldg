@@ -1,0 +1,24 @@
+{
+  "id": "roof_b",
+  "url": "https://commons.wikimedia.org/wiki/File:Vista_desde_la_torre_de_la_mezquita-catedral_de_C%C3%B3rdoba_02.jpg",
+  "title": "Roofs from the bell tower, 2024: west part",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Roof ridges and gutters of the western aisles, the Gothic nave above them.",
+  "date": "2024-06-22",
+  "date_basis": "photo data on the file page",
+  "author": "Rodelar",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879542,
+    "lon": -4.78032,
+    "heading_deg": 158.5,
+    "shows": "western aisle roofs from the north",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "2ebe47469d9b206b08eb2e3d13fbf3b37f1642c4c4ce560bf84f58ec71645021",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

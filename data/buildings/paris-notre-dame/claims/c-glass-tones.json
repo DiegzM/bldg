@@ -1,0 +1,16 @@
+{
+  "id": "c-glass-tones",
+  "attribute": "glass.tones",
+  "value": "deep blue and red inside, dark gray from outside",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "fl_apse_in_2025",
+    "fl_apse_detail_2015"
+  ],
+  "locator": null,
+  "method": "seen in the photos of the high windows; the pattern of the glass is drawn plain",
+  "derived_from": [],
+  "note": "From 1756 to the 1800s most windows were plain white glass; the model keeps one glass."
+}

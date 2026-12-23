@@ -1,0 +1,24 @@
+{
+  "id": "patio_a",
+  "url": "https://commons.wikimedia.org/wiki/File:Cordoba,_Spain_(5458990383).jpg",
+  "title": "Crossing seen from the court, 2007",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Drum and crossing roof over the court front; scaffold on the choir.",
+  "date": "2007-07-19",
+  "date_basis": "photo data on the file page",
+  "author": "Nigel's Europe & beyond",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879776,
+    "lon": -4.77955,
+    "heading_deg": 170.3,
+    "shows": "crossing from the court",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "9bb7fe284c8a5c47a37b128961e9d1f7509c697ab20cb6338077487d4e680d52",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

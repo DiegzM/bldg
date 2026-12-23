@@ -1,0 +1,47 @@
+{
+  "id": "foundation-center-east",
+  "name": "Foundation under the wall behind the portico",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        15.45,
+        -25.35
+      ],
+      [
+        16.15,
+        -25.35
+      ],
+      [
+        16.15,
+        25.35
+      ],
+      [
+        15.45,
+        25.35
+      ]
+    ],
+    "z0": -1.2,
+    "z1": 0.03,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-foundations",
+    "c-center-1826",
+    "c-old-size",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

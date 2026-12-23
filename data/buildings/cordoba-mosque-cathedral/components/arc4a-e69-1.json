@@ -1,0 +1,73 @@
+{
+  "id": "arc4a-e69-1",
+  "name": "Almanzor's arcade, north, line E69 (part)",
+  "generator": "mqc_arcade",
+  "params": {
+    "n": 3,
+    "bay": 3.08,
+    "shaft": [
+      0.235,
+      0.215,
+      2.9
+    ],
+    "cap": {
+      "h": 0.6,
+      "w": 0.35,
+      "slab": 0.3,
+      "slab_w": 0.41,
+      "tone": "#cfc6b0"
+    },
+    "low": {
+      "r": 1.188,
+      "ring": 0.58,
+      "t": 0.55,
+      "drop": 18,
+      "n": 13
+    },
+    "pier": {
+      "w": 0.62,
+      "t": 0.72,
+      "corbel": 0.6,
+      "n": 3
+    },
+    "high": {
+      "spring": 6.15,
+      "r": 1.165,
+      "ring": 0.6,
+      "t": 1.07,
+      "n": 13
+    },
+    "top": 10.3,
+    "ends": [
+      "column",
+      "column"
+    ],
+    "red": "#ad5a42",
+    "cream": "#dccbb2",
+    "gutter": "#7d7364",
+    "tones": [
+      "#5c5b5b",
+      "#98766a"
+    ]
+  },
+  "position": [
+    68.8,
+    -39.96,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-plan",
+    "c-heights",
+    "c-columns",
+    "c-color-plaster",
+    "c-color-red",
+    "c-color-cream",
+    "c-color-lead"
+  ],
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone",
+  "attribute": "color.stone",
+  "value": "#b9ab92",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "zuo_west_2025",
+    "site_1998"
+  ],
+  "locator": null,
+  "method": "Eye match on the cleaned sandstone in daylight.",
+  "derived_from": [],
+  "note": ""
+}

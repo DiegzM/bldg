@@ -1,0 +1,17 @@
+{
+  "id": "c-dome-1894",
+  "attribute": "dome.1894",
+  "value": "iron and glass vault on a rectangular stone drum of 38.74 by 34.725 m, foot at 38.5 m, upper ring at 53.5 m, over the chamber",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "zfb_dome_section",
+    "zfb_atlas_1897",
+    "zfb_text_1897"
+  ],
+  "locator": "sheet 63, figures 1 and 2; sheet 64, figure 1",
+  "method": "The printed levels are taken to count from the ground outside. The dome's place, about 2.2 m east of the middle of the building, comes from the plan and the solved photographs (1 m either way).",
+  "derived_from": [],
+  "note": ""
+}

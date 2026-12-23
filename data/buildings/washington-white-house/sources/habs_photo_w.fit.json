@@ -1,0 +1,240 @@
+{
+  "source": "habs_photo_w",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026236pv.jpg",
+  "size_px": [
+    1024,
+    727
+  ],
+  "points": [
+    {
+      "px": [
+        194,
+        266
+      ],
+      "at": [
+        -0.23,
+        25.28,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        315,
+        266
+      ],
+      "at": [
+        -0.23,
+        20.82,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        438,
+        266
+      ],
+      "at": [
+        -0.23,
+        16.37,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        620.6,
+        266
+      ],
+      "at": [
+        -0.23,
+        9.63,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        744,
+        266
+      ],
+      "at": [
+        -0.23,
+        5.15,
+        14.5
+      ],
+      "what": "pilaster top"
+    },
+    {
+      "px": [
+        260,
+        287
+      ],
+      "at": [
+        0,
+        22.95,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        260,
+        363.5
+      ],
+      "at": [
+        0,
+        22.95,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        379,
+        287
+      ],
+      "at": [
+        0,
+        18.61,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        379,
+        363
+      ],
+      "at": [
+        0,
+        18.61,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        680.6,
+        284
+      ],
+      "at": [
+        0,
+        7.38,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        680.6,
+        360
+      ],
+      "at": [
+        0,
+        7.38,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        802,
+        283
+      ],
+      "at": [
+        0,
+        2.93,
+        13.72
+      ],
+      "what": "second floor window head"
+    },
+    {
+      "px": [
+        802,
+        359
+      ],
+      "at": [
+        0,
+        2.93,
+        10.9
+      ],
+      "what": "second floor window sill"
+    },
+    {
+      "px": [
+        261,
+        429.4
+      ],
+      "at": [
+        0,
+        22.95,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        261,
+        525.5
+      ],
+      "at": [
+        0,
+        22.95,
+        4.77
+      ],
+      "what": "state floor window sill"
+    },
+    {
+      "px": [
+        379,
+        429
+      ],
+      "at": [
+        0,
+        18.61,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        681,
+        426
+      ],
+      "at": [
+        0,
+        7.38,
+        8.32
+      ],
+      "what": "state floor window head"
+    },
+    {
+      "px": [
+        83.5,
+        347
+      ],
+      "at": [
+        18.67,
+        38.28,
+        14.5
+      ],
+      "what": "portico outer column top"
+    },
+    {
+      "px": [
+        163,
+        347
+      ],
+      "at": [
+        18.67,
+        33.78,
+        14.5
+      ],
+      "what": "portico middle column top"
+    }
+  ],
+  "level": true,
+  "note": "large-format camera with lens shift"
+}

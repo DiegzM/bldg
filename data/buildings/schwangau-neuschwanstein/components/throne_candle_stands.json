@@ -1,0 +1,46 @@
+{
+  "id": "throne_candle_stands",
+  "name": "Throne Hall: standing candelabra",
+  "generator": "nsw_candle_stands",
+  "params": {
+    "at": [
+      [
+        3.85,
+        14.2,
+        14.13
+      ],
+      [
+        11.35,
+        14.2,
+        14.13
+      ],
+      [
+        5.1,
+        19.4,
+        15.61
+      ],
+      [
+        10.1,
+        19.4,
+        15.61
+      ]
+    ],
+    "h": 2.5
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-col-gold"
+  ],
+  "rotation_deg": 11.38
+}

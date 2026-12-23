@@ -1,0 +1,35 @@
+{
+  "id": "church-south-porch",
+  "name": "Wooden porch on the south side",
+  "generator": "ala_gallery",
+  "params": {
+    "length": 11.5,
+    "depth": 2.6,
+    "floors": [
+      0.12,
+      3.4
+    ],
+    "eave": 6.05,
+    "high": 6.45,
+    "posts": 6,
+    "foot": -0.7
+  },
+  "position": [
+    35.66,
+    -38.22,
+    0
+  ],
+  "valid_from": 1870,
+  "valid_to": 1900,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-wood"
+  },
+  "claims": [
+    "c-south-porch",
+    "finish-wood",
+    "color-wood"
+  ]
+}

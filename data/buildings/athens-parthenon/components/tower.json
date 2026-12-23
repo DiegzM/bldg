@@ -1,0 +1,31 @@
+{
+  "id": "tower",
+  "name": "Stair tower",
+  "generator": "parth_tower",
+  "params": {
+    "x0": 7.02,
+    "y0": 6.4,
+    "x1": 10.3,
+    "y1": 10.2,
+    "z0": 2.583,
+    "z1": 14.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1205,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-tower",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

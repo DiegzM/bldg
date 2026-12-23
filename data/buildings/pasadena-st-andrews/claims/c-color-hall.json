@@ -1,0 +1,15 @@
+{
+  "id": "c-color-hall",
+  "attribute": "hall.color",
+  "value": "#b39c7a",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "yelp_hall"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

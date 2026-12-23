@@ -1,0 +1,17 @@
+{
+  "id": "c-assembly-haviland",
+  "attribute": "room.assembly_haviland",
+  "value": "flat ceiling, heavy Doric frieze and fluted pilasters, 1831 to the 1960s",
+  "valid_from": 1831,
+  "valid_to": 1964,
+  "level": "documented",
+  "sources": [
+    "interior_1856",
+    "assembly_1905",
+    "nps_architecture"
+  ],
+  "locator": "what the two pictures show",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

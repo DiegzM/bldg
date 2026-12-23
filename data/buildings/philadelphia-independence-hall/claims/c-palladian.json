@@ -1,0 +1,15 @@
+{
+  "id": "c-palladian",
+  "attribute": "tower.south_window",
+  "value": "Palladian window: middle light 1.8 m wide with a round head, sill 5.3 m, head 9.67 m, side lights 0.86 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_18"
+  ],
+  "locator": "scaled from the south elevation",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

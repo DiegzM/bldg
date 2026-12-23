@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-floor",
+  "attribute": "finish.floor",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": "Pale stone slabs on the terrace; the same is taken for halls.",
+  "derived_from": [],
+  "note": ""
+}

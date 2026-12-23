@@ -1,0 +1,16 @@
+{
+  "id": "c-ribs-1835",
+  "attribute": "church.arches_down",
+  "value": "arches pulled down in late 1835 to make a ramp for cannon",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_roof",
+    "habs_record"
+  ],
+  "locator": "Maverick's letter of 3 July 1847",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

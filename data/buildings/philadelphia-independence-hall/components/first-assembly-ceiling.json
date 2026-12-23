@@ -1,0 +1,28 @@
+{
+ "id": "first-assembly-ceiling",
+ "name": "Coved ceiling, 1748",
+ "generator": "ihall_cove",
+ "params": {
+  "x0": 19.69,
+  "y0": 0.635,
+  "x1": 31.49,
+  "y1": 12.975,
+  "z": 5.64,
+  "flat": 6.77,
+  "reach": 1.28
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1748,
+ "valid_to": 1816,
+ "claims": [
+  "c-assembly-room",
+  "finish-interior"
+ ],
+ "finish": {
+  "claim": "finish-interior"
+ }
+}

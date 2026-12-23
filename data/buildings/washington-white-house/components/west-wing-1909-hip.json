@@ -1,0 +1,45 @@
+{
+ "id": "west-wing-1909-hip",
+ "name": "West Wing of 1909, hipped roof",
+ "generator": "wh_roof",
+ "params": {
+  "rings": [
+   [
+    -83.95,
+    -24.05,
+    -52.45,
+    5.45,
+    7.41
+   ],
+   [
+    -83.95,
+    -24.05,
+    -52.45,
+    5.45,
+    7.47
+   ],
+   [
+    -77.45,
+    -17.55,
+    -58.95,
+    -1.05,
+    8.9
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1909,
+ "valid_to": 1934,
+ "claims": [
+  "c-west-wing-1909",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ },
+ "replaces": "west-wing-first-hip"
+}

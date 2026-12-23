@@ -1,0 +1,68 @@
+{
+  "id": "buttress-1317-s",
+  "name": "Buttresses of 1317, south",
+  "generator": "hsoph_buttress",
+  "params": {
+    "items": [
+      {
+        "at": [
+          -14.4,
+          -50
+        ],
+        "to": 90,
+        "width": 7.999999999999998,
+        "pier": 13.6,
+        "height": 15,
+        "slope": 4,
+        "courses": [
+          3.2,
+          6.6
+        ],
+        "pass": [
+          11.0,
+          2.5,
+          4.0
+        ]
+      },
+      {
+        "at": [
+          -0.52,
+          -48
+        ],
+        "to": 90,
+        "width": 8.95,
+        "pier": 11.98,
+        "height": 15,
+        "slope": 4,
+        "courses": [
+          3.2,
+          6.6
+        ],
+        "pass": [
+          9.38,
+          2.5,
+          4.0
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1317,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-buttress-1317",
+    "c-buttress-places",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

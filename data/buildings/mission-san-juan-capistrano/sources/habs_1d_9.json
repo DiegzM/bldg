@@ -1,0 +1,25 @@
+{
+  "id": "habs_1d_9",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_REFECTORY,_PADRES_HOUSE,_LOOKING_SOUTHWEST_-_Mission_San_Juan_Capistrano,_Padre%27s_Campanerio,_Olive_HABS_CAL,30-SAJUC,1D-9.tif",
+  "title": "HABS photo 1D-9: refectory looking south-west",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "e09084c1436b4c7e97e9e0150de483aeaac820886ee2a4563e806a12b92b5d69",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 224,
+    "shows": "heavy beams, stone-framed door, whitewash",
+    "approximate": true
+  }
+}

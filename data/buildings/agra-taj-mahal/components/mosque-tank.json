@@ -1,0 +1,49 @@
+{
+ "id": "mosque-tank",
+ "name": "Tank before the mosque",
+ "generator": "tajm_pool",
+ "params": {
+  "outline": [
+   [
+    -5.75,
+    -4.1
+   ],
+   [
+    5.75,
+    -4.1
+   ],
+   [
+    5.75,
+    4.1
+   ],
+   [
+    -5.75,
+    4.1
+   ]
+  ],
+  "rim": 0.6,
+  "z_rim": 0.35,
+  "z_water": 0.12,
+  "z_bed": -0.6
+ },
+ "position": [
+  -82,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-mosque",
+  "c-mosque",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

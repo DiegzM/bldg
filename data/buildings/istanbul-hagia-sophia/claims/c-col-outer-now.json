@@ -1,0 +1,17 @@
+{
+  "id": "c-col-outer-now",
+  "attribute": "color.outer walls today",
+  "value": "#cbb0a5",
+  "valid_from": 1930,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_w_2009",
+    "commons_sw_2024",
+    "commons_sw_2016"
+  ],
+  "locator": null,
+  "method": "read by eye from daylight photos, lit and shaded parts averaged; made paler after laying the model over the photos",
+  "derived_from": [],
+  "note": "How pink the walls were between 1930 and the first color photos is not known."
+}

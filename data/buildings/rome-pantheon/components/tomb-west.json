@@ -1,0 +1,26 @@
+{
+  "id": "tomb-west",
+  "name": "Tomb of Victor Emmanuel II",
+  "generator": "panth_tomb",
+  "params": {
+    "r": 24.65,
+    "at": 270,
+    "back": 25.5,
+    "kind": "plate"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1885,
+  "valid_to": null,
+  "claims": [
+    "c-tomb-west",
+    "c-color-bronze"
+  ],
+  "color": {
+    "claim": "c-color-bronze"
+  },
+  "note": "The words on the plate are left out."
+}

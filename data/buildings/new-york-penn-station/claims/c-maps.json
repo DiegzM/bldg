@@ -1,0 +1,16 @@
+{
+  "id": "c-maps",
+  "attribute": "waiting_room.maps",
+  "value": "six panels of about 20 x 8.3 m, drawn as plain colored fields",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_section",
+    "asce_gibbs"
+  ],
+  "locator": "plate 302; ASCE p. 250 (six maps by Jules Guerin)",
+  "method": "Size scaled from the section. The maps themselves are not drawn",
+  "derived_from": [],
+  "note": ""
+}

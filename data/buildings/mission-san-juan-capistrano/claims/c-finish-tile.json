@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-tile",
+  "attribute": "finish.roof",
+  "value": "clay-tile",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "plaza_2019",
+    "school_2019"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

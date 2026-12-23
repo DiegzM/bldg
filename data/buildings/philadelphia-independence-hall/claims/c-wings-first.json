@@ -1,0 +1,15 @@
+{
+  "id": "c-wings-first",
+  "attribute": "wings.first",
+  "value": "arcades and wing buildings in use by 1736, demolished 1812",
+  "valid_from": 1736,
+  "valid_to": 1812,
+  "level": "documented",
+  "sources": [
+    "habs_01"
+  ],
+  "locator": "paragraph 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

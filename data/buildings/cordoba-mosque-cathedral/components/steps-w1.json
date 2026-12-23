@@ -1,0 +1,32 @@
+{
+  "id": "steps-w1",
+  "name": "Steps at the gate of San Esteban",
+  "generator": "mqc_stoops",
+  "params": {
+    "ys": [
+      21.2
+    ],
+    "w": 7.4,
+    "d": 1.55,
+    "foot": -5
+  },
+  "position": [
+    -38.2,
+    0,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 786,
+  "valid_to": null,
+  "claims": [
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

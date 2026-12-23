@@ -1,0 +1,15 @@
+{
+  "id": "c-col-marble",
+  "attribute": "color.grey-white marble",
+  "value": "#d5d2ca",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": null,
+  "method": "usual tone of Proconnesian marble in photos",
+  "derived_from": [],
+  "note": ""
+}

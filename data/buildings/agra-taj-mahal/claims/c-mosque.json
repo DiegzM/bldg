@@ -1,0 +1,19 @@
+{
+  "id": "c-mosque",
+  "attribute": "mosque.size",
+  "value": "56.6 x 23.4 m; flank wall 20.6, portal 23.8, middle dome tip 42.5 m above the terrace",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wp_koch_table",
+    "hodgson_1843",
+    "mosque_1976",
+    "guesthouse_2019",
+    "guesthouse_north_2016"
+  ],
+  "locator": "table: 56.6 x 23.38 x 20.3 m, 25 to 29 gaz; 185 ft 2.97 in",
+  "method": "plan from the surveys; heights solved from two photographs (solves/mosque.json) scaled to the table; Bourne's fitted camera puts the portal spire at 30.1 against 29.2; a third photo, from across the river, differs by up to 0.8 m",
+  "derived_from": [],
+  "note": ""
+}

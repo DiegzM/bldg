@@ -1,0 +1,18 @@
+{
+  "id": "c-ruin-entablature",
+  "attribute": "ruin.entablature",
+  "value": "the beams, triglyphs and cornice went with the fallen columns; ends complete. Since 1933 the south architrave runs from the west corner to the middle of the 8th column (x 30.3), its triglyphs to the 7th (x 26.6)",
+  "level": "documented",
+  "valid_from": 1687,
+  "valid_to": null,
+  "sources": [
+    "stuart_1751",
+    "girault_1842",
+    "photo_se_2020",
+    "photo_s_2022"
+  ],
+  "locator": "the views",
+  "method": "the ends since 1933 are read through the fitted camera of 2022",
+  "derived_from": [],
+  "note": ""
+}

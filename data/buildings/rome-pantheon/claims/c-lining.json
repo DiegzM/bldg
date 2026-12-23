@@ -1,0 +1,17 @@
+{
+  "id": "c-lining",
+  "attribute": "rotunda.wall_lining",
+  "value": "marble lining between the recesses, heights above the floor: plain white 0 to 2.2; beside each shrine a green-framed strip 2.55 to 6.5 with a yellow panel 2.75-3.4, a dark veined one 3.6-5.45 and a yellow one 5.65-6.3; white band 6.4-6.8, dark green 6.85-7.05, white 7.05-7.4; green-framed field 7.45-9.2 with a yellow oblong in the middle and a yellow square with a dark disc 1.2 across at each side; white molding 9.2-9.4; row of seven upright panels 9.4-10.4, dark veined and yellow by turns, dark at both ends. Frieze of the entablature porphyry",
+  "level": "inferred",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013",
+    "inside_south_2008",
+    "digital_piranesi"
+  ],
+  "locator": null,
+  "method": "heights read off the bay at 292.5 degrees in the 2013 photo, scaled between the ledge at 2.2 and the top of the shrine capitals at 6.5; the pilaster top then comes out at 10.55 against 10.6 in the drawings",
+  "derived_from": [],
+  "note": ""
+}

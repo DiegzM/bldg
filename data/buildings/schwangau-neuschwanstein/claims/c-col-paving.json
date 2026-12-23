@@ -1,0 +1,15 @@
+{
+  "id": "c-col-paving",
+  "attribute": "color.paving",
+  "value": "#b5ada3",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop20"
+  ],
+  "locator": null,
+  "method": "Median of a sunlit patch in the cited photograph of the upper court (#d6c8c1, sunlit), toned down against the grey of the 2019 photograph.",
+  "derived_from": [],
+  "note": ""
+}

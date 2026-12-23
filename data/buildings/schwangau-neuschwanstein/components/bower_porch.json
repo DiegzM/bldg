@@ -1,0 +1,41 @@
+{
+  "id": "bower_porch",
+  "name": "Bower: porch balcony to the court",
+  "generator": "nsw_arcade",
+  "params": {
+    "a": [
+      15.2,
+      -7.9
+    ],
+    "b": [
+      11.1,
+      -7.9
+    ],
+    "z": 5.3,
+    "count": 3,
+    "height": 2.5,
+    "top": 8.2,
+    "pier": 0.3,
+    "thick": 0.35,
+    "rail": 0.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1890,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-bower",
+    "c-years-bower",
+    "c-windows-bower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

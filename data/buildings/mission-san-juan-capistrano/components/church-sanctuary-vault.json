@@ -1,0 +1,83 @@
+{
+  "id": "church-sanctuary-vault",
+  "name": "Vault of the sanctuary",
+  "generator": "sail_vault",
+  "params": {
+    "ring": [
+      [
+        0.13,
+        46.9
+      ],
+      [
+        8.77,
+        46.9
+      ],
+      [
+        8.77,
+        50.85
+      ],
+      [
+        7.14,
+        55.2
+      ],
+      [
+        1.76,
+        55.2
+      ],
+      [
+        0.13,
+        50.85
+      ]
+    ],
+    "center": [
+      4.45,
+      50.9
+    ],
+    "spring": 7.9,
+    "flat": 0.86,
+    "ribs": [
+      [
+        0.15,
+        50.85
+      ],
+      [
+        8.75,
+        50.85
+      ],
+      [
+        7.14,
+        55.15
+      ],
+      [
+        1.76,
+        55.15
+      ],
+      [
+        0.15,
+        47.2
+      ],
+      [
+        8.75,
+        47.2
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-sanctuary",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

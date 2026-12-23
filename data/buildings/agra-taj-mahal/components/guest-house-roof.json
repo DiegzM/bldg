@@ -1,0 +1,48 @@
+{
+ "id": "guest-house-roof",
+ "name": "Guest house (the mosque's twin), roof",
+ "generator": "tajm_slab",
+ "params": {
+  "outline": [
+   [
+    -27.099999999999998,
+    -10.35
+   ],
+   [
+    27.099999999999998,
+    -10.35
+   ],
+   [
+    27.099999999999998,
+    10.35
+   ],
+   [
+    -27.099999999999998,
+    10.35
+   ]
+  ],
+  "z0": 19.400000000000002,
+  "z1": 19.700000000000003,
+  "sides": false
+ },
+ "position": [
+  138.8,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-mosque",
+  "c-mosque",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "rotation_deg": 270,
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

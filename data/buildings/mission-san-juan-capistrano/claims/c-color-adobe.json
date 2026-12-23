@@ -1,0 +1,16 @@
+{
+  "id": "c-color-adobe",
+  "attribute": "color.adobe",
+  "value": "#a58a68",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1a_6",
+    "chs_727"
+  ],
+  "locator": null,
+  "method": "Adobe bricks in rows, seen in black and white; the color is a usual one for adobe.",
+  "derived_from": [],
+  "note": ""
+}

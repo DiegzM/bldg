@@ -1,0 +1,31 @@
+{
+  "id": "altar-early",
+  "name": "Altar of the first church",
+  "generator": "panth_altar",
+  "params": {
+    "y": -21.3,
+    "width": 2.2,
+    "steps": 2,
+    "rise": 0.15,
+    "gradine": 0.1,
+    "cross": 0,
+    "candles": 0,
+    "color": "#ddd8cc",
+    "inlay": "#6a2e2e"
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 609,
+  "valid_to": 1711,
+  "claims": [
+    "c-altar-medieval",
+    "c-color-white-marble",
+    "c-color-porphyry"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

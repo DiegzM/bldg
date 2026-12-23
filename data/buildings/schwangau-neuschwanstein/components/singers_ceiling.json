@@ -1,0 +1,46 @@
+{
+  "id": "singers_ceiling",
+  "name": "Singers' Hall: coffered timber ceiling",
+  "generator": "nsw_timber_ceiling",
+  "params": {
+    "x0": -25.52,
+    "x1": -1.18,
+    "line": [
+      [
+        -7.32,
+        24.58
+      ],
+      [
+        -4.05,
+        27.8
+      ],
+      [
+        -0.55,
+        27.8
+      ],
+      [
+        2.72,
+        24.58
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-timber"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-timber",
+    "c-col-timber"
+  ]
+}

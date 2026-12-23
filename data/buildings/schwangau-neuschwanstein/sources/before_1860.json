@@ -1,0 +1,24 @@
+{
+  "id": "before_1860",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Baustelle_1875_und_kleine_Ansicht_1860.jpg",
+  "title": "The rock about 1860 and the building site about 1875",
+  "kind": "photo",
+  "note": "Small inset: the wooded ridge with a stub of ruin on its top, before the castle.",
+  "date": "1860/1875",
+  "date_basis": "file page",
+  "author": "unknown photographers",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5553,
+    "lon": 10.7484,
+    "heading_deg": 25,
+    "shows": "the ridge from the gorge side",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "4064f26e5f14211960360611d804dff7abb5f71aa9083a76530f2e17c16c914a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

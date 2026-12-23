@@ -1,0 +1,17 @@
+{
+  "id": "c-drives",
+  "attribute": "drives.size",
+  "value": "two sloping drives inside the side ranges, about 14 m wide, down to -5.03 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_gibbs",
+    "asce_steel",
+    "mono_plan"
+  ],
+  "locator": "ASCE p. 192 (30 ft 6 in bays, more than 6 per cent)",
+  "method": "Written bays and slope, plan scaled",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-burned",
+  "attribute": "event.burned",
+  "value": "Both wings burned by British troops on August 24, 1814; walls stood, floors and roofs of much of the north wing were lost",
+  "valid_from": 1814,
+  "valid_to": 1819,
+  "level": "documented",
+  "sources": [
+    "allen_03",
+    "brown_latrobe"
+  ],
+  "locator": "chapter 3; plate 58",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

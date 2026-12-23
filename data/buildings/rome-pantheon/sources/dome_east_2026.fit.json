@@ -1,0 +1,118 @@
+{
+ "source": "dome_east_2026",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pantheon_roof_1%2C_Rome.jpg/1280px-Pantheon_roof_1%2C_Rome.jpg",
+ "size_px": [
+  1280,
+  853
+ ],
+ "points": [
+  {
+   "px": [
+    707,
+    413
+   ],
+   "at": [
+    17.15,
+    33.8,
+    31.87
+   ],
+   "what": "top corner of the block, north-east"
+  },
+  {
+   "px": [
+    1093,
+    407
+   ],
+   "at": [
+    -17.15,
+    33.8,
+    31.87
+   ],
+   "what": "top corner of the block, north-west"
+  },
+  {
+   "px": [
+    940,
+    440
+   ],
+   "at": [
+    0,
+    33.8,
+    30.6
+   ],
+   "what": "peak of the upper gable"
+  },
+  {
+   "px": [
+    700,
+    667
+   ],
+   "at": [
+    17.15,
+    33.8,
+    23.42
+   ],
+   "what": "middle cornice, north-east corner of the block"
+  },
+  {
+   "px": [
+    933,
+    520
+   ],
+   "at": [
+    0,
+    32.85,
+    26.27
+   ],
+   "what": "porch ridge at the block"
+  },
+  {
+   "px": [
+    417,
+    587
+   ],
+   "at": [
+    19.76,
+    19.76,
+    24.75
+   ],
+   "what": "slit window at 45 degrees, middle"
+  },
+  {
+   "px": [
+    218,
+    583
+   ],
+   "at": [
+    25.82,
+    10.7,
+    24.75
+   ],
+   "what": "slit window at 67.5 degrees, middle"
+  },
+  {
+   "px": [
+    69,
+    560
+   ],
+   "at": [
+    27.95,
+    0.0,
+    24.75
+   ],
+   "what": "slit window at 90 degrees, middle"
+  },
+  {
+   "px": [
+    502,
+    197
+   ],
+   "at": [
+    0,
+    0,
+    46.75
+   ],
+   "what": "middle of the oculus rim"
+  }
+ ]
+}

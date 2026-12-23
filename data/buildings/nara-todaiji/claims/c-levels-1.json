@@ -1,0 +1,18 @@
+{
+  "id": "c-levels-1",
+  "attribute": "height.first_hall",
+  "value": "from the yard: lower roof edge 17.1 m, raised middle 19.0, balcony 24.8, upper roof edge 30.4, ridge 48.8",
+  "valid_from": 752,
+  "valid_to": 1181,
+  "level": "inferred",
+  "sources": [
+    "model_hall1",
+    "model_hall1_se"
+  ],
+  "locator": null,
+  "method": "bldg solve hall1-model: Amanuma's 1:50 model from two photos, within 2 pixels, plan sizes known",
+  "derived_from": [
+    "c-bays-1"
+  ],
+  "note": "The old text says 126 feet (37.4 m), too low for the model, which follows a reading of about 156 feet. Scholars differ."
+}

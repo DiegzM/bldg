@@ -1,0 +1,41 @@
+{
+ "id": "east-rider-skeletons",
+ "name": "Iron skeletons of the lost riders",
+ "generator": "brt_wires",
+ "params": {
+  "items": [
+   [
+    -16.4,
+    -38.0,
+    38.88,
+    4.8
+   ],
+   [
+    16.4,
+    -38.0,
+    38.88,
+    4.8
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1945,
+ "valid_to": 1963,
+ "claims": [
+  "c-riders",
+  "c-damage-1945",
+  "c-battle-1945",
+  "c-rebuilt-1960s",
+  "c-color-bronze"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-bronze"
+ },
+ "note": "A loose tangle of rods, as in the 1962 photo."
+}

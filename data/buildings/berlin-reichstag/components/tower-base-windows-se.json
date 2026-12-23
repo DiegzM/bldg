@@ -1,0 +1,78 @@
+{
+ "id": "tower-base-windows-se",
+ "name": "Tower basement windows, south-east",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -5.95,
+     -11.5
+    ],
+    "b": [
+     5.95,
+     -11.5
+    ],
+    "openings": [
+     {
+      "at": 5.95,
+      "w": 3.0,
+      "sill": 1.7,
+      "head": 4.3,
+      "top": "seg",
+      "rise": 0.45,
+      "panes": [
+       4,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "a": [
+     11.5,
+     -5.95
+    ],
+    "b": [
+     11.5,
+     5.95
+    ],
+    "openings": [
+     {
+      "at": 5.95,
+      "w": 3.0,
+      "sill": 1.7,
+      "head": 4.3,
+      "top": "seg",
+      "rise": 0.45,
+      "panes": [
+       4,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim"
+ },
+ "position": [
+  57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": 1943,
+ "claims": [
+  "c-towers",
+  "c-built",
+  "c-bricked",
+  "c-color-sash"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-sash"
+ },
+ "note": ""
+}

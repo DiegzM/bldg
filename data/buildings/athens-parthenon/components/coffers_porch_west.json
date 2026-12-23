@@ -1,0 +1,33 @@
+{
+  "id": "coffers_porch_west",
+  "name": "Marble ceiling, west porch",
+  "generator": "parth_coffers",
+  "params": {
+    "x0": 6.91,
+    "y0": 5.86,
+    "x1": 10.54,
+    "y1": 25.03,
+    "z": 15.0,
+    "nx": 4,
+    "ny": 20
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -438,
+  "valid_to": 267,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-ceiling-peristyle",
+    "c-entablature",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

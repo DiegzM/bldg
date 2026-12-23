@@ -1,0 +1,17 @@
+{
+  "id": "c-buttress-places",
+  "attribute": "buttresses.places",
+  "value": "places and sizes of the added buttresses",
+  "valid_from": 1317,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "osm_church",
+    "esri_2025",
+    "commons_museum_sign"
+  ],
+  "locator": null,
+  "method": "map parts checked on a satellite image after taking out its lean, about 1 m",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,39 @@
+{
+  "id": "buttress-sw",
+  "name": "Great prop at the south-west",
+  "generator": "hsoph_buttress",
+  "params": {
+    "items": [
+      {
+        "at": [
+          -71,
+          -26.9
+        ],
+        "to": 0,
+        "width": 6.4,
+        "pier": 14.6,
+        "height": 14.2,
+        "slope": 3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1573,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-buttress-sinan",
+    "c-buttress-places",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "inside_2026_41",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Interior_of_the_Colosseum_41.jpg",
+  "title": "Colosseum in September 2026: arena platform from above",
+  "kind": "photo",
+  "note": "Platform and hypogeum from the terrace.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page of the same set",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "b641962a0f3c1b9aa95c1a56254721ee0b0bad99d0d361f7b207212dd57a751c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8898,
+    "lon": 12.4929,
+    "heading_deg": 300,
+    "shows": "arena platform from above",
+    "approximate": true
+  }
+}

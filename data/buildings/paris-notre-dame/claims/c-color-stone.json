@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone",
+  "attribute": "color.walls",
+  "value": "#cdc2ab",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": null,
+  "sources": [
+    "fl_apse_2013",
+    "fl_west_2025"
+  ],
+  "locator": null,
+  "method": "between the sunlit tones of the 2013 photo and the gray light of the 2025 one",
+  "derived_from": [],
+  "note": ""
+}

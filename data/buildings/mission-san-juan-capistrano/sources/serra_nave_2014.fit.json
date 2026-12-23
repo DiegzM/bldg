@@ -1,0 +1,118 @@
+{
+ "source": "serra_nave_2014",
+ "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mission_San_Juan_Capistrano%2C_CA_-_interior.jpg",
+ "size_px": [
+  1910,
+  1432
+ ],
+ "points": [
+  {
+   "px": [
+    632.8,
+    716.9
+   ],
+   "at": [
+    -20.816,
+    106.441,
+    6.94
+   ],
+   "what": "altarpiece top cornice, left"
+  },
+  {
+   "px": [
+    1246.6,
+    725.8
+   ],
+   "at": [
+    -15.041,
+    106.199,
+    6.94
+   ],
+   "what": "altarpiece top cornice, right"
+  },
+  {
+   "px": [
+    623.9,
+    986.8
+   ],
+   "at": [
+    -20.816,
+    106.441,
+    4.5
+   ],
+   "what": "altarpiece middle cornice, left"
+  },
+  {
+   "px": [
+    1258.0,
+    986.8
+   ],
+   "at": [
+    -15.041,
+    106.199,
+    4.5
+   ],
+   "what": "altarpiece middle cornice, right"
+  },
+  {
+   "px": [
+    944.8,
+    634.1
+   ],
+   "at": [
+    -17.915,
+    106.639,
+    7.6
+   ],
+   "what": "altarpiece top finial"
+  },
+  {
+   "px": [
+    738.5,
+    799.6
+   ],
+   "at": [
+    -19.629,
+    106.831,
+    6.31
+   ],
+   "what": "upper left niche top"
+  },
+  {
+   "px": [
+    1128.1,
+    799.6
+   ],
+   "at": [
+    -16.192,
+    106.687,
+    6.31
+   ],
+   "what": "upper right niche top"
+  },
+  {
+   "px": [
+    1606.9,
+    999.5
+   ],
+   "at": [
+    -15.504,
+    98.513,
+    2.54
+   ],
+   "what": "east door head, far side"
+  },
+  {
+   "px": [
+    1715.1,
+    957.5
+   ],
+   "at": [
+    -15.545,
+    97.514,
+    2.54
+   ],
+   "what": "east door head, near side"
+  }
+ ]
+}

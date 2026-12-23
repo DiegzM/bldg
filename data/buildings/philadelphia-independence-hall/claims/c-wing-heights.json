@@ -1,0 +1,16 @@
+{
+  "id": "c-wing-heights",
+  "attribute": "wings.heights",
+  "value": "east wing ridge 8.97 m, arcade ridge 6.91 m, arch crown 5.23 m and impost 3.44 m above its own floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_20",
+    "habs_21"
+  ],
+  "locator": "written heights beside the elevations",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

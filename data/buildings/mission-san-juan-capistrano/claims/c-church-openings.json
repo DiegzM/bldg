@@ -1,0 +1,16 @@
+{
+  "id": "c-church-openings",
+  "attribute": "openings",
+  "value": "Small round-topped wall recesses in the nave bays; doors into the narthex and tower.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_02",
+    "habs_1a_10"
+  ],
+  "locator": null,
+  "method": "The standing east bay has one small round-topped recess and no large window; the lost bays are drawn the same, with light from above the cornice as in the transepts.",
+  "derived_from": [],
+  "note": ""
+}

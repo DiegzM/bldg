@@ -1,0 +1,17 @@
+{
+  "id": "c-east-terrace-1807",
+  "attribute": "terrace.east.first",
+  "value": "twin of the west terrace, built 1805-1808, pulled down in 1866",
+  "valid_from": 1807,
+  "valid_to": 1866,
+  "level": "inferred",
+  "sources": [
+    "ncpc_narrative",
+    "whha_1900s",
+    "ppmsca_1857_south"
+  ],
+  "locator": "narrative on the first East Colonnade",
+  "method": "dates are stated; its size is taken as the mirror image of the surviving west terrace",
+  "derived_from": [],
+  "note": ""
+}

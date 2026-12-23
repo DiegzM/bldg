@@ -1,0 +1,93 @@
+{
+  "id": "stumps_north",
+  "name": "North column stumps",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          26.1806,
+          29.866
+        ],
+        "top": 5.0
+      },
+      {
+        "at": [
+          30.4753,
+          29.866
+        ],
+        "top": 4.0
+      },
+      {
+        "at": [
+          34.77,
+          29.866
+        ],
+        "top": 1.5
+      },
+      {
+        "at": [
+          39.0647,
+          29.866
+        ],
+        "top": 0.5
+      },
+      {
+        "at": [
+          43.3594,
+          29.866
+        ],
+        "top": 1.2
+      },
+      {
+        "at": [
+          47.6541,
+          29.866
+        ],
+        "top": 0.7
+      },
+      {
+        "at": [
+          51.9489,
+          29.866
+        ],
+        "top": 1.4
+      },
+      {
+        "at": [
+          56.2436,
+          29.866
+        ],
+        "top": 0.9
+      }
+    ],
+    "height": 10.44,
+    "lower": 1.905,
+    "upper": 1.487,
+    "echinus": 0.513,
+    "abacus": 0.35,
+    "abacus_width": 2.06,
+    "base": 1.885
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1687,
+  "valid_to": 1844,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-columns",
+    "c-colonnade",
+    "c-explosion",
+    "c-ruin-columns",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

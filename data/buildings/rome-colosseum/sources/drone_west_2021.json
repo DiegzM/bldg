@@ -1,0 +1,25 @@
+{
+  "id": "drone_west_2021",
+  "url": "https://commons.wikimedia.org/wiki/File:Rom_Colosseum_Sept_2021_6.jpg",
+  "title": "Drone view from the north-west",
+  "kind": "photo",
+  "note": "Outer wall and west end.",
+  "date": "2021-09-06",
+  "date_basis": "date on the page",
+  "author": "Kasa Fue",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2d7614c599849a4491a22334d763f7876e3c763dfe78fc45d4e6828210a7ba56",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8921,
+    "lon": 12.4905,
+    "heading_deg": 140,
+    "shows": "outer wall from the north-west",
+    "approximate": true
+  }
+}

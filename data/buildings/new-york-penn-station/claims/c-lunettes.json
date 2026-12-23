@@ -1,0 +1,17 @@
+{
+  "id": "c-lunettes",
+  "attribute": "waiting_room.windows",
+  "value": "eight half-round windows, about 22 m wide, springing 25.5 m above the street",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_elev",
+    "mono_section",
+    "asce_gibbs"
+  ],
+  "locator": "plates 301, 302; ASCE p. 249 (eight, nearly 75 ft across)",
+  "method": "Scaled; springing is the written level El. 421.25",
+  "derived_from": [],
+  "note": ""
+}

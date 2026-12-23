@@ -1,0 +1,17 @@
+{
+  "id": "c-roofless",
+  "attribute": "church.no_roof",
+  "value": "the church stood open to the sky until about 1850",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_roof",
+    "sar_roof_2024",
+    "habs_record"
+  ],
+  "locator": "caption of figure 1; roof history",
+  "method": null,
+  "derived_from": [],
+  "note": "Only the small vaulted rooms beside the nave were covered."
+}

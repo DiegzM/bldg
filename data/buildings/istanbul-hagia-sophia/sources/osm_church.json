@@ -1,0 +1,17 @@
+{
+  "id": "osm_church",
+  "url": "https://www.openstreetmap.org/way/109862851",
+  "title": "OpenStreetMap: outline and parts of Ayasofya",
+  "kind": "map",
+  "note": "Outline with 85 points and 60 building parts; used for buttress places and the pin.",
+  "date": "2026-12-22",
+  "date_basis": "data timestamp of the download",
+  "publisher": "OpenStreetMap contributors",
+  "archive_url": null,
+  "sha256": "9c736ced948bac1acff8a83f3a1097c96d57295503e650e9f2e0de16cc72eed3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

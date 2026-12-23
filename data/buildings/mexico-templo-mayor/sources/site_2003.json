@@ -1,0 +1,24 @@
+{
+  "id": "site_2003",
+  "url": "https://commons.wikimedia.org/wiki/File:El_Templo_Mayor_en_el_a%C3%B1o_2003_-_01.jpg",
+  "title": "The site in 2003: from the north-east walkway",
+  "kind": "photo",
+  "note": "Rubble layers, stucco wall, rails, museum side and the cathedral.",
+  "date": "2003",
+  "date_basis": "EXIF on the page",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8a5cbc5750b8ec73a7484d0898de81225d5d7978ec2cfde2b159f33ad7d77aef",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.4353,
+    "lon": -99.1311,
+    "heading_deg": 230,
+    "shows": "north side with the cathedral",
+    "approximate": true
+  }
+}

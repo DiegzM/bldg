@@ -1,0 +1,13 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.floor",
+  "value": "#a9825a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "oak floor, usual tone",
+  "derived_from": [],
+  "note": ""
+}

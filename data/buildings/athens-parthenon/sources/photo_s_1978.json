@@ -1,0 +1,45 @@
+{
+  "id": "photo_s_1978",
+  "url": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_Southern_side_from_SW_1978-08.jpg",
+  "title": "Photo 1978: south side",
+  "kind": "photo",
+  "note": "Four broken south columns and the five eastern ones; north colonnade behind before the recent works; three marble steps on the podium.",
+  "date": "1978-08-04",
+  "date_basis": "file name and photo page",
+  "author": "Heinrich Stuerzl",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8c28b82401cbb8f553cb4930efaf457fe7c5189c9df786d5382724bcb1e195d6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.971,
+    "lon": 23.72645,
+    "heading_deg": 50,
+    "shows": "south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        21.978,
+        -24.76,
+        -1.625
+      ],
+      "look": [
+        50.733,
+        2.566,
+        8.951
+      ],
+      "fov": 25.183,
+      "roll_deg": -1.971,
+      "size_px": [
+        1280,
+        842
+      ],
+      "residual_px": 3.8,
+      "quality": "good"
+    }
+  }
+}

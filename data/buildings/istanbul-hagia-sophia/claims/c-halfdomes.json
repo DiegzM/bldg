@@ -1,0 +1,16 @@
+{
+  "id": "c-halfdomes",
+  "attribute": "half domes.sizes",
+  "value": "radius 15.5 m, crown 39.6 m (east) and 40.1 m (west)",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "duppel_2009",
+    "commons_plan_140"
+  ],
+  "locator": "fig 1.5",
+  "method": "read off the printed survey section by the meter marks on its own frame, good to about 0.15 m",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bridge-south",
+  "name": "Bridge over the carriage court, south",
+  "generator": "pnyc_bridge",
+  "params": {
+    "length": 12.7,
+    "width": 5.3,
+    "z": -0.12,
+    "hump": 0.55,
+    "foot": -4.0,
+    "crown": -0.75,
+    "rail": 1.0
+  },
+  "position": [
+    115.35,
+    1.9,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-bridges",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

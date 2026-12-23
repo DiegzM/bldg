@@ -1,0 +1,29 @@
+{
+ "id": "garden-rail-w3",
+ "name": "Red railing of the terrace, part w3",
+ "generator": "tajm_rail",
+ "params": {
+  "length": 30.85499999999999,
+  "h": 1.0,
+  "posts": 2.5
+ },
+ "position": [
+  -78.71,
+  -55.6,
+  0.02
+ ],
+ "valid_from": 1632,
+ "valid_to": null,
+ "claims": [
+  "c-years-platform",
+  "c-terrace",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

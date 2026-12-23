@@ -1,0 +1,17 @@
+{
+  "id": "c-plan-nave",
+  "attribute": "nave.plan",
+  "value": "main piers 14.1 m apart across the nave, bays about 5.75 m long, two aisles on each side with columns at 13.1 m and the outer wall line at 18.5 m from the middle line",
+  "level": "inferred",
+  "valid_from": 1200,
+  "valid_to": null,
+  "sources": [
+    "mono_plan",
+    "mono_plan_east",
+    "osm_outline"
+  ],
+  "locator": null,
+  "method": "read off the 1853 plates in pixels with their meter scales; bays checked against the map outline, within 0.4 m",
+  "derived_from": [],
+  "note": ""
+}

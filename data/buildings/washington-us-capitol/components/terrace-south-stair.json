@@ -1,0 +1,40 @@
+{
+  "id": "terrace-south-stair",
+  "name": "Upper flight of the great west stair, south",
+  "generator": "uscap_steps",
+  "params": {
+    "a": [
+      -76.02,
+      -22.45
+    ],
+    "b": [
+      -76.02,
+      -34.55
+    ],
+    "z0": -7.4,
+    "z1": -1.5,
+    "n": 37,
+    "go": 0.378,
+    "cheeks": 1.44,
+    "cheek_top": 0.9,
+    "stepped": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1892,
+  "claims": [
+    "c-terraces",
+    "c-terrace-levels",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

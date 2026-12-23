@@ -1,0 +1,24 @@
+{
+  "id": "plaza_1896",
+  "url": "https://commons.wikimedia.org/wiki/File:SJC_plaza_circa_1896.jpg",
+  "title": "Plaza photo: the front court",
+  "kind": "photo",
+  "note": "",
+  "date": "1896",
+  "date_basis": "catalog date, given as about 1896",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "6e6daae28a1bf6a667b69e6bcbbcd7fede889adc5b2e1e1d80a58a6fc3adc087",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 78,
+    "shows": "front corridor, two-storey part, chapel roof, well",
+    "approximate": true
+  }
+}

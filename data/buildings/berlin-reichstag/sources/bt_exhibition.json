@@ -1,0 +1,14 @@
+{
+  "id": "bt_exhibition",
+  "url": "https://www.bundestag.de/resource/blob/479212/kuppelausstellung.pdf",
+  "title": "Bundestag: panels of the exhibition in the dome",
+  "kind": "text",
+  "status": "ok",
+  "note": "Decision to rebuild 1955; wrapped for 14 days in 1995; works from the end of July 1995.",
+  "publisher": "Deutscher Bundestag",
+  "fail_count": 0,
+  "sha256": "f7c66b0e8d24f88387bf7c66ec4ea21134772358d747ea1129122838ca1fd34d",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

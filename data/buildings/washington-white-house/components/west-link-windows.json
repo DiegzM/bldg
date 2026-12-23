@@ -1,0 +1,78 @@
+{
+ "id": "west-link-windows",
+ "name": "Link to the west terrace, windows",
+ "generator": "wh_sashes",
+ "params": {
+  "path": [
+   [
+    -8.98,
+    4.45
+   ],
+   [
+    -0.43,
+    4.45
+   ],
+   [
+    -0.43,
+    14.4
+   ],
+   [
+    -8.98,
+    14.4
+   ],
+   [
+    -8.98,
+    4.45
+   ]
+  ],
+  "openings": [
+   {
+    "at": 1.425,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 4.275,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75,
+    "panes": [
+     3,
+     4
+    ]
+   },
+   {
+    "at": 7.125,
+    "w": 1.6,
+    "sill": 0.1,
+    "head": 2.75,
+    "panes": [
+     3,
+     4
+    ]
+   }
+  ],
+  "deep": 0.1,
+  "frame": 0.07,
+  "inside": false
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1807,
+ "valid_to": null,
+ "claims": [
+  "c-west-terrace",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

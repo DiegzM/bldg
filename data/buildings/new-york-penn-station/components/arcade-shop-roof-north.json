@@ -1,0 +1,50 @@
+{
+  "id": "arcade-shop-roof-north",
+  "name": "Shop roof, north",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        149.06,
+        71.3
+      ],
+      [
+        217.59,
+        71.3
+      ],
+      [
+        217.59,
+        77.0
+      ],
+      [
+        149.06,
+        77.0
+      ]
+    ],
+    "z": 11.0,
+    "thick": 0.25
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-stone-date",
+    "c-gone-arcade",
+    "c-finish-flat",
+    "c-color-flat"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-flat"
+  },
+  "color": {
+    "claim": "c-color-flat"
+  },
+  "note": ""
+}

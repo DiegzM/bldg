@@ -1,0 +1,14 @@
+{
+  "id": "c-east-wing-chimneys",
+  "attribute": "wings.east_chimneys",
+  "value": "one big brick chimney of two joined stacks at the outer end of the east wing ridge, 1.35 m wide, 1.8 m deep, top about 11.9 m up, gone by 1986",
+  "level": "bracketed",
+  "valid_from": 1930,
+  "valid_to": 1975,
+  "sources": [
+    "habs_photo_east_wing_n",
+    "habs_photo_east_wing_ne",
+    "habs_14"
+  ],
+  "method": "Stands in two photos of 1959, missing from the roof plan of 1986. Its corners were placed by crossing rays from the two fitted cameras, good to about 0.5 m. In 1900 a smaller chimney stood there, so the start is some year between 1900 and 1959; 1930 stands for it, as 1975 does for the end."
+}

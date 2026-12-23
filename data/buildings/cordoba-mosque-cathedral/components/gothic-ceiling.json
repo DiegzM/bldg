@@ -1,0 +1,27 @@
+{
+  "id": "gothic-ceiling",
+  "name": "Gothic nave, timber roof inside",
+  "generator": "mqc_open_roof",
+  "params": {
+    "x0": -30.36,
+    "x1": -4.0,
+    "y0": -79.2,
+    "y1": -68.1,
+    "eave": 13.9,
+    "ridge": 17.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1489,
+  "valid_to": null,
+  "claims": [
+    "c-gothic-nave",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

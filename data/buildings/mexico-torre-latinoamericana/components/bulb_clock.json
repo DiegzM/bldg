@@ -1,0 +1,70 @@
+{
+  "id": "bulb_clock",
+  "name": "Clock of light bulbs",
+  "generator": "digit_clock",
+  "params": {
+    "runs": [
+      [
+        [
+          8.69,
+          8.55
+        ],
+        [
+          25.59,
+          8.55
+        ]
+      ],
+      [
+        [
+          25.59,
+          8.55
+        ],
+        [
+          25.59,
+          25.45
+        ]
+      ],
+      [
+        [
+          25.59,
+          25.45
+        ],
+        [
+          8.69,
+          25.45
+        ]
+      ],
+      [
+        [
+          8.69,
+          25.45
+        ],
+        [
+          8.69,
+          8.55
+        ]
+      ]
+    ],
+    "text": "11:24:35",
+    "z0": 123.4,
+    "z1": 127.4,
+    "margin": 2.9,
+    "lit": "~#ff9a6a",
+    "bulbs": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1975,
+  "valid_to": 1987,
+  "color": {
+    "claim": "c-steel-color"
+  },
+  "claims": [
+    "c-clock-1968",
+    "c-clock-bulbs",
+    "c-steel-color"
+  ]
+}

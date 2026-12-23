@@ -1,0 +1,64 @@
+{
+  "id": "north_tower_gallery",
+  "name": "North stair tower: first gallery",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -37.3,
+    "y": 11.05,
+    "sides": 8,
+    "turn": 22.5,
+    "profile": [
+      [
+        4.5,
+        38.4
+      ],
+      [
+        4.5,
+        40.0
+      ]
+    ],
+    "friezes": [
+      [
+        38.6,
+        1.45,
+        32,
+        0.45,
+        4.53
+      ]
+    ],
+    "crowns": [
+      [
+        5.05,
+        40.3,
+        1.0,
+        0,
+        24,
+        0.3
+      ]
+    ],
+    "floors": [
+      [
+        5.0,
+        40.28
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

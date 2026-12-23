@@ -1,0 +1,43 @@
+{
+  "id": "front_long_lens",
+  "url": "https://commons.wikimedia.org/wiki/File:The_symmetrical_front_view_of_Taj_Mahal.jpg",
+  "title": "Front view: south face on the axis",
+  "kind": "photo",
+  "note": "South face and all four minarets from the garden, long lens",
+  "date": "2019-02-02",
+  "date_basis": "date given on the file page",
+  "author": "Chandrasen31",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1735,
+    "lon": 78.0421,
+    "heading_deg": 0,
+    "shows": "south face, four minarets",
+    "approximate": true,
+    "model": {
+      "at": [
+        7.13,
+        -196.917,
+        0.663
+      ],
+      "look": [
+        -0.728,
+        -17.822,
+        49.734
+      ],
+      "fov": 27.064,
+      "size_px": [
+        1280,
+        829
+      ],
+      "residual_px": 2.8,
+      "quality": "good"
+    }
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "b133013c5a3fab9c8bfa4186bcdf0160569ab37488d34cbab5aa3145776e5232",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

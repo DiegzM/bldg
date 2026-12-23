@@ -1,0 +1,53 @@
+{
+ "id": "east-mid-ledge-n",
+ "name": "Ledge beside the carriage portico",
+ "generator": "brt_slabs",
+ "params": {
+  "items": [
+   [
+    [
+     [
+      15.02,
+      -43.98
+     ],
+     [
+      19.38,
+      -43.98
+     ],
+     [
+      19.38,
+      -42.0
+     ],
+     [
+      15.02,
+      -42.0
+     ]
+    ],
+    5.45,
+    5.7
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

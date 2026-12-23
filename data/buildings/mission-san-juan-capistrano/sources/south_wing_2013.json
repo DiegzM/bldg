@@ -1,0 +1,25 @@
+{
+  "id": "south_wing_2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Mission_San_Juan_Capistrano_-_South_Wing.jpg",
+  "title": "South corridor photo: 2013",
+  "kind": "photo",
+  "note": "",
+  "date": "2013-03-28",
+  "date_basis": "date in the photo file",
+  "author": "Bernard Gagnon",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "8a8401aa93a52c5886ea783fd26f07151ac18577bad54104e0accf2326e7af46",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 84,
+    "shows": "corridor and its end arch",
+    "approximate": true
+  }
+}

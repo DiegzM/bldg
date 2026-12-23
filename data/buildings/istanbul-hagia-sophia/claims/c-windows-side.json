@@ -1,0 +1,16 @@
+{
+  "id": "c-windows-side",
+  "attribute": "windows.side aisles",
+  "value": "groups of three windows 1.8 m wide in the north and south aisle walls",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_plan_140",
+    "commons_sw_2016"
+  ],
+  "locator": null,
+  "method": "centers and widths measured on the plan; heights guessed from the storey height",
+  "derived_from": [],
+  "note": ""
+}

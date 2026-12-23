@@ -1,0 +1,96 @@
+{
+  "id": "choir_closing_wall",
+  "name": "Closing wall of the first choir",
+  "generator": "ndame_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          77.8,
+          18.2
+        ],
+        "b": [
+          77.8,
+          -18.2
+        ],
+        "t": 2.0,
+        "z0": 0,
+        "top": [
+          [
+            0,
+            12.3
+          ],
+          [
+            5,
+            12.3
+          ],
+          [
+            5.01,
+            20.2
+          ],
+          [
+            10.4,
+            24.6
+          ],
+          [
+            10.41,
+            35.0
+          ],
+          [
+            18.2,
+            44.1
+          ],
+          [
+            25.99,
+            35.0
+          ],
+          [
+            26.0,
+            24.6
+          ],
+          [
+            31.39,
+            20.2
+          ],
+          [
+            31.4,
+            12.3
+          ],
+          [
+            36.4,
+            12.3
+          ]
+        ],
+        "openings": [
+          {
+            "at": 18.2,
+            "w": 3,
+            "sill": 0,
+            "spring": 3.4,
+            "head": 5.4,
+            "fill": "door"
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1182,
+  "valid_to": 1200,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-closing-walls",
+    "c-plan-transept",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "maitai_loft_2016",
+  "url": "https://travelswithmaitaitom.com/wp-content/uploads/2016/07/P1070970-e1468527302413.jpg",
+  "title": "MaiTai Tom 2016: choir loft and organ",
+  "kind": "photo",
+  "note": "Loft front of yellow marble panels, three blue windows, two stepped groups of organ pipes, tall gray boxes in the corners. From the MaiTai Tom page of July 2016.",
+  "date": "2016-07",
+  "date_basis": "stated on the page",
+  "author": "MaiTai Tom",
+  "publisher": "Travels With MaiTai Tom",
+  "archive_url": null,
+  "sha256": "92da711be865de8b62be3bda44b652647a1151a901fff05aa2f129758e5c5981",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149345,
+    "heading_deg": 90,
+    "shows": "inside, choir loft from the nave",
+    "approximate": true
+  }
+}

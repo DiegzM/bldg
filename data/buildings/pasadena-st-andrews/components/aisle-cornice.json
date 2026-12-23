@@ -1,0 +1,75 @@
+{
+  "id": "aisle-cornice",
+  "name": "Cornices of the aisles",
+  "generator": "moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            0.02,
+            -5.5,
+            9.68
+          ],
+          [
+            45.45,
+            -5.5,
+            9.68
+          ]
+        ],
+        "shape": "eave",
+        "d": 0.3,
+        "h": 0.36,
+        "dentils": [
+          0.12,
+          0.26,
+          0.12,
+          0.16
+        ]
+      },
+      {
+        "path": [
+          [
+            44.55,
+            20.2,
+            9.68
+          ],
+          [
+            0.02,
+            20.2,
+            9.68
+          ]
+        ],
+        "shape": "eave",
+        "d": 0.3,
+        "h": 0.36,
+        "dentils": [
+          0.12,
+          0.26,
+          0.12,
+          0.16
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-trim"
+  },
+  "color": {
+    "claim": "c-color-trim"
+  },
+  "claims": [
+    "c-built",
+    "c-cornices",
+    "c-aisle-size",
+    "c-finish-trim",
+    "c-color-trim"
+  ]
+}

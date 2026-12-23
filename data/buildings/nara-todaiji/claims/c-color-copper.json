@@ -1,0 +1,16 @@
+{
+  "id": "c-color-copper",
+  "attribute": "color.curved_gable",
+  "value": "#697068",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "samples #656665 and #696d64, greener in sun",
+  "derived_from": [],
+  "note": ""
+}

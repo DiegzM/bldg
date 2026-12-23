@@ -1,0 +1,101 @@
+{
+  "id": "s3-body",
+  "name": "Stage III, the pyramid",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -15,
+        -25.6,
+        18.6,
+        25.1
+      ],
+      "z0": -5.22,
+      "foot": 0.4,
+      "tiers": [
+        {
+          "h": 3.755,
+          "lean": [
+            1.006,
+            0.765,
+            0.6,
+            0.945
+          ],
+          "ledge": [
+            0.992,
+            0.68,
+            0.533,
+            0.84
+          ]
+        },
+        {
+          "h": 3.755,
+          "lean": [
+            1.006,
+            0.765,
+            0.6,
+            0.945
+          ],
+          "ledge": [
+            0.992,
+            0.68,
+            0.533,
+            0.84
+          ]
+        },
+        {
+          "h": 3.755,
+          "lean": [
+            1.006,
+            0.765,
+            0.6,
+            0.945
+          ],
+          "ledge": [
+            0.992,
+            0.68,
+            0.533,
+            0.84
+          ]
+        },
+        {
+          "h": 3.755,
+          "lean": [
+            1.006,
+            0.765,
+            0.6,
+            0.945
+          ],
+          "ledge": [
+            0.992,
+            0.68,
+            0.533,
+            0.84
+          ]
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1431,
+  "valid_to": 1522,
+  "claims": [
+    "c-stage3-date",
+    "c-plan-3",
+    "c-heights",
+    "c-tiers",
+    "c-level-not-tilted",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

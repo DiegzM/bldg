@@ -1,0 +1,25 @@
+{
+  "id": "ballroom_2026_06",
+  "url": "https://commons.wikimedia.org/wiki/File:2026-06-08_White_House_ballroom_construction_Washington_DC_13-27-09.jpg",
+  "title": "Ballroom site, June 2026",
+  "kind": "photo",
+  "note": "foundations and ground floor from the south, above",
+  "date": "2026-06-08",
+  "date_basis": "date in the file page",
+  "author": "G. Edward Johnson",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "465c8c767cfb9439f0bd574334dd7c1b74c37896ac3b189e622ea6b603fc47bb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8895,
+    "lon": -77.0352,
+    "heading_deg": 0,
+    "shows": "East Wing site from the Washington Monument",
+    "approximate": true
+  }
+}

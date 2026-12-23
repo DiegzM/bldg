@@ -1,0 +1,25 @@
+{
+  "id": "habs_photo_er_s",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0402/photos/026461pv.jpg",
+  "title": "HABS photo DC-37-310: East Room, south wall",
+  "kind": "photo",
+  "note": "three windows and a chandelier",
+  "date": "1985/1992",
+  "date_basis": "photo index: June 1985 to August 1992",
+  "author": "Jack E. Boucher",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": "46a9f33f5cf45d3f6a6d5945632b9998ed96118b9751e0451b6bfed530932f6b",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8977,
+    "lon": -77.0361,
+    "heading_deg": 180,
+    "shows": "East Room south wall",
+    "approximate": true
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "nave_buttresses_first_west",
+  "name": "First buttresses of the nave",
+  "generator": "ndame_buttresses",
+  "params": {
+    "items": [
+      [
+        22.3,
+        -18.4,
+        -90
+      ],
+      [
+        28.1,
+        -18.4,
+        -90
+      ],
+      [
+        22.3,
+        18.4,
+        90
+      ],
+      [
+        28.1,
+        18.4,
+        90
+      ]
+    ],
+    "t": 1.3,
+    "pier": [
+      [
+        0,
+        0
+      ],
+      [
+        2.5,
+        0
+      ],
+      [
+        2.5,
+        7
+      ],
+      [
+        2.1,
+        7.7
+      ],
+      [
+        2.1,
+        13.4
+      ],
+      [
+        0,
+        15.6
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "valid_to": 1245,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-early-flyers",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

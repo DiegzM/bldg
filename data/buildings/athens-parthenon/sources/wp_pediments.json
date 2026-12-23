@@ -1,0 +1,15 @@
+{
+  "id": "wp_pediments",
+  "url": "https://en.wikipedia.org/wiki/Pediments_of_the_Parthenon",
+  "title": "Wikipedia: Pediments of the Parthenon",
+  "kind": "text",
+  "note": "About fifty figures; size of the triangle; how they were lost.",
+  "publisher": "Wikipedia",
+  "archive_url": null,
+  "sha256": "5d3c92857c7876345d55c1c7d5b886b1d6e1782d7626ec97e873191f38b357ae",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

@@ -1,0 +1,95 @@
+{
+  "source": "photo_store_1878",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Old_Alamo_Store,_Great_Stone,_by_Doerr,_H._A._(Henry_A.),_1826-1885.jpg/1280px-Old_Alamo_Store,_Great_Stone,_by_Doerr,_H._A._(Henry_A.),_1826-1885.jpg",
+  "size_px": [
+    1280,
+    658
+  ],
+  "points": [
+    {
+      "px": [
+        347,
+        357
+      ],
+      "at": [
+        0.5,
+        -19.49,
+        6.3
+      ],
+      "what": "gallery corner eave"
+    },
+    {
+      "px": [
+        346,
+        420
+      ],
+      "at": [
+        0.5,
+        -19.49,
+        -0.3
+      ],
+      "what": "gallery corner foot"
+    },
+    {
+      "px": [
+        134,
+        368
+      ],
+      "at": [
+        2.94,
+        41.26,
+        6.3
+      ],
+      "what": "gallery far end eave"
+    },
+    {
+      "px": [
+        133,
+        407
+      ],
+      "at": [
+        2.94,
+        41.26,
+        -0.2
+      ],
+      "what": "gallery far end foot"
+    },
+    {
+      "px": [
+        567,
+        365
+      ],
+      "at": [
+        30,
+        -20.81,
+        6.9
+      ],
+      "what": "north tower corner top"
+    },
+    {
+      "px": [
+        584,
+        372
+      ],
+      "at": [
+        30,
+        -23.6,
+        5.95
+      ],
+      "what": "north upper window middle"
+    },
+    {
+      "px": [
+        584,
+        398
+      ],
+      "at": [
+        30,
+        -23.6,
+        2.8
+      ],
+      "what": "north lower window middle"
+    }
+  ],
+  "year": 1880
+}

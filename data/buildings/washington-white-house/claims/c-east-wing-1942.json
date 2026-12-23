@@ -1,0 +1,18 @@
+{
+  "id": "c-east-wing-1942",
+  "attribute": "east_wing",
+  "value": "wing of 41 x 18 m built 1942 with a colonnade along its east front, demolished from 20 October 2025",
+  "valid_from": 1942,
+  "valid_to": 2025,
+  "level": "documented",
+  "sources": [
+    "habs_site",
+    "habs_photo_ew",
+    "ncpc_narrative",
+    "wiki_ballroom"
+  ],
+  "locator": "site plan outline; photo; narrative; dates of the demolition",
+  "method": null,
+  "derived_from": [],
+  "note": "Heights are read from the front photo, scaled by the length on the site plan. Rooms below ground are left out."
+}

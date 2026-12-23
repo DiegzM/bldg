@@ -1,0 +1,43 @@
+{
+  "id": "roof_e",
+  "url": "https://commons.wikimedia.org/wiki/File:225-Malaga_2024-086_(53607427577).jpg",
+  "title": "Roofs from the bell tower, 2024: court front and roofs",
+  "kind": "photo",
+  "status": "ok",
+  "note": "Court front, gable ends of the aisles, choir and crossing.",
+  "date": "2024-01-22",
+  "date_basis": "photo data on the file page",
+  "author": "Tony Makepeace",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879542,
+    "lon": -4.78032,
+    "heading_deg": 138.4,
+    "shows": "court front and roofs from the north",
+    "approximate": true,
+    "model": {
+      "at": [
+        4.682,
+        54.287,
+        16.242
+      ],
+      "look": [
+        11.78,
+        -16.778,
+        17.03
+      ],
+      "fov": 35.608,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 5.5,
+      "quality": "good"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "c42a02f2da035eca09611ebd7d8f192b068a2acf11738fc6e8caf86290828b86",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

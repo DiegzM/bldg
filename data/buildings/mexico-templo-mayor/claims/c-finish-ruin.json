@@ -1,0 +1,17 @@
+{
+  "id": "c-finish-ruin",
+  "attribute": "finish.ruin",
+  "value": "rubble-stone",
+  "valid_from": 1522,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "materiales_ecn",
+    "site_2024_nw",
+    "braziers_n_2015"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Tezontle rubble with basalt and andesite in pale mortar."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dome-tholus-columns",
+  "name": "Twelve columns of the lantern, part 1 of 4",
+  "generator": "uscap_ringcolumns",
+  "params": {
+    "n": 12,
+    "r": 2.75,
+    "z0": 69.2,
+    "z1": 75.03,
+    "radius": 0.28,
+    "first": 15,
+    "sides": 8,
+    "only": [
+      0,
+      1,
+      2
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1863,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

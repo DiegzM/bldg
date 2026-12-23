@@ -1,0 +1,41 @@
+{
+  "id": "fill-1522",
+  "name": "Leveling fill over the stump",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -57,
+        -55,
+        36,
+        79
+      ],
+      "z0": -1.4,
+      "foot": 0.6,
+      "tiers": [
+        {
+          "h": 2.85,
+          "lean": 2.5
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1522,
+  "valid_to": 1914,
+  "claims": [
+    "c-fill",
+    "c-finish-fill",
+    "c-color-fill"
+  ],
+  "finish": {
+    "claim": "c-finish-fill"
+  },
+  "color": {
+    "claim": "c-color-fill"
+  }
+}

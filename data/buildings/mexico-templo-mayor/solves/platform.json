@@ -1,0 +1,158 @@
+{
+  "unknowns": {
+    "top": {
+      "start": -2.5,
+      "min": -3.4,
+      "max": -1.5
+    }
+  },
+  "points": {
+    "stair, north end, top": [
+      -37.5,
+      15.4,
+      "top"
+    ],
+    "stair, north end, foot": [
+      -37.65,
+      15.4,
+      -3.6
+    ],
+    "north-west corner, top": [
+      -37.65,
+      28.4,
+      "top"
+    ],
+    "disc, north edge": [
+      -29.4,
+      -9.6,
+      "top + 0.3"
+    ],
+    "disc, south edge": [
+      -29.4,
+      -12.8,
+      "top + 0.3"
+    ],
+    "platform edge west": [
+      -37.4,
+      null,
+      "top"
+    ],
+    "disc, west edge": [
+      -31.0,
+      -11.2,
+      "top + 0.3"
+    ],
+    "disc, east edge": [
+      -27.8,
+      -11.2,
+      "top + 0.3"
+    ]
+  },
+  "photos": {
+    "serpent_n_2024": {
+      "size_px": [
+        1280,
+        606
+      ],
+      "px": {
+        "stair, north end, top": [
+          802,
+          392
+        ],
+        "stair, north end, foot": [
+          785,
+          562
+        ],
+        "north-west corner, top": [
+          20,
+          212
+        ]
+      },
+      "fov": [
+        34,
+        39
+      ],
+      "min_z": -3,
+      "lines": [
+        {
+          "px": [
+            [
+              220,
+              370
+            ],
+            [
+              740,
+              570
+            ]
+          ],
+          "dir": "y",
+          "at": [
+            -37.65,
+            20,
+            -3.6
+          ],
+          "what": "foot of the west wall"
+        },
+        {
+          "px": [
+            [
+              20,
+              212
+            ],
+            [
+              770,
+              415
+            ]
+          ],
+          "dir": "y",
+          "at": [
+            -37.65,
+            20,
+            -2.5
+          ],
+          "what": "top of the west wall"
+        }
+      ]
+    },
+    "disc_2024": {
+      "size_px": [
+        1280,
+        606
+      ],
+      "px": {
+        "disc, north edge": [
+          613,
+          338
+        ],
+        "disc, south edge": [
+          806,
+          343
+        ],
+        "platform edge west": [
+          [
+            250,
+            582
+          ],
+          [
+            590,
+            578
+          ]
+        ],
+        "disc, west edge": [
+          710,
+          361
+        ],
+        "disc, east edge": [
+          710,
+          315
+        ]
+      },
+      "fov": [
+        34,
+        39
+      ],
+      "min_z": -3
+    }
+  },
+  "note": "Phone lens 26 mm equivalent, from the photo files. The platform top comes out 1.27 m over its plaza (give or take 0.16), against 1.10 published. The 13 mm wide shot of the same corner was tried and left out: it bends straight lines."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-windows-east",
+  "attribute": "windows.east gallery ends",
+  "value": "one arched three-light window 7.4 m wide at the east end of each gallery",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "commons_e_2011",
+    "fossati_1852_east",
+    "fossati_1852_eastend"
+  ],
+  "locator": null,
+  "method": "measured with the solved camera, about 0.7 m",
+  "derived_from": [],
+  "note": "Whether the first windows of 537 had this form is not known."
+}

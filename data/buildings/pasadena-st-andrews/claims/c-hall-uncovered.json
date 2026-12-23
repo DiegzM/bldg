@@ -1,0 +1,16 @@
+{
+  "id": "c-hall-uncovered",
+  "attribute": "hall.uncovered",
+  "value": 2010,
+  "level": "documented",
+  "valid_from": 2010,
+  "valid_to": null,
+  "sources": [
+    "fl_vault_2010",
+    "fl_hall_2013"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "A vault is bare in February 2010, the walls by November 2013"
+}

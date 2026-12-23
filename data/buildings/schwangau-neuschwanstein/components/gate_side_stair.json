@@ -1,0 +1,39 @@
+{
+  "id": "gate_side_stair",
+  "name": "Outer stair along the connecting building",
+  "generator": "nsw_steps",
+  "params": {
+    "a": [
+      66.5,
+      10.2
+    ],
+    "b": [
+      55.6,
+      10.2
+    ],
+    "width": 2.3,
+    "z0": -7.22,
+    "z1": 0.0,
+    "foot": -9,
+    "cheeks": 0.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-paving"
+  },
+  "color": {
+    "claim": "c-col-paving"
+  },
+  "claims": [
+    "c-stairs",
+    "c-connecting",
+    "c-years-square-tower",
+    "c-fin-paving",
+    "c-col-paving"
+  ]
+}

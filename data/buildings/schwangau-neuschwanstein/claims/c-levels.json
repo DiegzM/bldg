@@ -1,0 +1,18 @@
+{
+  "id": "c-levels",
+  "attribute": "levels",
+  "value": "upper court 0, lower court -7.25, Palas floors -0.9, 3.9, 8.7, 14.1, 19.6 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dgm1_2025",
+    "johannes_1886",
+    "aerial_nw",
+    "court_east_gable"
+  ],
+  "locator": null,
+  "method": "Courts from the laser terrain; floors from window rows read in fitted photographs on three sides, which agree within 0.6 m. A floor is taken 0.8 to 1 m below its sills.",
+  "derived_from": [],
+  "note": ""
+}

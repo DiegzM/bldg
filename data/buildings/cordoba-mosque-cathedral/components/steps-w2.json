@@ -1,0 +1,32 @@
+{
+  "id": "steps-w2",
+  "name": "Steps at the gate of San Miguel",
+  "generator": "mqc_stoops",
+  "params": {
+    "ys": [
+      61.6
+    ],
+    "w": 7.4,
+    "d": 1.55,
+    "foot": -5
+  },
+  "position": [
+    -38.2,
+    0,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 833,
+  "valid_to": null,
+  "claims": [
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

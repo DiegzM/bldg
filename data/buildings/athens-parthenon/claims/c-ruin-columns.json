@@ -1,0 +1,18 @@
+{
+  "id": "c-ruin-columns",
+  "attribute": "ruin.columns",
+  "value": "fallen in 1687: north columns 7-14 and south columns 7-12 counted from the west, five of the six east porch columns; stumps from 0.5 to 5 m",
+  "level": "documented",
+  "valid_from": 1687,
+  "valid_to": 1933,
+  "sources": [
+    "stuart_plan",
+    "penrose_pl3",
+    "skene_1838",
+    "piot_1852"
+  ],
+  "locator": "shaded and open circles; stump heights read from the views to about half a meter",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

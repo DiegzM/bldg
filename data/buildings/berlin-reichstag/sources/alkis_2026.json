@@ -1,0 +1,16 @@
+{
+  "id": "alkis_2026",
+  "url": "https://gdi.berlin.de/services/wfs/alkis_gebaeude?service=WFS&version=2.0.0&request=GetFeature&typeNames=alkis_gebaeude:gebaeude&srsName=EPSG:25833&bbox=389790,5819930,389850,5819990,EPSG:25833&outputFormat=application/json",
+  "title": "Berlin land register map (ALKIS): the building outline",
+  "kind": "map",
+  "status": "ok",
+  "note": "Outer line, courts, dome circle 37.1 m wide centered at E 389815.22 N 5819959.48.",
+  "date": "2026-12-22",
+  "date_basis": "service read on that day",
+  "publisher": "Geoportal Berlin",
+  "fail_count": 0,
+  "sha256": "ea37a4a7480406a059173eb806487f29e64ddbec601686adc88e19b832e49d42",
+  "content_type": "application/json",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "h3-upper-rows-old-se",
+  "name": "Rows of round tiles, upper roof, before the repair",
+  "generator": "ndj_tilerows",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        30.5,
+        27.23
+      ],
+      "top": [
+        8.65,
+        0
+      ],
+      "z": [
+        29.1,
+        45.75
+      ],
+      "sag": 0.36,
+      "corner": [
+        -0.2,
+        11,
+        2.0
+      ],
+      "out": -0.4,
+      "dip": [
+        0.5,
+        9.5,
+        7.5
+      ]
+    },
+    "spacing": 0.58,
+    "sides": "SE",
+    "rows": 6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": 1913,
+  "claims": [
+    "c-roof-3",
+    "c-eaves-3",
+    "c-levels-3",
+    "c-tile-rows",
+    "c-color-tiles"
+  ],
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

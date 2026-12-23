@@ -1,0 +1,14 @@
+{
+  "id": "c-mills-skylights",
+  "attribute": "mills.skylights",
+  "value": "round wooden skylight drums with domes on the Mills rows, added after 1847",
+  "level": "bracketed",
+  "valid_from": 1860,
+  "valid_to": 1896,
+  "sources": [
+    "stereo_1896",
+    "daguerreotype_1847",
+    "litho_1876"
+  ],
+  "method": "The snow-covered east row has only its chimney in 1847; the drum next to the main block is there in the 1875 print and both are in 1896. 1860 stands for some year between 1847 and 1875. The west pair copies the east."
+}

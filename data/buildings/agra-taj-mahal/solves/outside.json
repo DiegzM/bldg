@@ -1,0 +1,1132 @@
+{
+ "unknowns": {
+  "c": {
+   "start": 21.2,
+   "min": 18,
+   "max": 25
+  },
+  "p": {
+   "start": 11.2,
+   "min": 9,
+   "max": 14
+  },
+  "m": {
+   "start": 47.6,
+   "min": 45,
+   "max": 49.5
+  },
+  "h": {
+   "start": 16.5,
+   "min": 13,
+   "max": 19
+  },
+  "zb": {
+   "start": 5.6,
+   "near": [
+    5.6,
+    0.3
+   ],
+   "what": "Hodgson 18 ft, Lahori 7 gaz"
+  },
+  "zf": {
+   "start": 6.3,
+   "min": 5,
+   "max": 7.6
+  },
+  "zp": {
+   "start": 26,
+   "min": 20,
+   "max": 32
+  },
+  "zq": {
+   "start": 31,
+   "min": 25,
+   "max": 38
+  },
+  "tc": {
+   "start": 30,
+   "min": 22,
+   "max": 36
+  },
+  "tq": {
+   "start": 35,
+   "min": 28,
+   "max": 42
+  },
+  "za": {
+   "start": 25,
+   "min": 18,
+   "max": 32
+  },
+  "ff": {
+   "start": 64,
+   "min": 55,
+   "max": 72
+  },
+  "ft": {
+   "start": 74,
+   "near": [
+    73.6,
+    1.5
+   ],
+   "what": "Koch and Barraud 67.97 m over the plinth"
+  },
+  "ht": {
+   "start": 43,
+   "min": 34,
+   "max": 52
+  },
+  "n": {
+   "start": 16.3,
+   "min": 13,
+   "max": 19
+  },
+  "nu": {
+   "start": 24,
+   "min": 18,
+   "max": 28
+  },
+  "nl": {
+   "start": 15,
+   "min": 10,
+   "max": 20
+  },
+  "ns": {
+   "start": 16.5,
+   "min": 11,
+   "max": 20
+  },
+  "g1": {
+   "start": 17,
+   "min": 11,
+   "max": 24
+  },
+  "g2": {
+   "start": 28,
+   "min": 20,
+   "max": 36
+  },
+  "g3": {
+   "start": 39,
+   "min": 30,
+   "max": 46
+  },
+  "mt": {
+   "start": 49,
+   "near": [
+    48.6,
+    1.5
+   ],
+   "what": "Koch and Barraud 43.02 m over the plinth"
+  }
+ },
+ "points": {
+  "finial tip": [
+   0,
+   0,
+   "ft"
+  ],
+  "finial foot": [
+   0,
+   0,
+   "ff"
+  ],
+  "plinth foot east": [
+   47.94,
+   null,
+   0
+  ],
+  "plinth foot west": [
+   -47.94,
+   null,
+   0
+  ],
+  "plinth coping east": [
+   48.2,
+   null,
+   "zb"
+  ],
+  "plinth coping west": [
+   -48.2,
+   null,
+   "zb"
+  ],
+  "SE chhatri tip": [
+   "h",
+   "-h",
+   "ht"
+  ],
+  "SE minaret tip": [
+   "m",
+   "-m",
+   "mt"
+  ],
+  "SE minaret gallery 1": [
+   "m",
+   "-m",
+   "g1"
+  ],
+  "SE minaret gallery 2": [
+   "m",
+   "-m",
+   "g2"
+  ],
+  "SE minaret gallery 3": [
+   "m",
+   "-m",
+   "g3"
+  ],
+  "E face SE corner spire tip": [
+   28.45,
+   "-c",
+   "tc"
+  ],
+  "E face SE corner foot": [
+   28.45,
+   "-c",
+   "zf"
+  ],
+  "E face SE corner parapet": [
+   28.45,
+   "-c",
+   "zp"
+  ],
+  "E face SE portal spire tip": [
+   28.45,
+   "-p",
+   "tq"
+  ],
+  "E face SE portal foot": [
+   28.45,
+   "-p",
+   "zf"
+  ],
+  "E face SE portal parapet": [
+   28.45,
+   "-p",
+   "zq"
+  ],
+  "E face SE upper niche apex": [
+   28.45,
+   "-n",
+   "nu"
+  ],
+  "E face SE lower niche apex": [
+   28.45,
+   "-n",
+   "nl"
+  ],
+  "E face SE upper niche sill": [
+   28.45,
+   "-n",
+   "ns"
+  ],
+  "S face SE corner spire tip": [
+   "c",
+   -28.45,
+   "tc"
+  ],
+  "S face SE corner foot": [
+   "c",
+   -28.45,
+   "zf"
+  ],
+  "S face SE corner parapet": [
+   "c",
+   -28.45,
+   "zp"
+  ],
+  "S face SE portal spire tip": [
+   "p",
+   -28.45,
+   "tq"
+  ],
+  "S face SE portal foot": [
+   "p",
+   -28.45,
+   "zf"
+  ],
+  "S face SE portal parapet": [
+   "p",
+   -28.45,
+   "zq"
+  ],
+  "S face SE upper niche apex": [
+   "n",
+   -28.45,
+   "nu"
+  ],
+  "S face SE lower niche apex": [
+   "n",
+   -28.45,
+   "nl"
+  ],
+  "S face SE upper niche sill": [
+   "n",
+   -28.45,
+   "ns"
+  ],
+  "NE chhatri tip": [
+   "h",
+   "h",
+   "ht"
+  ],
+  "NE minaret tip": [
+   "m",
+   "m",
+   "mt"
+  ],
+  "NE minaret gallery 1": [
+   "m",
+   "m",
+   "g1"
+  ],
+  "NE minaret gallery 2": [
+   "m",
+   "m",
+   "g2"
+  ],
+  "NE minaret gallery 3": [
+   "m",
+   "m",
+   "g3"
+  ],
+  "E face NE corner spire tip": [
+   28.45,
+   "c",
+   "tc"
+  ],
+  "E face NE corner foot": [
+   28.45,
+   "c",
+   "zf"
+  ],
+  "E face NE corner parapet": [
+   28.45,
+   "c",
+   "zp"
+  ],
+  "E face NE portal spire tip": [
+   28.45,
+   "p",
+   "tq"
+  ],
+  "E face NE portal foot": [
+   28.45,
+   "p",
+   "zf"
+  ],
+  "E face NE portal parapet": [
+   28.45,
+   "p",
+   "zq"
+  ],
+  "E face NE upper niche apex": [
+   28.45,
+   "n",
+   "nu"
+  ],
+  "E face NE lower niche apex": [
+   28.45,
+   "n",
+   "nl"
+  ],
+  "E face NE upper niche sill": [
+   28.45,
+   "n",
+   "ns"
+  ],
+  "N face NE corner spire tip": [
+   "c",
+   28.45,
+   "tc"
+  ],
+  "N face NE corner foot": [
+   "c",
+   28.45,
+   "zf"
+  ],
+  "N face NE portal spire tip": [
+   "p",
+   28.45,
+   "tq"
+  ],
+  "SW chhatri tip": [
+   "-h",
+   "-h",
+   "ht"
+  ],
+  "SW minaret tip": [
+   "-m",
+   "-m",
+   "mt"
+  ],
+  "SW minaret gallery 1": [
+   "-m",
+   "-m",
+   "g1"
+  ],
+  "SW minaret gallery 2": [
+   "-m",
+   "-m",
+   "g2"
+  ],
+  "SW minaret gallery 3": [
+   "-m",
+   "-m",
+   "g3"
+  ],
+  "W face SW corner spire tip": [
+   -28.45,
+   "-c",
+   "tc"
+  ],
+  "W face SW portal spire tip": [
+   -28.45,
+   "-p",
+   "tq"
+  ],
+  "W face SW portal parapet": [
+   -28.45,
+   "-p",
+   "zq"
+  ],
+  "W face SW upper niche apex": [
+   -28.45,
+   "-n",
+   "nu"
+  ],
+  "W face SW lower niche apex": [
+   -28.45,
+   "-n",
+   "nl"
+  ],
+  "W face SW upper niche sill": [
+   -28.45,
+   "-n",
+   "ns"
+  ],
+  "S face SW corner spire tip": [
+   "-c",
+   -28.45,
+   "tc"
+  ],
+  "S face SW corner foot": [
+   "-c",
+   -28.45,
+   "zf"
+  ],
+  "S face SW corner parapet": [
+   "-c",
+   -28.45,
+   "zp"
+  ],
+  "S face SW portal spire tip": [
+   "-p",
+   -28.45,
+   "tq"
+  ],
+  "S face SW portal foot": [
+   "-p",
+   -28.45,
+   "zf"
+  ],
+  "S face SW portal parapet": [
+   "-p",
+   -28.45,
+   "zq"
+  ],
+  "S face SW upper niche apex": [
+   "-n",
+   -28.45,
+   "nu"
+  ],
+  "S face SW lower niche apex": [
+   "-n",
+   -28.45,
+   "nl"
+  ],
+  "S face SW upper niche sill": [
+   "-n",
+   -28.45,
+   "ns"
+  ],
+  "NW minaret tip": [
+   "-m",
+   "m",
+   "mt"
+  ],
+  "NW minaret gallery 1": [
+   "-m",
+   "m",
+   "g1"
+  ],
+  "NW minaret gallery 2": [
+   "-m",
+   "m",
+   "g2"
+  ],
+  "NW minaret gallery 3": [
+   "-m",
+   "m",
+   "g3"
+  ],
+  "W face NW corner parapet": [
+   -28.45,
+   "c",
+   "zp"
+  ],
+  "W face NW portal spire tip": [
+   -28.45,
+   "p",
+   "tq"
+  ],
+  "W face NW portal parapet": [
+   -28.45,
+   "p",
+   "zq"
+  ],
+  "W face NW upper niche apex": [
+   -28.45,
+   "n",
+   "nu"
+  ],
+  "W face NW lower niche apex": [
+   -28.45,
+   "n",
+   "nl"
+  ],
+  "W face NW upper niche sill": [
+   -28.45,
+   "n",
+   "ns"
+  ],
+  "N face NW corner spire tip": [
+   "-c",
+   28.45,
+   "tc"
+  ],
+  "N face NW portal spire tip": [
+   "-p",
+   28.45,
+   "tq"
+  ],
+  "E great arch apex": [
+   28.45,
+   0,
+   "za"
+  ],
+  "W great arch apex": [
+   -28.45,
+   0,
+   "za"
+  ],
+  "S great arch apex": [
+   0,
+   -28.45,
+   "za"
+  ]
+ },
+ "photos": {
+  "bourne_1080": {
+   "size_px": [
+    1280,
+    1035
+   ],
+   "px": {
+    "SE minaret tip": [
+     261,
+     36
+    ],
+    "SE minaret gallery 3": [
+     261,
+     181
+    ],
+    "SE minaret gallery 2": [
+     262,
+     402
+    ],
+    "SE minaret gallery 1": [
+     259,
+     600
+    ],
+    "SW minaret tip": [
+     141,
+     343
+    ],
+    "SW minaret gallery 3": [
+     142,
+     422
+    ],
+    "SW minaret gallery 2": [
+     141,
+     540
+    ],
+    "SW minaret gallery 1": [
+     142,
+     646
+    ],
+    "E face SE portal foot": [
+     741,
+     773
+    ],
+    "E face NE portal foot": [
+     1024,
+     770
+    ],
+    "E face SE corner foot": [
+     606,
+     776
+    ],
+    "S face SE corner foot": [
+     480,
+     773
+    ],
+    "E face NE corner foot": [
+     1140,
+     767
+    ],
+    "N face NE corner foot": [
+     1167,
+     764
+    ],
+    "S face SE portal foot": [
+     447,
+     765
+    ],
+    "S face SW portal foot": [
+     390,
+     757
+    ],
+    "S face SW corner foot": [
+     367,
+     755
+    ],
+    "E face NE portal spire tip": [
+     1024,
+     328
+    ],
+    "E face SE corner spire tip": [
+     605,
+     371
+    ],
+    "S face SE corner spire tip": [
+     480,
+     381
+    ],
+    "S face SE portal spire tip": [
+     447,
+     336
+    ],
+    "S face SW portal spire tip": [
+     389,
+     381
+    ],
+    "S face SW corner spire tip": [
+     367,
+     456
+    ],
+    "E face NE corner spire tip": [
+     1140,
+     402
+    ],
+    "N face NE corner spire tip": [
+     1164,
+     418
+    ],
+    "N face NE portal spire tip": [
+     1092,
+     373
+    ],
+    "E face SE corner parapet": [
+     604,
+     449
+    ],
+    "E face NE corner parapet": [
+     1138,
+     474
+    ],
+    "E face SE portal parapet": [
+     745,
+     386
+    ],
+    "E face NE portal parapet": [
+     1020,
+     402
+    ],
+    "E great arch apex": [
+     886,
+     499
+    ],
+    "E face NE upper niche apex": [
+     1090,
+     526
+    ],
+    "E face NE lower niche apex": [
+     1090,
+     660
+    ],
+    "E face SE upper niche apex": [
+     674,
+     513
+    ],
+    "E face SE lower niche apex": [
+     675,
+     662
+    ],
+    "E face SE upper niche sill": [
+     675,
+     628
+    ],
+    "E face NE upper niche sill": [
+     1090,
+     630
+    ],
+    "SE chhatri tip": [
+     619,
+     282
+    ],
+    "NE chhatri tip": [
+     1000,
+     307
+    ],
+    "SW chhatri tip": [
+     508,
+     352
+    ],
+    "plinth coping east": [
+     [
+      400,
+      815
+     ],
+     [
+      900,
+      803
+     ],
+     [
+      1200,
+      797
+     ]
+    ],
+    "plinth foot east": [
+     [
+      350,
+      921
+     ],
+     [
+      650,
+      902
+     ],
+     [
+      900,
+      897
+     ],
+     [
+      1200,
+      884
+     ]
+    ]
+   }
+  },
+  "from_mosque": {
+   "size_px": [
+    1280,
+    960
+   ],
+   "px": {
+    "W face NW portal spire tip": [
+     630,
+     558
+    ],
+    "W face SW portal spire tip": [
+     819,
+     556
+    ],
+    "S face SW corner spire tip": [
+     942,
+     616
+    ],
+    "N face NW corner spire tip": [
+     490,
+     612
+    ],
+    "N face NW portal spire tip": [
+     497,
+     596
+    ],
+    "finial tip": [
+     690,
+     420
+    ],
+    "finial foot": [
+     690,
+     467
+    ],
+    "SW chhatri tip": [
+     830,
+     553
+    ],
+    "NW minaret tip": [
+     294,
+     410
+    ],
+    "NW minaret gallery 3": [
+     282,
+     480
+    ],
+    "NW minaret gallery 2": [
+     264,
+     597
+    ],
+    "NW minaret gallery 1": [
+     245,
+     715
+    ],
+    "NE minaret tip": [
+     426,
+     641
+    ],
+    "NE minaret gallery 3": [
+     423,
+     682
+    ],
+    "NE minaret gallery 2": [
+     417.5,
+     748
+    ],
+    "NE minaret gallery 1": [
+     412,
+     811
+    ],
+    "SW minaret tip": [
+     1176,
+     426
+    ],
+    "SW minaret gallery 3": [
+     1195,
+     494
+    ],
+    "SW minaret gallery 2": [
+     1220,
+     604
+    ],
+    "W great arch apex": [
+     731,
+     667
+    ],
+    "W face SW upper niche apex": [
+     873,
+     680
+    ],
+    "W face SW lower niche apex": [
+     884,
+     776
+    ],
+    "W face NW upper niche apex": [
+     587,
+     679
+    ],
+    "W face NW lower niche apex": [
+     586,
+     775
+    ],
+    "W face SW upper niche sill": [
+     880,
+     752
+    ],
+    "W face NW upper niche sill": [
+     587,
+     753
+    ],
+    "W face NW portal parapet": [
+     633,
+     600
+    ],
+    "W face SW portal parapet": [
+     822,
+     601
+    ],
+    "W face NW corner parapet": [
+     543,
+     644
+    ],
+    "plinth coping west": [
+     [
+      400,
+      858
+     ],
+     [
+      900,
+      854
+     ]
+    ],
+    "plinth foot west": [
+     [
+      400,
+      938
+     ],
+     [
+      900,
+      934
+     ]
+    ]
+   }
+  },
+  "front_long_lens": {
+   "size_px": [
+    1280,
+    829
+   ],
+   "px": {
+    "S face SW portal spire tip": [
+     529,
+     494
+    ],
+    "S face SE portal spire tip": [
+     758,
+     492
+    ],
+    "S face SW corner spire tip": [
+     428,
+     538
+    ],
+    "S face SE corner spire tip": [
+     860,
+     536
+    ],
+    "W face SW corner spire tip": [
+     371,
+     550
+    ],
+    "E face SE corner spire tip": [
+     924,
+     548
+    ],
+    "W face SW portal spire tip": [
+     391,
+     522
+    ],
+    "E face SE portal spire tip": [
+     911,
+     520
+    ],
+    "S face SW corner parapet": [
+     428,
+     591
+    ],
+    "S face SE corner parapet": [
+     860,
+     590
+    ],
+    "S face SW portal parapet": [
+     533,
+     541
+    ],
+    "S face SE portal parapet": [
+     755,
+     540
+    ],
+    "finial tip": [
+     653,
+     262
+    ],
+    "finial foot": [
+     653,
+     326
+    ],
+    "SW chhatri tip": [
+     496,
+     466
+    ],
+    "SE chhatri tip": [
+     801,
+     465
+    ],
+    "S great arch apex": [
+     643,
+     617
+    ],
+    "S face SW upper niche apex": [
+     475,
+     632
+    ],
+    "S face SW lower niche apex": [
+     473,
+     739
+    ],
+    "S face SE upper niche apex": [
+     811,
+     632
+    ],
+    "S face SE lower niche apex": [
+     812,
+     738
+    ],
+    "S face SW upper niche sill": [
+     474,
+     714
+    ],
+    "S face SE upper niche sill": [
+     811,
+     714
+    ],
+    "SW minaret tip": [
+     126,
+     349
+    ],
+    "SW minaret gallery 3": [
+     118,
+     431
+    ],
+    "SW minaret gallery 2": [
+     108,
+     564
+    ],
+    "SW minaret gallery 1": [
+     98,
+     686
+    ],
+    "SE minaret tip": [
+     1155,
+     338
+    ],
+    "SE minaret gallery 3": [
+     1163,
+     421
+    ],
+    "SE minaret gallery 2": [
+     1172,
+     558
+    ],
+    "SE minaret gallery 1": [
+     1181,
+     684
+    ],
+    "NW minaret tip": [
+     342,
+     543
+    ],
+    "NW minaret gallery 3": [
+     339,
+     598
+    ],
+    "NW minaret gallery 2": [
+     335,
+     683
+    ],
+    "NW minaret gallery 1": [
+     332,
+     762
+    ],
+    "NE minaret tip": [
+     994,
+     541
+    ],
+    "NE minaret gallery 3": [
+     997,
+     597
+    ],
+    "NE minaret gallery 2": [
+     1002,
+     683
+    ],
+    "NE minaret gallery 1": [
+     1005,
+     762
+    ]
+   }
+  },
+  "se_side_2018": {
+   "size_px": [
+    1280,
+    1706
+   ],
+   "px": {
+    "finial tip": [
+     806,
+     213
+    ],
+    "finial foot": [
+     806,
+     327
+    ],
+    "SE minaret tip": [
+     197,
+     100
+    ],
+    "SE minaret gallery 3": [
+     200,
+     290
+    ],
+    "SE minaret gallery 2": [
+     202,
+     583
+    ],
+    "SE minaret gallery 1": [
+     204,
+     848
+    ],
+    "E face SE portal spire tip": [
+     829,
+     550
+    ],
+    "E face NE portal spire tip": [
+     1192,
+     579
+    ],
+    "E face SE corner spire tip": [
+     652,
+     625
+    ],
+    "S face SE corner spire tip": [
+     482,
+     650
+    ],
+    "S face SE portal spire tip": [
+     436,
+     615
+    ],
+    "S face SW portal spire tip": [
+     351,
+     711
+    ],
+    "S face SW corner spire tip": [
+     321,
+     811
+    ],
+    "SE chhatri tip": [
+     662,
+     530
+    ],
+    "NE chhatri tip": [
+     1149,
+     573
+    ],
+    "SW chhatri tip": [
+     505,
+     675
+    ],
+    "E great arch apex": [
+     1019,
+     793
+    ],
+    "E face SE corner parapet": [
+     652,
+     722
+    ],
+    "E face SE portal parapet": [
+     836,
+     643
+    ],
+    "E face NE portal parapet": [
+     1190,
+     667
+    ]
+   }
+  }
+ },
+ "check": [
+  "se_side_2018"
+ ],
+ "note": "Scale: Hodgson's plinth of 314 ft 6.81 in (half 47.94 m) and Koch and Barraud's tomb width of 56.9 m. z = 0 is the paving at the foot of the marble plinth. The tomb is taken as the same on all four sides."
+}

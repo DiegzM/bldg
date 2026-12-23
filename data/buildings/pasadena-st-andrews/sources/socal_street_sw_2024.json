@@ -1,0 +1,48 @@
+{
+  "id": "socal_street_sw_2024",
+  "url": "https://socallandmarks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/StA07.jpg",
+  "title": "SoCal Landmarks 2024: south side from Chestnut Street",
+  "kind": "photo",
+  "note": "Street view held back to test the solved sizes. From the page socallandmarks.com/index.php/2024/11/10/st-andrew-church/.",
+  "date": "2024",
+  "date_basis": "copyright line on the picture; page posted 10 Nov 2024",
+  "author": "John Bare",
+  "publisher": "SoCal Landmarks",
+  "archive_url": null,
+  "sha256": "924d15e49dacc8a82d9aa7874a67b028cc62de9d8d63b0c64843db665968e58e",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150332,
+    "lon": -118.149887,
+    "heading_deg": 58,
+    "shows": "south side, apse, yard gate, tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -6.989,
+        -25.132,
+        3.471
+      ],
+      "look": [
+        21.356,
+        7.151,
+        3.471
+      ],
+      "fov": 75.871,
+      "shift": [
+        0.0,
+        0.3029
+      ],
+      "size_px": [
+        1200,
+        860
+      ],
+      "residual_px": 12.3,
+      "quality": "rough"
+    }
+  }
+}

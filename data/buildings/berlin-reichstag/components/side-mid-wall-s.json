@@ -1,0 +1,84 @@
+{
+ "id": "side-mid-wall-s",
+ "name": "Side pavilion wall, south",
+ "generator": "brt_walls",
+ "params": {
+  "path": [
+   [
+    17.62,
+    1.4
+   ],
+   [
+    17.62,
+    -0.7
+   ],
+   [
+    35.58,
+    -0.7
+   ],
+   [
+    35.58,
+    1.4
+   ]
+  ],
+  "z0": 5.7,
+  "z1": 26.55,
+  "t": 1.3,
+  "openings": {
+   "1": [
+    {
+     "at": 8.98,
+     "w": 3.2,
+     "sill": 5.75,
+     "head": 15.36,
+     "top": "round"
+    },
+    {
+     "at": 7.48,
+     "w": 0.95,
+     "sill": 17.7,
+     "head": 21.0,
+     "top": "flat"
+    },
+    {
+     "at": 8.98,
+     "w": 0.95,
+     "sill": 17.7,
+     "head": 21.0,
+     "top": "flat"
+    },
+    {
+     "at": 10.48,
+     "w": 0.95,
+     "sill": 17.7,
+     "head": 21.0,
+     "top": "flat"
+    }
+   ]
+  },
+  "inside": "+#d8d0bf"
+ },
+ "position": [
+  64.9,
+  -26.6,
+  0.0
+ ],
+ "rotation_deg": 90,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-south-front",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

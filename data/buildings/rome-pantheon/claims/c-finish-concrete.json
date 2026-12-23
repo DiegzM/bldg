@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-concrete",
+  "attribute": "finish.dome_inside",
+  "value": "concrete",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_en",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "concrete with a plaster skin"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-west-now",
+  "attribute": "west_wing.rebuilt",
+  "value": "The west wing stands again under a tile roof with a post porch.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "air_2026",
+    "wikipedia"
+  ],
+  "locator": null,
+  "method": "The roof shows in the aerials; no dated account of the work or straight view of its front was found, so 1955 and the openings are guesses.",
+  "derived_from": [],
+  "note": ""
+}

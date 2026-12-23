@@ -1,0 +1,25 @@
+{
+  "id": "commons_courtyard_2010",
+  "url": "https://commons.wikimedia.org/wiki/File:EntranceTorreDayDead2010.JPG",
+  "title": "Commons: plaza behind the tower, October 2010",
+  "kind": "photo",
+  "note": "East side at ground level after the wall was opened: glazing and the lookout entrance.",
+  "date": "2010-10-30",
+  "date_basis": "date taken, on the file page",
+  "author": "AlejandroLinaresGarcia",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "111ce0106a5dd47290bea365bf31bcc127ec59314e36d96ebd714959d5b62755",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43384,
+    "lon": -99.140247,
+    "heading_deg": 278,
+    "shows": "east side, lookout entrance",
+    "approximate": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "east-portico-end-s",
+ "name": "Carriage portico end wall",
+ "generator": "brt_wall",
+ "params": {
+  "a": [
+   -14.9,
+   -43.21
+  ],
+  "b": [
+   -14.9,
+   -46.59
+  ],
+  "z0": -1.6,
+  "z1": 26.55,
+  "t": 1.2,
+  "openings": [
+   {
+    "at": 1.69,
+    "w": 2.9,
+    "sill": 0.8,
+    "head": 6.9,
+    "top": "round"
+   }
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-east-front",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

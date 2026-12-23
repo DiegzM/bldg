@@ -1,0 +1,18 @@
+{
+  "id": "c-seraphs",
+  "attribute": "pendentives.winged angels",
+  "value": "four six-winged angels, the east pair mosaic, the west pair painted by the Fossati",
+  "valid_from": 1346,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "byzantine_legacy",
+    "fossati_1852_naveeast",
+    "fossati_1852_navewest"
+  ],
+  "locator": "Mosaics: seraphs",
+  "method": null,
+  "derived_from": [],
+  "note": "Drawn as plain winged shapes. Faces were covered with gilt covers from 1849; one was opened in 2009."
+}

@@ -1,0 +1,72 @@
+{
+  "source": "loc_nave",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1b00000/1b05000/1b05500/1b05585v.jpg",
+  "size_px": [
+    665,
+    1024
+  ],
+  "points": [
+    {
+      "px": [
+        75.0,
+        565.0
+      ],
+      "at": [
+        33.25,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 3"
+    },
+    {
+      "px": [
+        125.0,
+        592.0
+      ],
+      "at": [
+        38.95,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 4"
+    },
+    {
+      "px": [
+        165.0,
+        612.0
+      ],
+      "at": [
+        44.65,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 5"
+    },
+    {
+      "px": [
+        195.0,
+        628.0
+      ],
+      "at": [
+        50.25,
+        7.05,
+        7.0
+      ],
+      "what": "N capital 6"
+    },
+    {
+      "px": [
+        337.0,
+        527.0
+      ],
+      "at": [
+        116.4,
+        0.0,
+        28.4
+      ],
+      "what": "apse eye"
+    }
+  ],
+  "note": "Pairs at the sizes the model uses; the free answer is in solves/.",
+  "level": true
+}

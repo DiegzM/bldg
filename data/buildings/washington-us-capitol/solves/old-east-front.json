@@ -1,0 +1,367 @@
+{
+  "unknowns": {
+    "apex": {
+      "start": 23.4,
+      "min": 20,
+      "max": 28
+    },
+    "rail": {
+      "start": 44.4,
+      "near": [
+        44.3,
+        0.4
+      ],
+      "what": "Brown writes 145 ft"
+    },
+    "lantern": {
+      "start": 29.6,
+      "min": 25,
+      "max": 34
+    },
+    "parapet": {
+      "start": 21.15,
+      "min": 19,
+      "max": 24
+    },
+    "cap": {
+      "start": 17,
+      "near": [
+        16.9,
+        0.05
+      ],
+      "what": "the drawings: floor 6.4 plus 10.5"
+    },
+    "window": {
+      "start": 14.5,
+      "min": 12,
+      "max": 17
+    }
+  },
+  "points": {
+    "apex of the pediment": [
+      26.6,
+      0,
+      "apex"
+    ],
+    "top of the rail on the dome": [
+      0,
+      0,
+      "rail"
+    ],
+    "round window of the north wing": [
+      18.55,
+      39.0,
+      "window"
+    ],
+    "top of the north lantern": [
+      0,
+      38.8,
+      "lantern"
+    ],
+    "top of the south lantern": [
+      0,
+      -38.6,
+      "lantern"
+    ],
+    "outer top corner, north": [
+      18.5,
+      53.7,
+      "parapet"
+    ],
+    "outer top corner, south": [
+      18.5,
+      -53.7,
+      "parapet"
+    ],
+    "front cap -11.4": [
+      26.45,
+      -11.4,
+      "cap"
+    ],
+    "front cap -8.2": [
+      26.45,
+      -8.2,
+      "cap"
+    ],
+    "front cap -5.0": [
+      26.45,
+      -5,
+      "cap"
+    ],
+    "front cap -1.7": [
+      26.45,
+      -1.7,
+      "cap"
+    ],
+    "front cap 1.7": [
+      26.45,
+      1.7,
+      "cap"
+    ],
+    "front cap 5.0": [
+      26.45,
+      5,
+      "cap"
+    ],
+    "front cap 8.2": [
+      26.45,
+      8.2,
+      "cap"
+    ],
+    "front cap 11.4": [
+      26.45,
+      11.4,
+      "cap"
+    ],
+    "side cap -24.2": [
+      23.15,
+      -24.2,
+      "cap"
+    ],
+    "side cap -20.9": [
+      23.15,
+      -20.9,
+      "cap"
+    ],
+    "side cap -17.7": [
+      23.15,
+      -17.7,
+      "cap"
+    ],
+    "side cap -14.4": [
+      23.15,
+      -14.4,
+      "cap"
+    ],
+    "side cap 14.4": [
+      23.15,
+      14.4,
+      "cap"
+    ],
+    "side cap 17.7": [
+      23.15,
+      17.7,
+      "cap"
+    ],
+    "side cap 20.9": [
+      23.15,
+      20.9,
+      "cap"
+    ],
+    "side cap 24.2": [
+      23.15,
+      24.2,
+      "cap"
+    ]
+  },
+  "photos": {
+    "plumbe_1846": {
+      "size_px": [
+        700,
+        544
+      ],
+      "px": {
+        "outer top corner, south": [
+          82.0,
+          250.0
+        ],
+        "outer top corner, north": [
+          624.8,
+          251.2
+        ],
+        "apex of the pediment": [
+          352.8,
+          235.2
+        ],
+        "top of the rail on the dome": [
+          353.2,
+          142.0
+        ],
+        "front cap -11.4": [
+          294.0,
+          272.0
+        ],
+        "front cap -8.2": [
+          310.8,
+          272.0
+        ],
+        "front cap -5.0": [
+          327.6,
+          272.0
+        ],
+        "front cap -1.7": [
+          344.4,
+          272.0
+        ],
+        "front cap 1.7": [
+          361.6,
+          272.0
+        ],
+        "front cap 5.0": [
+          378.4,
+          272.0
+        ],
+        "front cap 8.2": [
+          395.6,
+          272.0
+        ],
+        "front cap 11.4": [
+          412.0,
+          272.0
+        ],
+        "side cap -20.9": [
+          244.8,
+          272.8
+        ],
+        "side cap -17.7": [
+          261.2,
+          272.8
+        ],
+        "side cap -14.4": [
+          277.6,
+          272.8
+        ],
+        "side cap 14.4": [
+          428.0,
+          272.8
+        ],
+        "side cap 17.7": [
+          444.4,
+          272.8
+        ],
+        "side cap 20.9": [
+          460.8,
+          272.8
+        ],
+        "side cap 24.2": [
+          477.2,
+          272.8
+        ],
+        "top of the south lantern": [
+          175,
+          211
+        ],
+        "top of the north lantern": [
+          536,
+          211
+        ],
+        "round window of the north wing": [
+          552,
+          282.5
+        ]
+      }
+    },
+    "dec_1857": {
+      "size_px": [
+        1280,
+        954
+      ],
+      "px": {
+        "apex of the pediment": [
+          641.3,
+          432.0
+        ],
+        "front cap -11.4": [
+          524.7,
+          503.3
+        ],
+        "front cap -8.2": [
+          558.0,
+          503.3
+        ],
+        "front cap -5.0": [
+          591.3,
+          503.3
+        ],
+        "front cap -1.7": [
+          624.7,
+          503.3
+        ],
+        "front cap 1.7": [
+          658.0,
+          503.3
+        ],
+        "front cap 5.0": [
+          690.7,
+          503.3
+        ],
+        "front cap 8.2": [
+          723.3,
+          503.3
+        ],
+        "side cap -24.2": [
+          388.7,
+          508.7
+        ],
+        "side cap -20.9": [
+          428.7,
+          508.7
+        ],
+        "side cap -17.7": [
+          462.0,
+          508.7
+        ],
+        "side cap -14.4": [
+          494.0,
+          508.7
+        ]
+      }
+    },
+    "jan_1856": {
+      "size_px": [
+        1280,
+        1030
+      ],
+      "px": {
+        "apex of the pediment": [
+          393.3,
+          535.3
+        ],
+        "round window of the north wing": [
+          670.7,
+          632.0
+        ],
+        "top of the north lantern": [
+          605.3,
+          526.7
+        ],
+        "front cap -11.4": [
+          288.7,
+          603.3
+        ],
+        "front cap -8.2": [
+          318.7,
+          603.3
+        ],
+        "front cap -5.0": [
+          346.0,
+          603.3
+        ],
+        "front cap -1.7": [
+          375.3,
+          603.3
+        ],
+        "front cap 1.7": [
+          403.3,
+          603.3
+        ],
+        "front cap 5.0": [
+          430.7,
+          603.3
+        ],
+        "front cap 8.2": [
+          458.7,
+          603.3
+        ],
+        "front cap 11.4": [
+          485.3,
+          603.3
+        ]
+      }
+    }
+  },
+  "check": [
+    "jan_1856"
+  ],
+  "note": "Plan positions come from the 1852 plan; the floor and the columns from the 1859 elevation. The January 1856 photograph is held back."
+}

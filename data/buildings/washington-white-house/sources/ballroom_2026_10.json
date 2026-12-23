@@ -1,0 +1,25 @@
+{
+  "id": "ballroom_2026_10",
+  "url": "https://commons.wikimedia.org/wiki/File:2026-10-12_Construction_of_the_White_House_State_Ballroom_Washington_DC_11-26-49.jpg",
+  "title": "Ballroom works, October 2026",
+  "kind": "photo",
+  "note": "two towers, north block and the two-storey link from the south, above",
+  "date": "2026-10-12",
+  "date_basis": "date in the file page",
+  "author": "G. Edward Johnson",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "db971c4f4c7694b9139bf8ec80d7d15446f353c542b89b2d545a2088ac7742f9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.8895,
+    "lon": -77.0352,
+    "heading_deg": 0,
+    "shows": "ballroom works from the Washington Monument",
+    "approximate": true
+  }
+}

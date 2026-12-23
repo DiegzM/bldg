@@ -1,0 +1,40 @@
+{
+  "id": "arch-impost-west-s",
+  "name": "Impost of the great arch, west",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 10.1,
+    "height": 0.8,
+    "depth": 0.3,
+    "path": [
+      [
+        99.06,
+        57.76
+      ],
+      [
+        97.05,
+        57.76
+      ]
+    ],
+    "parts": "cornice"
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-arches",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-tower",
+  "attribute": "tower.plan_m",
+  "value": "stair tower about 3.3 x 3.8 in the south-west corner of the west porch, with a door cut through the wall",
+  "level": "documented",
+  "valid_from": 1205,
+  "valid_to": null,
+  "sources": [
+    "penrose_pl3",
+    "penrose_pl4",
+    "wp_mosque"
+  ],
+  "locator": "\"Medieval staircase\"",
+  "method": "scaled from the plate",
+  "derived_from": [],
+  "note": ""
+}

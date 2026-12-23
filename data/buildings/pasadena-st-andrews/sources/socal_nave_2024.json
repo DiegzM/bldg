@@ -1,0 +1,48 @@
+{
+  "id": "socal_nave_2024",
+  "url": "https://socallandmarks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/StA08.jpg",
+  "title": "SoCal Landmarks 2024: the nave toward the altar",
+  "kind": "photo",
+  "note": "Columns, Stations band, trusses, chandeliers. From the page socallandmarks.com/index.php/2024/11/10/st-andrew-church/.",
+  "date": "2024",
+  "date_basis": "copyright line on the picture; page posted 10 Nov 2024",
+  "author": "John Bare",
+  "publisher": "SoCal Landmarks",
+  "archive_url": null,
+  "sha256": "f0843d0796e859ed7c2f5fdc30c024616708e7275de9bf01571c7bd35c3bff25",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149139,
+    "heading_deg": 270,
+    "shows": "inside, nave looking west",
+    "approximate": true,
+    "model": {
+      "at": [
+        43.603,
+        7.753,
+        3.148
+      ],
+      "look": [
+        24.08,
+        8.175,
+        3.148
+      ],
+      "fov": 71.163,
+      "shift": [
+        0.0,
+        0.29
+      ],
+      "size_px": [
+        1200,
+        871
+      ],
+      "residual_px": 3.2,
+      "quality": "good"
+    }
+  }
+}

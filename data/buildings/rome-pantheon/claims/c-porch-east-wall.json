@@ -1,0 +1,16 @@
+{
+  "id": "c-porch-east-wall",
+  "attribute": "porch.east_wall",
+  "value": "rough stone wall about 1.2 thick closing the east side of the porch where the columns were lost, up to the beam",
+  "level": "inferred",
+  "valid_from": 1400,
+  "valid_to": 1666,
+  "sources": [
+    "anonymus_b_front",
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": "the wall is seen edge-on in the drawing and named in the article; its thickness is a guess",
+  "derived_from": [],
+  "note": ""
+}

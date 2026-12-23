@@ -1,0 +1,16 @@
+{
+  "id": "c-fire-217",
+  "attribute": "fire",
+  "value": "lightning on 23 August 217 burned the wooden top and the arena floor; reopened in 222, repairs finished about 240",
+  "level": "inferred",
+  "valid_from": 217,
+  "valid_to": 240,
+  "sources": [
+    "wiki_it",
+    "tcn_chronology"
+  ],
+  "locator": null,
+  "method": "Drawn: colonnade, wooden steps and arena floor gone from 217, back from 222. (One source gives 2 August.)",
+  "derived_from": [],
+  "note": ""
+}

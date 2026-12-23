@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "id": "istanbul-hagia-sophia",
+  "name": "Hagia Sophia",
+  "address": "Sultan Ahmet, Ayasofya Meydanı No:1, 34122 Fatih, Istanbul, Turkey",
+  "type": "mosque",
+  "place": {
+    "city": "Istanbul",
+    "region": "Istanbul",
+    "country": "TR"
+  },
+  "tags": [
+    "church",
+    "cathedral",
+    "museum",
+    "mosque",
+    "byzantine",
+    "justinian",
+    "ottoman",
+    "dome",
+    "minaret",
+    "mosaic",
+    "sinan",
+    "fossati"
+  ],
+  "also_called": [
+    "Ayasofya",
+    "Ayasofya-i Kebir Camii",
+    "Church of the Holy Wisdom",
+    "Great Church",
+    "Sancta Sophia"
+  ],
+  "summary": "The great domed church that Justinian built in Constantinople in 532 to 537. Its first dome fell in 558 and the higher one of 562 still stands, twice partly rebuilt. It became a mosque in 1453, a museum in 1935 and a mosque again in 2020.",
+  "status_today": "stands",
+  "location": {
+    "lat": 41.008532,
+    "lon": 28.980044,
+    "bearing_deg": 34.3,
+    "accuracy_m": 2.5,
+    "origin": "the point on the nave floor straight below the center of the main dome: model (0, 0, 0)",
+    "basis": "Center of the dome part in OpenStreetMap, moved 1.2 m along the axis so that its walls agree with the measured plan. The bearing is that of the long outline edges in the same map (34.29). Compared with a satellite image of 2025; high parts lean there by about 0.17 m per meter of height, which was taken out. The map was traced from aerial pictures and may be off by a meter or two. Checked again on a second satellite picture with fitted lean: 1.8 m along the nave and 3.9 m across it are left, but there the lean of the high dome and the shift cannot be told apart, so the pin stays.",
+    "sources": [
+      "osm_church",
+      "esri_2025"
+    ],
+    "elevation": {
+      "height_m": 40,
+      "datum": "EGM2008 mean sea level, about the national datum within 0.5 m",
+      "accuracy_m": 3,
+      "level": "inferred",
+      "basis": "No survey height of the church floor was found in English or Turkish texts. The 30 m world model has 40.4 m before the west front and 38 to 42.5 m along the other walls. It agrees with a survey of the underground building in the north yard: if its 36 m above the sea is the floor, which lies 5.45 m under the yard, the yard is at about 41 m.",
+      "sources": [
+        "gedtm30",
+        "aygun_crypt_2023"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Little Hagia Sophia",
+      "address": "Küçük Ayasofya, Fatih, Istanbul",
+      "why": "the smaller church of Saints Sergius and Bacchus, also of Justinian's time, 600 m to the south-west"
+    },
+    {
+      "name": "Hagia Irene",
+      "address": "first court of Topkapı Palace, Istanbul",
+      "why": "the neighboring church, rebuilt at the same time, without minarets"
+    },
+    {
+      "name": "Blue Mosque (Sultan Ahmed Mosque)",
+      "address": "Sultanahmet Square, Istanbul",
+      "why": "the mosque of 1616 across the square; it has six minarets"
+    },
+    {
+      "name": "Hagia Sophia, Trabzon",
+      "address": "Trabzon, Turkey",
+      "why": "a 13th-century church of the same name"
+    },
+    {
+      "name": "Hagia Sophia, İznik",
+      "address": "İznik, Turkey",
+      "why": "a church of the same name, seat of a church council in 787"
+    }
+  ],
+  "orientation": "the apse points south-east (124 degrees) and is called east. Model axes: +X points to the apse, +Y to the side called north (bearing 34.3); the origin is on the nave floor below the center of the dome; height 0 is the nave floor",
+  "notes": "North, south, east and west in the part names follow the church's own axis, not the compass. Tombs, fountains, school and other outbuildings are left out.",
+  "history": [
+    {
+      "year": 415,
+      "text": "The second church on the site is opened by Theodosius II.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 532,
+      "text": "It burns in the Nika riot; Justinian starts a new church.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 537,
+      "text": "The new church is opened on 27 December, with a low dome.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 558,
+      "text": "An earthquake brings down the dome, the east arch and the east half dome.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 562,
+      "text": "The church is opened again with a higher, ribbed dome.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 867,
+      "text": "The mosaic of the Virgin and Child in the apse is unveiled.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 989,
+      "text": "An earthquake breaks the west arch and part of the dome; repaired by 994.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1204,
+      "text": "Crusaders plunder the church, which serves the Latin rite until 1261.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1317,
+      "text": "Andronicus II has four great buttresses built.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1346,
+      "text": "The east arch, east half dome and part of the dome fall; repaired by 1354.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1453,
+      "text": "The Ottomans take the city and the church becomes a mosque.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1573,
+      "text": "Sinan strengthens the building; the two west minarets follow by 1577.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1739,
+      "text": "Mahmud I adds a library.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1849,
+      "text": "The Fossati brothers finish their restoration for Sultan Abdülmecid.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 1935,
+      "text": "The building opens as a museum; the porch of 415 is dug up.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 2020,
+      "text": "It becomes a mosque again.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    },
+    {
+      "year": 2025,
+      "text": "Work starts to strengthen the main dome.",
+      "sources": [
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "open_questions": [
+    "When did the painted stripes of 1849 go? Strong on photos up to about 1905, almost gone on an aerial of June 1934. Drawn as gone from 1930. How pink the walls were between then and the first color photos is not known.",
+    "What did the first dome look like? The model shows a shallow cap that carries on the curve of the pendentives, 6 to 7 m lower.",
+    "When were the four buttress towers raised to today's height? One form is drawn for all years.",
+    "Who built the north-east minaret? Bayezid II (about 1500) in most texts, Selim II (about 1570) in others.",
+    "Which added buttress belongs to 1317 and which to 1573?",
+    "How tall were the minarets before the Fossati evened them out in 1849?",
+    "What did the church of 415 look like behind its porch? Only the porch was dug out; the rest is a guess.",
+    "What does the middle bay of the north side look like? Trees and buildings hide it on every picture found; it is drawn like the south side.",
+    "Is there a closed work deck on the steel legs under the dome? Reports speak of a platform; photos of October 2026 show legs and trusses with the dome open above.",
+    "How high above the sea is the floor of the nave? 40 m is drawn, from a 30 m world terrain model, and may be 3 m off. One surveyed height on the square or in the church would settle it."
+  ],
+  "searched": [
+    {
+      "where": "Wikimedia Commons",
+      "query": "categories and searches for plans, sections, each side, nave, galleries, 1850s to 2026; Sébah, Abdullah, photochrom, aerial, Goodyear, Fortepan",
+      "result": "over 40 files opened at full size and used; the server refused downloads for some minutes at a time (error 429)",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Library of Congress",
+      "query": "Aya Sofia, Fossati 1852, Sébah & Joaillier, Abdullah Frères",
+      "result": "the 1852 lithographs and the photos of 1880 to 1893 read closely",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Heidelberg University Library, Commons",
+      "query": "Salzenberg, Alt-christliche Baudenkmale, 1854",
+      "result": "long section read; its levels agree with the modern survey up to the upper cornice, its dome is drawn about 2 m lower",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "web search",
+      "query": "Van Nice, Saint Sophia in Istanbul: an architectural survey, plates",
+      "result": "no open full plates found; sizes come from studies that quote the survey",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "web search, in English and Turkish",
+      "query": "painted stripes of the Fossati, when removed",
+      "result": "no text gives the year; photos of 1857 to 1905 show them, the aerial of 1934 hardly",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "web search, in English, German and Turkish",
+      "query": "porch of 415, Schneider's excavation of 1935, second church, atrium",
+      "result": "Şahin 2024 with the excavator's plan and drawing; the church behind the porch was never dug",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "ETH-Bibliothek, on Wikimedia Commons",
+      "query": "aerials of Istanbul by Walter Mittelholzer",
+      "result": "two sharp aerials of 28 June 1934 from the south-east",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "web news, in Turkish",
+      "query": "restoration 2023 to 2026: steel platform, dome cover, minarets",
+      "result": "six articles; photos of October 2026 inside",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "OpenStreetMap",
+      "query": "outline and parts of Ayasofya",
+      "result": "used for place, turn and outline",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Esri satellite image",
+      "query": "the site in May 2025",
+      "result": "used to check the outline and the minarets",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "islamansiklopedisi.org.tr, dailysabah.com, whc.unesco.org, ekt.gr",
+      "query": "articles on the building and its repairs",
+      "result": "refused automated visits; not used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Columbia University, Media Center for Art History; kaiu.pan.pl",
+      "query": "plans and photos of Hagia Sophia",
+      "result": "pages gone (error 404)",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons, Library of Congress",
+      "query": "inside before 1847; north side middle bay, any year; photos of 1906 to 1933",
+      "result": "nothing that shows them clearly; logged as gaps",
+      "date": "2026-12-22"
+    }
+  ],
+  "interior": {
+    "eye": [-27, 0, 1.7],
+    "target": [16, 0, 21],
+    "walk": [
+      [-30, -12.5],
+      [30, 12.5]
+    ],
+    "ceiling": 40,
+    "cut": -16.5,
+    "roofless": [
+      {
+        "valid_from": 558,
+        "valid_to": 562,
+        "claim": "c-dome-558-fall"
+      },
+      {
+        "valid_from": 989,
+        "valid_to": 994,
+        "claim": "c-west-989"
+      },
+      {
+        "valid_from": 1346,
+        "valid_to": 1354,
+        "claim": "c-east-1346"
+      }
+    ]
+  },
+  "seen_from": "south-west",
+  "ground": [
+    {
+      "outline": "footprint",
+      "z": 0,
+      "blend_m": 35,
+      "claim": "c-ground-level"
+    }
+  ],
+  "landscape": {
+    "dry": 0.4
+  }
+}

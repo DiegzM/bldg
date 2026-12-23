@@ -1,23 +1,23 @@
 {
   "id": "piazza-hedge",
-  "name": "Cypress hedge",
+  "name": "Row of cypress trees along the rectory",
   "generator": "garden",
   "params": {
     "items": [
       {
         "box": [
-          17.0,
-          35.1,
-          0,
-          47.0,
+          17,
+          35.12,
+          -0.03,
+          47,
           36.1,
-          0.15
+          0.1
         ],
         "mat": "plant"
       },
       {
         "tree": [
-          18.0,
+          18,
           35.6,
           5.5,
           "cypress"
@@ -33,17 +33,12 @@
   "position": [
     0,
     0,
-    0
+    2.1
   ],
-  "rotation_deg": 0,
   "valid_from": 2011,
   "valid_to": null,
   "feature": "garden",
   "claims": [
-    "c-piazza",
-    "c-hedge",
-    "c-hedge-size"
-  ],
-  "replaces": null,
-  "note": "A row of cypresses along the rectory side."
+    "c-piazza"
+  ]
 }

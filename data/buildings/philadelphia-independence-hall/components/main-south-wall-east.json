@@ -1,0 +1,78 @@
+{
+ "id": "main-south-wall-east",
+ "name": "South front, brick, east",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   20.96,
+   0
+  ],
+  "b": [
+   31.576,
+   0
+  ],
+  "z0": 0,
+  "z1": 12.3,
+  "t": 0.62,
+  "openings": [
+   {
+    "at": 1.98,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1
+   },
+   {
+    "at": 1.98,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37
+   },
+   {
+    "at": 5.51,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1
+   },
+   {
+    "at": 5.51,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37
+   },
+   {
+    "at": 9.02,
+    "w": 1.84,
+    "sill": 2.05,
+    "head": 5.1
+   },
+   {
+    "at": 9.02,
+    "w": 1.84,
+    "sill": 8.32,
+    "head": 11.37
+   }
+  ],
+  "inside": "#e6e1d3"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-main-built",
+  "c-main-width",
+  "c-rear-bays",
+  "c-floor-heights",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

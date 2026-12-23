@@ -1,0 +1,16 @@
+{
+  "id": "c-color-doors",
+  "attribute": "color.doors",
+  "value": "#696258",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "sample #696258 on the open leaves",
+  "derived_from": [],
+  "note": ""
+}

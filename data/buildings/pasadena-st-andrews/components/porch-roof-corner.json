@@ -1,0 +1,33 @@
+{
+  "id": "porch-roof-corner",
+  "name": "Roof of the porch in front of the tower",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 0.69,
+    "depth": 0.66,
+    "pitch_deg": 23,
+    "high": "W",
+    "overhang": 0,
+    "filled": false
+  },
+  "position": [
+    52.51,
+    -2.95,
+    10.98
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-porch-size",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

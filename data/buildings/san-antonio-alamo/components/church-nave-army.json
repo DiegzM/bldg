@@ -1,0 +1,149 @@
+{
+  "id": "church-nave-army",
+  "name": "The Army's top courses, nave",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0.96,
+          4.38
+        ],
+        "b": [
+          17.25,
+          4.38
+        ],
+        "t": 1.27,
+        "z0": {
+          "z": [
+            [
+              0,
+              6.5
+            ],
+            [
+              6.5,
+              6.45
+            ],
+            [
+              8.5,
+              6.2
+            ],
+            [
+              11,
+              6.05
+            ],
+            [
+              13,
+              6.3
+            ],
+            [
+              16.3,
+              6.4
+            ]
+          ],
+          "rough": 0.16,
+          "seed": 65
+        },
+        "top": 7.13,
+        "openings": [
+          {
+            "at": 1.71,
+            "w": 1.06,
+            "sill": -0.3,
+            "head": 2.0,
+            "splay": 0.2
+          },
+          {
+            "at": 10.485,
+            "w": 1.2,
+            "sill": 1.15,
+            "head": 2.85,
+            "splay": 0.25
+          },
+          {
+            "at": 10.485,
+            "w": 1.2,
+            "sill": 4.55,
+            "head": 6.2,
+            "splay": 0.25
+          },
+          {
+            "at": 14.44,
+            "w": 0.95,
+            "sill": 5.65,
+            "head": 6.0,
+            "splay": 0.15
+          }
+        ]
+      },
+      {
+        "a": [
+          17.25,
+          14.5
+        ],
+        "b": [
+          0.96,
+          14.5
+        ],
+        "t": 1.13,
+        "z0": {
+          "z": [
+            [
+              0,
+              6.3
+            ],
+            [
+              5,
+              6.25
+            ],
+            [
+              9,
+              6.35
+            ],
+            [
+              16.3,
+              6.4
+            ]
+          ],
+          "rough": 0.16,
+          "seed": 66
+        },
+        "top": 7.13,
+        "openings": [
+          {
+            "at": 14.405,
+            "w": 1.1,
+            "sill": -0.3,
+            "head": 2.0,
+            "splay": 0.2
+          },
+          {
+            "at": 9.54,
+            "w": 1.18,
+            "sill": -0.3,
+            "head": 2.4
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-roof-1850",
+    "c-church-heights",
+    "finish-walls",
+    "color-walls"
+  ]
+}

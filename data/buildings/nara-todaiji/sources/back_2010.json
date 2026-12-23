@@ -1,0 +1,25 @@
+{
+  "id": "back_2010",
+  "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BB%8F%E6%AE%BF%E5%BE%8C%E3%82%8D%E5%A7%BF_-_panoramio.jpg",
+  "title": "Back from the north, April 2010",
+  "kind": "photo",
+  "note": "Upper roof and wall from the lecture hall site: same as the front without a curved gable; small roof hatch.",
+  "date": "2010-04-04",
+  "date_basis": "page",
+  "author": "Tamachatora",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "002c6669d546b19f2131f5ead8fec574149051bc37dbae9da733f9d4cc296259",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.69091,
+    "lon": 135.83994,
+    "heading_deg": 180,
+    "shows": "north side",
+    "approximate": true
+  }
+}

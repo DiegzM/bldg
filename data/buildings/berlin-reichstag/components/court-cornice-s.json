@@ -1,0 +1,53 @@
+{
+ "id": "court-cornice-s",
+ "name": "Court cornice, south",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    7.95,
+    -14.2
+   ],
+   [
+    -7.95,
+    -14.2
+   ],
+   [
+    -7.95,
+    14.2
+   ],
+   [
+    7.95,
+    14.2
+   ]
+  ],
+  "closed": true,
+  "z": 25.0,
+  "height": 0.9,
+  "depth": 0.6,
+  "back": 0.5,
+  "parts": "cornice"
+ },
+ "position": [
+  33.65,
+  0.2,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-courts",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

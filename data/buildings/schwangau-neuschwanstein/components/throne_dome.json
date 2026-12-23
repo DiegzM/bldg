@@ -1,0 +1,44 @@
+{
+  "id": "throne_dome",
+  "name": "Throne Hall: dome with gilt stars and a sun",
+  "generator": "nsw_dome",
+  "params": {
+    "x": 7.6,
+    "y": 9.4,
+    "half": 4.35,
+    "spring": 23.0,
+    "ring": 25.2,
+    "crown": 27.1,
+    "strips": [
+      [
+        3.24,
+        5.05
+      ],
+      [
+        13.75,
+        15.51
+      ]
+    ]
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-dome"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-throne-paint",
+    "c-fin-plaster",
+    "c-col-dome"
+  ],
+  "rotation_deg": 11.38
+}

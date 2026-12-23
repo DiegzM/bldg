@@ -1,0 +1,16 @@
+{
+  "id": "c-lead-pipes",
+  "attribute": "front.downspouts",
+  "value": "downspouts with wooden rain heads, four on the front and two beside the tower",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_16",
+    "habs_18"
+  ],
+  "locator": "elevations and materials list",
+  "method": null,
+  "derived_from": [],
+  "note": "The date on the real heads is left off."
+}

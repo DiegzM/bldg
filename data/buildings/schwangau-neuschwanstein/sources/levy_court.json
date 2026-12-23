@@ -1,0 +1,24 @@
+{
+  "id": "levy_court",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein._Schloss._Kemenade_en_Ridderzaal,_GD013734.jpg",
+  "title": "Lévy slide: court front of the Knights House and Palas",
+  "kind": "photo",
+  "note": "The slide shows the court mirrored: the Knights House stands on the left. Building material still lies in the court.",
+  "date": "1886/1892",
+  "date_basis": "the Knights House is finished and building timber lies in the court",
+  "author": "Lévy & ses Fils",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5575,
+    "lon": 10.7498,
+    "heading_deg": 270,
+    "shows": "Knights House court front",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "1e23e5129d1d2991452b8ec5e752e30dae55de69f740c328089a9ccf51c62ba0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

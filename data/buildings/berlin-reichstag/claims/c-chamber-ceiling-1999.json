@@ -1,0 +1,15 @@
+{
+  "id": "c-chamber-ceiling-1999",
+  "attribute": "chamber.1999.ceiling",
+  "value": "open in the middle to the dome above, flat soffit round it",
+  "valid_from": 1999,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "chamber_2018"
+  ],
+  "locator": null,
+  "method": "Height of the soffit worked out from the terrace level.",
+  "derived_from": [],
+  "note": ""
+}

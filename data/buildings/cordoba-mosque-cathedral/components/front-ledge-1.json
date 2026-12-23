@@ -1,0 +1,52 @@
+{
+  "id": "front-ledge-1",
+  "name": "Stone cornice of the court front",
+  "generator": "mqc_ledges",
+  "params": {
+    "runs": [
+      [
+        [
+          -36.7,
+          0
+        ],
+        [
+          -4.45,
+          0
+        ]
+      ],
+      [
+        [
+          4.45,
+          0
+        ],
+        [
+          36.7,
+          0
+        ]
+      ]
+    ],
+    "z": 6.0,
+    "h": 0.8,
+    "out": 0.62,
+    "blocks": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 958,
+  "valid_to": null,
+  "claims": [
+    "c-north-front",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

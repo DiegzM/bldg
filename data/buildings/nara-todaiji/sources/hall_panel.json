@@ -1,0 +1,25 @@
+{
+  "id": "hall_panel",
+  "url": "https://commons.wikimedia.org/wiki/File:Todaiji_tatejiwariitazu.jpg",
+  "title": "Inside wall with the design panel",
+  "kind": "photo",
+  "note": "Hooped red columns, white boards, slatted windows, stone floor, and the big Edo design drawing on boards that still shows eleven bays.",
+  "date": "2023-02-04",
+  "date_basis": "EXIF",
+  "author": "歴史愛好家の一人",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "6ff68d435d27ce053567122a09e2d9bcf3fc9753ad0165b77f5225bbec8c5621",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.68915,
+    "lon": 135.8397,
+    "heading_deg": 270,
+    "shows": "inner side of an outer wall",
+    "approximate": true
+  }
+}

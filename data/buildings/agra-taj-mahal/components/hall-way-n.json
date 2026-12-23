@@ -1,0 +1,61 @@
+{
+ "id": "hall-way-n",
+ "name": "Passage and room between the hall and the north portal",
+ "generator": "tajm_tunnel",
+ "params": {
+  "parts": [
+   {
+    "y0": -20.49,
+    "y1": -18.8,
+    "w": 3.9,
+    "z0": 6.45,
+    "spring": 11.0,
+    "apex": 12.5
+   },
+   {
+    "y0": -18.8,
+    "y1": -13.4,
+    "w": 5.2,
+    "z0": 6.45,
+    "spring": 11.4,
+    "apex": 14.6
+   },
+   {
+    "y0": -13.4,
+    "y1": -11.31,
+    "w": 3.9,
+    "z0": 6.45,
+    "spring": 11.0,
+    "apex": 12.5
+   },
+   {
+    "y0": -11.31,
+    "y1": -11.3,
+    "w": 4.5,
+    "z0": 6.45,
+    "spring": 11.6,
+    "apex": 14.0
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-tomb",
+  "c-hall",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "rotation_deg": 180,
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "merlons-wall-e-3",
+  "name": "Battlements, east wall",
+  "generator": "mqc_merlons",
+  "params": {
+    "z": 0,
+    "n": 20,
+    "h": 1.0
+  },
+  "position": [
+    88.2,
+    -71.6,
+    11.4
+  ],
+  "rotation_deg": 90,
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

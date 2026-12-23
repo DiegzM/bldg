@@ -1,0 +1,16 @@
+{
+  "id": "c-buttress-sinan",
+  "attribute": "buttresses.Ottoman",
+  "value": "more buttresses by Sinan under Selim II",
+  "valid_from": 1573,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "duppel_2009"
+  ],
+  "locator": "Buttresses; section 1.2 of the dissertation gives 1573",
+  "method": null,
+  "derived_from": [],
+  "note": "24 buttresses in all. Which one belongs to which campaign is only partly known."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "lidar_3dep",
+  "url": "https://tiles.mapterhorn.com/16/11240/26144.webp",
+  "title": "USGS 3DEP lidar: bare earth at 1 m, as a Mapterhorn terrain tile",
+  "kind": "record",
+  "note": "Heights in the colors of the picture: red x 256 + green + blue / 256 - 32768, meters NAVD 88.",
+  "date": null,
+  "date_basis": null,
+  "publisher": "U.S. Geological Survey; tiles by Mapterhorn",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

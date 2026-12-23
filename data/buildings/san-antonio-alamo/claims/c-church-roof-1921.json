@@ -1,0 +1,16 @@
+{
+  "id": "c-church-roof-1921",
+  "attribute": "church.roof_now",
+  "value": "1921",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record",
+    "habs_04"
+  ],
+  "locator": "page 12",
+  "method": null,
+  "derived_from": [],
+  "note": "Reinforced concrete vaults under lead, built 1920-21."
+}

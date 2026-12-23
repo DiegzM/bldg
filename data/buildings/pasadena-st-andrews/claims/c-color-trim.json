@@ -1,0 +1,17 @@
+{
+  "id": "c-color-trim",
+  "attribute": "trim.color",
+  "value": "#dcc3a4",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_se_2024",
+    "commons_front_2008",
+    "calisphere_1990"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

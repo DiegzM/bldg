@@ -1,0 +1,15 @@
+{
+  "id": "c-south-porch",
+  "attribute": "church.south_porch",
+  "value": "two-storey wooden porch on the south side",
+  "valid_from": 1870,
+  "valid_to": 1900,
+  "level": "inferred",
+  "sources": [
+    "photo_plaza_1878"
+  ],
+  "locator": null,
+  "method": "Seen in one photo; its sizes are read against the tower beside it, and its years are a guess around the photo.",
+  "derived_from": [],
+  "note": ""
+}

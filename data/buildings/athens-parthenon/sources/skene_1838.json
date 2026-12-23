@@ -1,0 +1,25 @@
+{
+  "id": "skene_1838",
+  "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Parhenon_before_removal_of_the_mosque_%E2%80%93_25_Sept_1838_%E2%80%93_site_of_the_statue_of_Minerva_-_Skene_James_-_1838.jpg",
+  "title": "View 1838: inside the ruin, looking west",
+  "kind": "drawing",
+  "note": "Watercolour dated on the sheet 25 Sept 1838. Mosque porch at the left, west door wall to full height with the door, broken north wall, a north column with stumps beside it, paving and the traces of the base.",
+  "date": "1838-09-25",
+  "date_basis": "written on the drawing",
+  "author": "James Skene",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "073ca6ab820700f9f1b69105a80d0edf30e06e5b27badf84c8d237d74f2c955f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97155,
+    "lon": 23.72695,
+    "heading_deg": 257,
+    "shows": "inside, looking west",
+    "approximate": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-col-concrete",
+  "attribute": "color.concrete",
+  "value": "#a39684",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_2026_54",
+    "drone_above_2021"
+  ],
+  "locator": null,
+  "method": "sampled from the photo in sunlight, median of a patch; photos differ with the light",
+  "derived_from": [],
+  "note": ""
+}

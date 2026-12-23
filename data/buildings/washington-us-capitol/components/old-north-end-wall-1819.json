@@ -1,0 +1,246 @@
+{
+  "id": "old-north-end-wall-1819",
+  "name": "Outer end of the north (old Senate) wing, wall",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      -18.5,
+      0
+    ],
+    "b": [
+      18.5,
+      0
+    ],
+    "z0": 0,
+    "z1": 19.13,
+    "t": 0.9,
+    "openings": [
+      {
+        "at": 3.9,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 3.9,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "arc",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 3.9,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 10.1,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 10.1,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "arc",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 10.1,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 18.5,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 18.5,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "arc",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 18.5,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 26.9,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 26.9,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "arc",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 26.9,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      },
+      {
+        "at": 33.1,
+        "w": 1.45,
+        "sill": 2.0,
+        "head": 4.6,
+        "case": 0.22,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ],
+        "clear": 0.3
+      },
+      {
+        "at": 33.1,
+        "w": 1.5,
+        "sill": 7.6,
+        "head": 10.45,
+        "case": 0.24,
+        "ledge": 0.2,
+        "hood": "arc",
+        "panes": [
+          2,
+          4
+        ],
+        "shelf": 0.14
+      },
+      {
+        "at": 33.1,
+        "w": 1.15,
+        "sill": 14.05,
+        "head": 15.3,
+        "case": 0.3,
+        "panes": [
+          2,
+          2
+        ]
+      }
+    ],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      6.0,
+      0.4,
+      0.12
+    ],
+    "back": true,
+    "ends": [
+      0,
+      0
+    ]
+  },
+  "position": [
+    -0.2,
+    53.55,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1819,
+  "claims": [
+    "c-old-size",
+    "c-order",
+    "c-north-wing-1800",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "replaces": "old-north-end-wall",
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

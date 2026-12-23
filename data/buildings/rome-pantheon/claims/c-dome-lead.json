@@ -1,0 +1,15 @@
+{
+  "id": "c-dome-lead",
+  "attribute": "dome.cover_lead",
+  "value": "lead sheets over the dome since Gregory III",
+  "level": "documented",
+  "valid_from": 735,
+  "valid_to": null,
+  "sources": [
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

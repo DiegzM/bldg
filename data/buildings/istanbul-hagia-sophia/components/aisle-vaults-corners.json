@@ -1,0 +1,96 @@
+{
+  "id": "aisle-vaults-corners",
+  "name": "Corner vaults of the aisles",
+  "generator": "hsoph_vault_bays",
+  "params": {
+    "bays": [
+      [
+        18.55,
+        13.85,
+        33.5,
+        20.5
+      ],
+      [
+        33.5,
+        13.85,
+        37.8,
+        20.5
+      ],
+      [
+        18.55,
+        -20.5,
+        33.5,
+        -13.85
+      ],
+      [
+        33.5,
+        -20.5,
+        37.8,
+        -13.85
+      ],
+      [
+        -33.5,
+        13.85,
+        -18.55,
+        20.5
+      ],
+      [
+        -37.8,
+        13.85,
+        -33.5,
+        20.5
+      ],
+      [
+        -33.5,
+        -20.5,
+        -18.55,
+        -13.85
+      ],
+      [
+        -37.8,
+        -20.5,
+        -33.5,
+        -13.85
+      ]
+    ],
+    "spring": 7.35,
+    "rise": 4.85,
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    },
+    "grow": 1.16
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-mosaic"
+  },
+  "color": {
+    "claim": "c-col-gold"
+  },
+  "claims": [
+    "c-aisles",
+    "c-fin-mosaic",
+    "c-col-gold"
+  ]
+}

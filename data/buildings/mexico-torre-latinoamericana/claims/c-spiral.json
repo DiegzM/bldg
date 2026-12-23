@@ -1,0 +1,16 @@
+{
+  "id": "c-spiral",
+  "attribute": "spiral_stair.place",
+  "value": "from floor 37 up to the lookout floors",
+  "level": "documented",
+  "valid_from": 2006,
+  "valid_to": null,
+  "sources": [
+    "scielo_2011",
+    "commons_mast_2007"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Its exact place in the plan is guessed"
+}

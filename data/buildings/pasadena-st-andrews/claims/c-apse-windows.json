@@ -1,0 +1,16 @@
+{
+  "id": "c-apse-windows",
+  "attribute": "apse.windows",
+  "value": "small round-headed lattice windows",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "fl_rear_2009",
+    "socal_altar_2024"
+  ],
+  "locator": null,
+  "method": "two are seen from outside; the other two are placed to match",
+  "derived_from": [],
+  "note": ""
+}

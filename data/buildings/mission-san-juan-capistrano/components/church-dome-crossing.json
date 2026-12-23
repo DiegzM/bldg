@@ -1,0 +1,49 @@
+{
+  "id": "church-dome-crossing",
+  "name": "Dome of the crossing",
+  "generator": "sail_vault",
+  "params": {
+    "ring": [
+      [
+        0.25,
+        37.0
+      ],
+      [
+        8.65,
+        37.0
+      ],
+      [
+        8.65,
+        46.4
+      ],
+      [
+        0.25,
+        46.4
+      ]
+    ],
+    "center": [
+      4.45,
+      41.7
+    ],
+    "spring": 7.9,
+    "flat": 0.98
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-domes",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

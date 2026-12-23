@@ -1,0 +1,25 @@
+{
+  "id": "fl_detail_2009",
+  "url": "https://www.flickr.com/photos/73417912@N00/3334159441/",
+  "title": "Flickr 2009: urn, apse eave and aisle window",
+  "kind": "photo",
+  "note": "Close view: stone urn with iron scrolls, molded eave of the apse, small aisle window in a flat raised frame, long thin bricks under a paint coat.",
+  "date": "2009-03-01",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "73417912@N00",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "4ce92e3ed75733769a5f84d719ab1b0d1d7792579c33ffab2082870db0c6536e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150458,
+    "lon": -118.149648,
+    "heading_deg": 14,
+    "shows": "south-west corner, yard gate urn",
+    "approximate": true
+  }
+}

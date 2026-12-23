@@ -1,0 +1,43 @@
+{
+  "id": "roof_frame_nave",
+  "name": "Oak roof frame of the nave",
+  "generator": "ndame_trusses",
+  "params": {
+    "items": [
+      {
+        "from": [
+          29,
+          0
+        ],
+        "to": [
+          63,
+          0
+        ],
+        "half": 7.4,
+        "z": 34.22,
+        "ridge": 43.6,
+        "count": 17
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1200,
+  "valid_to": 2019,
+  "finish": {
+    "claim": "c-finish-oak"
+  },
+  "color": {
+    "claim": "c-color-oak"
+  },
+  "claims": [
+    "c-roof-frame",
+    "c-nave-built",
+    "c-fire-2019",
+    "c-finish-oak",
+    "c-color-oak"
+  ]
+}

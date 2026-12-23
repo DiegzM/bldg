@@ -1,0 +1,45 @@
+{
+  "id": "square_tower_turret_start",
+  "name": "Square Tower: top turret going up",
+  "generator": "nsw_tower",
+  "params": {
+    "x": 48.2,
+    "y": 12.05,
+    "sides": 24,
+    "profile": [
+      [
+        3.75,
+        27.4
+      ],
+      [
+        3.7,
+        32.0
+      ]
+    ],
+    "floors": [
+      [
+        3.65,
+        31.9
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1886,
+  "valid_to": 1889,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-square-tower",
+    "c-years-square-tower",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

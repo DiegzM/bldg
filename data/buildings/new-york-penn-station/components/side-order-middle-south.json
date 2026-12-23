@@ -1,0 +1,62 @@
+{
+  "id": "side-order-middle-south",
+  "name": "Side entrance, south: entablature",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 11.55,
+    "height": 2.65,
+    "depth": 1.0,
+    "path": [
+      [
+        97.0,
+        0
+      ],
+      [
+        102.6,
+        0
+      ],
+      [
+        102.6,
+        -2.6
+      ],
+      [
+        128.4,
+        -2.6
+      ],
+      [
+        128.4,
+        0
+      ],
+      [
+        149.0,
+        0
+      ]
+    ],
+    "teeth": 0.62,
+    "back": 1.15
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-order",
+    "c-sides",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

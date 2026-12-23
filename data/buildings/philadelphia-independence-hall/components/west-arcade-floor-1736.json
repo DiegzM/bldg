@@ -1,0 +1,50 @@
+{
+ "id": "west-arcade-floor-1736",
+ "name": "West arcade, floor and step",
+ "generator": "fittings",
+ "params": {
+  "items": [
+   {
+    "box": [
+     -10.97,
+     9.2,
+     0,
+     -0.01,
+     12.8,
+     0.455
+    ]
+   },
+   {
+    "box": [
+     -10.96,
+     12.78,
+     0,
+     -0.02,
+     13.15,
+     0.3
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1736,
+ "valid_to": 1812,
+ "claims": [
+  "c-wings-first",
+  "c-wings-first-look",
+  "c-west-wing-size",
+  "c-wing-heights",
+  "finish-hall-floor",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-hall-floor"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-steps",
+  "attribute": "steps.color",
+  "value": "#b9a48c",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "socal_ne_2024"
+  ],
+  "locator": null,
+  "method": "read from the photos by eye",
+  "derived_from": [],
+  "note": ""
+}

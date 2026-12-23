@@ -1,0 +1,15 @@
+{
+  "id": "c-orders",
+  "attribute": "front.orders",
+  "value": "half columns on three storeys: Tuscan, Ionic, Corinthian; flat Corinthian pilasters on the top storey",
+  "level": "documented",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "tcn_description"
+  ],
+  "locator": "storeys and orders",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

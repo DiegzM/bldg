@@ -1,0 +1,17 @@
+{
+  "id": "c-porch-rows",
+  "attribute": "porch.inside",
+  "value": "two rows of columns inside carry stone walls with round arches up to the roof, making three aisles; the middle one leads to the door, the side ones end in tall half-round niches 5.64 wide",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_long",
+    "fpir_plan",
+    "aung_bork_2025"
+  ],
+  "locator": "niche radius 2.82 m",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

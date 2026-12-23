@@ -1,0 +1,33 @@
+{
+  "id": "band-plain-south",
+  "name": "Band over the arches before the paintings, south",
+  "generator": "stations_band",
+  "params": {
+    "x0": 2.625,
+    "pitch": 3.175,
+    "count": 13,
+    "y": 0.7,
+    "facing": "N",
+    "z0": 7.51,
+    "z1": 10.25,
+    "painted": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": 1935,
+  "finish": {
+    "claim": "c-finish-inside"
+  },
+  "color": {
+    "claim": "c-color-inside"
+  },
+  "claims": [
+    "c-stations-before",
+    "c-finish-inside",
+    "c-color-inside"
+  ]
+}

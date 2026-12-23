@@ -1,0 +1,215 @@
+{
+  "source": "drone_east_2021",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Rom_Colosseum_Sept_2021_1.jpg/1280px-Rom_Colosseum_Sept_2021_1.jpg",
+  "size_px": [
+    1280,
+    853
+  ],
+  "points": [
+    {
+      "px": [
+        605.6,
+        630
+      ],
+      "at": [
+        81.96,
+        38.15,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 6"
+    },
+    {
+      "px": [
+        629.7,
+        625
+      ],
+      "at": [
+        77.92,
+        43.57,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 7"
+    },
+    {
+      "px": [
+        653.8,
+        619.7
+      ],
+      "at": [
+        73.43,
+        48.63,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 8"
+    },
+    {
+      "px": [
+        697.5,
+        605.6
+      ],
+      "at": [
+        63.31,
+        57.59,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 10"
+    },
+    {
+      "px": [
+        736,
+        587.5
+      ],
+      "at": [
+        51.95,
+        64.92,
+        6.95
+      ],
+      "what": "ring 1, ground arch crown, bay 12"
+    },
+    {
+      "px": [
+        604.7,
+        589.4
+      ],
+      "at": [
+        81.96,
+        38.15,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 6"
+    },
+    {
+      "px": [
+        629,
+        585.3
+      ],
+      "at": [
+        77.92,
+        43.57,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 7"
+    },
+    {
+      "px": [
+        653,
+        578
+      ],
+      "at": [
+        73.43,
+        48.63,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 8"
+    },
+    {
+      "px": [
+        697.8,
+        565
+      ],
+      "at": [
+        63.31,
+        57.59,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 10"
+    },
+    {
+      "px": [
+        736.6,
+        549.4
+      ],
+      "at": [
+        51.95,
+        64.92,
+        19.1
+      ],
+      "what": "ring 1, second storey arch crown, bay 12"
+    },
+    {
+      "px": [
+        448.7,
+        562
+      ],
+      "at": [
+        80.22,
+        -5.35,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 79"
+    },
+    {
+      "px": [
+        432.8,
+        557
+      ],
+      "at": [
+        79.38,
+        -10.65,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 78"
+    },
+    {
+      "px": [
+        419,
+        552.5
+      ],
+      "at": [
+        78.0,
+        -15.86,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 77"
+    },
+    {
+      "px": [
+        405.6,
+        548
+      ],
+      "at": [
+        76.09,
+        -20.94,
+        19.1
+      ],
+      "what": "ring 3, second storey arch crown, bay 76"
+    },
+    {
+      "px": [
+        436,
+        594
+      ],
+      "at": [
+        79.38,
+        -10.65,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 78"
+    },
+    {
+      "px": [
+        422.8,
+        588
+      ],
+      "at": [
+        78.0,
+        -15.86,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 77"
+    },
+    {
+      "px": [
+        410,
+        582
+      ],
+      "at": [
+        76.09,
+        -20.94,
+        6.95
+      ],
+      "what": "ring 3, ground arch crown, bay 76"
+    }
+  ],
+  "year": 2021
+}

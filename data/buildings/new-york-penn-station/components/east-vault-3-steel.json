@@ -1,0 +1,36 @@
+{
+  "id": "east-vault-3-steel",
+  "name": "Concourse east vault 3: steel",
+  "generator": "pnyc_glassbay",
+  "params": {
+    "spring": 9.6,
+    "rise": 15.7,
+    "part": "steel",
+    "edges": "",
+    "width": 25.6,
+    "bay": 8.39,
+    "kind": "barrel",
+    "panes": 6,
+    "rib": 0.6,
+    "rib_deep": 0.9
+  },
+  "position": [
+    75.3,
+    91.3,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1908,
+  "valid_to": 1966,
+  "claims": [
+    "c-concourse-steel",
+    "c-steel-date",
+    "c-roofless-1965",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

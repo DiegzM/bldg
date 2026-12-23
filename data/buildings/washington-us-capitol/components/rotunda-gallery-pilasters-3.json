@@ -1,0 +1,41 @@
+{
+  "id": "rotunda-gallery-pilasters-3",
+  "name": "Pilasters between the gallery windows, part 3 of 4",
+  "generator": "uscap_ringpilasters",
+  "params": {
+    "n": 36,
+    "r": 14.75,
+    "z0": 29.0,
+    "z1": 37.0,
+    "width": 0.62,
+    "out": 0.15,
+    "first": 5,
+    "inward": true,
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1864,
+  "claims": [
+    "c-inner-dome",
+    "c-iron-dome",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

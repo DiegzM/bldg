@@ -1,0 +1,15 @@
+{
+  "id": "c-step-heights",
+  "attribute": "steps.heights_m",
+  "value": "0.516, 0.516 and 0.553 from the bottom",
+  "level": "documented",
+  "valid_from": -447,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888"
+  ],
+  "locator": "Measured heights: 1.693, 1.693 and 1.814 ft",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,42 @@
+{
+ "id": "main-north-door",
+ "name": "North door",
+ "generator": "ihall_door",
+ "params": {
+  "a": [
+   31.576,
+   13.564
+  ],
+  "b": [
+   1.0,
+   13.564
+  ],
+  "at": 15.296,
+  "w": 2.18,
+  "sill": 0.78,
+  "head": 5.1,
+  "deep": 0.12,
+  "frame": 0.2,
+  "transom": 0,
+  "panels": [
+   0.27,
+   0.13,
+   0.33,
+   0.27
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-front-bays",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

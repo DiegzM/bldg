@@ -1,0 +1,15 @@
+{
+  "id": "c-west-wing-size",
+  "attribute": "wings.west_size",
+  "value": "arcade 10.98 m long, building 14.57 m wide and 8.99 m deep",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_15"
+  ],
+  "locator": "written 36'-0 1/2\", 47'-9 3/4\", 29'-5 3/4\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

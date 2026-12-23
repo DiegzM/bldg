@@ -1,0 +1,54 @@
+{
+  "id": "portal_middle_first",
+  "name": "Middle doors, with their post",
+  "generator": "ndame_portals",
+  "params": {
+    "items": [
+      {
+        "a": [
+          1.2,
+          22.2
+        ],
+        "b": [
+          1.2,
+          -21.9
+        ],
+        "at": 22.2,
+        "w": 12.7,
+        "spring": 6.24,
+        "head": 15.21,
+        "depth": 3.7,
+        "orders": 6,
+        "door": [
+          5.9,
+          6.143
+        ],
+        "post": 0.8,
+        "figures": [
+          2.34,
+          2.5
+        ],
+        "rows": 2,
+        "lumps": 7,
+        "arches": false
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "valid_to": 1771,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-color-stone"
+  ],
+  "note": "Figures and reliefs are plain stand-ins."
+}

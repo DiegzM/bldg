@@ -1,0 +1,77 @@
+{
+  "id": "ring2-lost",
+  "name": "Second ring, lost parts",
+  "generator": "colos_ring",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 7.1,
+    "depth": 2.0,
+    "pilaster": [
+      0.9,
+      0.18
+    ],
+    "own": [
+      false,
+      false
+    ],
+    "storeys": [
+      {
+        "bays": [
+          37,
+          80
+        ],
+        "z0": 0,
+        "z1": 12.6,
+        "r": 2.0,
+        "spring": 4.95,
+        "impost": true
+      },
+      {
+        "bays": [
+          37,
+          80
+        ],
+        "z0": 12.6,
+        "z1": 24.2,
+        "r": 2.0,
+        "spring": 17.1,
+        "impost": true
+      },
+      {
+        "bays": [
+          28,
+          93
+        ],
+        "z0": 24.2,
+        "z1": 33.98,
+        "r": 2.0,
+        "spring": 28.65,
+        "impost": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "valid_to": 1349,
+  "claims": [
+    "c-rings",
+    "c-plan",
+    "c-fall-south",
+    "c-fin-travertine",
+    "c-col-travertine-old"
+  ],
+  "finish": {
+    "claim": "c-fin-travertine"
+  },
+  "color": {
+    "claim": "c-col-travertine-old"
+  }
+}

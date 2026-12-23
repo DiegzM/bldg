@@ -1,0 +1,31 @@
+{
+  "id": "dome-cornice",
+  "name": "Cornice at the foot of the dome",
+  "generator": "hsoph_ring_ledge",
+  "params": {
+    "radius": 16.7,
+    "z": 40.87,
+    "out": 1.05,
+    "height": 0.7,
+    "rail": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-marble"
+  },
+  "color": {
+    "claim": "c-col-marble"
+  },
+  "claims": [
+    "c-levels",
+    "c-dome-size",
+    "c-fin-marble",
+    "c-col-marble"
+  ]
+}

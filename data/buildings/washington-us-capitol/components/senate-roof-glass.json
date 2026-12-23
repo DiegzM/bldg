@@ -1,0 +1,29 @@
+{
+  "id": "senate-roof-glass",
+  "name": "Glass roof over the chamber of the Senate extension",
+  "generator": "uscap_glassroofs",
+  "params": {
+    "items": [
+      [
+        -13.3,
+        -12.8,
+        13.3,
+        12.8,
+        21.25,
+        1.05
+      ]
+    ]
+  },
+  "position": [
+    0,
+    88.7,
+    0
+  ],
+  "valid_from": 1859,
+  "valid_to": 1950,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-wing-roofs-1950"
+  ]
+}

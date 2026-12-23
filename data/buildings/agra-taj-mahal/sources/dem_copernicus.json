@@ -1,0 +1,14 @@
+{
+  "id": "dem_copernicus",
+  "url": "https://open-meteo.com/en/docs/elevation-api",
+  "title": "Open-Meteo elevation: Copernicus world model",
+  "kind": "map",
+  "note": "75 points read round the site: garden 160 to 163 m, river 146 m; coarse, trees and buildings partly in it",
+  "publisher": "Open-Meteo, from the Copernicus DEM",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "7f4682e5f8fc97ac13e6b135879d5f5b00c3d2674026839f01a3d1d0c2b3577b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

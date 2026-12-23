@@ -1,0 +1,34 @@
+{
+ "id": "inscription",
+ "name": "Inscription of 1916",
+ "generator": "brt_letters",
+ "params": {
+  "text": "DEM DEUTSCHEN VOLKE",
+  "size": 0.62,
+  "depth": 0.09,
+  "at": [
+   0,
+   -50.965,
+   24.31
+  ],
+  "spread": 1.42
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1916,
+ "valid_to": 1945,
+ "claims": [
+  "c-inscription",
+  "c-battle-1945",
+  "c-color-bronze"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-bronze"
+ },
+ "note": "The words are the real ones; the letter forms are plain capitals, not the original uncials."
+}

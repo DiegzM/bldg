@@ -1,0 +1,60 @@
+{
+  "id": "link-north",
+  "name": "North passage wall and gable",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          50.29,
+          17.0
+        ],
+        "b": [
+          44.6,
+          17.0
+        ],
+        "t": 0.4,
+        "top": [
+          [
+            0,
+            11.75
+          ],
+          [
+            1.79,
+            12.45
+          ],
+          [
+            1.8,
+            12.45
+          ],
+          [
+            5.69,
+            11.75
+          ]
+        ],
+        "z0": 9.9,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-ne-block",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

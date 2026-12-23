@@ -1,0 +1,18 @@
+{
+  "id": "stuart_plan",
+  "url": "https://commons.wikimedia.org/wiki/File:The_plan_of_the_Parthenon_-_Stuart_James_%26_Revett_Nicholas_-_1787.jpg",
+  "title": "Stuart and Revett 1787: plan",
+  "kind": "drawing",
+  "note": "Plate 2. Shaded columns still stood in 1751-53: missing are eight on the north, six on the south and five of the east porch. West walls standing. Assumes five columns closing the naos row.",
+  "date": "1787",
+  "date_basis": "volume date; measured 1751-53",
+  "author": "James Stuart and Nicholas Revett",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "6bafeafbd1b490313bb4f91cbbc81a95f085cdf418726791bf742d6119a5e898",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

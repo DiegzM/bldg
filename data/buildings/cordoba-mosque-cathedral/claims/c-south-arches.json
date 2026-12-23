@@ -1,0 +1,18 @@
+{
+  "id": "c-south-arches",
+  "attribute": "walls.south_arches",
+  "value": "west end of the south wall in three tiers of round arches with iron balconies and painted shields, five bays",
+  "valid_from": 1750,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "south_c",
+    "south_b",
+    "river_old",
+    "river_a"
+  ],
+  "locator": null,
+  "method": "seen on photos from 1856 to 2026; the year 1750 is a guess from the style of the shields and arches",
+  "derived_from": [],
+  "note": ""
+}

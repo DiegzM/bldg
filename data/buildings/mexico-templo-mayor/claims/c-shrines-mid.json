@@ -1,0 +1,13 @@
+{
+  "id": "c-shrines-mid",
+  "attribute": "stages 3 to 6.shrines",
+  "value": "like the last ones, smaller",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": "",
+  "method": "Each stage carried two shrines; none of Stages III to VI survives, so the form of the last is used at a smaller size.",
+  "derived_from": [],
+  "note": ""
+}

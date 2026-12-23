@@ -1,0 +1,16 @@
+{
+  "id": "c-windows-bower",
+  "attribute": "bower.windows",
+  "value": "three rows of single and paired round-arched lights",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "court_east_gable",
+    "aerial_2005"
+  ],
+  "locator": null,
+  "method": "North side read off photographs; the south side repeats it.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,53 @@
+{
+ "id": "partition-hall-south",
+ "name": "South wall of the Cross Hall",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   13.45,
+   9.55
+  ],
+  "b": [
+   37.8,
+   9.55
+  ],
+  "z0": 3.843,
+  "z1": 9.94,
+  "t": 0.9,
+  "openings": [
+   {
+    "at": 3.49,
+    "w": 1.3,
+    "sill": 3.86,
+    "head": 6.85
+   },
+   {
+    "at": 12.17,
+    "w": 1.3,
+    "sill": 3.86,
+    "head": 6.85
+   },
+   {
+    "at": 20.78,
+    "w": 1.3,
+    "sill": 3.86,
+    "head": 6.85
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-state-floor-plan",
+  "c-levels",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "stair-north-lining",
+ "name": "Plaster of the stair hall, north wall",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   12.11,
+   -0.025
+  ],
+  "b": [
+   20.45,
+   -0.025
+  ],
+  "z0": 0.76,
+  "z1": 11.57,
+  "t": 0.018,
+  "openings": [
+   {
+    "at": 4.17,
+    "w": 2.0,
+    "sill": 0.76,
+    "head": 5.5,
+    "top": "round",
+    "floor": true
+   },
+   {
+    "at": 4.17,
+    "w": 1.7,
+    "sill": 7.245,
+    "head": 10.3,
+    "floor": true
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-stair-hall",
+  "finish-interior"
+ ],
+ "finish": {
+  "claim": "finish-interior"
+ }
+}

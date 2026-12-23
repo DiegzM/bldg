@@ -1,0 +1,32 @@
+{
+  "id": "roof-rooms-w",
+  "name": "Roof of the rooms by the south wall",
+  "generator": "mqc_lean_roof",
+  "params": {
+    "length": 47.72,
+    "depth": 4.97,
+    "low": 10.8,
+    "high": 12.0,
+    "over": 0.0,
+    "close": 9.5
+  },
+  "position": [
+    -36.82,
+    -111.37,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-roofs",
+    "c-qibla-3",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

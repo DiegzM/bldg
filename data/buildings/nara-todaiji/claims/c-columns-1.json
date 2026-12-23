@@ -1,0 +1,16 @@
+{
+  "id": "c-columns-1",
+  "attribute": "columns.first_hall",
+  "value": "84 columns 1.13 m thick: 28 each of 8.9, 19.6 and 20.8 m",
+  "valid_from": 752,
+  "valid_to": 1181,
+  "level": "documented",
+  "sources": [
+    "nabunken_trees",
+    "wiki_hall"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "On the eleven by seven grid the rings hold 36, 28 and 20, so the three lengths cannot be simply one per ring."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "wall-sa",
+  "name": "Almanzor's south wall",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      37.9,
+      -113.8
+    ],
+    "b": [
+      88.2,
+      -113.8
+    ],
+    "z0": -11.5,
+    "z1": 11.2,
+    "t": 2.4,
+    "buttress": [
+      {
+        "at": 1.5,
+        "w": 2.6,
+        "d": 1.5,
+        "top": 11.2
+      },
+      {
+        "at": 6.3,
+        "w": 1.9,
+        "d": 1.5,
+        "top": 11.2
+      },
+      {
+        "at": 12.4,
+        "w": 1.9,
+        "d": 1.5,
+        "top": 11.2
+      },
+      {
+        "at": 18.8,
+        "w": 1.9,
+        "d": 1.5,
+        "top": 11.2
+      },
+      {
+        "at": 24.9,
+        "w": 1.9,
+        "d": 1.5,
+        "top": 11.2
+      },
+      {
+        "at": 31.1,
+        "w": 1.9,
+        "d": 1.5,
+        "top": 11.2
+      },
+      {
+        "at": 40.2,
+        "w": 8.4,
+        "d": 1.5,
+        "top": 11.2
+      },
+      {
+        "at": 49.0,
+        "w": 2.4,
+        "d": 1.5,
+        "top": 11.2
+      }
+    ],
+    "openings": []
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

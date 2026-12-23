@@ -1,0 +1,26 @@
+{
+  "id": "maqsura-w-dome",
+  "name": "West bay of the maqsura: ribbed dome",
+  "generator": "mqc_rib_dome",
+  "params": {
+    "half": 2.9,
+    "spring": 11.6,
+    "rise": 1.8,
+    "windows": 1.4,
+    "skip": 2,
+    "cup": 1.0,
+    "z0": 9.0,
+    "turn": 22.5
+  },
+  "position": [
+    -7.355,
+    -103.125,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": null,
+  "claims": [
+    "c-maqsura",
+    "c-color-gold"
+  ]
+}

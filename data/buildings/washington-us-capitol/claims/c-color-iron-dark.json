@@ -1,0 +1,15 @@
+{
+  "id": "c-color-iron-dark",
+  "attribute": "color.iron_ring",
+  "value": "#2e2c2a",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dec_1857"
+  ],
+  "locator": null,
+  "method": "The ring, its brackets and posts are nearly black in the photograph of December 31, 1857; a dark neutral grey.",
+  "derived_from": [],
+  "note": ""
+}

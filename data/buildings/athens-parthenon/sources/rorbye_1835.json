@@ -1,0 +1,25 @@
+{
+  "id": "rorbye_1835",
+  "url": "https://commons.wikimedia.org/wiki/File:Rorbye_parthenon_mosque.jpg",
+  "title": "View 1835: people at the mosque porch",
+  "kind": "drawing",
+  "note": "Pencil. Three pointed arches on re-used columns, an arch on the side wall, tiled small domes, north-east columns with architrave behind.",
+  "date": "1835",
+  "date_basis": "Commons date",
+  "author": "Martinus Roerbye",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "227a3555f3ffa541ae4114444da13b96f29b3af74e6c99126c38639d6c7e6245",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.97155,
+    "lon": 23.7265,
+    "heading_deg": 70,
+    "shows": "mosque porch, looking east",
+    "approximate": true
+  }
+}

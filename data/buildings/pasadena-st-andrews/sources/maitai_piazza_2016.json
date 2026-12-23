@@ -1,0 +1,25 @@
+{
+  "id": "maitai_piazza_2016",
+  "url": "https://travelswithmaitaitom.com/wp-content/uploads/2016/07/P1080083-e1468528778982.jpg",
+  "title": "MaiTai Tom 2016: north side from the piazza",
+  "kind": "photo",
+  "note": "North-east block gable, north clerestory, small aisle window. From the MaiTai Tom page of July 2016.",
+  "date": "2016-07",
+  "date_basis": "stated on the page",
+  "author": "MaiTai Tom",
+  "publisher": "Travels With MaiTai Tom",
+  "archive_url": null,
+  "sha256": "c542223a38cf83008072b7e7ebda38f69cd928f91ff84df27cd4aac07433acac",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150891,
+    "lon": -118.149399,
+    "heading_deg": 125,
+    "shows": "north side and north-east block",
+    "approximate": true
+  }
+}

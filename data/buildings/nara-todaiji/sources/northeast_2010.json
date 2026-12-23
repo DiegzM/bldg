@@ -1,0 +1,25 @@
+{
+  "id": "northeast_2010",
+  "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%A4%A7%E4%BB%8F%E6%AE%BF_-_panoramio_(2).jpg",
+  "title": "North-east corner, November 2010",
+  "kind": "photo",
+  "note": "Back and east side through trees; boundary wall and stone bank below the hall.",
+  "date": "2010-11-08",
+  "date_basis": "page",
+  "author": "Roman SUZUKI",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c01889ea76275540416680cfbd48a2db21a70d7ff00456092c632839af36032b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.6902,
+    "lon": 135.84038,
+    "heading_deg": 225,
+    "shows": "north-east",
+    "approximate": true
+  }
+}

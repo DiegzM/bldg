@@ -1,0 +1,272 @@
+{
+  "unknowns": {
+    "bx": {
+      "start": -39.8,
+      "min": -42,
+      "max": -39,
+      "near": [
+        -39.8,
+        0.3
+      ],
+      "what": "buttress outline on the map"
+    },
+    "top": {
+      "start": 11,
+      "min": 8,
+      "max": 14,
+      "near": [
+        10.2,
+        1.0
+      ],
+      "what": "wall tops from the solve outside, less the merlons"
+    },
+    "foot": {
+      "start": 0,
+      "min": -3,
+      "max": 2
+    },
+    "sill": {
+      "start": 0,
+      "near": [
+        0,
+        0.3
+      ],
+      "what": "doors open on the hall floor"
+    },
+    "arch_I": {
+      "start": 5,
+      "min": 3,
+      "max": 8
+    },
+    "arch_E": {
+      "start": 5,
+      "min": 3,
+      "max": 8
+    },
+    "foot68": {
+      "start": 0,
+      "min": -3,
+      "max": 2
+    }
+  },
+  "points": {
+    "buttress 94 south edge top": [
+      "bx",
+      -95.45,
+      "top"
+    ],
+    "buttress 94 south edge foot": [
+      "bx",
+      -95.45,
+      "foot"
+    ],
+    "buttress 94 north edge": [
+      "bx",
+      -92.95,
+      null
+    ],
+    "buttress 81 south edge top": [
+      "bx",
+      -82.89999999999999,
+      "top"
+    ],
+    "buttress 81 south edge foot": [
+      "bx",
+      -82.89999999999999,
+      "foot"
+    ],
+    "buttress 81 north edge": [
+      "bx",
+      -80.3,
+      null
+    ],
+    "buttress 68 south edge top": [
+      "bx",
+      -70.0,
+      "top"
+    ],
+    "buttress 68 south edge foot": [
+      "bx",
+      -70.0,
+      "foot68"
+    ],
+    "buttress 68 north edge": [
+      "bx",
+      -66.80000000000001,
+      null
+    ],
+    "Ildefonso sill": [
+      -38.2,
+      -100.4,
+      "sill"
+    ],
+    "Ildefonso arch top": [
+      -38.2,
+      -100.4,
+      "arch_I"
+    ],
+    "Espiritu sill": [
+      -38.2,
+      -75.0,
+      "sill"
+    ],
+    "Espiritu arch top": [
+      -38.2,
+      -75.0,
+      "arch_E"
+    ],
+    "saint top": [
+      -6.8,
+      56.35,
+      57.7
+    ],
+    "lantern cornice": [
+      -6.8,
+      56.35,
+      53.0
+    ],
+    "clock cornice south-east": [
+      -4.05,
+      53.6,
+      46.0
+    ]
+  },
+  "photos": {
+    "west_c": {
+      "size_px": [
+        1280,
+        900
+      ],
+      "px": {
+        "buttress 94 south edge top": [
+          718,
+          238
+        ],
+        "buttress 94 south edge foot": [
+          720,
+          822
+        ],
+        "buttress 94 north edge": [
+          640,
+          540
+        ],
+        "buttress 81 south edge top": [
+          368,
+          385
+        ],
+        "buttress 81 south edge foot": [
+          370,
+          836
+        ],
+        "buttress 81 north edge": [
+          320,
+          600
+        ],
+        "buttress 68 south edge top": [
+          152,
+          487
+        ],
+        "buttress 68 south edge foot": [
+          152,
+          845
+        ],
+        "buttress 68 north edge": [
+          107,
+          650
+        ],
+        "Ildefonso sill": [
+          992,
+          797
+        ],
+        "Espiritu sill": [
+          268,
+          831
+        ],
+        "Ildefonso arch top": [
+          985,
+          482
+        ],
+        "Espiritu arch top": [
+          263,
+          642
+        ]
+      },
+      "min_z": -6
+    },
+    "west_b": {
+      "size_px": [
+        1280,
+        960
+      ],
+      "px": {
+        "buttress 94 south edge top": [
+          850,
+          10
+        ],
+        "buttress 94 south edge foot": [
+          868,
+          598
+        ],
+        "buttress 94 north edge": [
+          782,
+          400
+        ],
+        "buttress 81 south edge top": [
+          550,
+          190
+        ],
+        "buttress 81 south edge foot": [
+          555,
+          625
+        ],
+        "buttress 81 north edge": [
+          513,
+          400
+        ],
+        "buttress 68 south edge top": [
+          388,
+          295
+        ],
+        "buttress 68 south edge foot": [
+          388,
+          640
+        ],
+        "Ildefonso sill": [
+          1132,
+          570
+        ],
+        "Espiritu sill": [
+          486,
+          622
+        ],
+        "Ildefonso arch top": [
+          1120,
+          215
+        ],
+        "Espiritu arch top": [
+          480,
+          440
+        ],
+        "saint top": [
+          294.4,
+          190
+        ],
+        "lantern cornice": [
+          294.5,
+          224
+        ],
+        "clock cornice south-east": [
+          320,
+          278
+        ]
+      },
+      "min_z": -6,
+      "fov": [
+        34.4,
+        35.9
+      ]
+    }
+  },
+  "check": [],
+  "note": "Places along the wall from the map; heights of the tower from the solve outside. The lens of west_b is held at what the camera wrote in the file (41 mm equivalent)."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-wing-roofs-1950",
+  "attribute": "roof.wings_1950",
+  "value": "Low hipped copper roofs without glass over the House and Senate wings after the chambers were rebuilt",
+  "valid_from": 1950,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_11",
+    "air_2007_nw",
+    "cvc_plaza_2008"
+  ],
+  "locator": "chapter 11, new roofs over the wings",
+  "method": "The text dates the new roofs to 1949-1950; the aerials show plain hips.",
+  "derived_from": [],
+  "note": ""
+}

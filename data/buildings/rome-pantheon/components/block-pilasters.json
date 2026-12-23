@@ -1,0 +1,65 @@
+{
+  "id": "block-pilasters",
+  "name": "Marble pilasters of the block",
+  "generator": "panth_pilasters",
+  "params": {
+    "height": 14.07,
+    "width": 1.3,
+    "depth": 0.45,
+    "at": [
+      [
+        16.15,
+        33.5,
+        "E"
+      ],
+      [
+        16.15,
+        29.0,
+        "E"
+      ],
+      [
+        16.15,
+        23.7,
+        "E"
+      ],
+      [
+        -16.15,
+        33.5,
+        "W"
+      ],
+      [
+        -16.15,
+        29.0,
+        "W"
+      ],
+      [
+        -16.15,
+        23.7,
+        "W"
+      ]
+    ],
+    "base": 0.73,
+    "capital": 1.67,
+    "flutes": 7
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-block",
+    "c-porch-order",
+    "c-finish-marble",
+    "c-color-white-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

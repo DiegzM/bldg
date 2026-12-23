@@ -1,0 +1,34 @@
+{
+  "id": "east-wing-steps",
+  "name": "East Wing steps",
+  "generator": "wh_steps",
+  "params": {
+    "a": [
+      110.06,
+      -0.5
+    ],
+    "b": [
+      110.06,
+      3.1
+    ],
+    "z0": -1.3,
+    "z1": 0.8,
+    "n": 10,
+    "go": 0.36,
+    "low": -0.86
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1942,
+  "valid_to": 2025,
+  "claims": [
+    "c-east-wing-1942",
+    "c-color-walls"
+  ],
+  "color": {
+    "claim": "c-color-walls"
+  }
+}

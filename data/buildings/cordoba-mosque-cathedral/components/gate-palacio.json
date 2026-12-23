@@ -1,0 +1,37 @@
+{
+  "id": "gate-palacio",
+  "name": "Palace gate, Gothic front",
+  "generator": "mqc_portal",
+  "params": {
+    "w": 1.9,
+    "h": 4.3,
+    "pier": 0.5,
+    "top": 6.2,
+    "d": 0.3,
+    "shape": "pointed",
+    "crown": 0,
+    "niches": 1,
+    "ogee": 1
+  },
+  "position": [
+    -38.2,
+    -88.4,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1500,
+  "valid_to": null,
+  "claims": [
+    "c-years-3",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "replaces": "gate-w2",
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

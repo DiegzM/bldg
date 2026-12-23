@@ -1,0 +1,46 @@
+{
+  "id": "north_tower_shell",
+  "name": "North stair tower: shaft going up, third storey",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -37.3,
+    "y": 11.05,
+    "sides": 8,
+    "turn": 22.5,
+    "profile": [
+      [
+        5.09,
+        14.3
+      ],
+      [
+        5.09,
+        17.0
+      ]
+    ],
+    "floors": [
+      [
+        5.04,
+        16.9
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "valid_to": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas-shell",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

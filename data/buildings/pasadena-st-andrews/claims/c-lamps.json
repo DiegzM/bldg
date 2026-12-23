@@ -1,16 +1,16 @@
 {
   "id": "c-lamps",
-  "attribute": "chandeliers.layout",
-  "value": "two rows, bronze, on chains",
+  "attribute": "porch.lamps",
+  "value": "glass lanterns on brackets between the arches",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "socal_2024",
-    "maitai_2016"
+    "socal_ne_2024",
+    "commons_front_2008"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": null,
   "derived_from": [],
-  "note": "About five in each row"
+  "note": "Whether they are from 1928 is not known"
 }

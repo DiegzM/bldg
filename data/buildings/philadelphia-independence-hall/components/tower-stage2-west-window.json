@@ -1,0 +1,47 @@
+{
+ "id": "tower-stage2-west-window",
+ "name": "Round window, west",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   11.38,
+   0.73
+  ],
+  "b": [
+   11.38,
+   -9.07
+  ],
+  "openings": [
+   {
+    "at": 4.9,
+    "w": 1.8,
+    "sill": 13.85,
+    "head": 15.65,
+    "top": "full",
+    "panes": [
+     4,
+     10
+    ]
+   }
+  ],
+  "deep": 0.12,
+  "frame": 0.1,
+  "bar": 0.035
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-tower-south",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

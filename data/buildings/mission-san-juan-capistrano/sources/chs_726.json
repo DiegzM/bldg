@@ -1,0 +1,25 @@
+{
+  "id": "chs_726",
+  "url": "https://commons.wikimedia.org/wiki/File:Interior_view_of_Mission_San_Juan_Capistrano,_showing_two_worshippers_kneeling_in_front_of_the_altar,_ca.1900_(CHS-726).jpg",
+  "title": "CHS photo 726: sala chapel, altar",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f162cd9261d489f6eab976d146f6d175b7c5b75bbb5d1180f3ea7dd403ef68ea",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 4,
+    "shows": "altar with shelves, small arched side altar, coved ceiling",
+    "approximate": true
+  }
+}

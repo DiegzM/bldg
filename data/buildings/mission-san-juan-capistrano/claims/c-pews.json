@@ -1,0 +1,16 @@
+{
+  "id": "c-pews",
+  "attribute": "interior.pews",
+  "value": "Plain dark wooden pews on both sides of a middle aisle.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_1b_6",
+    "doorcase_2020"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The number of rows is counted roughly."
+}

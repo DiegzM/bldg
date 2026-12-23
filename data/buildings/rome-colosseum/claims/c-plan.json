@@ -1,0 +1,17 @@
+{
+  "id": "c-plan",
+  "attribute": "plan.outer_axes",
+  "value": "187.8 x 155.6 m over the piers of the outer wall; 80 bays of 6.757 m; all rings are parallel curves of one oval",
+  "level": "inferred",
+  "valid_from": 80,
+  "valid_to": null,
+  "sources": [
+    "tcn_general",
+    "plan_four_levels",
+    "osm_colosseum"
+  ],
+  "locator": null,
+  "method": "Axes from the texts (188 x 156). Rings read off the plan at 7.5 px per meter and tested on the outlines in OpenStreetMap: ring 3 and ring 4 fall on the parallel curves within 0.4 m.",
+  "derived_from": [],
+  "note": ""
+}

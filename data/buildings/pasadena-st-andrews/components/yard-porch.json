@@ -1,0 +1,74 @@
+{
+  "id": "yard-porch",
+  "name": "Arched porch of the south-west door",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          8.2,
+          -6.6
+        ],
+        "b": [
+          10.38,
+          -6.6
+        ],
+        "t": 0.35,
+        "top": [
+          [
+            0,
+            6.1
+          ],
+          [
+            2.18,
+            7.0
+          ]
+        ],
+        "z0": 0,
+        "openings": [
+          {
+            "at": 1.2,
+            "w": 1.5,
+            "sill": 1.36,
+            "head": 5.0,
+            "fill": "open"
+          }
+        ]
+      },
+      {
+        "a": [
+          8.2,
+          -5.53
+        ],
+        "b": [
+          8.2,
+          -6.59
+        ],
+        "t": 0.3,
+        "top": 6.1,
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-yard-lean-to",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

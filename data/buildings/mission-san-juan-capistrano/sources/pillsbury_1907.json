@@ -1,0 +1,25 @@
+{
+  "id": "pillsbury_1907",
+  "url": "https://commons.wikimedia.org/wiki/File:San_Juan_Capistrano_Mission_LCCN2007660608.tif",
+  "title": "Panorama: mission from the south",
+  "kind": "photo",
+  "note": "",
+  "date": "1907",
+  "date_basis": "copyright date on the print",
+  "author": "Pillsbury Picture Co.",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "9fb5ba54be7b75d9757421b762a280d556b721916f29552abf3c00a838e02967",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 11,
+    "shows": "white false front and bell wall, church ruin, adobe wall with its opening",
+    "approximate": true
+  }
+}

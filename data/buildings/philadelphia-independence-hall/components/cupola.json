@@ -1,0 +1,53 @@
+{
+ "id": "cupola",
+ "name": "Cupola",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": 6.8,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 8,
+    "r": 2.2,
+    "z0": 15.6,
+    "z1": 16.3,
+    "cornice": [
+     0.1,
+     0.05
+    ]
+   },
+   {
+    "kind": "drum",
+    "n": 8,
+    "r": 2.05,
+    "z0": 16.3,
+    "z1": 18.95,
+    "t": 0.16,
+    "arch": [
+     1.05,
+     16.45,
+     18.3
+    ],
+    "cornice": [
+     0.35,
+     0.3
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": 1750,
+ "claims": [
+  "c-cupola",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-built",
+  "attribute": "dates.building",
+  "value": "1884-1894: foundation stone 9 June 1884; walls up in the late 1880s; iron dome put up in 1890; finished 5 December 1894",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "bracketed",
+  "sources": [
+    "wiki_de",
+    "zfb_text_1897"
+  ],
+  "locator": "Lodemann: computed 1889, put up 1890",
+  "method": "First and last day and the dome's year are recorded; the walls and towers between them are spread evenly.",
+  "derived_from": [],
+  "note": ""
+}

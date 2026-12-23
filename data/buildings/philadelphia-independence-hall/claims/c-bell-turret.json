@@ -1,0 +1,17 @@
+{
+  "id": "c-bell-turret",
+  "attribute": "roof.bell_turret",
+  "value": "small turret for the clock bell on the roof in front of the tower, 1754 to about 1828",
+  "valid_from": 1754,
+  "valid_to": 1828,
+  "level": "documented",
+  "sources": [
+    "nps_clocks",
+    "ushistory_birch22",
+    "birch_back_1800"
+  ],
+  "locator": "section on the clock bell",
+  "method": null,
+  "derived_from": [],
+  "note": "Its size is scaled from the 1800 engraving."
+}

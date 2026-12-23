@@ -1,0 +1,17 @@
+{
+  "id": "c-scaffold-1942",
+  "attribute": "scaffold.dome",
+  "value": "bamboo scaffold round the dome, put up in 1942 against air attack",
+  "valid_from": 1942,
+  "valid_to": 1945,
+  "level": "bracketed",
+  "sources": [
+    "wp_taj",
+    "scaffold_1943",
+    "scaffold_air_1943"
+  ],
+  "locator": "later years section",
+  "method": "up by 1942 (text) and still there in photographs of about 1943; the year it came down was not found, 1945 is the latest reasonable",
+  "derived_from": [],
+  "note": "form read off one photograph; poles are drawn as a light stand-in"
+}

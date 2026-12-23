@@ -1,0 +1,18 @@
+{
+  "id": "penrose_1888",
+  "url": "https://archive.org/details/penrose1888",
+  "title": "Penrose 1888: An Investigation of the Principles of Athenian Architecture",
+  "kind": "text",
+  "note": "The measured survey of 1846-47: plan, heights, roof, colours, remains of the older temple. Sizes in English feet to a thousandth.",
+  "date": "1888",
+  "date_basis": "title page (second edition; surveyed 1846-47)",
+  "author": "Francis Cranmer Penrose",
+  "publisher": "Society of Dilettanti; scan by Heidelberg University Library",
+  "archive_url": null,
+  "sha256": "7f097bd0b8c4cd2df6e737abb019de14d3f3319db080c1c60b2749d307935dbb",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

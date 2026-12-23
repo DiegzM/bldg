@@ -1,0 +1,83 @@
+{
+  "id": "columns_south_1933",
+  "name": "South columns as they are",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          26.1806,
+          1.023
+        ]
+      },
+      {
+        "at": [
+          30.4753,
+          1.023
+        ]
+      },
+      {
+        "at": [
+          34.77,
+          1.023
+        ],
+        "top": 7.95
+      },
+      {
+        "at": [
+          39.0647,
+          1.023
+        ],
+        "top": 3.7
+      },
+      {
+        "at": [
+          43.3594,
+          1.023
+        ],
+        "top": 2.3,
+        "new": [
+          [
+            1.15,
+            2.3
+          ]
+        ]
+      },
+      {
+        "at": [
+          47.6541,
+          1.023
+        ],
+        "top": 7.2
+      }
+    ],
+    "height": 10.44,
+    "lower": 1.905,
+    "upper": 1.487,
+    "echinus": 0.513,
+    "abacus": 0.35,
+    "abacus_width": 2.06,
+    "base": 1.885
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1933,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-columns",
+    "c-colonnade",
+    "c-south-stumps",
+    "c-color-marble-new",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

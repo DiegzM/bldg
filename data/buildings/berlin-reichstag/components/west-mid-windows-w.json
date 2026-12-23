@@ -1,0 +1,64 @@
+{
+ "id": "west-mid-windows-w",
+ "name": "West middle windows, upper",
+ "generator": "brt_windows",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     -19.2,
+     -44.4
+    ],
+    "b": [
+     19.2,
+     -44.4
+    ],
+    "openings": [
+     {
+      "at": 7.7,
+      "w": 2.0,
+      "sill": 16.8,
+      "head": 20.1,
+      "top": "flat",
+      "panes": [
+       2,
+       2
+      ]
+     },
+     {
+      "at": 30.7,
+      "w": 2.0,
+      "sill": 16.8,
+      "head": 20.1,
+      "top": "flat",
+      "panes": [
+       2,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "deep": 0.45,
+  "tone": "trim"
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1943,
+ "claims": [
+  "c-west-portico",
+  "c-opened-1894",
+  "c-bricked",
+  "c-color-sash"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-sash"
+ },
+ "note": ""
+}

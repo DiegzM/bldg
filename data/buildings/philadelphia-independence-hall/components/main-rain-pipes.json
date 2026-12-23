@@ -1,0 +1,39 @@
+{
+ "id": "main-rain-pipes",
+ "name": "Rain heads and pipes",
+ "generator": "ihall_pipes",
+ "params": {
+  "a": [
+   32.576,
+   13.564
+  ],
+  "b": [
+   0,
+   13.564
+  ],
+  "at": [
+   31.626,
+   21.376,
+   11.476,
+   1.276
+  ],
+  "z0": 0.1,
+  "z1": 11.9,
+  "radius": 0.06
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-lead-pipes",
+  "c-front-trim",
+  "c-color-metal"
+ ],
+ "color": {
+  "claim": "c-color-metal"
+ }
+}

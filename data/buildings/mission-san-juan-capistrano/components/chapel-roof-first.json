@@ -1,0 +1,35 @@
+{
+  "id": "chapel-roof-first",
+  "name": "Serra chapel, first tile roof",
+  "generator": "tile_roof",
+  "params": {
+    "gable_color": "#dccdb0",
+    "length": 49.65,
+    "span": 8.18,
+    "rise": 1.415,
+    "eave": 0.6,
+    "rake": [
+      0.2,
+      0.25
+    ]
+  },
+  "position": [
+    -15.482,
+    64.41,
+    5.85
+  ],
+  "valid_from": 1782,
+  "valid_to": 1890,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

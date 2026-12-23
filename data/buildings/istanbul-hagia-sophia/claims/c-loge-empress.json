@@ -1,0 +1,16 @@
+{
+  "id": "c-loge-empress",
+  "attribute": "west gallery opening",
+  "value": "three arches on two pairs of slender green columns, open over the nave behind a low marble rail",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "fossati_1852_navewest",
+    "sebah_nave"
+  ],
+  "locator": null,
+  "method": "arches and columns on the plate of 1852; the photo of 1888 is taken through the opening and sees the whole nave floor",
+  "derived_from": [],
+  "note": "Width about 12 m between the end piers; column places judged by eye."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-stone",
+  "attribute": "finish.walls",
+  "value": "scored-stucco",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "zuo_west_2025"
+  ],
+  "locator": null,
+  "method": "The fronts are smooth sandstone blocks with fine joints; this surface draws such joints best.",
+  "derived_from": [],
+  "note": ""
+}

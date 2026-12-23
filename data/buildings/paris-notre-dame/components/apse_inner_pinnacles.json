@@ -1,0 +1,68 @@
+{
+  "id": "apse_inner_pinnacles",
+  "name": "Pinnacles round the apse gallery",
+  "generator": "ndame_pinnacles",
+  "params": {
+    "items": [
+      {
+        "at": [
+          113.702,
+          -13.946
+        ],
+        "z": 12.3,
+        "w": 0.95,
+        "h": 14.2
+      },
+      {
+        "at": [
+          120.908,
+          -8.565
+        ],
+        "z": 12.3,
+        "w": 0.95,
+        "h": 14.2
+      },
+      {
+        "at": [
+          123.65,
+          0.0
+        ],
+        "z": 12.3,
+        "w": 0.95,
+        "h": 14.2
+      },
+      {
+        "at": [
+          120.908,
+          8.565
+        ],
+        "z": 12.3,
+        "w": 0.95,
+        "h": 14.2
+      },
+      {
+        "at": [
+          113.702,
+          13.946
+        ],
+        "z": 12.3,
+        "w": 0.95,
+        "h": 14.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1330,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-choir-flyers",
+    "c-chapels-choir",
+    "c-color-stone"
+  ]
+}

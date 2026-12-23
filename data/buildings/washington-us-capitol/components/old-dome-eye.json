@@ -1,0 +1,36 @@
+{
+  "id": "old-dome-eye",
+  "name": "Shaft from the eye to the glass",
+  "generator": "uscap_rings",
+  "params": {
+    "items": [
+      {
+        "line": [
+          [
+            3.66,
+            35.05
+          ],
+          [
+            4.7,
+            42.42
+          ]
+        ]
+      }
+    ],
+    "n": 36
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1856,
+  "claims": [
+    "c-old-dome",
+    "c-color-rotunda"
+  ],
+  "color": {
+    "claim": "c-color-rotunda"
+  }
+}

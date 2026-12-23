@@ -1,0 +1,42 @@
+{
+  "id": "stair_turrets",
+  "name": "Stair turrets of the towers",
+  "generator": "ndame_spire",
+  "params": {
+    "stages": [
+      {
+        "kind": "skirt",
+        "z0": 0.0,
+        "z1": 30.225,
+        "r0": 2.3,
+        "r1": 2.2
+      },
+      {
+        "kind": "needle",
+        "z0": 30.225,
+        "z1": 35.49,
+        "r0": 2.35
+      }
+    ],
+    "mat": "wall"
+  },
+  "position": [
+    10.0,
+    -21.9,
+    0
+  ],
+  "valid_from": 1220,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

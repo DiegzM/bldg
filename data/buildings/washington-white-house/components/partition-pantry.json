@@ -1,0 +1,47 @@
+{
+ "id": "partition-pantry",
+ "name": "Wall, Family Dining Room",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   4.45,
+   25.17
+  ],
+  "b": [
+   4.45,
+   16.05
+  ],
+  "z0": 3.843,
+  "z1": 9.94,
+  "t": 0.65,
+  "openings": [
+   {
+    "at": 1.57,
+    "w": 1.2,
+    "sill": 3.86,
+    "head": 6.85
+   },
+   {
+    "at": 7.77,
+    "w": 1.2,
+    "sill": 3.86,
+    "head": 6.85
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": 1814,
+ "claims": [
+  "c-state-floor-plan",
+  "c-levels",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "pediment_west",
+  "name": "West pediment",
+  "generator": "parth_pediment",
+  "params": {
+    "a": [
+      0.133,
+      30.757
+    ],
+    "b": [
+      0.133,
+      0.133
+    ],
+    "z0": 15.615,
+    "rise": 3.46,
+    "slope": 0.24,
+    "wall_at": 0.9,
+    "wall_thickness": 0.4,
+    "depth": 1.35,
+    "projection": 0.7,
+    "cornice": 0.36,
+    "sima": 0.44,
+    "tympanum_color": "#9c3b2e"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -438,
+  "valid_to": 267,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-pediment",
+    "c-paint",
+    "c-color-red",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

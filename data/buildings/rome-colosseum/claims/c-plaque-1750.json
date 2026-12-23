@@ -1,0 +1,15 @@
+{
+  "id": "c-plaque-1750",
+  "attribute": "south_side.plaque",
+  "value": "the arch of ring 3 over the east entrance is walled up and carries a white marble panel with a cross and an inscription naming Benedict XIV",
+  "level": "documented",
+  "valid_from": 1750,
+  "valid_to": null,
+  "sources": [
+    "outside_2026_12"
+  ],
+  "locator": "middle of the picture",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

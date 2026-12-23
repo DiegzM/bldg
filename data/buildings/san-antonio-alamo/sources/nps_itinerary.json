@@ -1,0 +1,15 @@
+{
+  "id": "nps_itinerary",
+  "url": "https://www.nps.gov/subjects/travelspanishmissions/mission-san-antonio-de-valero-the-alamo.htm",
+  "title": "Mission San Antonio de Valero, The Alamo (travel itinerary)",
+  "kind": "text",
+  "note": "says the first church had two towers and a vaulted roof that fell; metal roof of 1920",
+  "publisher": "National Park Service",
+  "archive_url": null,
+  "sha256": "02da215f8a2e9451152e85c750ae8ad9491919286291f0551a5ae7b973f311fd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

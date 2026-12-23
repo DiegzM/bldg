@@ -1,0 +1,34 @@
+{
+  "id": "aisle-boards-north",
+  "name": "Boards under the north aisle roof",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 43.8,
+    "depth": 3.95,
+    "pitch_deg": 22,
+    "high": "S",
+    "overhang": 0,
+    "filled": false,
+    "thickness": 0.03
+  },
+  "position": [
+    0.72,
+    15.53,
+    10.42
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-built",
+    "c-trusses",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

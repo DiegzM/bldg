@@ -1,0 +1,24 @@
+{
+  "id": "front_pointed",
+  "url": "https://commons.wikimedia.org/wiki/File:1915_Todaiji.jpg",
+  "title": "Front with a pointed gable over the curved one, before 1910",
+  "kind": "photo",
+  "note": "Before the big repair: a steep pointed roof covers the curved gable, posts prop both eaves, only the middle door is open, no gold ridge ends.",
+  "date": "before 1910",
+  "date_basis": "page says before 1910",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "fbfbd3987a121635bac469d17f36e0565b25de70454bb6180fa086a242ccce63",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.6875,
+    "lon": 135.8398,
+    "heading_deg": 0,
+    "shows": "south front",
+    "approximate": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-inside-stone",
+  "attribute": "chapels.finish",
+  "value": "stone",
+  "level": "documented",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016",
+    "pv_chapel_2008"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

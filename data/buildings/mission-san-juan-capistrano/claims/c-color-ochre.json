@@ -1,0 +1,16 @@
+{
+  "id": "c-color-ochre",
+  "attribute": "color.ochre",
+  "value": "#d3ab66",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "chapel_east_2020",
+    "school_2019"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos. Seen on the east side of the chapel, the baptistry and the north-east building; the earlier color is unknown.",
+  "derived_from": [],
+  "note": ""
+}

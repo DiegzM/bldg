@@ -1,0 +1,44 @@
+{
+  "id": "stair-piers",
+  "name": "Stair piers before the choir",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        -13.1,
+        -42.8,
+        -8.5,
+        -38.25
+      ],
+      [
+        -13.1,
+        -57.5,
+        -8.5,
+        -52.9
+      ]
+    ],
+    "z0": -0.3,
+    "z1": 10.14,
+    "impost": 0.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

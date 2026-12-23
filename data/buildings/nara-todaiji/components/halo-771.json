@@ -1,0 +1,51 @@
+{
+  "id": "halo-771",
+  "name": "Double halo of the first hall",
+  "generator": "ndj_halo",
+  "params": {
+    "at": [
+      0,
+      7.2,
+      4.3
+    ],
+    "w": 18,
+    "h": 18,
+    "double": [
+      [
+        4.6,
+        14.6
+      ],
+      [
+        8.6,
+        9.6
+      ]
+    ],
+    "posts": [
+      [
+        -3,
+        0,
+        9
+      ],
+      [
+        3,
+        0,
+        9
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 771,
+  "valid_to": 1181,
+  "claims": [
+    "c-halo-old",
+    "c-halo",
+    "c-color-gold"
+  ],
+  "color": {
+    "claim": "c-color-gold"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-color-slate",
+  "attribute": "color.crossing_roof",
+  "value": "#4a4a50",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "patio_a"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: crossing roof",
+  "derived_from": [],
+  "note": ""
+}

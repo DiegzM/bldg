@@ -1,0 +1,16 @@
+{
+  "id": "c-waiting-vault",
+  "attribute": "waiting_room.ceiling",
+  "value": "three groined bays, coffered plaster, crown 43.6 m above the floor",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_steel",
+    "asce_gibbs"
+  ],
+  "locator": "ASCE p. 194 (143 ft); p. 255 (octagonal coffers of 10 ft)",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

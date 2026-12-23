@@ -1,0 +1,142 @@
+{
+  "source": "habs_photo_south_1936",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tx/tx0000/tx0035/photos/154915pv.jpg",
+  "size_px": [
+    1024,
+    743
+  ],
+  "points": [
+    {
+      "px": [
+        229,
+        410
+      ],
+      "at": [
+        35.58,
+        -40,
+        6.95
+      ],
+      "what": "south tower rear corner top"
+    },
+    {
+      "px": [
+        56,
+        410
+      ],
+      "at": [
+        30,
+        -40,
+        6.95
+      ],
+      "what": "south tower front corner top"
+    },
+    {
+      "px": [
+        695,
+        437
+      ],
+      "at": [
+        51.75,
+        -39.18,
+        6.17
+      ],
+      "what": "transept upper window top left"
+    },
+    {
+      "px": [
+        721,
+        437
+      ],
+      "at": [
+        52.97,
+        -39.18,
+        6.17
+      ],
+      "what": "top right"
+    },
+    {
+      "px": [
+        721,
+        488
+      ],
+      "at": [
+        52.97,
+        -39.18,
+        4.46
+      ],
+      "what": "bottom right"
+    },
+    {
+      "px": [
+        695,
+        535
+      ],
+      "at": [
+        51.6,
+        -39.18,
+        2.76
+      ],
+      "what": "transept lower window top left"
+    },
+    {
+      "px": [
+        723,
+        583
+      ],
+      "at": [
+        52.84,
+        -39.18,
+        1.07
+      ],
+      "what": "bottom right"
+    },
+    {
+      "px": [
+        397,
+        450
+      ],
+      "at": [
+        40.96,
+        -35.62,
+        5.97
+      ],
+      "what": "nave window top left"
+    },
+    {
+      "px": [
+        425,
+        493
+      ],
+      "at": [
+        42,
+        -35.62,
+        4.41
+      ],
+      "what": "nave window bottom right"
+    },
+    {
+      "px": [
+        369,
+        441
+      ],
+      "at": [
+        39.9,
+        -36.5,
+        6.48
+      ],
+      "what": "buttress top corner"
+    },
+    {
+      "px": [
+        568,
+        412
+      ],
+      "at": [
+        47.24,
+        -39.18,
+        7.35
+      ],
+      "what": "transept corner top"
+    }
+  ]
+}

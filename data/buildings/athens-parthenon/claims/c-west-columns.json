@@ -1,0 +1,16 @@
+{
+  "id": "c-west-columns",
+  "attribute": "west_room.columns",
+  "value": "four columns on slabs of 1.79, about 1.22 thick, Ionic by analogy with the Propylaia",
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": null,
+  "sources": [
+    "penrose_1888",
+    "penrose_pl4"
+  ],
+  "locator": "p. 10",
+  "method": "the slabs survive; the order is reasoned from the slenderness needed to reach the ceiling",
+  "derived_from": [],
+  "note": ""
+}

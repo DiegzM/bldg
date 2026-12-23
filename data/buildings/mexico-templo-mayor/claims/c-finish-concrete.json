@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-concrete",
+  "attribute": "finish.retaining walls",
+  "value": "concrete",
+  "valid_from": 1978,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "site_2024_nw",
+    "east_2013"
+  ],
+  "locator": "",
+  "method": "Plain gray concrete in the photos.",
+  "derived_from": [],
+  "note": ""
+}

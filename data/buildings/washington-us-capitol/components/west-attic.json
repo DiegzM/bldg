@@ -1,0 +1,34 @@
+{
+  "id": "west-attic",
+  "name": "Raised attic over the middle of the west part",
+  "generator": "uscap_face4",
+  "params": {
+    "x0": -41.0,
+    "y0": -15.5,
+    "x1": -30,
+    "y1": 15.5,
+    "z0": 19.15,
+    "z1": 23.7,
+    "t": 0.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1852,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-west-attic",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

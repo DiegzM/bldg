@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-paving",
+  "attribute": "finish.paving",
+  "value": "stone",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "boeri_sheet",
+    "park_press_2026"
+  ],
+  "locator": null,
+  "method": "Travertine slabs.",
+  "derived_from": [],
+  "note": ""
+}

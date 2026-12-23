@@ -1,0 +1,70 @@
+{
+  "id": "east_shops_new",
+  "name": "Doors toward the courtyard",
+  "generator": "shop_fronts",
+  "params": {
+    "runs": [
+      [
+        [
+          33.55,
+          0
+        ],
+        [
+          33.55,
+          14.8
+        ]
+      ],
+      [
+        [
+          33.55,
+          14.8
+        ],
+        [
+          31.0,
+          14.8
+        ]
+      ],
+      [
+        [
+          31.0,
+          19.1
+        ],
+        [
+          33.55,
+          19.1
+        ]
+      ],
+      [
+        [
+          33.55,
+          19.1
+        ],
+        [
+          33.55,
+          33.5
+        ]
+      ]
+    ],
+    "height": 3.9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2003,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "replaces": "east_wall_old",
+  "claims": [
+    "c-east-new",
+    "c-east-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

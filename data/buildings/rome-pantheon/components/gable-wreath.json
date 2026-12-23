@@ -1,0 +1,28 @@
+{
+  "id": "gable-wreath",
+  "name": "Bronze wreath in the gable",
+  "generator": "panth_gable_marks",
+  "params": {
+    "half": 14.7,
+    "rise": 6.2,
+    "y": 47.660000000000004,
+    "z": 17.45,
+    "wreath": 1.6
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": 663,
+  "claims": [
+    "c-pediment-bronze",
+    "c-porch-gable",
+    "c-color-gilt"
+  ],
+  "color": {
+    "claim": "c-color-gilt"
+  },
+  "note": "A plain ring stands in for the lost bronze figures; what they showed is not known."
+}

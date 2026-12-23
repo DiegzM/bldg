@@ -1,0 +1,227 @@
+{
+ "source": "academy_se_1895",
+ "size_px": [
+  1280,
+  1102
+ ],
+ "points": [
+  {
+   "px": [
+    680.0,
+    863.0
+   ],
+   "at": [
+    68.11,
+    31.34,
+    8.15
+   ],
+   "what": "SE S2 base"
+  },
+  {
+   "px": [
+    683.0,
+    559.0
+   ],
+   "at": [
+    68.11,
+    31.34,
+    22.96
+   ],
+   "what": "SE S2 cap"
+  },
+  {
+   "px": [
+    841.0,
+    879.0
+   ],
+   "at": [
+    68.2,
+    41.04,
+    8.16
+   ],
+   "what": "SE S1 base"
+  },
+  {
+   "px": [
+    841.0,
+    548.0
+   ],
+   "at": [
+    68.21,
+    41.04,
+    22.95
+   ],
+   "what": "SE S1 cap"
+  },
+  {
+   "px": [
+    1003.0,
+    880.0
+   ],
+   "at": [
+    62.59,
+    46.12,
+    8.16
+   ],
+   "what": "SE E1 base"
+  },
+  {
+   "px": [
+    1002.0,
+    548.0
+   ],
+   "at": [
+    62.6,
+    46.13,
+    22.95
+   ],
+   "what": "SE E1 cap"
+  },
+  {
+   "px": [
+    1127.0,
+    867.0
+   ],
+   "at": [
+    52.85,
+    46.04,
+    8.14
+   ],
+   "what": "SE E2 base"
+  },
+  {
+   "px": [
+    1125.0,
+    557.0
+   ],
+   "at": [
+    52.86,
+    46.04,
+    22.96
+   ],
+   "what": "SE E2 cap"
+  },
+  {
+   "px": [
+    910.0,
+    190.0
+   ],
+   "at": [
+    65.76,
+    43.61,
+    39.31
+   ],
+   "what": "tower cornice SE"
+  },
+  {
+   "px": [
+    667.0,
+    248.0
+   ],
+   "at": [
+    65.62,
+    27.23,
+    39.36
+   ],
+   "what": "tower cornice S far"
+  },
+  {
+   "px": [
+    1112.0,
+    240.0
+   ],
+   "at": [
+    49.08,
+    43.48,
+    39.37
+   ],
+   "what": "tower cornice E far"
+  },
+  {
+   "px": [
+    905.0,
+    23.0
+   ],
+   "at": [
+    64.88,
+    42.54,
+    46.57
+   ],
+   "what": "figure SE"
+  },
+  {
+   "px": [
+    717.0,
+    88.0
+   ],
+   "at": [
+    64.78,
+    29.67,
+    46.62
+   ],
+   "what": "figure S far"
+  },
+  {
+   "px": [
+    1057.0,
+    81.0
+   ],
+   "at": [
+    51.97,
+    42.44,
+    46.63
+   ],
+   "what": "figure E far"
+  },
+  {
+   "px": [
+    172.0,
+    375.0
+   ],
+   "at": [
+    65.29,
+    -24.71,
+    39.48
+   ],
+   "what": "SW cornice near"
+  },
+  {
+   "px": [
+    73.0,
+    399.0
+   ],
+   "at": [
+    65.22,
+    -41.22,
+    39.5
+   ],
+   "what": "SW cornice far"
+  },
+  {
+   "px": [
+    122.0,
+    793.0
+   ],
+   "at": [
+    67.71,
+    -28.77,
+    8.08
+   ],
+   "what": "SW S1 base"
+  },
+  {
+   "px": [
+    122.0,
+    597.0
+   ],
+   "at": [
+    67.71,
+    -28.77,
+    23.0
+   ],
+   "what": "SW S1 cap"
+  }
+ ],
+ "note": "Each point stands 1.6 m in front of the axis or edge it names, on the line of sight, so that it lies outside the model's surface.",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Academy_Architecture_1895_Deutsches_Reichstagsgeb%C3%A4ude_Berlin_Geheimrath_Prof_Paul_Wallot_Architect_Dresden_003.jpg/1280px-Academy_Architecture_1895_Deutsches_Reichstagsgeb%C3%A4ude_Berlin_Geheimrath_Prof_Paul_Wallot_Architect_Dresden_003.jpg"
+}

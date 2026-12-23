@@ -1,0 +1,13 @@
+{
+  "id": "c-ground-before",
+  "attribute": "ground.before",
+  "value": "a bank falling from the garden level to the river before the terrace was built",
+  "valid_from": null,
+  "valid_to": 1632,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "the terrace was built out over the bank on wells; no record gives the older surface",
+  "derived_from": [],
+  "note": ""
+}

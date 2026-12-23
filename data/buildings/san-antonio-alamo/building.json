@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "id": "san-antonio-alamo",
+  "name": "The Alamo",
+  "address": "300 Alamo Plaza, San Antonio, TX 78205",
+  "type": "church",
+  "place": {
+    "city": "San Antonio",
+    "region": "TX",
+    "country": "US"
+  },
+  "tags": [
+    "mission",
+    "spanish colonial",
+    "fort",
+    "ruin",
+    "battlefield",
+    "museum"
+  ],
+  "also_called": [
+    "Mission San Antonio de Valero",
+    "Alamo Mission",
+    "Pueblo del Alamo",
+    "Grenet's Alamo store"
+  ],
+  "summary": "A Spanish mission on this site from 1724, whose stone church was never finished. It was a cavalry post, then the fort of the siege of 1836, a ruin, an Army store and a grocery. The famous curved gable was added only about 1850; the model shows church, Long Barrack and walled yard year by year.",
+  "history": [
+    {
+      "year": 1724,
+      "text": "The mission moves to this side of the river.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1744,
+      "text": "The first stone church is begun; it later falls down.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1756,
+      "text": "Work on the present church starts about this year.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1793,
+      "text": "The mission is closed and its land shared out.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1803,
+      "text": "Spanish cavalry from Alamo de Parras moves in about this year; the name Alamo stays.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1835,
+      "text": "General Cos turns the ruined mission into a fort; Texan rebels take it in December.",
+      "sources": [
+        "habs_record",
+        "ivey_corners"
+      ]
+    },
+    {
+      "year": 1836,
+      "text": "After a siege of thirteen days Mexican troops under Santa Anna take the fort on 6 March. How some defenders died, and how many fell on each side, is still disputed. The works are pulled down in May.",
+      "sources": [
+        "battle_trust",
+        "ivey_corners"
+      ]
+    },
+    {
+      "year": 1850,
+      "text": "The U.S. Army has roofed the ruin and added the curved gable, by about this year.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1878,
+      "text": "Honore Grenet builds a wooden store over the Long Barrack.",
+      "sources": [
+        "habs_record_convent",
+        "photo_store_1878"
+      ]
+    },
+    {
+      "year": 1883,
+      "text": "The State of Texas buys the church.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1905,
+      "text": "The State buys the Long Barrack.",
+      "sources": [
+        "habs_record",
+        "nps_itinerary"
+      ]
+    },
+    {
+      "year": 1912,
+      "text": "The wooden store is taken off; the barrack's upper walls follow by 1913.",
+      "sources": [
+        "habs_record_convent"
+      ]
+    },
+    {
+      "year": 1921,
+      "text": "A concrete vault replaces the church roof.",
+      "sources": [
+        "habs_record",
+        "sar_roof_2024"
+      ]
+    },
+    {
+      "year": 1968,
+      "text": "The Long Barrack gets a new roof and becomes a museum.",
+      "sources": [
+        "current_2019"
+      ]
+    }
+  ],
+  "status_today": "stands",
+  "location": {
+    "lat": 29.4260397,
+    "lon": -98.486519,
+    "bearing_deg": 9.3,
+    "accuracy_m": 1.0,
+    "origin": "A point on the plaza 30 m west and 40 m north of the church's south-west front corner (the corner is x 30, y -40), at the height of the church door sill",
+    "basis": "The measured plan of 1961 fitted to the OpenStreetMap outlines of church and Long Barrack together: middle error 0.09 m, nine in ten corners within 0.33 m. The barrack's deed of 1905 gives the same direction, N 11 deg 33' E, and the outline drawn on the USGS aerial falls on the walls.",
+    "sources": [
+      "osm_outline",
+      "habs_02",
+      "habs_14",
+      "usgs_imagery",
+      "colquitt_1913"
+    ],
+    "elevation": {
+      "height_m": 200.87,
+      "datum": "NAVD 88",
+      "accuracy_m": 0.2,
+      "level": "documented",
+      "basis": "Lidar of 2017 reads 200.84 to 200.90 m at the church front, where the drawings of 1961 put the ground within 0.1 m of the door sill. A survey benchmark 90 m north, 202.32 m on a ledge above the steps of the old post office, agrees.",
+      "sources": [
+        "lidar_3dep",
+        "habs_03",
+        "habs_04",
+        "ngs_benchmark"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "The other San Antonio missions",
+      "address": "Concepcion, San Jose, San Juan and Espada, San Antonio",
+      "why": "four separate churches along the river; Concepcion has the finished towers and dome the Alamo never got"
+    },
+    {
+      "name": "Alamo Village film set",
+      "address": "Brackettville, Texas",
+      "why": "a copy of 1959 built for a film"
+    },
+    {
+      "name": "Mission San Antonio de Padua",
+      "address": "Jolon, California",
+      "why": "another mission with a similar name"
+    }
+  ],
+  "orientation": "The church front faces west (about 9 degrees north of west). +X runs along the nave to the altar end, +Y north. The Long Barrack is turned 2.3 degrees more than the church. Height 0 is the church door sill.",
+  "notes": "Church and Long Barrack follow the measured drawings of 1961 (HABS TX-318). The lost yard follows Edward Everett's plan of the ruins of 1846, and for the works of 1836 the reconstruction of one scholar, Jake Ivey, with the two Mexican plans of that year for the places. Whole years only: 1836 shows the fort of the siege, 1837 the ruin after the demolition of May 1836. The curved gable is NOT there before 1850, whatever paintings and films show. Guns, people, the Cenotaph, the modern museum buildings, hotels and the scaffolding of 2026 are left out.",
+  "interior": {
+    "eye": [
+      31.6,
+      -30.35,
+      1.6
+    ],
+    "target": [
+      61.0,
+      -30.35,
+      3.5
+    ],
+    "walk": [
+      [
+        31.4,
+        -34.0
+      ],
+      [
+        60.6,
+        -27.0
+      ]
+    ],
+    "ceiling": 7.0,
+    "roofless": [
+      {
+        "valid_from": 1744,
+        "valid_to": 1850,
+        "claim": "c-roofless"
+      }
+    ]
+  },
+  "seen_from": "south-west",
+  "open_questions": [
+    "What did the first stone church of 1744 look like, and exactly when did it fall? No picture or plan was found; a plain hall is drawn.",
+    "How high did the church walls stand in each year between 1756 and 1772? Half height is a guess.",
+    "How high were the altar and transept walls in 1836? Ivey reads them about 2.1 m above the nave walls from Everett's drawing; the dotted line on the drawings of 1961 is much lower.",
+    "How high was the gun platform inside the church? 5.0 m is worked out from the wall behind it.",
+    "How many guns stood where in 1836? The plans of Jameson, Sanchez-Navarro and Labastida differ, so no guns are drawn. The so-called Jameson map is a drawing of about 1910, says Ivey.",
+    "Where exactly was the second adobe room block on the west wall? It was gone by 1829.",
+    "In what year was the gable built: 1847-48, 1849 or 1850? The sources differ; 1850 is used, when the Army lease began.",
+    "How deep below today's plaza lay the ground of 1836 away from the church front? At the front a dig of 1977 puts it about 0.25 m down, along the Long Barrack up to 0.5 m. For the rest of the yard the dig reports could not be opened, and today's level is used.",
+    "In which years did the wooden porch on the south side of the church stand? One photo of about 1878 shows it.",
+    "What will the new church roof look like? The concrete roof of 1921 is due to be replaced by the end of 2027; the model shows it as still there."
+  ],
+  "searched": [
+    {
+      "where": "Library of Congress, HABS TX-318, 318-A, 318-B",
+      "query": "measured drawings, photographs, text",
+      "result": "17 sheets read, 11 at large size; 27 + 25 + 12 photographs listed, 20 opened; full written history",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Library of Congress, prints and photographs",
+      "query": "alamo san antonio",
+      "result": "about 100 entries read; stereo views of 1905 to 1929 and prints of 1844 and 1850",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "categories The Alamo, The Alamo in art, Black and white photographs of the Alamo",
+      "result": "12 old pictures and plans and 4 modern photos used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Internet Archive",
+      "query": "Governor Colquitt's message of 1913",
+      "result": "Everett's plan and views, Blake's sketch, an Army-years photo; no picture of the works of 1912 themselves",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Alamo de Parras site",
+      "query": "west wall, north wall, gun platforms",
+      "result": "Jake Ivey's articles with sizes and reconstruction drawings",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "UTSA Center for Archaeological Research; core.ac.uk; SFA ScholarWorks",
+      "query": "reports 16, 224, 453, 487; site 41BX6",
+      "result": "not read: dead links or access refused",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Handbook of Texas; SAH Archipedia",
+      "query": "San Antonio de Valero; Alamo",
+      "result": "access refused",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Briscoe Center, University of Texas",
+      "query": "1849 daguerreotype of the church",
+      "result": "known from search results only; the picture itself was not opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Texas Public Radio, San Antonio Report, KSAT",
+      "query": "state of the church and Long Barrack in 2025 and 2026",
+      "result": "scaffolding on the front since November 2026; church open; roof replacement planned to end of 2027",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "National Geodetic Survey; USGS",
+      "query": "benchmarks and lidar round the church",
+      "result": "benchmark AY1519 and lidar of 2017",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Alamo de Parras site; UTSA; Conservation Society",
+      "query": "ground level of 1836, depth of the digs, modern cuts at the plaza",
+      "result": "Eaton's report on the dig of 1977 read, pages 19 and 21 to 26; UTSA copies of the other reports: dead links or access refused; two modern holes in the land model named",
+      "date": "2026-12-22"
+    }
+  ],
+  "ground": [
+    {
+      "outline": [
+        [
+          14,
+          -44
+        ],
+        [
+          33,
+          -44
+        ],
+        [
+          33,
+          -19
+        ],
+        [
+          14,
+          -19
+        ]
+      ],
+      "points": [
+        [
+          29.5,
+          -40.3,
+          -0.1
+        ],
+        [
+          29.5,
+          -30.3,
+          -0.02
+        ],
+        [
+          29.5,
+          -20.6,
+          0.06
+        ],
+        [
+          16,
+          -40,
+          -0.09
+        ],
+        [
+          16,
+          -22,
+          -0.05
+        ]
+      ],
+      "blend_m": 8,
+      "valid_from": 1889,
+      "claim": "c-ground-front-1889"
+    },
+    {
+      "outline": [
+        [
+          -7,
+          -44
+        ],
+        [
+          33,
+          -44
+        ],
+        [
+          33,
+          -17.5
+        ],
+        [
+          4.2,
+          -16
+        ],
+        [
+          6.5,
+          42
+        ],
+        [
+          -6,
+          42
+        ]
+      ],
+      "points": [
+        [
+          29.5,
+          -40.3,
+          -0.34
+        ],
+        [
+          29.5,
+          -30.3,
+          -0.28
+        ],
+        [
+          29.5,
+          -20.6,
+          -0.2
+        ],
+        [
+          10,
+          -35,
+          -0.32
+        ],
+        [
+          0,
+          -17,
+          -0.3
+        ],
+        [
+          1,
+          10,
+          -0.28
+        ],
+        [
+          3,
+          40,
+          -0.3
+        ]
+      ],
+      "blend_m": 14,
+      "valid_to": 1889,
+      "claim": "c-ground-front-1836"
+    }
+  ],
+  "landscape": {
+    "earthworks": [
+      {
+        "what": "the old post office of 1937: its cellar and light court read as ground, over the line of the north wall",
+        "outline": [
+          [
+            29.426837,
+            -98.48685
+          ],
+          [
+            29.426724,
+            -98.486704
+          ],
+          [
+            29.426637,
+            -98.486094
+          ],
+          [
+            29.42673,
+            -98.485847
+          ],
+          [
+            29.426866,
+            -98.485654
+          ],
+          [
+            29.427187,
+            -98.485594
+          ],
+          [
+            29.427418,
+            -98.485676
+          ],
+          [
+            29.427585,
+            -98.486585
+          ],
+          [
+            29.427531,
+            -98.48672
+          ]
+        ],
+        "sources": [
+          "wiki_post_office",
+          "lidar_3dep"
+        ]
+      },
+      {
+        "what": "Paseo del Alamo, 1981: stairs and water from the plaza down to the River Walk, at the south-west corner of the yard",
+        "outline": [
+          [
+            29.425915,
+            -98.487942
+          ],
+          [
+            29.425854,
+            -98.487201
+          ],
+          [
+            29.425686,
+            -98.486982
+          ],
+          [
+            29.425398,
+            -98.487015
+          ],
+          [
+            29.425184,
+            -98.48718
+          ],
+          [
+            29.425286,
+            -98.488018
+          ]
+        ],
+        "sources": [
+          "sac_paseo",
+          "lidar_3dep"
+        ]
+      }
+    ]
+  }
+}

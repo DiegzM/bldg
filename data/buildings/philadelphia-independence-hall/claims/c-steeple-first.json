@@ -1,0 +1,16 @@
+{
+  "id": "c-steeple-first",
+  "attribute": "steeple.first",
+  "value": "square boarded stage with a pedimented window on each face, balustrade, eight-sided belfry, dome, lantern and little dome; no clocks",
+  "valid_from": 1753,
+  "valid_to": 1781,
+  "level": "inferred",
+  "sources": [
+    "columbian_1787",
+    "nps_steeple"
+  ],
+  "locator": null,
+  "method": "Shape read off the 1778 view; sizes scaled from the brick stages under it, which still stand.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "id": "robertson_1850s",
+  "url": "https://commons.wikimedia.org/wiki/File:Robertson_James_-_View_of_the_Parthenon_from_the_west_-_Google_Art_Project.jpg",
+  "title": "Photo 1850s: west front",
+  "kind": "photo",
+  "note": "West front before any repair: eight columns, tympanum wall nearly whole, two figures in the north half, timber at the door lintel, rough medieval wall below the steps.",
+  "date": "1853/1860",
+  "date_basis": "years Robertson photographed Athens",
+  "author": "James Robertson",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "1b80e645d587dc1ee272ef29aa8270b0bc39d14832ff70e9b5e0205ce47ad506",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9711,
+    "lon": 23.7254,
+    "heading_deg": 77,
+    "shows": "west front",
+    "approximate": true
+  }
+}

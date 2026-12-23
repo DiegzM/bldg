@@ -1,0 +1,16 @@
+{
+  "id": "c-solarium",
+  "attribute": "roof.solarium",
+  "value": "eight-sided room on the south portico roof, about 8.6 x 6.4 m, top at 19.6 m",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_site",
+    "habs_south_east"
+  ],
+  "locator": "roof plan and elevation",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

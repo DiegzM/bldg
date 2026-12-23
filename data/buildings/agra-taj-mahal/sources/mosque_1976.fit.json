@@ -1,0 +1,275 @@
+{
+ "source": "mosque_1976",
+ "size_px": [
+  1280,
+  835
+ ],
+ "points": [
+  {
+   "px": [
+    643.0,
+    143.0
+   ],
+   "at": [
+    -128.354,
+    -11.093,
+    29.228
+   ],
+   "what": "mosque portal spire tip L"
+  },
+  {
+   "px": [
+    892.0,
+    167.0
+   ],
+   "at": [
+    -128.354,
+    11.093,
+    29.228
+   ],
+   "what": "mosque portal spire tip R"
+  },
+  {
+   "px": [
+    520.0,
+    180.0
+   ],
+   "at": [
+    -128.354,
+    -20.818,
+    26.124
+   ],
+   "what": "mosque outer spire tip L"
+  },
+  {
+   "px": [
+    991.0,
+    205.0
+   ],
+   "at": [
+    -128.354,
+    20.818,
+    26.124
+   ],
+   "what": "mosque outer spire tip R"
+  },
+  {
+   "px": [
+    650.0,
+    212.0
+   ],
+   "at": [
+    -128.354,
+    -11.093,
+    23.818
+   ],
+   "what": "mosque portal parapet L"
+  },
+  {
+   "px": [
+    890.0,
+    226.0
+   ],
+   "at": [
+    -128.354,
+    11.093,
+    23.818
+   ],
+   "what": "mosque portal parapet R"
+  },
+  {
+   "px": [
+    640.0,
+    251.0
+   ],
+   "at": [
+    -128.354,
+    -11.093,
+    20.567
+   ],
+   "what": "mosque flank parapet L"
+  },
+  {
+   "px": [
+    900.0,
+    264.0
+   ],
+   "at": [
+    -128.354,
+    11.093,
+    20.567
+   ],
+   "what": "mosque flank parapet R"
+  },
+  {
+   "px": [
+    777.0,
+    308.0
+   ],
+   "at": [
+    -128.354,
+    0.0,
+    15.985
+   ],
+   "what": "mosque arch apex"
+  },
+  {
+   "px": [
+    710.0,
+    500.0
+   ],
+   "at": [
+    -128.354,
+    -5.826,
+    0.8
+   ],
+   "what": "mosque arch foot L"
+  },
+  {
+   "px": [
+    845.0,
+    490.0
+   ],
+   "at": [
+    -128.354,
+    5.826,
+    0.8
+   ],
+   "what": "mosque arch foot R"
+  },
+  {
+   "px": [
+    587.0,
+    408.0
+   ],
+   "at": [
+    -128.354,
+    -15.863,
+    8.238
+   ],
+   "what": "mosque side arch apex L"
+  },
+  {
+   "px": [
+    947.0,
+    407.0
+   ],
+   "at": [
+    -128.354,
+    15.863,
+    8.238
+   ],
+   "what": "mosque side arch apex R"
+  },
+  {
+   "px": [
+    645.0,
+    503.0
+   ],
+   "at": [
+    -128.354,
+    -11.093,
+    0.8
+   ],
+   "what": "mosque portal foot L"
+  },
+  {
+   "px": [
+    897.0,
+    494.0
+   ],
+   "at": [
+    -128.354,
+    11.093,
+    0.8
+   ],
+   "what": "mosque portal foot R"
+  },
+  {
+   "px": [
+    522.0,
+    508.0
+   ],
+   "at": [
+    -128.354,
+    -20.818,
+    0.8
+   ],
+   "what": "mosque outer spire foot L"
+  },
+  {
+   "px": [
+    992.0,
+    494.0
+   ],
+   "at": [
+    -128.354,
+    20.818,
+    0.8
+   ],
+   "what": "mosque outer spire foot R"
+  },
+  {
+   "px": [
+    433.0,
+    137.0
+   ],
+   "at": [
+    -128.299,
+    -27.361,
+    29.316
+   ],
+   "what": "mosque front kiosk tip L"
+  },
+  {
+   "px": [
+    1047.0,
+    180.0
+   ],
+   "at": [
+    -128.299,
+    27.361,
+    29.316
+   ],
+   "what": "mosque front kiosk tip R"
+  },
+  {
+   "px": [
+    706.0,
+    70.0
+   ],
+   "at": [
+    -143.977,
+    0.0,
+    43.299
+   ],
+   "what": "mosque middle dome tip"
+  },
+  {
+   "px": [
+    544.0,
+    125.0
+   ],
+   "at": [
+    -143.977,
+    -16.57,
+    35.972
+   ],
+   "what": "mosque side dome tip L"
+  },
+  {
+   "px": [
+    857.0,
+    150.0
+   ],
+   "at": [
+    -143.977,
+    16.57,
+    35.972
+   ],
+   "what": "mosque side dome tip R"
+  }
+ ],
+ "eye": 7.2,
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Agra-20-Tadsch_Mahal-Moschee-1976-gje.jpg/1280px-Agra-20-Tadsch_Mahal-Moschee-1976-gje.jpg"
+}

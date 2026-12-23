@@ -1,0 +1,77 @@
+{
+  "id": "portico-arcade-s-1961",
+  "name": "Arcaded basement of the east portico",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      23.35,
+      -25.0
+    ],
+    "b": [
+      23.35,
+      -12.6
+    ],
+    "z0": 0,
+    "z1": 6.04,
+    "t": 1.0,
+    "openings": [
+      {
+        "at": 11.1,
+        "w": 1.75,
+        "sill": 0.02,
+        "head": 4.6,
+        "top": "round"
+      },
+      {
+        "at": 8.05,
+        "w": 1.75,
+        "sill": 0.02,
+        "head": 4.6,
+        "top": "round"
+      },
+      {
+        "at": 5.0,
+        "w": 1.75,
+        "sill": 0.02,
+        "head": 4.6,
+        "top": "round"
+      },
+      {
+        "at": 2.0,
+        "w": 1.75,
+        "sill": 0.02,
+        "head": 4.6,
+        "top": "round"
+      }
+    ],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      5.65,
+      0.38,
+      0.12
+    ],
+    "back": true
+  },
+  "position": [
+    9.9,
+    0,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-eastfront-1962",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "portico-arcade-s",
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

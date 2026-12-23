@@ -1,0 +1,24 @@
+{
+  "id": "spandrel_2015",
+  "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Agra_India_2025_03.jpg",
+  "title": "South portal from below",
+  "kind": "photo",
+  "note": "Inlay of the great spandrel, script band, net vault",
+  "date": "2015-12-19",
+  "date_basis": "date on the file page",
+  "author": "Philip Nalangan",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.17466,
+    "lon": 78.04212,
+    "heading_deg": 0,
+    "shows": "south portal, looking up",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "614689649eb7a35b1cc24a3398464b2fd0213c3bde060fab3e7e933b941a4267",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

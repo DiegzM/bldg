@@ -1,0 +1,16 @@
+{
+  "id": "c-flagpole",
+  "attribute": "flagpole.top_m",
+  "value": "32.5",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "habs_photo_n",
+    "habs_west_north"
+  ],
+  "locator": "drawing has a break line in the pole",
+  "method": "height measured in the photo with its fitted camera (bldg fit-camera, 1.3 px)",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,40 @@
+{
+  "id": "east-vault-3-glass",
+  "name": "Concourse east vault 3: glass",
+  "generator": "pnyc_glassbay",
+  "params": {
+    "spring": 9.6,
+    "rise": 15.7,
+    "part": "glass",
+    "rows": 20,
+    "shut": 4,
+    "purlin": 1,
+    "skip": 2,
+    "edges": "",
+    "width": 25.6,
+    "bay": 8.39,
+    "kind": "barrel",
+    "panes": 6,
+    "rib": 0.6,
+    "rib_deep": 0.9
+  },
+  "position": [
+    75.3,
+    91.3,
+    0.0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-glass",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-steel"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-steel"
+  },
+  "note": ""
+}

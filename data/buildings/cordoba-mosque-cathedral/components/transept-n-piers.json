@@ -1,0 +1,51 @@
+{
+  "id": "transept-n-piers",
+  "name": "Transept, north arm, piers and flyers",
+  "generator": "mqc_flyer",
+  "params": {
+    "at": [
+      {
+        "x0": 0,
+        "z0": 19.3,
+        "x1": 9.4,
+        "z1": 22.6,
+        "y": 0,
+        "foot": -0.5,
+        "pier": 2.4
+      },
+      {
+        "x0": 0,
+        "z0": 19.3,
+        "x1": 9.4,
+        "z1": 22.6,
+        "y": -13.8,
+        "foot": -0.5,
+        "pier": 2.4
+      }
+    ],
+    "w": 1.35,
+    "thick": 1.2,
+    "pinnacle": 0.7
+  },
+  "position": [
+    24.3,
+    -20.0,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

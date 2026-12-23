@@ -1,0 +1,74 @@
+{
+  "id": "palmas-front",
+  "name": "Gate of the Palms, front",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      4.4,
+      0.32
+    ],
+    "b": [
+      -4.4,
+      0.32
+    ],
+    "z0": -0.6,
+    "z1": 13.3,
+    "t": 0.3,
+    "openings": [
+      {
+        "at": 4.4,
+        "w": 4.6,
+        "sill": -0.5,
+        "head": 5.0,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 14
+      },
+      {
+        "at": 2.4,
+        "w": 1.1,
+        "sill": 9.6,
+        "head": 12.0,
+        "kind": "blind"
+      },
+      {
+        "at": 6.4,
+        "w": 1.1,
+        "sill": 9.6,
+        "head": 12.0,
+        "kind": "blind"
+      }
+    ],
+    "bands": [
+      {
+        "z": 7.0,
+        "h": 0.7,
+        "out": 0.35
+      },
+      {
+        "z": 12.6,
+        "h": 0.6,
+        "out": 0.3
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1533,
+  "valid_to": null,
+  "claims": [
+    "c-gates",
+    "c-palmas",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

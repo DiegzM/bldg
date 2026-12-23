@@ -1,0 +1,17 @@
+{
+  "id": "va_plan",
+  "url": "https://collections.vam.ac.uk/item/O430634/ground-plan-of-the-taj-drawing-unknown/",
+  "title": "V&A drawing: ground plan of the mausoleum",
+  "kind": "drawing",
+  "note": "Measured plan: tomb, screen, cenotaphs, plinth, minarets, stairs, edge of terrace and river",
+  "date": "1815/1824",
+  "date_basis": "museum catalog (about 1820)",
+  "author": "Delhi or Agra artist",
+  "publisher": "Victoria and Albert Museum",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "1f3de5fa7c3645a126070a3955aa06fa57911ffa5771e0cc3fa447ab9729a6f9",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

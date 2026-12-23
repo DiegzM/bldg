@@ -1,0 +1,92 @@
+{
+  "id": "concourse-east-wall",
+  "name": "Middle of the concourse's east wall",
+  "generator": "pnyc_wall",
+  "params": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      19.7,
+      0
+    ],
+    "z0": -14.5,
+    "z1": 21.0,
+    "t": 1.97,
+    "inside": "+#d6c29c",
+    "openings": [
+      {
+        "at": 9.85,
+        "w": 8.0,
+        "sill": 1.5,
+        "head": 13.3,
+        "top": "round",
+        "panes": [
+          3,
+          8
+        ]
+      },
+      {
+        "at": 6.25,
+        "w": 2.6,
+        "sill": -5.06,
+        "head": -2.5,
+        "top": "flat",
+        "panes": [
+          2,
+          2
+        ],
+        "door": "#5b4632"
+      },
+      {
+        "at": 9.85,
+        "w": 2.6,
+        "sill": -5.06,
+        "head": -2.5,
+        "top": "flat",
+        "panes": [
+          2,
+          2
+        ],
+        "door": "#5b4632"
+      },
+      {
+        "at": 13.45,
+        "w": 2.6,
+        "sill": -5.06,
+        "head": -2.5,
+        "top": "flat",
+        "panes": [
+          2,
+          2
+        ],
+        "door": "#5b4632"
+      }
+    ]
+  },
+  "position": [
+    78.95,
+    73.65,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-sub-waiting",
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-terraces",
+  "attribute": "terraces.finish",
+  "value": "red tile",
+  "level": "documented",
+  "valid_from": 1953,
+  "valid_to": null,
+  "sources": [
+    "commons_east_aerial_2016",
+    "commons_orbit_2024"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The tiles are seen in 2016; the first paving of 1956 is not known"
+}

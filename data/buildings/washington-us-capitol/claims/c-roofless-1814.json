@@ -1,0 +1,16 @@
+{
+  "id": "c-roofless-1814",
+  "attribute": "interior.roofless",
+  "value": "Both wings stood open to the sky after the fire until temporary board roofs went on",
+  "valid_from": 1814,
+  "valid_to": 1815,
+  "level": "documented",
+  "sources": [
+    "munger_1814",
+    "allen_03"
+  ],
+  "locator": "drawing; chapter 3, temporary roofs",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

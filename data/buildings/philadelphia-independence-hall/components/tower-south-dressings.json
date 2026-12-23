@@ -1,0 +1,65 @@
+{
+ "id": "tower-south-dressings",
+ "name": "Palladian window dressings",
+ "generator": "ihall_dress",
+ "params": {
+  "a": [
+   11.07,
+   -9.45
+  ],
+  "b": [
+   21.49,
+   -9.45
+  ],
+  "belts": [
+   [
+    0,
+    2.41,
+    5.45,
+    0.3,
+    0.03
+   ],
+   [
+    0,
+    2.41,
+    7.74,
+    0.25,
+    0.03
+   ],
+   [
+    8.01,
+    10.42,
+    5.45,
+    0.3,
+    0.03
+   ],
+   [
+    8.01,
+    10.42,
+    7.74,
+    0.25,
+    0.03
+   ]
+  ],
+  "stone": "wall"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "finish-walls",
+  "c-color-brick"
+ ],
+ "finish": {
+  "claim": "finish-walls"
+ },
+ "color": {
+  "claim": "c-color-brick"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-street",
+  "attribute": "ground.street",
+  "value": "level street and square round the building at 34.8 to 35.0 m above sea level",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dgm_2025",
+    "bdom_2026"
+  ],
+  "locator": null,
+  "method": "The survey also holds today's ramp and paving; round the building the ground is laid at the street level so that the model's own ramp and stairs stand on it. Old pictures show the same flat ground.",
+  "derived_from": [],
+  "note": ""
+}

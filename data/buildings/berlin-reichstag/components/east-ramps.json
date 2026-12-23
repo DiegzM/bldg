@@ -1,0 +1,76 @@
+{
+ "id": "east-ramps",
+ "name": "Carriage ramps to the portico",
+ "generator": "brt_slopes",
+ "params": {
+  "items": [
+   [
+    [
+     14.9,
+     43.2,
+     0.9
+    ],
+    [
+     14.9,
+     47.2,
+     0.9
+    ],
+    [
+     26.5,
+     47.2,
+     0.03
+    ],
+    [
+     26.5,
+     43.45,
+     0.03
+    ]
+   ],
+   [
+    [
+     -14.9,
+     47.2,
+     0.9
+    ],
+    [
+     -14.9,
+     43.2,
+     0.9
+    ],
+    [
+     -26.5,
+     43.45,
+     0.03
+    ],
+    [
+     -26.5,
+     47.2,
+     0.03
+    ]
+   ]
+  ],
+  "foot": -1.6
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-steps",
+  "c-opened-1894",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

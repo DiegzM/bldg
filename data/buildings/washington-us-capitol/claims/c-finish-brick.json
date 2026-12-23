@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-brick",
+  "attribute": "finish.brick",
+  "value": "brick",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_01",
+    "munger_1814"
+  ],
+  "locator": null,
+  "method": "Brick walls.",
+  "derived_from": [],
+  "note": ""
+}

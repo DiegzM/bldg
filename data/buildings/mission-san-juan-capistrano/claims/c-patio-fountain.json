@@ -1,0 +1,16 @@
+{
+  "id": "c-patio-fountain",
+  "attribute": "patio_fountain",
+  "value": "A large eight-sided fountain stands in the middle of the patio.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "air_2026",
+    "habs_1h_2"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "The year is guessed as 1925. The carved stem is simplified."
+}

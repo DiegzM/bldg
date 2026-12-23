@@ -1,0 +1,15 @@
+{
+  "id": "bsv_singers",
+  "url": "https://www.neuschwanstein.de/englisch/palace/saenger.htm",
+  "title": "Bavarian Palace Administration: Singers' Hall",
+  "kind": "text",
+  "note": "Fourth floor of the east section; stage on the short west side, gallery on the north side; painting subjects.",
+  "author": "Bayerische Schlösserverwaltung",
+  "publisher": "neuschwanstein.de",
+  "status": "ok",
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "4c21bb004c22fd3b15d40c75e276d4ee289cd4c60c12ee4e938d9f01a0f02353",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

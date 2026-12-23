@@ -1,0 +1,63 @@
+{
+  "id": "foundation-west",
+  "name": "Foundation under the west part of the center",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -45.95,
+        -15.45
+      ],
+      [
+        -41.15,
+        -15.45
+      ],
+      [
+        -41.15,
+        -25.85
+      ],
+      [
+        -18.72,
+        -25.85
+      ],
+      [
+        -18.72,
+        25.85
+      ],
+      [
+        -41.15,
+        25.85
+      ],
+      [
+        -41.15,
+        15.45
+      ],
+      [
+        -45.95,
+        15.45
+      ]
+    ],
+    "z0": -6,
+    "z1": 0.012,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-foundations",
+    "c-west-front",
+    "c-center-1826",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

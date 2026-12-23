@@ -1,0 +1,58 @@
+{
+  "id": "gate-san-miguel",
+  "name": "Gate of San Miguel",
+  "generator": "mqc_gate",
+  "params": {
+    "w": 8.65,
+    "door": {
+      "w": 1.75,
+      "h": 2.9
+    },
+    "z0": 0.0,
+    "arch": {
+      "spring": 2.95,
+      "r": 1.05,
+      "ring": 0.9,
+      "n": 21,
+      "drop": 22,
+      "up": 0.687
+    },
+    "alfiz": 0.5,
+    "side": {
+      "at": 3.55,
+      "w": 0.7,
+      "sill": 3.8,
+      "head": 5.5
+    },
+    "red": "#8c5142",
+    "cream": "#bfa580",
+    "panel": "+#96604a",
+    "carve": "+#a8895f",
+    "eave": {
+      "z": 8.6,
+      "h": 0.4,
+      "out": 0.28
+    }
+  },
+  "position": [
+    -38.2,
+    -61.6,
+    0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 833,
+  "valid_to": 1500,
+  "claims": [
+    "c-years-2",
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone",
+    "c-color-red"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

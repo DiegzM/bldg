@@ -1,0 +1,17 @@
+{
+  "id": "c-minaret-west",
+  "attribute": "minarets.west pair",
+  "value": "two thick stone minarets by Sinan, 1576-77; tip 72 m above the floor",
+  "valid_from": 1577,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "commons_w_2009",
+    "commons_sw_2016"
+  ],
+  "locator": "Minarets",
+  "method": "solved from four photos together, about 0.6 m; the survey section draws the tip at 74.5 m",
+  "derived_from": [],
+  "note": "The finials may have changed since the survey."
+}

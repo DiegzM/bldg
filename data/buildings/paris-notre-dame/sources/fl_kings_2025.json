@@ -1,0 +1,24 @@
+{
+  "id": "fl_kings_2025",
+  "url": "https://www.flickr.com/photos/mtngoat/54461578954/",
+  "title": "Photo 2025: doors, kings and rose",
+  "kind": "photo",
+  "note": "Lower half of the front, close up.",
+  "archive_url": null,
+  "sha256": "0fe6b0fb0e14e400b99f581542d2bf8324c0d50d93b290e959a65f465c6317e8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "heading_deg": 115,
+    "shows": "lower west front",
+    "approximate": true
+  },
+  "date": "2025-03-15",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

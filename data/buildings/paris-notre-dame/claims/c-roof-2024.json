@@ -1,0 +1,17 @@
+{
+  "id": "c-roof-2024",
+  "attribute": "roof.rebuilt",
+  "value": "frames up by early 2024, spire topped on 16 December 2023, lead roofs back for the opening of December 2024",
+  "level": "documented",
+  "valid_from": 2024,
+  "valid_to": null,
+  "sources": [
+    "ffb_forest",
+    "fr_fleche",
+    "culture_steps"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-flat",
+  "attribute": "finish.modern",
+  "value": "concrete",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "chamber_2018"
+  ],
+  "locator": null,
+  "method": "Exposed smooth concrete in the 1999 parts.",
+  "derived_from": [],
+  "note": ""
+}

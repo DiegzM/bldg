@@ -1,0 +1,74 @@
+{
+  "id": "roof-side-middle-north",
+  "name": "Flat roof over the drive, north",
+  "generator": "pnyc_floor",
+  "params": {
+    "outline": [
+      [
+        97.02,
+        126.7
+      ],
+      [
+        102.7,
+        126.7
+      ],
+      [
+        102.7,
+        129.5
+      ],
+      [
+        128.3,
+        129.5
+      ],
+      [
+        128.3,
+        126.7
+      ],
+      [
+        148.98,
+        126.7
+      ],
+      [
+        148.98,
+        111.6
+      ],
+      [
+        133.45,
+        111.6
+      ],
+      [
+        133.45,
+        113.32
+      ],
+      [
+        97.02,
+        113.32
+      ]
+    ],
+    "z": 14.12,
+    "thick": 0.25
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-flat",
+    "c-color-flat"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-flat"
+  },
+  "color": {
+    "claim": "c-color-flat"
+  },
+  "note": ""
+}

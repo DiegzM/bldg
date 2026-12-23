@@ -1,0 +1,16 @@
+{
+  "id": "c-recesses",
+  "attribute": "rotunda.recesses",
+  "value": "eight recesses, 45 degrees apart from the door: straight-backed on the diagonals (back at 25.9 from the center), half round to east and west; openings 8.5 wide, each with two columns 3.7 apart on a circle of 22.27",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "fpir_plan"
+  ],
+  "locator": "circle of 44.54 m through the column centers; openings between rays 22.5 degrees apart",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

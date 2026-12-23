@@ -1,0 +1,57 @@
+{
+  "id": "wall_east_church",
+  "name": "East wall opened to the apse",
+  "generator": "parth_wall",
+  "params": {
+    "a": [
+      58.88,
+      5.86
+    ],
+    "b": [
+      58.88,
+      25.03
+    ],
+    "z0": 2.583,
+    "z1": 14.72,
+    "thickness": 2.07,
+    "plinth": [
+      1.2,
+      0.03
+    ],
+    "openings": [
+      {
+        "at": [
+          6.3345,
+          12.8345
+        ],
+        "z": [
+          2.583,
+          11.95
+        ],
+        "arch": true
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 590,
+  "valid_to": 1687,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-cella-plan",
+    "c-apse",
+    "c-church",
+    "c-explosion",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "wall_east"
+}

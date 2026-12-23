@@ -1,0 +1,24 @@
+{
+  "id": "beato_fountains",
+  "url": "https://commons.wikimedia.org/wiki/File:Felice_Beato_(British,_born_Italy_-_The_Taj_Mahal_with_the_Fountains_-_Google_Art_Project.jpg",
+  "title": "Beato: the tomb with the fountains",
+  "kind": "photo",
+  "note": "Central tank, raised marble platform, tall trees before the garden was cleared",
+  "date": "1858/1862",
+  "date_basis": "Beato worked in India 1858 to 1860; the file page gives the print",
+  "author": "Felice Beato",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1722,
+    "lon": 78.0421,
+    "heading_deg": 0,
+    "shows": "tank and south face",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "4527c008e09ca378d0ef4f53f0d347113cb3eb650b87a6fbad90a972a262a474",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,344 @@
+{
+ "id": "mosque-end-s",
+ "name": "Mosque, south end",
+ "generator": "tajm_front",
+ "params": {
+  "strips": [
+   {
+    "y": -27.2,
+    "u0": -9.85,
+    "u1": 9.85,
+    "z0": -1.0,
+    "z1": 20.6,
+    "arches": [
+     {
+      "at": -5.6,
+      "w": 3.4,
+      "sill": 1.0,
+      "spring": 6.2,
+      "apex": 8.0,
+      "depth": 0.2,
+      "tone": "wall",
+      "vault": "wall",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.12,
+       0.4,
+       0.05,
+       8
+      ],
+      "edge": 0.07,
+      "rows": [
+       [
+        1.4,
+        3.6,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ],
+       [
+        3.9,
+        6.1,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ]
+      ]
+     },
+     {
+      "at": -5.6,
+      "w": 3.4,
+      "sill": 10.6,
+      "spring": 15.8,
+      "apex": 17.6,
+      "depth": 0.2,
+      "tone": "wall",
+      "vault": "wall",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.12,
+       0.4,
+       0.05,
+       8
+      ],
+      "edge": 0.07,
+      "rows": [
+       [
+        11.0,
+        13.2,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ],
+       [
+        13.5,
+        15.7,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ]
+      ]
+     },
+     {
+      "at": 0.0,
+      "w": 3.4,
+      "sill": 1.0,
+      "spring": 6.2,
+      "apex": 8.0,
+      "depth": 0.2,
+      "tone": "wall",
+      "vault": "wall",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.12,
+       0.4,
+       0.05,
+       8
+      ],
+      "edge": 0.07,
+      "rows": [
+       [
+        1.4,
+        3.6,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ],
+       [
+        3.9,
+        6.1,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ]
+      ]
+     },
+     {
+      "at": 0.0,
+      "w": 3.4,
+      "sill": 10.6,
+      "spring": 15.8,
+      "apex": 17.6,
+      "depth": 0.2,
+      "tone": "wall",
+      "vault": "wall",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.12,
+       0.4,
+       0.05,
+       8
+      ],
+      "edge": 0.07,
+      "rows": [
+       [
+        11.0,
+        13.2,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ],
+       [
+        13.5,
+        15.7,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ]
+      ]
+     },
+     {
+      "at": 5.6,
+      "w": 3.4,
+      "sill": 1.0,
+      "spring": 6.2,
+      "apex": 8.0,
+      "depth": 1.6,
+      "tone": "+#744b3d",
+      "vault": "+#744b3d",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.12,
+       0.4,
+       0.05,
+       8
+      ],
+      "edge": 0.07
+     },
+     {
+      "at": 5.6,
+      "w": 3.4,
+      "sill": 10.6,
+      "spring": 15.8,
+      "apex": 17.6,
+      "depth": 0.2,
+      "tone": "wall",
+      "vault": "wall",
+      "flat": true,
+      "m": 3,
+      "n": 8,
+      "band": 0.18,
+      "proud": 0.05,
+      "band_tone": "+#e0d8d2",
+      "panel": [
+       0.35,
+       0.6
+      ],
+      "scroll": [
+       0.12,
+       0.4,
+       0.05,
+       8
+      ],
+      "edge": 0.07,
+      "rows": [
+       [
+        11.0,
+        13.2,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ],
+       [
+        13.5,
+        15.7,
+        1,
+        0,
+        0,
+        "+#e0d8d2"
+       ]
+      ]
+     }
+    ],
+    "frames": [
+     [
+      -8.6,
+      0.5,
+      8.6,
+      9.5,
+      0.12,
+      0.05,
+      1
+     ],
+     [
+      -8.6,
+      10.1,
+      8.6,
+      18.900000000000002,
+      0.12,
+      0.05,
+      1
+     ]
+    ],
+    "frame_tone": "+#e0d8d2",
+    "crests": [
+     [
+      -9.75,
+      9.75,
+      19.650000000000002,
+      20.35,
+      0.7,
+      "crest"
+     ]
+    ],
+    "moldings": [
+     [
+      19.25,
+      19.55,
+      0.14
+     ]
+    ]
+   }
+  ],
+  "tones": {
+   "band": "#e0d8d2",
+   "ink": "#e0d8d2",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#3a3a38",
+   "ground": "+#e0d8d2",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#e0d8d2",
+   "dark": "#1d1512",
+   "bars": "#966753",
+   "net": "+#a5695a",
+   "rim": "#e0d8d2",
+   "line": "#e0d8d2"
+  }
+ },
+ "position": [
+  -138.8,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-mosque",
+  "c-mosque",
+  "c-arch-shape",
+  "c-fin-sandstone",
+  "c-col-sandstone"
+ ],
+ "finish": {
+  "claim": "c-fin-sandstone"
+ },
+ "color": {
+  "claim": "c-col-sandstone"
+ }
+}

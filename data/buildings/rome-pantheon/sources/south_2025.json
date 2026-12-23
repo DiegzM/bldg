@@ -1,0 +1,25 @@
+{
+  "id": "south_2025",
+  "url": "https://commons.wikimedia.org/wiki/File:L06_987_Pantheon,_S%C3%BCdwand,_Via_della_Palombella.jpg",
+  "title": "South wall in the Via della Palombella, 2025",
+  "kind": "photo",
+  "note": "Back wall looking west: large round niche, square and round-headed niches, a carved frieze and cornice put back over it, column stumps.",
+  "date": "2025-10-25",
+  "date_basis": "date on the page",
+  "author": "Falk2",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4ec91da6328bdc4654427a494963c373dc265233a5d381447a85fe62479d71ce",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89822,
+    "lon": 12.47705,
+    "heading_deg": 275,
+    "shows": "back wall from the east",
+    "approximate": true
+  }
+}

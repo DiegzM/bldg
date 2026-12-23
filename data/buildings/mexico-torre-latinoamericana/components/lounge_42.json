@@ -1,0 +1,45 @@
+{
+  "id": "lounge_42",
+  "name": "Bar on floor 42",
+  "generator": "ring_room",
+  "params": {
+    "items": [
+      [
+        "bar",
+        14.8,
+        15.9,
+        19.5,
+        16.5,
+        132.57
+      ],
+      [
+        "table",
+        13.6,
+        20.0,
+        132.57
+      ],
+      [
+        "table",
+        17.1,
+        20.0,
+        132.57
+      ],
+      [
+        "table",
+        20.8,
+        20.0,
+        132.57
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2006,
+  "valid_to": null,
+  "claims": [
+    "c-floors-42-43"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "tower-pediments",
+  "name": "Bell tower, pediments over the clock storey",
+  "generator": "mqc_gable_roof",
+  "params": {
+    "width": 3.6,
+    "length": 5.9,
+    "rise": 1.0,
+    "eave": 0.0,
+    "z": 46.04,
+    "edge": 0,
+    "ridge": 0.05,
+    "gable": "+#bfa673"
+  },
+  "position": [
+    -8.6,
+    53.4,
+    0
+  ],
+  "valid_from": 1617,
+  "valid_to": null,
+  "claims": [
+    "c-tower",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

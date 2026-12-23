@@ -1,0 +1,44 @@
+{
+  "id": "outside_2026_01",
+  "url": "https://commons.wikimedia.org/wiki/File:202612_Exterior_of_the_Colosseum_01.jpg",
+  "title": "Colosseum in September 2026: outer wall from the west",
+  "kind": "photo",
+  "note": "Three orders and top storey; six white statues behind the arches of the second storey.",
+  "date": "2026-09-05",
+  "date_basis": "camera date on the page",
+  "author": "Jonashtand",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "452fc24b81327625e8ceef67e7640869efa391cf5a884c7b620223047171577e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8914,
+    "lon": 12.4908,
+    "heading_deg": 150,
+    "shows": "outer wall from the west",
+    "approximate": true,
+    "model": {
+      "at": [
+        -144.157,
+        78.214,
+        0.3
+      ],
+      "look": [
+        -79.218,
+        44.504,
+        22.398
+      ],
+      "fov": 39.645,
+      "size_px": [
+        1280,
+        853
+      ],
+      "residual_px": 3.0,
+      "quality": "rough"
+    }
+  }
+}

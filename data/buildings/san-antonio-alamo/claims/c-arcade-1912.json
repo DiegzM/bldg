@@ -1,0 +1,15 @@
+{
+  "id": "c-arcade-1912",
+  "attribute": "long_barrack.arcade",
+  "value": "courtyard arcade rebuilt on the old foundation",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record"
+  ],
+  "locator": "page 12",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

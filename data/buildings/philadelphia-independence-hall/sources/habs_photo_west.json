@@ -1,0 +1,48 @@
+{
+  "id": "habs_photo_west",
+  "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0900/pa0939/color/368273cv.jpg",
+  "title": "HABS color photo: west elevation",
+  "kind": "photo",
+  "note": "the west wall clock: dark dial with gold numerals, white hood with scroll brackets and pediment, pale stone shaft; seen through a window of Congress Hall",
+  "date": "1973/1989",
+  "date_basis": "after the wall clock came back in 1973; the survey photographer worked until its 1990 drawings",
+  "author": "Jack E. Boucher",
+  "publisher": "Historic American Buildings Survey, Library of Congress",
+  "archive_url": null,
+  "sha256": "2d3c429daec89320de27f90e3afeca21822969ebc4cf4e1a79a4a0270e9e3b76",
+  "content_type": "image/jpeg",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9488,
+    "lon": -75.1509,
+    "heading_deg": 90,
+    "shows": "west wall and tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -32.587,
+        0.009,
+        8.764
+      ],
+      "look": [
+        7.819,
+        -0.216,
+        8.764
+      ],
+      "fov": 71.913,
+      "shift": [
+        0.0,
+        0.1476
+      ],
+      "size_px": [
+        740,
+        1024
+      ],
+      "residual_px": 3.4,
+      "quality": "good"
+    }
+  }
+}

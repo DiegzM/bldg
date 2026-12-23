@@ -4,6 +4,7 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { cutGlb } from "./glb.js";
+import { loadLandscape } from "./landscape.js";
 
 // Auto-rotate runs by default and a click or drag STOPS it. Set to false to make a click start it instead.
 const CLICK_STOPS_ROTATION = true;
@@ -86,11 +87,22 @@ async function open(id) {
   const at = building.location; // where the model's origin is on Earth; the link lets anyone check the pin on a map
   if (at) {
     $("address").append(el("br"), el("a", { href: `https://www.openstreetmap.org/?mlat=${at.lat}&mlon=${at.lon}#map=20/${at.lat}/${at.lon}`, target: "_blank", rel: "noopener",
-      title: `The model's origin: ${at.origin}. Accurate to about ${at.accuracy_m} m; the model's +Y axis points ${at.bearing_deg} degrees clockwise from north.` }, `${at.lat}, ${at.lon}`));
+      title: `The model's origin: ${at.origin}. Accurate to about ${at.accuracy_m} m; the model's +Y axis points ${at.bearing_deg} degrees clockwise from north.` }, `${at.lat}, ${at.lon}`),
+      ...(at.elevation ? [el("span", { title: `The model's height 0 above sea level, ${at.elevation.level}, to about ${at.elevation.accuracy_m} m. ${at.elevation.datum}` }, `, ${at.elevation.height_m} m above sea level`)] : []));
   }
   const data = { building, parts, sources, claims: new Map(claims.map((c) => [c.id, c])), sourceById: new Map(sources.map((s) => [s.id, s])) };
 
-  const scene = createScene(gltf.scene, building);
+  // The real ground, when the data says how high the building stands (docs/viewer-spec.md, "Landscape"). It comes in behind
+  // the building when it is ready; without it, or with ?land=0 (photo overlays), the building stands on the plain floor.
+  const asked = new URLSearchParams(location.search), wantLand = Boolean(at?.elevation) && asked.get("land") !== "0";
+  const scene = createScene(gltf.scene, building, wantLand);
+  if (wantLand) {
+    scene.addLandscape(`${OUT}/${id}/landscape.glb`, asked.has("cover")).then((land) => {
+      $("land-row").hidden = !land;
+      document.body.classList.toggle("land", Boolean(land)); // text over daylight: style.css darkens behind it
+      if (land) $("about").append(el("p", { className: "credit" }, "Ground: ", ...land.info.credits.flatMap((c, i) => [i ? ", " : "", el("a", { href: c.url, target: "_blank", rel: "noopener", textContent: c.name })]), ". Its color is not evidence."));
+    });
+  }
   $("timeline").hidden = $("panel").hidden = false;
   const panel = createPanel(data, (part, row) => select(part, row));
   panel.onDownload = (ids) => download(glb, building, ids, year, parts);
@@ -159,7 +171,7 @@ function download(glb, building, ids, year, parts) {
 
 /* ---------- 3D ---------- */
 
-function createScene(model, { orientation, seen_from, interior }) {
+function createScene(model, { orientation, seen_from, interior }, wantLand) {
   const canvas = $("scene");
   // An ordinary depth buffer: faces that would flicker are kept out of the model by `bldg check --overlaps` at build
   // time, and the near and far planes are fitted to each view (clip below), which keeps the depth precise.
@@ -210,7 +222,9 @@ function createScene(model, { orientation, seen_from, interior }) {
   const size = box.getSize(new THREE.Vector3()), center = box.getCenter(new THREE.Vector3());
   model.position.set(-center.x, 0, -center.z);
   const reach = Math.hypot(size.x, size.z), radius = (Math.max(size.x, size.z) * FLOOR_SCALE) / 2;
-  addFloor(scene, radius, model, box.min.y);
+  let floor = null, land = null, cutStale = true; // land: the real ground around it (landscape.js), or null
+  const showFloor = () => { floor ??= addFloor(scene, radius, model, box.min.y); floor.visible = !land?.group.visible; };
+  if (!wantLand) showFloor();
 
   const sky = new THREE.HemisphereLight(0xdfe8f5, 0x5e5247, 0.7); // cool sky above, warm ground bounce below
   scene.add(sky);
@@ -240,13 +254,14 @@ function createScene(model, { orientation, seen_from, interior }) {
   controls.minPolarAngle = 0.15;
   controls.maxPolarAngle = Math.PI / 2 - 0.04; // stay above the floor
   controls.minDistance = reach * 0.6;
-  controls.maxDistance = reach * 4;
+  const farthest = wantLand ? Math.min(1200, reach * 8) : reach * 4; // the ground near the building reaches 1.6 km
+  controls.maxDistance = farthest;
   controls.target.set(0, size.y * 0.42, 0);
   // The depth range: the near plane as far out as the view allows (close up when you walk, further out when you orbit),
   // the far plane just past what can be seen from there (the floor's edge from the furthest the orbit may go).
   const clip = (near, far = reach * 10 + radius * 2) => {
     camera.near = near;
-    camera.far = far;
+    camera.far = land ? Math.max(far, 5000) : far; // beyond that the landscape has its own depth range
     camera.updateProjectionMatrix();
     invalidate();
   };
@@ -254,7 +269,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   // resized, and the shadow map is redrawn only when what casts shadows changed.
   let dirty = true;
   const invalidate = () => { dirty = true; };
-  const reshadow = () => { renderer.shadowMap.needsUpdate = true; dirty = true; };
+  const reshadow = () => { renderer.shadowMap.needsUpdate = cutStale = dirty = true; }; // the ground is cut by the same parts that cast shadows
   clip(Math.max(0.2, reach * 0.02));
 
   let inset = { x: 0, y: 0 }, insetTarget = { x: 0, y: 0 };
@@ -263,7 +278,7 @@ function createScene(model, { orientation, seen_from, interior }) {
     if (api.fixed) return; // a camera put exactly for a photo stays where it is
     const free = (width - insetTarget.x) / Math.max(1, height - insetTarget.y);
     const distance = (reach * 0.56 + Math.max(0, size.y - reach * 0.3) * 0.35) / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) / Math.min(1, free * 0.8);
-    controls.maxDistance = Math.max(reach * 4, distance * 1.5);
+    controls.maxDistance = Math.max(farthest, distance * 1.5);
     camera.position.copy(corner(0.9, 0.62, 0.42)).normalize().multiplyScalar(distance).add(controls.target);
     controls.update();
   }
@@ -289,6 +304,11 @@ function createScene(model, { orientation, seen_from, interior }) {
   // the first time it is asked for, so low and medium never download it.
   let post = null; // { composer, ao } while high is on
   const draw = () => {
+    if (land?.group.visible) {
+      if (cutStale) land.cut(model, api.clipping);
+      cutStale = false;
+      land.aim();
+    }
     if (!post) return renderer.render(scene, camera);
     post.ao.normalMaterial.clippingPlanes = api.clipping; // the cutaway: occlusion only from what is drawn
     post.composer.render();
@@ -305,6 +325,7 @@ function createScene(model, { orientation, seen_from, interior }) {
     const q = QUALITY[name] ?? QUALITY.high;
     api.quality = QUALITY[name] ? name : "high";
     setShadow(q.shadow, q.radius);
+    land?.detail(api.quality === "low" ? 2 : 1);
     scene.environment = envs[q.env];
     api.light();
     if (!q.ao && post) {
@@ -314,7 +335,7 @@ function createScene(model, { orientation, seen_from, interior }) {
     fit();
     reshadow();
     if (q.ao && !post) {
-      const made = await highPass(renderer, scene, camera, width, height);
+      const made = await highPass(renderer, scene, camera, width, height, () => land);
       if (api.quality === "high" && made && !post) {
         post = made;
         fit(); // the window may have changed size while it loaded
@@ -342,7 +363,7 @@ function createScene(model, { orientation, seen_from, interior }) {
   addEventListener("pointercancel", () => { held = false; down = null; });
 
   const api = {
-    onPick: () => {}, controls, spin, resetView, clip, showEvidence: true, fadeGuessed: false, showSite: true, selected: null, year: null, view: "outside",
+    onPick: () => {}, controls, spin, resetView, clip, showEvidence: true, fadeGuessed: false, showSite: true, selected: null, year: null, view: "outside", withLand: wantLand,
     quality: "low", clipping: null, invalidate, reshadow,
     setQuality: (name) => setQuality(name),
     light(inside = api.view === "inside") { // the sky and environment light for this quality, less of it indoors
@@ -353,7 +374,32 @@ function createScene(model, { orientation, seen_from, interior }) {
     },
     setInset(x, y) { insetTarget = { x, y }; },
     select(partId) { api.selected = partId; invalidate(); },
-    showYear(year) { api.year = year; api.refresh(); },
+    showYear(year) { api.year = year; land?.showYear(year); api.refresh(); },
+    /** The lowest an eye may be at a point of the scene: a person's height over the ground, or over the plain floor. */
+    eyeLevel: (x, z) => (land?.group.visible ? land.heightAt(x, z) : 0) + 1.7,
+    async addLandscape(url, still) {
+      try {
+        const made = await loadLandscape(url, { renderer, scene, camera, origin: model.position, reach, box: box.clone().translate(model.position), sun: key.position.clone().sub(key.target.position), invalidate, still: still || reducedMotion });
+        if (made) {
+          land = made;
+          land.detail(api.quality === "low" ? 2 : 1);
+          if (api.year != null) land.showYear(api.year);
+          clip(camera.near, camera.far);
+          cutStale = true;
+        }
+      } catch (error) {
+        console.warn("bldg: no landscape here, showing the plain floor:", error);
+      }
+      if (!land) showFloor();
+      if (window.bldg) window.bldg.settled = true; // what bldg shot waits for
+      return land;
+    },
+    showLand(on) {
+      if (!land) return;
+      land.show(on);
+      showFloor();
+      reshadow();
+    },
     refresh() {
       for (const item of items.values()) {
         const shown = alive(item.data, api.year) && (item.data.feature === "building" || api.showSite);
@@ -366,7 +412,15 @@ function createScene(model, { orientation, seen_from, interior }) {
         const gap = insetTarget[k] - inset[k];
         inset[k] = Math.abs(gap) < 0.5 ? insetTarget[k] : inset[k] + gap * Math.min(1, dt * 7);
       }
-      if (mover.active) mover.tick(dt); else if (!api.fixed) controls.update(dt);
+      if (mover.active) mover.tick(dt); else if (!api.fixed) {
+        controls.update(dt);
+        const lowest = api.eyeLevel(camera.position.x, camera.position.z);
+        if (land && camera.position.y < lowest) { // a hill in the way: go over it
+          camera.position.y = lowest;
+          camera.lookAt(controls.target);
+        }
+      }
+      land?.tick(dt);
       if (moved()) dirty = true;
       const step = reducedMotion ? 1 : (dt * 1000) / FADE_MS;
       for (const [partId, item] of items) {
@@ -431,7 +485,7 @@ function createScene(model, { orientation, seen_from, interior }) {
     camera.position.copy(eye);
     camera.lookAt(target);
   };
-  if (/[?&](debug|cover)\b/.test(location.search)) window.bldg = { api, items, camera, scene, size, renderer, post: () => post, frames: () => renderer.info.render.frame }; // for tests and the console
+  if (/[?&](debug|cover)\b/.test(location.search)) window.bldg = { api, items, land: () => land, settled: !wantLand,  camera, scene, size, renderer, post: () => post, frames: () => renderer.info.render.frame }; // for tests and the console
   return api;
 }
 
@@ -570,13 +624,13 @@ function createViews({ interior, model, box, size, reach, scene, sky, camera, co
   });
 
   // Outside you can go as far as the edge of the dark and as high as you need to look down on the roof.
-  const range = reach * 1.6, ceiling = Math.max(size.y * 1.4, reach * 0.9);
+  const range = Math.max(reach * 1.6, api.withLand ? Math.min(1000, reach * 5) : 0), ceiling = Math.max(size.y * 1.4, reach * 0.9) * (api.withLand ? 2 : 1);
   const outdoors = {
     slowest: 1, usual: Math.max(2, reach * 0.12), fastest: Math.max(6, reach * 0.5), level: false,
     keep(eye) {
       const far = Math.hypot(eye.x, eye.z) / range;
       if (far > 1) { eye.x /= far; eye.z /= far; }
-      eye.y = clamp(eye.y, 1.7, ceiling);
+      eye.y = clamp(eye.y, api.eyeLevel(eye.x, eye.z), ceiling);
     },
   };
   const indoors = interior && {
@@ -663,7 +717,7 @@ function skyDome() {
  * (three's GTAOPass, denoised), then tone mapping and colour (OutputPass). Returns null, and the page stays on the
  * medium look, if a part fails to load or cannot be fitted.
  */
-async function highPass(renderer, scene, camera, width, height) {
+async function highPass(renderer, scene, camera, width, height, getLand) {
   try {
     const base = "three/addons/postprocessing/";
     const [{ EffectComposer }, { RenderPass }, { GTAOPass }, { OutputPass }] = await Promise.all(
@@ -677,10 +731,27 @@ async function highPass(renderer, scene, camera, width, height) {
     const ao = new GTAOPass(scene, camera, width * ratio, height * ratio);
     // Meters: a reach of nearly two metres darkens the inside of corners, under cornices and along the foot of the walls.
     ao.updateGtaoMaterial({ radius: 1.8, distanceExponent: 1.6, thickness: 3, scale: 1.9, samples: 16, distanceFallOff: 1, screenSpaceRadius: false });
+    // Far off, where that reach is only a few pixels, the pass would gray flat ground evenly and stop short at the far grids: it fades out.
+    ao.gtaoMaterial.fragmentShader = ao.gtaoMaterial.fragmentShader.replace("ao = pow(ao, scale);",
+      "ao = mix(1.0, pow(ao, scale), smoothstep(3.0, 14.0, radius * cameraProjectionMatrix[1][1] * resolution.y * 0.5 / max(-viewPos.z, 0.1)));");
     ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
     ao.blendIntensity = 1;
     ao.normalMaterial.side = THREE.DoubleSide; // as the model's materials are: a cut must show the same faces to the AO as to the eye
     composer.addPass(ao);
+    const plain = ao._renderOverride.bind(ao); // the ground takes part in the occlusion with the building's cut in it
+    ao._renderOverride = (gl, material, buffer, ...rest) => {
+      const land = getLand()?.group.visible ? getLand() : null;
+      const own = land ? land.parts.filter((o) => o.visible) : [];
+      for (const o of own) o.visible = false;
+      plain(gl, material, buffer, ...rest);
+      for (const o of own) o.visible = true;
+      if (!land) return;
+      const auto = gl.autoClear;
+      gl.autoClear = false;
+      gl.setRenderTarget(buffer);
+      gl.render(land.normals, camera);
+      gl.autoClear = auto;
+    };
     composer.addPass(new OutputPass());
     const dispose = composer.dispose.bind(composer);
     composer.dispose = () => { ao.dispose(); dispose(); };
@@ -719,18 +790,21 @@ function addFloor(scene, radius, model, lowest) {
   disc.position.y = -0.04;
   shadow.position.y = -0.02;
   shadow.receiveShadow = true;
-  scene.add(disc, shadow);
-  if (lowest > -0.3) return; // nothing below the street
+  const floor = new THREE.Group();
+  floor.add(disc, shadow);
+  scene.add(floor);
+  if (lowest > -0.3) return floor; // nothing below the street
   const hole = buriedMask(model, radius);
   for (const mesh of [disc, shadow]) {
     const foot = mesh.clone(); // keeps the uncut material
     foot.position.y += lowest;
-    scene.add(foot);
+    floor.add(foot);
   }
   disc.material = disc.material.clone();
   disc.material.alphaMap = hole;
   disc.material.alphaTest = 0.5;
   shadow.material = holedShadow(shadow.material, hole);
+  return floor;
 }
 
 /** A shadow material that skips the opening (three's ShadowMaterial takes no alpha map). */
@@ -783,7 +857,7 @@ function createTimeline(parts, history, onYear) {
   const years = [...new Set([...events.keys(), ...told.keys()])].sort((a, b) => a - b);
   const min = years[0] - 8, gone = parts.every((p) => p.valid_to != null);
   const max = gone ? Math.min(years.at(-1), THIS_YEAR) : THIS_YEAR; // the ruler ends when the building does
-  let pos = gone ? max - 1 : max, velocity = 0, target = null, scale = 9; // scale: pixels per year
+  let pos = gone ? max - 1 : max, velocity = 0, target = null, scale = max - min > 600 ? 4 : 9; // scale: pixels per year
   let width = 0, height = 0, shown = null, playing = null, drag = null, wheeled = 0, drawn = "";
   const touches = new Map();
 
@@ -800,7 +874,7 @@ function createTimeline(parts, history, onYear) {
   const go = (year) => { target = clamp(year, min, max); velocity = 0; };
   const stop = () => { playing = null; $("play").textContent = "Play"; };
   const xOf = (year) => width / 2 + (year - pos) * scale;
-  const zoom = (factor) => { scale = clamp(scale * factor, 2.5, 60); };
+  const zoom = (factor) => { scale = clamp(scale * factor, Math.min(2.5, (0.9 * width) / (max - min)), 60); }; // out far enough to see all of a long history
   const marksOf = (year) => LEVELS.filter((l) => events.get(year)?.some((e) => e.part.level === l));
 
   function eventAt(x) {
@@ -812,7 +886,7 @@ function createTimeline(parts, history, onYear) {
     if (year == null) return;
     const list = events.get(year) ?? [], lines = list.slice(0, 5).map((e) => el("div", {}, `${e.starts ? "+" : "−"} ${e.part.name}`));
     if (list.length > 5) lines.push(el("div", {}, `and ${list.length - 5} more`));
-    tip.replaceChildren(el("b", {}, String(year)), ...(told.has(year) ? [el("div", {}, told.get(year))] : lines));
+    tip.replaceChildren(el("b", {}, yearText(year)), ...(told.has(year) ? [el("div", {}, told.get(year))] : lines));
     tip.style.left = `${clamp(xOf(year), 140, width - 140)}px`;
     tip.classList.toggle("high", Math.abs(xOf(year) - width / 2) < 340); // clear of the year readout
   }
@@ -881,7 +955,7 @@ function createTimeline(parts, history, onYear) {
 
   function draw() {
     g.clearRect(0, 0, width, height);
-    const base = 46, every = scale > 26 ? 1 : scale > 7 ? 10 : 25, minor = scale > 5 ? 1 : 5;
+    const base = 46, every = scale > 26 ? 1 : scale > 7 ? 10 : scale > 2.4 ? 25 : scale > 0.7 ? 100 : 500, minor = scale > 5 ? 1 : scale > 2.4 ? 5 : every / 4;
     const a = Math.max(min, Math.floor(pos - width / 2 / scale)), b = Math.min(max, Math.ceil(pos + width / 2 / scale));
     const line = (x, y0, y1, color, dash = [], w = 1) => {
       g.strokeStyle = color; g.lineWidth = w; g.setLineDash(dash);
@@ -893,7 +967,7 @@ function createTimeline(parts, history, onYear) {
       const x = Math.round(xOf(y)) + 0.5, major = y % every === 0;
       if (!major && y % minor) continue;
       line(x, base, base + (major ? 14 : y % 5 ? 5 : 8), major ? "rgba(255,255,255,.5)" : "rgba(255,255,255,.2)");
-      if (major) { g.fillStyle = "#8d8d8a"; g.fillText(y, x, base + 30); }
+      if (major) { g.fillStyle = "#8d8d8a"; g.fillText(yearText(y), x, base + 30); }
     }
     g.fillStyle = "rgba(255,255,255,.16)";
     g.fillRect(xOf(min), base, (max - min) * scale, 1);
@@ -926,7 +1000,7 @@ function createTimeline(parts, history, onYear) {
       const year = Math.round(pos);
       if (year !== shown) {
         shown = year;
-        $("year").textContent = year;
+        $("year").textContent = yearText(year);
         canvas.setAttribute("aria-valuemin", min);
         canvas.setAttribute("aria-valuemax", max);
         canvas.setAttribute("aria-valuenow", year);
@@ -936,6 +1010,11 @@ function createTimeline(parts, history, onYear) {
       if (look !== drawn) { drawn = look; draw(); } // the ruler is redrawn only when it changed
     },
   };
+}
+
+/** Years before Christ are negative in the data: -447 reads "447 BC". Early years get "AD" so they read as years. */
+function yearText(year) {
+  return year <= 0 ? `${-year || 1} BC` : year < 1000 ? `AD ${year}` : String(year);
 }
 
 /* ---------- Panel ---------- */
@@ -1032,7 +1111,7 @@ function createPanel({ building, parts, sources, claims, sourceById }, onSelect)
 
   $("story").hidden = !history.length;
   $("history").append(...history.map((h) => {
-    const go = el("button", { type: "button", className: "link", textContent: h.year });
+    const go = el("button", { type: "button", className: "link", textContent: yearText(h.year) });
     go.addEventListener("click", () => api.onYear(h.year));
     return el("div", { className: "event" }, go, el("div", {}, el("p", {}, h.text), sourceLine("Source: ", h.sources)));
   }));
@@ -1094,9 +1173,9 @@ function createPanel({ building, parts, sources, claims, sourceById }, onSelect)
     const all = (on) => () => { for (const [p, b] of boxes) { b.checked = on; picked[on ? "add" : "delete"](p.id); } count(); };
     count();
     const open = $("choose")?.open ?? false;
-    $("downloads").replaceChildren(...(!list.length ? [el("p", {}, `Nothing is standing in ${year}.`)] : [
+    $("downloads").replaceChildren(...(!list.length ? [el("p", {}, `Nothing is standing in ${yearText(year)}.`)] : [
       el("p", {}, "GLB files open in Blender and most 3D programs. Parts keep their place in the building."),
-      button(`Whole building in ${year}`, () => api.onDownload(null)),
+      button(`Whole building in ${yearText(year)}`, () => api.onDownload(null)),
       el("details", { id: "choose", open }, el("summary", { className: "link" }, "Choose parts"),
         el("div", { className: "choice" }, ...boxes.map(([p, b]) => el("label", {}, b, el("span", {}, p.name)))),
         el("p", { className: "actions" }, some, button("All", all(true), "link"), button("None", all(false), "link"))),
@@ -1123,16 +1202,16 @@ function createPanel({ building, parts, sources, claims, sourceById }, onSelect)
     const added = parts.filter((p) => p.valid_from === year), removed = parts.filter((p) => p.valid_to === year);
     const last = years.findLast((y) => y <= year);
     const event = history.find((h) => h.year === year), told = event ? [say(event.text)] : [];
-    if (last === undefined) return [headline(`${event ? "" : "Nothing is standing in "}${year}`), ...told, say(`The first parts of the model date from ${years[0]}.`)];
-    if (year === years[0]) return [headline(`New in ${year}`), ...told, say(`The earliest state of the building. ${added.length > 1 ? `All ${added.length} parts are` : "Its one part is"} listed below.`)];
-    if (!parts.some((p) => alive(p, year)) && year === years.at(-1)) return [headline(`Gone by ${year}`), say(building.ended ?? "Nothing is standing after this year.")];
+    if (last === undefined) return [headline(`${event ? "" : "Nothing is standing in "}${yearText(year)}`), ...told, say(`The first parts of the model date from ${yearText(years[0])}.`)];
+    if (year === years[0]) return [headline(`New in ${yearText(year)}`), ...told, say(`The earliest state of the building. ${added.length > 1 ? `All ${added.length} parts are` : "Its one part is"} listed below.`)];
+    if (!parts.some((p) => alive(p, year)) && year === years.at(-1)) return [headline(`Gone by ${yearText(year)}`), say(building.ended ?? "Nothing is standing after this year.")];
     if (added.length || removed.length) {
-      if (added.length > 12) return [headline(`New in ${year}`), ...told, say(`${added.length} parts are added. All of them are listed below.`)];
-      return [...(added.length ? [headline(`New in ${year}`), ...told, ...added.map(row)] : []), ...(removed.length ? [headline(`Removed in ${year}`), ...removed.map(row)] : [])];
+      if (added.length > 12) return [headline(`New in ${yearText(year)}`), ...told, say(`${added.length} parts are added. All of them are listed below.`)];
+      return [...(added.length ? [headline(`New in ${yearText(year)}`), ...told, ...added.map(row)] : []), ...(removed.length ? [headline(`Removed in ${yearText(year)}`), ...removed.map(row)] : [])];
     }
     const before = [parts.filter((p) => p.valid_from === last).length, parts.filter((p) => p.valid_to === last).length];
     const standing = parts.some((p) => alive(p, year));
-    return [headline(event ? String(year) : standing ? `Unchanged since ${last}` : `Nothing is standing in ${year}`), ...told,
+    return [headline(event ? yearText(year) : standing ? `Unchanged since ${yearText(last)}` : `Nothing is standing in ${yearText(year)}`), ...told,
       say(`In ${last}: ${[before[0] && `${count(before[0], "part")} added`, before[1] && `${count(before[1], "part")} removed`].filter(Boolean).join(", ")}.`)];
   }
 
@@ -1147,7 +1226,7 @@ function createPanel({ building, parts, sources, claims, sourceById }, onSelect)
     showYear(year, selected) {
       const list = parts.filter((p) => alive(p, year));
       const inList = $("parts").querySelector(".part[open]"); // keep reading in the same list when the year changes
-      $("in-year").textContent = `All parts in ${year}`;
+      $("in-year").textContent = `All parts in ${yearText(year)}`;
       $("part-count").textContent = list.length;
       $("changes").replaceChildren(...changes(year));
       $("parts").replaceChildren(...list.map(row));
@@ -1243,5 +1322,6 @@ function bindSettings(scene) {
   on("speed", "input", () => { scene.controls.autoRotateSpeed = Number($("speed").value); });
   on("evidence", "change", () => { scene.showEvidence = $("evidence").checked; document.body.classList.toggle("plain", !scene.showEvidence); scene.refresh(); });
   on("fade", "change", () => { scene.fadeGuessed = $("fade").checked; scene.refresh(); });
+  on("land", "change", () => scene.showLand($("land").checked));
   on("gardens", "change", () => { scene.showSite = $("gardens").checked; scene.refresh(); });
 }

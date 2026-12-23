@@ -1,0 +1,16 @@
+{
+  "id": "lamp_tribune",
+  "url": "https://www.tribuneindia.com/2003/20030412/windows/main2.htm",
+  "title": "The Tribune: Lord Curzon's lamp",
+  "kind": "text",
+  "note": "Hung on 16 February 1908; bronze inlaid with silver and gold, made by Todros Badir after a Cairo mosque lamp",
+  "date": "2003-04-12",
+  "date_basis": "date in the address",
+  "publisher": "The Tribune, Chandigarh",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "4fd4d0475c3d3c01f2248fa67b329c04a78ac878e0182a5a424cc1683235fa80",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

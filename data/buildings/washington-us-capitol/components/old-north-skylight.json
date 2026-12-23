@@ -1,0 +1,31 @@
+{
+  "id": "old-north-skylight",
+  "name": "Low glazed roof over the stair of the north wing",
+  "generator": "uscap_glassroofs",
+  "params": {
+    "items": [
+      [
+        -2.5,
+        30.5,
+        2.5,
+        37.5,
+        21.2,
+        1.3
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1800,
+  "valid_to": 1809,
+  "claims": [
+    "c-roofs-1800",
+    "c-color-roof-dark"
+  ],
+  "color": {
+    "claim": "c-color-roof-dark"
+  }
+}

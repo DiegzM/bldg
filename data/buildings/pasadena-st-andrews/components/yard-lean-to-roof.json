@@ -1,0 +1,33 @@
+{
+  "id": "yard-lean-to-roof",
+  "name": "Roof of the low rooms west of the first south chapel",
+  "generator": "roof",
+  "params": {
+    "type": "shed",
+    "width": 6.88,
+    "depth": 0.94,
+    "pitch_deg": 20,
+    "high": "N",
+    "overhang": 0.22,
+    "filled": false
+  },
+  "position": [
+    1.3,
+    -6.45,
+    5.3
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-yard-lean-to",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

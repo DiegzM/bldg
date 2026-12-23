@@ -1,0 +1,16 @@
+{
+  "id": "c-gone-west",
+  "attribute": "west.gone",
+  "value": "stripped in 1965, almost gone by April 1966",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "hatos",
+    "mcgrath"
+  ],
+  "locator": "folders 4 and 8",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

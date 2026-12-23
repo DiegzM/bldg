@@ -1,0 +1,16 @@
+{
+  "id": "c-years-platform",
+  "attribute": "terrace and plinth built",
+  "value": "terrace 1632 to 1633; marble plinth finished with the tomb by 1643",
+  "valid_from": 1632,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wp_koch_table",
+    "hodgson_1843"
+  ],
+  "locator": "construction section",
+  "method": "first year from the chronicles quoted there; the plinth is shown only with the finished tomb",
+  "derived_from": [],
+  "note": "terrace works under way in January 1632, terrace and small domed grave described at the second urs, May 1633"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "official_site",
+  "url": "https://tajmahal.gov.in/creation-history-of-taj-mahal.aspx",
+  "title": "Official Taj Mahal site: creation history",
+  "kind": "text",
+  "note": "Begun about 1631, mausoleum 1648, outlying buildings 1653; names of masters",
+  "publisher": "Government of Uttar Pradesh",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "609d494329b23cf40a86ad2c065d160b1433d95e6d76df4df915d517792f37c0",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

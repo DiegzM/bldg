@@ -1,0 +1,53 @@
+{
+  "id": "h1-raised-rows",
+  "name": "Rows of round tiles, raised roof",
+  "generator": "ndj_tilerows",
+  "params": {
+    "shape": {
+      "at": [
+        0,
+        0
+      ],
+      "eave": [
+        31.3,
+        34.4
+      ],
+      "top": [
+        31.3,
+        18.58
+      ],
+      "z": [
+        19.0,
+        24.3
+      ],
+      "sag": 0.22,
+      "corner": [
+        0.8,
+        7,
+        2.2
+      ],
+      "out": 0.0
+    },
+    "spacing": 0.58,
+    "sides": "S",
+    "rows": 3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 752,
+  "valid_to": 1181,
+  "claims": [
+    "c-look-1",
+    "c-levels-1",
+    "c-eaves-1",
+    "c-years-1",
+    "c-tile-rows",
+    "c-color-tiles"
+  ],
+  "color": {
+    "claim": "c-color-tiles"
+  }
+}

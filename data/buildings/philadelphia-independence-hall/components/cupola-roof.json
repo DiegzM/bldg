@@ -1,0 +1,40 @@
+{
+ "id": "cupola-roof",
+ "name": "Roof of the cupola",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": 6.8,
+  "stages": [
+   {
+    "kind": "roof",
+    "mat": "trim",
+    "n": 8,
+    "r0": 2.3,
+    "r1": 0.12,
+    "z0": 18.96,
+    "z1": 21.6,
+    "curve": "bell",
+    "steps": 9
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": 1750,
+ "claims": [
+  "c-cupola",
+  "finish-roof",
+  "c-color-shingle"
+ ],
+ "finish": {
+  "claim": "finish-roof"
+ },
+ "color": {
+  "claim": "c-color-shingle"
+ }
+}

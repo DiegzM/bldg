@@ -1,0 +1,62 @@
+{
+  "id": "old-dome-drum-cornice",
+  "name": "Cornice of the eight-sided base",
+  "generator": "uscap_entablature",
+  "params": {
+    "z": 26.35,
+    "height": 1.2,
+    "depth": 0.6,
+    "path": [
+      [
+        15.7,
+        6.503
+      ],
+      [
+        6.503,
+        15.7
+      ],
+      [
+        -6.503,
+        15.7
+      ],
+      [
+        -15.7,
+        6.503
+      ],
+      [
+        -15.7,
+        -6.503
+      ],
+      [
+        -6.503,
+        -15.7
+      ],
+      [
+        6.503,
+        -15.7
+      ],
+      [
+        15.7,
+        -6.503
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice",
+    "back": 1.2
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1863,
+  "claims": [
+    "c-old-dome",
+    "c-dome-skirt",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

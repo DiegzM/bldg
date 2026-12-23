@@ -1,0 +1,24 @@
+{
+  "id": "west_1853",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol_exterior,_west_front_from_terrace_LCCN2009631163.jpg",
+  "title": "West front from the terrace: early photograph",
+  "kind": "photo",
+  "note": "Portico and basement of the west center seen from below, a new wing behind it",
+  "date": "1853/1857",
+  "date_basis": "the page says 1853; the unfinished marble wing fits",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a2934ac98eee135594696064d4b365d9bb6aa2dfc9ecf616a61c52f9268a7a86",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.890037,
+    "lon": -77.009696,
+    "heading_deg": 130,
+    "shows": "west portico from the north-west",
+    "approximate": true
+  }
+}

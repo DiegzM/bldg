@@ -1,0 +1,16 @@
+{
+  "id": "c-tabernacle-moved",
+  "attribute": "tabernacle.moved",
+  "value": "late 1970s",
+  "level": "inferred",
+  "valid_from": 1978,
+  "valid_to": 2020,
+  "sources": [
+    "outlook_2024",
+    "fl_nave_2010"
+  ],
+  "locator": null,
+  "method": "it stood at the St. Joseph altar until it was brought back; the move is taken to be part of the changes of the late 1970s",
+  "derived_from": [],
+  "note": "A gilt folding screen stands behind the altar in photos of 2010 to 2019"
+}

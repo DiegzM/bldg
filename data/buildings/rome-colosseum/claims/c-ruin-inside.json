@@ -1,0 +1,17 @@
+{
+  "id": "c-ruin-inside",
+  "attribute": "inside.ruin",
+  "value": "bare radial walls slope up from the terrace over corridor 3; sloping concrete survives or is rebuilt on the north side",
+  "level": "inferred",
+  "valid_from": 1349,
+  "valid_to": null,
+  "sources": [
+    "drone_above_2021",
+    "drone_north2_2021",
+    "alinari_5822"
+  ],
+  "locator": null,
+  "method": "Read from drone views and photographs of the 1870s and 1880s, which already show this shape.",
+  "derived_from": [],
+  "note": ""
+}

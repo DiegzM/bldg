@@ -1,0 +1,39 @@
+{
+  "id": "gothic-arches",
+  "name": "Gothic nave, stone arches",
+  "generator": "mqc_arch_ribs",
+  "params": {
+    "xs": [
+      -24.5,
+      -17.65,
+      -10.8
+    ],
+    "y0": -79.2,
+    "y1": -68.1,
+    "z0": 5.2,
+    "rise": 7.3,
+    "w": 0.85,
+    "top": [
+      13.9,
+      17.1
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1489,
+  "valid_to": null,
+  "claims": [
+    "c-gothic-nave",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

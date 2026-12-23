@@ -1,0 +1,14 @@
+{
+  "id": "wp_taj",
+  "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+  "title": "Taj Mahal: overview article",
+  "kind": "text",
+  "note": "Dates, interior, later history with references",
+  "publisher": "Wikipedia",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "f8218fb8f1978c4c241fa9bf853883be10e7536703e51c4746342e90b9aca13f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

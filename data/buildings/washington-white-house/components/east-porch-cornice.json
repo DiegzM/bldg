@@ -1,0 +1,59 @@
+{
+ "id": "east-porch-cornice",
+ "name": "East porch cornice",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    51.66,
+    3.4
+   ],
+   [
+    54.6,
+    3.4
+   ],
+   [
+    54.6,
+    9.0
+   ],
+   [
+    55.6,
+    9.0
+   ],
+   [
+    55.6,
+    17.0
+   ],
+   [
+    54.6,
+    17.0
+   ],
+   [
+    54.6,
+    22.6
+   ],
+   [
+    51.66,
+    22.6
+   ]
+  ],
+  "z": 3.1,
+  "height": 0.72,
+  "depth": 0.35,
+  "back": 0.02
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1866,
+ "valid_to": 1902,
+ "claims": [
+  "c-east-porch-1866",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

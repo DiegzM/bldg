@@ -1,0 +1,18 @@
+{
+  "id": "c-porch-rebuilt",
+  "attribute": "east_porch.rebuilt",
+  "value": "1995-2004: beside the one standing column two were completed, so the three southern ones are whole with capitals, and three were put up in part: counted from the south the 4th stands 5.6, the 5th 5.2 and the 6th 4.9 above the porch floor; new white drums low in the 6th (0.5 to 1.2 and 2.1 to 3.4) and in the upper third of the 2nd",
+  "level": "inferred",
+  "valid_from": 2004,
+  "valid_to": null,
+  "sources": [
+    "ysma_leaflet",
+    "photo_ne_2025",
+    "photo_lyk_2022",
+    "photo_e_2013"
+  ],
+  "locator": "text on the pronaos; the photos",
+  "method": "6th read through the fitted camera of 2025 (0.1 either way); 4th and 5th from the 2022 view from Lycabettus scaled to it (about 0.4)",
+  "derived_from": [],
+  "note": ""
+}

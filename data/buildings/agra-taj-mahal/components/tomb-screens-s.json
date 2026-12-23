@@ -1,0 +1,58 @@
+{
+ "id": "tomb-screens-s",
+ "name": "Window screens in the south portal, with the door",
+ "generator": "tajm_window",
+ "params": {
+  "items": [
+   {
+    "at": 0,
+    "y": -20.549999999999997,
+    "w": 3.5,
+    "sill": 16.9,
+    "spring": 19.4,
+    "apex": 21.1,
+    "cols": 10,
+    "rows": 12,
+    "bar": 0.055,
+    "thick": 5
+   },
+   {
+    "at": 0,
+    "y": -20.549999999999997,
+    "w": 3.5,
+    "sill": 6.45,
+    "spring": 11.0,
+    "apex": 12.5,
+    "cols": 10,
+    "rows": 16,
+    "bar": 0.055,
+    "thick": 5,
+    "door": [
+     1.3,
+     2.45
+    ]
+   }
+  ],
+  "glow": null
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-tomb",
+  "c-portal",
+  "c-hall",
+  "c-fin-marble",
+  "c-col-marble"
+ ],
+ "finish": {
+  "claim": "c-fin-marble"
+ },
+ "color": {
+  "claim": "c-col-marble"
+ }
+}

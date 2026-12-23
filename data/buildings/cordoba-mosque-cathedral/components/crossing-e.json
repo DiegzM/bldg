@@ -1,0 +1,52 @@
+{
+  "id": "crossing-e",
+  "name": "Crossing, east arch",
+  "generator": "mqc_wall",
+  "params": {
+    "inner": "#e9e2d2",
+    "a": [
+      39.0,
+      -57.58
+    ],
+    "b": [
+      39.0,
+      -40.42
+    ],
+    "z0": -0.5,
+    "z1": 26.9,
+    "t": 1.5,
+    "openings": [
+      {
+        "at": 8.58,
+        "w": 11.4,
+        "sill": -0.4,
+        "head": 25.8,
+        "kind": "open",
+        "n": 16,
+        "shape": "round"
+      }
+    ],
+    "ends": true,
+    "top": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1547,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

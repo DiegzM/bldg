@@ -1,0 +1,86 @@
+{
+  "id": "concourse-east-windows",
+  "name": "Great window and doors to the waiting room",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          19.7,
+          0
+        ],
+        "openings": [
+          {
+            "at": 9.85,
+            "w": 8.0,
+            "sill": 1.5,
+            "head": 13.3,
+            "top": "round",
+            "panes": [
+              3,
+              8
+            ]
+          },
+          {
+            "at": 6.25,
+            "w": 2.6,
+            "sill": -5.06,
+            "head": -2.5,
+            "top": "flat",
+            "panes": [
+              2,
+              2
+            ],
+            "door": "#5b4632"
+          },
+          {
+            "at": 9.85,
+            "w": 2.6,
+            "sill": -5.06,
+            "head": -2.5,
+            "top": "flat",
+            "panes": [
+              2,
+              2
+            ],
+            "door": "#5b4632"
+          },
+          {
+            "at": 13.45,
+            "w": 2.6,
+            "sill": -5.06,
+            "head": -2.5,
+            "top": "flat",
+            "panes": [
+              2,
+              2
+            ],
+            "door": "#5b4632"
+          }
+        ]
+      }
+    ],
+    "deep": 0.5,
+    "tone": "#4a4a45",
+    "lit": true
+  },
+  "position": [
+    78.95,
+    73.65,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-heights",
+    "c-opened-1910",
+    "c-gone-west"
+  ],
+  "replaces": null,
+  "note": ""
+}

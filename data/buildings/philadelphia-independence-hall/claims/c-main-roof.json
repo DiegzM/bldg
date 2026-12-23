@@ -1,0 +1,17 @@
+{
+  "id": "c-main-roof",
+  "attribute": "roof.main",
+  "value": "steep lower slopes to a balustrade, a nearly flat deck between, ridge at 15.94 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_22",
+    "habs_12",
+    "habs_01"
+  ],
+  "locator": "peak written 52'-3 1/2\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

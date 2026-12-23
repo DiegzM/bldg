@@ -1,0 +1,27 @@
+{
+  "id": "guardian-east",
+  "name": "Guardian king, north-east",
+  "generator": "ndj_guardian",
+  "params": {
+    "at": [
+      0,
+      0,
+      2.9
+    ],
+    "height": 6.0
+  },
+  "position": [
+    17.9,
+    15.4,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-guardians",
+    "c-color-doors"
+  ],
+  "color": {
+    "claim": "c-color-doors"
+  }
+}

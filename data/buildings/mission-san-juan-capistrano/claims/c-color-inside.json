@@ -1,0 +1,16 @@
+{
+  "id": "c-color-inside",
+  "attribute": "color.inside",
+  "value": "#f1ead9",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "serra_nave_2014",
+    "habs_1b_6"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

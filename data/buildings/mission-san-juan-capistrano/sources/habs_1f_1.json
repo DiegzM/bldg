@@ -1,0 +1,25 @@
+{
+  "id": "habs_1f_1",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_GUEST_HOUSE_(OR_BARRACKS),_SOUTHEAST_CORNER_-_Mission_San_Juan_Capistrano,_Guest_House,_Olive_Street_HABS_CAL,30-SAJUC,1F-1.tif",
+  "title": "HABS photo 1F-1: guest house, south end",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "21b0c7a4b03c6865a897c84c51ff9457ba2947f3296323977b1d4f5c644371ec",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 4,
+    "shows": "bare adobe gable, brick-arched door, arched niche, veranda half arch",
+    "approximate": true
+  }
+}

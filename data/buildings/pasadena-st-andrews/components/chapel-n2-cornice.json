@@ -1,0 +1,62 @@
+{
+  "id": "chapel-n2-cornice",
+  "name": "All Saints Chapel, outside: cornice",
+  "generator": "moldings",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            25.9,
+            20.22,
+            7.4
+          ],
+          [
+            25.9,
+            25.0,
+            7.4
+          ],
+          [
+            19.8,
+            25.0,
+            7.4
+          ],
+          [
+            19.8,
+            20.22,
+            7.4
+          ]
+        ],
+        "shape": "eave",
+        "d": 0.26,
+        "h": 0.36,
+        "dentils": [
+          0.12,
+          0.27,
+          0.12,
+          0.14
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-trim"
+  },
+  "color": {
+    "claim": "c-color-trim"
+  },
+  "claims": [
+    "c-built",
+    "c-cornices",
+    "c-chapel-size",
+    "c-finish-trim",
+    "c-color-trim"
+  ]
+}

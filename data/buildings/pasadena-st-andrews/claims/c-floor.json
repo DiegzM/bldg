@@ -1,15 +1,17 @@
 {
   "id": "c-floor",
-  "attribute": "floor.pattern",
-  "value": "terracotta, green and black",
+  "attribute": "nave.floor",
+  "value": "red-orange terrazzo with green borders, rows of lozenges and round medallions",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "socal_2024"
+    "fl_door_2019",
+    "maitai_2016",
+    "parish_gallery"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "place of the medallions along the aisle is approximate",
   "derived_from": [],
-  "note": "The fine pattern is left out"
+  "note": ""
 }

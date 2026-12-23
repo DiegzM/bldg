@@ -1,0 +1,40 @@
+{
+  "id": "chapel-lights",
+  "name": "Chandeliers",
+  "generator": "chapel_lights",
+  "params": {
+    "spots": [
+      [
+        9.5,
+        4.2
+      ],
+      [
+        17.5,
+        4.2
+      ],
+      [
+        25.0,
+        4.2
+      ]
+    ]
+  },
+  "position": [
+    -15.273,
+    69.396,
+    0
+  ],
+  "valid_from": 1924,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "claims": [
+    "c-chapel-lights",
+    "c-finish-wood",
+    "c-color-wood"
+  ]
+}

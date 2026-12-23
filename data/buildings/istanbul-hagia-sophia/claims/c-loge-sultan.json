@@ -1,0 +1,17 @@
+{
+  "id": "c-loge-sultan",
+  "attribute": "sultan's loge",
+  "value": "six-sided loge on columns at the east end of the north side, gilt grille, low roof, by the Fossati",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "sebah_466",
+    "sebah_496"
+  ],
+  "locator": "Renovation of 1847-1849",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

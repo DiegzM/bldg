@@ -1,0 +1,71 @@
+{
+  "id": "nave-doors-inner",
+  "name": "Holy water basins",
+  "generator": "fittings",
+  "params": {
+    "items": [
+      {
+        "tube": [
+          43.3,
+          5.9,
+          1.41,
+          2.2,
+          0.12,
+          0.1,
+          10
+        ]
+      },
+      {
+        "tube": [
+          43.3,
+          9.6,
+          1.41,
+          2.2,
+          0.12,
+          0.1,
+          10
+        ]
+      },
+      {
+        "tube": [
+          43.3,
+          5.9,
+          2.19,
+          2.42,
+          0.14,
+          0.3,
+          14
+        ]
+      },
+      {
+        "tube": [
+          43.3,
+          9.6,
+          2.19,
+          2.42,
+          0.14,
+          0.3,
+          14
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-hall-lamps",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

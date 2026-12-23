@@ -1,0 +1,101 @@
+{
+  "id": "house-corridor-new-base",
+  "name": "New east basement of the corridor to the House extension",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      8.6,
+      -6.68
+    ],
+    "b": [
+      8.6,
+      6.68
+    ],
+    "z0": 0,
+    "z1": 6.04,
+    "t": 0.9,
+    "openings": [
+      {
+        "at": 1.68,
+        "w": 1.5,
+        "sill": 1.9,
+        "head": 4.6,
+        "case": 0.22,
+        "clear": 0.3,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 4.98,
+        "w": 1.5,
+        "sill": 1.9,
+        "head": 4.6,
+        "case": 0.22,
+        "clear": 0.3,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 8.38,
+        "w": 1.5,
+        "sill": 1.9,
+        "head": 4.6,
+        "case": 0.22,
+        "clear": 0.3,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ]
+      },
+      {
+        "at": 11.68,
+        "w": 1.5,
+        "sill": 1.9,
+        "head": 4.6,
+        "case": 0.22,
+        "clear": 0.3,
+        "ledge": 0.18,
+        "panes": [
+          2,
+          4
+        ]
+      }
+    ],
+    "base": [
+      5.9,
+      8,
+      0.055
+    ],
+    "band": [
+      5.65,
+      0.38,
+      0.12
+    ]
+  },
+  "position": [
+    14.2,
+    -60.25,
+    0
+  ],
+  "valid_from": 1961,
+  "claims": [
+    "c-corridor-east-1960",
+    "c-corridors",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "replaces": "house-corridor-east-base",
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

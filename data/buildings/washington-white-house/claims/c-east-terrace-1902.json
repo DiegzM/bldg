@@ -1,0 +1,16 @@
+{
+  "id": "c-east-terrace-1902",
+  "attribute": "terrace.east.second",
+  "value": "terrace rebuilt on the old line with a colonnade on the south",
+  "valid_from": 1902,
+  "valid_to": 2025,
+  "level": "documented",
+  "sources": [
+    "restoration_1903",
+    "ncpc_narrative"
+  ],
+  "locator": "plan of the east terrace, plate 11",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

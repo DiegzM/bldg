@@ -1,0 +1,121 @@
+{
+  "id": "church-arm-roofs",
+  "name": "Low roofs over the transepts",
+  "generator": "ala_earth",
+  "params": {
+    "rings": [
+      {
+        "low": [
+          [
+            18.2,
+            1.7,
+            6.9
+          ],
+          [
+            26.5,
+            1.7,
+            6.9
+          ],
+          [
+            26.5,
+            4.75,
+            7.2
+          ],
+          [
+            18.2,
+            4.75,
+            7.2
+          ]
+        ],
+        "top": [
+          [
+            18.2,
+            1.7,
+            7.02
+          ],
+          [
+            26.5,
+            1.7,
+            7.02
+          ],
+          [
+            26.5,
+            4.75,
+            7.32
+          ],
+          [
+            18.2,
+            4.75,
+            7.32
+          ]
+        ]
+      },
+      {
+        "low": [
+          [
+            18.2,
+            14.07,
+            7.2
+          ],
+          [
+            26.5,
+            14.07,
+            7.2
+          ],
+          [
+            26.5,
+            17.12,
+            6.9
+          ],
+          [
+            18.2,
+            17.12,
+            6.9
+          ]
+        ],
+        "top": [
+          [
+            18.2,
+            14.07,
+            7.32
+          ],
+          [
+            26.5,
+            14.07,
+            7.32
+          ],
+          [
+            26.5,
+            17.12,
+            7.02
+          ],
+          [
+            18.2,
+            17.12,
+            7.02
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": 1921,
+  "finish": {
+    "claim": "finish-roof-1850"
+  },
+  "color": {
+    "claim": "color-roof-1850"
+  },
+  "claims": [
+    "c-transept-roof-1850",
+    "c-church-roof-1850",
+    "finish-roof-1850",
+    "color-roof-1850"
+  ],
+  "note": "A photograph of the 1860s shows level wall tops with no roof above them, so these roofs are low."
+}

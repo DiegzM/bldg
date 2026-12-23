@@ -1,0 +1,63 @@
+{
+  "id": "all-saints-altar",
+  "name": "Altar of the All Saints Chapel",
+  "generator": "slabs",
+  "params": {
+    "items": [
+      {
+        "box": [
+          21.4,
+          23.4,
+          24.3,
+          24.5
+        ],
+        "z": [
+          1.395,
+          1.55
+        ]
+      },
+      {
+        "box": [
+          21.75,
+          23.75,
+          23.95,
+          24.4
+        ],
+        "z": [
+          1.54,
+          2.35
+        ]
+      },
+      {
+        "box": [
+          21.6,
+          23.65,
+          24.1,
+          24.42
+        ],
+        "z": [
+          2.34,
+          2.46
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "claims": [
+    "c-all-saints",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

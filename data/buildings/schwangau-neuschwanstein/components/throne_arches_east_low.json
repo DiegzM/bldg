@@ -1,0 +1,50 @@
+{
+  "id": "throne_arches_east_low",
+  "name": "Throne Hall: lower arches, east side",
+  "generator": "nsw_hall_arcade",
+  "params": {
+    "a": [
+      11.95,
+      15.49
+    ],
+    "b": [
+      11.95,
+      3.25
+    ],
+    "spring": 17.7,
+    "widths": [
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6
+    ],
+    "pier": 0.4,
+    "top": 19.42,
+    "ring": "#8c3b2e",
+    "feet": 14.1,
+    "tone": "+#a39d80"
+  },
+  "position": [
+    -53.6,
+    -16.6,
+    0
+  ],
+  "valid_from": 1886,
+  "finish": {
+    "claim": "c-fin-plaster"
+  },
+  "color": {
+    "claim": "c-col-throne-wall"
+  },
+  "claims": [
+    "c-throne",
+    "c-throne-form",
+    "c-years-throne",
+    "c-throne-paint",
+    "c-fin-plaster",
+    "c-col-throne-wall"
+  ],
+  "rotation_deg": 11.38
+}

@@ -1,0 +1,56 @@
+{
+ "id": "pool-corner-3",
+ "name": "Water round the middle platform, corner 3",
+ "generator": "tajm_pool",
+ "params": {
+  "outline": [
+   [
+    2.9,
+    11.75
+   ],
+   [
+    11.75,
+    11.75
+   ],
+   [
+    11.75,
+    2.9
+   ],
+   [
+    17.85,
+    2.9
+   ],
+   [
+    17.85,
+    17.85
+   ],
+   [
+    2.9,
+    17.85
+   ]
+  ],
+  "rim": 0.35,
+  "z_rim": -0.95,
+  "z_water": -1.25,
+  "z_bed": -2.6
+ },
+ "position": [
+  0,
+  -203.5,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-garden",
+  "c-garden",
+  "c-fin-paving",
+  "c-col-paving-white"
+ ],
+ "finish": {
+  "claim": "c-fin-paving"
+ },
+ "color": {
+  "claim": "c-col-paving-white"
+ }
+}

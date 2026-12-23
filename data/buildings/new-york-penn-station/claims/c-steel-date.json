@@ -1,0 +1,15 @@
+{
+  "id": "c-steel-date",
+  "attribute": "steel.raised",
+  "value": "May 1907 to September 1909",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "asce_steel"
+  ],
+  "locator": "ASCE p. 187",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

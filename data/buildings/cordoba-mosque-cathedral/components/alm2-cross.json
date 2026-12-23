@@ -1,0 +1,113 @@
+{
+  "id": "alm2-cross",
+  "name": "Almanzor's arches, second line",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      38.2,
+      -68.22
+    ],
+    "b": [
+      86.6,
+      -68.22
+    ],
+    "z0": -0.03,
+    "z1": 10.27,
+    "t": 2.44,
+    "openings": [
+      {
+        "at": 2.625,
+        "w": 4.339,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 8.85,
+        "w": 4.111,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 15.0,
+        "w": 4.202,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 21.25,
+        "w": 4.294,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 27.5,
+        "w": 4.202,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 33.75,
+        "w": 4.294,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 39.9,
+        "w": 4.02,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      },
+      {
+        "at": 45.925,
+        "w": 4.065,
+        "sill": -0.01,
+        "head": 7.6,
+        "shape": "horseshoe",
+        "kind": "open",
+        "n": 12
+      }
+    ],
+    "ends": false,
+    "cap": "#7d7364"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-years-4",
+    "c-plan",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

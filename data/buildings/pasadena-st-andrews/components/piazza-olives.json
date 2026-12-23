@@ -1,123 +1,108 @@
 {
   "id": "piazza-olives",
-  "name": "Olive trees",
+  "name": "Olive trees in raised beds",
   "generator": "garden",
   "params": {
     "items": [
       {
         "box": [
-          13.2,
-          26.8,
-          0.1,
-          20.4,
-          29.6,
-          0.5
-        ]
-      },
-      {
-        "box": [
-          24.0,
-          26.8,
-          0.1,
-          26.2,
-          29.6,
-          0.5
-        ]
-      },
-      {
-        "box": [
           29.4,
-          26.8,
-          0.1,
-          41.8,
-          29.6,
-          0.5
-        ]
-      },
-      {
-        "tube": [
-          13.2,
-          28.2,
-          0.1,
-          0.5,
-          1.4
-        ]
-      },
-      {
-        "tube": [
-          41.8,
-          28.2,
-          0.1,
-          0.5,
-          1.4
+          28,
+          -0.03,
+          35.8,
+          30.4,
+          0.4
         ]
       },
       {
         "box": [
-          13.4,
-          27.0,
-          0.5,
-          20.2,
-          29.4,
-          0.56
-        ],
-        "mat": "plant"
+          36.0,
+          28,
+          -0.03,
+          42.4,
+          30.4,
+          0.4
+        ]
       },
       {
         "box": [
           29.6,
-          27.0,
-          0.5,
-          41.6,
-          29.4,
-          0.56
-        ],
-        "mat": "plant"
-      },
-      {
-        "tree": [
-          14.8,
           28.2,
-          4.6,
-          "round"
-        ]
-      },
-      {
-        "tree": [
-          19.7,
-          28.2,
-          4.6,
-          "round"
-        ]
-      },
-      {
-        "tree": [
-          24.8,
-          28.2,
-          4.6,
-          "round"
-        ]
-      },
-      {
-        "tree": [
-          30.8,
-          28.2,
-          4.6,
-          "round"
-        ]
-      },
-      {
-        "tree": [
+          0.39,
           35.6,
+          30.2,
+          0.46
+        ],
+        "mat": "plant"
+      },
+      {
+        "box": [
+          36.2,
           28.2,
+          0.39,
+          42.2,
+          30.2,
+          0.46
+        ],
+        "mat": "plant"
+      },
+      {
+        "tree": [
+          31,
+          29.2,
           4.6,
           "round"
         ]
       },
       {
         "tree": [
-          40.3,
+          34.4,
+          29.2,
+          4.6,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          37.6,
+          29.2,
+          4.6,
+          "round"
+        ]
+      },
+      {
+        "tree": [
+          41,
+          29.2,
+          4.6,
+          "round"
+        ]
+      },
+      {
+        "box": [
+          24.4,
+          28,
+          -0.03,
+          26.6,
+          30.4,
+          0.4
+        ]
+      },
+      {
+        "box": [
+          24.6,
           28.2,
+          0.39,
+          26.4,
+          30.2,
+          0.46
+        ],
+        "mat": "plant"
+      },
+      {
+        "tree": [
+          25.5,
+          29.2,
           4.6,
           "round"
         ]
@@ -127,23 +112,16 @@
   "position": [
     0,
     0,
-    0
+    2.1
   ],
-  "rotation_deg": 0,
   "valid_from": 2011,
   "valid_to": null,
   "finish": {
-    "claim": "c-finish-fountain"
+    "claim": "c-finish-found"
   },
   "feature": "garden",
   "claims": [
     "c-piazza",
-    "c-piazza-layout",
-    "c-olives",
-    "c-olives-size",
-    "c-fountain-place",
-    "c-finish-fountain"
-  ],
-  "replaces": null,
-  "note": "Six olive trees in a raised bed with rounded ends, on the church side of the piazza."
+    "c-finish-found"
+  ]
 }

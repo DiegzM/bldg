@@ -1,0 +1,52 @@
+{
+  "id": "gate_belts",
+  "name": "Gatehouse: pale bands on the wings",
+  "generator": "nsw_belts",
+  "params": {
+    "path": [
+      [
+        69.3,
+        -18.3
+      ],
+      [
+        76,
+        -18.3
+      ],
+      [
+        76,
+        -8.45
+      ]
+    ],
+    "closed": false,
+    "at": [
+      [
+        -0.3,
+        0.3,
+        0.1
+      ],
+      [
+        -7.8,
+        0.3,
+        0.12
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-gate-stone"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-fin-limestone",
+    "c-col-gate-stone"
+  ]
+}

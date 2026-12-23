@@ -1,0 +1,113 @@
+{
+ "id": "east-attic-stumps",
+ "name": "Stone stumps on the east attic",
+ "generator": "brt_turrets",
+ "params": {
+  "items": [
+   [
+    -12.2,
+    -47.4,
+    0.5,
+    0.42,
+    [
+     [
+      1,
+      32.5
+     ],
+     [
+      1,
+      33.9
+     ],
+     [
+      0.7,
+      34.2
+     ]
+    ]
+   ],
+   [
+    -4.05,
+    -47.4,
+    0.5,
+    0.42,
+    [
+     [
+      1,
+      32.5
+     ],
+     [
+      1,
+      33.9
+     ],
+     [
+      0.7,
+      34.2
+     ]
+    ]
+   ],
+   [
+    4.05,
+    -47.4,
+    0.5,
+    0.42,
+    [
+     [
+      1,
+      32.5
+     ],
+     [
+      1,
+      33.9
+     ],
+     [
+      0.7,
+      34.2
+     ]
+    ]
+   ],
+   [
+    12.2,
+    -47.4,
+    0.5,
+    0.42,
+    [
+     [
+      1,
+      32.5
+     ],
+     [
+      1,
+      33.9
+     ],
+     [
+      0.7,
+      34.2
+     ]
+    ]
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1945,
+ "valid_to": 1963,
+ "claims": [
+  "c-east-front",
+  "c-damage-1945",
+  "c-battle-1945",
+  "c-rebuilt-1960s",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

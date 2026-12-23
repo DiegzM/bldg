@@ -1,0 +1,25 @@
+{
+  "id": "red_temple_s_2024",
+  "url": "https://commons.wikimedia.org/wiki/File:South_Red_Temple_-_Templo_Mayor_Archeological_Area_-_Mexico_2024.jpg",
+  "title": "South Red Temple in 2024: its roof and the walkway",
+  "kind": "photo",
+  "note": "Small shed roof about 4 m over the paving, walkway beside it.",
+  "date": "2024-03-23",
+  "date_basis": "EXIF on the page",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c511c351a9539a10d43979e0b4068b7595cf3b5576e155e19451ef0f029325b6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.43445,
+    "lon": -99.13125,
+    "heading_deg": 280,
+    "shows": "south red temple",
+    "approximate": true
+  }
+}

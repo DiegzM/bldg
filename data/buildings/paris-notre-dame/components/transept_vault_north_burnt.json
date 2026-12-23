@@ -1,0 +1,88 @@
+{
+  "id": "transept_vault_north_burnt",
+  "name": "North transept vault after the fire",
+  "generator": "ndame_vaults",
+  "params": {
+    "spring": 25.6,
+    "crown": 33.4,
+    "n": 5,
+    "rib": [
+      0.36,
+      0.36
+    ],
+    "cells": [
+      {
+        "pts": [
+          [
+            64.0,
+            6.9
+          ],
+          [
+            78.2,
+            6.9
+          ],
+          [
+            78.2,
+            13.1
+          ],
+          [
+            78.2,
+            19.0
+          ],
+          [
+            64.0,
+            19.0
+          ],
+          [
+            64.0,
+            13.1
+          ]
+        ],
+        "edge": [
+          33.1,
+          32.2,
+          32.2,
+          33.1,
+          32.2,
+          32.2
+        ],
+        "stilt": [
+          0,
+          2.2,
+          2.2,
+          0,
+          2.2,
+          2.2
+        ],
+        "plain": [
+          0
+        ]
+      }
+    ],
+    "holes": [
+      [
+        71.0,
+        14.5,
+        3.4,
+        3.0
+      ]
+    ],
+    "thick": 0.25
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2019,
+  "valid_to": 2024,
+  "replaces": "transept_vault_north",
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-vault-holes-2019",
+    "c-heights",
+    "c-color-stone"
+  ]
+}

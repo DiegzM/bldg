@@ -1,0 +1,69 @@
+{
+  "id": "wing-army",
+  "name": "Court wall made level by the Army",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          10.57,
+          0
+        ],
+        "b": [
+          32.0,
+          0
+        ],
+        "t": 1.11,
+        "z0": {
+          "z": [
+            [
+              0,
+              4.6
+            ],
+            [
+              4,
+              4.2
+            ],
+            [
+              7.6,
+              3.7
+            ],
+            [
+              11.3,
+              3.9
+            ],
+            [
+              21.4,
+              4.55
+            ]
+          ],
+          "rough": 0.12,
+          "seed": 241
+        },
+        "top": 4.75,
+        "openings": []
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-court-wall-1850",
+    "c-convento-army",
+    "finish-walls",
+    "color-barrack"
+  ],
+  "note": "A photograph of the 1860s and one from the Army years show one level wall from the barrack to the church."
+}

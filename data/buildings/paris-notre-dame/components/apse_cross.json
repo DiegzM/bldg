@@ -1,0 +1,30 @@
+{
+  "id": "apse_cross",
+  "name": "Cross over the east end",
+  "generator": "ndame_spire",
+  "params": {
+    "stages": [
+      {
+        "kind": "cross",
+        "z": 44.4,
+        "h": 5.2,
+        "w": 0.14
+      }
+    ]
+  },
+  "position": [
+    111.0,
+    0,
+    0
+  ],
+  "valid_from": 1650,
+  "valid_to": 2019,
+  "color": {
+    "claim": "c-color-spire"
+  },
+  "claims": [
+    "c-apse-cross",
+    "c-fire-2019",
+    "c-color-spire"
+  ]
+}

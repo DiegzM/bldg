@@ -1,0 +1,103 @@
+{
+  "id": "foundation-portico",
+  "name": "Foundation under the east portico and its stair",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        16.3,
+        -24.95
+      ],
+      [
+        23.3,
+        -24.95
+      ],
+      [
+        23.3,
+        -12.45
+      ],
+      [
+        26.75,
+        -12.45
+      ],
+      [
+        26.75,
+        -11.3
+      ],
+      [
+        35.95,
+        -11.3
+      ],
+      [
+        35.95,
+        -11.25
+      ],
+      [
+        39.3,
+        -11.25
+      ],
+      [
+        42.2,
+        -13.3
+      ],
+      [
+        42.2,
+        13.3
+      ],
+      [
+        39.3,
+        11.25
+      ],
+      [
+        35.95,
+        11.25
+      ],
+      [
+        35.95,
+        11.3
+      ],
+      [
+        26.75,
+        11.3
+      ],
+      [
+        26.75,
+        12.45
+      ],
+      [
+        23.3,
+        12.45
+      ],
+      [
+        23.3,
+        24.95
+      ],
+      [
+        16.3,
+        24.95
+      ]
+    ],
+    "z0": -1.2,
+    "z1": 0.012,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1826,
+  "valid_to": 1961,
+  "claims": [
+    "c-foundations",
+    "c-old-portico",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

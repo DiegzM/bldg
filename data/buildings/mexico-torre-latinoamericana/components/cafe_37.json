@@ -1,0 +1,105 @@
+{
+  "id": "cafe_37",
+  "name": "Café and shop, floor 37",
+  "generator": "ring_room",
+  "params": {
+    "items": [
+      [
+        "bar",
+        8,
+        16.2,
+        13,
+        16.9,
+        116.592
+      ],
+      [
+        "table",
+        10,
+        20.5,
+        116.592
+      ],
+      [
+        "table",
+        10,
+        24.5,
+        116.592
+      ],
+      [
+        "table",
+        13,
+        20.5,
+        116.592
+      ],
+      [
+        "table",
+        13,
+        24.5,
+        116.592
+      ],
+      [
+        "table",
+        16,
+        20.5,
+        116.592
+      ],
+      [
+        "table",
+        16,
+        24.5,
+        116.592
+      ],
+      [
+        "table",
+        19,
+        20.5,
+        116.592
+      ],
+      [
+        "table",
+        19,
+        24.5,
+        116.592
+      ],
+      [
+        "case",
+        20,
+        17.5,
+        116.592,
+        true
+      ],
+      [
+        "case",
+        22,
+        17.5,
+        116.592,
+        true
+      ],
+      [
+        "case",
+        24,
+        17.5,
+        116.592,
+        true
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2006,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-plaster"
+  },
+  "color": {
+    "claim": "c-plaster-color"
+  },
+  "replaces": "offices_36",
+  "claims": [
+    "c-cafe",
+    "c-plaster",
+    "c-plaster-color"
+  ]
+}

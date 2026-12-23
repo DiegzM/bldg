@@ -1,0 +1,251 @@
+{
+  "source": "aerial_nw",
+  "size_px": [
+    1280,
+    796
+  ],
+  "points": [
+    {
+      "px": [
+        696.0,
+        247.0
+      ],
+      "at": [
+        0.0,
+        0.0,
+        39.0
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        1046.0,
+        281.0
+      ],
+      "at": [
+        -55.8,
+        -5.4,
+        40.1
+      ],
+      "what": "ridge west end"
+    },
+    {
+      "px": [
+        313.0,
+        282.0
+      ],
+      "at": [
+        53.9,
+        17.5,
+        28.396
+      ],
+      "what": "tower F north-east corner"
+    },
+    {
+      "px": [
+        365.0,
+        291.0
+      ],
+      "at": [
+        42.4,
+        17.4,
+        28.396
+      ],
+      "what": "tower F north-west corner"
+    },
+    {
+      "px": [
+        409.0,
+        273.0
+      ],
+      "at": [
+        42.4,
+        6.6,
+        28.396
+      ],
+      "what": "tower F south-west corner"
+    },
+    {
+      "px": [
+        361.0,
+        191.0
+      ],
+      "at": [
+        48.2,
+        11.9,
+        41.7
+      ],
+      "what": "tower F roof tip"
+    },
+    {
+      "px": [
+        500.0,
+        381.0
+      ],
+      "at": [
+        17.9,
+        21.6,
+        20.022
+      ],
+      "what": "knights ridge north"
+    },
+    {
+      "px": [
+        479.0,
+        325.0
+      ],
+      "at": [
+        26.3,
+        18.2,
+        26.02
+      ],
+      "what": "knights turret tip"
+    },
+    {
+      "px": [
+        195.0,
+        352.0
+      ],
+      "at": [
+        75.8,
+        15.8,
+        13.483
+      ],
+      "what": "gate turret NE tip"
+    },
+    {
+      "px": [
+        731.0,
+        313.0
+      ],
+      "at": [
+        -13.0,
+        10.9,
+        32.6
+      ],
+      "what": "bay A2 roof top"
+    },
+    {
+      "px": [
+        733.0,
+        373.0
+      ],
+      "at": [
+        -16.6,
+        14.3,
+        25.3
+      ],
+      "what": "bay A2 NW eave"
+    },
+    {
+      "px": [
+        701.0,
+        368.0
+      ],
+      "at": [
+        -9.5,
+        14.3,
+        25.3
+      ],
+      "what": "bay A2 NE eave"
+    },
+    {
+      "px": [
+        879.0,
+        280.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        41.325
+      ],
+      "what": "stair tower gallery 1"
+    },
+    {
+      "px": [
+        879.0,
+        353.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        31.038
+      ],
+      "what": "stair tower string"
+    },
+    {
+      "px": [
+        882.0,
+        212.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        51.678
+      ],
+      "what": "stair tower gallery 2"
+    },
+    {
+      "px": [
+        880.0,
+        198.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        53.78
+      ],
+      "what": "stair tower cone foot"
+    },
+    {
+      "px": [
+        878.0,
+        117.0
+      ],
+      "at": [
+        -37.3,
+        11.1,
+        65.057
+      ],
+      "what": "stair tower cone tip"
+    },
+    {
+      "px": [
+        663.0,
+        283.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        34.2
+      ],
+      "what": "palas turret NE tip"
+    },
+    {
+      "px": [
+        663.0,
+        340.0
+      ],
+      "at": [
+        0.6,
+        8.3,
+        26.485
+      ],
+      "what": "palas turret NE crown"
+    },
+    {
+      "px": [
+        553.0,
+        359.0
+      ],
+      "at": [
+        17.9,
+        7.4,
+        20.022
+      ],
+      "what": "knights ridge south"
+    }
+  ],
+  "fov": 9.9,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Aerial_image_of_Neuschwanstein_Castle_%28view_from_the_northwest%29.jpg/1280px-Aerial_image_of_Neuschwanstein_Castle_%28view_from_the_northwest%29.jpg"
+}

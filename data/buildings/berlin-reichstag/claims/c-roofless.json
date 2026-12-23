@@ -1,0 +1,18 @@
+{
+  "id": "c-roofless",
+  "attribute": "chamber.open_to_sky",
+  "value": "the chamber stood open to the sky while the building rose, after the fire of 1933, from 1945 until the 1961 rebuilding and while it was gutted from 1996 to 1999",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "nac_chamber_1933",
+    "iwm_ruin_1945",
+    "ruin_no_dome",
+    "wiki_de"
+  ],
+  "locator": null,
+  "method": "Broken glass in 1933, bare ribs from 1945, no dome after 1954; the exact months of temporary covers are not known.",
+  "derived_from": [],
+  "note": ""
+}

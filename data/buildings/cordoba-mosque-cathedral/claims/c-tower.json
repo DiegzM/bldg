@@ -1,0 +1,17 @@
+{
+  "id": "c-tower",
+  "attribute": "tower.built",
+  "value": "bell tower wrapped round the old minaret: bell storey by Hernán Ruiz III from 1593, clock storey by Juan Sequero de Matilla 1616-17, top with Saint Raphael by Gaspar de la Peña 1664",
+  "valid_from": 1593,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ugr_tower_study",
+    "chapter_tower",
+    "wikipedia_es"
+  ],
+  "locator": "tower sections",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

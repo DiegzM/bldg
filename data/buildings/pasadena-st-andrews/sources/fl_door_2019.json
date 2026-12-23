@@ -1,0 +1,25 @@
+{
+  "id": "fl_door_2019",
+  "url": "https://www.flickr.com/photos/pwright2007/49276766646/",
+  "title": "Flickr 2019: nave toward the entrance",
+  "kind": "photo",
+  "note": "Wall under the choir loft, middle door, floor medallion.",
+  "date": "2019-12-20",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Paul Wright",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "371ef789f6764a52b7a9cf29b17d2cd3774e7dbf9931b8b9de24689b80fa2393",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150654,
+    "lon": -118.149378,
+    "heading_deg": 90,
+    "shows": "inside, east wall of the nave",
+    "approximate": true
+  }
+}

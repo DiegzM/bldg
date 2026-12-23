@@ -1,0 +1,137 @@
+{
+  "id": "store-wing-up",
+  "name": "Store: upper floor of the wing",
+  "generator": "ala_rooms",
+  "params": {
+    "length": 21.33,
+    "depth": 4.9,
+    "height": 6.3,
+    "t": 0.3,
+    "z0": 3.32,
+    "parapet": 0.25,
+    "floor": null,
+    "skip": "",
+    "S": [
+      {
+        "at": 1.4,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      },
+      {
+        "at": 3.85,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      },
+      {
+        "at": 6.3,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      },
+      {
+        "at": 8.75,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      },
+      {
+        "at": 11.2,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      },
+      {
+        "at": 13.65,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      },
+      {
+        "at": 16.1,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      },
+      {
+        "at": 18.55,
+        "w": 1.1,
+        "sill": 3.5,
+        "head": 5.7,
+        "fill": "boards"
+      }
+    ],
+    "N": [
+      {
+        "at": 2.0,
+        "w": 1.0,
+        "sill": 4.1,
+        "head": 5.6,
+        "fill": "glass"
+      },
+      {
+        "at": 5.4,
+        "w": 1.0,
+        "sill": 4.1,
+        "head": 5.6,
+        "fill": "glass"
+      },
+      {
+        "at": 8.8,
+        "w": 1.0,
+        "sill": 4.1,
+        "head": 5.6,
+        "fill": "glass"
+      },
+      {
+        "at": 12.2,
+        "w": 1.0,
+        "sill": 4.1,
+        "head": 5.6,
+        "fill": "glass"
+      },
+      {
+        "at": 15.6,
+        "w": 1.0,
+        "sill": 4.1,
+        "head": 5.6,
+        "fill": "glass"
+      },
+      {
+        "at": 19.0,
+        "w": 1.0,
+        "sill": 4.1,
+        "head": 5.6,
+        "fill": "glass"
+      }
+    ]
+  },
+  "position": [
+    13.816,
+    -17.306,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-store-wing",
+    "c-store-gone",
+    "finish-wood",
+    "color-store"
+  ]
+}

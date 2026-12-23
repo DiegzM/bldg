@@ -5,6 +5,9 @@ different materials, and stand in the same years. The screen cannot tell which o
 of both, and the bits change as the camera moves. The rule that prevents it: anything laid on a surface stands at
 least GAP proud of it, and where two parts meet one stops short or tucks inside the other.
 
+Limit: faces are first grouped by their plane's distance from the origin, so two planes tilted slightly against each
+other can be missed far from it.
+
 This reads the built GLB itself, so it sees exactly what a visitor sees. Standard library only.
 """
 import json
@@ -214,10 +217,13 @@ def find(path, gap=GAP, min_area=MIN_AREA):
                 area = _area(piece) if len(piece) > 2 else 0
                 if area <= 1e-9 or 2 * area / sum(math.dist(piece[k], piece[k - 1]) for k in range(len(piece))) < MIN_WIDTH:
                     continue  # nothing, or a sliver along a shared edge
+                here = _gap_there(piece, f, g, n, u, v)
+                if here >= near:
+                    continue  # tilted planes: `offset` compares them at the origin, but they are this far apart where they overlap
                 a, b = sorted([(f[0], f[1]), (g[0], g[1])])
                 entry = pairs.setdefault((a, b, key, round(min(f[3], g[3]) / gap)), {"area": 0, "gap": 0, "biggest": 0, "at": None, "facing": f[2], "years": years, "low": [math.inf] * 3, "high": [-math.inf] * 3})
                 entry["area"] += area
-                entry["gap"] = max(entry["gap"], abs(f[3] - g[3]))
+                entry["gap"] = max(entry["gap"], here)
                 for px, py in piece:
                     corner = [n[k] * f[3] + u[k] * px + v[k] * py for k in range(3)]
                     entry["low"] = [min(a_, c) for a_, c in zip(entry["low"], corner)]
@@ -233,6 +239,16 @@ def find(path, gap=GAP, min_area=MIN_AREA):
               "extent": [[round(c, 2) for c in e["low"]], [round(c, 2) for c in e["high"]]], "years": e["years"]}
              for (a, b, *_), e in pairs.items() if e["area"] >= min_area]
     return sorted(found, key=lambda e: -e["area_m2"])
+
+
+def _gap_there(piece, f, g, n, u, v):
+    """The least distance between the planes of faces f and g over the overlap `piece` (corners along u and v); 0 where they cross."""
+    apart = []
+    for x, y in piece:
+        flat = [u[k] * x + v[k] * y for k in range(3)]
+        rise = (f[3] - sum(a * b for a, b in zip(f[2], flat))) / sum(a * b for a, b in zip(f[2], n))
+        apart.append(sum(g[2][k] * (flat[k] + rise * n[k]) for k in range(3)) - g[3])
+    return 0.0 if min(apart) < 0 < max(apart) else min(abs(d) for d in apart)
 
 
 def _crossv(a, b):

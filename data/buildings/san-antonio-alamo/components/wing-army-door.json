@@ -1,0 +1,51 @@
+{
+  "id": "wing-army-door",
+  "name": "Door in the court wall",
+  "generator": "ala_sashes",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          10.57,
+          0
+        ],
+        "b": [
+          32.0,
+          0
+        ],
+        "t": 1.11,
+        "openings": [
+          {
+            "at": 7.5,
+            "w": 1.0,
+            "sill": 0.02,
+            "head": 2.1,
+            "fill": "planks",
+            "set": 0.3
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-court-wall-1850",
+    "c-convento-army",
+    "finish-wood",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

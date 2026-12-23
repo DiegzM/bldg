@@ -1,0 +1,15 @@
+{
+  "id": "c-dome-558-fall",
+  "attribute": "dome.fall",
+  "value": "7 May 558: east arch, part of the dome and of the east half dome fell",
+  "valid_from": 558,
+  "valid_to": 562,
+  "level": "documented",
+  "sources": [
+    "duppel_2009"
+  ],
+  "locator": "section 1.2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

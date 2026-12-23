@@ -1,0 +1,36 @@
+{
+  "id": "s2-chacmool",
+  "name": "Stage II, chacmool (stand-in)",
+  "generator": "tmay_figures",
+  "params": {
+    "items": [
+      {
+        "kind": "chacmool",
+        "at": [
+          3.7,
+          6.1,
+          -1.3
+        ],
+        "size": 1.0,
+        "turn": 180,
+        "color": "#2b2724",
+        "tone": [
+          "#ece7da",
+          "#a5342b"
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1390,
+  "claims": [
+    "c-furniture-2",
+    "c-stage2-date",
+    "c-color-living",
+    "c-color-south"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "west-pylon-shields",
+ "name": "Shields on the west pylons",
+ "generator": "brt_shields",
+ "params": {
+  "items": [
+   [
+    -16.9,
+    -44.32,
+    29.0,
+    2.2,
+    3.4,
+    0
+   ],
+   [
+    16.9,
+    -44.32,
+    29.0,
+    2.2,
+    3.4,
+    0
+   ]
+  ]
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-tower-crowns",
+  "c-opened-1894",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": "Plain bosses in place of the carved arms."
+}

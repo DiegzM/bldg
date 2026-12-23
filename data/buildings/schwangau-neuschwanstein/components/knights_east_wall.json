@@ -1,0 +1,38 @@
+{
+  "id": "knights_east_wall",
+  "name": "Knights' House: east wall above the gallery wing",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        26,
+        7.95
+      ],
+      [
+        26,
+        16.98
+      ]
+    ],
+    "closed": false,
+    "z0": 8,
+    "z1": 13.7
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1882,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-knights",
+    "c-years-knights",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

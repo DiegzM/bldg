@@ -1,0 +1,43 @@
+{
+  "id": "sept_1860",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol_under_const_1860.jpg",
+  "title": "September 1860: from the west",
+  "kind": "photo",
+  "note": "The peristyle complete with its entablature, the attic frame begun",
+  "date": "1860-09",
+  "date_basis": "written on the photograph",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "b3530921e2d5e261f80c9712513f6790e60a37f899da405dd3ae5970e3640b93",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889451,
+    "lon": -77.013909,
+    "heading_deg": 85,
+    "shows": "whole west front",
+    "approximate": true,
+    "model": {
+      "at": [
+        -682.823,
+        -20.236,
+        3.397
+      ],
+      "look": [
+        -21.93,
+        -25.006,
+        14.338
+      ],
+      "fov": 20.701,
+      "size_px": [
+        1280,
+        1071
+      ],
+      "residual_px": 2.7,
+      "quality": "rough"
+    }
+  }
+}

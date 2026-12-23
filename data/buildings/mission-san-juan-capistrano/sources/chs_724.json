@@ -1,0 +1,25 @@
+{
+  "id": "chs_724",
+  "url": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_chapel_at_Mission_San_Juan_Capistrano,_showing_the_choir_loft,_ca.1900_(CHS-724).jpg",
+  "title": "CHS photo 724: sala chapel, choir loft",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a95b21c412f15e181ab74a5138683d978bbab49d55d9dc45e625993ba6a0c5b1",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.662,
+    "heading_deg": 190,
+    "shows": "loft with turned balusters, boxed stair, pews, stations",
+    "approximate": true
+  }
+}

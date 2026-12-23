@@ -1,0 +1,238 @@
+{
+ "source": "plaza_church_2019",
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2019_Mission_San_Juan_Capistrano_plaza_and_Great_Stone_Church_1_DSC00559.JPG/1920px-2019_Mission_San_Juan_Capistrano_plaza_and_Great_Stone_Church_1_DSC00559.JPG",
+ "size_px": [
+  1920,
+  1188
+ ],
+ "points": [
+  {
+   "px": [
+    527.4,
+    503.0
+   ],
+   "at": [
+    -16.04,
+    35.792,
+    3.05
+   ],
+   "what": "bell 1 sill left"
+  },
+  {
+   "px": [
+    587.5,
+    503.0
+   ],
+   "at": [
+    -14.59,
+    35.777,
+    3.05
+   ],
+   "what": "bell 1 sill right"
+  },
+  {
+   "px": [
+    557.4,
+    405.8
+   ],
+   "at": [
+    -15.315,
+    35.785,
+    5.42
+   ],
+   "what": "bell 1 head"
+  },
+  {
+   "px": [
+    617.0,
+    503.0
+   ],
+   "at": [
+    -13.93,
+    35.77,
+    3.05
+   ],
+   "what": "bell 2 sill left"
+  },
+  {
+   "px": [
+    672.0,
+    503.0
+   ],
+   "at": [
+    -12.53,
+    35.756,
+    3.05
+   ],
+   "what": "bell 2 sill right"
+  },
+  {
+   "px": [
+    644.5,
+    409.6
+   ],
+   "at": [
+    -13.23,
+    35.763,
+    5.42
+   ],
+   "what": "bell 2 head"
+  },
+  {
+   "px": [
+    700.2,
+    505.6
+   ],
+   "at": [
+    -11.84,
+    35.748,
+    3.05
+   ],
+   "what": "bell 3 sill left"
+  },
+  {
+   "px": [
+    739.8,
+    505.6
+   ],
+   "at": [
+    -10.875,
+    35.738,
+    3.05
+   ],
+   "what": "bell 3 sill right"
+  },
+  {
+   "px": [
+    720.0,
+    409.6
+   ],
+   "at": [
+    -11.358,
+    35.743,
+    5.46
+   ],
+   "what": "bell 3 head"
+  },
+  {
+   "px": [
+    764.2,
+    505.6
+   ],
+   "at": [
+    -10.185,
+    35.731,
+    3.05
+   ],
+   "what": "bell 4 sill left"
+  },
+  {
+   "px": [
+    798.7,
+    505.6
+   ],
+   "at": [
+    -9.245,
+    35.721,
+    3.05
+   ],
+   "what": "bell 4 sill right"
+  },
+  {
+   "px": [
+    781.4,
+    412.2
+   ],
+   "at": [
+    -9.715,
+    35.726,
+    5.46
+   ],
+   "what": "bell 4 head"
+  },
+  {
+   "px": [
+    329.0,
+    295.7
+   ],
+   "at": [
+    -20.49,
+    35.905,
+    7.75
+   ],
+   "what": "front arc top"
+  },
+  {
+   "px": [
+    334.1,
+    233.0
+   ],
+   "at": [
+    -20.49,
+    35.905,
+    9.32
+   ],
+   "what": "front cross top"
+  },
+  {
+   "px": [
+    494.1,
+    385.3
+   ],
+   "at": [
+    -16.734,
+    35.747,
+    5.87
+   ],
+   "what": "front shoulder east"
+  },
+  {
+   "px": [
+    815.4,
+    321.3
+   ],
+   "at": [
+    -8.79,
+    35.65,
+    7.69
+   ],
+   "what": "west transept corner"
+  },
+  {
+   "px": [
+    1062.4,
+    300.8
+   ],
+   "at": [
+    4.45,
+    45.93,
+    11.61
+   ],
+   "what": "sanctuary arch crown"
+  },
+  {
+   "px": [
+    1250.6,
+    386.6
+   ],
+   "at": [
+    12.07,
+    45.9,
+    9.4
+   ],
+   "what": "east transept window, middle"
+  },
+  {
+   "px": [
+    1564.2,
+    320.0
+   ],
+   "at": [
+    8.63,
+    27.9,
+    7.57
+   ],
+   "what": "east nave pilaster, top"
+  }
+ ]
+}

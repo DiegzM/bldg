@@ -1,0 +1,121 @@
+{
+  "id": "arcade-shops-north",
+  "name": "Arcade shop fronts, north",
+  "generator": "pnyc_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          68.55,
+          0
+        ],
+        "openings": [
+          {
+            "at": 63.6715,
+            "w": 6.0,
+            "sill": 0.0,
+            "head": 5.9,
+            "top": "flat",
+            "panes": [
+              3,
+              3
+            ]
+          },
+          {
+            "at": 54.1145,
+            "w": 6.0,
+            "sill": 0.0,
+            "head": 5.9,
+            "top": "flat",
+            "panes": [
+              3,
+              3
+            ]
+          },
+          {
+            "at": 44.5575,
+            "w": 6.0,
+            "sill": 0.0,
+            "head": 5.9,
+            "top": "flat",
+            "panes": [
+              3,
+              3
+            ]
+          },
+          {
+            "at": 35.0005,
+            "w": 6.0,
+            "sill": 0.0,
+            "head": 5.9,
+            "top": "flat",
+            "panes": [
+              3,
+              3
+            ]
+          },
+          {
+            "at": 25.4435,
+            "w": 6.0,
+            "sill": 0.0,
+            "head": 5.9,
+            "top": "flat",
+            "panes": [
+              3,
+              3
+            ]
+          },
+          {
+            "at": 15.8865,
+            "w": 6.0,
+            "sill": 0.0,
+            "head": 5.9,
+            "top": "flat",
+            "panes": [
+              3,
+              3
+            ]
+          },
+          {
+            "at": 6.3295,
+            "w": 6.0,
+            "sill": 0.0,
+            "head": 5.9,
+            "top": "flat",
+            "panes": [
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "deep": 0.3,
+    "frame": 0.3,
+    "bar": 0.16,
+    "glass": "~#8f856c"
+  },
+  "position": [
+    149.05,
+    70.6,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-arcade",
+    "c-color-wood"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-wood"
+  },
+  "note": ""
+}

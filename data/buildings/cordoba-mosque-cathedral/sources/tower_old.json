@@ -1,0 +1,24 @@
+{
+  "id": "tower_old",
+  "url": "https://commons.wikimedia.org/wiki/File:Klokkentoren_van_de_kathedraal_van_C%C3%B3rdoba_(Mezquita),_RP-F-F01130-Z.jpg",
+  "title": "Bell tower and north gallery, 1898",
+  "kind": "photo",
+  "status": "ok",
+  "note": "The north gallery is walled up, with barred windows and dormers on its roof; the tower is as today.",
+  "date": "1880/1898",
+  "date_basis": "museum record: about 1880, in or before 2 April 1898 (written on the album page)",
+  "author": "Rijksmuseum collection, photographer not named",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 37.879626,
+    "lon": -4.779769,
+    "heading_deg": 259.1,
+    "shows": "tower and north gallery from the court",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "sha256": "1db5919261b5b99add87c60d5722e9c711a4ca41d7bd943c1f1d361069ce46cc",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

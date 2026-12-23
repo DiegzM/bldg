@@ -1,0 +1,57 @@
+{
+  "id": "dome-lattice-1859",
+  "name": "Open iron lattice behind the capitals, part 1 of 4",
+  "generator": "uscap_skeleton",
+  "params": {
+    "inner": [
+      [
+        16.7,
+        36.6
+      ],
+      [
+        16.7,
+        38.8
+      ]
+    ],
+    "outer": [
+      [
+        17.4,
+        36.6
+      ],
+      [
+        17.4,
+        38.8
+      ]
+    ],
+    "n": 36,
+    "first": 5,
+    "hoops": 2,
+    "thick": 0.09,
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1859,
+  "valid_to": 1860,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-iron-dark"
+  ],
+  "color": {
+    "claim": "c-color-iron-dark"
+  }
+}

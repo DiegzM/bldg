@@ -1,0 +1,15 @@
+{
+  "id": "c-levels",
+  "attribute": "levels",
+  "value": "first floor 3.87 m above the ground floor, second 10.26, third 15.71, roof promenade 16.67, top of roof 20.70",
+  "valid_from": 1952,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_north"
+  ],
+  "locator": "levels beside the elevation; the survey counts from the first floor, here from the ground floor",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

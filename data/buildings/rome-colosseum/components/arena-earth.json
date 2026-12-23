@@ -1,0 +1,33 @@
+{
+  "id": "arena-earth",
+  "name": "Arena filled with earth",
+  "generator": "colos_arena",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "edge": 53.32,
+    "z": -0.6,
+    "thick": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 523,
+  "valid_to": 1874,
+  "claims": [
+    "c-hypogeum-filled",
+    "c-fin-earth",
+    "c-col-earth"
+  ],
+  "finish": {
+    "claim": "c-fin-earth"
+  },
+  "color": {
+    "claim": "c-col-earth"
+  }
+}

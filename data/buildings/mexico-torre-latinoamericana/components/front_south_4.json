@@ -1,0 +1,44 @@
+{
+  "id": "front_south_4",
+  "name": "South side, fourth floor",
+  "generator": "curtain_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          14.1,
+          0
+        ]
+      ]
+    ],
+    "floors": [
+      11.3
+    ],
+    "height": 3.14,
+    "pane": 1.312
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-front",
+    "c-south-side",
+    "c-front-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

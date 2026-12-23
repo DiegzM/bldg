@@ -1,0 +1,15 @@
+{
+  "id": "c-color-mosaic",
+  "attribute": "color.mosaic",
+  "value": "#6e5c3c",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "maq_a"
+  ],
+  "locator": null,
+  "method": "middle value of a patch sampled on the photos: mosaic from a distance",
+  "derived_from": [],
+  "note": ""
+}

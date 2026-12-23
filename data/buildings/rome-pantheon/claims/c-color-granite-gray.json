@@ -1,0 +1,17 @@
+{
+  "id": "c-color-granite-gray",
+  "attribute": "color.columns_gray",
+  "value": "#8a8e8d",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "front_2010",
+    "northeast_2005",
+    "northeast_2022"
+  ],
+  "locator": null,
+  "method": "front shafts #7f898c, #b1bbbb and #91836f",
+  "derived_from": [],
+  "note": ""
+}

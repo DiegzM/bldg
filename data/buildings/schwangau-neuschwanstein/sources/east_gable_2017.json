@@ -1,0 +1,23 @@
+{
+  "id": "east_gable_2017",
+  "url": "https://commons.wikimedia.org/wiki/File:East_building_-_Courtyard_of_Neueschwanstein_Castle_-_Germany_2017.jpg",
+  "title": "East gable of the Palas, 2017",
+  "kind": "photo",
+  "note": "All window rows, portal and stair.",
+  "date": "2017-07-21",
+  "date_basis": "EXIF",
+  "author": "José Luiz",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.55769,
+    "lon": 10.74986,
+    "heading_deg": 247,
+    "shows": "east gable"
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "96e834fef6a9352cb2968ccdaef3a0026f3492741c8ee1d6671d0c717674bb1f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

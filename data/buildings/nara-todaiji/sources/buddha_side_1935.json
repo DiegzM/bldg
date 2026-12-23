@@ -1,0 +1,25 @@
+{
+  "id": "buddha_side_1935",
+  "url": "https://commons.wikimedia.org/wiki/File:Interior_of_a_temple_with_a_giant_Buddha,_Nara,_Japan._1935_(10795515266).jpg",
+  "title": "Buddha from the side, 1935",
+  "kind": "photo",
+  "note": "Raised hand, lotus petals, rail, wall boards with bracket sets, lattice ceilings at two heights.",
+  "date": "1935",
+  "date_basis": "page",
+  "author": "J. A. L. Horn",
+  "publisher": "Wikimedia Commons, National Museum of Denmark",
+  "archive_url": null,
+  "sha256": "90d897e74e8d9fbbb02d5d05b254a9e7e2a7bd1c8ad4248c82571a85ac3a92d8",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.68885,
+    "lon": 135.83975,
+    "heading_deg": 60,
+    "shows": "Buddha from its right side",
+    "approximate": true
+  }
+}

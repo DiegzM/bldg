@@ -1,0 +1,33 @@
+{
+  "id": "church-415",
+  "name": "Second church, 415",
+  "generator": "hsoph_basilica",
+  "params": {
+    "x0": -63.9,
+    "x1": 35,
+    "half": 26,
+    "nave": 9,
+    "low": 10,
+    "high": 18,
+    "rise": 5
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 415,
+  "valid_to": 532,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-second-church",
+    "c-fin-brick",
+    "c-col-brick"
+  ],
+  "note": "Only its porch is known from remains; the hall behind is a guess after the texts."
+}

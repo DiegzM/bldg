@@ -1,0 +1,69 @@
+{
+  "id": "stripes-arches",
+  "name": "Painted rays round the great arches",
+  "generator": "hsoph_stripes",
+  "params": {
+    "runs": [
+      [
+        [
+          17,
+          21.4
+        ],
+        [
+          -17,
+          21.4
+        ],
+        99,
+        99
+      ],
+      [
+        [
+          -17,
+          -21.4
+        ],
+        [
+          17,
+          -21.4
+        ],
+        99,
+        99
+      ]
+    ],
+    "z0": 99,
+    "z1": 99,
+    "spokes": [
+      [
+        0,
+        17,
+        24.1,
+        15.82,
+        16.68
+      ],
+      [
+        1,
+        17,
+        24.1,
+        15.82,
+        16.68
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1849,
+  "valid_to": 1930,
+  "finish": {
+    "claim": "c-fin-render"
+  },
+  "color": {
+    "claim": "c-col-outer-stripe"
+  },
+  "claims": [
+    "c-fossati",
+    "c-fin-render",
+    "c-col-outer-stripe"
+  ]
+}

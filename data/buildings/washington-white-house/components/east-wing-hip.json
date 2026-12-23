@@ -1,0 +1,44 @@
+{
+ "id": "east-wing-hip",
+ "name": "East Wing hipped roof",
+ "generator": "wh_roof",
+ "params": {
+  "rings": [
+   [
+    94.6,
+    -17.8,
+    108.6,
+    20.5,
+    7.2
+   ],
+   [
+    94.6,
+    -17.8,
+    108.6,
+    20.5,
+    7.35
+   ],
+   [
+    100.2,
+    -12.2,
+    103.0,
+    14.9,
+    8.7
+   ]
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1942,
+ "valid_to": 2025,
+ "claims": [
+  "c-east-wing-1942",
+  "c-color-roof"
+ ],
+ "color": {
+  "claim": "c-color-roof"
+ }
+}

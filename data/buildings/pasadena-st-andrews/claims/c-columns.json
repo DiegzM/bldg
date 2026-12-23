@@ -2,13 +2,13 @@
   "id": "c-columns",
   "attribute": "columns.count",
   "value": "24, twelve on each side",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "documented",
   "sources": [
     "maitai_2016",
     "curator_2011",
-    "shipoffools"
+    "socal_nave_2024"
   ],
   "locator": null,
   "method": null,

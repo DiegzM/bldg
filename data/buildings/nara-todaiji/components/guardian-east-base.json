@@ -1,0 +1,32 @@
+{
+  "id": "guardian-east-base",
+  "name": "Base of the north-east guardian",
+  "generator": "ndj_dais",
+  "params": {
+    "at": [
+      0,
+      0
+    ],
+    "r": 2.1,
+    "z0": 1.5,
+    "z1": 2.88,
+    "sides": 4,
+    "turn": 0.5,
+    "lip": 0.1,
+    "cap": 0.2
+  },
+  "position": [
+    17.9,
+    15.4,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-guardians",
+    "c-color-stone"
+  ],
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

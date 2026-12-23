@@ -1,0 +1,18 @@
+{
+  "id": "c-chapel-built",
+  "attribute": "construction",
+  "value": "The adobe chapel was built within 1777-1782 and is the oldest building of the mission.",
+  "level": "bracketed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922",
+    "osullivan_1912",
+    "nrhp_form",
+    "wikipedia"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Sources give 1777, 1778 or 1782; the present walls are taken as 1782."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "top_glazed",
+  "name": "Leaning windows of floors 42 and 43",
+  "generator": "sloped_glazing",
+  "params": {
+    "d0": 4.5,
+    "z0": 132.65,
+    "d1": 5.3,
+    "z1": 138.5,
+    "parapet": 140.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2006,
+  "valid_to": null,
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "replaces": "top_open",
+  "claims": [
+    "c-taper",
+    "c-taper-size",
+    "c-taper-glazed",
+    "c-aluminum-color"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "tower_scaffold_north",
+  "name": "Scaffold round the Square Tower, north side",
+  "generator": "nsw_scaffold",
+  "params": {
+    "path": [
+      [
+        52.8,
+        17.0
+      ],
+      [
+        43.6,
+        17.0
+      ]
+    ],
+    "closed": false,
+    "z0": -15,
+    "z1": 25.8,
+    "wide": 2.6,
+    "lift": 3.4,
+    "bay": 3.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "valid_to": 1886,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-scaffold",
+    "c-scaffold-years",
+    "c-square-tower",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ]
+}

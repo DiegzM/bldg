@@ -1,0 +1,27 @@
+{
+  "id": "old-dome-rail",
+  "name": "Balustrade on the first dome",
+  "generator": "uscap_ringrail",
+  "params": {
+    "r": 5.15,
+    "z": 42.35,
+    "height": 2.0,
+    "n": 12,
+    "each": 5,
+    "post": 0.45
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "valid_to": 1856,
+  "claims": [
+    "c-old-dome",
+    "c-color-white"
+  ],
+  "color": {
+    "claim": "c-color-white"
+  }
+}

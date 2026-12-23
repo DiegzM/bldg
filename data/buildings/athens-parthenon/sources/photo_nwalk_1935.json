@@ -1,0 +1,25 @@
+{
+  "id": "photo_nwalk_1935",
+  "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Athen,_Parthenon,_n%C3%B6rdliche_L%C3%A4ngsflucht-Dia_247-08756.tiff",
+  "title": "Photo 1935: walk on the north side",
+  "kind": "photo",
+  "note": "The walk between the north columns and the full-height wall of the west room.",
+  "date": "1935",
+  "date_basis": "written on the slide",
+  "author": "Leo Wehrli",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "79e8d4de72bc994cee739935d514175fba992d8174bfe74ba86e76a7d74858c4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9715,
+    "lon": 23.7263,
+    "heading_deg": 80,
+    "shows": "north walk, looking east",
+    "approximate": true
+  }
+}

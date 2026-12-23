@@ -1,0 +1,35 @@
+{
+  "id": "piles",
+  "name": "361 concrete piles down to the sand",
+  "generator": "pile_field",
+  "params": {
+    "x0": 1.2,
+    "y0": 1.2,
+    "x1": 32.35,
+    "y1": 32.3,
+    "columns": 19,
+    "rows": 19,
+    "top": -13.52,
+    "foot": -34
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1949,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-concrete"
+  },
+  "color": {
+    "claim": "c-concrete-color"
+  },
+  "claims": [
+    "c-piles",
+    "c-pile-depth",
+    "c-foundation-year",
+    "c-concrete",
+    "c-concrete-color"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "tower-skylight-1999-ne",
+ "name": "Tower glass dome, north-east",
+ "generator": "brt_glazedroof",
+ "params": {
+  "r": 4.8,
+  "z": 39.65,
+  "curb": 0.9,
+  "rise": 1.5,
+  "n": 12
+ },
+ "position": [
+  -57.1,
+  35.5,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1999,
+ "valid_to": null,
+ "claims": [
+  "c-towers",
+  "c-reopened-1999",
+  "c-color-steel"
+ ],
+ "replaces": null,
+ "color": {
+  "claim": "c-color-steel"
+ },
+ "note": ""
+}

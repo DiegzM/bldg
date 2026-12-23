@@ -1,0 +1,41 @@
+{
+ "id": "wall-hall-east",
+ "name": "Wall of the hall, east",
+ "generator": "ihall_wall",
+ "params": {
+  "a": [
+   19.2,
+   12.94
+  ],
+  "b": [
+   19.2,
+   0.62
+  ],
+  "z0": 0.78,
+  "z1": 6.84,
+  "t": 0.51,
+  "openings": [
+   {
+    "at": 6.15,
+    "w": 1.43,
+    "sill": 0.78,
+    "head": 3.71
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-assembly-room",
+  "finish-interior"
+ ],
+ "finish": {
+  "claim": "finish-interior"
+ }
+}

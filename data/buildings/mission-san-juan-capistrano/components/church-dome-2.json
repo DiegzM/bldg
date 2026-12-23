@@ -1,0 +1,50 @@
+{
+  "id": "church-dome-2",
+  "name": "Nave dome 1",
+  "generator": "sail_vault",
+  "params": {
+    "ring": [
+      [
+        0.25,
+        18.8
+      ],
+      [
+        8.65,
+        18.8
+      ],
+      [
+        8.65,
+        27.9
+      ],
+      [
+        0.25,
+        27.9
+      ]
+    ],
+    "center": [
+      4.45,
+      23.35
+    ],
+    "spring": 7.9,
+    "radius": 6.15,
+    "flat": 0.98
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-domes",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

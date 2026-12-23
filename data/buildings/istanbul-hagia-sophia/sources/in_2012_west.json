@@ -1,0 +1,25 @@
+{
+  "id": "in_2012_west",
+  "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Interior_HDR.jpg",
+  "title": "Nave looking west, 2012",
+  "kind": "photo",
+  "note": "West half dome, great west window as one half-round lattice, the west gallery opening with three arches on paired columns, round panels, ring lamps.",
+  "date": "2012-04-21",
+  "date_basis": "camera date",
+  "author": "Özgür Zeyhan",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "405b9ae219ed3e76208509e151a97c5dc6285efecaf13a03cdedcafef479a21c",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0085,
+    "lon": 28.98,
+    "heading_deg": 303,
+    "shows": "nave looking west",
+    "approximate": true
+  }
+}

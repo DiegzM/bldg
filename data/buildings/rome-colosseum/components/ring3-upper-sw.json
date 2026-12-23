@@ -1,0 +1,79 @@
+{
+  "id": "ring3-upper-sw",
+  "name": "Brick wall on the third ring, part that fell",
+  "generator": "colos_high_wall",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 14.0,
+    "depth": 1.3,
+    "z0": 24.39,
+    "z1": 29.7,
+    "window": {
+      "half": 0.8,
+      "sill": 25.8,
+      "head": 28.2,
+      "open": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        69,
+        71,
+        74,
+        76,
+        78
+      ],
+      "blocked": "+#97806f"
+    },
+    "bays": [
+      53,
+      59
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "valid_to": 1349,
+  "claims": [
+    "c-rings",
+    "c-plan",
+    "c-ring3-old-window",
+    "c-fin-brick",
+    "c-col-brick"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  }
+}

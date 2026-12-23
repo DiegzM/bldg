@@ -1,0 +1,54 @@
+{
+  "id": "attic-porch-south-cornice",
+  "name": "Attic over the side entrance, south: cornice",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 18.5,
+    "height": 0.9,
+    "depth": 0.7,
+    "path": [
+      [
+        100.0,
+        1.0
+      ],
+      [
+        131.0,
+        1.0
+      ],
+      [
+        131.0,
+        14.0
+      ],
+      [
+        100.0,
+        14.0
+      ]
+    ],
+    "closed": true,
+    "parts": "cornice",
+    "back": 0.6
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-attics",
+    "c-stone-date",
+    "c-gone-middle",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

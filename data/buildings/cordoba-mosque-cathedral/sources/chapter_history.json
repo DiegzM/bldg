@@ -1,0 +1,13 @@
+{
+  "id": "chapter_history",
+  "url": "https://mezquita-catedraldecordoba.es/en/descubre-el-monumento/la-historia/",
+  "title": "History of the building, on the site of the cathedral chapter",
+  "kind": "text",
+  "status": "ok",
+  "note": "Dated works: 1489 nave, 1599 to 1607 vaults, 1748 stalls, 1879 to 1923 restoration with new roof and marble floor, 1931 to 1936 lower floor in the first hall.",
+  "fail_count": 0,
+  "sha256": "0de03e7ecd7cd090481e2ea5ab0f09d9200774412170c79e05c758308c85f132",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

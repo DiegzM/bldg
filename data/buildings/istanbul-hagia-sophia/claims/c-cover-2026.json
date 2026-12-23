@@ -1,0 +1,16 @@
+{
+  "id": "c-cover-2026",
+  "attribute": "works.cover over the dome",
+  "value": "temporary steel roof with grey tarpaulin over the dome",
+  "valid_from": 2026,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "karar_2026",
+    "ntv_2026"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

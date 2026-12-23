@@ -1,0 +1,25 @@
+{
+  "id": "commons_avenue_1986",
+  "url": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico,_calles_y_plazas_1986_01.jpg",
+  "title": "Commons: Post Office and tower, July 1986",
+  "kind": "photo",
+  "note": "The avenue from the north.",
+  "date": "1986-07",
+  "date_basis": "date taken, on the file page",
+  "author": "LBM1948",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "731605c8c72c0c5c625df36c3aa63d39f4efe76f7bf4ae6d40c63a6fcfc3fdfa",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.435477,
+    "lon": -99.140674,
+    "heading_deg": 178,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

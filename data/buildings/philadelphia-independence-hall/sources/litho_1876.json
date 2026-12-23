@@ -1,0 +1,24 @@
+{
+  "id": "litho_1876",
+  "url": "https://www.loc.gov/pictures/item/2009633673/",
+  "title": "Lithograph: Independence Hall 1876",
+  "kind": "drawing",
+  "note": "whole group from the north-east with both Mills rows",
+  "date": "1875",
+  "date_basis": "copyright date",
+  "publisher": "Library of Congress",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "blocked",
+  "fail_count": 0,
+  "view": {
+    "lat": 39.9493,
+    "lon": -75.1488,
+    "heading_deg": 225,
+    "shows": "the group from Fifth and Chestnut",
+    "approximate": true
+  }
+}

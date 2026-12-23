@@ -1,0 +1,40 @@
+{
+  "id": "buddha-body-1181",
+  "name": "The Buddha burned: body without hands",
+  "generator": "ndj_buddha",
+  "params": {
+    "at": [
+      0,
+      0.4,
+      7.32
+    ],
+    "height": 9.6,
+    "knees": 12.1,
+    "deep": 9.6,
+    "shoulders": 8.9,
+    "neck": 1.8,
+    "faces": 6000,
+    "hand": 1.15,
+    "sleeve": 1.0,
+    "hands": false,
+    "cut": 0.8
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1181,
+  "valid_to": 1185,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-buddha-ruin",
+    "c-color-bronze"
+  ],
+  "replaces": "buddha-body-757",
+  "color": {
+    "claim": "c-color-bronze"
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "west-mid-entablature-n",
+ "name": "West middle cornice, north",
+ "generator": "brt_entablature",
+ "params": {
+  "path": [
+   [
+    -19.5,
+    -43.0
+   ],
+   [
+    -19.5,
+    -44.9
+   ],
+   [
+    -16.7,
+    -44.9
+   ]
+  ],
+  "z": 22.906,
+  "height": 3.738,
+  "depth": 1.1,
+  "back": 0.8,
+  "teeth": 0.42,
+  "blocks": 1.0
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-west-portico",
+  "c-levels",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

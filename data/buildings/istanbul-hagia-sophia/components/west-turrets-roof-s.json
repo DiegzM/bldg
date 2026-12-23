@@ -1,0 +1,31 @@
+{
+  "id": "west-turrets-roof-s",
+  "name": "Lead dome of a stair head",
+  "generator": "hsoph_domed_house",
+  "params": {
+    "sides": 12,
+    "radius": 1.95,
+    "height": 3.85,
+    "dome": 1.4,
+    "part": "lead"
+  },
+  "position": [
+    -36,
+    -10,
+    29.3
+  ],
+  "valid_from": 537,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-lead"
+  },
+  "color": {
+    "claim": "c-col-lead"
+  },
+  "claims": [
+    "c-halfdomes",
+    "c-roofs",
+    "c-fin-lead",
+    "c-col-lead"
+  ]
+}

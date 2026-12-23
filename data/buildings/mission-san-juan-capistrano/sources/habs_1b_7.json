@@ -1,0 +1,25 @@
+{
+  "id": "habs_1b_7",
+  "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Photographed_by_Henry_F._Withey_June_1936_VIEW_OF_SANCTUARY_OF_SERRA%27S_CHURCH_-_Mission_San_Juan_Capistrano,_Serra%27s_Church,_Olive_Street,_HABS_CAL,30-SAJUC,1B-7.tif",
+  "title": "HABS photo 1B-7: view of the sanctuary, Serra chapel",
+  "kind": "photo",
+  "note": "",
+  "date": "1936-06",
+  "date_basis": "printed on the file: photographed June 1936",
+  "author": "Henry F. Withey, Historic American Buildings Survey",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "1646759cbb517ce635c5c55950fcb08a1e27faffe60923cfe921f0bace051250",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.662,
+    "heading_deg": 8,
+    "shows": "whole reredos, two tiers with finials",
+    "approximate": true
+  }
+}

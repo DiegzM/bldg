@@ -1,0 +1,553 @@
+{
+  "schema_version": 1,
+  "id": "philadelphia-independence-hall",
+  "name": "Independence Hall",
+  "address": "520 Chestnut Street, Philadelphia, PA",
+  "type": "civic",
+  "place": {
+    "city": "Philadelphia",
+    "region": "PA",
+    "country": "US"
+  },
+  "tags": [
+    "georgian",
+    "state house",
+    "clock tower",
+    "arcade",
+    "museum"
+  ],
+  "also_called": [
+    "Pennsylvania State House",
+    "Old State House",
+    "State House of Pennsylvania"
+  ],
+  "summary": "The brick State House of colonial Pennsylvania, begun in 1732, where the Declaration of Independence and the United States Constitution were debated and signed. Its tower, steeple, wings and clock have each been taken away and put back; the model shows it for any year from 1735.",
+  "status_today": "stands",
+  "location": {
+    "lat": 39.9488625,
+    "lon": -75.1502253,
+    "bearing_deg": 9.1,
+    "accuracy_m": 1,
+    "origin": "the south-west ground corner of the main block (not the tower or wings), at the height of the Chestnut Street pavement: model (0, 0, 0)",
+    "basis": "Laid the measured footprint (HABS plans: main block, tower, arcades and wings) over the 29-point OpenStreetMap outline and searched shift and turn together. Best fit at 9.06 degrees; the model edge lies a median 0.43 m, and 9 times in 10 within 0.9 m, from the outline, which seems to follow the eaves. OpenStreetMap also gives the spire a height of 51.39 m, the same as the HABS section. Checked again on two aerials: trees and strong lean leave 1 to 3 m of doubt there, so they neither move nor confirm the pin closer than that.",
+    "sources": [
+      "osm_outline",
+      "habs_09",
+      "habs_14",
+      "habs_15",
+      "lidar_3dep"
+    ],
+    "elevation": {
+      "height_m": 9.7,
+      "datum": "NAVD 88 (North American Vertical Datum of 1988)",
+      "accuracy_m": 0.2,
+      "level": "documented",
+      "basis": "Lidar bare earth on the Chestnut Street pavement before the front reads 9.6 to 9.8 m all along; the yard behind reads 10.1 m. Only this one height source was found.",
+      "sources": [
+        "lidar_3dep"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Congress Hall",
+      "address": "Sixth and Chestnut Streets",
+      "why": "the separate brick building at the west end of the group (1787-89), not modeled"
+    },
+    {
+      "name": "Old City Hall",
+      "address": "Fifth and Chestnut Streets",
+      "why": "the matching separate building at the east end (1790-91), not modeled"
+    },
+    {
+      "name": "Philadelphia City Hall",
+      "address": "Broad and Market Streets",
+      "why": "the much larger 19th century city hall"
+    },
+    {
+      "name": "Copies of Independence Hall",
+      "address": "elsewhere in the United States",
+      "why": "several later buildings imitate its front and steeple"
+    }
+  ],
+  "orientation": "front faces north onto Chestnut Street (about 9 degrees east of north); the tower stands behind, on the south side. Model axes: +X runs along the front to the east, +Y to the north; the origin is the south-west corner of the main block; height 0 is the Chestnut Street pavement",
+  "notes": "Sizes come from the 45-sheet Historic American Buildings Survey set, recorded with stereo photographs in 1985 to 1990. The real building is slightly out of square; the model is square. Congress Hall and Old City Hall, which stand at both ends, are left out. Lost parts are scaled from old views against parts that still stand. Carved work (capitals, masks, frieze, wreaths) is drawn as plain stand-ins.",
+  "open_questions": [
+    "What did the south side look like from 1735 to 1750, before the tower? No view was found. A door and one tall stair window are drawn as a guess.",
+    "How large was the cupola of 1735 to 1750? Only the 1732 drawing shows it; its sizes are scaled from that sheet.",
+    "How high was the first steeple? Its shape and sizes come from one engraving of the view in 1778; the 1752 map view, drawn before it was finished, shows a pointed cap instead of the small dome.",
+    "In which years did the three glazed lanterns stand on the main roof? They are there in 1847 and gone in 1896; drawn 1828 to 1860.",
+    "When did the Mills rows get their round skylights? After 1847 and before 1875; drawn from 1860. The back of the rows is a guess.",
+    "When did the east wing's chimneys change? A small one stands on the ridge in 1900, a big double one in 1959, none on the plan of 1986; drawn as changing in 1930 and 1975.",
+    "What did the Assembly Room look like from 1816 to 1831, with its paneling gone? No picture was found.",
+    "What are the true colors of the west wall clock? The one close color photo has turned red, so its dark dial and gold numerals are matched by eye.",
+    "The second floor (Long Gallery, two chambers) and the garret are measured in the survey but not modeled inside."
+  ],
+  "searched": [
+    {
+      "where": "Library of Congress, HABS PA-1430",
+      "query": "measured drawings, photographs, captions",
+      "result": "45 sheets; 18 read at full size (plans, elevations, sections, Assembly Room). 715 photographs listed, 17 opened, 10 used; the 1959 photos captioned west wing show the east wing",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Library of Congress, prints and photographs",
+      "query": "Independence Hall; State House Philadelphia; stereographs",
+      "result": "about 40 pictures opened, 1752 to 2013; 24 used. The large scans of the 1847 and 1896 views were read as well",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Park Service pages and handbook 17",
+      "query": "architecture, steeple, bells and clocks, rooms, furnishings",
+      "result": "dates of nearly every change; no picture of the south side before the tower",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Park Service report server (IRMA)",
+      "query": "historic structure reports",
+      "result": "server error twice; the reports were not read",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Independence Hall",
+      "result": "refused twice for too many requests, then answered; nothing used beyond the library pictures",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Web search",
+      "query": "State House before the tower, south side and stair",
+      "result": "only that the stair stood at the south end of the hall; empty cell",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Web search",
+      "query": "Mills buildings, skylights or roof changes 1850 to 1870",
+      "result": "nothing; empty cell",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Web search",
+      "query": "Assembly Room between 1816 and 1831",
+      "result": "texts only: paneling sold in 1816, walls painted stone color for 1824; no view",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Web search",
+      "query": "color of the west wall clock of 1973",
+      "result": "nothing",
+      "date": "2026-12-22"
+    }
+  ],
+  "history": [
+    {
+      "year": 1732,
+      "text": "Building of the State House begins, with Edmund Woolley as master builder and Andrew Hamilton in charge.",
+      "sources": [
+        "nps_architecture"
+      ]
+    },
+    {
+      "year": 1735,
+      "text": "The Pennsylvania Assembly begins to meet in the unfinished building.",
+      "sources": [
+        "nps_architecture"
+      ]
+    },
+    {
+      "year": 1736,
+      "text": "The wing buildings and arcades are in use.",
+      "sources": [
+        "habs_01"
+      ]
+    },
+    {
+      "year": 1750,
+      "text": "The Assembly orders a brick tower with a stair and a belfry.",
+      "sources": [
+        "nps_handbook"
+      ]
+    },
+    {
+      "year": 1753,
+      "text": "The bell now called the Liberty Bell is hung in the new wooden steeple, and Thomas Stretch's clock is put up.",
+      "sources": [
+        "nps_clocks"
+      ]
+    },
+    {
+      "year": 1776,
+      "text": "The Declaration of Independence is adopted in the Assembly Room.",
+      "sources": [
+        "nps_handbook"
+      ]
+    },
+    {
+      "year": 1781,
+      "text": "The rotten steeple is taken down and the brick tower gets a low roof.",
+      "sources": [
+        "nps_change"
+      ]
+    },
+    {
+      "year": 1787,
+      "text": "The United States Constitution is drafted and signed in the Assembly Room.",
+      "sources": [
+        "habs_01"
+      ]
+    },
+    {
+      "year": 1812,
+      "text": "The old wings are pulled down for new offices by Robert Mills.",
+      "sources": [
+        "nps_change"
+      ]
+    },
+    {
+      "year": 1828,
+      "text": "William Strickland builds the present steeple, with a clock on four sides.",
+      "sources": [
+        "nps_steeple"
+      ]
+    },
+    {
+      "year": 1831,
+      "text": "John Haviland is hired to restore the Assembly Room.",
+      "sources": [
+        "nps_architecture"
+      ]
+    },
+    {
+      "year": 1876,
+      "text": "Henry Seybert gives a new bell and clock for the Centennial.",
+      "sources": [
+        "nps_clocks"
+      ]
+    },
+    {
+      "year": 1896,
+      "text": "The Mills offices are removed; wings and arcades like the first ones are up by 1898.",
+      "sources": [
+        "nps_change"
+      ]
+    },
+    {
+      "year": 1951,
+      "text": "The National Park Service takes over the care of the building.",
+      "sources": [
+        "nps_handbook"
+      ]
+    },
+    {
+      "year": 1965,
+      "text": "The Park Service finishes its restoration of the Assembly Room.",
+      "sources": [
+        "nps_restoring"
+      ]
+    },
+    {
+      "year": 1973,
+      "text": "A copy of the first clock and its case goes up on the west wall.",
+      "sources": [
+        "stretch_wiki"
+      ]
+    }
+  ],
+  "interior": {
+    "eye": [21.0, 6.8, 2.4],
+    "target": [31.0, 6.8, 2.6],
+    "walk": [
+      [20.2, 1.2],
+      [29.2, 12.4]
+    ],
+    "ceiling": 6.4
+  },
+  "seen_from": "north-west",
+  "ground": [],
+  "landscape": {
+    "dry": 0.25,
+    "earthworks": [
+      {
+        "what": "Vine Street and Delaware expressways and the bridge approach, dug in or banked up",
+        "along": [
+          [
+            [39.94817, -75.11819],
+            [39.94857, -75.11896],
+            [39.9501, -75.12087],
+            [39.95097, -75.12302],
+            [39.95533, -75.14774],
+            [39.95661, -75.14915],
+            [39.9572, -75.15139],
+            [39.95726, -75.15235],
+            [39.95698, -75.15408],
+            [39.95703, -75.15538]
+          ],
+          [
+            [39.92442, -75.14713],
+            [39.93525, -75.1447],
+            [39.93947, -75.14324],
+            [39.94339, -75.14279]
+          ],
+          [
+            [39.96807, -75.13059],
+            [39.96646, -75.13575],
+            [39.96566, -75.13707],
+            [39.96463, -75.13814],
+            [39.96256, -75.13964],
+            [39.96038, -75.14066],
+            [39.95724, -75.1414],
+            [39.95429, -75.14161]
+          ],
+          [
+            [39.95429, -75.14161],
+            [39.95182, -75.14147],
+            [39.94818, -75.14205]
+          ],
+          [
+            [39.94946, -75.14146],
+            [39.95122, -75.14106],
+            [39.95414, -75.14089]
+          ],
+          [
+            [39.95414, -75.14089],
+            [39.95845, -75.14071],
+            [39.96051, -75.1402]
+          ],
+          [
+            [39.96262, -75.13919],
+            [39.96328, -75.13873]
+          ],
+          [
+            [39.96365, -75.13845],
+            [39.96587, -75.13616]
+          ],
+          [
+            [39.96775, -75.13078],
+            [39.96796, -75.13002]
+          ],
+          [
+            [39.9484, -75.11928],
+            [39.94796, -75.11852]
+          ],
+          [
+            [39.94124, -75.14346],
+            [39.9384, -75.14397]
+          ],
+          [
+            [39.9571, -75.15582],
+            [39.95875, -75.1687]
+          ],
+          [
+            [39.95731, -75.15132],
+            [39.95763, -75.14998],
+            [39.95768, -75.14888],
+            [39.95704, -75.1452]
+          ],
+          [
+            [39.95931, -75.1732],
+            [39.95999, -75.1787]
+          ],
+          [
+            [39.94652, -75.14239],
+            [39.94534, -75.14264]
+          ]
+        ],
+        "width_m": 120,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "its ramps",
+        "along": [
+          [
+            [39.95442, -75.14808],
+            [39.95511, -75.14793],
+            [39.9551, -75.1471],
+            [39.95097, -75.12351],
+            [39.95051, -75.122],
+            [39.94983, -75.12067],
+            [39.94911, -75.11972],
+            [39.94823, -75.1193],
+            [39.94763, -75.11875]
+          ],
+          [
+            [39.94846, -75.11808],
+            [39.94857, -75.11896]
+          ],
+          [
+            [39.95551, -75.14789],
+            [39.95567, -75.14786],
+            [39.9557, -75.14759]
+          ],
+          [
+            [39.94344, -75.14321],
+            [39.93862, -75.14392],
+            [39.93532, -75.14494],
+            [39.92442, -75.14738]
+          ],
+          [
+            [39.94815, -75.14178],
+            [39.95114, -75.14121],
+            [39.95386, -75.14109]
+          ],
+          [
+            [39.95418, -75.14104],
+            [39.95509, -75.14107],
+            [39.95599, -75.1416],
+            [39.95656, -75.1425],
+            [39.95707, -75.14421],
+            [39.95778, -75.14928],
+            [39.95695, -75.15325],
+            [39.95703, -75.15538]
+          ],
+          [
+            [39.95667, -75.14202],
+            [39.957, -75.14112],
+            [39.9576, -75.14051],
+            [39.96149, -75.13982],
+            [39.96347, -75.13859],
+            [39.96517, -75.13704],
+            [39.96599, -75.13599],
+            [39.96656, -75.13488],
+            [39.96796, -75.13002]
+          ],
+          [
+            [39.93037, -75.14558],
+            [39.9311, -75.14479],
+            [39.9311, -75.14436],
+            [39.93084, -75.14424]
+          ],
+          [
+            [39.96072, -75.14054],
+            [39.957, -75.14144]
+          ],
+          [
+            [39.95528, -75.14161],
+            [39.95429, -75.14161]
+          ],
+          [
+            [39.93917, -75.14332],
+            [39.94118, -75.14308]
+          ],
+          [
+            [39.96432, -75.13849],
+            [39.96276, -75.1397],
+            [39.96058, -75.14091]
+          ],
+          [
+            [39.95925, -75.1415],
+            [39.9572, -75.14203]
+          ],
+          [
+            [39.95535, -75.14075],
+            [39.95689, -75.14074]
+          ],
+          [
+            [39.9571, -75.15582],
+            [39.95821, -75.16402],
+            [39.95869, -75.1647],
+            [39.95958, -75.16442],
+            [39.95952, -75.16399],
+            [39.95906, -75.16392]
+          ],
+          [
+            [39.95738, -75.14239],
+            [39.95716, -75.14311]
+          ],
+          [
+            [39.95851, -75.16778],
+            [39.9581, -75.16448]
+          ],
+          [
+            [39.95692, -75.1517],
+            [39.9565, -75.14947],
+            [39.95601, -75.14911],
+            [39.95497, -75.14923],
+            [39.95489, -75.1489],
+            [39.95516, -75.14828]
+          ],
+          [
+            [39.9389, -75.14342],
+            [39.93858, -75.14295],
+            [39.93852, -75.14233]
+          ],
+          [
+            [39.95933, -75.17336],
+            [39.95999, -75.1787]
+          ],
+          [
+            [39.95479, -75.14053],
+            [39.95564, -75.14056]
+          ],
+          [
+            [39.95935, -75.16541],
+            [39.95968, -75.16517],
+            [39.9597, -75.16486]
+          ],
+          [
+            [39.95863, -75.16781],
+            [39.95875, -75.1687]
+          ],
+          [
+            [39.95784, -75.16493],
+            [39.95773, -75.1642]
+          ],
+          [
+            [39.95569, -75.14827],
+            [39.95627, -75.1487]
+          ],
+          [
+            [39.95701, -75.15002],
+            [39.95732, -75.15012]
+          ],
+          [
+            [39.95966, -75.17839],
+            [39.95926, -75.17694],
+            [39.95905, -75.17675]
+          ],
+          [
+            [39.94968, -75.14215],
+            [39.94957, -75.14198]
+          ],
+          [
+            [39.94654, -75.14256],
+            [39.94536, -75.14281]
+          ],
+          [
+            [39.95927, -75.17674],
+            [39.95922, -75.17569]
+          ],
+          [
+            [39.95432, -75.14036],
+            [39.95444, -75.1405]
+          ],
+          [
+            [39.95592, -75.14784],
+            [39.95625, -75.14762]
+          ]
+        ],
+        "width_m": 60,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "a disused railway bank to the north",
+        "along": [
+          [
+            [39.95978, -75.15447],
+            [39.96112, -75.15348],
+            [39.96287, -75.15288],
+            [39.96482, -75.15242],
+            [39.9691, -75.15158]
+          ]
+        ],
+        "width_m": 90,
+        "sources": [
+          "lidar_3dep"
+        ]
+      }
+    ]
+  }
+}

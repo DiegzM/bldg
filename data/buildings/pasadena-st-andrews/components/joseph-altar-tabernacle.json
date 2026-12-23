@@ -1,0 +1,32 @@
+{
+  "id": "joseph-altar-tabernacle",
+  "name": "Altar of St. Joseph while the tabernacle stood on it",
+  "generator": "aisle_altar",
+  "params": {
+    "x": 0.69,
+    "y": 17.5,
+    "z": 1.4,
+    "width": 3.4,
+    "statue": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "valid_to": 2020,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-white"
+  },
+  "replaces": "joseph-altar",
+  "claims": [
+    "c-side-altars",
+    "c-tabernacle-moved",
+    "c-finish-marble",
+    "c-color-white"
+  ]
+}

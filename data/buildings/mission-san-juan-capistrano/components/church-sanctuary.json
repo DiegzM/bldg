@@ -1,0 +1,218 @@
+{
+  "id": "church-sanctuary",
+  "name": "Stone church, sanctuary walls",
+  "generator": "stone_walls",
+  "params": {
+    "lining": "#d0bb92",
+    "runs": [
+      {
+        "a": [
+          10.28,
+          46.6
+        ],
+        "b": [
+          10.28,
+          51.1
+        ],
+        "t": 1.5,
+        "top": 12.7,
+        "openings": [
+          {
+            "at": 2.2,
+            "w": 1.47,
+            "sill": 0.53,
+            "head": 3.43,
+            "top": "round"
+          },
+          {
+            "at": 2.3,
+            "w": 1.0,
+            "sill": 8.85,
+            "head": 10.0,
+            "fill": "glass",
+            "panes": [
+              2,
+              2
+            ],
+            "splay": 0.42,
+            "set": 0.25
+          }
+        ]
+      },
+      {
+        "a": [
+          10.28,
+          51.1
+        ],
+        "b": [
+          8.41,
+          56.33
+        ],
+        "t": 1.45,
+        "top": 12.7
+      },
+      {
+        "a": [
+          8.41,
+          56.33
+        ],
+        "b": [
+          0.49,
+          56.33
+        ],
+        "t": 1.13,
+        "top": 12.7,
+        "openings": [
+          {
+            "at": 2.64,
+            "w": 0.86,
+            "sill": 2.85,
+            "head": 4.85,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 3.96,
+            "w": 0.86,
+            "sill": 2.85,
+            "head": 4.85,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 5.28,
+            "w": 0.86,
+            "sill": 2.85,
+            "head": 4.85,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 2.64,
+            "w": 0.86,
+            "sill": 5.15,
+            "head": 7.07,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 3.96,
+            "w": 0.86,
+            "sill": 5.15,
+            "head": 7.07,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 5.28,
+            "w": 0.86,
+            "sill": 5.15,
+            "head": 7.07,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 2.64,
+            "w": 0.86,
+            "sill": 7.4,
+            "head": 8.95,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 3.96,
+            "w": 0.86,
+            "sill": 7.4,
+            "head": 8.95,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          },
+          {
+            "at": 5.28,
+            "w": 0.86,
+            "sill": 7.4,
+            "head": 8.95,
+            "top": "round",
+            "fill": "niche",
+            "depth": 0.3
+          }
+        ]
+      },
+      {
+        "a": [
+          0.49,
+          56.33
+        ],
+        "b": [
+          -1.38,
+          51.1
+        ],
+        "t": 1.45,
+        "top": 12.7
+      },
+      {
+        "a": [
+          -1.38,
+          51.1
+        ],
+        "b": [
+          -1.38,
+          46.6
+        ],
+        "t": 1.5,
+        "top": 12.7,
+        "openings": [
+          {
+            "at": 2.3,
+            "w": 1.47,
+            "sill": 0.53,
+            "head": 3.43,
+            "top": "round"
+          },
+          {
+            "at": 2.2,
+            "w": 1.0,
+            "sill": 8.85,
+            "head": 10.0,
+            "fill": "glass",
+            "panes": [
+              2,
+              2
+            ],
+            "splay": 0.42,
+            "set": 0.25
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-plan",
+    "c-church-sanctuary",
+    "c-church-niches",
+    "c-church-heights",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

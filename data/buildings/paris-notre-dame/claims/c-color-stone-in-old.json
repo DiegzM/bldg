@@ -1,0 +1,16 @@
+{
+  "id": "c-color-stone-in-old",
+  "attribute": "color.walls_inside",
+  "value": "#b3a488",
+  "level": "inferred",
+  "valid_from": 1182,
+  "valid_to": 2024,
+  "sources": [
+    "fl_nave_2012",
+    "loc_nave_1890"
+  ],
+  "locator": null,
+  "method": "the inside before the cleaning of 2021 to 2024; tone between the two photos",
+  "derived_from": [],
+  "note": ""
+}

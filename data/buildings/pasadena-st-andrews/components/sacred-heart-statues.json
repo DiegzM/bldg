@@ -1,0 +1,53 @@
+{
+  "id": "sacred-heart-statues",
+  "name": "Statues of the Sacred Heart Chapel",
+  "generator": "statues",
+  "params": {
+    "items": [
+      {
+        "at": [
+          23.15,
+          -8.3,
+          2.41
+        ],
+        "h": 0.75,
+        "face": [
+          0,
+          1
+        ],
+        "color": "#c9a24e"
+      },
+      {
+        "at": [
+          23.15,
+          -8.4,
+          5.62
+        ],
+        "h": 1.45,
+        "face": [
+          0,
+          1
+        ],
+        "color": "#d9d2c2"
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-inside-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-sacred-heart",
+    "c-finish-inside-stone",
+    "c-color-stone"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "buddha-head-1691",
+  "name": "Head of 1691",
+  "generator": "ndj_head",
+  "params": {
+    "at": [
+      0,
+      0.05,
+      15.75
+    ],
+    "height": 6.58,
+    "width": 4.75,
+    "deep": 4.7,
+    "knob": 0.17,
+    "curls": 9
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1691,
+  "valid_to": null,
+  "claims": [
+    "c-buddha-size",
+    "c-buddha-years",
+    "c-buddha-shape",
+    "c-color-bronze"
+  ],
+  "replaces": "buddha-head-sheet",
+  "color": {
+    "claim": "c-color-bronze"
+  }
+}

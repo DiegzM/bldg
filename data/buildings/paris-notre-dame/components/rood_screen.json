@@ -1,0 +1,104 @@
+{
+  "id": "rood_screen",
+  "name": "Stone screen before the choir",
+  "generator": "ndame_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          78.35,
+          6.0
+        ],
+        "b": [
+          78.35,
+          -6.0
+        ],
+        "t": 0.6,
+        "z0": 0,
+        "top": 5.0,
+        "openings": [
+          {
+            "at": 6.0,
+            "w": 1.6,
+            "sill": 0,
+            "spring": 2.2,
+            "head": 3.0
+          },
+          {
+            "at": 1.4,
+            "w": 1.2,
+            "sill": 1.2,
+            "spring": 3.0,
+            "head": 4.1,
+            "fill": "blind",
+            "set": 0.2
+          },
+          {
+            "at": 2.9,
+            "w": 1.2,
+            "sill": 1.2,
+            "spring": 3.0,
+            "head": 4.1,
+            "fill": "blind",
+            "set": 0.2
+          },
+          {
+            "at": 4.3,
+            "w": 1.2,
+            "sill": 1.2,
+            "spring": 3.0,
+            "head": 4.1,
+            "fill": "blind",
+            "set": 0.2
+          },
+          {
+            "at": 7.7,
+            "w": 1.2,
+            "sill": 1.2,
+            "spring": 3.0,
+            "head": 4.1,
+            "fill": "blind",
+            "set": 0.2
+          },
+          {
+            "at": 9.1,
+            "w": 1.2,
+            "sill": 1.2,
+            "spring": 3.0,
+            "head": 4.1,
+            "fill": "blind",
+            "set": 0.2
+          },
+          {
+            "at": 10.6,
+            "w": 1.2,
+            "sill": 1.2,
+            "spring": 3.0,
+            "head": 4.1,
+            "fill": "blind",
+            "set": 0.2
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "valid_to": 1708,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-rood-screen",
+    "c-plan-transept",
+    "c-finish-walls",
+    "c-color-stone"
+  ]
+}

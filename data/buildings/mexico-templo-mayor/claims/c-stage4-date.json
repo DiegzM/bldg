@@ -1,0 +1,15 @@
+{
+  "id": "c-stage4-date",
+  "attribute": "stage 4.built",
+  "value": "about 1454",
+  "valid_from": 1454,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mxdesc_etapas"
+  ],
+  "locator": "paragraph on this stage",
+  "method": null,
+  "derived_from": [],
+  "note": "Chronology of Eduardo Matos Moctezuma, from reign of Moctezuma I, 1440 to 1469. Other scholars shift some stages to other rulers."
+}

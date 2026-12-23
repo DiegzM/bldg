@@ -1,0 +1,42 @@
+{
+  "id": "skull-altar",
+  "name": "Structure B, the skull altar",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -8.0,
+        40.9,
+        -1.8,
+        45.8
+      ],
+      "z0": -1.0,
+      "foot": 3.0,
+      "tiers": [
+        {
+          "h": 1.8,
+          "lean": 0
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1486,
+  "valid_to": 1522,
+  "claims": [
+    "c-skull-altar",
+    "c-stage6-date",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  }
+}

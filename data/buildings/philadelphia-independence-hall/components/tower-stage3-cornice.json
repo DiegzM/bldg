@@ -1,0 +1,44 @@
+{
+ "id": "tower-stage3-cornice",
+ "name": "Cornice of the third stage",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    11.33,
+    -9.12
+   ],
+   [
+    21.23,
+    -9.12
+   ],
+   [
+    21.23,
+    0.78
+   ],
+   [
+    11.33,
+    0.78
+   ]
+  ],
+  "z": 20.5,
+  "height": 0.7,
+  "depth": 0.48,
+  "closed": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c-concrete",
+  "attribute": "concrete.finish",
+  "value": "concrete",
+  "level": "documented",
+  "valid_from": 1949,
+  "valid_to": null,
+  "sources": [
+    "paper_1956"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fl_rear_2017",
+  "url": "https://www.flickr.com/photos/31878134@N04/33358758112/",
+  "title": "Flickr 2017: west gable and tower",
+  "kind": "photo",
+  "note": "West gable cornice, round grille and the west clock.",
+  "date": "2017-01-01",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Beth Harper",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "72bcfe29761fc018a660866313f49a893ab13934e609730b6872483bd32d3ce7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.150611,
+    "lon": -118.150266,
+    "heading_deg": 90,
+    "shows": "west gable, apse roof, tower",
+    "approximate": true,
+    "model": {
+      "at": [
+        -71.409,
+        6.058,
+        0.3
+      ],
+      "look": [
+        26.674,
+        3.1,
+        28.837
+      ],
+      "fov": 12.601,
+      "size_px": [
+        800,
+        800
+      ],
+      "residual_px": 7.6,
+      "quality": "rough"
+    }
+  }
+}

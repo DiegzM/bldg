@@ -1,0 +1,45 @@
+{
+  "id": "photo_ne_1880",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non._Fa%C3%A7ade_est_et_c%C3%B4t%C3%A9_nord._-_(Gl.I.A.b.55).jpg",
+  "title": "Photo 1872-85: north-east corner",
+  "kind": "photo",
+  "note": "East front, gap in the north side, five broken or whole north columns standing free.",
+  "date": "1872/1885",
+  "date_basis": "Strasbourg University estimate",
+  "author": "Petros Moraites or William James Stillman",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "32f03a4516e4dafdd6a6242e1d43df80a993908369c0854cb57430d6e055221e",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9723,
+    "lon": 23.7276,
+    "heading_deg": 225,
+    "shows": "east front and north side",
+    "approximate": true,
+    "model": {
+      "at": [
+        99.311,
+        69.447,
+        3.163
+      ],
+      "look": [
+        51.901,
+        20.021,
+        5.423
+      ],
+      "fov": 48.583,
+      "roll_deg": -0.206,
+      "size_px": [
+        1280,
+        766
+      ],
+      "residual_px": 3.1,
+      "quality": "good"
+    }
+  }
+}

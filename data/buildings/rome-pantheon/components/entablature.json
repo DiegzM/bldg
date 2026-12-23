@@ -1,0 +1,99 @@
+{
+  "id": "entablature",
+  "name": "Main cornice of the room",
+  "generator": "panth_rings",
+  "params": {
+    "items": [
+      {
+        "r": 21.78,
+        "z": 10.6,
+        "h": 0.9,
+        "d": 0.3,
+        "kind": "architrave",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "from": 10.445434535225262,
+        "to": 167.56867985333204
+      },
+      {
+        "r": 21.78,
+        "z": 10.6,
+        "h": 0.9,
+        "d": 0.3,
+        "kind": "architrave",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "from": 192.43132014666796,
+        "to": 349.5545654647747
+      },
+      {
+        "r": 21.78,
+        "z": 11.5,
+        "h": 0.8,
+        "d": 0.14,
+        "kind": "band",
+        "inward": true,
+        "color": "#6a2e2e",
+        "segments": 84,
+        "from": 10.445434535225262,
+        "to": 167.56867985333204
+      },
+      {
+        "r": 21.78,
+        "z": 11.5,
+        "h": 0.8,
+        "d": 0.14,
+        "kind": "band",
+        "inward": true,
+        "color": "#6a2e2e",
+        "segments": 84,
+        "from": 192.43132014666796,
+        "to": 349.5545654647747
+      },
+      {
+        "r": 21.78,
+        "z": 12.3,
+        "h": 0.8,
+        "d": 0.75,
+        "kind": "cornice",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "blocks": 0.95,
+        "from": 10.445434535225262,
+        "to": 167.56867985333204
+      },
+      {
+        "r": 21.78,
+        "z": 12.3,
+        "h": 0.8,
+        "d": 0.75,
+        "kind": "cornice",
+        "inward": true,
+        "color": "#ddd8cc",
+        "segments": 84,
+        "blocks": 0.95,
+        "from": 192.43132014666796,
+        "to": 349.5545654647747
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 125,
+  "valid_to": null,
+  "claims": [
+    "c-built",
+    "c-inner-levels",
+    "c-color-white-marble",
+    "c-color-porphyry"
+  ],
+  "color": {
+    "claim": "c-color-white-marble"
+  }
+}

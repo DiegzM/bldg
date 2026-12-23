@@ -1,0 +1,16 @@
+{
+  "id": "c-fire-1933",
+  "attribute": "dates.fire",
+  "value": "night of 27 to 28 February 1933",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bt_geschichte",
+    "wiki_de"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

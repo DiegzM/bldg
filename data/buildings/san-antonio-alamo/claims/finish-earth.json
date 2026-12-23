@@ -1,0 +1,13 @@
+{
+  "id": "finish-earth",
+  "attribute": "finish.earth",
+  "value": "stucco",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": null,
+  "method": "Packed earth, drawn with a rough plain surface.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concourse-stair-arch-north",
+  "name": "Arch over the street stairs, north",
+  "generator": "pnyc_archring",
+  "params": {
+    "r0": 2.33,
+    "r1": 2.95,
+    "spring": 4.6,
+    "out": 0.1
+  },
+  "position": [
+    56.05,
+    111.55,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

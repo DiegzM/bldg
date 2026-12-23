@@ -1,0 +1,40 @@
+{
+  "id": "arena-earth-1874",
+  "name": "Arena filled with earth, west part",
+  "generator": "colos_arena",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "edge": 53.32,
+    "z": -0.6,
+    "thick": 5.4,
+    "x1": -3,
+    "rail": 1.0,
+    "trench": [
+      3.4,
+      -20
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1874,
+  "valid_to": 1938,
+  "claims": [
+    "c-dig-1874",
+    "c-fin-earth",
+    "c-col-earth"
+  ],
+  "replaces": "arena-earth",
+  "finish": {
+    "claim": "c-fin-earth"
+  },
+  "color": {
+    "claim": "c-col-earth"
+  }
+}

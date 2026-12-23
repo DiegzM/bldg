@@ -1,0 +1,47 @@
+{
+  "id": "court-gate-piers",
+  "name": "Stone piers of the court gate",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        17.57,
+        -0.05,
+        -1,
+        18.240000000000002,
+        1.16,
+        3.76
+      ],
+      [
+        21.8,
+        -0.05,
+        -1,
+        22.470000000000002,
+        1.16,
+        3.76
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1912,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-carving"
+  },
+  "color": {
+    "claim": "color-carving"
+  },
+  "claims": [
+    "c-arcade-1912",
+    "c-compound-built",
+    "c-convento-plan",
+    "c-convento-heights",
+    "finish-carving",
+    "color-carving"
+  ]
+}

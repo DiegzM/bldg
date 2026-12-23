@@ -1,0 +1,44 @@
+{
+  "id": "aerial_1955_sw",
+  "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_de_Paris-_vue_a%C3%A9rienne_2_Archives_nationales_20130290-10.jpg",
+  "title": "Aerial, October 1955: from the southwest",
+  "kind": "photo",
+  "note": "Whole church, tower roofs and stair caps, roof dormers, statues on the spire, the sacristy with its hipped roof and gabled windows, the priests' house beside the nave.",
+  "archive_url": null,
+  "sha256": "98e459e83e1f29f459fed20f3ae5813891b7549c245162d96edcc780dda04d3f",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "date": "1955-10",
+  "date_basis": "caption of the series",
+  "author": "Ministère de la Reconstruction et de l'Urbanisme",
+  "publisher": "Archives nationales, on Wikimedia Commons",
+  "view": {
+    "lat": 48.8515,
+    "lon": 2.3478,
+    "heading_deg": 50,
+    "shows": "from the southwest, in the air",
+    "approximate": true,
+    "model": {
+      "at": [
+        -59.432,
+        -127.352,
+        92.538
+      ],
+      "look": [
+        47.159,
+        -27.167,
+        26.738
+      ],
+      "fov": 45.614,
+      "size_px": [
+        969,
+        731
+      ],
+      "residual_px": 8.7,
+      "quality": "rough"
+    }
+  }
+}

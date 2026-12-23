@@ -1,0 +1,24 @@
+{
+  "id": "gate_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein,_Bayern.jpg",
+  "title": "Gatehouse and Square Tower from the north-east, 2019",
+  "kind": "photo",
+  "note": "Scaffolds at one gate turret and at the road wall.",
+  "date": "2019-08-21",
+  "date_basis": "EXIF",
+  "author": "Woffka rus",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.5583,
+    "lon": 10.7512,
+    "heading_deg": 235,
+    "shows": "gate side",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "02677594612b21832fdef78e505e2ad4e2ac36b93367bddcc9cd5af41d1ef134",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

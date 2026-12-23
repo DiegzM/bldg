@@ -1,0 +1,18 @@
+{
+  "id": "c-dome",
+  "attribute": "dome.outline",
+  "value": "drum radius 13.45 m, widest 14.45 m at 47.6 m, lotus rim at 61.0 m, finial foot 65.0 m, tip 73.7 m above the terrace",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "bourne_1080",
+    "front_long_lens",
+    "va_section",
+    "wp_koch_table"
+  ],
+  "locator": null,
+  "method": "outline read off two fitted cameras, 1860s and 2019, which agree within 0.15 m; the shoulder is taken from the inner edge of the sight lines, since the camera looks up at it; tip agrees with Koch and Barraud (67.97 m over the plinth)",
+  "derived_from": [],
+  "note": ""
+}

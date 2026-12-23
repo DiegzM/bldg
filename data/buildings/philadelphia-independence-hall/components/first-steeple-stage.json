@@ -1,0 +1,54 @@
+{
+ "id": "first-steeple-stage",
+ "name": "First steeple, square stage",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "drum",
+    "n": 4,
+    "r": 3.47,
+    "z0": 21.7,
+    "z1": 27.4,
+    "cornice": [
+     0.5,
+     0.48
+    ],
+    "pilaster": [
+     0.45,
+     0.1
+    ],
+    "pilaster_at": [
+     0.36,
+     6.58
+    ],
+    "arch": [
+     1.1,
+     23.2,
+     25.6
+    ],
+    "sash": [
+     4,
+     8
+    ]
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": 1781,
+ "claims": [
+  "c-steeple-first",
+  "c-steeple-first-height",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

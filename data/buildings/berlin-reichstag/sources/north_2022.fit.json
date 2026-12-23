@@ -1,0 +1,156 @@
+{
+ "source": "north_2022",
+ "size_px": [
+  1280,
+  960
+ ],
+ "points": [
+  {
+   "px": [
+    188,
+    360
+   ],
+   "at": [
+    -68.2,
+    40,
+    22.9
+   ],
+   "what": "NE tower N column cap"
+  },
+  {
+   "px": [
+    160,
+    641
+   ],
+   "at": [
+    -68.2,
+    40,
+    7.8
+   ],
+   "what": "its foot"
+  },
+  {
+   "px": [
+    375,
+    385
+   ],
+   "at": [
+    -68.2,
+    30.2,
+    22.9
+   ],
+   "what": "NE tower second N column cap"
+  },
+  {
+   "px": [
+    365,
+    645
+   ],
+   "at": [
+    -68.2,
+    30.2,
+    7.8
+   ],
+   "what": "its foot"
+  },
+  {
+   "px": [
+    72,
+    383
+   ],
+   "at": [
+    -61.4,
+    46.4,
+    22.9
+   ],
+   "what": "NE tower E column cap"
+  },
+  {
+   "px": [
+    153,
+    115
+   ],
+   "at": [
+    -65.6,
+    43.6,
+    39.85
+   ],
+   "what": "NE tower cornice corner"
+  },
+  {
+   "px": [
+    433,
+    175
+   ],
+   "at": [
+    -65.6,
+    26.4,
+    39.85
+   ],
+   "what": "NE tower cornice W end"
+  },
+  {
+   "px": [
+    1055,
+    310
+   ],
+   "at": [
+    -65.6,
+    -26.4,
+    39.85
+   ],
+   "what": "NW tower cornice near corner"
+  },
+  {
+   "px": [
+    1195,
+    338
+   ],
+   "at": [
+    -65.6,
+    -43.6,
+    39.85
+   ],
+   "what": "NW tower cornice W end"
+  },
+  {
+   "px": [
+    931,
+    381
+   ],
+   "at": [
+    -48.5,
+    -26.4,
+    39.85
+   ],
+   "what": "NW tower cornice back"
+  },
+  {
+   "px": [
+    1147,
+    489
+   ],
+   "at": [
+    -68.2,
+    -30.2,
+    22.9
+   ],
+   "what": "NW tower first N column cap"
+  },
+  {
+   "px": [
+    1229,
+    503
+   ],
+   "at": [
+    -68.2,
+    -40,
+    22.9
+   ],
+   "what": "NW tower second N column cap"
+  }
+ ],
+ "note": "Column points lie on the front of the shaft or capital.",
+ "min_z": -3,
+ "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Reichstag_Nordfassade.jpg/1280px-Reichstag_Nordfassade.jpg"
+}

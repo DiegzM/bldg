@@ -1,0 +1,41 @@
+{
+  "id": "front-white",
+  "name": "White plaster band on the court front",
+  "generator": "mqc_piers",
+  "params": {
+    "at": [
+      [
+        -36.68,
+        -0.3,
+        -4.42,
+        0.02
+      ],
+      [
+        4.42,
+        -0.3,
+        36.68,
+        0.02
+      ]
+    ],
+    "z0": 7.9,
+    "z1": 9.62
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 958,
+  "valid_to": null,
+  "claims": [
+    "c-north-front",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

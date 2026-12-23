@@ -1,0 +1,24 @@
+{
+  "id": "garden_19c",
+  "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Taj_Mahal,_India_Wellcome_V0037711.jpg",
+  "title": "Garden from the great gate, 19th century",
+  "kind": "photo",
+  "note": "Garden, channel, central platform, all minarets, dense trees",
+  "date": "1860/1900",
+  "date_basis": "albumen print; trees as before the clearing of about 1900",
+  "author": "Fæ",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1717,
+    "lon": 78.0421,
+    "heading_deg": 0,
+    "shows": "garden and tomb from the gate",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "5058318e0cb8525c9477100902767e3834410e4ee738b66c964b558acc00f983",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

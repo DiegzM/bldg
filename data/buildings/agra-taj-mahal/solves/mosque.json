@@ -1,0 +1,542 @@
+{
+ "unknowns": {
+  "p": {
+   "start": 11,
+   "min": 7,
+   "max": 14
+  },
+  "s": {
+   "start": 20.5,
+   "min": 15,
+   "max": 25
+  },
+  "fy": {
+   "start": 11,
+   "min": 9,
+   "max": 13
+  },
+  "sq": {
+   "start": 28,
+   "min": 20,
+   "max": 36
+  },
+  "ss": {
+   "start": 25,
+   "min": 18,
+   "max": 32
+  },
+  "zq": {
+   "start": 23.4,
+   "min": 19,
+   "max": 28,
+   "near": [
+    23.4,
+    0.5
+   ],
+   "what": "29 gaz in the table"
+  },
+  "zp": {
+   "start": 20.3,
+   "min": 15,
+   "max": 25,
+   "near": [
+    20.3,
+    0.4
+   ],
+   "what": "Koch and Barraud, 20.3 m = 25 gaz, taken as the flank wall"
+  },
+  "za": {
+   "start": 15,
+   "min": 8,
+   "max": 20
+  },
+  "a": {
+   "start": 6,
+   "min": 3.5,
+   "max": 8.5
+  },
+  "n": {
+   "start": 15.5,
+   "min": 11,
+   "max": 19
+  },
+  "nl": {
+   "start": 7,
+   "min": 4,
+   "max": 11
+  },
+  "t": {
+   "start": 27.3,
+   "min": 25,
+   "max": 28.5,
+   "near": [
+    27.3,
+    0.12
+   ],
+   "what": "towers on the map and the aerial, 54.5 to 55.2 m apart"
+  },
+  "ty": {
+   "start": 10.8,
+   "min": 8,
+   "max": 13,
+   "near": [
+    10.8,
+    0.25
+   ],
+   "what": "towers on the map and the aerial"
+  },
+  "kt": {
+   "start": 26,
+   "min": 18,
+   "max": 36
+  },
+  "d": {
+   "start": 16.5,
+   "min": 11,
+   "max": 22
+  },
+  "dy": {
+   "start": 2,
+   "min": -5,
+   "max": 7
+  },
+  "dc": {
+   "start": 37,
+   "min": 25,
+   "max": 48
+  },
+  "ds": {
+   "start": 32,
+   "min": 20,
+   "max": 44
+  }
+ },
+ "points": {
+  "mosque portal spire tip L": [
+   "-138.8 + fy",
+   "-p",
+   "0.8 + sq"
+  ],
+  "mosque portal spire tip R": [
+   "-138.8 + fy",
+   "p",
+   "0.8 + sq"
+  ],
+  "mosque outer spire tip L": [
+   "-138.8 + fy",
+   "-s",
+   "0.8 + ss"
+  ],
+  "mosque outer spire tip R": [
+   "-138.8 + fy",
+   "s",
+   "0.8 + ss"
+  ],
+  "mosque portal parapet L": [
+   "-138.8 + fy",
+   "-p",
+   "0.8 + zq"
+  ],
+  "mosque portal parapet R": [
+   "-138.8 + fy",
+   "p",
+   "0.8 + zq"
+  ],
+  "mosque flank parapet L": [
+   "-138.8 + fy",
+   "-p",
+   "0.8 + zp"
+  ],
+  "mosque flank parapet R": [
+   "-138.8 + fy",
+   "p",
+   "0.8 + zp"
+  ],
+  "mosque arch apex": [
+   "-138.8 + fy",
+   0,
+   "0.8 + za"
+  ],
+  "mosque arch foot L": [
+   "-138.8 + fy",
+   "-a",
+   0.8
+  ],
+  "mosque arch foot R": [
+   "-138.8 + fy",
+   "a",
+   0.8
+  ],
+  "mosque side arch apex L": [
+   "-138.8 + fy",
+   "-n",
+   "0.8 + nl"
+  ],
+  "mosque side arch apex R": [
+   "-138.8 + fy",
+   "n",
+   "0.8 + nl"
+  ],
+  "mosque portal foot L": [
+   "-138.8 + fy",
+   "-p",
+   0.8
+  ],
+  "mosque portal foot R": [
+   "-138.8 + fy",
+   "p",
+   0.8
+  ],
+  "mosque outer spire foot L": [
+   "-138.8 + fy",
+   "-s",
+   0.8
+  ],
+  "mosque outer spire foot R": [
+   "-138.8 + fy",
+   "s",
+   0.8
+  ],
+  "mosque front kiosk tip L": [
+   "-138.8 + ty",
+   "-t",
+   "0.8 + kt"
+  ],
+  "mosque front kiosk tip R": [
+   "-138.8 + ty",
+   "t",
+   "0.8 + kt"
+  ],
+  "mosque middle dome tip": [
+   "-138.8 - dy",
+   0,
+   "0.8 + dc"
+  ],
+  "mosque side dome tip L": [
+   "-138.8 - dy",
+   "-d",
+   "0.8 + ds"
+  ],
+  "mosque side dome tip R": [
+   "-138.8 - dy",
+   "d",
+   "0.8 + ds"
+  ],
+  "guest house portal spire tip L": [
+   "138.8 - fy",
+   "p",
+   "0.8 + sq"
+  ],
+  "guest house portal spire tip R": [
+   "138.8 - fy",
+   "-p",
+   "0.8 + sq"
+  ],
+  "guest house outer spire tip L": [
+   "138.8 - fy",
+   "s",
+   "0.8 + ss"
+  ],
+  "guest house outer spire tip R": [
+   "138.8 - fy",
+   "-s",
+   "0.8 + ss"
+  ],
+  "guest house portal parapet L": [
+   "138.8 - fy",
+   "p",
+   "0.8 + zq"
+  ],
+  "guest house portal parapet R": [
+   "138.8 - fy",
+   "-p",
+   "0.8 + zq"
+  ],
+  "guest house flank parapet R": [
+   "138.8 - fy",
+   "-p",
+   "0.8 + zp"
+  ],
+  "guest house flank parapet L": [
+   "138.8 - fy",
+   "p",
+   "0.8 + zp"
+  ],
+  "guest house arch apex": [
+   "138.8 - fy",
+   0,
+   "0.8 + za"
+  ],
+  "guest house arch foot L": [
+   "138.8 - fy",
+   "a",
+   0.8
+  ],
+  "guest house arch foot R": [
+   "138.8 - fy",
+   "-a",
+   0.8
+  ],
+  "guest house side arch apex L": [
+   "138.8 - fy",
+   "n",
+   "0.8 + nl"
+  ],
+  "guest house side arch apex R": [
+   "138.8 - fy",
+   "-n",
+   "0.8 + nl"
+  ],
+  "guest house portal foot L": [
+   "138.8 - fy",
+   "p",
+   0.8
+  ],
+  "guest house portal foot R": [
+   "138.8 - fy",
+   "-p",
+   0.8
+  ],
+  "guest house outer spire foot L": [
+   "138.8 - fy",
+   "s",
+   0.8
+  ],
+  "guest house outer spire foot R": [
+   "138.8 - fy",
+   "-s",
+   0.8
+  ],
+  "guest house front kiosk tip L": [
+   "138.8 - ty",
+   "t",
+   "0.8 + kt"
+  ],
+  "guest house front kiosk tip R": [
+   "138.8 - ty",
+   "-t",
+   "0.8 + kt"
+  ],
+  "guest house back kiosk tip R": [
+   "138.8 + ty",
+   "-t",
+   "0.8 + kt"
+  ],
+  "guest house middle dome tip": [
+   "138.8 + dy",
+   0,
+   "0.8 + dc"
+  ],
+  "guest house side dome tip R": [
+   "138.8 + dy",
+   "-d",
+   "0.8 + ds"
+  ],
+  "guest house side dome tip L": [
+   "138.8 + dy",
+   "d",
+   "0.8 + ds"
+  ]
+ },
+ "photos": {
+  "guesthouse_2019": {
+   "size_px": [
+    1280,
+    851
+   ],
+   "px": {
+    "guest house portal spire tip L": [
+     381,
+     244
+    ],
+    "guest house portal spire tip R": [
+     667,
+     165
+    ],
+    "guest house outer spire tip L": [
+     280,
+     315
+    ],
+    "guest house outer spire tip R": [
+     829,
+     178
+    ],
+    "guest house portal parapet L": [
+     386,
+     324
+    ],
+    "guest house portal parapet R": [
+     660,
+     262
+    ],
+    "guest house flank parapet R": [
+     680,
+     325
+    ],
+    "guest house flank parapet L": [
+     376,
+     373
+    ],
+    "guest house arch apex": [
+     510,
+     427
+    ],
+    "guest house arch foot L": [
+     440,
+     690
+    ],
+    "guest house arch foot R": [
+     590,
+     690
+    ],
+    "guest house side arch apex L": [
+     331,
+     566
+    ],
+    "guest house side arch apex R": [
+     749,
+     546
+    ],
+    "guest house portal foot L": [
+     381,
+     689
+    ],
+    "guest house portal foot R": [
+     665,
+     692
+    ],
+    "guest house outer spire foot L": [
+     281,
+     688
+    ],
+    "guest house outer spire foot R": [
+     828,
+     691
+    ],
+    "guest house front kiosk tip L": [
+     225,
+     287
+    ],
+    "guest house front kiosk tip R": [
+     957,
+     82
+    ],
+    "guest house back kiosk tip R": [
+     1078,
+     210
+    ],
+    "guest house middle dome tip": [
+     662,
+     83
+    ],
+    "guest house side dome tip R": [
+     875,
+     123
+    ],
+    "guest house side dome tip L": [
+     490,
+     229
+    ]
+   }
+  },
+  "mosque_1976": {
+   "size_px": [
+    1280,
+    835
+   ],
+   "eye": 7.2,
+   "px": {
+    "mosque portal spire tip L": [
+     643,
+     143
+    ],
+    "mosque portal spire tip R": [
+     892,
+     167
+    ],
+    "mosque outer spire tip L": [
+     520,
+     180
+    ],
+    "mosque outer spire tip R": [
+     991,
+     205
+    ],
+    "mosque portal parapet L": [
+     650,
+     212
+    ],
+    "mosque portal parapet R": [
+     890,
+     226
+    ],
+    "mosque flank parapet L": [
+     640,
+     251
+    ],
+    "mosque flank parapet R": [
+     900,
+     264
+    ],
+    "mosque arch apex": [
+     777,
+     308
+    ],
+    "mosque arch foot L": [
+     710,
+     500
+    ],
+    "mosque arch foot R": [
+     845,
+     490
+    ],
+    "mosque side arch apex L": [
+     587,
+     408
+    ],
+    "mosque side arch apex R": [
+     947,
+     407
+    ],
+    "mosque portal foot L": [
+     645,
+     503
+    ],
+    "mosque portal foot R": [
+     897,
+     494
+    ],
+    "mosque outer spire foot L": [
+     522,
+     508
+    ],
+    "mosque outer spire foot R": [
+     992,
+     494
+    ],
+    "mosque front kiosk tip L": [
+     433,
+     137
+    ],
+    "mosque front kiosk tip R": [
+     1047,
+     180
+    ],
+    "mosque middle dome tip": [
+     706,
+     70
+    ],
+    "mosque side dome tip L": [
+     544,
+     125
+    ],
+    "mosque side dome tip R": [
+     857,
+     150
+    ]
+   }
+  }
+ },
+ "check": [],
+ "note": "Scale: Koch and Barraud (25 and 29 gaz = 20.3 and 23.4 m high) and the towers on the map. The two buildings are twins, turned to face each other; floor 0.8 above the terrace."
+}

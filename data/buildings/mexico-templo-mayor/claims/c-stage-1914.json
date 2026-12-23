@@ -1,0 +1,15 @@
+{
+  "id": "c-stage-1914",
+  "attribute": "dig of 1914",
+  "value": "south-west corner of Stages IVa and IVb opened",
+  "valid_from": 1914,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado"
+  ],
+  "locator": "p. 208",
+  "method": null,
+  "derived_from": [],
+  "note": "Manuel Gamio, 1913 and 1914. Widened in 1948 and 1966. The outline of the hole is guessed."
+}

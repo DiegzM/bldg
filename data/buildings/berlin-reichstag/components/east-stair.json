@@ -1,0 +1,43 @@
+{
+ "id": "east-stair",
+ "name": "Stairs of the east vestibule",
+ "generator": "brt_flight",
+ "params": {
+  "a": [
+   5.6,
+   29.5
+  ],
+  "b": [
+   -5.6,
+   29.5
+  ],
+  "z1": 6.4,
+  "z0": 0.27,
+  "n": 32,
+  "go": 0.31,
+  "foot": -0.1
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1996,
+ "claims": [
+  "c-lobbies",
+  "c-opened-1894",
+  "c-stripped-1995",
+  "c-finish-floor",
+  "c-color-floor"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-floor"
+ },
+ "color": {
+  "claim": "c-color-floor"
+ },
+ "note": ""
+}

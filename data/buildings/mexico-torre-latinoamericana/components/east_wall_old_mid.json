@@ -1,0 +1,40 @@
+{
+  "id": "east_wall_old_mid",
+  "name": "Blind brick wall under the shaft",
+  "generator": "party_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          33.55,
+          7.475
+        ],
+        [
+          33.55,
+          14.79
+        ]
+      ]
+    ],
+    "z0": 0,
+    "z1": 17.56
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1953,
+  "valid_to": 2003,
+  "finish": {
+    "claim": "c-east-brick"
+  },
+  "color": {
+    "claim": "c-east-brick-color"
+  },
+  "claims": [
+    "c-east-old",
+    "c-east-year",
+    "c-east-brick",
+    "c-east-brick-color"
+  ]
+}

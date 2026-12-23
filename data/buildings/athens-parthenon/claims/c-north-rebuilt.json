@@ -1,0 +1,17 @@
+{
+  "id": "c-north-rebuilt",
+  "attribute": "north.rebuilt",
+  "value": "the eight fallen north columns and their beams put back up 1922-33, redone with new marble 2001-10",
+  "level": "documented",
+  "valid_from": 1933,
+  "valid_to": null,
+  "sources": [
+    "mallouchou",
+    "ysma_leaflet",
+    "photo_1923a"
+  ],
+  "locator": "dates in both",
+  "method": null,
+  "derived_from": [],
+  "note": "The new white marble shows in all eight columns as large uneven patches; their exact places are not recorded here"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "buddha-rail",
+  "name": "Rail round the seat",
+  "generator": "ndj_railing",
+  "params": {
+    "path": [
+      [
+        -10.8,
+        -10.3
+      ],
+      [
+        10.8,
+        -10.3
+      ],
+      [
+        10.8,
+        10.8
+      ],
+      [
+        -10.8,
+        10.8
+      ]
+    ],
+    "closed": true,
+    "z": 4.24,
+    "h": 1.15,
+    "bay": 2.6,
+    "post": 0.2,
+    "bar": 0.13,
+    "rails": [
+      0.25,
+      0.62,
+      0.95
+    ],
+    "knob": "#697068"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-floor-inside",
+    "c-buddha-rail",
+    "c-color-copper",
+    "c-finish-wood",
+    "c-color-red-inside"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-red-inside"
+  }
+}

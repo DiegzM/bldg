@@ -1,0 +1,39 @@
+{
+  "id": "house-arcade-end",
+  "name": "South end arch of the cloister",
+  "generator": "wall_line",
+  "params": {
+    "length": 2.98,
+    "top": 4.45,
+    "thickness": 0.5,
+    "openings": [
+      {
+        "at": 1.43,
+        "w": 1.9,
+        "sill": 0,
+        "head": 3.45,
+        "top": "round"
+      }
+    ]
+  },
+  "position": [
+    -26.654,
+    36.174,
+    0
+  ],
+  "valid_from": 1802,
+  "valid_to": null,
+  "rotation_deg": -2.4,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-arcades",
+    "c-arcade-size",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

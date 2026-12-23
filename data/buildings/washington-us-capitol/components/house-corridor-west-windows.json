@@ -1,0 +1,136 @@
+{
+  "id": "house-corridor-west-windows",
+  "name": "West windows of the corridor to the House extension",
+  "generator": "uscap_windows",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          4.2,
+          -6.68
+        ],
+        "b": [
+          4.2,
+          6.68
+        ],
+        "openings": [
+          {
+            "at": 1.68,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "tri",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 1.68,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          },
+          {
+            "at": 4.98,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "tri",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 4.98,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          },
+          {
+            "at": 8.38,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "tri",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 8.38,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          },
+          {
+            "at": 11.68,
+            "w": 1.5,
+            "sill": 7.6,
+            "head": 10.45,
+            "case": 0.24,
+            "ledge": 0.2,
+            "hood": "tri",
+            "panes": [
+              2,
+              4
+            ],
+            "shelf": 0.14
+          },
+          {
+            "at": 11.68,
+            "w": 1.15,
+            "sill": 14.05,
+            "head": 15.3,
+            "case": 0.3,
+            "panes": [
+              2,
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    -60.25,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1857,
+  "claims": [
+    "c-corridors",
+    "c-house-ext",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

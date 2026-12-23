@@ -1,0 +1,16 @@
+{
+  "id": "c-color-tiles",
+  "attribute": "color.roof",
+  "value": "#66686b",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "front_2011",
+    "front_2007"
+  ],
+  "locator": null,
+  "method": "middle of samples #b3b2b9, #737478, #acadab, #777773",
+  "derived_from": [],
+  "note": ""
+}

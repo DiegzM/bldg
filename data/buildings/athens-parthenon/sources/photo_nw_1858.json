@@ -1,0 +1,45 @@
+{
+  "id": "photo_nw_1858",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non._Angle_nord-ouest._-_(Gl.I.A.b.53).jpg",
+  "title": "Photo 1858-60: north-west corner",
+  "kind": "photo",
+  "note": "West front in ruin: triangle wall, cornice pieces, two worn figures; low broken north columns behind.",
+  "date": "1858/1860",
+  "date_basis": "Strasbourg University estimate",
+  "author": "Dimitrios Konstantinou",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "0fcec18038850a515e628a36a76ba25f6322db5892cb686e1d56330ebaf52f05",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9719,
+    "lon": 23.7257,
+    "heading_deg": 120,
+    "shows": "west front and north side",
+    "approximate": true,
+    "model": {
+      "at": [
+        -85.609,
+        50.329,
+        -5.351
+      ],
+      "look": [
+        11.139,
+        16.412,
+        10.115
+      ],
+      "fov": 23.861,
+      "roll_deg": -0.845,
+      "size_px": [
+        1280,
+        975
+      ],
+      "residual_px": 4.2,
+      "quality": "good"
+    }
+  }
+}

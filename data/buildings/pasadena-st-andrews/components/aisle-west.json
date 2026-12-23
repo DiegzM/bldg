@@ -1,0 +1,76 @@
+{
+  "id": "aisle-west",
+  "name": "West ends of the aisles",
+  "generator": "masonry",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          0,
+          -0.01
+        ],
+        "b": [
+          0,
+          -4.79
+        ],
+        "t": 0.7,
+        "top": [
+          [
+            0,
+            12.3
+          ],
+          [
+            4.78,
+            10.42
+          ]
+        ],
+        "z0": 0,
+        "openings": []
+      },
+      {
+        "a": [
+          0,
+          19.49
+        ],
+        "b": [
+          0,
+          15.51
+        ],
+        "t": 0.7,
+        "top": [
+          [
+            0,
+            10.42
+          ],
+          [
+            3.98,
+            12.0
+          ]
+        ],
+        "z0": 0,
+        "openings": []
+      }
+    ],
+    "lining": "+#e0d3c6"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-walls"
+  },
+  "color": {
+    "claim": "c-color-walls"
+  },
+  "claims": [
+    "c-built",
+    "c-aisle-size",
+    "c-side-altars",
+    "c-finish-walls",
+    "c-color-walls"
+  ]
+}

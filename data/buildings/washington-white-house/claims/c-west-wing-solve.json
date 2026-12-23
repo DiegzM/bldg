@@ -1,0 +1,17 @@
+{
+  "id": "c-west-wing-solve",
+  "attribute": "west_wing.sizes_1909",
+  "value": "31 x 29 m; plinth top 0.55, sills 0.85, window heads 4.1, string course 4.5, parapet top 7.4 to 7.9 m",
+  "valid_from": 1902,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_wing_1910s",
+    "office_1909",
+    "habs_site"
+  ],
+  "locator": null,
+  "method": "bldg solve west-wing: both photos together on the surveyed main house, position held to the site plan; one standard deviation 0.2 to 0.5 m",
+  "derived_from": [],
+  "note": ""
+}

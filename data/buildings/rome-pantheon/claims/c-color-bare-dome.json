@@ -1,0 +1,15 @@
+{
+  "id": "c-color-bare-dome",
+  "attribute": "color.dome_bare",
+  "value": "#a39a8c",
+  "level": "guessed",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "wiki_en"
+  ],
+  "locator": null,
+  "method": "weathered lime mortar and concrete after the tiles were taken",
+  "derived_from": [],
+  "note": ""
+}

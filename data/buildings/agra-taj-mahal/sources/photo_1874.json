@@ -1,0 +1,24 @@
+{
+  "id": "photo_1874",
+  "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_in_1874.JPG",
+  "title": "Agra 1874",
+  "kind": "photo",
+  "note": "The tomb over the trees of the garden",
+  "date": "1874",
+  "date_basis": "written on the mount",
+  "author": "Francis Frith",
+  "publisher": "Wikimedia Commons",
+  "view": {
+    "lat": 27.1717,
+    "lon": 78.0421,
+    "heading_deg": 0,
+    "shows": "south face over the garden",
+    "approximate": true
+  },
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "a85b8a619bb97e97d2f31c0586c247bbf038e98fbef6da86b3af68144ac0268a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "transept_portal_north",
+  "name": "North transept portal",
+  "generator": "ndame_portals",
+  "params": {
+    "items": [
+      {
+        "a": [
+          80.4,
+          26.0
+        ],
+        "b": [
+          62.3,
+          26.0
+        ],
+        "at": 9.3,
+        "w": 8.6,
+        "spring": 5.2,
+        "head": 10.2,
+        "depth": 2.2,
+        "orders": 4,
+        "door": [
+          4.6,
+          5.3
+        ],
+        "post": 0.5,
+        "figures": [
+          1.9,
+          2.1
+        ],
+        "rows": 3,
+        "lumps": 6
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-color-stone"
+  ],
+  "note": "Figures are plain stand-ins."
+}

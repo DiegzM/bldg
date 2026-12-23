@@ -1,0 +1,30 @@
+{
+  "id": "porch-east-wall-short",
+  "name": "Wall across the east side, cut back",
+  "generator": "panth_blocks",
+  "params": {
+    "items": [
+      [
+        15.3,
+        37.0,
+        -0.01,
+        16.6,
+        46.0,
+        14.05,
+        null
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    1.3
+  ],
+  "valid_from": 1626,
+  "valid_to": 1666,
+  "claims": [
+    "c-porch-east-wall",
+    "c-columns-lost"
+  ],
+  "replaces": "porch-east-wall"
+}

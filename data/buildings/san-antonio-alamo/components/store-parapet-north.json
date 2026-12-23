@@ -1,0 +1,40 @@
+{
+  "id": "store-parapet-north",
+  "name": "Store: battlements, north end",
+  "generator": "ala_parapet",
+  "params": {
+    "path": [
+      [
+        3.0,
+        58.35
+      ],
+      [
+        -2.25,
+        58.35
+      ]
+    ],
+    "z0": 6.37,
+    "z1": 8.3
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-store"
+  },
+  "claims": [
+    "c-grenet-store",
+    "c-store-size",
+    "c-store-gone",
+    "finish-wood",
+    "color-store"
+  ]
+}

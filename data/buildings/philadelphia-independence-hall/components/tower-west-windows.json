@@ -1,0 +1,57 @@
+{
+ "id": "tower-west-windows",
+ "name": "Tower windows, west",
+ "generator": "ihall_sashes",
+ "params": {
+  "a": [
+   11.07,
+   0.03
+  ],
+  "b": [
+   11.07,
+   -9.45
+  ],
+  "openings": [
+   {
+    "at": 4.73,
+    "w": 1.84,
+    "sill": 1.95,
+    "head": 5.05,
+    "panes": [
+     4,
+     6
+    ]
+   },
+   {
+    "at": 4.73,
+    "w": 1.84,
+    "sill": 8.1,
+    "head": 11.25,
+    "panes": [
+     4,
+     6
+    ]
+   }
+  ],
+  "deep": 0.09,
+  "frame": 0.17,
+  "bar": 0.03,
+  "sills": 0.09,
+  "casing": 0
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": null,
+ "claims": [
+  "c-tower-brick",
+  "c-tower-stages",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

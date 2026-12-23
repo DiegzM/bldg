@@ -1,0 +1,104 @@
+{
+  "id": "transept_gables_north",
+  "name": "North front gables",
+  "generator": "ndame_gables",
+  "params": {
+    "items": [
+      {
+        "a": [
+          75.5,
+          26.3
+        ],
+        "b": [
+          66.7,
+          26.3
+        ],
+        "z": 10.5,
+        "h": 6.6,
+        "t": 0.3,
+        "eyes": [
+          [
+            0,
+            2.3,
+            0.7
+          ]
+        ],
+        "crockets": 1.1,
+        "edge": 0.2,
+        "bare": false
+      },
+      {
+        "a": [
+          78.95,
+          26.3
+        ],
+        "b": [
+          76.35,
+          26.3
+        ],
+        "z": 7.2,
+        "h": 5.2,
+        "t": 0.25,
+        "eyes": [
+          [
+            0,
+            1.3,
+            0.35
+          ]
+        ],
+        "crockets": 1.5
+      },
+      {
+        "a": [
+          65.85,
+          26.3
+        ],
+        "b": [
+          63.25,
+          26.3
+        ],
+        "z": 7.2,
+        "h": 5.2,
+        "t": 0.25,
+        "eyes": [
+          [
+            0,
+            1.3,
+            0.35
+          ]
+        ],
+        "crockets": 1.5
+      },
+      {
+        "a": [
+          78.5,
+          25.1
+        ],
+        "b": [
+          63.7,
+          25.1
+        ],
+        "z": 34.9,
+        "h": 10.9,
+        "t": 0.8,
+        "bare": true,
+        "edge": 0.3,
+        "crockets": 1.4
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1270,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-transept-fronts",
+    "c-plan-transept",
+    "c-color-stone"
+  ]
+}

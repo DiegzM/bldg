@@ -1,0 +1,58 @@
+{
+  "id": "front-order-south",
+  "name": "Front, south half: entablature",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 11.55,
+    "height": 2.65,
+    "depth": 1.0,
+    "path": [
+      [
+        218.0,
+        0
+      ],
+      [
+        238.25,
+        0
+      ],
+      [
+        238.25,
+        18.4
+      ],
+      [
+        234.5,
+        18.4
+      ],
+      [
+        234.5,
+        48.3
+      ]
+    ],
+    "teeth": 0.62,
+    "back": 1.15
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1908,
+  "valid_to": 1967,
+  "claims": [
+    "c-order",
+    "c-front",
+    "c-stone-date",
+    "c-gone-east",
+    "c-finish-granite",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-granite"
+  },
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

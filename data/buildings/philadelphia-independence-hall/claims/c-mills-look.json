@@ -1,0 +1,17 @@
+{
+  "id": "c-mills-look",
+  "attribute": "wings.mills_look",
+  "value": "two-storey brick rows flush with the front, triple windows, doors between side windows, stone bands and panels, domed skylights",
+  "valid_from": 1813,
+  "valid_to": 1896,
+  "level": "documented",
+  "sources": [
+    "stereo_1896",
+    "daguerreotype_1847",
+    "litho_1876"
+  ],
+  "locator": "what the pictures show",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

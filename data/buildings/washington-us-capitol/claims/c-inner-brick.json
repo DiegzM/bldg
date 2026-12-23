@@ -1,0 +1,16 @@
+{
+  "id": "c-inner-brick",
+  "attribute": "wall.inner_faces",
+  "value": "Sides of the wings toward the open middle in bare red brick, curved for the Rotunda to come",
+  "valid_from": 1800,
+  "valid_to": 1818,
+  "level": "documented",
+  "sources": [
+    "munger_1814",
+    "brown_latrobe"
+  ],
+  "locator": "drawing; plate 56",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

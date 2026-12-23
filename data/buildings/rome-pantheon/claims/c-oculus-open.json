@@ -1,0 +1,18 @@
+{
+  "id": "c-oculus-open",
+  "attribute": "oculus.open",
+  "value": "an open round hole at the top of the dome, never glazed, 8.9 to 9.3 m across",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "aung_bork_2025",
+    "fpir_cross",
+    "wiki_it",
+    "fpir_view"
+  ],
+  "locator": "9.27 m in the paper, 40 palmi 2 once (8.98 m) on the plate",
+  "method": null,
+  "derived_from": [],
+  "note": "articles give 8.7 to 9 m; the model uses a radius of 4.55 m"
+}

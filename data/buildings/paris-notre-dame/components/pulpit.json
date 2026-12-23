@@ -1,0 +1,19 @@
+{
+  "id": "pulpit",
+  "name": "Carved wooden pulpit",
+  "generator": "ndame_pulpit",
+  "params": {},
+  "position": [
+    49.5,
+    -6.6,
+    0
+  ],
+  "valid_from": 1868,
+  "color": {
+    "claim": "c-color-stalls"
+  },
+  "claims": [
+    "c-pulpit",
+    "c-color-stalls"
+  ]
+}

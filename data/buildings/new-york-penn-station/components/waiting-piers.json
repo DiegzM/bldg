@@ -1,0 +1,64 @@
+{
+  "id": "waiting-piers",
+  "name": "Piers over the great columns",
+  "generator": "pnyc_boxes",
+  "params": {
+    "items": [
+      [
+        99.105,
+        49.2,
+        21.9,
+        102.35,
+        51.3,
+        28.5
+      ],
+      [
+        99.105,
+        76.3,
+        21.9,
+        102.35,
+        78.4,
+        28.5
+      ],
+      [
+        128.15,
+        49.2,
+        21.9,
+        131.395,
+        51.3,
+        28.5
+      ],
+      [
+        128.15,
+        76.3,
+        21.9,
+        131.395,
+        78.4,
+        28.5
+      ]
+    ]
+  },
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-order",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-finish-travertine",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-travertine"
+  },
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

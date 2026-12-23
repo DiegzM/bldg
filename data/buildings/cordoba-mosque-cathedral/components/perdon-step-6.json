@@ -1,0 +1,35 @@
+{
+  "id": "perdon-step-6",
+  "name": "Gate of Forgiveness, steps down to the court",
+  "generator": "mqc_floor",
+  "params": {
+    "areas": [
+      [
+        -0.85,
+        58.76,
+        6.85,
+        61.4
+      ]
+    ],
+    "z": 1.382,
+    "foot": -1
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1377,
+  "valid_to": null,
+  "claims": [
+    "c-perdon",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

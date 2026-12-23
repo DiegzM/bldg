@@ -1,0 +1,37 @@
+{
+  "id": "stair-group-north",
+  "name": "Marble group on the north block of the stair (Rescue), as a plain stand-in",
+  "generator": "uscap_figures",
+  "params": {
+    "items": [
+      [
+        33.9,
+        8.950000000000001,
+        7.17,
+        2.9,
+        90
+      ],
+      [
+        34.3,
+        10.05,
+        7.17,
+        2.4,
+        120
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1853,
+  "valid_to": 1958,
+  "claims": [
+    "c-stair-groups",
+    "c-color-marble"
+  ],
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

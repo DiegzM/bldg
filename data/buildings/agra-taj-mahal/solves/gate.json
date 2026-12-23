@@ -1,0 +1,460 @@
+{
+ "unknowns": {
+  "p": {
+   "start": 8.5,
+   "min": 6,
+   "max": 11
+  },
+  "fy": {
+   "start": 16,
+   "min": 13,
+   "max": 17
+  },
+  "sq": {
+   "start": 26,
+   "min": 22,
+   "max": 30
+  },
+  "zq": {
+   "start": 20,
+   "min": 17,
+   "max": 23
+  },
+  "zp": {
+   "start": 16.4,
+   "min": 14,
+   "max": 19
+  },
+  "za": {
+   "start": 15,
+   "min": 12,
+   "max": 18
+  },
+  "a": {
+   "start": 6.3,
+   "min": 5,
+   "max": 8
+  },
+  "n": {
+   "start": 12.4,
+   "min": 10,
+   "max": 15
+  },
+  "nu": {
+   "start": 12.6,
+   "min": 10,
+   "max": 15
+  },
+  "nl": {
+   "start": 6,
+   "min": 4,
+   "max": 8
+  },
+  "ns": {
+   "start": 8,
+   "min": 6,
+   "max": 10
+  },
+  "t": {
+   "start": 17.8,
+   "min": 16,
+   "max": 19.5
+  },
+  "ty": {
+   "start": 14.2,
+   "min": 12,
+   "max": 16.5
+  },
+  "kt": {
+   "start": 24,
+   "min": 20,
+   "max": 28
+  }
+ },
+ "points": {
+  "N portal spire tip E": [
+   "p",
+   "-368.6 + fy",
+   "sq"
+  ],
+  "N portal parapet E": [
+   "p",
+   "-368.6 + fy",
+   "zq"
+  ],
+  "N flank parapet E": [
+   "p",
+   "-368.6 + fy",
+   "zp"
+  ],
+  "N portal foot E": [
+   "p",
+   "-368.6 + fy",
+   0
+  ],
+  "N arch foot E": [
+   "a",
+   "-368.6 + fy",
+   0.1
+  ],
+  "N niche upper apex E": [
+   "n",
+   "-368.6 + fy",
+   "nu"
+  ],
+  "N niche lower apex E": [
+   "n",
+   "-368.6 + fy",
+   "nl"
+  ],
+  "N niche upper sill E": [
+   "n",
+   "-368.6 + fy",
+   "ns"
+  ],
+  "NE kiosk tip": [
+   "t",
+   "-368.6 + ty",
+   "kt"
+  ],
+  "S portal spire tip E": [
+   "p",
+   "-368.6 - fy",
+   "sq"
+  ],
+  "S portal parapet E": [
+   "p",
+   "-368.6 - fy",
+   "zq"
+  ],
+  "S flank parapet E": [
+   "p",
+   "-368.6 - fy",
+   "zp"
+  ],
+  "S portal foot E": [
+   "p",
+   "-368.6 - fy",
+   0
+  ],
+  "S arch foot E": [
+   "a",
+   "-368.6 - fy",
+   0.1
+  ],
+  "S niche upper apex E": [
+   "n",
+   "-368.6 - fy",
+   "nu"
+  ],
+  "S niche lower apex E": [
+   "n",
+   "-368.6 - fy",
+   "nl"
+  ],
+  "S niche upper sill E": [
+   "n",
+   "-368.6 - fy",
+   "ns"
+  ],
+  "SE kiosk tip": [
+   "t",
+   "-368.6 - ty",
+   "kt"
+  ],
+  "SE tower outer foot": [
+   20.6,
+   "-368.6 - ty",
+   0
+  ],
+  "N arch apex": [
+   0,
+   "-368.6 + fy",
+   "za"
+  ],
+  "S arch apex": [
+   0,
+   "-368.6 - fy",
+   "za"
+  ],
+  "N portal spire tip W": [
+   "-p",
+   "-368.6 + fy",
+   "sq"
+  ],
+  "N portal parapet W": [
+   "-p",
+   "-368.6 + fy",
+   "zq"
+  ],
+  "N flank parapet W": [
+   "-p",
+   "-368.6 + fy",
+   "zp"
+  ],
+  "N portal foot W": [
+   "-p",
+   "-368.6 + fy",
+   0
+  ],
+  "N arch foot W": [
+   "-a",
+   "-368.6 + fy",
+   0.1
+  ],
+  "N niche upper apex W": [
+   "-n",
+   "-368.6 + fy",
+   "nu"
+  ],
+  "N niche lower apex W": [
+   "-n",
+   "-368.6 + fy",
+   "nl"
+  ],
+  "N niche upper sill W": [
+   "-n",
+   "-368.6 + fy",
+   "ns"
+  ],
+  "NW kiosk tip": [
+   "-t",
+   "-368.6 + ty",
+   "kt"
+  ],
+  "S portal spire tip W": [
+   "-p",
+   "-368.6 - fy",
+   "sq"
+  ],
+  "S portal parapet W": [
+   "-p",
+   "-368.6 - fy",
+   "zq"
+  ],
+  "S flank parapet W": [
+   "-p",
+   "-368.6 - fy",
+   "zp"
+  ],
+  "S portal foot W": [
+   "-p",
+   "-368.6 - fy",
+   0
+  ],
+  "S arch foot W": [
+   "-a",
+   "-368.6 - fy",
+   0.1
+  ],
+  "S niche upper apex W": [
+   "-n",
+   "-368.6 - fy",
+   "nu"
+  ],
+  "S niche lower apex W": [
+   "-n",
+   "-368.6 - fy",
+   "nl"
+  ],
+  "S niche upper sill W": [
+   "-n",
+   "-368.6 - fy",
+   "ns"
+  ],
+  "SW kiosk tip": [
+   "-t",
+   "-368.6 - ty",
+   "kt"
+  ],
+  "SW tower outer foot": [
+   -20.6,
+   "-368.6 - ty",
+   0
+  ]
+ },
+ "photos": {
+  "gate_south_2014": {
+   "size_px": [
+    1280,
+    851
+   ],
+   "px": {
+    "S portal spire tip W": [
+     460,
+     104
+    ],
+    "S portal spire tip E": [
+     811,
+     104
+    ],
+    "S portal parapet W": [
+     460,
+     232
+    ],
+    "S portal parapet E": [
+     808,
+     232
+    ],
+    "S flank parapet W": [
+     445,
+     311
+    ],
+    "S flank parapet E": [
+     825,
+     311
+    ],
+    "S arch apex": [
+     636,
+     335
+    ],
+    "S arch foot W": [
+     503,
+     640
+    ],
+    "S arch foot E": [
+     765,
+     640
+    ],
+    "S niche upper apex W": [
+     381,
+     388
+    ],
+    "S niche upper apex E": [
+     887,
+     387
+    ],
+    "S niche lower apex W": [
+     374,
+     526
+    ],
+    "S niche lower apex E": [
+     893,
+     527
+    ],
+    "S niche upper sill W": [
+     380,
+     484
+    ],
+    "S niche upper sill E": [
+     888,
+     484
+    ],
+    "SW kiosk tip": [
+     283,
+     152
+    ],
+    "SE kiosk tip": [
+     986,
+     150
+    ],
+    "S portal foot W": [
+     442,
+     645
+    ],
+    "S portal foot E": [
+     826,
+     645
+    ],
+    "SW tower outer foot": [
+     207,
+     645
+    ],
+    "SE tower outer foot": [
+     1058,
+     645
+    ]
+   }
+  },
+  "gate_ne_2014": {
+   "size_px": [
+    1280,
+    851
+   ],
+   "px": {
+    "N portal spire tip E": [
+     505,
+     55
+    ],
+    "N portal spire tip W": [
+     864,
+     110
+    ],
+    "N portal parapet E": [
+     515,
+     214
+    ],
+    "N portal parapet W": [
+     866,
+     252
+    ],
+    "N flank parapet E": [
+     500,
+     306
+    ],
+    "N flank parapet W": [
+     880,
+     343
+    ],
+    "N arch apex": [
+     703,
+     338
+    ],
+    "N arch foot E": [
+     581,
+     693
+    ],
+    "N arch foot W": [
+     836,
+     688
+    ],
+    "N niche upper apex E": [
+     430,
+     375
+    ],
+    "N niche upper apex W": [
+     938,
+     411
+    ],
+    "N niche lower apex E": [
+     430,
+     552
+    ],
+    "N niche lower apex W": [
+     947,
+     565
+    ],
+    "N niche upper sill E": [
+     428,
+     505
+    ],
+    "N niche upper sill W": [
+     940,
+     528
+    ],
+    "NE kiosk tip": [
+     291,
+     80
+    ],
+    "NW kiosk tip": [
+     1016,
+     185
+    ],
+    "SE kiosk tip": [
+     180,
+     268
+    ],
+    "N portal foot E": [
+     508,
+     693
+    ],
+    "N portal foot W": [
+     890,
+     690
+    ]
+   }
+  }
+ },
+ "check": [],
+ "note": "Scale: Koch and Barraud, 41.2 m long. Center placed at (0, -368.6); its floor taken level with the terrace, z = 0."
+}

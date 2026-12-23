@@ -1,0 +1,34 @@
+{
+  "id": "dome-derrick-1861",
+  "name": "Mast and crane arm on the tower",
+  "generator": "uscap_tower",
+  "params": {
+    "x": 0,
+    "y": 0,
+    "half": 1.2,
+    "z0": 60,
+    "z1": 60.8,
+    "levels": 1,
+    "mast": 14,
+    "boom": [
+      16,
+      200,
+      7
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1861,
+  "valid_to": 1862,
+  "claims": [
+    "c-dome-scaffold",
+    "c-dome-iron-built",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

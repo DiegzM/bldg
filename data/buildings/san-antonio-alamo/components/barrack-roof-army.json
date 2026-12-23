@@ -1,0 +1,39 @@
+{
+  "id": "barrack-roof-army",
+  "name": "Shingle roof of the Army store",
+  "generator": "ala_timber_roof",
+  "params": {
+    "x0": 0,
+    "x1": 6.07,
+    "y0": 0,
+    "y1": 58.25,
+    "eave": 6.3,
+    "ridge": 8.1,
+    "axis": "y",
+    "overhang": [
+      0.35,
+      0.16
+    ],
+    "trusses": 14
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1850,
+  "valid_to": 1913,
+  "finish": {
+    "claim": "finish-roof-1850"
+  },
+  "color": {
+    "claim": "color-roof-1850"
+  },
+  "claims": [
+    "c-convento-army",
+    "c-convento-army-size",
+    "finish-roof-1850",
+    "color-roof-1850"
+  ]
+}

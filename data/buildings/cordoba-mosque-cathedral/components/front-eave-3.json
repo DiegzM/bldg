@@ -1,0 +1,32 @@
+{
+  "id": "front-eave-3",
+  "name": "Narrow tile roof on the court front",
+  "generator": "mqc_lean_roof",
+  "params": {
+    "length": 49.84,
+    "depth": 0.85,
+    "low": 6.95,
+    "high": 8.0,
+    "over": 0.0
+  },
+  "position": [
+    86.57,
+    0.86,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-north-front",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ],
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  }
+}

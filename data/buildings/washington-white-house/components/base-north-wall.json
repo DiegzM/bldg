@@ -1,0 +1,76 @@
+{
+ "id": "base-north-wall",
+ "name": "Ground floor wall, north",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   51.64,
+   26.45
+  ],
+  "b": [
+   -0.4,
+   26.45
+  ],
+  "z0": 0,
+  "z1": 3.59,
+  "t": 1.2,
+  "openings": [
+   {
+    "at": 40.72,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 11.32,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 44.82,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 7.22,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 48.92,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   },
+   {
+    "at": 3.12,
+    "w": 1.45,
+    "sill": 0.76,
+    "head": 2.59
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-ground-size",
+  "c-wall-heights",
+  "c-north-bays",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

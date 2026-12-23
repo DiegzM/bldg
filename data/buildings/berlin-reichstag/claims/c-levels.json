@@ -1,0 +1,19 @@
+{
+  "id": "c-levels",
+  "attribute": "heights.main",
+  "value": "above the ground: rusticated base 5.4, column foot 7.4, capitals 22.2, main cornice 26.65, main floor 6.4 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dom_2025",
+    "kick_east",
+    "kick_southeast",
+    "academy_nw_1895",
+    "zuo_west_2025"
+  ],
+  "locator": "surface model along the cornice",
+  "method": "bldg solve east-side and west-side (four photographs), joined with the laser survey. The cornice is measured; the others follow from the photographs, about 0.5 m either way.",
+  "derived_from": [],
+  "note": ""
+}

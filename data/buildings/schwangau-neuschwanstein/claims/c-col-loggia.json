@@ -1,0 +1,15 @@
+{
+  "id": "c-col-loggia",
+  "attribute": "color.west_loggia",
+  "value": "#cdc3ae",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "west_2017"
+  ],
+  "locator": null,
+  "method": "Pale buff stone, only a little warmer than the walls; same for the slim west turrets.",
+  "derived_from": [],
+  "note": ""
+}

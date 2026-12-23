@@ -1,0 +1,36 @@
+{
+  "id": "chapel-roof-high",
+  "name": "Raised sanctuary roof",
+  "generator": "tile_roof",
+  "params": {
+    "gable_color": "#d3ab66",
+    "length": 14.1,
+    "span": 8.18,
+    "rise": 1.415,
+    "eave": 0.62,
+    "rake": [
+      0.55,
+      0.55
+    ],
+    "rafters": 1.55
+  },
+  "position": [
+    -13.993,
+    99.929,
+    7.71
+  ],
+  "valid_from": 1922,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-chapel-raised",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

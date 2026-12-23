@@ -1,0 +1,16 @@
+{
+  "id": "c-ground-lower-court",
+  "attribute": "ground.lower_court",
+  "value": "level at -7.25 m, within 0.15 m",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "dgm1_2025",
+    "dom20"
+  ],
+  "locator": "cells in the court",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

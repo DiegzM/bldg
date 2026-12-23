@@ -1,0 +1,43 @@
+{
+  "id": "church-tower-roofs",
+  "name": "Flat roofs of the tower stumps",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        0.6,
+        1.0,
+        6.3,
+        5.0,
+        4.6,
+        6.46
+      ],
+      [
+        0.6,
+        14.3,
+        6.3,
+        5.0,
+        18.6,
+        6.46
+      ]
+    ]
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1850,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-roof-lead"
+  },
+  "color": {
+    "claim": "color-roof-lead"
+  },
+  "claims": [
+    "c-church-roof-1850",
+    "finish-roof-lead",
+    "color-roof-lead"
+  ]
+}

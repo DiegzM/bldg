@@ -1,0 +1,19 @@
+{
+  "id": "c-gate-arch",
+  "attribute": "gate",
+  "value": "Street gate: a narrow stone arch under a curved gable about 1920; a new gate with a brick arch, urns and a cross in 2012.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "birdseye_1921",
+    "entrance_1921",
+    "gate_2019",
+    "street_front_2019",
+    "ceqa_2011"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "What stood between is unknown; the gate drawn from 1955 to 2012 is a guess. The sign on the keystone is left out."
+}

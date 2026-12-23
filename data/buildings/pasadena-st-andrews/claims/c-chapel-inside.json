@@ -1,0 +1,15 @@
+{
+  "id": "c-chapel-inside",
+  "attribute": "rooms.ceilings",
+  "value": "flat ceilings in the small rooms",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "one chapel shows a plain cornice under a flat ceiling; the others are drawn the same way",
+  "derived_from": [],
+  "note": ""
+}

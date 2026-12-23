@@ -1,0 +1,15 @@
+{
+  "id": "c-color-serpentine",
+  "attribute": "color.serpentine",
+  "value": "#48584f",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "inside_north_2013"
+  ],
+  "locator": null,
+  "method": "dark green strips of the wall #485865 in blue light",
+  "derived_from": [],
+  "note": ""
+}

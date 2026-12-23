@@ -1,0 +1,16 @@
+{
+  "id": "c-built-537",
+  "attribute": "built",
+  "value": "begun 532, dedicated 27 December 537",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "duppel_2009",
+    "wikipedia_en"
+  ],
+  "locator": "section 1.2",
+  "method": null,
+  "derived_from": [],
+  "note": "Architects Anthemius of Tralles and Isidore of Miletus, for Justinian I."
+}

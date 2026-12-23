@@ -1,0 +1,45 @@
+{
+  "id": "photo_s_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_-_Ath%C3%A8nes_(GRA1)_-_2022-03-26_-_14.jpg",
+  "title": "Photo 2022: south side from the south-east",
+  "kind": "photo",
+  "note": "Eight western columns of the south side with architrave and triglyphs, the 9th without capital, crane.",
+  "date": "2022-03-26",
+  "date_basis": "photo data",
+  "author": "Chabe01",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4b09b6c4b70c0af8ad1b8cbe9a1dcdbc60d605c86716a692b8da687e73d89db4",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9709,
+    "lon": 23.7268,
+    "heading_deg": 320,
+    "shows": "south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        48.577,
+        -26.076,
+        -4.432
+      ],
+      "look": [
+        17.616,
+        1.265,
+        11.354
+      ],
+      "fov": 58.776,
+      "roll_deg": 6.099,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 5.5,
+      "quality": "rough"
+    }
+  }
+}

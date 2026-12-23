@@ -1,0 +1,15 @@
+{
+  "id": "c-swing-built",
+  "attribute": "construction",
+  "value": "The south range was built in the 1790s, with granaries and workrooms.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_1922"
+  ],
+  "locator": "reports for 1794-1798",
+  "method": "1794 is the first report that fits; the exact year of this range is not named.",
+  "derived_from": [],
+  "note": ""
+}

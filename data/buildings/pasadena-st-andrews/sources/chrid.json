@@ -5,10 +5,10 @@
   "kind": "record",
   "note": "City record: built 1927, architect Ross Montgomery, builder J.V. McNeil, lot of 0.6 acre, contributor to the Old Pasadena district.",
   "archive_url": null,
-  "sha256": "0d76040832d90f843157930a562065ecd983f4d5eed3e72cc4ea0ccd80ff14d8",
+  "sha256": "909faf66e051d63b7b7ce04b10078ff083eb218a8a6085978a80092773b612cf",
   "content_type": "text/html",
-  "retrieved_at": "2026-12-16",
-  "last_checked": "2026-12-16",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
   "status": "ok",
   "fail_count": 0
 }

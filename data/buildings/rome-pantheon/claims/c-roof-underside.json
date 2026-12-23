@@ -1,0 +1,15 @@
+{
+  "id": "c-roof-underside",
+  "attribute": "porch.rafters",
+  "value": "dark timber trusses, purlins and close-set rafters under flat brick tiles",
+  "level": "documented",
+  "valid_from": 1625,
+  "valid_to": null,
+  "sources": [
+    "rafters_2014"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

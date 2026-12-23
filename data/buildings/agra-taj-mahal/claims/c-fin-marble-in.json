@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-marble-in",
+  "attribute": "finish.interior",
+  "value": "marble",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "se_side_2018",
+    "wp_taj"
+  ],
+  "locator": null,
+  "method": "white Makrana marble and red sandstone as the photographs and the article show; the surface word is the nearest in the kit",
+  "derived_from": [],
+  "note": ""
+}

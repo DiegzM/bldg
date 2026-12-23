@@ -1,0 +1,15 @@
+{
+  "id": "c-frangipane",
+  "attribute": "fortress",
+  "value": "the Frangipane family lived in and fortified the east side, on two floors, from about 1100 to 1216; the Annibaldi held it until 1312",
+  "level": "documented",
+  "valid_from": 1100,
+  "valid_to": 1312,
+  "sources": [
+    "tcn_middle"
+  ],
+  "locator": "Frangipane fortress",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

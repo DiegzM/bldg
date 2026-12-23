@@ -1,0 +1,288 @@
+{
+  "source": "west_2013",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%2772_Hours_before_the_2013_U.S._Presidential_Inauguration%27_--_West_Front_U.S._Capitol_Washington_%28DC%29_Noon_January_18%2C_2013_%288393764798%29.jpg/1280px-%2772_Hours_before_the_2013_U.S._Presidential_Inauguration%27_--_West_Front_U.S._Capitol_Washington_%28DC%29_Noon_January_18%2C_2013_%288393764798%29.jpg",
+  "size_px": [
+    1280,
+    872
+  ],
+  "points": [
+    {
+      "px": [
+        220.0,
+        262.7
+      ],
+      "at": [
+        -41.45,
+        26.15,
+        21.25
+      ],
+      "what": "west projection, north top corner"
+    },
+    {
+      "px": [
+        1005.3,
+        250.7
+      ],
+      "at": [
+        -41.45,
+        -26.15,
+        21.25
+      ],
+      "what": "west projection, south top corner"
+    },
+    {
+      "px": [
+        138.0,
+        261.3
+      ],
+      "at": [
+        -0.25,
+        39.05,
+        28.3
+      ],
+      "what": "top of the north lantern"
+    },
+    {
+      "px": [
+        1180.0,
+        240.7
+      ],
+      "at": [
+        -0.25,
+        -38.85,
+        28.3
+      ],
+      "what": "top of the south lantern"
+    },
+    {
+      "px": [
+        382.0,
+        318.7
+      ],
+      "at": [
+        -45.35,
+        14.6,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        382.0,
+        456.0
+      ],
+      "at": [
+        -45.35,
+        14.6,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        408.7,
+        318.3
+      ],
+      "at": [
+        -45.35,
+        12.7,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        408.7,
+        455.7
+      ],
+      "at": [
+        -45.35,
+        12.7,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        477.3,
+        317.2
+      ],
+      "at": [
+        -45.35,
+        8.4,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        477.3,
+        454.9
+      ],
+      "at": [
+        -45.35,
+        8.4,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        504.0,
+        316.8
+      ],
+      "at": [
+        -45.35,
+        6.7,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        504.0,
+        454.5
+      ],
+      "at": [
+        -45.35,
+        6.7,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        570.0,
+        315.8
+      ],
+      "at": [
+        -45.35,
+        2.3,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        570.0,
+        453.7
+      ],
+      "at": [
+        -45.35,
+        2.3,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        637.3,
+        314.8
+      ],
+      "at": [
+        -45.35,
+        -2.3,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        637.3,
+        452.9
+      ],
+      "at": [
+        -45.35,
+        -2.3,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        708.0,
+        313.8
+      ],
+      "at": [
+        -45.35,
+        -6.5,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        708.0,
+        452.1
+      ],
+      "at": [
+        -45.35,
+        -6.5,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        731.3,
+        313.4
+      ],
+      "at": [
+        -45.35,
+        -8.4,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        731.3,
+        451.8
+      ],
+      "at": [
+        -45.35,
+        -8.4,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    },
+    {
+      "px": [
+        798.7,
+        312.4
+      ],
+      "at": [
+        -45.35,
+        -12.6,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        828.0,
+        312.0
+      ],
+      "at": [
+        -45.35,
+        -14.4,
+        16.9
+      ],
+      "what": "cap of a west portico column"
+    },
+    {
+      "px": [
+        828.0,
+        450.6
+      ],
+      "at": [
+        -45.35,
+        -14.4,
+        7.45
+      ],
+      "what": "foot of a west portico column"
+    }
+  ],
+  "min_z": -26,
+  "eye": -23.5
+}

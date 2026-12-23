@@ -1,0 +1,51 @@
+{
+  "id": "gallery-north-4-old",
+  "name": "Courtyard gallery, north-4",
+  "generator": "mqc_gallery",
+  "params": {
+    "n": 3,
+    "bay": 3.05,
+    "group": 3,
+    "wide": 3.15,
+    "pier": {
+      "w": 1.5,
+      "d": 0.95,
+      "top": 6.0
+    },
+    "column": {
+      "r": 0.2,
+      "cap": 0.5,
+      "slab": 0.22,
+      "w": 0.33
+    },
+    "arch": {
+      "spring": 4.0,
+      "r": 1.27,
+      "ring": 0.2,
+      "drop": 12,
+      "n": 11
+    },
+    "top": 7.6,
+    "t": 0.7,
+    "alfiz": 0.14,
+    "cornice": 0.28
+  },
+  "position": [
+    53.5,
+    53,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": 1510,
+  "claims": [
+    "c-galleries-first",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

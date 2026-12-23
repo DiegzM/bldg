@@ -1,0 +1,25 @@
+{
+  "id": "garland_panel",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon,_pronao,_rilievi_marmorei_con_festoni,_118-128_ca.jpg",
+  "title": "Carved garland panel in the porch",
+  "kind": "photo",
+  "note": "White marble panel with a garland between two candelabra, one of the bands on the walls round the door bay.",
+  "date": null,
+  "date_basis": "the page gives no year of the photo",
+  "author": "Sailko",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "c60a68fd7b2564d8548271ab3800e6b7c4e2621a3f2d860db09a9f52a80cdcff",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.8989,
+    "lon": 12.47682,
+    "heading_deg": 176,
+    "shows": "porch: wall panel",
+    "approximate": true
+  }
+}

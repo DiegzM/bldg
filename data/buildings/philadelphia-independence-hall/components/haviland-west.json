@@ -1,0 +1,57 @@
+{
+ "id": "haviland-west",
+ "name": "Assembly Room of 1831, west wall",
+ "generator": "ihall_paneling",
+ "params": {
+  "a": [
+   19.75,
+   0.66
+  ],
+  "b": [
+   19.75,
+   12.95
+  ],
+  "openings": [
+   {
+    "at": 6.13,
+    "w": 1.41,
+    "sill": 0.78,
+    "head": 3.7
+   }
+  ],
+  "bays": [
+   0.34,
+   2.94,
+   4.64,
+   7.64,
+   9.34,
+   11.84
+  ],
+  "z0": 0.772,
+  "z1": 5.68,
+  "dado": 0.95,
+  "entab": 0,
+  "pilaster": [
+   0.62,
+   0.13
+  ],
+  "flutes": 6,
+  "panels": [],
+  "casing": 0.2,
+  "thick": 0.05
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1831,
+ "valid_to": 1964,
+ "claims": [
+  "c-assembly-haviland",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

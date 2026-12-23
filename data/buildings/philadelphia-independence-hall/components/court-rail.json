@@ -1,0 +1,44 @@
+{
+ "id": "court-rail",
+ "name": "Rail of the court",
+ "generator": "ihall_guard",
+ "params": {
+  "runs": [
+   [
+    8.06,
+    3.64,
+    8.06,
+    4.37,
+    0.78
+   ],
+   [
+    8.06,
+    5.09,
+    8.06,
+    8.5,
+    0.78
+   ],
+   [
+    8.06,
+    9.2,
+    8.06,
+    9.94,
+    0.78
+   ]
+  ],
+  "height": 1.0,
+  "step": 0.2,
+  "rail": "#5d3423",
+  "wood": "#2a1c1c"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1968,
+ "valid_to": null,
+ "claims": [
+  "c-court-furniture"
+ ]
+}

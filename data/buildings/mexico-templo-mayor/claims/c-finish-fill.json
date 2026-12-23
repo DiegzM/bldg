@@ -1,0 +1,13 @@
+{
+  "id": "c-finish-fill",
+  "attribute": "finish.leveling fill",
+  "value": "rubble-stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "guessed",
+  "sources": [],
+  "locator": "",
+  "method": "Broken stone and earth from the torn-down temple, as the engineers describe the colonial fills.",
+  "derived_from": [],
+  "note": ""
+}

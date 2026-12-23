@@ -1,0 +1,86 @@
+{
+ "id": "wing-d-base-bricked-ne",
+ "name": "Wing basement windows, bricked up, north-east",
+ "generator": "brt_infill",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     0.0,
+     -0.4
+    ],
+    "b": [
+     28.8,
+     -0.4
+    ],
+    "openings": [
+     {
+      "at": 25.6,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     },
+     {
+      "at": 19.6,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     },
+     {
+      "at": 13.7,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     },
+     {
+      "at": 7.8,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     },
+     {
+      "at": 1.8,
+      "w": 1.9,
+      "sill": 1.5,
+      "head": 4.2,
+      "top": "seg",
+      "rise": 0.25
+     }
+    ]
+   }
+  ],
+  "deep": 0.5,
+  "slit": 0.12
+ },
+ "position": [
+  -19.4,
+  43.0,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1943,
+ "valid_to": 1961,
+ "claims": [
+  "c-east-front",
+  "c-bricked",
+  "c-rebuilt-1960s",
+  "c-finish-plaster",
+  "c-color-flat"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-plaster"
+ },
+ "color": {
+  "claim": "c-color-flat"
+ },
+ "note": ""
+}

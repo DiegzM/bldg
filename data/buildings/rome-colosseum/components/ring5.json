@@ -1,0 +1,44 @@
+{
+  "id": "ring5",
+  "name": "Fifth ring",
+  "generator": "colos_ring",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "d": 34.0,
+    "depth": 1.0,
+    "storeys": [
+      {
+        "bays": [
+          0,
+          79
+        ],
+        "z0": 0,
+        "z1": 12.6,
+        "r": 1.2,
+        "spring": 6.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 80,
+  "claims": [
+    "c-rings",
+    "c-plan",
+    "c-fin-brick",
+    "c-col-brick"
+  ],
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  }
+}

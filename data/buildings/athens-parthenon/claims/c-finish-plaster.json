@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-plaster",
+  "attribute": "small_mosque.finish",
+  "value": "plaster",
+  "level": "documented",
+  "valid_from": 1710,
+  "valid_to": 1843,
+  "sources": [
+    "peytier_1830s",
+    "stuart_1751"
+  ],
+  "locator": "pale smooth walls",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

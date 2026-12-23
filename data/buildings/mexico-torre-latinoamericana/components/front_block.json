@@ -1,0 +1,79 @@
+{
+  "id": "front_block",
+  "name": "Fronts of floors 9 to 13",
+  "generator": "curtain_wall",
+  "params": {
+    "runs": [
+      [
+        [
+          3.5,
+          3.9
+        ],
+        [
+          30.1,
+          3.9
+        ]
+      ],
+      [
+        [
+          30.1,
+          3.9
+        ],
+        [
+          30.1,
+          30.0
+        ]
+      ],
+      [
+        [
+          30.1,
+          30.0
+        ],
+        [
+          3.5,
+          30.0
+        ]
+      ],
+      [
+        [
+          3.5,
+          30.0
+        ],
+        [
+          3.5,
+          3.9
+        ]
+      ]
+    ],
+    "floors": [
+      27.0,
+      30.18,
+      33.36,
+      36.54,
+      39.72
+    ],
+    "height": 3.18,
+    "pane": 1.33
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1955,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-aluminum"
+  },
+  "color": {
+    "claim": "c-aluminum-color"
+  },
+  "claims": [
+    "c-front",
+    "c-front-bands",
+    "c-block-size",
+    "c-front-year",
+    "c-aluminum",
+    "c-aluminum-color"
+  ]
+}

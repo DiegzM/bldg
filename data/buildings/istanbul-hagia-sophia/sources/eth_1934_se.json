@@ -1,0 +1,25 @@
+{
+  "id": "eth_1934_se",
+  "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Hagia_Sophia,_Istanbul-Weitere-LBS_MH02-27-0062.tif",
+  "title": "Hagia Sophia from the air, from the south-east, 28 June 1934",
+  "kind": "photo",
+  "note": "Low oblique aerial: every roof. The lead of the main dome has two-step caps on its 40 short buttresses; the east half dome a smooth cap inside a ring of small fins; low domes and lean-to lead roofs on the galleries. No strong stripes on the towers any more.",
+  "date": "1934-06-28",
+  "date_basis": "caption of the ETH library",
+  "author": "Walter Mittelholzer",
+  "publisher": "ETH-Bibliothek Zürich, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "625e036b2bac37d16353f3ba7e2c086966d0a810f014ea5c9362f011dd7c1370",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0072,
+    "lon": 28.9825,
+    "heading_deg": 310,
+    "shows": "aerial from the south-east",
+    "approximate": true
+  }
+}

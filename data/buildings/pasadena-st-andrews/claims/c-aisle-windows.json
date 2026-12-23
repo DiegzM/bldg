@@ -1,15 +1,17 @@
 {
   "id": "c-aisle-windows",
   "attribute": "aisles.windows",
-  "value": "small, square, high in the wall",
+  "value": "small square lattice windows in flat raised frames, 6.6 m apart",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "maitai_2016"
+    "fl_detail_2009",
+    "maitai_piazza_2016",
+    "socal_sw_2024"
   ],
   "locator": null,
-  "method": "scaled from photos against the laser-scanned outline",
+  "method": "places read from the photos; the ones behind the chapels are left out",
   "derived_from": [],
-  "note": "Their number and exact places are approximate"
+  "note": ""
 }

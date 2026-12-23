@@ -1,0 +1,119 @@
+{
+  "source": "sept_1860",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Capitol_under_const_1860.jpg/1280px-Capitol_under_const_1860.jpg",
+  "size_px": [
+    1280,
+    1071
+  ],
+  "points": [
+    {
+      "px": [
+        406.7,
+        504.7
+      ],
+      "at": [
+        -41.45,
+        26.15,
+        21.25
+      ],
+      "what": "west projection, north top corner"
+    },
+    {
+      "px": [
+        645.3,
+        504.7
+      ],
+      "at": [
+        -41.45,
+        -26.15,
+        21.25
+      ],
+      "what": "west projection, south top corner"
+    },
+    {
+      "px": [
+        294.7,
+        504.7
+      ],
+      "at": [
+        -18.95,
+        53.8,
+        21.25
+      ],
+      "what": "old north wing, outer top corner"
+    },
+    {
+      "px": [
+        765.3,
+        504.7
+      ],
+      "at": [
+        -18.95,
+        -53.8,
+        21.25
+      ],
+      "what": "old south wing, outer top corner"
+    },
+    {
+      "px": [
+        23.3,
+        510.0
+      ],
+      "at": [
+        -36.45,
+        110.7,
+        19.25
+      ],
+      "what": "Senate wing, outer corner of the cornice"
+    },
+    {
+      "px": [
+        530.0,
+        471.3
+      ],
+      "at": [
+        -19.65,
+        0.0,
+        28.6
+      ],
+      "what": "west edge of the ring floor"
+    },
+    {
+      "px": [
+        530.0,
+        433.3
+      ],
+      "at": [
+        -19.2,
+        0.0,
+        36.6
+      ],
+      "what": "top of a dome column, west"
+    },
+    {
+      "px": [
+        362.0,
+        474.7
+      ],
+      "at": [
+        -0.25,
+        39.05,
+        29.7
+      ],
+      "what": "top of the north lantern"
+    },
+    {
+      "px": [
+        700.0,
+        471.3
+      ],
+      "at": [
+        -0.25,
+        -38.85,
+        29.7
+      ],
+      "what": "top of the south lantern"
+    }
+  ],
+  "min_z": -26
+}

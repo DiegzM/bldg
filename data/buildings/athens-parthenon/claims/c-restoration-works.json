@@ -1,0 +1,20 @@
+{
+  "id": "c-restoration-works",
+  "attribute": "works",
+  "value": "west front in scaffolding in 2020-22, not reaching round the south-west corner in March 2022, clear in October 2025; a white lattice crane stands in the middle of the ruin since the works began",
+  "level": "documented",
+  "valid_from": 1984,
+  "valid_to": null,
+  "sources": [
+    "photo_w_2020",
+    "photo_sw_2025b",
+    "photo_s_2022",
+    "photo_e_2013",
+    "photo_e_2021",
+    "ysma_leaflet"
+  ],
+  "locator": "the photos",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

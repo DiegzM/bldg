@@ -1,0 +1,53 @@
+{
+  "id": "wall_west",
+  "name": "West door wall",
+  "generator": "parth_wall",
+  "params": {
+    "a": [
+      10.546,
+      25.03
+    ],
+    "b": [
+      10.546,
+      5.86
+    ],
+    "z0": 2.583,
+    "z1": 14.72,
+    "thickness": 2.074,
+    "plinth": [
+      1.2,
+      0.03
+    ],
+    "openings": [
+      {
+        "at": [
+          7.1255,
+          12.0455
+        ],
+        "z": [
+          2.583,
+          12.58
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": -442,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-cella-plan",
+    "c-doors",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

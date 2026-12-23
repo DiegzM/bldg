@@ -1,0 +1,25 @@
+{
+  "id": "fossati_1852_west",
+  "url": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_principale_de_Ste_Sophie,_prise_de_la_cour_du_m%C3%A9dress%C3%A9_-_Fossati_Gaspard_-_1852.jpg",
+  "title": "West front after the Fossati repairs, plate 16",
+  "kind": "drawing",
+  "note": "West front with four buttress piers, seven gallery windows, great window, stair turrets, both west minarets.",
+  "date": "1852",
+  "date_basis": "printed on the plate",
+  "author": "Gaspare Fossati, lithograph by Louis Haghe",
+  "publisher": "Colnaghi, London",
+  "archive_url": null,
+  "sha256": "a4f7c5682f84f3600e2e31a4c473c6c10053b3e642f51cd6803572f31aed4519",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.0089,
+    "lon": 28.9787,
+    "heading_deg": 120,
+    "shows": "west front",
+    "approximate": true
+  }
+}

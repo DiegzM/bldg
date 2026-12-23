@@ -1,0 +1,24 @@
+{
+  "id": "ttu_36122",
+  "url": "https://exhibits.lib.ttu.edu/s/archlib/item/36122",
+  "title": "Texas Tech University: Torre Latinoamericana (36122)",
+  "kind": "photo",
+  "note": "The east side with the blind brick wall, the concrete shaft and the sheet-metal duct.",
+  "date": "1990/2002",
+  "date_basis": "what the picture shows: the hotel next door is gone and the wall is not yet opened",
+  "publisher": "Texas Tech University Libraries",
+  "archive_url": null,
+  "sha256": "ab126bac88a474d75d8d806cfe6532d678d0043f564f4b4d2977f729bd9ab255",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.433962,
+    "lon": -99.139603,
+    "heading_deg": 262,
+    "shows": "east side",
+    "approximate": true
+  }
+}

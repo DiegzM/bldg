@@ -1,0 +1,44 @@
+{
+  "id": "south_tower_foot",
+  "name": "South stair tower: foot",
+  "generator": "nsw_tower",
+  "params": {
+    "x": -30.4,
+    "y": -10.5,
+    "sides": 24,
+    "profile": [
+      [
+        3.4,
+        -12
+      ],
+      [
+        3.25,
+        0
+      ]
+    ],
+    "floors": [
+      [
+        3.4,
+        -11.99
+      ]
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1873,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

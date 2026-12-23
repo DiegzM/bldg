@@ -1,0 +1,15 @@
+{
+  "id": "c-col-finial-gold",
+  "attribute": "color.finial_gold",
+  "value": "#d3a640",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "va_section"
+  ],
+  "locator": null,
+  "method": "sampled from the photograph or drawing: golden finial in the drawing",
+  "derived_from": [],
+  "note": ""
+}

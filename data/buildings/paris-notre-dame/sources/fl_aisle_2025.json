@@ -1,0 +1,24 @@
+{
+  "id": "fl_aisle_2025",
+  "url": "https://www.flickr.com/photos/charles79/54736107819/",
+  "title": "Photo 2025: north aisles of the nave",
+  "kind": "photo",
+  "note": "Four-part vaults of the aisles, brass ring lamps, the big clustered pier.",
+  "archive_url": null,
+  "sha256": "9136ac1fd8abda4360ef34b40ff82f15803328e2399ba285e511ad3e7aeda050",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.85305,
+    "lon": 2.3499,
+    "heading_deg": 295,
+    "shows": "aisle",
+    "approximate": true
+  },
+  "date": "2025-07-31",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

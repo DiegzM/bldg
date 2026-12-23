@@ -1,0 +1,16 @@
+{
+  "id": "c-baptistery",
+  "attribute": "baptistery",
+  "value": "golden dome, marble fountain, stone walls; placed in the north-east block",
+  "level": "inferred",
+  "valid_from": 1928,
+  "valid_to": null,
+  "sources": [
+    "curator_2011",
+    "maitai_2016"
+  ],
+  "locator": null,
+  "method": "visitors describe the room but not its place. This block stands by the entrance, where a baptistery belongs, is square, and has room for a dome",
+  "derived_from": [],
+  "note": "The painted scenes on its walls are not drawn"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "wall-oe3",
+  "name": "East wall of 962",
+  "generator": "mqc_wall",
+  "params": {
+    "a": [
+      37.9,
+      -113.8
+    ],
+    "b": [
+      37.9,
+      -67.6
+    ],
+    "z0": -9,
+    "z1": 10.6,
+    "t": 1.2,
+    "buttress": [
+      {
+        "at": 32.2,
+        "w": 2.6,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 19.6,
+        "w": 2.5,
+        "d": 1.5,
+        "top": 10.6
+      },
+      {
+        "at": 7.0,
+        "w": 2.9,
+        "d": 1.5,
+        "top": 10.6
+      }
+    ],
+    "openings": [],
+    "bands": [
+      {
+        "z": 10.31,
+        "h": 0.27,
+        "out": 0.1
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 962,
+  "valid_to": 987,
+  "claims": [
+    "c-years-3",
+    "c-east-wall-old",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

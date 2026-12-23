@@ -1,0 +1,16 @@
+{
+  "id": "c-sagrario",
+  "attribute": "chapel.sagrario",
+  "value": "three aisles of the south-east corner closed off as a parish chapel with ribbed vaults, wall paintings begun in 1583",
+  "valid_from": 1583,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_sagrario",
+    "arq256_cathedral"
+  ],
+  "locator": "whole page",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

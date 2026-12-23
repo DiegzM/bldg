@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-floor",
+  "attribute": "finish.floor",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "mono_plan",
+    "mono_waiting"
+  ],
+  "locator": "plate 300 paving pattern",
+  "method": "Large pale slabs with bands in plan and photograph; the exact stone is not named",
+  "derived_from": [],
+  "note": ""
+}

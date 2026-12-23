@@ -1,0 +1,17 @@
+{
+  "id": "c-repairs-1840s",
+  "attribute": "repairs.1840s",
+  "value": "brick arches and raking ends on the second and third ring under Gregory XVI and Pius IX, 1844 to 1852",
+  "level": "inferred",
+  "valid_from": 1845,
+  "valid_to": null,
+  "sources": [
+    "outside_2026_23",
+    "jones_1846",
+    "wiki_it"
+  ],
+  "locator": null,
+  "method": "Plaque of year 14 of Gregory XVI; the photo of 1846; plaque of Pius IX of 1852.",
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,79 @@
+{
+  "id": "stumps_south_1844",
+  "name": "South columns, partly set up",
+  "generator": "parth_columns",
+  "params": {
+    "items": [
+      {
+        "at": [
+          26.1806,
+          1.023
+        ],
+        "top": 1.0
+      },
+      {
+        "at": [
+          30.4753,
+          1.023
+        ],
+        "top": 2.0
+      },
+      {
+        "at": [
+          34.77,
+          1.023
+        ],
+        "top": 1.8
+      },
+      {
+        "at": [
+          39.0647,
+          1.023
+        ],
+        "top": 2.2
+      },
+      {
+        "at": [
+          43.3594,
+          1.023
+        ],
+        "top": 1.8
+      },
+      {
+        "at": [
+          47.6541,
+          1.023
+        ],
+        "top": 2.5
+      }
+    ],
+    "height": 10.44,
+    "lower": 1.905,
+    "upper": 1.487,
+    "echinus": 0.513,
+    "abacus": 0.35,
+    "abacus_width": 2.06,
+    "base": 1.885
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1844,
+  "valid_to": 1933,
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  },
+  "claims": [
+    "c-columns",
+    "c-colonnade",
+    "c-explosion",
+    "c-ruin-columns",
+    "c-finish-marble",
+    "c-color-marble"
+  ]
+}

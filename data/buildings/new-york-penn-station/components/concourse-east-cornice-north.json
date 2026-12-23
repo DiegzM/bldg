@@ -1,0 +1,41 @@
+{
+  "id": "concourse-east-cornice-north",
+  "name": "Cornice of the concourse wall, north",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 13.0,
+    "height": 0.95,
+    "depth": 0.42,
+    "path": [
+      [
+        0.05,
+        0
+      ],
+      [
+        37.85,
+        0
+      ]
+    ],
+    "parts": "cornice",
+    "teeth": 0.4
+  },
+  "position": [
+    79.42,
+    111.55,
+    0.0
+  ],
+  "rotation_deg": 270,
+  "valid_from": 1909,
+  "valid_to": 1965,
+  "claims": [
+    "c-concourse-heights",
+    "c-stone-date",
+    "c-gone-west",
+    "c-color-granite"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-granite"
+  },
+  "note": ""
+}

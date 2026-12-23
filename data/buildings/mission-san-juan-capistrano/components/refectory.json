@@ -1,0 +1,100 @@
+{
+  "id": "refectory",
+  "name": "Refectory walls",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 10.14,
+    "depth": 8.1,
+    "height": 5.25,
+    "walls": [
+      0.91,
+      1.63,
+      0.9,
+      1.29
+    ],
+    "S": [
+      {
+        "at": 7.39,
+        "w": 0.9,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "glass",
+        "splay": 0.25,
+        "panes": [
+          2,
+          3
+        ]
+      },
+      {
+        "at": 2.71,
+        "w": 0.9,
+        "sill": 1.0,
+        "head": 2.3,
+        "fill": "glass",
+        "splay": 0.25,
+        "panes": [
+          2,
+          3
+        ]
+      }
+    ],
+    "N": [
+      {
+        "at": 5.68,
+        "w": 1.1,
+        "sill": 0,
+        "head": 2.05,
+        "fill": "planks",
+        "splay": 0.2
+      },
+      {
+        "at": 2.18,
+        "w": 0.95,
+        "sill": 0,
+        "head": 2.0,
+        "fill": "planks",
+        "splay": 0.1
+      }
+    ],
+    "E": [
+      {
+        "at": 3.76,
+        "w": 1.95,
+        "sill": 0,
+        "head": 3.05,
+        "top": "round",
+        "fill": "door",
+        "panels": [
+          4,
+          5
+        ],
+        "set": 0.7
+      }
+    ],
+    "open_sides": "W",
+    "floor": 0.05,
+    "ceiling": 3.95,
+    "beams": 1.2,
+    "lining": "#f1ead9"
+  },
+  "position": [
+    -15.909,
+    56.121,
+    0
+  ],
+  "valid_from": 1798,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-house-built",
+    "c-house-plan",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

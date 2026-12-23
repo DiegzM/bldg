@@ -1,0 +1,79 @@
+{
+  "id": "platform-benches",
+  "name": "Rows of benches by the platform",
+  "generator": "colos_band",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bands": [
+      {
+        "bays": [
+          65,
+          77
+        ],
+        "line": [
+          [
+            53.25,
+            -0.6
+          ],
+          [
+            53.25,
+            -0.22
+          ],
+          [
+            52.47,
+            -0.22
+          ],
+          [
+            52.47,
+            0.16
+          ],
+          [
+            51.69,
+            0.16
+          ],
+          [
+            51.69,
+            0.54
+          ],
+          [
+            50.91,
+            0.54
+          ],
+          [
+            50.91,
+            0.92
+          ],
+          [
+            50.13,
+            0.92
+          ],
+          [
+            50.13,
+            -0.6
+          ]
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2000,
+  "claims": [
+    "c-platform-2000",
+    "c-fin-wood",
+    "c-col-concrete"
+  ],
+  "finish": {
+    "claim": "c-fin-wood"
+  },
+  "color": {
+    "claim": "c-col-concrete"
+  }
+}

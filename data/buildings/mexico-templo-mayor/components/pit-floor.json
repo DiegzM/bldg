@@ -1,0 +1,74 @@
+{
+  "id": "pit-floor",
+  "name": "Floor of the excavation",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "outline": [
+          [
+            -43,
+            -55
+          ],
+          [
+            52,
+            -55
+          ],
+          [
+            52,
+            30
+          ],
+          [
+            30.4,
+            30
+          ],
+          [
+            30.4,
+            78
+          ],
+          [
+            -43,
+            78
+          ]
+        ],
+        "z0": -4.2,
+        "z1": -3.65
+      }
+    ],
+    "inner": [
+      {
+        "base": [
+          -21.2,
+          -28.4,
+          20.2,
+          27.6
+        ],
+        "z0": -5.15,
+        "foot": 0,
+        "tiers": [
+          {
+            "h": 6
+          }
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "claims": [
+    "c-pit",
+    "c-dig-1978",
+    "c-finish-ruin",
+    "c-color-floor"
+  ],
+  "finish": {
+    "claim": "c-finish-ruin"
+  },
+  "color": {
+    "claim": "c-color-floor"
+  }
+}

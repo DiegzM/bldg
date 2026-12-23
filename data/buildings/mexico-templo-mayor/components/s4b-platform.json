@@ -1,0 +1,84 @@
+{
+  "id": "s4b-platform",
+  "name": "Stage IVb, the low platform",
+  "generator": "tmay_blocks",
+  "params": {
+    "items": [
+      {
+        "outline": [
+          [
+            -37.65,
+            -31.4
+          ],
+          [
+            -22,
+            -31.4
+          ],
+          [
+            -22,
+            -31.05
+          ],
+          [
+            22.99,
+            -31.05
+          ],
+          [
+            22.99,
+            30.25
+          ],
+          [
+            -22,
+            30.25
+          ],
+          [
+            -22,
+            28.4
+          ],
+          [
+            -37.65,
+            28.4
+          ],
+          [
+            -37.65,
+            15.4
+          ],
+          [
+            -36.45,
+            15.4
+          ],
+          [
+            -36.45,
+            -18.5
+          ],
+          [
+            -37.65,
+            -18.5
+          ]
+        ],
+        "z0": -4.8,
+        "z1": -2.5
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1469,
+  "claims": [
+    "c-stage4b-date",
+    "c-plan-4",
+    "c-heights",
+    "c-plan-4b",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "valid_to": 1522
+}

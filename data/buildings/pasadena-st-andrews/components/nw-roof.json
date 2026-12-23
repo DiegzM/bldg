@@ -1,0 +1,36 @@
+{
+  "id": "nw-roof",
+  "name": "Roof of the north-west wing",
+  "generator": "roof",
+  "params": {
+    "type": "gable",
+    "width": 13.1,
+    "depth": 14.5,
+    "pitch_deg": 21,
+    "ridge": "y",
+    "overhang": 0.4,
+    "rake_start": 0.0,
+    "rake_end": 0.3,
+    "filled": false,
+    "cap": 0.1
+  },
+  "position": [
+    -6.0,
+    20.2,
+    9.27
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-roofs"
+  },
+  "color": {
+    "claim": "c-color-roofs"
+  },
+  "claims": [
+    "c-built",
+    "c-nw-wing",
+    "c-finish-roofs",
+    "c-color-roofs"
+  ]
+}

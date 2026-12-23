@@ -1,0 +1,17 @@
+{
+  "id": "c-skull-altar",
+  "attribute": "structure b, the skull altar.plan and height",
+  "value": "about 7.5 by 5 m, under 2 m high",
+  "valid_from": 1486,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "plan_matos_1982",
+    "inah_map",
+    "skull_altar_2024"
+  ],
+  "locator": "",
+  "method": "Read on the excavators' plan. The height is estimated from the photo. Dated with Stage VI, whose floor it stands on; the skulls are plain bosses.",
+  "derived_from": [],
+  "note": ""
+}

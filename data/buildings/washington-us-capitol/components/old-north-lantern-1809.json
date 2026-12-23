@@ -1,0 +1,40 @@
+{
+  "id": "old-north-lantern-1809",
+  "name": "Round lantern over the stair of the north wing",
+  "generator": "uscap_drum",
+  "params": {
+    "n": 10,
+    "r": 2.5,
+    "z0": 21.0,
+    "z1": 24.2,
+    "t": 0.25,
+    "opening": {
+      "w": 0.9,
+      "sill": 21.9,
+      "head": 23.6
+    },
+    "back": false,
+    "case": 0,
+    "lit": false,
+    "deep": 0.1,
+    "panes": [
+      2,
+      3
+    ]
+  },
+  "position": [
+    0,
+    34,
+    0
+  ],
+  "valid_from": 1809,
+  "valid_to": 1814,
+  "claims": [
+    "c-roofs-1800",
+    "c-color-sandstone"
+  ],
+  "replaces": "old-north-skylight",
+  "color": {
+    "claim": "c-color-sandstone"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-atrium-gone",
+  "attribute": "atrium.end",
+  "value": "last remains gone in the 1870s",
+  "valid_from": 1873,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "lethaby_1894",
+    "byzantine_legacy"
+  ],
+  "locator": "Later history; Atrium",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

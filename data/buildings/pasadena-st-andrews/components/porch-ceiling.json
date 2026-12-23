@@ -1,0 +1,35 @@
+{
+  "id": "porch-ceiling",
+  "name": "Vaults of the front porch",
+  "generator": "vault",
+  "params": {
+    "length": 21.2,
+    "width": 2.25,
+    "spring": 5.35,
+    "bays": 5,
+    "kind": "groin",
+    "along": "y",
+    "ribs": 0.4,
+    "rib_color": "+#c9b592",
+    "ends": false
+  },
+  "position": [
+    50.33,
+    -2.1,
+    1.4
+  ],
+  "valid_from": 1928,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-finish-porch"
+  },
+  "color": {
+    "claim": "c-color-porch"
+  },
+  "claims": [
+    "c-built",
+    "c-porch-inside",
+    "c-finish-porch",
+    "c-color-porch"
+  ]
+}

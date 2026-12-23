@@ -1,0 +1,15 @@
+{
+  "id": "c-court-arches",
+  "attribute": "room.court_arches",
+  "value": "arches between hall and court room closed 1789, open again from the 1896-98 restoration",
+  "valid_from": 1789,
+  "valid_to": 1898,
+  "level": "documented",
+  "sources": [
+    "nps_court"
+  ],
+  "locator": "paragraphs on 1789 and 1896",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

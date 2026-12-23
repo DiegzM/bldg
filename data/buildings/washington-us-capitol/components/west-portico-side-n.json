@@ -1,0 +1,47 @@
+{
+  "id": "west-portico-side-n",
+  "name": "Side wall of the west portico",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      -41.220000000000006,
+      15.5
+    ],
+    "b": [
+      -46,
+      15.5
+    ],
+    "z0": 0,
+    "z1": 6.380000000000001,
+    "t": 1.0,
+    "openings": [],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      6.0,
+      0.4,
+      0.12
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1824,
+  "claims": [
+    "c-west-front",
+    "c-center-1826",
+    "c-finish-stone",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

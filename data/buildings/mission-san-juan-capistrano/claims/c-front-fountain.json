@@ -1,0 +1,17 @@
+{
+  "id": "c-front-fountain",
+  "attribute": "front_fountain",
+  "value": "A stone basin with angled lobes, a bowl and a finial stands in the front court.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "plaza_1989",
+    "habs_1d_1",
+    "air_2026"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "On site by 1936; the year is guessed as 1930."
+}

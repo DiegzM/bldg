@@ -1,0 +1,15 @@
+{
+  "id": "c-color-oculus-ring",
+  "attribute": "color.oculus_ring",
+  "value": "#7f9e92",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "aerial_1970"
+  ],
+  "locator": null,
+  "method": "pale green in the photo from the air",
+  "derived_from": [],
+  "note": ""
+}

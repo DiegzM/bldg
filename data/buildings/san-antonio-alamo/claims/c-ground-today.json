@@ -1,0 +1,17 @@
+{
+  "id": "c-ground-today",
+  "attribute": "ground.level",
+  "value": "front at 0, plaza about 0.2 to 0.3 m lower, courtyard 0.3 to 0.5 m higher",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "lidar_3dep",
+    "habs_03",
+    "habs_04"
+  ],
+  "locator": "readings; spot heights",
+  "method": null,
+  "derived_from": [],
+  "note": "Measured in 2017. For the ground before 1889 at the church front see c-ground-front-1836."
+}

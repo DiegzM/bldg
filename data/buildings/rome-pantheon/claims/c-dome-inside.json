@@ -1,0 +1,17 @@
+{
+  "id": "c-dome-inside",
+  "attribute": "dome.inside",
+  "value": "half sphere with its center 22.04 above the floor; 5 rings of 28 coffers, then a plain band",
+  "level": "documented",
+  "valid_from": 113,
+  "valid_to": null,
+  "sources": [
+    "fpir_cross",
+    "coffers_2017",
+    "aung_bork_2025"
+  ],
+  "locator": "28 coffers in 5 rings; plain zone 23.8 m across",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

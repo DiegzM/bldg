@@ -1,0 +1,44 @@
+{
+  "id": "scaffold_east_3",
+  "name": "Scaffold round the Palas, east side, stage 3",
+  "generator": "nsw_scaffold",
+  "params": {
+    "path": [
+      [
+        0.3,
+        -8.6
+      ],
+      [
+        0.3,
+        7.4
+      ]
+    ],
+    "z0": 0,
+    "z1": 29,
+    "closed": false,
+    "lift": 4.2,
+    "bay": 3.6,
+    "dense": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1878,
+  "valid_to": 1880,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-scaffold",
+    "c-scaffold-years",
+    "c-years-palas-shell",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ],
+  "replaces": "scaffold_east_2"
+}

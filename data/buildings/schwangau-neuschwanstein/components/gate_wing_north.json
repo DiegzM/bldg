@@ -1,0 +1,88 @@
+{
+  "id": "gate_wing_north",
+  "name": "Gatehouse: north wing to the road",
+  "generator": "nsw_walls",
+  "params": {
+    "path": [
+      [
+        76,
+        5.75
+      ],
+      [
+        76,
+        13.2
+      ]
+    ],
+    "closed": false,
+    "z0": -14,
+    "z1": 4.4,
+    "rows": [
+      {
+        "z": -4.1,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 2,
+        "gap": 0.26,
+        "at": [
+          2.1,
+          5.2
+        ],
+        "trim": "#cfc4a8",
+        "hood": [
+          0.28,
+          0.09
+        ]
+      },
+      {
+        "z": -7.0,
+        "h": 1.3,
+        "w": 0.6,
+        "n": 1,
+        "at": [
+          2.1,
+          5.2
+        ],
+        "trim": "#cfc4a8",
+        "frame": [
+          0.16,
+          0.06
+        ]
+      },
+      {
+        "z": 0.8,
+        "h": 1.9,
+        "w": 0.75,
+        "n": 2,
+        "gap": 0.26,
+        "at": [
+          2.1,
+          5.2
+        ],
+        "trim": "#cfc4a8",
+        "hood": [
+          0.28,
+          0.09
+        ]
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1872,
+  "finish": {
+    "claim": "c-fin-brick"
+  },
+  "color": {
+    "claim": "c-col-brick"
+  },
+  "claims": [
+    "c-gatehouse",
+    "c-years-gatehouse",
+    "c-windows-gate",
+    "c-fin-brick",
+    "c-col-brick"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "chamber-panelling-upper",
+ "name": "Wooden front under the galleries",
+ "generator": "brt_panelling",
+ "params": {
+  "runs": [
+   {
+    "a": [
+     14.5,
+     -2.9
+    ],
+    "b": [
+     -14.5,
+     -2.9
+    ],
+    "gaps": []
+   },
+   {
+    "a": [
+     -14.5,
+     -2.9
+    ],
+    "b": [
+     -14.5,
+     17.7
+    ],
+    "gaps": []
+   },
+   {
+    "a": [
+     -14.5,
+     17.7
+    ],
+    "b": [
+     14.5,
+     17.7
+    ],
+    "gaps": [
+     [
+      9.6,
+      19.4
+     ]
+    ]
+   },
+   {
+    "a": [
+     14.5,
+     17.7
+    ],
+    "b": [
+     14.5,
+     -2.9
+    ],
+    "gaps": []
+   }
+  ],
+  "z0": 10.45,
+  "z1": 13.3,
+  "bay": 1.4,
+  "rows": [
+   0.02,
+   0.98
+  ],
+  "proud": 0.1
+ },
+ "position": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotation_deg": 0,
+ "valid_from": 1894,
+ "valid_to": 1933,
+ "claims": [
+  "c-chamber-1894",
+  "c-opened-1894",
+  "c-fire-1933",
+  "c-finish-wood",
+  "c-color-wood"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-wood"
+ },
+ "color": {
+  "claim": "c-color-wood"
+ },
+ "note": ""
+}

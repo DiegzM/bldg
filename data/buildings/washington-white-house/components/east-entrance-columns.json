@@ -1,0 +1,84 @@
+{
+ "id": "east-entrance-columns",
+ "name": "Columns of the east entrance",
+ "generator": "wh_columns",
+ "params": {
+  "at": [
+   [
+    108.6,
+    -5.4
+   ],
+   [
+    108.6,
+    -4.7
+   ],
+   [
+    108.6,
+    -2.7
+   ],
+   [
+    108.6,
+    -1.9
+   ],
+   [
+    108.6,
+    0.1
+   ],
+   [
+    108.6,
+    2.4
+   ],
+   [
+    108.6,
+    4.3
+   ],
+   [
+    108.6,
+    5.1
+   ],
+   [
+    108.6,
+    7.1
+   ],
+   [
+    108.6,
+    7.8
+   ],
+   [
+    103.0,
+    -3.2
+   ],
+   [
+    103.0,
+    -0.4
+   ],
+   [
+    103.0,
+    2.9
+   ],
+   [
+    103.0,
+    5.7
+   ]
+  ],
+  "z0": 0.12,
+  "z1": 4.02,
+  "radius": 0.24,
+  "order": "tuscan",
+  "sides": 10
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1902,
+ "valid_to": 1942,
+ "claims": [
+  "c-east-entrance-1902",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

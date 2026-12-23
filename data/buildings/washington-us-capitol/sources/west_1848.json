@@ -1,0 +1,24 @@
+{
+  "id": "west_1848",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol_photo_1848_west_front.jpg",
+  "title": "West front about 1848: the only early photograph",
+  "kind": "photo",
+  "note": "The west front with the raised attic over the middle and the dome",
+  "date": "1848",
+  "date_basis": "page description, about 1848",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f65f572417d937e7d5f9c1bb94c5af6ba0d73ff5d703e12b9ad4413c30bdeedd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889451,
+    "lon": -77.010677,
+    "heading_deg": 70,
+    "shows": "west front and dome",
+    "approximate": true
+  }
+}

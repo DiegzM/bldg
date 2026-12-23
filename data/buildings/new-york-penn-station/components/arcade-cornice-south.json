@@ -1,0 +1,41 @@
+{
+  "id": "arcade-cornice-south",
+  "name": "Arcade cornice, south",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 10.1,
+    "height": 0.95,
+    "depth": 0.45,
+    "path": [
+      [
+        0.03,
+        0
+      ],
+      [
+        68.52,
+        0
+      ]
+    ],
+    "parts": "cornice",
+    "teeth": 0.36
+  },
+  "position": [
+    217.6,
+    57.0,
+    0.0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1910,
+  "valid_to": 1966,
+  "claims": [
+    "c-arcade",
+    "c-opened-1910",
+    "c-gone-arcade",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

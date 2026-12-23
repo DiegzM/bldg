@@ -1,0 +1,16 @@
+{
+  "id": "c-pulpit",
+  "attribute": "nave.pulpit",
+  "value": "carved wooden pulpit at the south side of the nave",
+  "level": "documented",
+  "valid_from": 1868,
+  "valid_to": null,
+  "sources": [
+    "loc_nave",
+    "loc_nave_1890"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "Its first year is not known from the sources used; the restoration made new furniture in the 1860s."
+}

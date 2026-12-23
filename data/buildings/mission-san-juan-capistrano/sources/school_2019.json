@@ -1,0 +1,44 @@
+{
+  "id": "school_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Mission_San_Juan_Capistrano_courtyard_and_bell_tower_1.jpg",
+  "title": "Courtyard and school tower photo: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f153c65f6ba6c80b3f2b833b9c0494f69e09ae841c3c477706c88fef8939141b",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.503,
+    "lon": -117.663,
+    "heading_deg": 22,
+    "shows": "school bell tower, north corridor, north-east building in ochre",
+    "approximate": true,
+    "model": {
+      "at": [
+        -60.713,
+        62.52,
+        -0.248
+      ],
+      "look": [
+        -37.62,
+        130.323,
+        1.673
+      ],
+      "fov": 30.274,
+      "size_px": [
+        1920,
+        1440
+      ],
+      "residual_px": 15.0,
+      "quality": "rough"
+    }
+  }
+}

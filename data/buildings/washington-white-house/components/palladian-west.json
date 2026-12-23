@@ -1,0 +1,38 @@
+{
+ "id": "palladian-west",
+ "name": "Three-part door, west",
+ "generator": "wh_palladian",
+ "params": {
+  "a": [
+   0,
+   26.05
+  ],
+  "b": [
+   0,
+   0
+  ],
+  "at": 13.02,
+  "z0": 4.1,
+  "spring": 8.54,
+  "light": 1.43,
+  "side": 0.69,
+  "gap": 1.51,
+  "entab": 0.86,
+  "crown": 10.17,
+  "floor": 3.88
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

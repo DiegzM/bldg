@@ -1,0 +1,17 @@
+{
+  "id": "c-summa",
+  "attribute": "top_colonnade",
+  "value": "a ring of about 80 columns before the wall of the top storey, with a flat timber roof and wooden steps behind",
+  "level": "inferred",
+  "valid_from": 90,
+  "valid_to": null,
+  "sources": [
+    "section_plain",
+    "section_rosengarten",
+    "plan_four_levels"
+  ],
+  "locator": null,
+  "method": "Drawn in both sections and in the plan; only fallen pieces of the columns are left.",
+  "derived_from": [],
+  "note": ""
+}

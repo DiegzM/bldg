@@ -1,0 +1,40 @@
+{
+  "id": "old-south-inner-high",
+  "name": "Brick inner side of the south wing above its unfinished part",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      16.35,
+      -24.5
+    ],
+    "b": [
+      -18.25,
+      -24.5
+    ],
+    "z0": 9.6,
+    "z1": 19.09,
+    "t": 0.7,
+    "openings": [],
+    "back": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1807,
+  "valid_to": 1811,
+  "claims": [
+    "c-inner-brick",
+    "c-south-wing-1807",
+    "c-south-recess-1814",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

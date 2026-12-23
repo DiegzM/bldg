@@ -1,0 +1,15 @@
+{
+  "id": "c-north-door",
+  "attribute": "door.north",
+  "value": "double door under a semicircular fanlight in a carved stone surround, with a swag of leaves and flowers above",
+  "valid_from": 1800,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_north_door"
+  ],
+  "locator": "exterior elevation",
+  "method": null,
+  "derived_from": [],
+  "note": "The carving is drawn as simplified stand-in leaves and roses."
+}

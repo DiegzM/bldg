@@ -1,0 +1,37 @@
+{
+ "id": "hall-floor",
+ "name": "Inlaid floor of the hall",
+ "generator": "tajm_tiles",
+ "params": {
+  "x0": -8.1,
+  "y0": -8.1,
+  "x1": 8.1,
+  "y1": 8.1,
+  "z": 6.458,
+  "size": 0.9,
+  "tones": [
+   "#8f8a80",
+   "#c9c2b4"
+  ],
+  "kind": "star"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-tomb",
+  "c-hall",
+  "c-fin-marble-in",
+  "c-col-marble-in"
+ ],
+ "finish": {
+  "claim": "c-fin-marble-in"
+ },
+ "color": {
+  "claim": "c-col-marble-in"
+ }
+}

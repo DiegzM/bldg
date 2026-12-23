@@ -1,0 +1,101 @@
+{
+ "id": "roof-kiosk-sw",
+ "name": "Domed roof kiosk, sw",
+ "generator": "tajm_kiosk",
+ "params": {
+  "r": 4.4,
+  "h": 6.3,
+  "spring": 3.55,
+  "apex": 5.4,
+  "w": 2.3,
+  "t": 0.4,
+  "lobes": 9,
+  "n": 10,
+  "eave": {
+   "out": 1.4,
+   "drop": 0.4,
+   "t": 0.13
+  },
+  "drum": [
+   4.3,
+   1.5
+  ],
+  "dome": [
+   [
+    4.25,
+    0
+   ],
+   [
+    4.38,
+    0.8
+   ],
+   [
+    4.33,
+    1.6
+   ],
+   [
+    3.95,
+    2.45
+   ],
+   [
+    3.2,
+    3.15
+   ],
+   [
+    2.3,
+    3.65
+   ],
+   [
+    1.1,
+    4.4
+   ]
+  ],
+  "lotus": [
+   2.6,
+   3.45,
+   0.3,
+   4.95,
+   20
+  ],
+  "finial": 2.35,
+  "dome_sides": 32,
+  "scale": 1.4,
+  "plinth": [
+   5.0,
+   1.32
+  ],
+  "crest": 0.5,
+  "tones": {
+   "band": "#66615a",
+   "ink": "#3a3a38",
+   "vine": "#3a3a38",
+   "flower": "#9a4a36",
+   "script": "#33332f",
+   "ground": "wall",
+   "metal": "#6b5a3c",
+   "tip": "#6b5a3c",
+   "zig": "#a39b8d",
+   "net": "+#cfc6b0"
+  }
+ },
+ "position": [
+  -16.45,
+  -16.45,
+  28.6
+ ],
+ "valid_from": 1643,
+ "valid_to": null,
+ "claims": [
+  "c-years-tomb",
+  "c-kiosks",
+  "c-col-finial",
+  "c-fin-courses",
+  "c-col-marble-dome"
+ ],
+ "finish": {
+  "claim": "c-fin-courses"
+ },
+ "color": {
+  "claim": "c-col-marble-dome"
+ }
+}

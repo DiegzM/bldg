@@ -1,0 +1,25 @@
+{
+  "id": "photo_se_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_-_Ath%C3%A8nes_(GRA1)_-_2022-03-26_-_20.jpg",
+  "title": "Photo 2022: south-east corner",
+  "kind": "photo",
+  "note": "East front, four architraves of the south side, broken south columns, inner porch with new marble.",
+  "date": "2022-03-26",
+  "date_basis": "photo data",
+  "author": "Chabe01",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "2aa349bfd779e6b5eed71d55fe75511306877d463a5a03a8501c9abeb3f69572",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.971114,
+    "lon": 23.72733,
+    "heading_deg": 300,
+    "shows": "east front and south side",
+    "approximate": true
+  }
+}

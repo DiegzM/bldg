@@ -1,0 +1,18 @@
+{
+  "id": "c-old-drum-kept",
+  "attribute": "dome.old_drum",
+  "value": "The old eight-sided stone drum stayed in place below the new iron ring while the ring hung out over it on brackets",
+  "valid_from": 1856,
+  "valid_to": 1863,
+  "level": "documented",
+  "sources": [
+    "jan_1856",
+    "dec_1857",
+    "jan_1859",
+    "attic_1861"
+  ],
+  "locator": "dated photographs",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

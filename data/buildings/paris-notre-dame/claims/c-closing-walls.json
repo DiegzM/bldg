@@ -1,0 +1,13 @@
+{
+  "id": "c-closing-walls",
+  "attribute": "temporary_walls",
+  "value": "plain walls closing the unfinished church",
+  "level": "guessed",
+  "valid_from": 1182,
+  "valid_to": 1220,
+  "sources": [],
+  "locator": null,
+  "method": "a church in use needs an end wall while the next part is built; places taken from the building stages",
+  "derived_from": [],
+  "note": ""
+}

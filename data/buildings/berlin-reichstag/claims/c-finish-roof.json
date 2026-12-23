@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-roof",
+  "attribute": "finish.roof",
+  "value": "standing-seam-metal",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "dop_2024"
+  ],
+  "locator": null,
+  "method": "Metal bands beside the glass roofs.",
+  "derived_from": [],
+  "note": ""
+}

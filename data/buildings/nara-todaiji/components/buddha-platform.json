@@ -1,0 +1,36 @@
+{
+  "id": "buddha-platform",
+  "name": "Platform round the seat",
+  "generator": "ndj_altar",
+  "params": {
+    "x0": -11.0,
+    "y0": -10.5,
+    "x1": 11.0,
+    "y1": 11.0,
+    "z0": 2.0,
+    "z1": 4.26,
+    "frame": "#3a322c",
+    "top": "#8a4a3c"
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-seat-platform",
+    "c-floor-inside",
+    "c-color-green",
+    "c-color-red-inside",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  }
+}

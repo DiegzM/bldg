@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "id": "agra-taj-mahal",
+  "name": "Taj Mahal",
+  "address": "Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India",
+  "type": "mosque",
+  "place": {
+    "city": "Agra",
+    "region": "Uttar Pradesh",
+    "country": "IN"
+  },
+  "summary": "The white marble tomb that the Mughal emperor Shah Jahan built for his wife Mumtaz Mahal from 1632, on a terrace over the Yamuna river, with four minarets, a mosque and its twin guest house, a walled garden and a great gate.",
+  "status_today": "stands",
+  "location": {
+    "lat": 27.1750018,
+    "lon": 78.0421166,
+    "bearing_deg": 0.0,
+    "accuracy_m": 4.0,
+    "origin": "center of the tomb, on the terrace paving at the foot of the marble plinth",
+    "basis": "ground-level edges of the plinth, terrace and garden channel on current and older Esri aerials. OpenStreetMap was traced from leaning pictures and disagrees with itself by 8 m (terrace 5 m west of its own garden), so it only bounds the error. Bearing from the garden axis; about 1 degree is possible.",
+    "sources": [
+      "esri_aerial",
+      "osm_taj"
+    ],
+    "elevation": {
+      "height_m": 161.0,
+      "datum": "mean sea level (Indian river gauge and EGM2008, which agree within about a meter)",
+      "accuracy_m": 2.5,
+      "level": "inferred",
+      "basis": "Way 1: Copernicus gives 160 to 163 m in the garden, which lies 1.0 to 1.3 below: 161 to 164. Way 2: in July 2023 the river stood at 152 m on the gauge with water at the foot of the river wall, which is 8.7 high: about 161. SRTM reads 164 to 169 in the garden, too high because of trees. No benchmark was found.",
+      "sources": [
+        "dem_copernicus",
+        "dem_srtm",
+        "flood_2023",
+        "wp_koch_table"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Tomb of I'timad-ud-Daulah (\"Baby Taj\")",
+      "address": "east bank of the Yamuna, Agra",
+      "why": "an earlier and much smaller marble tomb in the same city"
+    },
+    {
+      "name": "Bibi Ka Maqbara",
+      "address": "Aurangabad (Chhatrapati Sambhajinagar)",
+      "why": "a later, smaller tomb modeled on this one"
+    },
+    {
+      "name": "Mehtab Bagh",
+      "address": "north bank of the Yamuna, facing the Taj",
+      "why": "a garden on the same axis; the \"black Taj\" said to have been planned there is a legend"
+    }
+  ],
+  "orientation": "the entrance front faces south to the garden; the back looks north over the Yamuna; the long axis runs north to south",
+  "notes": "Type \"mosque\" is the nearest in the list: the main building is a tomb, with a working mosque beside it. Scope: the tomb, its plinth and four minarets in full; the terrace, the mosque and the guest house as good lighter models; the great gate, garden walls, pavilions, tank and channels as simple masses. From 1632 to 1643 the site was a building yard: only the terrace and a stand-in for the small first grave building are shown, though walls of the tomb were already rising. Left out: forecourt, bazaars, visitor buildings, trees and planting. Script and flowers are plain bands. Sizes follow Hodgson's feet of 1825 and the metric survey by Barraud in Koch 2006, read from a table and not from the book.",
+  "open_questions": [
+    "Koch and Barraud's book (2006) was not opened: only the table quoted from it. Do its sections change the roof and inner dome heights?",
+    "When exactly was the finial replaced, and when did the 1942 scaffold come down?",
+    "How high are the garden, terrace and river on the Indian height datum? No published benchmark was found.",
+    "What did the small domed building over the first grave (1632) and the gold screen look like? No picture exists.",
+    "Do the minarets lean, and by how much? Only stories and second-hand figures were found, so they are drawn upright."
+  ],
+  "searched": [
+    {
+      "where": "Biodiversity Heritage Library",
+      "query": "Hodgson 1843",
+      "result": "refuses automated reading; the same volume was read at the Internet Archive, but its plan plates there are cut short",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Academia.edu",
+      "query": "Decoding Taj Mahal (table after Koch)",
+      "result": "refused; not used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "UNESCO World Heritage Centre",
+      "query": "listing 252",
+      "result": "refused; not used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "jainuniversity.ac.in",
+      "query": "Balasubramaniam, New Insights on Artisans of Taj Mahal",
+      "result": "page not found (404); his module study is only known through Wikipedia",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Web search",
+      "query": "benchmark or spot height of the terrace, flood level 1978",
+      "result": "only an unsourced 171 m",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "V&A",
+      "query": "section and plan of the Taj",
+      "result": "two measured Company drawings of about 1816 to 1824, opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "tomb, mosque, gate, garden, interior and historic categories",
+      "result": "about 60 candidates looked at, about 30 used",
+      "date": "2026-12-22"
+    }
+  ],
+  "ground": [
+    {
+      "outline": [
+        [
+          -152,
+          -560
+        ],
+        [
+          152,
+          -560
+        ],
+        [
+          152,
+          -55
+        ],
+        [
+          -152,
+          -55
+        ]
+      ],
+      "z": -1.3,
+      "claim": "c-ground-garden",
+      "blend_m": 40
+    },
+    {
+      "outline": [
+        [
+          -172,
+          55.9
+        ],
+        [
+          172,
+          55.9
+        ],
+        [
+          172,
+          85
+        ],
+        [
+          -172,
+          85
+        ]
+      ],
+      "z": -8.8,
+      "claim": "c-ground-river",
+      "blend_m": 45
+    },
+    {
+      "outline": [
+        [
+          -152,
+          -55
+        ],
+        [
+          152,
+          -55
+        ],
+        [
+          152,
+          57
+        ],
+        [
+          -152,
+          57
+        ]
+      ],
+      "points": [
+        [
+          -150,
+          -55,
+          -1.3
+        ],
+        [
+          150,
+          -55,
+          -1.3
+        ],
+        [
+          0,
+          -55,
+          -1.3
+        ],
+        [
+          -150,
+          0,
+          -3.5
+        ],
+        [
+          150,
+          0,
+          -3.5
+        ],
+        [
+          0,
+          0,
+          -3.5
+        ],
+        [
+          -150,
+          57,
+          -8.7
+        ],
+        [
+          150,
+          57,
+          -8.7
+        ],
+        [
+          0,
+          57,
+          -8.7
+        ]
+      ],
+      "claim": "c-ground-before",
+      "blend_m": 2,
+      "valid_to": 1632
+    },
+    {
+      "outline": [
+        [
+          -148.5,
+          -54.5
+        ],
+        [
+          148.5,
+          -54.5
+        ],
+        [
+          148.5,
+          54
+        ],
+        [
+          -148.5,
+          54
+        ]
+      ],
+      "z": -0.05,
+      "claim": "c-ground-terrace",
+      "blend_m": 1,
+      "valid_from": 1632
+    }
+  ],
+  "landscape": {
+    "dry": 0.55
+  },
+  "tags": [
+    "tomb",
+    "mausoleum",
+    "mughal",
+    "islamic",
+    "marble",
+    "world heritage",
+    "garden"
+  ],
+  "also_called": [
+    "Rauza-i munawwara",
+    "Taj"
+  ],
+  "seen_from": "south-east",
+  "interior": {
+    "eye": [
+      0,
+      -7.6,
+      8.05
+    ],
+    "target": [
+      0,
+      3,
+      10.5
+    ],
+    "walk": [
+      [
+        -7.8,
+        -7.8
+      ],
+      [
+        7.8,
+        7.8
+      ]
+    ],
+    "ceiling": 30
+  },
+  "history": [
+    {
+      "year": 1631,
+      "text": "Mumtaz Mahal dies at Burhanpur on 17 June 1631 after giving birth.",
+      "sources": [
+        "wp_koch_table",
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 1632,
+      "text": "Her body is brought to Agra; work on the river terrace is already under way.",
+      "sources": [
+        "wp_koch_table"
+      ]
+    },
+    {
+      "year": 1633,
+      "text": "At the second yearly memorial the grave on the terrace has a railing of gold.",
+      "sources": [
+        "wp_koch_table",
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 1643,
+      "text": "Twelfth memorial: court writers describe the complex as largely complete, and the gold railing gives way to a screen of pierced marble.",
+      "sources": [
+        "wp_koch_table",
+        "hodgson_1843"
+      ]
+    },
+    {
+      "year": 1648,
+      "text": "The calligrapher Amanat Khan dates the inscription on the north arch of the great gate.",
+      "sources": [
+        "wp_koch_table"
+      ]
+    },
+    {
+      "year": 1652,
+      "text": "Prince Aurangzeb writes to his father that the domes leak and are cracked.",
+      "sources": [
+        "dna_repairs",
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 1666,
+      "text": "Shah Jahan is buried beside his wife, west of the center line.",
+      "sources": [
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 1810,
+      "text": "After raiders of the 1700s took the lamps and the gold, the golden finial is replaced early in the 1800s by a gilded copy.",
+      "sources": [
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 1825,
+      "text": "Colonel Hodgson measures the complex to find the length of the Mughal yard.",
+      "sources": [
+        "hodgson_1843"
+      ]
+    },
+    {
+      "year": 1908,
+      "text": "Repairs ordered by Lord Curzon end; the dense garden has been thinned and laid to lawns.",
+      "sources": [
+        "wp_koch_table",
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 1908,
+      "text": "A bronze lamp made in Cairo, given by Curzon, is hung over the graves on 16 February.",
+      "sources": [
+        "lamp_tribune"
+      ]
+    },
+    {
+      "year": 1942,
+      "text": "The dome is wrapped in scaffolding against air attack.",
+      "sources": [
+        "wp_taj",
+        "scaffold_1943"
+      ]
+    },
+    {
+      "year": 1965,
+      "text": "Covered again during the war with Pakistan, and once more in 1971.",
+      "sources": [
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 1983,
+      "text": "Inscribed on the World Heritage List.",
+      "sources": [
+        "wp_taj"
+      ]
+    },
+    {
+      "year": 2015,
+      "text": "Minarets stand in scaffolding while the marble is cleaned with packs of clay, part by part; three of the four are covered in March 2016.",
+      "sources": [
+        "cleaning_2017",
+        "north_2016"
+      ]
+    },
+    {
+      "year": 2025,
+      "text": "A leak by the finial is repaired from May; the scaffold comes off the dome at the end of December.",
+      "sources": [
+        "amarujala_2025"
+      ]
+    }
+  ]
+}

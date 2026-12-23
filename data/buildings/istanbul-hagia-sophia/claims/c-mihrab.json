@@ -1,0 +1,16 @@
+{
+  "id": "c-mihrab",
+  "attribute": "mihrab",
+  "value": "marble niche in the apse, turned south of the church's axis",
+  "valid_from": 1453,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "wikipedia_en",
+    "commons_museum_sign"
+  ],
+  "locator": null,
+  "method": "mosque furniture placed from photos and the museum's plan",
+  "derived_from": [],
+  "note": "Today's mihrab was made under Mahmud I; an earlier one is not recorded in detail."
+}

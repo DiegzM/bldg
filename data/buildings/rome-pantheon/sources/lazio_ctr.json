@@ -1,0 +1,18 @@
+{
+  "id": "lazio_ctr",
+  "url": "https://geoportale.regione.lazio.it/geoserver/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+  "title": "Regione Lazio: technical map 1:5000 (layer geonode:ctr_5k_2020)",
+  "kind": "map",
+  "note": "Measured map with spot heights in centimeters: 16.37 m south-west of the round room, 16.43 m on the street north of the square.",
+  "date": "2020",
+  "date_basis": "name of the map layer",
+  "author": "Regione Lazio",
+  "publisher": "Regione Lazio, Geoportale",
+  "archive_url": null,
+  "sha256": null,
+  "content_type": null,
+  "retrieved_at": null,
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

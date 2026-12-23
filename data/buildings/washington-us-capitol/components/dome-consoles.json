@@ -1,0 +1,40 @@
+{
+  "id": "dome-consoles",
+  "name": "Scrolled brackets round the foot of the shell, part 1 of 4",
+  "generator": "uscap_consoles",
+  "params": {
+    "n": 36,
+    "r": 15.4,
+    "z0": 48.31,
+    "z1": 50.88,
+    "width": 0.6,
+    "reach": 0.95,
+    "first": 5,
+    "lean": 0.1,
+    "only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1862,
+  "claims": [
+    "c-iron-dome",
+    "c-dome-stages",
+    "c-color-dome"
+  ],
+  "color": {
+    "claim": "c-color-dome"
+  }
+}

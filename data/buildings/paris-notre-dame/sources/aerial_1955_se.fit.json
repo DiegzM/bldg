@@ -1,0 +1,155 @@
+{
+  "source": "aerial_1955_se",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cath%C3%A9drale_Notre-Dame_de_Paris-_vue_a%C3%A9rienne_3_Archives_nationales_20130290-10.jpg",
+  "size_px": [
+    966,
+    690
+  ],
+  "points": [
+    {
+      "px": [
+        165.8,
+        90.2
+      ],
+      "at": [
+        5.5,
+        -19.1,
+        70.5
+      ],
+      "what": "S cap"
+    },
+    {
+      "px": [
+        344,
+        92.4
+      ],
+      "at": [
+        5.5,
+        19.2,
+        70.5
+      ],
+      "what": "N cap"
+    },
+    {
+      "px": [
+        155.7,
+        112.6
+      ],
+      "at": [
+        4.5,
+        -20.5,
+        67.3
+      ],
+      "what": "S tower SW"
+    },
+    {
+      "px": [
+        286.8,
+        112.2
+      ],
+      "at": [
+        4.5,
+        6.7,
+        67.3
+      ],
+      "what": "N tower SW"
+    },
+    {
+      "px": [
+        373.9,
+        110
+      ],
+      "at": [
+        16.9,
+        20.9,
+        67.3
+      ],
+      "what": "N tower NE"
+    },
+    {
+      "px": [
+        533,
+        269
+      ],
+      "at": [
+        111,
+        0,
+        44.6
+      ],
+      "what": "ridge east end"
+    },
+    {
+      "px": [
+        247,
+        229
+      ],
+      "at": [
+        71.3,
+        -25.6,
+        46
+      ],
+      "what": "south gable apex"
+    },
+    {
+      "px": [
+        234.9,
+        215.6
+      ],
+      "at": [
+        63.4,
+        -25,
+        51.6
+      ],
+      "what": "SW pinnacle"
+    },
+    {
+      "px": [
+        270.5,
+        220
+      ],
+      "at": [
+        79.2,
+        -25,
+        51.6
+      ],
+      "what": "SE pinnacle"
+    },
+    {
+      "px": [
+        253.8,
+        376
+      ],
+      "at": [
+        71.3,
+        -26.3,
+        25.9
+      ],
+      "what": "south rose"
+    },
+    {
+      "px": [
+        249.4,
+        297
+      ],
+      "at": [
+        71.3,
+        -26.1,
+        38.7
+      ],
+      "what": "south gable rose"
+    },
+    {
+      "px": [
+        378.3,
+        325.6
+      ],
+      "at": [
+        80.4,
+        -8.5,
+        35.5
+      ],
+      "what": "choir and transept parapet corner"
+    }
+  ],
+  "note": "Read on the picture at the size it is served."
+}

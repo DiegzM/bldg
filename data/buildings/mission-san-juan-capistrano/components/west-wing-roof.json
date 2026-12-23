@@ -1,0 +1,35 @@
+{
+  "id": "west-wing-roof",
+  "name": "West wing roof",
+  "generator": "tile_roof",
+  "params": {
+    "length": 61.2,
+    "span": 6.4,
+    "rise": 1.15,
+    "eave": 0.5,
+    "rake": [
+      0.3,
+      0.3
+    ]
+  },
+  "position": [
+    -91.2,
+    60.6,
+    4.29
+  ],
+  "valid_from": 1797,
+  "valid_to": 1860,
+  "rotation_deg": 90.94,
+  "finish": {
+    "claim": "c-finish-tile"
+  },
+  "color": {
+    "claim": "c-color-tile"
+  },
+  "claims": [
+    "c-west-wing",
+    "c-roofs",
+    "c-finish-tile",
+    "c-color-tile"
+  ]
+}

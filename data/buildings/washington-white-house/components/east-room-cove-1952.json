@@ -1,0 +1,45 @@
+{
+ "id": "east-room-cove-1952",
+ "name": "East Room cove",
+ "generator": "wh_entablature",
+ "params": {
+  "path": [
+   [
+    50.13,
+    1.02
+   ],
+   [
+    38.97,
+    1.02
+   ],
+   [
+    38.97,
+    25.08
+   ],
+   [
+    50.13,
+    25.08
+   ]
+  ],
+  "closed": true,
+  "z": 9.56,
+  "height": 0.355,
+  "depth": 0.33,
+  "parts": "cove"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1952,
+ "valid_to": null,
+ "claims": [
+  "c-state-floor-plan",
+  "c-east-room",
+  "c-color-plaster"
+ ],
+ "color": {
+  "claim": "c-color-plaster"
+ }
+}

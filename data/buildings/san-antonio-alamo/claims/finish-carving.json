@@ -1,0 +1,15 @@
+{
+  "id": "finish-carving",
+  "attribute": "finish.carving",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_05"
+  ],
+  "locator": "sheet",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

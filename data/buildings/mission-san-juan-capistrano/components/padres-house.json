@@ -1,0 +1,151 @@
+{
+  "id": "padres-house",
+  "name": "Padres' house walls",
+  "generator": "adobe_wing",
+  "params": {
+    "length": 20.35,
+    "depth": 7.36,
+    "height": 5.25,
+    "walls": [
+      0.91,
+      0.91,
+      0.91,
+      0.91
+    ],
+    "S": [
+      {
+        "at": 16.14,
+        "w": 0.98,
+        "sill": 0,
+        "head": 1.87,
+        "fill": "planks",
+        "frame": [
+          0.26,
+          0.03,
+          "#b9a98a"
+        ],
+        "hood": [
+          0.45,
+          0.3
+        ]
+      },
+      {
+        "at": 10.14,
+        "w": 0.9,
+        "sill": 1.0,
+        "head": 2.2,
+        "fill": "bars",
+        "splay": 0.2,
+        "frame": [
+          0.26,
+          0.03,
+          "#b9a98a"
+        ]
+      }
+    ],
+    "N": [
+      {
+        "at": 15.3,
+        "w": 0.8,
+        "sill": 0.35,
+        "head": 2.17,
+        "fill": "planks",
+        "splay": 0.15,
+        "hood": [
+          0.5,
+          0.2
+        ],
+        "frame": [
+          0.26,
+          0.03,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 12.2,
+        "w": 0.95,
+        "sill": 0.8,
+        "head": 2.2,
+        "fill": "bars",
+        "splay": 0.25,
+        "frame": [
+          0.26,
+          0.03,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 9.6,
+        "w": 1.15,
+        "sill": 0,
+        "head": 2.25,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ],
+        "splay": 0.2,
+        "hood": [
+          0.5,
+          0.25
+        ],
+        "frame": [
+          0.26,
+          0.03,
+          "#b9a98a"
+        ]
+      },
+      {
+        "at": 2.7,
+        "w": 0.95,
+        "sill": 0.8,
+        "head": 2.2,
+        "fill": "bars",
+        "splay": 0.25,
+        "frame": [
+          0.26,
+          0.03,
+          "#b9a98a"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "at": 3.76,
+        "w": 1.05,
+        "sill": 0,
+        "head": 2.1,
+        "fill": "door",
+        "panels": [
+          2,
+          4
+        ],
+        "splay": 0.15
+      }
+    ],
+    "floor": 0.05,
+    "ceiling": 4.35,
+    "beams": 1.22,
+    "lining": "#f1ead9"
+  },
+  "position": [
+    -16.761,
+    35.789,
+    0
+  ],
+  "valid_from": 1798,
+  "valid_to": null,
+  "rotation_deg": 87.6,
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-plaster"
+  },
+  "claims": [
+    "c-house-built",
+    "c-house-plan",
+    "c-finish-plaster",
+    "c-color-plaster"
+  ]
+}

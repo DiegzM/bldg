@@ -1,0 +1,17 @@
+{
+  "id": "zfb_text_1897",
+  "url": "https://archive.org/details/bub_gb_vVI_AQAAMAAJ_2",
+  "title": "Zeitschrift für Bauwesen 1897: Lodemann on the dome over the chamber",
+  "kind": "text",
+  "status": "ok",
+  "note": "Computed 1889, put up 1890; why the dome moved; weights 370 t and 41.5 t for the lantern.",
+  "date": "1897",
+  "date_basis": "title page",
+  "author": "Lodemann",
+  "publisher": "Zeitschrift für Bauwesen",
+  "fail_count": 0,
+  "sha256": "225d9c3f258f75be3c1919003a7bc6125118943e0d57b79c516bae15a1ef6559",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-cupola",
+  "attribute": "roof.first_cupola",
+  "value": "eight-sided wooden cupola with a bell-shaped roof in the middle of the roof deck, before the tower",
+  "valid_from": 1735,
+  "valid_to": 1750,
+  "level": "inferred",
+  "sources": [
+    "nps_change",
+    "nps_handbook"
+  ],
+  "locator": null,
+  "method": "The 1732 drawing shows it and the handbook describes it; sizes are scaled from the drawing against the 32.6 m front. Its removal is taken as 1750, when the tower was begun.",
+  "derived_from": [],
+  "note": ""
+}

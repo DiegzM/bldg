@@ -1,0 +1,15 @@
+{
+  "id": "c-west-rooms",
+  "attribute": "compound.rooms",
+  "value": "five blocks of three rooms with arched porches along the west wall",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "ivey_corners"
+  ],
+  "locator": "first paragraph",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

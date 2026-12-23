@@ -1,0 +1,55 @@
+{
+  "id": "plaza-skylights",
+  "name": "Flat skylights of the visitor center in the east plaza",
+  "generator": "uscap_flatglass",
+  "params": {
+    "items": [
+      [
+        88,
+        16,
+        114,
+        34
+      ],
+      [
+        88,
+        -34,
+        114,
+        -16
+      ],
+      [
+        53.5,
+        20.8,
+        62.5,
+        29.5
+      ],
+      [
+        53.5,
+        49.5,
+        62.5,
+        57.5
+      ],
+      [
+        53.5,
+        -29.5,
+        62.5,
+        -20.8
+      ],
+      [
+        53.5,
+        -57.5,
+        62.5,
+        -49.5
+      ]
+    ],
+    "height": 0.6
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2008,
+  "claims": [
+    "c-skylights"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c-lantern",
+  "attribute": "waiting_room.outside",
+  "value": "99.1 x 36.3 m, ridge 45.7 m, three gables on each long side",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "asce_steel",
+    "mono_elev",
+    "mono_section"
+  ],
+  "locator": "ASCE p. 188 (325 x 119 ft), p. 194 (167 ft from floor to roof); plate 301",
+  "method": "Written sizes; gable slope and valleys scaled from plate 301",
+  "derived_from": [],
+  "note": ""
+}

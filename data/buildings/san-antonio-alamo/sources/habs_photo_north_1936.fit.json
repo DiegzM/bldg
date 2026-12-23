@@ -1,0 +1,166 @@
+{
+  "source": "habs_photo_north_1936",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tx/tx0000/tx0035/photos/154911pv.jpg",
+  "size_px": [
+    1024,
+    745
+  ],
+  "points": [
+    {
+      "px": [
+        381,
+        236
+      ],
+      "at": [
+        57.43,
+        -22,
+        7.35
+      ],
+      "what": "north transept corner top"
+    },
+    {
+      "px": [
+        378,
+        543
+      ],
+      "at": [
+        57.43,
+        -22,
+        0.5
+      ],
+      "what": "north transept corner foot"
+    },
+    {
+      "px": [
+        122,
+        535
+      ],
+      "at": [
+        62.21,
+        -25.45,
+        0.5
+      ],
+      "what": "altar end corner foot"
+    },
+    {
+      "px": [
+        345,
+        537
+      ],
+      "at": [
+        57.43,
+        -25.45,
+        0.5
+      ],
+      "what": "inner corner foot"
+    },
+    {
+      "px": [
+        540,
+        204
+      ],
+      "at": [
+        52.33,
+        -22,
+        8.93
+      ],
+      "what": "round gable crown"
+    },
+    {
+      "px": [
+        541,
+        447
+      ],
+      "at": [
+        53.25,
+        -22,
+        2.45
+      ],
+      "what": "door top left"
+    },
+    {
+      "px": [
+        583,
+        447
+      ],
+      "at": [
+        51.62,
+        -22,
+        2.45
+      ],
+      "what": "door top right"
+    },
+    {
+      "px": [
+        541,
+        528
+      ],
+      "at": [
+        53.25,
+        -22,
+        0.45
+      ],
+      "what": "door foot left"
+    },
+    {
+      "px": [
+        545,
+        308
+      ],
+      "at": [
+        52.66,
+        -22,
+        6.2
+      ],
+      "what": "window top left"
+    },
+    {
+      "px": [
+        578,
+        312
+      ],
+      "at": [
+        51.5,
+        -22,
+        6.2
+      ],
+      "what": "window top right"
+    },
+    {
+      "px": [
+        545,
+        378
+      ],
+      "at": [
+        52.66,
+        -22,
+        4.57
+      ],
+      "what": "window bottom left"
+    },
+    {
+      "px": [
+        212,
+        304
+      ],
+      "at": [
+        60.36,
+        -25.45,
+        6.0
+      ],
+      "what": "slit window left"
+    },
+    {
+      "px": [
+        240,
+        304
+      ],
+      "at": [
+        59.65,
+        -25.45,
+        6.0
+      ],
+      "what": "slit window right"
+    }
+  ]
+}

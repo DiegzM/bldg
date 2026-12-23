@@ -1,15 +1,16 @@
 {
   "id": "c-screens",
-  "attribute": "sanctuary screens.look",
-  "value": "a low marble wall with a gilded openwork screen on each side of the sanctuary",
+  "attribute": "sanctuary.screens",
+  "value": "white marble screens with gilt grilles between the columns",
+  "level": "documented",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "socal_2024"
+    "maitai_altars_2016",
+    "tasca"
   ],
   "locator": null,
-  "method": "read from one photo of the sanctuary; the pattern of the screen is left out",
+  "method": null,
   "derived_from": [],
   "note": ""
 }

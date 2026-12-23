@@ -1,0 +1,45 @@
+{
+  "id": "photo_n_1870",
+  "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non._C%C3%B4t%C3%A9_nord._-_(Gl.I.A.b.40).jpg",
+  "title": "Photo about 1870: north side",
+  "kind": "photo",
+  "note": "North side in ruin: which columns were set up again and how high; west room walls stepped down.",
+  "date": "1865/1872",
+  "date_basis": "Strasbourg University: about 1870, with a question mark",
+  "author": "Dimitrios Konstantinou or Paul des Granges",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "5645fafe6873f2feb9f42bd76fb8d750f4a3a1777df3783d7ad3d88ceaeb5b27",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 37.9724,
+    "lon": 23.727,
+    "heading_deg": 185,
+    "shows": "north side",
+    "approximate": true,
+    "model": {
+      "at": [
+        81.625,
+        88.251,
+        3.174
+      ],
+      "look": [
+        45.739,
+        25.9,
+        4.273
+      ],
+      "fov": 56.94,
+      "roll_deg": 1.12,
+      "size_px": [
+        1280,
+        933
+      ],
+      "residual_px": 4.1,
+      "quality": "good"
+    }
+  }
+}

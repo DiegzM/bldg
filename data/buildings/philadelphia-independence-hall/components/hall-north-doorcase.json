@@ -1,0 +1,40 @@
+{
+ "id": "hall-north-doorcase",
+ "name": "Pediment over the front door, inside",
+ "generator": "ihall_doorcase",
+ "params": {
+  "a": [
+   13.3,
+   12.915
+  ],
+  "b": [
+   19.2,
+   12.915
+  ],
+  "at": 2.98,
+  "w": 1.75,
+  "z0": 0.796,
+  "h": 2.97,
+  "out": 0.18,
+  "pilaster": 0.16,
+  "entab": 0.34,
+  "pediment": 1.32,
+  "broken": 0.38,
+  "swan": true
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1735,
+ "valid_to": null,
+ "claims": [
+  "c-central-hall",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ },
+ "note": "The carving is drawn as plain leaves."
+}

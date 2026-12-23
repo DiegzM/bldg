@@ -1,0 +1,16 @@
+{
+  "id": "c-stalls",
+  "attribute": "choir.stalls",
+  "value": "new carved wooden stalls of the choir works of 1708 to 1725",
+  "level": "documented",
+  "valid_from": 1714,
+  "valid_to": null,
+  "sources": [
+    "universalis",
+    "fl_altar_2025"
+  ],
+  "locator": "section on the 1700s",
+  "method": null,
+  "derived_from": [],
+  "note": "The year 1714 is chosen inside that range."
+}

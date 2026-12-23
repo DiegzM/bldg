@@ -1,0 +1,65 @@
+{
+  "id": "court-south-wall",
+  "name": "South wall of the court, with its gate",
+  "generator": "ala_walls",
+  "params": {
+    "runs": [
+      {
+        "a": [
+          10.57,
+          0
+        ],
+        "b": [
+          18.19,
+          0
+        ],
+        "t": 1.11,
+        "z0": -1.0,
+        "top": {
+          "z": 3.3,
+          "rough": 0.05,
+          "seed": 231
+        }
+      },
+      {
+        "a": [
+          21.85,
+          0
+        ],
+        "b": [
+          32.0,
+          0
+        ],
+        "t": 1.11,
+        "z0": -1.0,
+        "top": {
+          "z": 3.3,
+          "rough": 0.05,
+          "seed": 232
+        }
+      }
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1912,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-barrack"
+  },
+  "claims": [
+    "c-arcade-1912",
+    "c-compound-built",
+    "c-convento-plan",
+    "c-convento-heights",
+    "finish-walls",
+    "color-barrack"
+  ]
+}

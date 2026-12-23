@@ -1,0 +1,16 @@
+{
+  "id": "c-plan-7",
+  "attribute": "stage 7.platform",
+  "value": "same outline as Stage VI",
+  "valid_from": 1502,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "plan_matos_1982"
+  ],
+  "locator": "section on the stages",
+  "method": null,
+  "derived_from": [],
+  "note": "The bodies of Stage VII rose on the platform of Stage VI."
+}

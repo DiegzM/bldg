@@ -1,0 +1,47 @@
+{
+  "id": "foundation-passage",
+  "name": "Foundation under the passage between the wings",
+  "generator": "uscap_slab",
+  "params": {
+    "outline": [
+      [
+        -2.45,
+        -15.05
+      ],
+      [
+        2.45,
+        -15.05
+      ],
+      [
+        2.45,
+        15.05
+      ],
+      [
+        -2.45,
+        15.05
+      ]
+    ],
+    "z0": -3,
+    "z1": 0.012,
+    "under": false
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1807,
+  "valid_to": 1814,
+  "claims": [
+    "c-foundations",
+    "c-passage-1807",
+    "c-finish-brick",
+    "c-color-brick"
+  ],
+  "finish": {
+    "claim": "c-finish-brick"
+  },
+  "color": {
+    "claim": "c-color-brick"
+  }
+}

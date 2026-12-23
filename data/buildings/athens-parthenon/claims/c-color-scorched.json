@@ -1,0 +1,15 @@
+{
+  "id": "c-color-scorched",
+  "attribute": "older_temple.color",
+  "value": "#a59a8e",
+  "level": "guessed",
+  "valid_from": -480,
+  "valid_to": -447,
+  "sources": [],
+  "locator": null,
+  "method": "gray-brown marble as after a fire; no picture shows the color, the texts only name marks of fire",
+  "derived_from": [
+    "c-old-burnt"
+  ],
+  "note": ""
+}

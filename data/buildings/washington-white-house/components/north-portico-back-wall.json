@@ -1,0 +1,37 @@
+{
+ "id": "north-portico-back-wall",
+ "name": "Solid parapet behind the pediment",
+ "generator": "wh_wall",
+ "params": {
+  "a": [
+   33.6,
+   38.2
+  ],
+  "b": [
+   17.7,
+   38.2
+  ],
+  "z0": 16.36,
+  "z1": 18.33,
+  "t": 0.32
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1830,
+ "valid_to": null,
+ "claims": [
+  "c-north-portico-size",
+  "c-entablature",
+  "c-finish-walls",
+  "c-color-walls"
+ ],
+ "finish": {
+  "claim": "c-finish-walls"
+ },
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

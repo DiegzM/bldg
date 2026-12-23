@@ -1,0 +1,41 @@
+{
+  "id": "turret_se_roof",
+  "name": "South-east corner turret of the Palas: pointed roof",
+  "generator": "nsw_cones",
+  "params": {
+    "at": [
+      [
+        0.6,
+        -8.3,
+        1.43,
+        25.599999999999998,
+        34.2,
+        8,
+        22.5
+      ]
+    ],
+    "finial": [
+      1.5,
+      0.17
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-turret-cone"
+  },
+  "claims": [
+    "c-turrets",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-turret-cone",
+    "c-col-iron"
+  ]
+}

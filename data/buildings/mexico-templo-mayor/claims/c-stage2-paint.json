@@ -1,0 +1,17 @@
+{
+  "id": "c-stage2-paint",
+  "attribute": "stage 2.painted pillars",
+  "value": "upright white and black bars below, red and blue bands above, on the north pillars",
+  "valid_from": 1390,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "monte_sagrado",
+    "stage2_middle_2015",
+    "chacmool_2015"
+  ],
+  "locator": "",
+  "method": null,
+  "derived_from": [],
+  "note": "Today only faded traces."
+}

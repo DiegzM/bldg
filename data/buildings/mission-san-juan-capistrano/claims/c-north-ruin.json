@@ -1,0 +1,18 @@
+{
+  "id": "c-north-ruin",
+  "attribute": "north_range.ruin",
+  "value": "By 1900 the north range was roofless adobe, up to about 4.5 m high, with a brick-arched passage behind the largest arch.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "chs_722",
+    "chs_711",
+    "chs_712",
+    "newcomb_1916"
+  ],
+  "locator": null,
+  "method": null,
+  "derived_from": [],
+  "note": "When the roof went is a guess (1860)."
+}

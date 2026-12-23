@@ -1,0 +1,44 @@
+{
+  "id": "plumbe_1846",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitol_photo_1846_plumbe.jpg",
+  "title": "Plumbe daguerreotype: the east front",
+  "kind": "photo",
+  "note": "The whole old Capitol with the copper dome, taken square on from the east",
+  "date": "1846",
+  "date_basis": "page description",
+  "author": "John Plumbe",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7ef761fe83ce1f0df4347b68f21e8aba9660872788146c76a2e771e9fcb84cf6",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889812,
+    "lon": -77.00733,
+    "heading_deg": 270,
+    "shows": "east front, whole",
+    "approximate": true,
+    "model": {
+      "at": [
+        227.658,
+        0.204,
+        21.92
+      ],
+      "look": [
+        22.837,
+        -0.546,
+        16.887
+      ],
+      "fov": 28.92,
+      "size_px": [
+        700,
+        544
+      ],
+      "residual_px": 1.7,
+      "quality": "rough"
+    }
+  }
+}

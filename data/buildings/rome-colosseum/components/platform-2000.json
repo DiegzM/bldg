@@ -1,0 +1,34 @@
+{
+  "id": "platform-2000",
+  "name": "Floor over the east end",
+  "generator": "colos_arena",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "edge": 53.32,
+    "z": -0.6,
+    "thick": 0.3,
+    "x0": 21.3,
+    "rail": 1.0
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 2000,
+  "claims": [
+    "c-platform-2000",
+    "c-fin-wood",
+    "c-col-platform"
+  ],
+  "finish": {
+    "claim": "c-fin-wood"
+  },
+  "color": {
+    "claim": "c-col-platform"
+  }
+}

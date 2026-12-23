@@ -1,0 +1,44 @@
+{
+  "id": "chs_5864",
+  "url": "https://commons.wikimedia.org/wiki/File:View_of_the_mission_bells_next_to_the_old_stone_church_from_the_southeast_corner_of_the_mission_grounds,_Orange_County,_California,_ca.1900_(CHS-5864).jpg",
+  "title": "CHS photo 5864: mission from the south",
+  "kind": "photo",
+  "note": "",
+  "date": "1900",
+  "date_basis": "catalog date (California Historical Society)",
+  "author": "C. C. Pierce",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4cb678a60acbdd88419c51cdef8faffae6cd71a72c0b5f108c9d1e6f1a044542",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 28,
+    "shows": "front corridor, false front, bell wall, church ruin, well",
+    "approximate": true,
+    "model": {
+      "at": [
+        -63.637,
+        -6.18,
+        -2.207
+      ],
+      "look": [
+        -11.906,
+        36.702,
+        0.688
+      ],
+      "fov": 41.204,
+      "size_px": [
+        1920,
+        1543
+      ],
+      "residual_px": 8.2,
+      "quality": "rough"
+    }
+  }
+}

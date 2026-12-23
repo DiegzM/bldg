@@ -1,0 +1,51 @@
+{
+  "id": "court_balcony",
+  "name": "Balcony on the court gable",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          0.02,
+          -2.7,
+          20.65
+        ],
+        [
+          1.25,
+          -2.7,
+          20.65
+        ],
+        [
+          1.25,
+          3.2,
+          20.65
+        ],
+        [
+          0.02,
+          3.2,
+          20.65
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.35
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1880,
+  "finish": {
+    "claim": "c-fin-limestone"
+  },
+  "color": {
+    "claim": "c-col-limestone"
+  },
+  "claims": [
+    "c-east-balcony",
+    "c-years-palas",
+    "c-fin-limestone",
+    "c-col-limestone"
+  ]
+}

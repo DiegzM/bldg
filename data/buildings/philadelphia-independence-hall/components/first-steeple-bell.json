@@ -1,0 +1,33 @@
+{
+ "id": "first-steeple-bell",
+ "name": "Bell of the first steeple",
+ "generator": "ihall_steeple",
+ "params": {
+  "x": 16.28,
+  "y": -4.17,
+  "stages": [
+   {
+    "kind": "bell",
+    "r": 0.75,
+    "z0": 29.6,
+    "z1": 31.0,
+    "beam": 2.15
+   }
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1753,
+ "valid_to": 1781,
+ "claims": [
+  "c-steeple-first",
+  "c-steeple-first-height",
+  "c-color-metal"
+ ],
+ "color": {
+  "claim": "c-color-metal"
+ }
+}

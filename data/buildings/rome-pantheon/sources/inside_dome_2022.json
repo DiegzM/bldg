@@ -1,0 +1,25 @@
+{
+  "id": "inside_dome_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Pante%C3%B3n_de_Agripa,_Roma,_Italia,_2022-09-15,_DD_21-23_HDR.jpg",
+  "title": "Dome from below, 2022",
+  "kind": "photo",
+  "note": "All five rings of coffers, the plain band and the oculus; attic of the 1750s at the bottom.",
+  "date": "2022-09-15",
+  "date_basis": "date in the title",
+  "author": "Diego Delso",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "481f56e933d878a5c10589a1596c203ff507b35251b899d32d2984d6ddc52059",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89852,
+    "lon": 12.47683,
+    "heading_deg": 0,
+    "shows": "inside: dome",
+    "approximate": true
+  }
+}

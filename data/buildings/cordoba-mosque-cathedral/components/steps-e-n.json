@@ -1,0 +1,34 @@
+{
+  "id": "steps-e-n",
+  "name": "Steps at the two northern east gates",
+  "generator": "mqc_steps",
+  "params": {
+    "at": [
+      -20.3,
+      -33.7
+    ],
+    "w": 2.8,
+    "n": 7,
+    "rise": 0.17,
+    "foot": -4
+  },
+  "position": [
+    88.2,
+    0,
+    0
+  ],
+  "rotation_deg": 90,
+  "valid_from": 987,
+  "valid_to": null,
+  "claims": [
+    "c-gates",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

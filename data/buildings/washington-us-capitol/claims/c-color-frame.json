@@ -1,0 +1,15 @@
+{
+  "id": "c-color-frame",
+  "attribute": "color.gilt_frames",
+  "value": "#b8923f",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "rotunda_2024"
+  ],
+  "locator": null,
+  "method": "Gilt frames in the panorama.",
+  "derived_from": [],
+  "note": ""
+}

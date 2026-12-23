@@ -1,0 +1,19 @@
+{
+  "id": "c-kitchen",
+  "attribute": "kitchen",
+  "value": "The kitchen has a wide open flue ending in a chimney cap of crossed tiles.",
+  "level": "documented",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "habs_sheet_30",
+    "habs_sheet_31",
+    "chs_714",
+    "habs_1e_4",
+    "plaza_2019"
+  ],
+  "locator": "sheet 31, vertical section room 2",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

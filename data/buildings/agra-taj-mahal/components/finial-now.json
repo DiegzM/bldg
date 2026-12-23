@@ -1,0 +1,25 @@
+{
+ "id": "finial-now",
+ "name": "Gilded copper finial of the main dome",
+ "generator": "tajm_finial",
+ "params": {
+  "z": 64.95,
+  "h": 8.75
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1810,
+ "valid_to": null,
+ "claims": [
+  "c-finial-now",
+  "c-dome",
+  "c-col-finial"
+ ],
+ "color": {
+  "claim": "c-col-finial"
+ },
+ "replaces": "finial-gold"
+}

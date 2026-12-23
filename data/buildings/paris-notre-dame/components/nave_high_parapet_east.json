@@ -1,0 +1,56 @@
+{
+  "id": "nave_high_parapet_east",
+  "name": "Parapet below the nave roof",
+  "generator": "ndame_balustrades",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            28.1,
+            -8.4
+          ],
+          [
+            62.1,
+            -8.4
+          ]
+        ],
+        "z": 34.08,
+        "h": 1.4,
+        "pitch": 1.5,
+        "t": 0.2
+      },
+      {
+        "path": [
+          [
+            62.1,
+            8.4
+          ],
+          [
+            28.1,
+            8.4
+          ]
+        ],
+        "z": 34.08,
+        "h": 1.4,
+        "pitch": 1.5,
+        "t": 0.2
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1245,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-nave",
+    "c-heights",
+    "c-nave-built",
+    "c-color-stone"
+  ]
+}

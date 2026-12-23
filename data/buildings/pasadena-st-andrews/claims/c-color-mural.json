@@ -1,15 +1,16 @@
 {
   "id": "c-color-mural",
-  "attribute": "color.mural",
-  "value": "#b07a33",
+  "attribute": "paintings.color",
+  "value": "#8f6430",
+  "level": "inferred",
   "valid_from": 1928,
   "valid_to": null,
-  "level": "inferred",
   "sources": [
-    "commons_mural_2008"
+    "commons_mural_2008",
+    "socal_altar_2024"
   ],
   "locator": null,
-  "method": "the main tone of the gold ground",
+  "method": "read from the photos by eye",
   "derived_from": [],
   "note": ""
 }

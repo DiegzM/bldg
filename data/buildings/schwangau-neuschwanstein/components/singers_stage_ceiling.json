@@ -1,0 +1,52 @@
+{
+  "id": "singers_stage_ceiling",
+  "name": "Singers' Hall: ceiling over the stage",
+  "generator": "nsw_slabs",
+  "params": {
+    "items": [
+      [
+        [
+          -28.25,
+          -7.35,
+          24.2
+        ],
+        [
+          -25.8,
+          -7.35,
+          24.2
+        ],
+        [
+          -25.8,
+          2.75,
+          24.2
+        ],
+        [
+          -28.25,
+          2.75,
+          24.2
+        ]
+      ]
+    ],
+    "mat": "wall",
+    "thick": 0.15
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1884,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-timber"
+  },
+  "claims": [
+    "c-singers",
+    "c-singers-form",
+    "c-years-singers",
+    "c-fin-timber",
+    "c-col-timber"
+  ]
+}

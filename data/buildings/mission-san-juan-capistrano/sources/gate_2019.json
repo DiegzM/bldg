@@ -1,0 +1,25 @@
+{
+  "id": "gate_2019",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Mission_San_Juan_Capistrano_entrance.jpg",
+  "title": "Gate photo: 2019",
+  "kind": "photo",
+  "note": "",
+  "date": "2019-10-15",
+  "date_basis": "date in the photo file",
+  "author": "Beyond My Ken",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "7680200be565bcffc230c6da01b2e7a45fa5a9677b1100f0f605a32265540ee3",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 33.502,
+    "lon": -117.663,
+    "heading_deg": 27,
+    "shows": "brick arch, curved tiled gable, urns, cross",
+    "approximate": true
+  }
+}

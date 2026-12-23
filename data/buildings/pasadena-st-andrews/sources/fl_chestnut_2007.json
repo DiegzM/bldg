@@ -1,0 +1,44 @@
+{
+  "id": "fl_chestnut_2007",
+  "url": "https://www.flickr.com/photos/snuffy/467800547/",
+  "title": "Flickr 2007: tower and south side",
+  "kind": "photo",
+  "note": "South side before the present street trees.",
+  "date": "2007-04-21",
+  "date_basis": "date taken, from the Flickr page",
+  "author": "Snuffy",
+  "publisher": "Flickr",
+  "archive_url": null,
+  "sha256": "d9d65cb44a736b864e8e46ca5bf3430208af961c31a03985ad3470aea9d34450",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.149998,
+    "lon": -118.148803,
+    "heading_deg": 328,
+    "shows": "tower and south side",
+    "approximate": true,
+    "model": {
+      "at": [
+        77.068,
+        -81.089,
+        0.5
+      ],
+      "look": [
+        36.938,
+        -8.052,
+        27.722
+      ],
+      "fov": 37.444,
+      "size_px": [
+        696,
+        800
+      ],
+      "residual_px": 4.9,
+      "quality": "rough"
+    }
+  }
+}

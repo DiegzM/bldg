@@ -1,0 +1,15 @@
+{
+  "id": "osm_site",
+  "url": "https://www.openstreetmap.org/way/1423783282",
+  "title": "OpenStreetMap: Templo Mayor, outline of the ruin",
+  "kind": "map",
+  "note": "East edge and corners used for the pin and the turn.",
+  "publisher": "OpenStreetMap contributors",
+  "archive_url": null,
+  "sha256": "6125bb9085d2b7de39b213afba7c0059a7cfe39653f91c435fe75007ec1d78be",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

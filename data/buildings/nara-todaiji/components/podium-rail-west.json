@@ -1,0 +1,53 @@
+{
+  "id": "podium-rail-west",
+  "name": "Low rail on the platform, west",
+  "generator": "ndj_railing",
+  "params": {
+    "path": [
+      [
+        -13.7,
+        -30.3
+      ],
+      [
+        -33.7,
+        -30.3
+      ],
+      [
+        -33.7,
+        30.3
+      ],
+      [
+        -4.8,
+        30.3
+      ]
+    ],
+    "z": 1.98,
+    "h": 0.87,
+    "bay": 2.1,
+    "post": 0.16,
+    "bar": 0.12,
+    "rails": [
+      0.3,
+      0.65,
+      1.0
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1709,
+  "valid_to": null,
+  "claims": [
+    "c-podium",
+    "c-finish-wood",
+    "c-color-wood-out"
+  ],
+  "finish": {
+    "claim": "c-finish-wood"
+  },
+  "color": {
+    "claim": "c-color-wood-out"
+  }
+}

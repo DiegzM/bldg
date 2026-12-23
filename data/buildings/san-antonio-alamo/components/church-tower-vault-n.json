@@ -1,0 +1,34 @@
+{
+  "id": "church-tower-vault-n",
+  "name": "Vault of the tower room",
+  "generator": "ala_vault",
+  "params": {
+    "x0": 1.0,
+    "y0": 14.46,
+    "x1": 4.65,
+    "y1": 18.2,
+    "spring": 2.65,
+    "rise": 1.4,
+    "top": 4.75,
+    "sag": 0.1
+  },
+  "position": [
+    30,
+    -40,
+    0
+  ],
+  "valid_from": 1772,
+  "valid_to": null,
+  "finish": {
+    "claim": "finish-walls"
+  },
+  "color": {
+    "claim": "color-walls"
+  },
+  "claims": [
+    "c-church-1772",
+    "c-church-plan",
+    "finish-walls",
+    "color-walls"
+  ]
+}

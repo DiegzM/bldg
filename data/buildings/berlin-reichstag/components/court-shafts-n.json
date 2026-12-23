@@ -1,0 +1,45 @@
+{
+ "id": "court-shafts-n",
+ "name": "Rounded shafts in the court, north",
+ "generator": "brt_shafts",
+ "params": {
+  "items": [
+   [
+    7.4,
+    -6.2,
+    1.9,
+    1.9
+   ],
+   [
+    7.4,
+    5.8,
+    1.9,
+    1.9
+   ]
+  ],
+  "z0": -1.6,
+  "z1": 27.6
+ },
+ "position": [
+  -33.65,
+  0.2,
+  0.0
+ ],
+ "rotation_deg": 180,
+ "valid_from": 1888,
+ "valid_to": null,
+ "claims": [
+  "c-courts",
+  "c-built",
+  "c-finish-stone",
+  "c-color-stone"
+ ],
+ "replaces": null,
+ "finish": {
+  "claim": "c-finish-stone"
+ },
+ "color": {
+  "claim": "c-color-stone"
+ },
+ "note": ""
+}

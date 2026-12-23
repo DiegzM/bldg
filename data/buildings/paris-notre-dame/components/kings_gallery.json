@@ -1,0 +1,45 @@
+{
+  "id": "kings_gallery",
+  "name": "Gallery of the kings: arches",
+  "generator": "ndame_galleries",
+  "params": {
+    "items": [
+      {
+        "path": [
+          [
+            0.45,
+            22.3
+          ],
+          [
+            0.45,
+            -21.0
+          ]
+        ],
+        "z": 15.941,
+        "spring": 18.915,
+        "head": 19.598,
+        "top": 20.231,
+        "pitch": 1.546,
+        "t": 0.35,
+        "column": 0.1,
+        "inset": 0.42
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1220,
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-plan-west",
+    "c-west-front",
+    "c-west-built",
+    "c-kings",
+    "c-color-stone"
+  ]
+}

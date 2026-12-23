@@ -1,0 +1,16 @@
+{
+  "id": "c-barracks-corridor",
+  "attribute": "barracks.corridor",
+  "value": "A brick corridor once ran along its east side.",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "engelhardt_barracks",
+    "newcomb_1916"
+  ],
+  "locator": null,
+  "method": "Broken piers show it; arches are drawn like the south corridor.",
+  "derived_from": [],
+  "note": ""
+}

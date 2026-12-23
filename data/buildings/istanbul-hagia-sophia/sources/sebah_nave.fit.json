@@ -1,0 +1,167 @@
+{
+  "source": "sebah_nave",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Int%C3%A9rieur_de_la_Mosque_de_Ste._Sophie_-_S%C3%A9bah_%26_Joaillier%2C_Phot._LCCN2003680779.jpg",
+  "size_px": [
+    1024,
+    800
+  ],
+  "points": [
+    {
+      "px": [
+        505,
+        152
+      ],
+      "at": [
+        15.0,
+        0.0,
+        39.4
+      ],
+      "what": "east great arch, crown of its soffit"
+    },
+    {
+      "px": [
+        504,
+        404
+      ],
+      "at": [
+        41.2,
+        0.0,
+        19.9
+      ],
+      "what": "upper middle apse window, crown"
+    },
+    {
+      "px": [
+        504,
+        448
+      ],
+      "at": [
+        41.2,
+        0.0,
+        14.91
+      ],
+      "what": "upper middle apse window, sill"
+    },
+    {
+      "px": [
+        504,
+        467
+      ],
+      "at": [
+        41.2,
+        0.0,
+        13.25
+      ],
+      "what": "lower middle apse window, crown"
+    },
+    {
+      "px": [
+        504,
+        517
+      ],
+      "at": [
+        41.2,
+        0.0,
+        6.98
+      ],
+      "what": "lower middle apse window, sill"
+    },
+    {
+      "px": [
+        781,
+        110
+      ],
+      "at": [
+        -0.84,
+        -16.47,
+        35.68
+      ],
+      "what": "south wall, tallest window, head"
+    },
+    {
+      "px": [
+        781,
+        182
+      ],
+      "at": [
+        -0.84,
+        -16.47,
+        31.08
+      ],
+      "what": "south wall, tallest window, sill"
+    },
+    {
+      "px": [
+        231,
+        118
+      ],
+      "at": [
+        -0.84,
+        16.47,
+        35.68
+      ],
+      "what": "north wall, tallest window, head"
+    },
+    {
+      "px": [
+        231,
+        186
+      ],
+      "at": [
+        -0.84,
+        16.47,
+        31.08
+      ],
+      "what": "north wall, tallest window, sill"
+    },
+    {
+      "px": [
+        817,
+        712
+      ],
+      "at": [
+        -3.13,
+        -16.84,
+        0.91
+      ],
+      "what": "foot of south column 1"
+    },
+    {
+      "px": [
+        757,
+        668
+      ],
+      "at": [
+        6.25,
+        -16.9,
+        0.84
+      ],
+      "what": "foot of south column 3"
+    },
+    {
+      "px": [
+        193,
+        712
+      ],
+      "at": [
+        -3.13,
+        16.84,
+        0.91
+      ],
+      "what": "foot of north column 2"
+    },
+    {
+      "px": [
+        250,
+        660
+      ],
+      "at": [
+        6.25,
+        16.9,
+        0.84
+      ],
+      "what": "foot of north column 4"
+    }
+  ],
+  "note": "Points on the axis of a minaret or turret, or in a window, are moved toward the camera along the line of sight. Fitted with --fov 62,64: a free fit puts the eye 4 m farther back (4.1 px), where the gallery rail would hide the floor that the photo shows."
+}

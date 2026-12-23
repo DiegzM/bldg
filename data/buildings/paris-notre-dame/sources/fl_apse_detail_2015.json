@@ -1,0 +1,24 @@
+{
+  "id": "fl_apse_detail_2015",
+  "url": "https://www.flickr.com/photos/arqpalazzo/30175665972/",
+  "title": "Photo 2015: high window and pinnacles of the choir",
+  "kind": "photo",
+  "note": "Two lancets under a round light, pierced parapets, pinnacles.",
+  "archive_url": null,
+  "sha256": "227fb29df49c3cff82ec12150ab999eacba62caf0517e06b6e6d885f461c280a",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 48.8523,
+    "lon": 2.351,
+    "heading_deg": 330,
+    "shows": "south side of the choir",
+    "approximate": true
+  },
+  "date": "2015-07-26",
+  "date_basis": "taken-on date on the photo page",
+  "publisher": "Flickr"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ceiling-a5-3",
+  "name": "Painted ceiling, Almanzor's aisles 6, 7, part 3",
+  "generator": "mqc_ceiling",
+  "params": {
+    "width": 5.23,
+    "length": 17.0,
+    "z": 9.6,
+    "xs": [
+      0,
+      6.15
+    ],
+    "spacing": 0.9,
+    "beam": [
+      0.21,
+      0.27
+    ]
+  },
+  "position": [
+    69.325,
+    -58.0,
+    0
+  ],
+  "valid_from": 987,
+  "valid_to": 1713,
+  "claims": [
+    "c-years-4",
+    "c-ceiling",
+    "c-color-wood"
+  ],
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

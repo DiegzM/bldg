@@ -1,0 +1,42 @@
+{
+  "id": "east_2022",
+  "url": "https://commons.wikimedia.org/wiki/File:Reichstag_Ostfassade.jpg",
+  "title": "East front, 17 July 2022",
+  "kind": "photo",
+  "status": "ok",
+  "note": "East portico with plain attic, dome behind.",
+  "date": "2022-07-17",
+  "date_basis": "EXIF",
+  "author": "Lukas Beck",
+  "view": {
+    "lat": 52.51899,
+    "lon": 13.377408,
+    "heading_deg": 235.7,
+    "shows": "east front from the north-east",
+    "approximate": true,
+    "model": {
+      "at": [
+        -43.884,
+        88.532,
+        1.7
+      ],
+      "look": [
+        -7.181,
+        34.677,
+        20.134
+      ],
+      "fov": 53.897,
+      "size_px": [
+        1280,
+        960
+      ],
+      "residual_px": 10.5,
+      "quality": "rough"
+    }
+  },
+  "fail_count": 0,
+  "sha256": "dc660319687a81c8dcbd34e47bd59ac7ac2baf080916c10b5e4537c5395f8743",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

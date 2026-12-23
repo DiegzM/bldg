@@ -1,0 +1,37 @@
+{
+  "id": "store-wing-floor",
+  "name": "Store: floor over the wing",
+  "generator": "ala_block",
+  "params": {
+    "boxes": [
+      [
+        10.64,
+        0.14,
+        3.33,
+        31.9,
+        5.0,
+        3.47
+      ]
+    ]
+  },
+  "position": [
+    3.2,
+    -17.0,
+    0
+  ],
+  "rotation_deg": -2.3,
+  "valid_from": 1878,
+  "valid_to": 1912,
+  "finish": {
+    "claim": "finish-wood"
+  },
+  "color": {
+    "claim": "color-wood"
+  },
+  "claims": [
+    "c-store-wing",
+    "c-store-gone",
+    "finish-wood",
+    "color-wood"
+  ]
+}

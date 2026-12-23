@@ -1,0 +1,16 @@
+{
+  "id": "c-fin-limestone",
+  "attribute": "finish.walls",
+  "value": "stone",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "bsv_history",
+    "dewiki"
+  ],
+  "locator": "Building history",
+  "method": null,
+  "derived_from": [],
+  "note": "Brick walls faced with light limestone."
+}

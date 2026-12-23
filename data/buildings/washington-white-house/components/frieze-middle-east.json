@@ -1,0 +1,34 @@
+{
+ "id": "frieze-middle-east",
+ "name": "Plain middle of the frieze, east",
+ "generator": "wh_entablature",
+ "params": {
+  "a": [
+   51.37,
+   8.2
+  ],
+  "b": [
+   51.37,
+   17.9
+  ],
+  "z": 14.506,
+  "height": 1.17,
+  "depth": 0.262,
+  "parts": "band"
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1800,
+ "valid_to": null,
+ "claims": [
+  "c-entablature",
+  "c-end-bays",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

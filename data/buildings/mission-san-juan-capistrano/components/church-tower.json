@@ -1,0 +1,61 @@
+{
+  "id": "church-tower",
+  "name": "Bell tower",
+  "generator": "church_tower",
+  "params": {
+    "size": 8.0,
+    "tiers": [
+      [
+        8.0,
+        15.2
+      ],
+      [
+        6.9,
+        22.0
+      ],
+      [
+        5.6,
+        27.6
+      ],
+      [
+        4.3,
+        31.4
+      ]
+    ],
+    "top": 36.6,
+    "door": {
+      "at": 4.0,
+      "w": 2.6,
+      "sill": 0,
+      "head": 4.9,
+      "top": "round",
+      "fill": "door",
+      "panels": [
+        4,
+        6
+      ],
+      "frame": [
+        0.4,
+        0.12
+      ]
+    }
+  },
+  "position": [
+    0.45,
+    -0.75,
+    0
+  ],
+  "valid_from": 1806,
+  "valid_to": 1812,
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  },
+  "claims": [
+    "c-church-tower",
+    "c-finish-stone",
+    "c-color-stone"
+  ]
+}

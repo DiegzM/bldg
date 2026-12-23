@@ -1,0 +1,16 @@
+{
+  "id": "c-west-989",
+  "attribute": "west arch.fall and rebuilding",
+  "value": "fell 26 October 989, rebuilt by 994 by Trdat",
+  "valid_from": 989,
+  "valid_to": 994,
+  "level": "documented",
+  "sources": [
+    "duppel_2009",
+    "wikipedia_en"
+  ],
+  "locator": "section 1.2",
+  "method": null,
+  "derived_from": [],
+  "note": "West arch, west half dome and the west part of the dome."
+}

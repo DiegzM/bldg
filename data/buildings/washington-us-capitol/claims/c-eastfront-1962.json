@@ -1,0 +1,16 @@
+{
+  "id": "c-eastfront-1962",
+  "attribute": "front.east_moved",
+  "value": "East front repeated in Georgia marble 9.9 m (32 ft 6 in) farther east, with the portico, pediment and stair",
+  "valid_from": 1960,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "allen_12",
+    "plan_1997"
+  ],
+  "locator": "chapter 12, Views of History",
+  "method": "The depth is written for scheme B, which the final design kept; the 1997 plan measures 9.9 to 10.5 m.",
+  "derived_from": [],
+  "note": ""
+}

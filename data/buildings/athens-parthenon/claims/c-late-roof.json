@@ -1,0 +1,17 @@
+{
+  "id": "c-late-roof",
+  "attribute": "late_roof",
+  "value": "after the fire only the inner building was roofed; the outer colonnade stayed open to the sky until 1687",
+  "level": "inferred",
+  "valid_from": 360,
+  "valid_to": 1687,
+  "sources": [
+    "wp_church",
+    "penrose_1888",
+    "view_1670"
+  ],
+  "locator": null,
+  "method": "stated in the church article, fits the drain cut round the colonnade and the drawing of 1670; the repair year is argued over, 360 stands for the 4th century",
+  "derived_from": [],
+  "note": ""
+}

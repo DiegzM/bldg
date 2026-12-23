@@ -1,0 +1,15 @@
+{
+  "id": "c-fin-render",
+  "attribute": "finish.render",
+  "value": "stucco",
+  "valid_from": 537,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en"
+  ],
+  "locator": "Architecture: exterior",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

@@ -1,0 +1,59 @@
+{
+  "id": "choir-pilasters",
+  "name": "Choir, wall piers inside",
+  "generator": "mqc_strips",
+  "params": {
+    "runs": [
+      [
+        [
+          -3.0,
+          -42.0
+        ],
+        [
+          23.4,
+          -42.0
+        ]
+      ],
+      [
+        [
+          23.4,
+          -55.5
+        ],
+        [
+          -3.0,
+          -55.5
+        ]
+      ]
+    ],
+    "at": [
+      0.75,
+      6.1,
+      13.1,
+      20.0
+    ],
+    "w": 1.0,
+    "d": 0.35,
+    "z0": 0,
+    "z1": 21.4
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1607,
+  "valid_to": null,
+  "claims": [
+    "c-cath-plan",
+    "c-cath-years",
+    "c-cath-heights",
+    "c-finish-plaster",
+    "c-color-white"
+  ],
+  "finish": {
+    "claim": "c-finish-plaster"
+  },
+  "color": {
+    "claim": "c-color-white"
+  }
+}

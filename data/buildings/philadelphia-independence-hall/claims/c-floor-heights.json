@@ -1,0 +1,15 @@
+{
+  "id": "c-floor-heights",
+  "attribute": "floors.height",
+  "value": "first floor 0.78 m, second floor 7.24 m, attic floor 12.55 m above the street",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_22"
+  ],
+  "locator": "written 2'-6 3/4\", 23'-9\", 41'-2 1/4\"",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

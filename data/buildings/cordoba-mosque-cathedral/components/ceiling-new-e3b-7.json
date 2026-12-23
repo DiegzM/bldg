@@ -1,0 +1,33 @@
+{
+  "id": "ceiling-new-e3b-7",
+  "name": "Ceiling put back, aisles E3, E4, part 7",
+  "generator": "mqc_ceiling",
+  "params": {
+    "width": 5.81,
+    "length": 6.45,
+    "z": 9.6,
+    "xs": [
+      0
+    ],
+    "spacing": 0.9,
+    "beam": [
+      0.21,
+      0.27
+    ]
+  },
+  "position": [
+    25.03,
+    -106.4,
+    0
+  ],
+  "valid_from": 1910,
+  "valid_to": null,
+  "claims": [
+    "c-ceiling",
+    "c-color-wood"
+  ],
+  "replaces": "vaults-e3b-7",
+  "color": {
+    "claim": "c-color-wood"
+  }
+}

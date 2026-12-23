@@ -1,0 +1,15 @@
+{
+  "id": "c-store-gone",
+  "attribute": "store.removed",
+  "value": "1912",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "habs_record"
+  ],
+  "locator": "page 12",
+  "method": null,
+  "derived_from": [],
+  "note": "The wooden store was gone by 27 January 1912."
+}

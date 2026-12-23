@@ -1,0 +1,33 @@
+{
+  "id": "end-stair-north",
+  "name": "Stair from the gallery, north",
+  "generator": "pnyc_steps",
+  "params": {
+    "width": 5.5,
+    "z0": -5.03,
+    "z1": 0.0,
+    "n": 30,
+    "go": 0.36,
+    "cheek": 0.5,
+    "cheek_top": 0.75
+  },
+  "position": [
+    115.25,
+    105.67,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-fittings",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

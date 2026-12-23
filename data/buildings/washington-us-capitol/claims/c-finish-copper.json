@@ -1,0 +1,16 @@
+{
+  "id": "c-finish-copper",
+  "attribute": "finish.old_dome",
+  "value": "standing-seam-metal",
+  "valid_from": 1819,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "allen_04",
+    "brown_old_complete"
+  ],
+  "locator": null,
+  "method": "Copper sheets over wooden sheathing; the seams show in the lithograph.",
+  "derived_from": [],
+  "note": ""
+}

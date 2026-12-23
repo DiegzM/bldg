@@ -1,0 +1,53 @@
+{
+  "id": "platform-3",
+  "name": "Platform 3",
+  "generator": "pnyc_platforms",
+  "params": {
+    "items": [
+      [
+        [
+          1.4,
+          -3.1
+        ],
+        [
+          237,
+          -3.1
+        ],
+        [
+          237,
+          3.1
+        ],
+        [
+          1.4,
+          3.1
+        ]
+      ]
+    ],
+    "z": -14.4,
+    "top": 2.0
+  },
+  "position": [
+    0.0,
+    37.4,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1967,
+  "claims": [
+    "c-platforms",
+    "c-levels",
+    "c-opened-1910",
+    "c-demolished",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "replaces": null,
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  },
+  "note": ""
+}

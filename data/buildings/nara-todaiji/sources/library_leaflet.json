@@ -1,0 +1,17 @@
+{
+  "id": "library_leaflet",
+  "url": "https://www.library.pref.nara.jp/supporter/2017kikaku/gallery/09.pdf",
+  "title": "Nara prefectural library: the hall then and now",
+  "kind": "text",
+  "note": "Meiji repair 1906 to the dedication of 1915 with steel trusses; Showa repair 1973 to 1980; a late Meiji photo and one of 1966.",
+  "date": "2017",
+  "date_basis": "page address",
+  "publisher": "Nara Prefectural Library",
+  "archive_url": null,
+  "sha256": "a02ac28164e797ee2b7308a8b152d21fcd62a2c231abd883f980112ab53481dc",
+  "content_type": "application/pdf",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0
+}

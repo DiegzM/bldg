@@ -1,0 +1,16 @@
+{
+  "id": "c-fossati",
+  "attribute": "restoration",
+  "value": "Gaspare and Giuseppe Fossati, 1847-1849",
+  "valid_from": 1849,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "wikipedia_en",
+    "duppel_2009"
+  ],
+  "locator": "Renovation of 1847-1849",
+  "method": null,
+  "derived_from": [],
+  "note": ""
+}

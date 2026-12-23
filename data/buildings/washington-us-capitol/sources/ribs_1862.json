@@ -1,0 +1,24 @@
+{
+  "id": "ribs_1862",
+  "url": "https://commons.wikimedia.org/wiki/File:Construction_of_the_U.S._Capitol_Dome_LCCN2004681888.jpg",
+  "title": "Stereograph: the ribs of the dome",
+  "kind": "photo",
+  "note": "Bare ribs partly covered above a finished attic",
+  "date": "1862",
+  "date_basis": "the page says 1860 to 1863; the state lies between the photographs of 1861 and of 1863",
+  "publisher": "Library of Congress, on Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "a25c0a7c66265624651630fdcb578cd584396a691059d1cd508fc64792f063e7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 38.889271,
+    "lon": -77.007561,
+    "heading_deg": 290,
+    "shows": "dome from the south-east",
+    "approximate": true
+  }
+}

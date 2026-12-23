@@ -1,0 +1,66 @@
+{
+  "id": "top-floor",
+  "name": "Floor of the colonnade",
+  "generator": "colos_band",
+  "params": {
+    "oval": {
+      "a": 93.9,
+      "b": 77.8,
+      "n": 80
+    },
+    "bands": [
+      {
+        "bays": [
+          0,
+          79
+        ],
+        "line": [
+          [
+            10.08,
+            34.85
+          ],
+          [
+            10.08,
+            37.9
+          ],
+          [
+            2.02,
+            37.9
+          ],
+          [
+            2.02,
+            37.3
+          ],
+          [
+            9.4,
+            37.3
+          ],
+          [
+            9.4,
+            34.05
+          ]
+        ],
+        "closed": false
+      }
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 90,
+  "valid_to": 1349,
+  "claims": [
+    "c-summa",
+    "c-attic-date",
+    "c-fin-concrete",
+    "c-col-concrete"
+  ],
+  "finish": {
+    "claim": "c-fin-concrete"
+  },
+  "color": {
+    "claim": "c-col-concrete"
+  }
+}

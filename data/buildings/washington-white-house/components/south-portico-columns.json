@@ -1,0 +1,59 @@
+{
+ "id": "south-portico-columns",
+ "name": "Ionic columns, south portico",
+ "generator": "wh_columns",
+ "params": {
+  "at": [
+   [
+    18.074,
+    -2.984
+   ],
+   [
+    20.544,
+    -5.609
+   ],
+   [
+    23.856,
+    -7.032
+   ],
+   [
+    27.384,
+    -7.032
+   ],
+   [
+    30.696,
+    -5.609
+   ],
+   [
+    33.166,
+    -2.984
+   ]
+  ],
+  "z0": 4.68,
+  "z1": 14.51,
+  "radius": 0.485,
+  "stand": [
+   0.645,
+   3.85
+  ],
+  "turn": [
+   25.62,
+   1.64
+  ]
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1824,
+ "valid_to": null,
+ "claims": [
+  "c-south-portico-size",
+  "c-order",
+  "c-color-walls"
+ ],
+ "color": {
+  "claim": "c-color-walls"
+ }
+}

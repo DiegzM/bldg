@@ -1,0 +1,16 @@
+{
+  "id": "c-color-floor",
+  "attribute": "color.floor",
+  "value": "#9c6b52",
+  "level": "inferred",
+  "valid_from": null,
+  "valid_to": null,
+  "sources": [
+    "highsmith_2012",
+    "south_wing_2013"
+  ],
+  "locator": null,
+  "method": "Judged by eye from color photos.",
+  "derived_from": [],
+  "note": ""
+}

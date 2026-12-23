@@ -1,0 +1,25 @@
+{
+  "id": "mosaic_2012",
+  "url": "https://commons.wikimedia.org/wiki/File:Pantheon,_Mosaic_in_the_Apsis.jpg",
+  "title": "Half dome of the apse, 2012",
+  "kind": "photo",
+  "note": "Gold ground with blue octagons, crosses and small panels; white molded arch round it.",
+  "date": "2012-07-11",
+  "date_basis": "date on the page",
+  "author": "Hermann Hammer",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "4617da4626f7bda91a46bb9af4a9c83f7fc28c827c3b11cb544883f332daac2d",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 41.89845,
+    "lon": 12.47684,
+    "heading_deg": 176,
+    "shows": "inside: half dome of the apse",
+    "approximate": true
+  }
+}

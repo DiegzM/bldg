@@ -1,0 +1,49 @@
+{
+  "id": "great-entablature-west-4",
+  "name": "Block over the great column, west 4",
+  "generator": "pnyc_entablature",
+  "params": {
+    "z": 17.86,
+    "height": 4.1,
+    "depth": 0.85,
+    "path": [
+      [
+        -2.55,
+        -1.05
+      ],
+      [
+        1.1,
+        -1.05
+      ],
+      [
+        1.1,
+        1.05
+      ],
+      [
+        -2.55,
+        1.05
+      ]
+    ],
+    "teeth": 0.4,
+    "back": 1.04
+  },
+  "position": [
+    101.7,
+    104.3,
+    0.0
+  ],
+  "rotation_deg": 0,
+  "valid_from": 1910,
+  "valid_to": 1965,
+  "claims": [
+    "c-waiting-order",
+    "c-opened-1910",
+    "c-gone-middle",
+    "c-color-travertine"
+  ],
+  "replaces": null,
+  "color": {
+    "claim": "c-color-travertine"
+  },
+  "note": ""
+}

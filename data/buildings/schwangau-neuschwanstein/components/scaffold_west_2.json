@@ -1,0 +1,44 @@
+{
+  "id": "scaffold_west_2",
+  "name": "Scaffold round the Palas, west side, stage 2",
+  "generator": "nsw_scaffold",
+  "params": {
+    "path": [
+      [
+        -58.4,
+        6.2
+      ],
+      [
+        -54.2,
+        -17.0
+      ]
+    ],
+    "z0": -12,
+    "z1": 16,
+    "closed": false,
+    "lift": 4.2,
+    "bay": 3.6,
+    "dense": true
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1876,
+  "valid_to": 1878,
+  "finish": {
+    "claim": "c-fin-timber"
+  },
+  "color": {
+    "claim": "c-col-scaffold"
+  },
+  "claims": [
+    "c-scaffold",
+    "c-scaffold-years",
+    "c-years-palas-shell",
+    "c-fin-timber",
+    "c-col-scaffold"
+  ],
+  "replaces": "scaffold_west_1"
+}

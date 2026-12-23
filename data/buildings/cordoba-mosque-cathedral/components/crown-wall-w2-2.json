@@ -1,0 +1,31 @@
+{
+  "id": "crown-wall-w2-2",
+  "name": "Battlements on a buttress, west wall of 833",
+  "generator": "mqc_crown",
+  "params": {
+    "w": 2.0,
+    "d": 1.5,
+    "n": 2,
+    "h": 0.95
+  },
+  "position": [
+    -38.2,
+    -55.6,
+    10.6
+  ],
+  "rotation_deg": 270,
+  "valid_from": 833,
+  "valid_to": null,
+  "claims": [
+    "c-years-2",
+    "c-walls",
+    "c-finish-stone",
+    "c-color-stone"
+  ],
+  "finish": {
+    "claim": "c-finish-stone"
+  },
+  "color": {
+    "claim": "c-color-stone"
+  }
+}

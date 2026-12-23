@@ -1,0 +1,36 @@
+{
+ "id": "mills-west-inner-rear-eaves",
+ "name": "Mills row west, inner part, rear eaves",
+ "generator": "ihall_cornice",
+ "params": {
+  "path": [
+   [
+    -9.5,
+    0
+   ],
+   [
+    -0.03,
+    0
+   ]
+  ],
+  "z": 8.780000000000001,
+  "height": 0.26,
+  "depth": 0.3
+ },
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "valid_from": 1813,
+ "valid_to": 1896,
+ "claims": [
+  "c-mills-offices",
+  "c-mills-look",
+  "c-mills-sizes",
+  "c-color-white"
+ ],
+ "color": {
+  "claim": "c-color-white"
+ }
+}

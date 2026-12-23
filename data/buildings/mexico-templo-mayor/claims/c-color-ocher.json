@@ -1,0 +1,15 @@
+{
+  "id": "c-color-ocher",
+  "attribute": "color.ocher",
+  "value": "#c08a35",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "escultura_color"
+  ],
+  "locator": "",
+  "method": "Ocher pigment is measured on the southern serpent and braziers; the tone here is that of goethite.",
+  "derived_from": [],
+  "note": ""
+}

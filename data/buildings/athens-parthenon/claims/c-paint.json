@@ -1,0 +1,17 @@
+{
+  "id": "c-paint",
+  "attribute": "colors.painted",
+  "value": "blue triglyphs, red ground of metopes and pediments, painted bands and leaf patterns on mouldings",
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": 267,
+  "sources": [
+    "wp_metopes",
+    "penrose_1888",
+    "dooge_1909"
+  ],
+  "locator": "Penrose plates 1, 22 and 23",
+  "method": "red and blue are given by the sources; how long the paint stayed fresh is not known",
+  "derived_from": [],
+  "note": ""
+}

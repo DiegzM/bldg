@@ -1,0 +1,41 @@
+{
+  "id": "north_tower_roof_first",
+  "name": "North stair tower: pointed roof, first sheets",
+  "generator": "nsw_cones",
+  "params": {
+    "at": [
+      [
+        -37.3,
+        11.05,
+        3.05,
+        53.8,
+        65.1
+      ]
+    ],
+    "sides": 20,
+    "finial": [
+      3.5,
+      0.34
+    ]
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1881,
+  "finish": {
+    "claim": "c-fin-roof"
+  },
+  "color": {
+    "claim": "c-col-roof-1880"
+  },
+  "claims": [
+    "c-towers",
+    "c-years-palas",
+    "c-fin-roof",
+    "c-col-roof-1880",
+    "c-col-iron"
+  ],
+  "valid_to": 1950
+}

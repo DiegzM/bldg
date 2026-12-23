@@ -1,0 +1,40 @@
+{
+  "id": "apse-mosaic",
+  "name": "Virgin and Child mosaic",
+  "generator": "hsoph_apse_figure",
+  "params": {
+    "plan": {
+      "ax": 15.5,
+      "ay": 15.5,
+      "arch": 2.8,
+      "R": 15.5,
+      "spring": 24.1,
+      "conch": [
+        64.1,
+        5.7
+      ],
+      "barrel": [
+        7.2,
+        5.27,
+        23.1
+      ],
+      "apse": 6.1,
+      "side": 1.0
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 867,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-fin-mosaic"
+  },
+  "claims": [
+    "c-apse-mosaic",
+    "c-fin-mosaic"
+  ],
+  "note": "A plain stand-in for the mosaic of 867."
+}

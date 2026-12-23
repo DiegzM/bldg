@@ -1,0 +1,113 @@
+{
+  "id": "senate-end-arcade",
+  "name": "Arcaded basement of the end portico of the Senate extension",
+  "generator": "uscap_face",
+  "params": {
+    "a": [
+      -18.95,
+      -4.049999999999997
+    ],
+    "b": [
+      18.95,
+      -4.049999999999997
+    ],
+    "z0": 0,
+    "z1": 6.04,
+    "t": 0.9,
+    "openings": [
+      {
+        "at": 2.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 6.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 10.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 14.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 18.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 22.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 26.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 30.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      },
+      {
+        "at": 34.95,
+        "w": 2.2,
+        "sill": 0.02,
+        "head": 4.7,
+        "top": "round"
+      }
+    ],
+    "base": [
+      6.0,
+      8,
+      0.06
+    ],
+    "band": [
+      5.65,
+      0.38,
+      0.12
+    ],
+    "back": true
+  },
+  "position": [
+    0,
+    110.45,
+    0
+  ],
+  "rotation_deg": 180,
+  "valid_from": 1859,
+  "claims": [
+    "c-extension-size",
+    "c-senate-ext",
+    "c-finish-marble",
+    "c-color-marble"
+  ],
+  "finish": {
+    "claim": "c-finish-marble"
+  },
+  "color": {
+    "claim": "c-color-marble"
+  }
+}

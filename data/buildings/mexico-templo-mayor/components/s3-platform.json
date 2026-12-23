@@ -1,0 +1,43 @@
+{
+  "id": "s3-platform",
+  "name": "Stage III, the low platform",
+  "generator": "tmay_body",
+  "params": {
+    "body": {
+      "base": [
+        -22,
+        -27.5,
+        21,
+        27
+      ],
+      "z0": -6.6,
+      "foot": 3.0,
+      "tiers": [
+        {
+          "h": 1.38,
+          "lean": 0.2
+        }
+      ]
+    }
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1431,
+  "claims": [
+    "c-stage3-date",
+    "c-plan-3",
+    "c-heights",
+    "c-finish-living",
+    "c-color-living"
+  ],
+  "finish": {
+    "claim": "c-finish-living"
+  },
+  "color": {
+    "claim": "c-color-living"
+  },
+  "valid_to": 1522
+}

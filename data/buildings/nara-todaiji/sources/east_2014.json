@@ -1,0 +1,25 @@
+{
+  "id": "east_2014",
+  "url": "https://commons.wikimedia.org/wiki/File:Todai-ji_Temple_@_Nara_(13324555003).jpg",
+  "title": "East side in winter, 2014",
+  "kind": "photo",
+  "note": "Door of the middle bay, cloister gate, slope of the paving down to the east.",
+  "date": "2014-03-18",
+  "date_basis": "EXIF",
+  "author": "Guilhem Vellut",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "50261db923991db8b947bf0a79a7f3700662d3e0423b3d531e62d7dcc29cd504",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 34.68895,
+    "lon": 135.8412,
+    "heading_deg": 275,
+    "shows": "east side",
+    "approximate": true
+  }
+}

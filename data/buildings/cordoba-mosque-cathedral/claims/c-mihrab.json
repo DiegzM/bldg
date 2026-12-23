@@ -1,0 +1,19 @@
+{
+  "id": "c-mihrab",
+  "attribute": "mihrab.room",
+  "value": "small eight-sided room with a shell dome behind a horseshoe arch on two pairs of short columns, mosaic frame",
+  "valid_from": 965,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "chapter_mihrab",
+    "chapter_abd2",
+    "maq_a",
+    "mihrab_old",
+    "mae_plan_1868"
+  ],
+  "locator": "mihrab",
+  "method": null,
+  "derived_from": [],
+  "note": "The English encyclopedia says seven sides, the chapter eight. Writing in the mosaics is drawn as plain ornament."
+}

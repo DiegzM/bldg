@@ -1,0 +1,25 @@
+{
+  "id": "commons_front_2007",
+  "url": "https://commons.wikimedia.org/wiki/File:Torre_latnoamericana.JPG",
+  "title": "Commons: the tower in January 2007",
+  "kind": "photo",
+  "note": "After the 2006 refit began to show at the top.",
+  "date": "2007-01-01",
+  "date_basis": "date taken, on the file page",
+  "author": "Paola tena",
+  "publisher": "Wikimedia Commons",
+  "archive_url": null,
+  "sha256": "f13ddf9d8484f37898c0312fefbb0437298f56148db7cd0dbf3f861e6cb57da7",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "ok",
+  "fail_count": 0,
+  "view": {
+    "lat": 19.434595,
+    "lon": -99.14124,
+    "heading_deg": 140,
+    "shows": "north and west fronts",
+    "approximate": true
+  }
+}

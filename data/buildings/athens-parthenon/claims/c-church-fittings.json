@@ -1,0 +1,15 @@
+{
+  "id": "c-church-fittings",
+  "attribute": "church.fittings",
+  "value": "raised sanctuary with a screen, altar under a canopy on four columns, clergy seats in the apse, pulpit and throne in the nave",
+  "level": "documented",
+  "valid_from": 590,
+  "valid_to": 1458,
+  "sources": [
+    "dooge_1909"
+  ],
+  "locator": "p. 307-308",
+  "method": null,
+  "derived_from": [],
+  "note": "positions after Michaelis as D'Ooge gives them; shapes are plain stand-ins"
+}

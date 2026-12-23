@@ -1,0 +1,15 @@
+{
+  "id": "c-finish-wood",
+  "attribute": "ceiling.finish",
+  "value": "plain-wood",
+  "level": "inferred",
+  "valid_from": -438,
+  "valid_to": null,
+  "sources": [
+    "dooge_1909"
+  ],
+  "locator": "p. 126-127",
+  "method": "D'Ooge: roof on wooden beams, wooden ceiling in the large room",
+  "derived_from": [],
+  "note": ""
+}

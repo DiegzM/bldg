@@ -1,0 +1,24 @@
+{
+  "id": "bridge_may_2025",
+  "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle,_Germany,_20250501_1645_8453.jpg",
+  "title": "The castle from the Marienbrücke, May 2025",
+  "kind": "photo",
+  "note": "Same view as other years.",
+  "date": "2025-05-01",
+  "date_basis": "EXIF data of the file",
+  "author": "Jakub Hałun",
+  "publisher": "Wikimedia Commons",
+  "status": "ok",
+  "view": {
+    "lat": 47.55494,
+    "lon": 10.74953,
+    "heading_deg": 350,
+    "shows": "whole south side",
+    "approximate": true
+  },
+  "fail_count": 0,
+  "last_checked": "2026-12-22",
+  "sha256": "92f5ec0052a71877140e719f040be6d88cb7b6737673335236ddd541e6233ff5",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22"
+}

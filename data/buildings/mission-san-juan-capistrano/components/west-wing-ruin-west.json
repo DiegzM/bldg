@@ -1,0 +1,87 @@
+{
+  "id": "west-wing-ruin-west",
+  "name": "West wing in ruins, west wall",
+  "generator": "wall_line",
+  "params": {
+    "rough": 0.22,
+    "length": 61.2,
+    "top": [
+      [
+        0,
+        0.8
+      ],
+      [
+        6,
+        1.0
+      ],
+      [
+        11.5,
+        3.5
+      ],
+      [
+        16,
+        3.7
+      ],
+      [
+        17.6,
+        1.5
+      ],
+      [
+        21,
+        3.8
+      ],
+      [
+        25,
+        4.4
+      ],
+      [
+        30,
+        4.5
+      ],
+      [
+        36,
+        4.2
+      ],
+      [
+        38,
+        3.5
+      ],
+      [
+        47,
+        3.2
+      ],
+      [
+        50,
+        1.8
+      ],
+      [
+        56,
+        1.5
+      ],
+      [
+        61.2,
+        1.3
+      ]
+    ],
+    "thickness": 0.85
+  },
+  "position": [
+    -96.749,
+    60.509,
+    0
+  ],
+  "valid_from": 1860,
+  "valid_to": 1955,
+  "rotation_deg": 90.94,
+  "finish": {
+    "claim": "c-finish-adobe"
+  },
+  "color": {
+    "claim": "c-color-adobe"
+  },
+  "claims": [
+    "c-west-ruin",
+    "c-finish-adobe",
+    "c-color-adobe"
+  ]
+}

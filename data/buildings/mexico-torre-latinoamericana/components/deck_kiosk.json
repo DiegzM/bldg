@@ -1,0 +1,28 @@
+{
+  "id": "deck_kiosk",
+  "name": "Stair and elevator block on the lookout",
+  "generator": "deck_kiosk",
+  "params": {
+    "half": 1.7,
+    "z0": 139.02,
+    "z1": 141.7
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1956,
+  "valid_to": null,
+  "finish": {
+    "claim": "c-deck-tile"
+  },
+  "color": {
+    "claim": "c-deck-tile-color"
+  },
+  "claims": [
+    "c-deck",
+    "c-deck-tile",
+    "c-deck-tile-color"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "pit-walls",
+  "name": "Retaining walls round the site",
+  "generator": "tmay_pit_walls",
+  "params": {
+    "outline": [
+      [
+        -43,
+        -55
+      ],
+      [
+        52,
+        -55
+      ],
+      [
+        52,
+        30
+      ],
+      [
+        30.4,
+        30
+      ],
+      [
+        30.4,
+        78
+      ],
+      [
+        -43,
+        78
+      ]
+    ],
+    "z0": -4.3,
+    "z1": -0.85,
+    "thickness": 0.3
+  },
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "valid_from": 1978,
+  "claims": [
+    "c-pit",
+    "c-dig-1978",
+    "c-finish-concrete",
+    "c-color-concrete"
+  ],
+  "finish": {
+    "claim": "c-finish-concrete"
+  },
+  "color": {
+    "claim": "c-color-concrete"
+  }
+}

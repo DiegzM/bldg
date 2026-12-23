@@ -1,0 +1,17 @@
+{
+  "id": "c-riders",
+  "attribute": "sculpture.riders",
+  "value": "a mounted figure on each of the two stone blocks behind the east portico",
+  "valid_from": 1894,
+  "valid_to": 1963,
+  "level": "documented",
+  "sources": [
+    "pragher_1936",
+    "kick_east",
+    "fortepan_east_1962"
+  ],
+  "locator": null,
+  "method": "Seen whole in 1936; bare twisted iron frames in 1962; gone in later pictures. 1963 is a guess.",
+  "derived_from": [],
+  "note": "Plain stand-ins; who they show is not stated here."
+}

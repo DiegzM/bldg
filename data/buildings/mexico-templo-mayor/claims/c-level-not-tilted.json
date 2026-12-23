@@ -1,0 +1,15 @@
+{
+  "id": "c-level-not-tilted",
+  "attribute": "stages.tilt left out",
+  "value": "drawn level",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "documented",
+  "sources": [
+    "mazari_1989"
+  ],
+  "locator": "figs. 14 to 17",
+  "method": null,
+  "derived_from": [],
+  "note": "The real stages sank by meters and tilt; Stage II drops about 1.3 m between two points of its base. The model draws them level."
+}

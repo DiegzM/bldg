@@ -1,0 +1,14 @@
+{
+  "id": "osm_castle",
+  "url": "https://www.openstreetmap.org/way/221599090",
+  "title": "OpenStreetMap: outline of the Palas (with the neighboring ways for the other wings)",
+  "kind": "map",
+  "note": "Same shape, but lies about 6 m west and 3 m north of the survey data.",
+  "publisher": "OpenStreetMap contributors",
+  "status": "ok",
+  "fail_count": 0,
+  "sha256": "40c70637b48e64c8f3e8b5097736de5f9ce4ca7b9f5eb902ec8c06cef27ce5cd",
+  "content_type": "text/html",
+  "retrieved_at": "2026-12-22",
+  "last_checked": "2026-12-22"
+}

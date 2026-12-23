@@ -1,0 +1,16 @@
+{
+  "id": "c-color-roof",
+  "attribute": "color.roofs",
+  "value": "#a9c4b4",
+  "valid_from": null,
+  "valid_to": null,
+  "level": "inferred",
+  "sources": [
+    "cvc_plaza_2008",
+    "air_2007_nw"
+  ],
+  "locator": null,
+  "method": "Pale green copper roofs in the aerials.",
+  "derived_from": [],
+  "note": ""
+}
