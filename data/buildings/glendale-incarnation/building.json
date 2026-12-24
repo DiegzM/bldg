@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "id": "glendale-incarnation",
+  "name": "Incarnation Catholic Church",
+  "address": "1001 N Brand Blvd, Glendale, CA",
+  "type": "church",
+  "place": {
+    "city": "Glendale",
+    "region": "CA",
+    "country": "US"
+  },
+  "summary": "A Catholic parish church on North Brand Boulevard in Glendale, designed by Gene Verge Sr. in the Classical (or PWA) Moderne style and built in 1951-52, with a tall square bell tower.",
+  "status_today": "stands",
+  "location": {
+    "lat": 34.1599782,
+    "lon": -118.2558114,
+    "bearing_deg": 0.0,
+    "accuracy_m": 2,
+    "origin": "the point in line with the south face of the front's low south block, at the west edge of the county outline: model (0, 0, 0)",
+    "basis": "LA County roof outline GLEN59402, whose edges run square to north, checked against the 2026 aerial (stated accuracy 0.26 m), which matches it within about 0.5 m after the lean of the walls is taken out; the Wikipedia point 34.160056, -118.2554 falls on the Brand front of that outline. Checked again on two aerials with fitted lean (Esri and the USGS NAIP picture): both put the church 1.2 to 1.6 m west and 0.6 to 0.8 m north of the county outline, about the shift between the map systems; the pin stays on the outline, which shares its system with the terrain data.",
+    "sources": [
+      "la_county_2017",
+      "air_2026",
+      "wikipedia",
+      "lidar_3dep"
+    ],
+    "elevation": {
+      "height_m": 176.45,
+      "datum": "NAVD 88 (North American Vertical Datum of 1988)",
+      "accuracy_m": 0.2,
+      "level": "documented",
+      "basis": "Lidar bare earth on the Brand sidewalk, 3 to 5 m before the front doors, reads 176.4 to 176.6 m. The same data gives 175.4 m behind the back wall, 1.05 m lower, which is exactly the drop read on its own from a photo of 2015.",
+      "sources": [
+        "lidar_3dep",
+        "spinelli_south_2015"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "The Hall",
+      "address": "Central Ave side of the same block, Glendale",
+      "why": "the parish's first church, a wood-frame hall of 1928, later the parish hall"
+    },
+    {
+      "name": "Incarnation School",
+      "address": "1020 N Central Ave, Glendale",
+      "why": "the parish school of 1937 on the same block; not part of this record"
+    },
+    {
+      "name": "Incarnation Community Center",
+      "address": "214 W Fairview Ave / 1015 N Central Ave, Glendale",
+      "why": "the former North Glendale Methodist church, owned by the parish 2006-2023"
+    },
+    {
+      "name": "St. Mark's Episcopal Church",
+      "address": "1020 N Brand Blvd, Glendale",
+      "why": "another church on the same stretch of Brand"
+    },
+    {
+      "name": "Church of the Incarnation (other cities)",
+      "address": "Minneapolis, Baltimore, Nashville and elsewhere",
+      "why": "same name"
+    }
+  ],
+  "orientation": "front faces east onto N Brand Blvd; the altar is at the west end; the tower stands at the north-east corner. Model axes: +X east, +Y north; z 0 is the Brand sidewalk, two steps (0.3 m) below the platform at the doors; the nave floor is level with that platform (z 0.3)",
+  "notes": "Designed by Gene Verge Sr., ground broken spring 1951, first Mass 15 August 1952, dedicated 12 October 1952, cost about $360,000. Drawn again from scratch in run 5: a 2026 aerial gave the plan, and four outside and four inside photos were solved together for the heights. The church is a tall hull 12.9 m wide with six bays of paired windows (eaves 10.9 m, ridge 12.8 m), a deep window bay between two pylons, a square tower (slab 25.9 m, cross about 29.4 m), low tile-roofed aisles, flat-roofed wings beside the altar, and a lower sanctuary with a west gable and round window rising behind one-storey rooms. Inside, one level floor runs in from the platform at the doors: rigid timber frames under a straight coffered gable, wood-faced piers with green stencils, lit ledges, iron lanterns, a choir loft, and a salmon screen with a lit recess holding a gold mosaic, a crucifix and a marble altar. Verge's rendering shows a Gothic lantern spire and traceried window that were not built.",
+  "open_questions": [
+    "Were the 2010 inside photos stretched upright? A visitor says the floor is level with the top of the front steps, and it is drawn so. The photos agree only if they were stretched by about 14 percent; read as they are they put it about 1.3 m lower. One measured height inside, such as the floor to the underside of the side beams, would settle it.",
+    "No photo of the church between 1952 and 2008 was found, except a parish snapshot with the tower in the background. Glendale News-Press and Tidings issues of 1951-52 would have them; none were found online.",
+    "The north side west of the tower (wing, side entry, back rooms) is only seen from above; its walls, door and windows mirror the south (guessed). One photo from the north or from the alley would settle it.",
+    "The back (west) wall is known from one distant photo of 2015 and the aerials. The yard there is about 1 m below the sidewalk and shows so in the landscape; the back door is still drawn from the sidewalk level up, and the basement window is not drawn.",
+    "The corner of the south side entry reads 0.4 to 0.8 m farther south in the photos than in the county outline (-3.57 m); the outline is followed.",
+    "The tower cross top reads 29.4 to 29.7 m in different photos; 29.4 m is drawn.",
+    "Where is the carved IHS lintel (spinelli_ihs_2014)? Drawn over the south door of the front's low block (guessed).",
+    "Where was the small side chapel that held the font until 2025? Drawn as the block beside the tower (guessed); the low south front block is the other candidate.",
+    "Where did the font go in 2025, and what does it look like? The parish says near the St. Joseph altar (place and form guessed).",
+    "Which saints stand on the two side altars, and which is the St. Joseph altar?",
+    "When exactly were the 1972-86 changes made (altar facing the people, paneling over the plaster, the German organ), and when did the red chairs come?",
+    "What is inside the back rooms, the pylons and the low front block? Drawn empty.",
+    "The parish's 2008 history page (archived on the Wayback Machine) was not opened."
+  ],
+  "searched": [
+    "Wikipedia",
+    "PCAD (Pacific Coast Architecture Database)",
+    "incaglendale.org (History & Mission, Centennial, Inca in a Minute, Parish Memories, Art & Environment)",
+    "City of Glendale planning document",
+    "Glendale Historical Society",
+    "Wikimedia Commons",
+    "Flickr",
+    "LAPL Tessa photo collection (one 1959 photo, people only)",
+    "Calisphere",
+    "Internet Archive Glendale newspapers (none after 1930s)",
+    "LA County building outlines 2017",
+    "Crescenta Valley Weekly",
+    "Yelp and Tripadvisor (both refuse automated browsers)",
+    "Calisphere search for Incarnation Glendale (three Glendale church items, none of this church)",
+    "Michael Locke's San Fernando Valley album on Flickr (one 2017 photo, added)",
+    "Wikimedia Commons category search (nothing new)",
+    "Esri World Imagery and its Wayback archive, 2014 to 2026 (the roofs do not change)",
+    "Wikimedia Commons pictures near the site (only river-channel photos)",
+    "Mapillary (needs a login token)",
+    "Web searches for photos of the back and inside (none beyond the 2010-2017 sets)",
+    "incaglendale.org in run 5 (refused automated reading; read through a search extract)"
+  ],
+  "interior": {
+    "eye": [36.5, 9.8, 1.95],
+    "target": [4.0, 9.8, 4.3],
+    "walk": [
+      [8.6, -3.8],
+      [36.6, 22.4]
+    ],
+    "ceiling": 10.5,
+    "cut": 7.4
+  },
+  "seen_from": "south-east",
+  "ground": [],
+  "landscape": {
+    "dry": 0.6,
+    "earthworks": [
+      {
+        "what": "Ventura and Golden State freeways, dug in or banked up",
+        "along": [
+          [
+            [34.1482, -118.2297],
+            [34.15041, -118.23367],
+            [34.15503, -118.2401],
+            [34.15594, -118.24222],
+            [34.15644, -118.24471],
+            [34.15635, -118.26372],
+            [34.15594, -118.26667],
+            [34.15285, -118.28029],
+            [34.15294, -118.28264],
+            [34.15363, -118.28445]
+          ],
+          [
+            [34.15219, -118.28398],
+            [34.15225, -118.28203],
+            [34.15255, -118.28059]
+          ],
+          [
+            [34.15258, -118.28391],
+            [34.1523, -118.28323]
+          ],
+          [
+            [34.15213, -118.2829],
+            [34.15103, -118.28134],
+            [34.14947, -118.28013],
+            [34.14439, -118.2786]
+          ],
+          [
+            [34.14415, -118.27825],
+            [34.14497, -118.27844]
+          ],
+          [
+            [34.15239, -118.28285],
+            [34.15277, -118.28375]
+          ],
+          [
+            [34.15255, -118.28319],
+            [34.15287, -118.28402]
+          ],
+          [
+            [34.14134, -118.27483],
+            [34.14193, -118.27148],
+            [34.14183, -118.26785],
+            [34.14197, -118.26743],
+            [34.1425, -118.26695]
+          ]
+        ],
+        "width_m": 120,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "its ramps",
+        "along": [
+          [
+            [34.15546, -118.26798],
+            [34.15608, -118.26473],
+            [34.15628, -118.26205],
+            [34.1563, -118.2472],
+            [34.15605, -118.24492],
+            [34.15514, -118.24263],
+            [34.15552, -118.24333],
+            [34.15578, -118.2433],
+            [34.15567, -118.24241],
+            [34.1551, -118.2407]
+          ],
+          [
+            [34.15562, -118.26812],
+            [34.15285, -118.28029],
+            [34.15294, -118.28264],
+            [34.15363, -118.28445]
+          ],
+          [
+            [34.15485, -118.27297],
+            [34.15504, -118.27342],
+            [34.15543, -118.27368],
+            [34.15491, -118.27364],
+            [34.15464, -118.27386]
+          ],
+          [
+            [34.15259, -118.28145],
+            [34.15195, -118.28199],
+            [34.15116, -118.282],
+            [34.14863, -118.27977],
+            [34.14439, -118.2786]
+          ],
+          [
+            [34.15219, -118.28398],
+            [34.15225, -118.28203]
+          ],
+          [
+            [34.15232, -118.28161],
+            [34.15252, -118.28074]
+          ],
+          [
+            [34.15372, -118.27457],
+            [34.15381, -118.27381],
+            [34.15354, -118.27353],
+            [34.15391, -118.27333],
+            [34.15428, -118.27223]
+          ],
+          [
+            [34.15624, -118.24451],
+            [34.15606, -118.24332]
+          ],
+          [
+            [34.1551, -118.2407],
+            [34.1527, -118.23718],
+            [34.1493, -118.23285],
+            [34.1477, -118.23012]
+          ],
+          [
+            [34.15704, -118.24399],
+            [34.1567, -118.24435],
+            [34.1566, -118.24644]
+          ],
+          [
+            [34.14848, -118.22953],
+            [34.15041, -118.23367]
+          ],
+          [
+            [34.15572, -118.24135],
+            [34.15648, -118.24351]
+          ],
+          [
+            [34.1425, -118.26769],
+            [34.14233, -118.26745],
+            [34.14212, -118.26757],
+            [34.14194, -118.26869],
+            [34.14215, -118.27147],
+            [34.14262, -118.27234],
+            [34.14207, -118.27313],
+            [34.14253, -118.27234],
+            [34.14239, -118.27207],
+            [34.14203, -118.27229],
+            [34.14138, -118.27517]
+          ],
+          [
+            [34.14415, -118.27825],
+            [34.14475, -118.27838]
+          ],
+          [
+            [34.14857, -118.2793],
+            [34.14961, -118.27967],
+            [34.15139, -118.28082],
+            [34.15185, -118.28088]
+          ],
+          [
+            [34.15189, -118.28341],
+            [34.15146, -118.2822]
+          ],
+          [
+            [34.15044, -118.23332],
+            [34.15141, -118.23491]
+          ],
+          [
+            [34.15107, -118.28106],
+            [34.15174, -118.28185]
+          ],
+          [
+            [34.15247, -118.28302],
+            [34.15287, -118.28402]
+          ],
+          [
+            [34.14099, -118.27424],
+            [34.14129, -118.27419]
+          ],
+          [
+            [34.14206, -118.2671],
+            [34.14165, -118.26684]
+          ],
+          [
+            [34.15665, -118.26225],
+            [34.15661, -118.26435],
+            [34.15629, -118.26577]
+          ],
+          [
+            [34.1523, -118.28247],
+            [34.15285, -118.28343]
+          ],
+          [
+            [34.1512, -118.2803],
+            [34.15149, -118.27966],
+            [34.15142, -118.28052]
+          ],
+          [
+            [34.15208, -118.2808],
+            [34.15252, -118.28021]
+          ],
+          [
+            [34.15125, -118.28158],
+            [34.15045, -118.28079]
+          ],
+          [
+            [34.15665, -118.25323],
+            [34.15678, -118.25499]
+          ],
+          [
+            [34.15394, -118.27756],
+            [34.1545, -118.2755],
+            [34.15519, -118.27399]
+          ],
+          [
+            [34.15677, -118.25795],
+            [34.15664, -118.26013]
+          ]
+        ],
+        "width_m": 60,
+        "sources": [
+          "osm_earthworks"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLDG</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&family=Libre+Franklin:wght@200;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body>
+  <main id="home" hidden>
+    <div id="title">
+      <h1>BLDG</h1>
+      <p>Historical buildings in 3D. Pick a year and see what stood.</p>
+    </div>
+    <div id="boxes"></div>
+  </main>
+
+  <canvas id="scene" aria-label="3D model. Drag to rotate, scroll to zoom, click a part to see its evidence."></canvas>
+
+  <header>
+    <a id="home-link" href="index.html"><span aria-hidden="true">&larr;</span> BLDG</a>
+    <h1 id="name"></h1>
+    <p id="address"></p>
+    <div id="ways" hidden>
+      <div id="views" role="group" aria-label="View" hidden>
+        <button type="button" data-view="outside" aria-pressed="true">Outside</button><button type="button" data-view="cutaway" aria-pressed="false">Cutaway</button><button type="button" data-view="inside" aria-pressed="false">Inside</button>
+      </div>
+      <button type="button" id="move" role="switch" aria-checked="false"><i aria-hidden="true"></i>Move freely</button>
+      <label id="cut-row" hidden>Cut <input type="range" id="cut" min="0" max="1" step="0.005" aria-label="Where the building is cut, from south to north"></label>
+      <div id="quality-row"><span id="quality" class="switch" role="group" aria-label="Picture quality"><button type="button" data-q="low" aria-pressed="false">Low</button><button type="button" data-q="medium" aria-pressed="false">Medium</button><button type="button" data-q="high" aria-pressed="true">High</button></span><button type="button" id="open-settings" aria-controls="settings-box">Settings</button></div>
+      <div id="move-row" hidden>
+        <label>Speed <input type="range" id="pace" min="0" max="1" step="0.01"> <output id="pace-text"></output></label>
+        <p class="keys">W A S D or arrow keys to move<br>Space to go up, Shift to go down<br><span id="hint"></span></p>
+        <p class="touch">Hold the arrows to move, drag to look</p>
+      </div>
+    </div>
+  </header>
+  <p id="message" role="status" hidden></p>
+
+  <section id="timeline" aria-label="Timeline" hidden>
+    <div id="readout"><button id="play" type="button">Play</button><output id="year"></output></div>
+    <canvas id="ruler" tabindex="0" role="slider" aria-label="Year"></canvas>
+    <div id="tip" hidden></div>
+  </section>
+
+  <i id="aim" aria-hidden="true" hidden></i>
+  <div id="pad" role="group" aria-label="Move" hidden>
+    <button type="button" data-go="forward" aria-label="Forward">&uarr;</button><button type="button" data-go="left" aria-label="Left">&larr;</button><button type="button" data-go="back" aria-label="Back">&darr;</button><button type="button" data-go="right" aria-label="Right">&rarr;</button><button type="button" data-go="up">Up</button><button type="button" data-go="down">Down</button>
+  </div>
+
+  <aside id="panel" hidden>
+    <button id="tab" type="button" aria-controls="sections" aria-expanded="false"><span>Info</span><i aria-hidden="true"></i></button>
+    <div id="sections">
+      <div id="key" aria-label="What the evidence labels mean"></div>
+      <div id="changes"></div>
+      <details id="settings-box"><summary><span>Settings</span></summary>
+        <div id="settings">
+          <label><input type="checkbox" id="rotate" checked> Auto-rotate</label>
+          <label>Speed <input type="range" id="speed" min="0.1" max="3" step="0.1" value="0.6"></label>
+          <label><input type="checkbox" id="evidence" checked> Show evidence levels</label>
+          <label><input type="checkbox" id="fade"> Fade guessed parts</label>
+          <label><input type="checkbox" id="gardens" checked> Show gardens and terraces</label>
+          <label id="land-row" hidden><input type="checkbox" id="land" checked> Show the landscape</label>
+          <button type="button" id="reset">Reset view</button>
+        </div>
+      </details>
+      <details><summary><span>Download</span></summary><div id="downloads"></div></details>
+      <details id="story" open hidden><summary><span>History</span></summary><div id="history"></div></details>
+      <details open><summary><span id="in-year">All parts</span><span class="count" id="part-count"></span></summary><div id="parts"></div></details>
+      <details><summary><span>About the building</span></summary><div id="about"></div></details>
+      <details id="sources"><summary><span>References</span><span class="count" id="source-count"></span></summary><div id="references"></div></details>
+    </div>
+  </aside>
+  <script type="module">
+    // One page, two faces: a building when the address names one, the homepage otherwise.
+    const building = /^[\w-]+$/.test(new URLSearchParams(location.search).get("b") ?? "");
+    document.body.classList.add(building ? "building" : "front");
+    await import(building ? "./viewer.js" : "./home.js");
+  </script>
+</body>
+</html>

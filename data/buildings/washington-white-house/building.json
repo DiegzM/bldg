@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "id": "washington-white-house",
+  "name": "White House",
+  "address": "1600 Pennsylvania Avenue NW, Washington, DC 20500",
+  "type": "civic",
+  "place": {
+    "city": "Washington",
+    "region": "DC",
+    "country": "US"
+  },
+  "summary": "The home and office of the President of the United States, designed by James Hoban and lived in since 1800. It was burned in 1814 and rebuilt, gained its porticoes in 1824 and 1830, and was gutted and rebuilt inside in 1949-52. The East Wing was demolished in 2025 and a ballroom building is going up in its place.",
+  "status_today": "stands",
+  "location": {
+    "lat": 38.89755926265073,
+    "lon": -77.03684793091176,
+    "bearing_deg": 0.04,
+    "accuracy_m": 1.5,
+    "origin": "south-west corner of the main block at the wall plane, on the south ground",
+    "basis": "The wall rectangle of the survey (51.24 x 26.05 m) centered and turned to fit the OpenStreetMap outline (52.3 x 26.5 m, drawn at the eaves); the leftover is about 0.5 m on each side, which is the overhang. Checked again on two aerials with fitted lean: Esri leaves 0.3 m west and 0.9 m north, the USGS NAIP picture 0.2 m west and 0.3 m north.",
+    "sources": [
+      "osm_outline",
+      "habs_site",
+      "lidar_3dep"
+    ],
+    "elevation": {
+      "height_m": 16.07,
+      "datum": "NAVD 88 (North American Vertical Datum of 1988)",
+      "accuracy_m": 0.2,
+      "level": "documented",
+      "basis": "Lidar bare earth before the South Portico reads 16.0 to 16.2 m. The drive before the North Portico reads 19.0 m, 2.9 m higher; the drawings give 2.8 m on their own.",
+      "sources": [
+        "lidar_3dep",
+        "habs_site"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Eisenhower Executive Office Building",
+      "address": "1650 Pennsylvania Avenue NW, Washington, DC"
+    },
+    {
+      "name": "Treasury Building",
+      "address": "1500 Pennsylvania Avenue NW, Washington, DC"
+    }
+  ],
+  "orientation": "the main entrance front faces north; the round portico faces south",
+  "notes": "Heights are above the ground on the south side; the drive on the north lies about 2.8 m higher. Only what published historical and architectural sources show is drawn. Security arrangements and rooms below ground are left out on purpose. The wings are shown from outside only. The ballroom building is drawn as photos of October to December 2026 show it, unfinished.",
+  "open_questions": [
+    "Was the west terrace about 60 m long from the start? A photo of 1857 shows that length; the plans of 1902 and today show 42 m. It is drawn long from 1807.",
+    "How far east did the first east terrace reach? The photo of 1857 shows it to about 31 m from the house, where the picture ends. Drawn 41 m long.",
+    "Where exactly did the lower glasshouses of about 1880 to 1902 stand, and in which years? Placed from one photo of 1901; no plan was found.",
+    "Where did the conservatory of 1868 end on the west? Every photo found cuts it off.",
+    "Which two east windows of the East Room were closed for fireplaces in 1829? The text gives no names, so all four stay open inside until 1902.",
+    "What did the orangery of 1835 to 1857 look like? It stood toward the Treasury, outside this model, and is not drawn.",
+    "How high is the East Room? The measured drawing gives 6.0 m, an encyclopedia article 6.7 m. The drawing is used.",
+    "Heights of the East Wing of 1942 were read from one front photo, about 0.5 m either way.",
+    "The ballroom building changes from week to week; the last photo used is of 12 November 2026 and the last report of 7 December 2026."
+  ],
+  "searched": [
+    {
+      "where": "Library of Congress, HABS DC-37",
+      "query": "White House, drawings and photos",
+      "result": "all 41 public sheets opened; about 20 of some 390 photos opened, all from 1985 to 1992",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Library of Congress, prints and photographs",
+      "query": "White House conservatory; President's House south front; west view",
+      "result": "12 pictures of 1857 to 1901 opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Internet Archive",
+      "query": "Restoration of the White House 1903",
+      "result": "226 pages, plans of all floors, roof, terraces and offices, and photos of the works of 1902",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "White House floor plans, West Wing, East Wing, State Ballroom construction, Munger",
+      "result": "17 files opened, 1803 to November 2026",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "National Capital Planning Commission",
+      "query": "East Wing Modernization Project 8733",
+      "result": "project narrative and staff report with drawings; the project page itself did not load",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "White House Historical Association",
+      "query": "architecture by period; gardens; flowers",
+      "result": "five pages read for dates",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "OpenStreetMap",
+      "query": "outlines of the house, West Wing, colonnade, ballroom site",
+      "result": "outlines used for the location and as a check of the wings",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "news search",
+      "query": "White House ballroom construction December 2026",
+      "result": "reports of October to 7 December 2026",
+      "date": "2026-12-22"
+    }
+  ],
+  "tags": [
+    "neoclassical",
+    "president",
+    "hoban",
+    "government"
+  ],
+  "also_called": [
+    "President's House",
+    "Executive Mansion"
+  ],
+  "seen_from": "north-east",
+  "interior": {
+    "eye": [44.5, 2.6, 5.5],
+    "target": [44.5, 20, 6.2],
+    "walk": [
+      [39.6, 1.6],
+      [49.5, 24.5]
+    ],
+    "ceiling": 9.6,
+    "cut": 1.2,
+    "roofless": [
+      {
+        "valid_from": 1814,
+        "valid_to": 1817,
+        "claim": "c-shell-roofless"
+      }
+    ]
+  },
+  "history": [
+    {
+      "year": 1792,
+      "text": "The cornerstone is laid for James Hoban's design.",
+      "sources": [
+        "habs_record"
+      ]
+    },
+    {
+      "year": 1800,
+      "text": "John and Abigail Adams move into the unfinished house.",
+      "sources": [
+        "whha_1790s"
+      ]
+    },
+    {
+      "year": 1807,
+      "text": "Jefferson and Latrobe's low colonnaded wings stand on both sides.",
+      "sources": [
+        "ncpc_narrative"
+      ]
+    },
+    {
+      "year": 1814,
+      "text": "British troops burn the house on 24 August; the outer walls stay standing.",
+      "sources": [
+        "whha_1790s",
+        "munger_1814"
+      ]
+    },
+    {
+      "year": 1817,
+      "text": "James Monroe moves into the rebuilt house.",
+      "sources": [
+        "whha_1790s"
+      ]
+    },
+    {
+      "year": 1824,
+      "text": "The round south portico is built.",
+      "sources": [
+        "whha_1790s"
+      ]
+    },
+    {
+      "year": 1830,
+      "text": "The north portico is finished.",
+      "sources": [
+        "whha_changing"
+      ]
+    },
+    {
+      "year": 1857,
+      "text": "A glass conservatory is built on the west terrace.",
+      "sources": [
+        "ppmsca_1857_west"
+      ]
+    },
+    {
+      "year": 1866,
+      "text": "The worn-out east terrace is pulled down.",
+      "sources": [
+        "ncpc_narrative",
+        "whha_1900s"
+      ]
+    },
+    {
+      "year": 1867,
+      "text": "The first conservatory burns; one with an iron frame follows.",
+      "sources": [
+        "whha_landscapes"
+      ]
+    },
+    {
+      "year": 1902,
+      "text": "McKim, Mead & White remake the house: offices move to the first West Wing and guests enter from the east.",
+      "sources": [
+        "restoration_1903"
+      ]
+    },
+    {
+      "year": 1909,
+      "text": "The West Wing doubles in size and gets the first Oval Office.",
+      "sources": [
+        "whha_1900s"
+      ]
+    },
+    {
+      "year": 1927,
+      "text": "A full third floor is built under a new steel roof.",
+      "sources": [
+        "whha_1900s"
+      ]
+    },
+    {
+      "year": 1929,
+      "text": "Fire damages the West Wing on Christmas Eve; it is repaired in 1930.",
+      "sources": [
+        "wiki_west_wing"
+      ]
+    },
+    {
+      "year": 1934,
+      "text": "The West Wing is rebuilt and the Oval Office moves to its south-east corner.",
+      "sources": [
+        "whha_1900s"
+      ]
+    },
+    {
+      "year": 1942,
+      "text": "The East Wing is built.",
+      "sources": [
+        "ncpc_narrative"
+      ]
+    },
+    {
+      "year": 1948,
+      "text": "The Truman balcony is added inside the south portico.",
+      "sources": [
+        "whha_changing"
+      ]
+    },
+    {
+      "year": 1949,
+      "text": "The inside is taken out down to the outer walls and rebuilt on steel by 1952.",
+      "sources": [
+        "wiki_reconstruction"
+      ]
+    },
+    {
+      "year": 2025,
+      "text": "The East Wing and its terrace are demolished from 20 October.",
+      "sources": [
+        "wiki_ballroom",
+        "newsweek_2026"
+      ]
+    },
+    {
+      "year": 2026,
+      "text": "The frame of the new ballroom building is topped out in November.",
+      "sources": [
+        "wiki_ballroom",
+        "fox5_2026_12"
+      ]
+    }
+  ],
+  "ground": [
+    {
+      "outline": [
+        [-1, -15],
+        [53, -15],
+        [53, -0.5],
+        [-1, -0.5]
+      ],
+      "z": 0,
+      "blend_m": 8,
+      "claim": "c-ground-south"
+    },
+    {
+      "outline": [
+        [11, 27],
+        [41, 27],
+        [41, 44],
+        [11, 44]
+      ],
+      "z": 2.8,
+      "blend_m": 10,
+      "claim": "c-ground-north"
+    }
+  ],
+  "landscape": {
+    "dry": 0.2,
+    "earthworks": [
+      {
+        "what": "freeways, in open cuts and on banks",
+        "along": [
+          [
+            [38.89268, -77.05397],
+            [38.89212, -77.05116],
+            [38.89211, -77.05015],
+            [38.89237, -77.05087],
+            [38.89389, -77.05264],
+            [38.89409, -77.05366]
+          ],
+          [
+            [38.88581, -77.01313],
+            [38.88475, -77.0127],
+            [38.88377, -77.01268],
+            [38.8831, -77.01309],
+            [38.8827, -77.01387],
+            [38.88251, -77.01596],
+            [38.88246, -77.02769],
+            [38.88199, -77.02902],
+            [38.87974, -77.03208],
+            [38.87935, -77.03293],
+            [38.8792, -77.03446],
+            [38.8795, -77.03733],
+            [38.87911, -77.03895],
+            [38.87384, -77.0442]
+          ],
+          [
+            [38.88176, -77.0288],
+            [38.88222, -77.02698]
+          ],
+          [
+            [38.88237, -77.01432],
+            [38.88232, -77.01231]
+          ],
+          [
+            [38.87807, -77.03746],
+            [38.87877, -77.03626],
+            [38.87897, -77.03489]
+          ],
+          [
+            [38.88113, -77.02968],
+            [38.88186, -77.02751]
+          ],
+          [
+            [38.88265, -77.02694],
+            [38.8856, -77.02698],
+            [38.88703, -77.0279]
+          ],
+          [
+            [38.8733, -77.04205],
+            [38.87807, -77.03746]
+          ],
+          [
+            [38.87942, -77.03553],
+            [38.88043, -77.0342],
+            [38.88361, -77.03205]
+          ],
+          [
+            [38.89075, -77.05201],
+            [38.89135, -77.05204],
+            [38.8922, -77.0528]
+          ],
+          [
+            [38.8926, -77.05303],
+            [38.8937, -77.05364]
+          ],
+          [
+            [38.89559, -77.05368],
+            [38.89741, -77.05278],
+            [38.89819, -77.05282]
+          ],
+          [
+            [38.87995, -77.0351],
+            [38.87968, -77.03627]
+          ],
+          [
+            [38.87375, -77.04378],
+            [38.87773, -77.03994]
+          ],
+          [
+            [38.87736, -77.04029],
+            [38.878, -77.03968]
+          ],
+          [
+            [38.88349, -77.01237],
+            [38.88492, -77.01222],
+            [38.88572, -77.01256]
+          ],
+          [
+            [38.88226, -77.01587],
+            [38.88226, -77.01483]
+          ],
+          [
+            [38.90264, -77.01459],
+            [38.90457, -77.01588],
+            [38.905, -77.01586]
+          ],
+          [
+            [38.88627, -77.02402],
+            [38.88434, -77.024]
+          ],
+          [
+            [38.89582, -77.05111],
+            [38.89582, -77.04874]
+          ],
+          [
+            [38.89059, -77.02805],
+            [38.89209, -77.02813]
+          ],
+          [
+            [38.88347, -77.024],
+            [38.88249, -77.02399]
+          ],
+          [
+            [38.89208, -77.02396],
+            [38.89063, -77.02396]
+          ],
+          [
+            [38.89599, -77.04492],
+            [38.89574, -77.04652]
+          ],
+          [
+            [38.89559, -77.04578],
+            [38.89544, -77.04492]
+          ],
+          [
+            [38.88772, -77.02807],
+            [38.88859, -77.02807]
+          ]
+        ],
+        "width_m": 120,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "its ramps",
+        "along": [
+          [
+            [38.88245, -77.01229],
+            [38.88251, -77.02072],
+            [38.88283, -77.02651],
+            [38.88318, -77.02705],
+            [38.88484, -77.02711],
+            [38.88499, -77.02811]
+          ],
+          [
+            [38.87807, -77.03746],
+            [38.87885, -77.036],
+            [38.87892, -77.03444],
+            [38.8786, -77.0337],
+            [38.8777, -77.03337],
+            [38.87855, -77.03345],
+            [38.87889, -77.03324],
+            [38.87939, -77.03215],
+            [38.88102, -77.02993],
+            [38.8818, -77.02761],
+            [38.88265, -77.02694]
+          ],
+          [
+            [38.88347, -77.02389],
+            [38.88298, -77.02384]
+          ],
+          [
+            [38.89226, -77.05367],
+            [38.89186, -77.05281],
+            [38.89156, -77.05271],
+            [38.89146, -77.05291]
+          ],
+          [
+            [38.87923, -77.03589],
+            [38.88016, -77.03444],
+            [38.88329, -77.03185]
+          ],
+          [
+            [38.87986, -77.03553],
+            [38.87948, -77.03808],
+            [38.87894, -77.03921],
+            [38.87421, -77.04402],
+            [38.87416, -77.04442],
+            [38.87454, -77.04581],
+            [38.87504, -77.04677]
+          ],
+          [
+            [38.88261, -77.02727],
+            [38.88219, -77.0288],
+            [38.88143, -77.02982]
+          ],
+          [
+            [38.87947, -77.03291],
+            [38.87955, -77.03353],
+            [38.87993, -77.03383],
+            [38.88117, -77.03305]
+          ],
+          [
+            [38.8788, -77.03869],
+            [38.87936, -77.03587]
+          ],
+          [
+            [38.88298, -77.03124],
+            [38.8823, -77.02904]
+          ],
+          [
+            [38.88238, -77.02665],
+            [38.88236, -77.02498]
+          ],
+          [
+            [38.89293, -77.05354],
+            [38.89327, -77.05318],
+            [38.8937, -77.05308]
+          ],
+          [
+            [38.87836, -77.03925],
+            [38.87878, -77.03847]
+          ],
+          [
+            [38.88227, -77.02528],
+            [38.88231, -77.02279]
+          ],
+          [
+            [38.88443, -77.03227],
+            [38.8834, -77.03229]
+          ],
+          [
+            [38.89592, -77.05087],
+            [38.89597, -77.05312]
+          ],
+          [
+            [38.89553, -77.05338],
+            [38.89574, -77.05274]
+          ],
+          [
+            [38.89075, -77.05201],
+            [38.89123, -77.05199],
+            [38.89161, -77.05225]
+          ],
+          [
+            [38.89432, -77.05331],
+            [38.89493, -77.05343],
+            [38.89532, -77.05325]
+          ],
+          [
+            [38.89582, -77.05077],
+            [38.89582, -77.04874]
+          ],
+          [
+            [38.8853, -77.01286],
+            [38.88377, -77.01268],
+            [38.88321, -77.013],
+            [38.88283, -77.0135]
+          ],
+          [
+            [38.88562, -77.01271],
+            [38.8859, -77.01246],
+            [38.88571, -77.01183]
+          ],
+          [
+            [38.88353, -77.01238],
+            [38.88258, -77.01199]
+          ],
+          [
+            [38.89262, -77.05259],
+            [38.89335, -77.05272]
+          ],
+          [
+            [38.88496, -77.02693],
+            [38.88606, -77.02719]
+          ],
+          [
+            [38.88619, -77.02728],
+            [38.88703, -77.0279]
+          ],
+          [
+            [38.88337, -77.01205],
+            [38.88465, -77.01188],
+            [38.88501, -77.01087]
+          ],
+          [
+            [38.88462, -77.01215],
+            [38.88555, -77.01247]
+          ],
+          [
+            [38.88378, -77.01314],
+            [38.88366, -77.01367]
+          ],
+          [
+            [38.88193, -77.02437],
+            [38.88134, -77.02412]
+          ],
+          [
+            [38.88287, -77.01975],
+            [38.88325, -77.01966]
+          ],
+          [
+            [38.88212, -77.02191],
+            [38.88202, -77.02174],
+            [38.88219, -77.02061]
+          ],
+          [
+            [38.88506, -77.01364],
+            [38.88503, -77.01322]
+          ],
+          [
+            [38.88627, -77.02402],
+            [38.88434, -77.02406]
+          ],
+          [
+            [38.88757, -77.02415],
+            [38.88643, -77.02416]
+          ],
+          [
+            [38.89547, -77.04874],
+            [38.89538, -77.04804]
+          ],
+          [
+            [38.89749, -77.01371],
+            [38.89882, -77.01367]
+          ],
+          [
+            [38.88384, -77.03258],
+            [38.88416, -77.03289],
+            [38.88443, -77.03274]
+          ],
+          [
+            [38.90027, -77.0166],
+            [38.89986, -77.01523]
+          ],
+          [
+            [38.88757, -77.02796],
+            [38.88859, -77.02795]
+          ],
+          [
+            [38.89377, -77.01324],
+            [38.89357, -77.01249]
+          ],
+          [
+            [38.89471, -77.01518],
+            [38.89448, -77.01459]
+          ]
+        ],
+        "width_m": 60,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "the railway into Union Station, on a bank",
+        "along": [
+          [
+            [38.88572, -77.02419],
+            [38.88512, -77.0262],
+            [38.88581, -77.02373],
+            [38.88588, -77.02259],
+            [38.88425, -77.01646],
+            [38.88586, -77.02227],
+            [38.88593, -77.02313]
+          ],
+          [
+            [38.88397, -77.03049],
+            [38.88363, -77.03127],
+            [38.88295, -77.03213],
+            [38.87786, -77.03583],
+            [38.87311, -77.0399]
+          ],
+          [
+            [38.88415, -77.01638],
+            [38.88287, -77.01167]
+          ],
+          [
+            [38.88356, -77.01111],
+            [38.88343, -77.01274]
+          ],
+          [
+            [38.8834, -77.0125],
+            [38.88353, -77.01111]
+          ],
+          [
+            [38.8846, -77.02793],
+            [38.88503, -77.02638]
+          ]
+        ],
+        "width_m": 90,
+        "sources": [
+          "osm_earthworks"
+        ]
+      },
+      {
+        "what": "the open cut of Interstate 395 beside Third Street",
+        "along": [
+          [
+            [38.89412, -77.01428],
+            [38.89989, -77.01427]
+          ]
+        ],
+        "width_m": 110,
+        "sources": [
+          "osm_earthworks"
+        ]
+      }
+    ]
+  }
+}

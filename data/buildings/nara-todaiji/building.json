@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "id": "nara-todaiji",
+  "name": "Tōdai-ji Great Buddha Hall (Daibutsuden)",
+  "address": "406-1 Zoshi-cho, Nara, Japan",
+  "type": "temple",
+  "place": {
+    "city": "Nara",
+    "region": "Nara",
+    "country": "JP"
+  },
+  "summary": "The great timber hall over the bronze Buddha of Tōdai-ji. It has stood three times on one spot: eleven bays wide from 752 and again from 1195, both burned in war, and seven bays wide since 1709.",
+  "status_today": "stands",
+  "location": {
+    "lat": 34.6889905,
+    "lon": 135.8398644,
+    "bearing_deg": 359.87,
+    "accuracy_m": 1.5,
+    "origin": "the center of the column grid, under the Buddha, at the level of the yard at the foot of the front platform: model (0, 0, 0). All three halls share it.",
+    "basis": "Lower eaves and ridge of the model laid on the GSI orthophoto. The tall roof leans in the picture, so the center was carried down from the ridge (47 m) and the eaves (16 m) to the ground: 0.8 m west and 0.3 m south of the center of the OpenStreetMap roof outline. The eaves measure 75.7 by 68.7 m there, 74.6 by 68.1 in the model. The Esri picture, handled the same way, gives a point 0.8 m further west and 1 m north. The platform's front edge falls within 0.7 m of the step in the laser heights. Bearing from the four edges of the OpenStreetMap outline (within 0.1 degree of each other) and the straight path to the middle gate.",
+    "sources": [
+      "gsi_ortho",
+      "osm_hall",
+      "gsi_lidar"
+    ],
+    "elevation": {
+      "height_m": 101.9,
+      "datum": "mean sea level of Tokyo Bay (T.P., JGD heights)",
+      "accuracy_m": 0.3,
+      "level": "inferred",
+      "basis": "Laser survey (1 m) at seven points 33 to 38 m south of the center, along the platform's foot: 101.6 to 102.0. The separate 5 m grid gives 101.7 to 102.1 at five points there. The old 10 m grid from map contours reads 102.2 to 103.8, about 1 m higher, too coarse to decide.",
+      "sources": [
+        "gsi_lidar",
+        "gsi_dem10"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Hōkō-ji Great Buddha Hall",
+      "address": "Kyoto",
+      "why": "a rival hall of 1590 to 1798 with its own Buddha; larger, now gone"
+    },
+    {
+      "name": "Tōdai-ji",
+      "address": "Osaka",
+      "why": "a small temple of the same name, not related"
+    },
+    {
+      "name": "Hokke-dō and Nandaimon",
+      "address": "Tōdai-ji, Nara",
+      "why": "other buildings of the same temple; both older than the present hall"
+    }
+  ],
+  "orientation": "front facade faces south",
+  "notes": "Only the hall, its platform, the Buddha and the bronze lantern are modeled. The two seven-storey pagodas stood about 200 m away to the south-east and south-west and are left out, as are the cloister and the middle gate. The first two halls follow scholars' 1:50 models shown in the present hall, not pictures of their time.",
+  "open_questions": [
+    "How high was the first hall? The old text says 126 feet, Amanuma's model about 156. The model here follows Amanuma.",
+    "How did the outer bays of the first two halls divide? 23, 23 and 26 feet fit the total and both models, but the excavated stones were not seen (the Nara institute's report server refused).",
+    "When were the props set under the eaves, and when did the pointed roof cover the curved gable? Only photos from about 1880 to 1910 show them.",
+    "What did the makeshift hall of 1568 to 1610 look like? Drawn as a plain shed (guessed).",
+    "How high is the ceiling? About 30 m, judged from photos.",
+    "What is on the back wall below the lower roof? Trees hide it in every photo found.",
+    "Did the yard lie lower in older centuries? No heights were found.",
+    "Was the Buddha of 1185, and the new head of 1691, gilded again? No source opened says so; both are drawn as dark bronze."
+  ],
+  "searched": [
+    {
+      "where": "Web search",
+      "query": "大仏殿 断面図 平面図 柱間 明治修理, several wordings in Japanese and English",
+      "result": "no open measured drawing of the present hall; the repair report of 1980 exists only in print",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Nara institute report server (sitereports.nabunken.go.jp)",
+      "query": "article 123218 and the east pagoda report with a chapter on the first hall",
+      "result": "refused automated access (429) each time; not opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "J-STAGE",
+      "query": "創建期東大寺伽藍の基本計画",
+      "result": "2004 paper opened: total sizes of the first two halls from the old plan",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "categories of the Golden Hall by angle, history, models, interior",
+      "result": "about 300 files listed, about 35 opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Todaiji plan, section, 図面",
+      "result": "only a site plan and a photo of the Edo design panel; no section",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "GSI Japan",
+      "query": "heights and orthophoto at the hall",
+      "result": "1 m laser heights, 5 m and 10 m grids, orthophoto",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "OpenStreetMap",
+      "query": "way 43558119",
+      "result": "roof outline",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "University of Tokyo virtual hall paper (cvl.iis.u-tokyo.ac.jp 776.pdf)",
+      "query": "digital reconstruction of the first hall",
+      "result": "page not found (404)",
+      "date": "2026-12-22"
+    }
+  ],
+  "tags": [
+    "buddhist",
+    "timber",
+    "world-heritage",
+    "great-buddha-style"
+  ],
+  "also_called": [
+    "Daibutsuden",
+    "東大寺大仏殿",
+    "東大寺金堂",
+    "Todaiji Golden Hall"
+  ],
+  "interior": {
+    "eye": [
+      0,
+      -20,
+      4.0
+    ],
+    "target": [
+      0,
+      0,
+      13
+    ],
+    "walk": [
+      [
+        -20,
+        -20.5
+      ],
+      [
+        20,
+        17
+      ]
+    ],
+    "ceiling": 27,
+    "roofless": [
+      {
+        "valid_from": 749,
+        "valid_to": 752,
+        "claim": "c-open-sky"
+      },
+      {
+        "valid_from": 1181,
+        "valid_to": 1195,
+        "claim": "c-open-sky"
+      },
+      {
+        "valid_from": 1567,
+        "valid_to": 1568,
+        "claim": "c-open-sky"
+      },
+      {
+        "valid_from": 1610,
+        "valid_to": 1709,
+        "claim": "c-open-sky"
+      }
+    ]
+  },
+  "seen_from": "south-west",
+  "history": [
+    {
+      "year": 749,
+      "text": "The casting of the Buddha, begun in 747, is finished.",
+      "sources": [
+        "wiki_buddha",
+        "temple_history"
+      ]
+    },
+    {
+      "year": 752,
+      "text": "The Buddha is consecrated, with the first hall nearly ready around it; the hall is finished by 758.",
+      "sources": [
+        "temple_history",
+        "wiki_hall"
+      ]
+    },
+    {
+      "year": 855,
+      "text": "An earthquake throws the Buddha's head down; it is put back.",
+      "sources": [
+        "temple_history"
+      ]
+    },
+    {
+      "year": 1181,
+      "text": "On 15 January the troops of Taira no Shigehira burn the temple; hall and Buddha are lost.",
+      "sources": [
+        "wiki_hall",
+        "temple_history"
+      ]
+    },
+    {
+      "year": 1185,
+      "text": "The Buddha, recast under the monk Chōgen, is given its eyes again.",
+      "sources": [
+        "temple_history"
+      ]
+    },
+    {
+      "year": 1195,
+      "text": "The second hall is dedicated.",
+      "sources": [
+        "temple_history"
+      ]
+    },
+    {
+      "year": 1567,
+      "text": "The hall burns during the fighting between the Miyoshi and Matsunaga.",
+      "sources": [
+        "temple_history",
+        "wiki_hall"
+      ]
+    },
+    {
+      "year": 1610,
+      "text": "A storm throws down the makeshift hall; the Buddha stands in the rain for a century.",
+      "sources": [
+        "wiki_hall",
+        "temple_edo"
+      ]
+    },
+    {
+      "year": 1692,
+      "text": "The Buddha, with a new head, is dedicated thanks to the monk Kōkei.",
+      "sources": [
+        "temple_history",
+        "temple_edo"
+      ]
+    },
+    {
+      "year": 1705,
+      "text": "The ridge of the present hall is raised.",
+      "sources": [
+        "bunka_156975"
+      ]
+    },
+    {
+      "year": 1709,
+      "text": "The present hall, seven bays wide, is dedicated.",
+      "sources": [
+        "bunka_156975",
+        "temple_history"
+      ]
+    },
+    {
+      "year": 1906,
+      "text": "A great repair begins: steel trusses go into the roof, the props under the eaves go away.",
+      "sources": [
+        "library_leaflet"
+      ]
+    },
+    {
+      "year": 1915,
+      "text": "The repaired hall is dedicated.",
+      "sources": [
+        "library_leaflet",
+        "wiki_hall"
+      ]
+    },
+    {
+      "year": 1980,
+      "text": "A second repair with lighter tiles ends.",
+      "sources": [
+        "library_leaflet",
+        "wiki_hall"
+      ]
+    }
+  ],
+  "ground": [],
+  "landscape": {
+    "height_data": [
+      "mapterhorn"
+    ],
+    "dry": 0.15
+  }
+}

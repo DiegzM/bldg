@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "id": "rome-pantheon",
+  "name": "Pantheon",
+  "address": "Piazza della Rotonda, 00186 Rome, Italy",
+  "type": "temple",
+  "place": {
+    "city": "Rome",
+    "region": "Lazio",
+    "country": "IT"
+  },
+  "tags": [
+    "roman",
+    "temple",
+    "church",
+    "basilica",
+    "catholic",
+    "dome",
+    "concrete",
+    "corinthian",
+    "hadrian",
+    "trajan",
+    "agrippa"
+  ],
+  "also_called": [
+    "Santa Maria ad Martyres",
+    "Santa Maria della Rotonda",
+    "La Rotonda",
+    "Basilica of St. Mary and the Martyrs"
+  ],
+  "summary": "A Roman temple of about AD 113 to 128 with a round room under the largest plain concrete dome in the world, open to the sky at the top. It has been a church since 609. An older temple by Agrippa stood here before it.",
+  "status_today": "stands",
+  "location": {
+    "lat": 41.8985548,
+    "lon": 12.4768337,
+    "bearing_deg": 356.45,
+    "accuracy_m": 2,
+    "origin": "the center of the round room, straight below the open hole of the dome, at the height of the paving in front of the porch about AD 125: model (0, 0, 0)",
+    "basis": "Fitted a circle to 23 corners of the round part of the OpenStreetMap outline: radius 29.15 m, the corners lie within 0.20 m (0.06 m typical) of it. That is the edge of the top cornice, 29.1 m in the model. The bearing is the mean of the two porch sides and the porch front in the same outline (356.2, 356.5 and 356.5). The front edge of the outline is 49.5 m from the center, the porch cornice of the model 49.4 m. The outline itself was traced from aerial pictures and may be off by a meter or two. Checked again on the regional 1:5000 map and two aerials: at most 1 m off across the porch; the map may put it up to 2 m further north.",
+    "sources": [
+      "osm_pantheon",
+      "lazio_ctr"
+    ],
+    "elevation": {
+      "height_m": 13.9,
+      "datum": "Italian mean sea level (Genova 1942)",
+      "accuracy_m": 0.6,
+      "level": "inferred",
+      "basis": "Worked out, not measured: the streets round the building have spot heights of 16.37 and 16.43 m on the 1:5000 map, and the ancient paving lies about 2.5 m under the square, which gives 13.9 m. The national terrain model has 15.2 m just before the porch, whose floor is 1.3 m above the paving: again 13.9 m. No survey height of the building itself was found.",
+      "sources": [
+        "lazio_ctr",
+        "turismo_paving_2020"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Panthéon, Paris",
+      "address": "Place du Panthéon, Paris",
+      "why": "an 18th-century church turned national tomb, modeled on this building"
+    },
+    {
+      "name": "Pantheon of Agrippa",
+      "address": "same site",
+      "why": "the temple of 27 to 25 BC that stood here first; the front still carries its builder's name. It is in the model for its own years"
+    },
+    {
+      "name": "Temple of Hadrian",
+      "address": "Piazza di Pietra, Rome",
+      "why": "a different temple 200 m to the east, sometimes mixed up because Hadrian finished this one"
+    },
+    {
+      "name": "Basilica of Neptune",
+      "address": "Via della Palombella, Rome",
+      "why": "the hall that touched the rear of the Pantheon; only the wall between them is drawn"
+    }
+  ],
+  "orientation": "the porch faces north. Model axes: +Y points out through the porch (north, bearing 356.45), +X is east; the origin is the center of the round room; height 0 is the paving in front of the porch about AD 125 and the floor is at 1.30",
+  "notes": "Heights in the claims are above the floor of the room; model z is that plus 1.30. The ground round it lies at the ancient paving until 950 and at today's street after that, when it hides the ancient steps (claim c-street-rise). Everything of the building of about 113 to 128 is drawn from 125, without half-built stages. Agrippa's temple stands at the same ground height as the later one; in truth its ground lay about 2 m lower. The hall behind (Basilica of Neptune) is another building; only the walls that tie it to the drum are drawn. Statues are plain stand-ins.",
+  "open_questions": [
+    "Which way did Agrippa's temple face? The digs of 1996-1997 say north, older books say south. Drawn facing north.",
+    "When were the three east columns of the porch lost? They are gone in a drawing of about 1538; drawn as missing from 1400 (guessed).",
+    "What filled the front gable? Only the holes for metal figures are left. Drawn as a plain wreath until 663 (guessed).",
+    "When did the outer plaster and marble come off the drum? Drawn as bare brick from 800 (guessed).",
+    "How far forward does the upper part of the block stand? Francesco Piranesi's side view says 32.8 m from the center, photos solved together 31.9 to 33.0. Drawn at 32.8.",
+    "How high are the end walls of the rear rooms today, and in which year were they repaired? About 17 m read from one roughly fitted photo; drawn from 1885 (guessed). One measurement on site would settle it.",
+    "Are the two columns in each round recess yellow marble (giallo antico), as G. B. Piranesi writes, or purple-veined (pavonazzetto), as close photos show? Drawn veined.",
+    "When did the half dome of the apse get its gold ground? It is dark in a photo printed in 1908 and gold in 2008. Drawn from 1930 (guessed).",
+    "Exact years of the altar rail, the hanging canopy, the benches and the altar tables before the shrines: only brackets between dated pictures are known.",
+    "Who redid the attic, and when? Italian sources say Paolo Posi in 1747, a French one Luigi Vanvitelli in 1747, an English one Posi by 1753. Drawn from 1753.",
+    "What did the porch and the east side look like between 663 and 1500? No picture is known from before the 1400s; the bell tower of 1270 rests on one drawing and one text.",
+    "The rooms inside the thick wall, the stairs in the block and the corridors behind are known from Francesco Piranesi's plans and are not drawn."
+  ],
+  "searched": [
+    {
+      "where": "Wikimedia Commons",
+      "query": "Pantheon (Rome) and its subcategories: plans, interior, floor, tombs, portico, doors, dome exterior, historical images",
+      "result": "several hundred files listed, about 85 opened, dated from about 1538 to 2026",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Piranesi 6024 to 6038",
+      "result": "the whole set of Francesco Piranesi, 1790, with written sizes",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Accademia delle Scienze di Torino, Millon collection, on Commons",
+      "query": "Desgodetz, Durm, Isabelle",
+      "result": "sections and details, 1682 to 1905",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Springer, ISPRS archives",
+      "query": "Pantheon Rome laser scan, dome geometry",
+      "result": "three open papers with survey sizes; no point cloud to download",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "OpenStreetMap",
+      "query": "relation 3374342",
+      "result": "roof outline, used for the location",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikipedia in English, Italian, French and German",
+      "query": "Pantheon, Rome",
+      "result": "history, materials, digs; they differ on the attic and on the first temple",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Corpus Cosmatorum",
+      "query": "S. Maria Rotonda",
+      "result": "bell tower and altar canopy of 1270",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "World History Encyclopedia",
+      "query": "Pantheon marbles",
+      "result": "refused automated access (403); not opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "senate.it and a Rome jubilee site",
+      "query": "Pantheon 1625",
+      "result": "page not found; no source taken",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "Pantheon Rome aerial, dall'alto",
+      "result": "one picture from the air of about 1970; other hits are views from hills and roofs",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "interior before 1700",
+      "result": "no measured inside view earlier than Desgodetz 1682 was found; paintings start with Panini about 1734",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "south side before 1880",
+      "result": "none: houses stood against it; Francesco Piranesi's rear view of 1790 is the only one",
+      "date": "2026-12-22"
+    }
+  ],
+  "interior": {
+    "eye": [0, -8, 3.0],
+    "target": [0, 18, 13],
+    "walk": [
+      [-14, -14],
+      [14, 14]
+    ],
+    "ceiling": 42,
+    "roofless": [
+      {
+        "valid_from": 113,
+        "valid_to": 2100,
+        "claim": "c-oculus-open"
+      }
+    ]
+  },
+  "seen_from": "north-east",
+  "history": [
+    {
+      "year": -27,
+      "text": "Agrippa builds the first Pantheon on this site.",
+      "sources": [
+        "wiki_it",
+        "wiki_fr"
+      ]
+    },
+    {
+      "year": 80,
+      "text": "A fire damages it; Domitian repairs it.",
+      "sources": [
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 110,
+      "text": "Lightning burns it down.",
+      "sources": [
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 113,
+      "text": "Work on the present building starts about now, by the stamps on its bricks; it is finished about 125 to 128 under Hadrian.",
+      "sources": [
+        "wiki_fr",
+        "aung_bork_2025"
+      ]
+    },
+    {
+      "year": 202,
+      "text": "Septimius Severus and Caracalla repair it and add a small inscription.",
+      "sources": [
+        "wiki_it"
+      ]
+    },
+    {
+      "year": 609,
+      "text": "Pope Boniface IV turns it into a church.",
+      "sources": [
+        "wiki_en",
+        "corpus_cosmatorum"
+      ]
+    },
+    {
+      "year": 663,
+      "text": "Emperor Constans II takes the gilded bronze tiles off the dome.",
+      "sources": [
+        "wiki_it",
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 735,
+      "text": "Pope Gregory III covers the dome with lead.",
+      "sources": [
+        "wiki_it"
+      ]
+    },
+    {
+      "year": 1270,
+      "text": "The canons give a bell tower over the porch roof.",
+      "sources": [
+        "corpus_cosmatorum"
+      ]
+    },
+    {
+      "year": 1524,
+      "text": "A statue of the Madonna is made for the tomb of the painter Raphael.",
+      "sources": [
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 1625,
+      "text": "Pope Urban VIII melts down the bronze roof frame of the porch.",
+      "sources": [
+        "wiki_it",
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 1626,
+      "text": "The corner column on the east is replaced and two bell towers go up on the block about now.",
+      "sources": [
+        "wiki_it",
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 1666,
+      "text": "Alexander VII replaces the other two east columns.",
+      "sources": [
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 1711,
+      "text": "New high altar under Clement XI.",
+      "sources": [
+        "corpus_cosmatorum",
+        "digital_piranesi"
+      ]
+    },
+    {
+      "year": 1753,
+      "text": "The Roman attic inside is stripped and redone.",
+      "sources": [
+        "wiki_en",
+        "fpir_view"
+      ]
+    },
+    {
+      "year": 1883,
+      "text": "The bell towers are taken down and the houses against the walls are cleared.",
+      "sources": [
+        "wiki_it",
+        "rome_art_lover"
+      ]
+    },
+    {
+      "year": 1885,
+      "text": "Work starts on the tomb of Victor Emmanuel II in the west recess.",
+      "sources": [
+        "wiki_en"
+      ]
+    },
+    {
+      "year": 1930,
+      "text": "Repairs to the dome; one stretch of the attic gets its Roman design back in the 1930s.",
+      "sources": [
+        "wiki_fr",
+        "wiki_it"
+      ]
+    }
+  ],
+  "ground": [
+    {
+      "outline": [
+        [-48, -45],
+        [48, -45],
+        [48, 110],
+        [-48, 110]
+      ],
+      "z": 0,
+      "blend_m": 45,
+      "valid_to": 950,
+      "claim": "c-ground-ancient"
+    },
+    {
+      "outline": [
+        [-60, -60],
+        [60, -60],
+        [90, 150],
+        [-60, 150]
+      ],
+      "points": [
+        [-41, -26, 2.47],
+        [71, 136, 2.53],
+        [-22, 52, 1.2],
+        [0, 52, 1.2],
+        [22, 52, 1.25],
+        [-22, 30, 1.25],
+        [22, 30, 1.28]
+      ],
+      "keep_relief": true,
+      "blend_m": 60,
+      "valid_from": 950,
+      "claim": "c-street-rise"
+    }
+  ],
+  "landscape": {
+    "dry": 0.45
+  }
+}

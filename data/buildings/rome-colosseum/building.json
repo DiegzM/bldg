@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "id": "rome-colosseum",
+  "name": "Colosseum (Flavian Amphitheatre)",
+  "address": "Piazza del Colosseo 1, 00184 Roma, Italy",
+  "type": "theater",
+  "place": {
+    "city": "Rome",
+    "region": "Lazio",
+    "country": "IT"
+  },
+  "summary": "The largest Roman amphitheater, opened in AD 80 for gladiator fights and animal hunts before about 50,000 people. Its outer wall now stands only on the north side; the south side fell in the Middle Ages.",
+  "status_today": "stands",
+  "location": {
+    "lat": 41.8902612,
+    "lon": 12.4923267,
+    "bearing_deg": 19.6,
+    "accuracy_m": 2,
+    "origin": "the center of the arena, on the crossing of the two axes: model (0, 0, 0)",
+    "basis": "The measured plan was laid over the OpenStreetMap outlines of the rings; the two inner rings of piers fit within 0.25 and 0.47 m. High parts are shifted south in the map, because the aerial picture under it leans, by about 0.18 m per meter of height; that was taken out to find the center at ground level. The bearing is that of the short axis in the same fit. Checked again on the region's orthophoto of 2023, which was not used for the fit: the rim of the arena, which lies on the ground and does not lean, falls within about 1 m of the model.",
+    "sources": [
+      "osm_colosseum",
+      "esri_aerial",
+      "lazio_ortho_2023"
+    ],
+    "elevation": {
+      "height_m": 23.5,
+      "datum": "Italian mean sea level (Genova 1942)",
+      "accuracy_m": 0.5,
+      "level": "inferred",
+      "basis": "The street 14 m north of the outer steps has a spot height of 23.72 m on the 1:5000 map, and the model's paving there lies half a meter under z = 0. A project for a new arena gives the ancient arena level as 23.50 m. The two agree within about 0.5 m. The national 10 m terrain model gives about 27 m here, because its wide triangles cut across the valley, and was not used for the height.",
+      "sources": [
+        "lazio_ctr",
+        "dfr_arena"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "Amphitheatrum Castrense",
+      "address": "Via Nola, Rome",
+      "why": "the other, small brick amphitheater of Rome"
+    },
+    {
+      "name": "Ludus Magnus",
+      "address": "Via di San Giovanni in Laterano, Rome",
+      "why": "the gladiator school with its own small arena, 60 m to the east"
+    },
+    {
+      "name": "Arena of Verona",
+      "address": "Piazza Bra, Verona",
+      "why": "another Roman amphitheater, often used to compare plans"
+    },
+    {
+      "name": "Los Angeles Memorial Coliseum",
+      "address": "3911 S Figueroa St, Los Angeles",
+      "why": "a modern stadium named after this building"
+    }
+  ],
+  "orientation": "The short axis points north-north-east. Model axes: +X is the long axis toward the east-south-east entrance (compass 109.6), +Y the short axis (19.6); the origin is the center of the arena; height 0 is the paving at the foot of the outer wall.",
+  "notes": "Bays are counted 0 to 79 from the east entrance through north, west and south. The gates still carry their Roman numbers I to LXXVI, which run the same way: XXIII is bay 4, LIV is bay 36. The four gates on the axes have none. Free-standing neighbors (Meta Sudans, Arch of Constantine, houses built inside in the Middle Ages) are left out.",
+  "open_questions": [
+    "When exactly did the south side of the outer rings fall? The model uses the earthquake of 1349, the date most writers give; no witness describes the fall.",
+    "How did the top look? The colonnade, the wooden seats and the ropes of the awning are worked out from the section drawings and loose fragments; nothing of them stands.",
+    "What did the arena look like in the opening year? The model shows a timber floor without the built cellars, which are usually given to Domitian.",
+    "Shape of the Frangipane fort (about 1100 to 1312): only its place in the eastern arches is known. The walled-up arches are a guess.",
+    "The new arena floor announced in 2021 was not found on any photo or notice up to 2026 and is not drawn. Check again later.",
+    "The bronze shields and the statues in the arches are plain stand-ins. Coins show them, but no piece in place.",
+    "Two inside photos of 2026 fit within 4 px, but the tool refuses their cameras because the eye falls inside a radial wall of the model near bays 45 and 61. The walkway there may be wider than drawn.",
+    "Which brick repairs inside belong to which year between 1845 and 1938 is only partly known.",
+    "How high did the ground lie round the walls between the Middle Ages and the digs of the 19th century? Earth and rubble had buried the lowest arches; the ground is drawn at the ancient level in every year."
+  ],
+  "searched": [
+    {
+      "where": "Wikimedia Commons",
+      "query": "plans, sections, drone views, each side, inside, 1500s drawings, Alinari, 1840s to 2026",
+      "result": "about 40 pictures opened at 1280 px, 12 of them fitted with a camera; the measured plan and section were read at that size too, larger scans were not opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "the-colosseum.net",
+      "query": "history, description, underground, restorations",
+      "result": "used for dates and sizes",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "OpenStreetMap",
+      "query": "relation 1834818 and its parts",
+      "result": "rings, walls below the arena and platform used; the east end below the platform is not mapped",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "colosseo.it and turismoroma.it",
+      "query": "chapel of the Pieta, Stations of the Cross, state of the new arena floor 2026",
+      "result": "chapel, shrines and crosses dated; nothing on work started for the new floor",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Stefano Boeri Architetti and the park's press notes",
+      "query": "south side pavement 2026, new arena floor",
+      "result": "pavement confirmed as finished; no notice of a finished new floor",
+      "date": "2026-12-22"
+    }
+  ],
+  "seen_from": "south-west",
+  "interior": {
+    "eye": [
+      33,
+      0,
+      1.0
+    ],
+    "target": [
+      -40,
+      10,
+      14
+    ],
+    "walk": [
+      [
+        22,
+        -10
+      ],
+      [
+        38,
+        10
+      ]
+    ],
+    "roofless": [
+      {
+        "valid_from": 80,
+        "valid_to": 2100,
+        "claim": "c-open-air"
+      }
+    ]
+  },
+  "also_called": [
+    "Colosseo",
+    "Anfiteatro Flavio",
+    "Flavian Amphitheatre",
+    "Amphitheatrum Flavium",
+    "Coliseum",
+    "Amphitheatrum Coliseum"
+  ],
+  "tags": [
+    "roman",
+    "amphitheater",
+    "arena",
+    "ruin",
+    "travertine",
+    "concrete",
+    "flavian",
+    "vespasian",
+    "titus",
+    "domitian",
+    "gladiators",
+    "unesco"
+  ],
+  "history": [
+    {
+      "year": 80,
+      "text": "Titus opens the amphitheater with a hundred days of games.",
+      "sources": [
+        "wiki_it",
+        "tcn_chronology"
+      ]
+    },
+    {
+      "year": 217,
+      "text": "Lightning sets the wooden top on fire; the building is closed for years.",
+      "sources": [
+        "tcn_chronology"
+      ]
+    },
+    {
+      "year": 523,
+      "text": "The last animal hunts on record take place about this time.",
+      "sources": [
+        "tcn_chronology"
+      ]
+    },
+    {
+      "year": 1349,
+      "text": "An earthquake; the south side of the outer rings is thought to have fallen then.",
+      "sources": [
+        "wiki_it"
+      ]
+    },
+    {
+      "year": 1517,
+      "text": "A chapel is built beside the east entrance, for the brotherhood that stages the Passion in the arena.",
+      "sources": [
+        "park_christian"
+      ]
+    },
+    {
+      "year": 1749,
+      "text": "Fourteen shrines of the Stations of the Cross are set round the arena, and a cross in its middle the year after.",
+      "sources": [
+        "park_christian"
+      ]
+    },
+    {
+      "year": 1807,
+      "text": "Stern props the broken east end with a great brick buttress.",
+      "sources": [
+        "wiki_it"
+      ]
+    },
+    {
+      "year": 1826,
+      "text": "Valadier finishes the west end in brick, stepped like the old arches.",
+      "sources": [
+        "wiki_it"
+      ]
+    },
+    {
+      "year": 1874,
+      "text": "The Stations of the Cross are taken away and the east half of the arena is dug out.",
+      "sources": [
+        "tcn_modern"
+      ]
+    },
+    {
+      "year": 2000,
+      "text": "A platform covers the east end of the arena again.",
+      "sources": [
+        "tcn_modern"
+      ]
+    },
+    {
+      "year": 2026,
+      "text": "The south side gets back its two steps and a travertine pavement on the lines of the lost arcades.",
+      "sources": [
+        "boeri_sheet",
+        "park_press_2026"
+      ]
+    }
+  ],
+  "ground": [
+    {
+      "outline": [
+        [
+          330,
+          0
+        ],
+        [
+          319,
+          85
+        ],
+        [
+          286,
+          165
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          165,
+          286
+        ],
+        [
+          85,
+          319
+        ],
+        [
+          0,
+          330
+        ],
+        [
+          -85,
+          319
+        ],
+        [
+          -165,
+          286
+        ],
+        [
+          -233,
+          233
+        ],
+        [
+          -286,
+          165
+        ],
+        [
+          -319,
+          85
+        ],
+        [
+          -330,
+          0
+        ],
+        [
+          -319,
+          -85
+        ],
+        [
+          -286,
+          -165
+        ],
+        [
+          -233,
+          -233
+        ],
+        [
+          -165,
+          -286
+        ],
+        [
+          -85,
+          -319
+        ],
+        [
+          0,
+          -330
+        ],
+        [
+          85,
+          -319
+        ],
+        [
+          165,
+          -286
+        ],
+        [
+          233,
+          -233
+        ],
+        [
+          286,
+          -165
+        ],
+        [
+          319,
+          -85
+        ]
+      ],
+      "points": [
+        [
+          112,
+          0,
+          -0.4
+        ],
+        [
+          97,
+          48,
+          -0.4
+        ],
+        [
+          56,
+          83,
+          -0.4
+        ],
+        [
+          -56,
+          83,
+          -0.4
+        ],
+        [
+          -97,
+          48,
+          -0.4
+        ],
+        [
+          -112,
+          0,
+          -0.4
+        ],
+        [
+          -97,
+          -48,
+          -0.4
+        ],
+        [
+          -56,
+          -83,
+          -0.4
+        ],
+        [
+          0,
+          -96,
+          -0.4
+        ],
+        [
+          56,
+          -83,
+          -0.4
+        ],
+        [
+          97,
+          -48,
+          -0.4
+        ],
+        [
+          0,
+          93,
+          0.2
+        ],
+        [
+          -188,
+          46,
+          -0.1
+        ],
+        [
+          -100,
+          -198,
+          -2.2
+        ],
+        [
+          128,
+          -98,
+          6.9
+        ]
+      ],
+      "keep_relief": true,
+      "blend_m": 160,
+      "claim": "c-ground-street"
+    },
+    {
+      "outline": "footprint",
+      "z": -0.5,
+      "blend_m": 14,
+      "claim": "c-ground-street"
+    }
+  ],
+  "landscape": {
+    "dry": 0.45
+  }
+}

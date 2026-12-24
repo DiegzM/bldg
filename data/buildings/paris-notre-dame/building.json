@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "id": "paris-notre-dame",
+  "name": "Notre-Dame de Paris",
+  "address": "6 Parvis Notre-Dame, Paris",
+  "type": "church",
+  "place": {
+    "city": "Paris",
+    "region": "Île-de-France",
+    "country": "FR"
+  },
+  "tags": [
+    "catholic",
+    "cathedral",
+    "gothic",
+    "viollet-le-duc"
+  ],
+  "also_called": [
+    "Notre-Dame",
+    "Paris Cathedral",
+    "Cathédrale Notre-Dame de Paris"
+  ],
+  "summary": "The cathedral of Paris, begun about 1163 on an island in the Seine. Watch it grow from the choir to the two towers, lose its first spire, gain a new one in 1859, burn in 2019 and open again in 2024. You can walk in the nave.",
+  "status_today": "stands",
+  "location": {
+    "lat": 48.8532604,
+    "lon": 2.3490724,
+    "bearing_deg": 24.7,
+    "accuracy_m": 1.5,
+    "origin": "on the middle line of the nave, at the outer face of the west front buttresses, at the height of the nave floor: model (0, 0, 0)",
+    "basis": "The OpenStreetMap outline and its parts, taken from the land register, were turned until the main roof ran along +X. Its long roof edges point to 114.5 and 114.9 degrees, which gives 24.7 for +Y. The flying buttresses on the map then fall within 0.7 m of the piers of the 1853 plan along the whole church, and the two sides lie evenly about the middle line within 0.4 m. Checked again on the IGN orthophoto, which was not used for the fit: the best shift is 0.7 m along the nave and 0.6 m across it; towers, apse and sacristy fall on their outlines.",
+    "sources": [
+      "osm_outline",
+      "mono_plan",
+      "mono_plan_east",
+      "ign_ortho"
+    ],
+    "elevation": {
+      "height_m": 34.7,
+      "datum": "NGF-IGN69",
+      "accuracy_m": 0.3,
+      "level": "inferred",
+      "basis": "IGN's terrain service gives 34.66 m at the west front; IGN lidar on the square reads 34.7 to 35.0 m. The nave floor is taken as level with the square before the doors, as it nearly is today.",
+      "sources": [
+        "ign_alti"
+      ]
+    }
+  },
+  "not_confused_with": [
+    {
+      "name": "the earlier cathedral of Saint-Étienne",
+      "address": "on the same site",
+      "why": "pulled down when the west front was built, about 1200 to 1220"
+    },
+    {
+      "name": "Notre-Dame-des-Victoires",
+      "address": "Place des Petits-Pères, Paris",
+      "why": "another church, of the 1600s"
+    },
+    {
+      "name": "Notre-Dame-de-Lorette",
+      "address": "Rue de Châteaudun, Paris",
+      "why": "another church, of 1836"
+    },
+    {
+      "name": "other cathedrals named Notre-Dame",
+      "address": "Amiens, Chartres, Reims, Rouen, Laon and more",
+      "why": "photo searches mix them up, above all Amiens, whose front looks alike"
+    }
+  ],
+  "orientation": "the west front faces the square; the altar is at the east end. Model axes: +X runs to the apse (114.7 degrees by compass), +Y to the north side; the origin is on the middle line at the west front; height 0 is the nave floor",
+  "notes": "Sizes come from the measured plates of 1853, checked with their written heights, the map outline and photos. Heights count from the nave floor. Published heights (towers 69 m, spire 96 m) count from the old square about 2 m lower, so the model shows 67.3 and 94 m. The years of the model are stages: a part finished over many years appears whole in one year. Statues, reliefs and stained glass are plain stand-ins. The choir is drawn on one line with the nave, while the real one leans to the north by up to a meter. Not drawn: the scaffolding of 2019 to 2024, which would hide what the fire did; the bishop’s palace, which stood south of the choir until 1831; the sacristy of 1756; the priests’ house of the 1800s beside the nave. The inside stone keeps one tone, while the real one was cleaned from gray-brown to cream before 2024.",
+  "open_questions": [
+    "When was the first spire built? The carving on its post speaks for the early 1200s, tree rings of wood that may come from it for the 1290s. The model shows it from 1245.",
+    "When exactly did it go? The 1843 report says 1793; other pages say 1786, or between 1793 and 1797. The model uses 1793.",
+    "Did the choir of 1182 have open flying buttresses? Viollet-le-Duc and the laser scans of A. Tallon speak for it; others doubt it. The model draws the two-leap kind he describes.",
+    "What closed the unfinished church in 1182 and 1200? No source; plain walls are drawn.",
+    "How did the first transept ends look? They were replaced after 1250. Drawn plain.",
+    "Which floor did the nave have before the black and white one of today?",
+    "How thick and how deep are the parts of the roof frame? Only the overall size and the number of trusses are used.",
+    "What did the sacristy of 1756 and the passages to the bishop’s palace look like? Not drawn.",
+    "Do the round openings next to the crossing match what stood there in the 1180s? They are the restorer’s reading.",
+    "How far does the choir lean? The 1853 plan and the map outline say about half a meter. A photo from behind the apse (2013) puts the east end of the choir roof about 1 m north of the middle line. Drawn straight.",
+    "Where does the choir roof end? The section of 1853 says 109.6 m from the west front, seven photos solved together say 111.5 m; the model uses 111. The map outline also makes the apse about 2 m longer than the plate, so the high apse wall may be 1 m short.",
+    "Where were the edges of the holes in the vaults in 2019? The film from the air shows a hole in the nave about 47 to 55 m from the west front; the model has it just east of that, in the bay next to the crossing. The crossing itself is certain.",
+    "What did the rood screen of about 1230 look like, and how high was it? Its painted stones were found in 2022, but no page opened gives a size. The one in the model is a guess.",
+    "What did the choir and its altar look like between 1330 and 1700? No picture found.",
+    "How high was the square in each century? The plate of 1853 draws about 10 steps, about 2 m, below the doors, perhaps as a proposal; today the two are nearly level. The model is level in all years.",
+    "How tall are the parts of the sacristy? Only its plan is measured; the heights are judged from two aerials of 1955."
+  ],
+  "searched": [
+    {
+      "where": "Internet Archive",
+      "query": "Monographie de Notre-Dame, Lassus, Viollet-le-Duc",
+      "result": "the full set of 80 plates of 1853; 14 plates and one photograph read closely",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "OpenStreetMap (Overpass)",
+      "query": "building and building parts at the cathedral",
+      "result": "outline and about 80 parts; the first two servers were busy, the third answered",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons",
+      "query": "categories for drawings, sections, plans, each side, the nave, the fire, 1600s to 2020s",
+      "result": "over 1200 file names listed; the server then refused most downloads (error 429), so few files could be opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Library of Congress",
+      "query": "notre dame cathedral paris; interior",
+      "result": "56 records; 12 photos and postcards used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Flickr",
+      "query": "nave, apse, west front, south side, crane, fire, organ",
+      "result": "about 45 opened; 17 used, from 2012 to 2026",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Metropolitan Museum open data",
+      "query": "Notre-Dame de Paris",
+      "result": "the service answered that the address is gone",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "notredamedeparis.fr",
+      "query": "history of the choir and the spire",
+      "result": "refused automated visits (403), not opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "HAL, article on the fallen arch of the nave",
+      "query": "hal-04118492",
+      "result": "behind a check for automated visitors, not opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "French heritage database (POP)",
+      "query": "PA00086250",
+      "result": "page opens without the text of the record",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Web search",
+      "query": "laser scan by A. Tallon: bay widths, vault height",
+      "result": "only general articles; no table of sizes published",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Wikimedia Commons, second search",
+      "query": "daguerreotype; Silvestre; aerial; Turgot map; Fouquet; nave engravings; roof frame; organ; north front",
+      "result": "daguerreotypes of 1841 and 1842, a print of about 1650, aerials of 1944 and 1955 and a film of 17 April 2019 used; no picture of the inside before 1800 found; the server refused some requests (429)",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Flickr, second search",
+      "query": "north side, aerial, organ, roof frame, apse 2025",
+      "result": "30 results listed, 12 opened; a stereo card of about 1855 without spire and the north door in 2014 used",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "French Ministry of Culture and Inrap",
+      "query": "rood screen, dig of 2022",
+      "result": "years given, no sizes; the Inrap paper refused automated visits (403)",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Metropolitan Museum",
+      "query": "Fouquet, view of Paris with the church, about 1450",
+      "result": "the page refused automated visits (429), not opened",
+      "date": "2026-12-22"
+    },
+    {
+      "where": "Library of Congress, second search",
+      "query": "interior, engraving",
+      "result": "nothing new",
+      "date": "2026-12-22"
+    }
+  ],
+  "interior": {
+    "eye": [24, 0, 1.6],
+    "target": [75, 0, 9],
+    "walk": [
+      [20, -5.5],
+      [61, 5.5]
+    ],
+    "ceiling": 30,
+    "roofless": [
+      {
+        "valid_from": 2019,
+        "valid_to": 2024,
+        "claim": "c-vault-holes-2019"
+      }
+    ]
+  },
+  "seen_from": "south-west",
+  "history": [
+    {
+      "year": 1163,
+      "text": "Building begins with the choir, under Bishop Maurice de Sully.",
+      "sources": [
+        "fr_wikipedia",
+        "en_wikipedia"
+      ]
+    },
+    {
+      "year": 1182,
+      "text": "The high altar is consecrated on 19 May. Choir and apse stand.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1196,
+      "text": "Maurice de Sully dies and leaves money to cover the choir in lead.",
+      "sources": [
+        "projet_1843",
+        "vld_cathedrale"
+      ]
+    },
+    {
+      "year": 1220,
+      "text": "The west front has reached the level of the rose.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1230,
+      "text": "About now the high windows are cut larger and new flying buttresses are built.",
+      "sources": [
+        "fr_wikipedia",
+        "vld_cathedrale"
+      ]
+    },
+    {
+      "year": 1240,
+      "text": "The north tower is finished; the south tower follows in 1250.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1250,
+      "text": "About now the transept is made longer and gets its great roses.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1296,
+      "text": "Chapels begin to go up round the choir.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1345,
+      "text": "The church is taken as complete.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1708,
+      "text": "Robert de Cotte starts a new choir for Louis XIV, with marble floor and carved stalls.",
+      "sources": [
+        "universalis"
+      ]
+    },
+    {
+      "year": 1726,
+      "text": "The vault over the crossing is built again and the roofs get new lead.",
+      "sources": [
+        "projet_1843"
+      ]
+    },
+    {
+      "year": 1771,
+      "text": "Soufflot cuts the middle door wider for processions.",
+      "sources": [
+        "projet_1843"
+      ]
+    },
+    {
+      "year": 1793,
+      "text": "The kings on the front are pulled down and the old spire is taken apart.",
+      "sources": [
+        "projet_1843",
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1804,
+      "text": "Napoleon crowns himself emperor here in December.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1845,
+      "text": "Lassus and Viollet-le-Duc begin the great restoration.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1859,
+      "text": "The new spire is opened on 15 August.",
+      "sources": [
+        "fr_fleche"
+      ]
+    },
+    {
+      "year": 1862,
+      "text": "The church is listed as a historic monument.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 1991,
+      "text": "It joins the UNESCO World Heritage List.",
+      "sources": [
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 2019,
+      "text": "Fire on 15 April destroys the spire and the great roofs. The towers and most vaults stand.",
+      "sources": [
+        "fr_wikipedia",
+        "en_wikipedia"
+      ]
+    },
+    {
+      "year": 2023,
+      "text": "A new cock is set on the rebuilt spire on 16 December.",
+      "sources": [
+        "fr_fleche",
+        "culture_steps"
+      ]
+    },
+    {
+      "year": 2024,
+      "text": "The church opens again on 7 and 8 December.",
+      "sources": [
+        "culture_steps",
+        "fr_wikipedia"
+      ]
+    },
+    {
+      "year": 2025,
+      "text": "The copper statues go back up on the spire.",
+      "sources": [
+        "en_fire"
+      ]
+    }
+  ],
+  "ground": [
+    {
+      "outline": "footprint",
+      "z": 0,
+      "claim": "c-ground-level"
+    }
+  ],
+  "landscape": {
+    "dry": 0.3,
+    "earthworks": [
+      {
+        "what": "Arsenal basin of the Canal Saint-Martin, a harbor dug in the 1800s",
+        "along": [
+          [
+            [48.8469, 2.3657],
+            [48.84679, 2.36552],
+            [48.8467, 2.36524]
+          ],
+          [
+            [48.85194, 2.36862],
+            [48.8508, 2.36787],
+            [48.84728, 2.36634],
+            [48.84719, 2.36621],
+            [48.84717, 2.36616]
+          ],
+          [
+            [48.84717, 2.36616],
+            [48.8469, 2.3657]
+          ]
+        ],
+        "width_m": 90,
+        "sources": [
+          "osm_earthworks"
+        ]
+      }
+    ]
+  }
+}
